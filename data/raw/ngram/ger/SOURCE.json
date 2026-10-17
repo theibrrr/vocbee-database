@@ -4,6 +4,41 @@
       "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00000-of-00008.gz",
       "sha256": "c881e4bddb9da66995bb0d2181b6414279a16f46cea608c7a98d3946b9e76277",
       "downloaded_at": "2026-10-17T14:02:32Z"
+    },
+    "1-00001-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00001-of-00008.gz",
+      "sha256": "837a33f83cc12c8d131b3af8c9b986be3484f693a8139eed7c01b3830be9f61e",
+      "downloaded_at": "2026-10-17T14:06:36Z"
+    },
+    "1-00002-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00002-of-00008.gz",
+      "sha256": "788c550260fe1492af5e463356f077034f5acf218b2dc84492782ff0ede02738",
+      "downloaded_at": "2026-10-17T14:10:04Z"
+    },
+    "1-00003-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00003-of-00008.gz",
+      "sha256": "5df06003559927d3693246f10081bdd17b8059d4b0caf2b4f9b8472526c4e37f",
+      "downloaded_at": "2026-10-17T14:12:48Z"
+    },
+    "1-00004-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00004-of-00008.gz",
+      "sha256": "9ecf85adb2c0f300b2e6d742660cc75a45379079a8b392a0c55ea60a6ebd7d11",
+      "downloaded_at": "2026-10-17T14:15:42Z"
+    },
+    "1-00005-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00005-of-00008.gz",
+      "sha256": "301915f102d239b581c5ec7378d72261e0b83d563ba44546d189964616c6fe57",
+      "downloaded_at": "2026-10-17T14:18:08Z"
+    },
+    "1-00006-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00006-of-00008.gz",
+      "sha256": "b9665900834aa086c674ff0749033b663fc645b1fc9985715b53317043d2d189",
+      "downloaded_at": "2026-10-17T14:20:16Z"
+    },
+    "1-00007-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00007-of-00008.gz",
+      "sha256": "ff9d53b0762887214b371365d070724f20d45c8fafc92853d8bc8d2375dfcb10",
+      "downloaded_at": "2026-10-17T14:23:04Z"
     }
   },
   "source": "ngram",

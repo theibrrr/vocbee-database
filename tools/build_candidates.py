@@ -125,6 +125,25 @@ def play_len(lemma: str, lang: str, pos: set[str]) -> int:
     return len(w)
 
 
+def base_verb(lemma: str, lang: str) -> str | None:
+    """Reflexive bridge entries → base verb (mudarse → mudar, se fissurer → fissurer, sich verbeugen → verbeugen).
+    The sense stage decides whether the reflexive use is its own sense."""
+    w = lemma.replace("_", " ").strip()
+    if lang == "es" and " " not in w and w.endswith(("arse", "erse", "irse")) and len(w) > 5:
+        return w[:-2]
+    if lang == "fr":
+        for p in ("se ", "s'", "s’"):
+            if w.startswith(p) and " " not in w[len(p):]:
+                return w[len(p):]
+    if lang == "de":
+        for p in ("sich ",):
+            if w.startswith(p) and " " not in w[len(p):]:
+                return w[len(p):]
+        if w.startswith("sich") and " " not in w and len(w) > 7:
+            return w[4:]  # "sichverbeugen" (fingerprint without space)
+    return None
+
+
 def freq_key(lemma: str, lang: str) -> str:
     """Bridge lemma → key used in the frequency lists (simplemma lemmas)."""
     if lang == "tr" and " " not in lemma and lemma.endswith(("mak", "mek")) and len(lemma) > 4:
@@ -180,7 +199,7 @@ def build(lang: str, c1_quota: int) -> dict:
             b = r["min_cefr"]
             if b not in LEVELS[:4]:  # C1 in the bridge came from Openjam (not licensed): no level inherited
                 b = None
-            w = resolve(r["lemma"])
+            w = resolve(base_verb(r["lemma"], lang) or r["lemma"])
             e = cand.setdefault(w, {"lemma": w, "bridge": None, "en": r["en_senses"], "src": set()})
             if b and (e["bridge"] is None or LEVELS.index(b) < LEVELS.index(e["bridge"])):
                 e["bridge"] = b
@@ -199,8 +218,8 @@ def build(lang: str, c1_quota: int) -> dict:
             return False
         if pos and pos <= {"proper_noun", "abbreviation", "initialism", "acronym", "suffix", "prefix", "affix"}:
             return False
-        if len(k) == 1 and not ((pos or set()) & (CLOSED_POS | {"conjunction", "preposition"})):
-            return False  # en "t" (don't), de "o"
+        if len(k) <= 2 and not ((pos or set()) & (CLOSED_POS | {"conjunction", "preposition", "adverb", "interjection"})):
+            return False  # en "t", "re" (don't, you're), de "o"
         if not pos and "-" in k:
             return False  # fr "voulez-vous", en "t" (don't), unless a lexicon knows it
         return True

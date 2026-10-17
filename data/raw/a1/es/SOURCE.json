@@ -1,0 +1,13 @@
+{
+  "files": {
+    "ELELex.tsv": {
+      "url": "https://cental.uclouvain.be/cefrlex/static/resources/es/ELELex.tsv",
+      "note": "ELELex: lemma, POS, frequency per CEFR level (A1..C1) from graded textbooks. (linked from https://cental.uclouvain.be/cefrlex/elelex/download/)",
+      "bytes": 1442791,
+      "sha256": "87a28dc6d3c5c2344883698f7bc77e259bd42212446ac2b52761a3fc8f5f26cf",
+      "downloaded_at": "2026-10-17T14:04:25Z"
+    }
+  },
+  "source": "a1",
+  "license": "ELELex (CEFRLex), CC BY-NC-SA 4.0. DEV ONLY (karar 57): geliştirme fazında referans; telifli ya da ticari olmayan lisanslı. Yayından önce lisanslı kaynakla değiştirilmeli ya da izin alınmalı."
+}

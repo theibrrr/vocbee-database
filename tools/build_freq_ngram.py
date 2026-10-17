@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PARTS = ROOT / "data" / "derived" / "freq" / "ngram_parts"
 MIN_YEAR = 1980
 MIN_COUNT = 40  # recent occurrences; rarer forms are noise for a learner list
+MAX_ROWS = 150_000  # the C1 band ends near rank ~10k; the long tail is not needed (and too big for git)
 TAG = re.compile(r"_(NOUN|VERB|ADJ|ADV|PRON|DET|ADP|NUM|CONJ|PRT|X|\.|START|END)_?$")
 WORD = re.compile(r"[^\W\d_]+(?:[-'’][^\W\d_]+)*", re.UNICODE)
 
@@ -140,7 +141,7 @@ def build(lang: str) -> Path:
                 f"unit: lemma (simplemma); source data/raw/ngram/{corpus}/SOURCE.json\n")
         g.write("# cap = share of occurrences written with a capital (books: includes sentence-initial).\n")
         g.write("rank\tlemma\tcount\tsentences\ttop_forms\tcap\n")
-        for r, (k, c) in enumerate(count.most_common(), 1):
+        for r, (k, c) in enumerate(count.most_common(MAX_ROWS), 1):
             t = ",".join(w for w, _ in top[k].most_common(4))
             g.write(f"{r}\t{k}\t{c}\t0\t{t}\t{round(caps[k] / tot[k], 2)}\n")
     print(f"{lang}: {len(count)} lemma → {out.relative_to(ROOT)}", flush=True)

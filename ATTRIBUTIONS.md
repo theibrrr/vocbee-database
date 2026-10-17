@@ -15,13 +15,17 @@ Not used on purpose: *Octanove Vocabulary Profile C1/C2* (CC BY-SA 4.0, share-al
 
 Definitions, example sentences and translations are written from scratch. No dictionary text is used.
 
-## Çok dilli genişleme için planlanan kaynaklar (2026-10-15)
+## Çok dilli genişleme için planlanan kaynaklar (2026-10-15, güncelleme 2026-10-17)
 
-Ayrıntı: `docs/findings/multilang_sources_2026-10-15.md`. Henüz content.db'ye girmedi; kullanılınca `export` attributions tablosuna eklenmeli.
+Ayrıntı: `docs/findings/multilang_sources_2026-10-15.md`, `docs/findings/commercial_wordlists_2026-10-17.md` (Openjam C1'in yerine ticari kaynaklar; karar 60). Henüz content.db'ye girmedi; kullanılınca `export` attributions tablosuna eklenmeli.
 
 | Source | Used for | License | Shipped in content.db? |
 |---|---|---|---|
 | [Tatoeba](https://tatoeba.org) sentences (deu, spa, fra, tur, eng) | Word frequency for new target languages | CC BY 2.0 FR (part CC0) | No (only as a selection signal); attribution in credits |
+| [Mozilla Common Voice](https://github.com/common-voice/common-voice) sentence text (de, es, fr, tr, en) | Word frequency (selection signal) | CC0 1.0 | No; credit optional |
+| [Google Books Ngram Viewer](https://books.google.com/ngrams) 1-grams, version 20200217 (eng, ger, spa, fre) | Word frequency (selection signal) | CC BY 3.0 Unported | No; **attribution in credits required** |
+| [Wikidata Lexemes](https://www.wikidata.org/wiki/Wikidata:Lexicographical_data) | Lemma validation, POS, noun gender (de/es/fr), inflected forms | CC0 1.0 | Gender may be shipped (`senses.grammar`); no attribution required |
+| [Zemberek](https://github.com/ahmetaa/zemberek-nlp) Turkish lexicon (via zeyrek) | Turkish lemma validation, proper-noun filter | Apache 2.0 | No (build-time) |
 | [UniMorph](https://unimorph.github.io) deu / spa / fra / tur | Inflection tables for cloze and word-family checks | CC BY-SA 3.0 | No (build-time checks only) |
 | Wiktionary via [wiktextract / kaikki.org](https://kaikki.org) | Gender and inflection checks | CC BY-SA 3.0/4.0, GFDL | No (build-time checks only) |
 | [simplemma](https://github.com/adbar/simplemma) | Lemmatization of frequency counts | MIT (data: ODbL, CC BY 4.0, …) | No (tool) |
