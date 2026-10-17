@@ -9,6 +9,7 @@ languages:
 # tr (karar 36); diğer hedeflerde en — kavram anahtarları İngilizce, İngilizce ayırıyorsa iki ayrı anlamdır.
 # Karar 62: yeni hedefler dile göre parametreli prompt sürümlerini kullanır (metinler languages/<dil>.yaml → prompt /
 # translation). EN hedefi aşağıdaki `prompts` bloğundaki eski sürümlerde kalır (önbellek ve incelenmiş veri korunur).
+translate_v4: &translate_v4 {translate: v4, translate_check: v5, translate_arbiter: v4}
 prompts_multitarget: &prompts_multitarget
   senses_propose: v6
   senses_vote: v6                       # karar 64: türemiş kelimeye ait anlam tutulmaz (TR pilot 1: görüş ~ görüşme)
@@ -19,7 +20,9 @@ prompts_multitarget: &prompts_multitarget
   translate_check: v5
   translate_arbiter: v4
 targets:
-  en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr]}
+  en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr],
+       # karar 65: EN→TR eski translate.v3'te kalır (önbellek + incelenmiş veri); yeni ana diller parametreli sürümleri kullanır
+       prompts_by_native: {de: *translate_v4, es: *translate_v4, fr: *translate_v4}}
   tr: {pipeline_db: build/pipeline_tr.db, pilot_list: data/pilot/pilot_words_tr.txt, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
   de: {pipeline_db: build/pipeline_de.db, pilot_list: data/pilot/pilot_words_de.txt, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],

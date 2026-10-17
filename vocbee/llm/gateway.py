@@ -90,10 +90,11 @@ class LLMGateway:
         return self.providers[role].spec
 
     def call(self, role: str, prompt_name: str, variables: dict, *, stage: str,
-             entity: str | None = None, entity_id: int | None = None) -> dict:
+             entity: str | None = None, entity_id: int | None = None, version: str | None = None) -> dict:
+        """version: explicit prompt version (decision 65: per-native translate versions), else config."""
         provider = self.providers[role]
         spec = provider.spec
-        version = self.prompt_version(prompt_name)
+        version = version or self.prompt_version(prompt_name)
         prompt = load_prompt(Path(self.cfg.path("prompts_dir")), prompt_name, version)
         schema = schema_for(prompt_name, version)
         messages = prompt.render(variables)

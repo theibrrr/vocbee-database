@@ -209,6 +209,23 @@ def _guard(fn, item, stop: threading.Event):
         return f"{type(e).__name__}: {e}\n{traceback.format_exc(limit=3)}"
 
 
+def words_missing_natives(conn, ids: list[int], natives: list[str]) -> list[int]:
+    """Words with a 'done' sense that has no primary translation into one of `natives`."""
+    if not ids or not natives:
+        return []
+    q = ",".join("?" * len(natives))
+    out = []
+    for wid in ids:
+        row = conn.execute(
+            f"""SELECT 1 FROM senses s JOIN stage_status st ON st.entity='sense' AND st.entity_id=s.sense_id
+                AND st.stage='content' AND st.status='done' WHERE s.word_id=? AND
+                (SELECT COUNT(DISTINCT t.lang) FROM translations t WHERE t.sense_id=s.sense_id AND t.is_primary=1
+                 AND t.lang IN ({q})) < ? LIMIT 1""", (wid, *natives, len(natives))).fetchone()
+        if row:
+            out.append(wid)
+    return out
+
+
 def reset_words(conn, ids: list[int]) -> None:
     """--redo: forget stage 2–3 results of these words (llm_calls stay as cache;
     changed prompt versions miss the cache and are called again). Concepts stay."""
@@ -267,6 +284,14 @@ def run_ai(cfg: Config, *, limit: int | None, yes: bool = False, estimate_only: 
     ).fetchone() or ["pending"])[0] not in TERMINAL_SENSES]
     print(f"Seçim: {len(ids)} kelime ({len(todo2)} tanesi aşama 2'yi bekliyor).")
     print(format_estimate(cfg, llm, len(todo2) or len(ids)))
+    todo2_set = set(todo2)
+    miss = words_missing_natives(conn, [i for i in ids if i not in todo2_set], cfg.native_langs)
+    if miss:
+        n_tr = sum(len(content_stage.missing_natives(ctx, sid)) for wid in miss
+                   for (sid,) in conn.execute("SELECT sense_id FROM senses WHERE word_id=?", (wid,)))
+        spw = float(cfg.raw.get("estimate", {}).get("senses_per_word", 2.0))
+        per = sum(l.usd for l in estimate(cfg, llm, 1) if l.prompt.startswith("translate")) / max(spw * len(cfg.native_langs), 1)
+        print(f"Aşama 3b: {len(miss)} kelimede ~{n_tr} eksik çeviri (anlam × ana dil) → ~${n_tr * per:.2f}")
     if estimate_only:
         return 0
     if run_cfg.get("deepseek_offpeak_only"):
@@ -308,6 +333,12 @@ def run_ai(cfg: Config, *, limit: int | None, yes: bool = False, estimate_only: 
         print(f"\nAşama 3 (content): {len(with_senses)} kelimenin anlamları")
         _parallel([word_rows[i] for i in with_senses], lambda w: content_stage.process_word_senses(ctx, w),
                   workers, stop, "content", fail("word", "content"))
+    # decision 65: finished senses that lack a native language of this run (English + de/es/fr)
+    need = words_missing_natives(conn, ids, cfg.native_langs)
+    if need and not stop.is_set():
+        print(f"\nAşama 3b (eksik ana dil çevirileri: {', '.join(cfg.native_langs)}): {len(need)} kelime")
+        _parallel([word_rows[i] for i in need], lambda w: content_stage.add_missing_translations(ctx, w),
+                  workers, stop, "translations", fail("word", "content"))
 
     t = llm.totals
     print(f"\nBitti. Çağrı: {t.calls} (önbellekten: {t.cache_hits}, hata: {t.errors}), bu çalıştırmanın maliyeti: ${t.cost_usd:.4f}")

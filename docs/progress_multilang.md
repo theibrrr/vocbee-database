@@ -44,7 +44,7 @@
 | G4 | Prompt sürümleri (karar 62): `senses_propose.v6`, `senses_vote.v5`, `content_*.v4` (+ cinsiyet), `translate.v4`/`translate_check.v5`/`translate_arbiter.v4`; metinler `languages/*.yaml → prompt/translation`; `vocbee/prompt_vars.py`; EN eski sürümlerde (önbellek korunur, testli) | ✅ |
 | G5 | Cinsiyet ipucu (`words.extra`, `gender_hint`, inceleme türü `gender`), `word_play` (TR fiil kökü), hedef başına `report`, pilot listeleri 4×90 (karar 63) | ✅ |
 | G6 | Morfoloji (Wikidata CC0 + kurallar; TR zeyrek), `morph.is_form`, dile göre kontroller, cloze + vurgu aralığı (`examples.highlight_*`; content.db/sözleşme G8'de) (karar 63) | ✅ |
-| G7 | EN için eksik ana dil çevirisi modu (de/es/fr; `--redo` olmadan) | bekliyor |
+| G7 | Eksik ana dil çevirisi (aşama 3b), `run --natives`, ana dile göre prompt sürümü (EN→TR v3, EN→DE/ES/FR v4), kapatılan kaynak (Openjam) ingest'te düşer; EN ingest: 1.385 yeni C1 kelimesi (yedek: build/pipeline_v2.backup_2026-10-17.db) | ✅ |
 | G8 | Export: birden çok DB → tek content.db, `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank` | bekliyor |
 | G9 | Bulmacalar hedef dil başına (ID önekleri tr 2, de 3, es 4, fr 5), `languages/<dil>_game_blocklist.txt` | bekliyor |
 | G10 | Testler (dil başına morfoloji + uçtan uca), `report` çok hedefli | bekliyor |
@@ -98,3 +98,4 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
 - **2026-10-17 (devam 6)** — G5 + G6 tamam (karar 63). Testler 144/144. Pilot listeleri hazır. Sıradaki: kullanıcı onayıyla `smoke`, sonra hedef başına `run --target X --pilot --estimate-only`.
 - **2026-10-17 (devam 7)** — Çok kelimeli lemma desteği + TR/DE kuru çalıştırma testi (146/146). smoke + TR pilot 1 ($0,22; %92,6; 45/50). Öneriler bulgu dosyasında; kullanıcı kararı bekliyor.
 - **2026-10-17 (devam 8)** — TR aday düzeltmeleri + senses_vote.v6; TR pilot 2 ve DE/ES/FR pilotları (toplam ücretli ~$1,03 bugün). Seviye şeması deneyi: az seviye = az bulmaca. Açık: DE çok kelimeli ifadelerde isim büyük harfi (aday listesi), G7–G9.
+- **2026-10-17 (devam 9)** — Kullanıcı kapsamı daralttı: şimdilik **EN C1 (→TR) + TR A1–C1 (→EN)**; DE/ES/FR sonra. G7 tamam. Tahmin: EN C1 ~$2, TR ~$17 (indirimli), süre TR ~9 saat (16 paralel). Kullanıcı onayı bekleniyor. Sonra G8–G9.

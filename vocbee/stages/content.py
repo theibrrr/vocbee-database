@@ -96,13 +96,21 @@ def confirmed_by_translators(alts: list[str], ra: dict, rb: dict, nat) -> list[s
 
 
 # ---------------------------------------------------------------- translation
+def native_prompt_versions(ctx: StageContext, native: str) -> dict:
+    """config targets.<t>.prompts_by_native (decision 65): English keeps translate.v3 for Turkish (cache and
+    reviewed data), the new native languages use the parameterised v4/v5 prompts."""
+    return dict((ctx.cfg.raw.get("prompts_by_native") or {}).get(native) or {})
+
+
 def translate_sense(ctx: StageContext, s, base: dict, native: str) -> dict:
     """Returns {'primary', 'alternatives', 'decided_by', 'review': payload|None, 'agreed'}."""
     A, B = ctx.pair
     sid = s["sense_id"]
     nat = load_language(native, ctx.cfg.path("languages_dir"))
     v = {**base, **prompt_vars.native_vars(ctx.target, nat), "native_lang_name": lang_name(native)}
-    call = lambda role, name, vv: ctx.llm.call(role, name, vv, stage=STAGE, entity="sense", entity_id=sid)  # noqa: E731
+    pv = native_prompt_versions(ctx, native)
+    call = lambda role, name, vv: ctx.llm.call(role, name, vv, stage=STAGE, entity="sense", entity_id=sid,  # noqa: E731
+                                               version=pv.get(name))
 
     ra = call(A, "translate", v)
     rb = call(B, "translate", v)
@@ -126,7 +134,8 @@ def translate_sense(ctx: StageContext, s, base: dict, native: str) -> dict:
                     "agreed": False, "accepted": True, "a": ta, "b": tb}
 
     arb = ctx.llm.call("arbiter", "translate_arbiter", {
-        **v, "a": ta, "b": tb, "checks": {"A_on_B": ca, "B_on_A": cb}}, stage=STAGE, entity="sense", entity_id=sid)
+        **v, "a": ta, "b": tb, "checks": {"A_on_B": ca, "B_on_A": cb}}, stage=STAGE, entity="sense", entity_id=sid,
+        version=pv.get("translate_arbiter"))
     primary = arb["primary"].strip()
     alts = clean_alternatives(confirmed_by_translators(arb["alternatives"], ra, rb, nat) + shared, primary, nat)
     review = None
@@ -319,4 +328,55 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
                                "current": t["primary"]}, reason="translation not settled by arbiter", lang=native)
             ctx.set_status("sense", sid, STAGE, status, conn=conn)
         stats[status] += 1
+    return stats
+
+
+# ---------------------------------------------------------------- decision 65: new native languages
+def missing_natives(ctx: StageContext, sense_id: int) -> list[str]:
+    have = {r[0] for r in ctx.q("SELECT DISTINCT lang FROM translations WHERE sense_id=? AND is_primary=1", (sense_id,))}
+    return [n for n in ctx.cfg.native_langs if n not in have]
+
+
+def add_missing_translations(ctx: StageContext, word) -> dict[str, int]:
+    """Senses whose content is done but that lack a translation into a native language of this run
+    (English: de/es/fr added to the reviewed TR→EN data). Definition and example stay as they are; only
+    the missing translations are made (same translate → check → arbiter flow)."""
+    wid = word["word_id"]
+    senses = ctx.q("""SELECT s.* FROM senses s JOIN stage_status st ON st.entity='sense' AND st.entity_id=s.sense_id
+                      AND st.stage=? WHERE s.word_id=? AND st.status='done' ORDER BY s.sense_id""", (STAGE, wid))
+    all_keys = [{"sense_key": x["sense_key"], "pos": x["pos"], "gloss": x["gloss"]}
+                for x in ctx.q("SELECT * FROM senses WHERE word_id=? ORDER BY sense_id", (wid,))]
+    stats = {"translations": 0, "review": 0}
+    for s in senses:
+        todo = missing_natives(ctx, s["sense_id"])
+        if not todo:
+            continue
+        ex = ctx.q("SELECT text FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id LIMIT 1",
+                   (s["sense_id"], ctx.target.code))
+        if not ex:
+            continue
+        base = {**prompt_vars.target_vars(ctx.target, fingerprint_langs(ctx)),
+                "target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"], "pos": s["pos"],
+                "sense_key": s["sense_key"], "gloss": s["gloss"], "cefr": s["cefr"], "example": ex[0]["text"],
+                "other_senses": [k for k in all_keys if k["sense_key"] != s["sense_key"]]}
+        tr = {n: translate_sense(ctx, s, base, n) for n in todo}
+        with ctx.lock, ctx.conn:
+            conn = ctx.conn
+            sid = s["sense_id"]
+            payload_base = {"lemma": word["lemma"], "pos": s["pos"], "sense_key": s["sense_key"],
+                            "gloss": s["gloss"], "cefr": s["cefr"]}
+            for native, t in tr.items():
+                conn.execute("INSERT INTO translations(sense_id, lang, text, is_primary, decided_by) VALUES (?,?,?,?,?)",
+                             (sid, native, t["primary"], 1, t["decided_by"]))
+                for alt in t["alternatives"]:
+                    conn.execute("INSERT OR IGNORE INTO translations(sense_id, lang, text, is_primary, decided_by) "
+                                 "VALUES (?,?,?,?,?)", (sid, native, alt, 0, t["decided_by"]))
+                record_comparison(conn, f"translation_{native}", "sense", sid, t["agreed"], {"a": t["a"], "b": t["b"]})
+                record_comparison(conn, f"translation_accept_{native}", "sense", sid, t["accepted"],
+                                  {"a": t["a"], "b": t["b"]})
+                stats["translations"] += 1
+                if t["review"]:   # the sense stays 'done' for its other pairs; the review fixes this pair
+                    add_review(conn, "translation", "sense", sid, {**payload_base, **t["review"],
+                               "current": t["primary"]}, reason="translation not settled by arbiter", lang=native)
+                    stats["review"] += 1
     return stats

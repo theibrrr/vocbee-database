@@ -352,9 +352,12 @@ def run_ingest(cfg: Config, conn: sqlite3.Connection, lang_code: str | None = No
                      downloaded_at=excluded.downloaded_at, ingested_at=excluded.ingested_at""",
                 (*row, now),
             )
-        q = ",".join("?" * len(names))
-        conn.execute(f"DELETE FROM ingest_rejections WHERE source IN ({q})", names)
-        conn.execute(f"DELETE FROM lexeme_sources WHERE source IN ({q})", names)
+        # disabled sources (Openjam, decisions 60/61) lose their provenance too: their words stop being "active"
+        # (not selected by run, not exported); rows and ids stay, re-enabling the source brings them back
+        disabled = [s["name"] for s in cfg.sources_for(lang_code) if not s.get("enabled", True)]
+        q = ",".join("?" * len(names + disabled))
+        conn.execute(f"DELETE FROM ingest_rejections WHERE source IN ({q})", names + disabled)
+        conn.execute(f"DELETE FROM lexeme_sources WHERE source IN ({q})", names + disabled)
 
         before = conn.execute("SELECT COUNT(*) FROM lexemes WHERE lang=?", (lang_code,)).fetchone()[0]
         words_before = conn.execute("SELECT COUNT(*) FROM words WHERE lang=?", (lang_code,)).fetchone()[0]

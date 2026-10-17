@@ -38,7 +38,15 @@ def cmd_ingest(args: argparse.Namespace) -> int:
 def cmd_run(args: argparse.Namespace) -> int:
     from vocbee.stages.run import run_ai
 
-    return run_ai(_cfg(args), limit=args.limit, yes=args.yes, estimate_only=args.estimate_only,
+    cfg = _cfg(args)
+    if args.natives:   # decision 65: produce only these native languages in this run (e.g. --natives en)
+        wanted = [n.strip() for n in args.natives.split(",") if n.strip()]
+        bad = [n for n in wanted if n == cfg.target_lang or n not in ("en", "tr", "de", "es", "fr")]
+        if bad:
+            print(f"--natives: geçersiz ana dil {bad} (hedef dil {cfg.target_lang} olamaz)")
+            return 2
+        cfg.raw["languages"]["natives"] = wanted
+    return run_ai(cfg, limit=args.limit, yes=args.yes, estimate_only=args.estimate_only,
                   redo=args.redo, pilot=args.pilot)
 
 
@@ -133,6 +141,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--yes", action="store_true", help="onay sorma")
     p.add_argument("--estimate-only", action="store_true", help="sadece maliyet tahmini göster")
     p.add_argument("--redo", action="store_true", help="seçili kelimelerin aşama 2–3 sonuçlarını silip yeniden üret")
+    p.add_argument("--natives", default=None, help="bu çalıştırmada üretilecek ana diller, ör. en veya tr,de "
+                                                   "(varsayılan: hedefin tüm ana dilleri)")
     p.set_defaults(func=cmd_run)
 
     p = sub.add_parser("smoke", help="anahtar/model/parametre kontrolü: rol başına 1 küçük çağrı")

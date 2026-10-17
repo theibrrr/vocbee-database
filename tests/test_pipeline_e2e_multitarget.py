@@ -83,7 +83,7 @@ def make_responder(target: str):
 
 
 class MultiTargetE2E(unittest.TestCase):
-    def run_target(self, target: str):
+    def run_target(self, target: str, natives: list[str] | None = None):
         tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, tmp, True)
         shutil.copytree(PROJECT_ROOT / "languages", tmp / "languages")
@@ -97,6 +97,8 @@ class MultiTargetE2E(unittest.TestCase):
         raw["run"]["concurrency"] = 1
         (tmp / "config.yaml").write_text(yaml.safe_dump(raw, allow_unicode=True), encoding="utf-8")
         cfg = load_config(tmp / "config.yaml", root=tmp, target=target)
+        if natives:
+            cfg.raw["languages"]["natives"] = natives
         conn = db.connect(cfg.path("pipeline_db"))
         run_ingest(cfg, conn)
         conn.close()
@@ -125,6 +127,22 @@ class MultiTargetE2E(unittest.TestCase):
         pos = {r[0]: r[1] for r in conn.execute("SELECT w.lemma, s.pos FROM senses s JOIN words w USING(word_id)")}
         self.assertEqual(pos["yardım etmek"], "verb")              # "unknown" in the list → model's choice
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM senses WHERE grammar IS NOT NULL").fetchone()[0], 0)
+        conn.close()
+
+    def test_new_native_added_later(self):
+        """decision 65: a run with --natives en, then a run with en + tr → only the Turkish translations are
+        made; definitions / examples are not regenerated."""
+        tmp_cfg, conn = self.run_target("de", natives=["en"])
+        n_gen = conn.execute("SELECT COUNT(*) FROM llm_calls WHERE prompt_name='content_generate'").fetchone()[0]
+        self.assertEqual({r[0] for r in conn.execute("SELECT DISTINCT lang FROM translations")}, {"en"})
+        conn.close()
+        tmp_cfg.raw["languages"]["natives"] = ["en", "tr"]
+        providers = {r: FakeProvider(provider_spec(tmp_cfg, r), make_responder("de")) for r in ("deepseek", "openai", "arbiter")}
+        self.assertEqual(run_ai(tmp_cfg, limit=None, yes=True, providers=providers), 0)
+        conn = db.connect(tmp_cfg.path("pipeline_db"))
+        self.assertEqual({r[0] for r in conn.execute("SELECT DISTINCT lang FROM translations")}, {"en", "tr"})
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM translations WHERE lang='tr' AND is_primary=1").fetchone()[0], 3)
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM llm_calls WHERE prompt_name='content_generate'").fetchone()[0], n_gen)
         conn.close()
 
     def test_german_gender(self):
