@@ -42,7 +42,7 @@
 | G2 | `candidates` kaynak adaptörü; ingest: DE büyük harfli isimler, ek harfler, tire/kesme (`lemma_punct`), çok kelimeli (`allow_multiword`), POS "unknown"; `play_form` (karar 58) dil profilinde | ✅ |
 | G3 | Yeni hedeflerin ingest'i: TR 9.859, DE 9.132, ES 8.993, FR 8.709 kelime (yeni DB'ler; `pipeline_v2.db`'ye dokunulmadı). EN: Openjam kapalı, `candidates_en_c1` eklendi (EN için ingest henüz çalıştırılmadı) | ✅ |
 | G4 | Prompt sürümleri (karar 62): `senses_propose.v6`, `senses_vote.v5`, `content_*.v4` (+ cinsiyet), `translate.v4`/`translate_check.v5`/`translate_arbiter.v4`; metinler `languages/*.yaml → prompt/translation`; `vocbee/prompt_vars.py`; EN eski sürümlerde (önbellek korunur, testli) | ✅ |
-| G5 | Aşamalar: cinsiyetin aday listesi (Wikidata + artikel) ile karşılaştırılması, TR fiil kökü play_form'u anlam POS'una göre, `report` çok hedefli, pilot listeleri (prompt örnek kelimeleri hariç) | sıradaki |
+| G5 | (plan aşağıda) Aşamalar: cinsiyetin aday listesi (Wikidata + artikel) ile karşılaştırılması, TR fiil kökü play_form'u anlam POS'una göre, `report` çok hedefli, pilot listeleri (prompt örnek kelimeleri hariç) | sıradaki |
 | G6 | Morfoloji `vocbee/morph/{de,es,fr,tr}.py` (cloze, kelime ailesi) + örnek cümlede vurgu aralığı (yeni alan; uygulama sözleşmesiyle) | bekliyor |
 | G7 | EN için eksik ana dil çevirisi modu (de/es/fr; `--redo` olmadan) | bekliyor |
 | G8 | Export: birden çok DB → tek content.db, `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank` | bekliyor |
@@ -82,3 +82,35 @@ Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidate
 - **2026-10-17 (devam 3)** — Kullanıcı 30'ar örnek inceledi; 5 düzeltme uygulandı (rapor 3c). `tools/corpus_grammar.py` eklendi. Görev 1 kapandı, Görev 2 (API'siz kod) başlıyor.
 - **2026-10-17 (devam 4)** — Görev 2 G1–G3: `--target`, candidates adaptörü, play_form, ingest kuralları; 4 yeni hedef DB'si dolduruldu. Testler 121/121.
 - **2026-10-17 (devam 5)** — G4 tamam (karar 62). Bulmaca tahmini: `docs/findings/puzzle_estimate_multilang_2026-10-17.md` (TR ~1.450, EN ~1.290 [1.182 + C1], FR ~790, ES ~720, DE ~580). Testler 129/129.
+
+## G5–G6 devam planı (oturum kullanım limitinde kesildi, 2026-10-17)
+
+Kullanıcı kararı: morfolojide UniMorph yerine **Wikidata biçimleri (CC0)**. Henüz kod yazılmadı; sadece inceleme yapıldı.
+
+**G6, morfoloji ve kontroller:**
+1. `vocbee/morph/wikidata.py`: `data/derived/wikidata/<dil>_forms.tsv` dosyasından lemma→biçimler ve biçim→lemma eşlemeleri, tembel yükleme.
+2. `morph/{de,es,fr}.py`: Wikidata biçimleri + kurala dayalı yedek.
+   - DE: çoğul (+e/en/n/s/er, ümlaut), fiil çekimi, ayrılabilen önek, sıfat ekleri.
+   - ES: -ar/-er/-ir çekim tabloları, enklitikler (-lo, -se), dişil ve çoğul biçimler.
+   - FR: -er/-ir/-re çekimi, çoğul -s/-x/-aux, dişil biçimler.
+3. `morph/tr.py`: zeyrek `MorphAnalyzer()._parse(token)` ile çözümleme. Sonuç nesnesinde `.item` yok; `SingleAnalysis` alanlarına bakılmalı (`.stem` / `dict_item`?). Yedek kural: kök + ek, ünsüz yumuşaması, ünlü düşmesi, fiil kökü.
+4. `morph.is_form(lang, token, lemma)`: `checks.py` ve `hints.cloze` `forms` kümesi yerine bunu kullanacak. TR'de biçim kümesi sonsuz.
+5. `checks.py`:
+   - FR kesme işareti: l'eau → eau;
+   - DE birleşik kelime ailesi: Klassenzimmer ~ Klasse/Zimmer;
+   - dile göre fiil tanımı biçimi: TR sonu -mak/-mek, DE sonu -en, ES/FR başı mastar;
+   - örnek uzunluğu `prompt.example_length`'ten (TR 4–10).
+6. Vurgu aralığı: pipeline `examples` tablosuna `highlight_start` / `highlight_end` (migration), content aşamasında hesaplanır.
+   - TR'de kelime + ek birlikte (yüzümü), FR'de elizyondan sonrası.
+   - EN cloze çıktısı birebir aynı kalmalı (regresyon testi `dist/content.db` ile).
+   - Uygulama sözleşmesi (`vocbee-app/docs/content_db.md`) güncellemesi uygulama tarafında yapılacak; vocbee-app'e yazılmaz, kullanıcıya not.
+
+**G5:**
+1. `RawEntry` + ingest: aday listesinden gelen `gender` / `freq_rank` → `words.extra` JSON (migration).
+   - Content aşamasında model cinsiyeti ile ipucu (belirsiz değilse) uyuşmazsa `record_comparison("gender_hint")` + inceleme kuyruğu (kind "gender").
+2. `word_play_form(profile, lemma, senses)`: TR fiil kökü sadece fiil anlamında; karışık POS'lu kelimede (kaymak) diğer POS'un anlamları çarkta değil. Export G8'de kullanacak.
+3. `report` hedef başına: `reports/report_<dil>.txt`, `check_50_senses_<dil>.csv` (EN dosyalarının üzerine yazmasın).
+4. Pilot listeleri `data/pilot/pilot_words_<dil>.txt` (~90 kelime, seviye ve POS tabakalı, çok anlamlılar dahil, karar 62'deki prompt örnek kelimeleri hariç). `targets.<dil>.pilot_list` → apply_target `pilot.word_list`.
+5. Testler; karar 63; commit.
+
+Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only` (ücretsiz) → kullanıcı onayı.
