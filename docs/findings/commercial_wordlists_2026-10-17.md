@@ -11,7 +11,7 @@
    - Kavram köprüsü (kendi verimiz; seviye CEFR-J'den miras);
    - lisanslı sıklık: Tatoeba (CC BY), Common Voice (CC0) ve Google Books Ngram (CC BY 3.0; TR hariç);
    - sözlük doğrulaması: Wikidata Lexemes (CC0) ve Zemberek (Apache 2.0).
-3. **Çekirdek aday sayıları:** TR 10.163, DE 9.211, ES 9.000, FR 8.991. EN için C1 1.500 (Openjam'in yerine).
+3. **Çekirdek aday sayıları:** TR 9.859, DE 9.133, ES 8.989, FR 8.712. EN için C1 1.500 (Openjam'in yerine). Kullanıcının örnek incelemesinden sonra 5 düzeltme uygulandı (bölüm 3c).
    - Hedeflenen 5.000–8.000'in biraz üstünde. Anlam aşaması (iki model oyu) bir kısmını eleyecek.
 4. **Cinsiyet:** Wikidata (CC0), DE/ES/FR isimlerinin %99'unda cinsiyet veriyor (DE 4.857 / 4.878). Artikel için Vikisözlük'e (CC BY-SA) gerek kalmıyor.
 5. **Kullanıcı kararları (2026-10-17):**
@@ -89,11 +89,13 @@
 
 | Hedef | A1 | A2 | B1 | B2 | C1 | Çekirdek | Tek kelime | Çarka uygun (3–7) | Cinsiyetli isim | Kuyruk | Elenen |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| **EN** | (970) | (1.408) | (2.116) | (2.188) | **1.500** | 1.500 yeni | 1.500 | 831 | — | — | — |
-| **TR** | 1.316 | 2.660 | 2.227 | 2.460 | 1.500 | 10.163 | 9.303 | 7.357 | — | 5.117 | 512 |
-| **DE** | 882 | 1.599 | 2.478 | 2.752 | 1.500 | 9.211 | 9.190 | 3.960 | 4.857 / 4.878 | 2.437 | 442 |
-| **ES** | 867 | 1.649 | 2.369 | 2.615 | 1.500 | 9.000 | 8.882 | 4.367 | 5.501 / 5.540 | 1.565 | 424 |
-| **FR** | 865 | 1.633 | 2.360 | 2.633 | 1.500 | 8.991 | 8.791 | 4.541 | 4.283 / 4.301 | 1.745 | 384 |
+| **EN** | (970) | (1.408) | (2.116) | (2.188) | **1.500** | 1.500 yeni | 1.500 | 833 | — | — | — |
+| **TR** | 1.268 | 2.440 | 2.208 | 2.443 | 1.500 | 9.859 | 9.223 | 7.276 | — | 5.350 | — |
+| **DE** | 856 | 1.576 | 2.475 | 2.726 | 1.500 | 9.133 | 9.115 | 3.897 | 4.835 | 2.407 | — |
+| **ES** | 866 | 1.640 | 2.368 | 2.615 | 1.500 | 8.989 | 8.880 | 4.359 | 4.574 | 1.573 | — |
+| **FR** | 855 | 1.601 | 2.261 | 2.495 | 1.500 | 8.712 | 8.525 | 4.325 | 4.614 | 1.721 | — |
+
+Tablo 2. tur düzeltmelerinden sonraki son durum (bölüm 3c). "Cinsiyetli isim": cinsiyeti dolu çekirdek isim.
 
 - EN satırında parantez içindeki sayılar mevcut A1–B2 kelimeleri (değişmez). EN için yeni olan yalnızca C1.
 - Çarka uygunluk: `play_form` uzunluğu 3–7.
@@ -136,6 +138,48 @@
 - Kaba/argo kelimeler: ES cojón, FR emmerder. Dil başına `*_game_blocklist.txt` gerekli (Görev 2).
 - Bazı çekimli biçimler kaldı: TR memeliler, sanayii; EN won. Az sayıda; anlam aşamasında `unsuitable` olur.
 - FR'de Wikidata kapsaması zayıf (31k lexeme). Bu yüzden FR'de sözlük katı filtre değil, sadece destek.
+
+## 3c. Örnek incelemesi sonrası 5 düzeltme (kullanıcı isteği, 2026-10-17)
+
+Kullanıcı her dil ve seviyeden 30'ar örnek istedi. Görülen sorunlar ve düzeltmeler (`tools/build_candidates.py`, yeni `tools/corpus_grammar.py`):
+
+1. **Cinsiyet.**
+   - Cinsiyet artık sadece isim lexeme'lerinden alınıyor. Kelime aynı zamanda sıfat, sayı ya da fiilse cinsiyet boş kalıyor (verde, cuatro, querer); bu durumda cinsiyeti anlam aşaması isim anlamına verir.
+   - Wikidata'nın kendisinde hata var (razón m, homosexualité m). Bu yüzden ES/FR'de Tatoeba ve Common Voice'taki artikel sayımıyla çapraz kontrol ekledi: el/la, le/la; ES'te "el agua" istisnası ayrı sayılıyor.
+     - Wikidata ile çelişen kayıtlar düzeltildi: ES 45, FR 35.
+     - Cinsiyeti olmayan kelimelere artikel kanıtından cinsiyet eklendi: ES 85, FR 496.
+   - DE'de birden çok isim lexeme'i varsa biçim sayısı çok fazla olan kazanıyor (der Tag). Gerçekten belirsiz olanlar (das/der/die Band, Moment) `gender_ambiguous` olarak işaretli: DE 107.
+2. **Çekimli biçimler.** Sadece sıklıktan gelen kelime Wikidata'da başka bir lemmanın biçimiyse elenir. FR'de 485 kelime çıktı: consulte, guette, blanche, chère. İstisna: fiil biçimi olup isim olarak da sık kullanılanlar kalır (la télécommande, la donne).
+3. **Biçim:**
+   - FR kesme işareti geri getirildi (être d'accord);
+   - DE isimler sözlükteki büyük harfli haliyle alındı (rauch → Rauch);
+   - TR kökler, derlemde fiil eki görülürse mastara çevriliyor (diril → dirilmek). bile ve kan gibi köprüde kendi başına bulunan kelimeler korunuyor.
+   - ES'te sadece dönüşlü kullanılan fiiller -se ile alındı: jactarse, atreverse, enamorarse, abstenerse. Ölçüt: derlemde ≥ %88 dönüşlü kullanım. llamar (%72) ve desconocer (%88'in altında, "se desconoce") dönüşlü sayılmadı.
+4. **Gürültü:**
+   - ses taklitleri: bip, ah, er;
+   - harf adları: elle, efe;
+   - kesme parçaları: aujourd, jusqu;
+   - kaba kelimeler: sikmek;
+   - DE'de sadece sıklıktan gelen özel isimler: Johannes, 37 kelime.
+
+   Bunlar küçük bir aday kara listesiyle ve sözlük türüyle elendi.
+5. **TR çok kelimeli ifadeler:** çekirdekte 860 → 636.
+   - Kuyruğa giden bileşimsel tamlamalar: kamp yeri, ısıtma sistemi, saç kesimi, fırında pişirmek. Tatoeba'da ≥ 20 kez geçenler kalır (doğum günü, yıl dönümü).
+   - Hafif fiilli birleşikler (yardım etmek) ve kapalı sınıf kelimeli ifadeler (o yüzden, her biri) korunuyor.
+   - Tüm dillerde Tatoeba'da hiç geçmeyen çok kelimeli ifadeler de kuyruğa gitti (pilla pilla).
+
+| Dil | Çekirdek (önce → sonra) | Çıkan | Giren |
+|---|---|---|---|
+| TR | 10.163 → 9.859 | 361 | 57 |
+| DE | 9.211 → 9.133 | 113 | 35 |
+| ES | 9.000 → 8.989 | 30 | 19 |
+| FR | 8.991 → 8.712 | 485 | 206 |
+| EN C1 | 1.500 → 1.500 | 5 | 5 |
+
+- **Girenlerin sebebi:**
+  - TR: mastara dönüşen kökler (küsmek, kayırmak, bezemek);
+  - ES: -se ile alınan fiiller;
+  - FR/DE: elenenlerin yerine C1 kotasını dolduran kelimeler.
 
 ## 3b. CEFRLex izni ne kadar fark yaratır? (ölçüm, sadece geliştirme amaçlı — karar 57 DEV ONLY)
 
@@ -203,6 +247,7 @@ python tools/bridge_candidates.py                                # → data/deri
 python tools/build_freq_tatoeba.py en de es fr tr                # → data/derived/freq/<dil>_tatoeba.tsv
 python tools/build_freq_tatoeba.py en de es fr tr --corpus commonvoice
 python tools/build_freq_ngram.py en de es fr                     # ~19 GB akış (~40 dk); parçalar data/derived/freq/ngram_parts/
+python tools/corpus_grammar.py es fr                             # artikel/dönüşlü kanıtı → data/derived/grammar/
 python tools/build_candidates.py de es fr tr en --c1 1500        # → data/derived/candidates/<dil>.tsv
 ```
 

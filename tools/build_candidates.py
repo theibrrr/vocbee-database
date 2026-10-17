@@ -20,8 +20,10 @@ Bu seviye son karar değil: anlam aşamasında iki modelin oyu karar verir (çap
 from __future__ import annotations
 
 import argparse
+import bz2
 import csv
 import math
+import re
 import sqlite3
 import unicodedata
 from collections import Counter, defaultdict
@@ -97,20 +99,117 @@ STRICT_LEXICON = {"de", "es", "en", "tr"}
 
 def load_lexemes(lang: str):
     lex, forms = defaultdict(set), defaultdict(set)
-    gender = {}
+    gender: dict[str, Counter] = defaultdict(Counter)  # lemma → gender → weight (forms + 1 per lexeme)
     files = [DER / "wikidata" / f"{lang}_lexemes.tsv", DER / "lexicon" / f"{lang}_zemberek.tsv"]
     for p in files:
         if p.exists():
             for r in read_tsv(p):
                 lex[r["lemma"]].add(r["pos"])
-                if r["gender"]:
-                    gender.setdefault(r["lemma"], r["gender"])
+                if r["gender"] and r["pos"] == "noun":  # adjectives/numerals carry no article (verde, cuatro)
+                    for g in r["gender"].split(","):
+                        gender[r["lemma"]][g] += int(r["n_forms"] or 0) + 1
     fp = DER / "wikidata" / f"{lang}_forms.tsv"
     if fp.exists():
         for r in read_tsv(fp):
-            forms[r["form"]].add(r["lemma"])
+            forms[r["form"]].add((r["lemma"], r["pos"]))
     strict = lang in STRICT_LEXICON and any(p.exists() for p in files)
     return lex, forms, gender, strict
+
+
+def load_corpus_grammar(lang: str):
+    """Article counts (tools/corpus_grammar.py) and Spanish reflexive-use counts."""
+    gen, refl = {}, {}
+    p = DER / "grammar" / f"{lang}_gender.tsv"
+    if p.exists():
+        for r in read_tsv(p):
+            m, f, el = int(r["m"]), int(r["f"]), int(r.get("el") or 0)
+            gen[r["lemma"]] = (m + (el if f <= 0.1 * (m + el) else 0), f)  # el hermano → m ; el agua + esta agua → f
+    p = DER / "grammar" / f"{lang}_reflexive.tsv"
+    if p.exists():
+        refl = {r["lemma"]: (int(r["reflexive"]), int(r["total"])) for r in read_tsv(p)}
+    return gen, refl
+
+
+def decide_gender(w: str, wd_weights: Counter, ev: tuple[int, int] | None) -> tuple[str, str]:
+    """Wikidata gender checked against article counts. Returns (gender, flag).
+    Several noun lexemes (der Tag / das Tag): the one with far more forms wins; else ambiguous (das/der/die Band)."""
+    wd: set[str] = set()
+    if wd_weights:
+        top = wd_weights.most_common()
+        wd = {top[0][0]} if len(top) == 1 or top[0][1] >= 2 * top[1][1] else {g for g, _ in top}
+    cg = ""
+    if ev and (sum(ev) >= 5 or (sum(ev) >= 3 and 0 in ev)):  # ≥85 % of ≥5 articles, or 3+ unanimous
+        m, f = ev
+        cg = "m" if m / (m + f) >= 0.85 else "f" if f / (m + f) >= 0.85 else ""
+    if cg:
+        if not wd:
+            return cg, "gender_corpus"
+        if cg in wd:
+            return cg, ""
+        return cg, "gender_fixed"  # Wikidata disagrees with the articles (razón m → f)
+    if len(wd) == 1:
+        return next(iter(wd)), ""
+    if wd:
+        return ",".join(sorted(wd)), "gender_ambiguous"  # die/der Mode: the sense stage decides
+    return "", ""
+
+
+# Frequency-only words that are not learner vocabulary (letter names, sound words). Bridge words are not affected.
+CANDIDATE_BLOCKLIST = {
+    "es": {"be", "ce", "efe", "ge", "hache", "jota", "ka", "elle", "eme", "ene", "eñe", "pe", "cu", "erre", "uve",
+           "equis", "rá"},
+    "fr": {"del", "çà", "aujourd", "jusqu", "lorsqu", "puisqu", "quelqu", "qu", "hui", "er"},  # apostrophe fragments
+    "tr": {"bip", "he", "sikmek"},
+    "de": set(), "en": {"re"},
+}
+TR_VERB_ENDINGS = ("mek", "mak", "di", "dı", "du", "dü", "ti", "tı", "tu", "tü", "iyor", "ıyor", "uyor", "üyor", "yor",
+                   "ecek", "acak", "miş", "mış", "muş", "müş", "meli", "malı", "me", "ma")
+TR_LIGHT_VERBS = {"etmek", "olmak", "yapmak", "vermek", "almak", "çekmek", "kılmak", "eylemek", "tutmak", "düşmek",
+                  "açmak", "kurmak", "atmak", "çalmak", "basmak", "kesmek", "koymak", "bulmak", "görmek"}
+FR_ELISION = re.compile(r"\b(aujourd|jusqu|lorsqu|puisqu|quelqu|qu|d|l|j|s|n|m|t|c) (?=[aeiouyhéèêëàâîïôûœ])")
+
+
+L3 = {"de": "deu", "es": "spa", "fr": "fra", "tr": "tur", "en": "eng"}
+PHRASE_WORD = re.compile(r"[^\W\d_]+", re.UNICODE)
+
+
+def attest_phrases(lang: str, phrases: list[str]) -> Counter:
+    """How often each multiword candidate occurs in Tatoeba, compared lemma by lemma
+    (yardım etmek ~ "yardım etti", faire la cuisine ~ "fait la cuisine")."""
+    def lem_seq(text: str) -> list[str]:
+        if lang == "tr":
+            text = re.sub(r"[’'][^\W\d_]+", "", text)
+        toks = PHRASE_WORD.findall(text.replace("'", " ").replace("’", " "))
+        return [lower(lemmatize(t, lang) or t, lang) for t in toks]
+
+    index: dict[str, list[tuple[str, tuple[str, ...]]]] = defaultdict(list)
+    for ph in phrases:
+        seq = tuple(lem_seq(ph))
+        if len(seq) >= 2:
+            index[seq[0]].append((ph, seq))
+    hits: Counter = Counter()
+    src = ROOT / "data" / "raw" / "tatoeba" / L3[lang] / f"{L3[lang]}_sentences.tsv.bz2"
+    if not index or not src.exists():
+        return hits
+    cache: dict[str, str] = {}
+    with bz2.open(src, "rt", encoding="utf-8") as f:
+        for line in f:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) < 3:
+                continue
+            toks = PHRASE_WORD.findall(parts[2].replace("'", " ").replace("’", " ") if lang != "tr"
+                                       else re.sub(r"[’'][^\W\d_]+", "", parts[2]))
+            seq = []
+            for t in toks:
+                v = cache.get(t)
+                if v is None:
+                    v = cache[t] = lower(lemmatize(t, lang) or t, lang)
+                seq.append(v)
+            for i, x in enumerate(seq):
+                for ph, ps in index.get(x, ()):
+                    if tuple(seq[i:i + len(ps)]) == ps:
+                        hits[ph] += 1
+    return hits
 
 
 def play_len(lemma: str, lang: str, pos: set[str]) -> int:
@@ -129,7 +228,7 @@ def base_verb(lemma: str, lang: str) -> str | None:
     """Reflexive bridge entries → base verb (mudarse → mudar, se fissurer → fissurer, sich verbeugen → verbeugen).
     The sense stage decides whether the reflexive use is its own sense."""
     w = lemma.replace("_", " ").strip()
-    if lang == "es" and " " not in w and w.endswith(("arse", "erse", "irse")) and len(w) > 5:
+    if lang == "es" and " " not in w and w.endswith(("arse", "erse", "irse")) and len(w) > 4:  # darse → dar
         return w[:-2]
     if lang == "fr":
         for p in ("se ", "s'", "s’"):
@@ -178,18 +277,31 @@ def en_existing() -> set[str]:
 def build(lang: str, c1_quota: int) -> dict:
     score, present, cap, used = load_freq(lang)
     lex, forms, gender, have_lex = load_lexemes(lang)
+    art_gender, reflexive = load_corpus_grammar(lang)
     # lowercase index for case restoration (German nouns: fingerprint words are often lowercased)
     by_lower = defaultdict(list)
     for k in set(score) | set(lex):
         by_lower[lower(k, lang)].append(k)
 
     def resolve(w: str) -> str:
+        if lang == "de" and w[:1].islower() and " " not in w:
+            cap_w = w[:1].upper() + w[1:]
+            if "noun" in lex.get(cap_w, ()) and (not (lex.get(w, set()) - {"proper_noun"})
+                                                 or score.get(cap_w, 0) > 3 * score.get(w, 0)):
+                return cap_w  # fingerprint wrote the noun lowercase; the adjective "rauch" is archaic
         if w in score or w in lex:
             return w
         alts = by_lower.get(lower(w, lang), [])
         if alts:
             return max(alts, key=lambda a: (("noun" in lex.get(a, ())), score.get(a, 0)))
         return w
+
+    def pronominal(w: str) -> str:
+        """Spanish verbs used (almost) only reflexively keep -se as the dictionary form: jactar → jactarse."""
+        if lang != "es" or " " in w or not w.endswith(("ar", "er", "ir")):
+            return w
+        rf, tot = reflexive.get(w, (0, 0))
+        return w + "se" if tot >= 10 and rf / tot >= 0.88 else w  # desconocer 0,876 ("se desconoce") stays
 
     # ---- candidates from the bridge
     cand: dict[str, dict] = {}
@@ -199,7 +311,11 @@ def build(lang: str, c1_quota: int) -> dict:
             b = r["min_cefr"]
             if b not in LEVELS[:4]:  # C1 in the bridge came from Openjam (not licensed): no level inherited
                 b = None
-            w = resolve(base_verb(r["lemma"], lang) or r["lemma"])
+            raw = r["lemma"]
+            if lang == "fr" and " " in raw:
+                raw = FR_ELISION.sub(r"\1'", raw)  # être d accord → être d'accord
+            w = resolve(base_verb(raw, lang) or raw)
+            w = pronominal(w)
             e = cand.setdefault(w, {"lemma": w, "bridge": None, "en": r["en_senses"], "src": set()})
             if b and (e["bridge"] is None or LEVELS.index(b) < LEVELS.index(e["bridge"])):
                 e["bridge"] = b
@@ -216,7 +332,10 @@ def build(lang: str, c1_quota: int) -> dict:
         pos = lex.get(k)
         if have_lex and not pos:
             return False
-        if pos and pos <= {"proper_noun", "abbreviation", "initialism", "acronym", "suffix", "prefix", "affix"}:
+        if pos and pos <= {"proper_noun", "abbreviation", "initialism", "acronym", "suffix", "prefix", "affix",
+                           "contraction"}:
+            return False
+        if k in CANDIDATE_BLOCKLIST.get(lang, ()):
             return False
         if len(k) <= 2 and not ((pos or set()) & (CLOSED_POS | {"conjunction", "preposition", "adverb", "interjection"})):
             return False  # en "t", "re" (don't, you're), de "o"
@@ -228,11 +347,22 @@ def build(lang: str, c1_quota: int) -> dict:
     if lang == "tr":
         # simplemma gives Turkish verb stems (gel); the dictionary form is the infinitive (gelmek).
         # Only when the stem is not a word of its own (bile "even" is not bilemek; kan "blood" is not kanmak).
+        # A stem that is also a noun/adjective (diril, ardıl) maps only if the corpus shows verb endings on it.
+        top_forms: dict[str, list[str]] = defaultdict(list)
+        for corpus in ("tatoeba", "commonvoice"):
+            fpath = DER / "freq" / f"tr_{corpus}.tsv"
+            if fpath.exists():
+                for r in read_tsv(fpath):
+                    top_forms[r["lemma"]] += r["top_forms"].split(",")
+
+        def verbal(stem: str) -> bool:
+            return any(f.startswith(stem) and f[len(stem):].startswith(TR_VERB_ENDINGS) for f in top_forms.get(stem, ()))
+
         for k, pos in lex.items():
             if "verb" in pos and k.endswith(("mak", "mek")) and " " not in k:
                 stem = k[:-3]
-                if stem in score and not (lex.get(stem, set()) - {"verb_stem"}):
-                    stem_inf.setdefault(stem, k)
+                if stem in score and stem not in cand and (not (lex.get(stem, set()) - {"verb_stem"}) or verbal(stem)):
+                    stem_inf.setdefault(stem, k)  # kan, yaz, bile come from the bridge as real words
         for stem in stem_inf:
             lex.setdefault(stem, set()).add("verb_stem")
 
@@ -266,9 +396,29 @@ def build(lang: str, c1_quota: int) -> dict:
         except Exception:  # noqa: BLE001
             return False
 
+    def tr_compositional(w: str) -> bool:
+        """Turkish phrases a learner can build from words already in the list. Kept (lexical units):
+        light-verb compounds (yardım etmek, şarkı söylemek is not light → compositional only if both parts are
+        candidates and the first is a case-marked noun) and phrases with a closed-class word (o yüzden, her biri)."""
+        parts = w.split()
+        if any(lex.get(p, set()) & (CLOSED_POS | {"conjunction", "postposition", "determiner", "pronoun"}) for p in parts):
+            return False  # o yüzden, çoğu zaman, her biri
+        last, first = parts[-1], parts[0]
+        if last in TR_LIGHT_VERBS:
+            return False  # yardım etmek, telefon açmak
+        stem_last = last[:-3] if last.endswith(("mak", "mek")) else None
+        if stem_last is not None:
+            # fırında pişirmek, gidip almak: case-marked / converb first word + an ordinary verb
+            return first not in cand and len(parts) == 2 and last in cand
+        # izafet compound: kamp yeri, saç kesimi, ısıtma sistemi (2nd word carries the possessive suffix)
+        if len(parts) == 2 and last[-1:] in "ıiuü":
+            return any(last[:-k] in cand or last[:-k] in lex for k in (1, 2) if len(last) - k >= 2)
+        return False
+
     def make_row(w: str, e: dict, c1: bool = False) -> dict:
-        fk = w if w in rank else freq_key(w, lang)
-        pos = lex.get(w, set())
+        base = w[:-2] if lang == "es" and w.endswith("se") and w[:-2] in rank else None  # mudarse → mudar
+        fk = w if w in rank else base or freq_key(w, lang)
+        pos = lex.get(w) or (lex.get(base, set()) if base else set())
         flags = []
         multi = " " in w
         if multi:
@@ -288,6 +438,38 @@ def build(lang: str, c1_quota: int) -> dict:
             flags.append("abbrev_or_digit")
         if not multi and w.startswith("-"):
             flags.append("suffix")
+        freq_only = "bridge" not in e["src"]
+        if (freq_only and not multi and lang != "tr" and "inflected_form" not in flags
+                and not (pos - {"proper_noun", "verb_stem"})):
+            lw = lemmatize(w, lang)
+            verb_form_used_as_noun = (w in forms and all(fp == "verb" for _, fp in forms[w])
+                                      and sum(art_gender.get(w, (0, 0))) >= 10)  # la télécommande, la donne
+            if (w in forms and not verb_form_used_as_noun) or (lw and lower(lw, lang) != lower(w, lang)):
+                flags.append("inflected_form")  # fr consulte → consulter, guette → guetter (Wikidata forms)
+        if w in CANDIDATE_BLOCKLIST.get(lang, ()):
+            flags.append("blocklist")
+        if freq_only and lang == "de" and "proper_noun" in pos:
+            flags.append("proper_noun")  # Johannes: German capitalization cannot tell names from nouns
+        if multi and lang == "tr" and tr_compositional(w) and phrase_hits.get(w, 0) < 20:  # doğum günü stays
+            flags.append("compositional")  # kamp yeri, ısıtma sistemi, fırında pişirmek
+        if freq_only and pos and pos <= {"interjection"} and len(w) <= 4:
+            flags.append("interjection")  # bip, ah: sound words, not vocabulary
+        if lang in ("de", "es", "fr") and not multi:
+            ev = art_gender.get(w)
+            if "noun" in pos and pos & {"verb", "numeral", "adjective"}:
+                # el querer, el cuatro, el verde: the word also has a non-noun reading; the sense stage gives
+                # grammar.gender per noun sense (checked against Wikidata + article counts)
+                g, gflag = "", ""
+            elif "noun" in pos or (not pos and ev and sum(ev) >= 10):
+                # articles before a verb are object pronouns (la quiero): no corpus evidence for verbs
+                g, gflag = decide_gender(w, gender.get(w, Counter()), ev)
+            else:
+                g, gflag = "", ""
+            if gflag:
+                flags.append(gflag)
+        else:
+            g = ""
+        unattested = multi and phrase_hits.get(w, 0) < 3
         r = rank.get(fk)
         nofreq = fk not in score
         if nofreq and not multi:
@@ -305,12 +487,17 @@ def build(lang: str, c1_quota: int) -> dict:
         # tail: bridge B1/B2 words that are rare or absent in every licensed corpus (rare synonyms, long compounds).
         # Kept in the file for later recovery, not counted in the core list.
         tail = (not c1) and b is not None and b >= 2 and (r is None or r > c1_band)
-        drop = weak or a is None or any(x in flags for x in
-                                         ("proper_noun", "capitalized", "inflected_form", "abbrev_or_digit", "suffix"))
+        if unattested:
+            flags.append("phrase_unattested")  # never seen in Tatoeba: a gloss, not a fixed expression
+        if unattested or "compositional" in flags:
+            tail = True
+        drop = weak or a is None or any(x in flags for x in ("proper_noun", "capitalized", "inflected_form",
+                                                             "abbrev_or_digit", "suffix", "interjection",
+                                                             "blocklist"))
         return {
             "lemma": w, "anchor_cefr": LEVELS[a] if a is not None else "", "bridge_cefr": e["bridge"] or "",
             "freq_cefr": (LEVELS[:4] + ["C1+"])[f] if f is not None else "",
-            "freq_rank": r or "", "pos": ",".join(sorted(pos - {"verb_stem"})), "gender": gender.get(w, ""),
+            "freq_rank": r or "", "pos": ",".join(sorted(pos - {"verb_stem"})), "gender": g,
             "play_len": 0 if multi else play_len(w, lang, pos),
             "sources": ",".join(sorted(e["src"])), "flags": ",".join(flags), "keep": int(not drop),
             "tier": "" if drop else ("tail" if tail else "core"),
@@ -320,9 +507,10 @@ def build(lang: str, c1_quota: int) -> dict:
     def names_for(k: str) -> list[str]:
         if lang == "tr" and k in stem_inf:
             return [stem_inf[k]]
-        return [k]
+        return [pronominal(k)]
 
     existing = en_existing() if lang == "en" else set()
+    phrase_hits = attest_phrases(lang, [w for w in cand if " " in w])
     rows: list[dict] = []
     done: set[str] = set()
     if lang != "en":
