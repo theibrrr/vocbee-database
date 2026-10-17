@@ -1,0 +1,19 @@
+# 2026-10-15, A1 geliştirme fazı (karar 57); çark/artikel/fiil kuralları karar 58 ile onaylandı. Bkz. docs/plan_a1_multilang.md.
+code: es
+name: Español
+name_en: Spanish
+# Çarkta ñ ayrı harf; vurgu işaretleri çarkta atılır (play.map), ızgarada/metinde kalır.
+alphabet: abcdefghijklmnñopqrstuvwxyz
+extra_letters: áéíóúü¡¿
+case_map:
+  lower: {}
+  upper: {}
+pos_map: {}
+play:
+  map: {"á": "a", "é": "e", "í": "i", "ó": "o", "ú": "u", "ü": "u"}
+grammar:
+  gender: true                # el/la
+  articles: {m: el, f: la, mpl: los, fpl: las}
+definition:
+  verb_prefix: ""
+content_skip: [el, la, los, las, un, una, unos, unas]

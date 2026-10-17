@@ -1,0 +1,31 @@
+# Words never used on the grid or as bonus words (puzzle stage).
+# Extend as needed; one lemma per line.
+# Sexual / slur / profanity
+rape
+rapist
+sex
+sexy
+sexual
+gay
+queer
+porn
+nude
+slut
+whore
+bitch
+bastard
+damn
+piss
+crap
+shit
+fuck
+arse
+ass
+dick
+cock
+tit
+boob
+nazi
+# Proper names that leaked into the pool (seen in v1 output)
+brad
+cuba

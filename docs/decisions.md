@@ -1,0 +1,285 @@
+# Kararlar
+
+## Kullanıcı kararları — 2026-09-26
+
+1. **Openjam C1 için kullanılıyor.** Test aşamasında olduğumuz için lisans konusu şimdilik kenara bırakıldı. Bilinen sorunlar:
+   - C1 seviyesi gerçek bir CEFR sınıflaması değil, sıklık sırasından türetilmiş (5001–7000. sıra).
+   - Veri wordfreq'ten geliyor ve wordfreq verisi CC BY-SA.
+   - Yayından önce yeniden değerlendirilecek.
+2. **ABD yazımı esas.** `color/colour` gibi satırlarda `color` ana lemma olur. Openjam'deki İngiliz yazımları (`centre`) CEFR-J'deki ABD karşılığına (`center`) birleştirilir.
+3. **Seviye karışımı toleransı (karar bana bırakıldı).** Doğrulayıcı şu kuralları uygular:
+   - Hedef seviyeden en az `floor(n × 0.75)` kelime olmalı: 4 kelimede 3, 5–6 kelimede 3–4, 7 kelimede 5.
+   - Sadece komşu seviyeler kullanılabilir.
+   - Üst seviyeden en fazla 1 kelime olabilir.
+   - Tam %75 oranına yaklaşmak bulmaca puanlamasının işi.
+   - *(Bulmaca başına %75 kuralı karar 8 ile kalktı. "En fazla 1 üst seviye" kuralı karar 13 ile geri geldi.)*
+
+## Pilot 1 sonrası kararlar — 2026-09-26
+
+4. **Kabul eşiği (kullanıcı onayı):** CEFR'de ±1 seviye fark ve çeviride iki modelin birbirinin önerisini kabul etmesi "uyuşma" sayılır. Tam eşleşme oranları raporda ayrıca gösterilir. Eşik %85 (`config.yaml → acceptance`).
+5. **Hakem daha ucuz modele geçti (kullanıcı isteği):** `gpt-6-sol` yerine `gpt-6-luna`, `reasoning_effort=high`.
+   - Pilot 1'de hakem toplam maliyetin %61'ini tutuyordu ($0.19 / $0.32).
+   - `gpt-4o-mini` değerlendirildi ama güncel fiyat listesinde yok. Eski fiyatı ($0.15/$0.60) `gpt-6-luna`'dan ($0.10/$0.50) zaten daha pahalıydı, bu yüzden B modeli olarak luna kaldı.
+   - Risk: hakem, B ile aynı model. Alternatif hakem: `deepseek-v4-pro`.
+6. **Prompt v2:**
+   - `senses_propose.v2`: phrasal verb, deyim ve bileşik anlamlar ile yakın tekrarlar hariç; çoğu kelime için 1–2 sense.
+   - `senses_vote.v2`: CEFR seviye tanımları eklendi, kaynak seviye çapa olarak veriliyor.
+   - `translate_check.v2`: modeller hangi karşılığın daha iyi olduğunu da söylüyor (`better`). "Daha kısa olan birincil olsun" kuralı kaldırıldı; bu kural couch için yanlış yazımı ("kanape") seçmişti.
+   - Hakemin alternatif karşılıkları ≤3 kelimeyle sınırlandı.
+
+## Bulmaca/ünite kararları — 2026-09-27
+
+Ayrıntılar `docs/findings/puzzle_feasibility_findings.md` dosyasında.
+
+7. Tekrar sınırı seviye başına: bir kelime aynı seviyenin en fazla 3 bulmacasında grid kelimesi olabilir.
+8. %75/%25 kuralı kelime dağarcığı içindir: seviyenin N kelimesine komşu seviyelerden N/3 kelime eklenir. Bulmaca başına oran kuralı yok. *(2026-10-11: N/3 kuralı karar 14 ile değişti.)*
+9. Kelime kendi seviyesinde en az 3, en fazla 4 kez görünür. Grid ve eşleştirme sayılır, bonus sayılmaz.
+10. **Her bulmacada en az 2 hedef seviye kelime olmalı** (kullanıcı onayı).
+11. **8+ harfli (ve 1–2 harfli) kelimeler A1–B1'de müfredata girer.** Bunlar sadece eşleştirmeyle öğretilir.
+12. **Bir bulmacadan sonra en fazla 1 eşleştirme gelir.**
+    - Açık sorun: 10–12 numaralı kararlar ile 9 numaralı karar (en az 3 görünme) birlikte her seviyede tutmuyor. Kapasite yetmiyor, çözüm yolu kullanıcıyla konuşulacak.
+
+## Seviye karışımı ve ipucu kararları — 2026-10-11
+
+13. **Bulmaca başına en fazla 1 üst seviye kelime** (sert kural, kullanıcı kararı).
+14. **Ödünç alma sınırı (karar 8'deki N/3 kuralının yerine geçer):**
+    - N, seviyenin kendi oyuna uygun anlam sayısıdır.
+    - Bir alt seviyeden en fazla `N × %15`, bir üst seviyeden en fazla `N × %15` anlam alınabilir. Bu bir üst sınırdır, zorunluluk değil. *(İlk hali %12'ydi; kullanıcı aynı gün %15'e çıkardı.)*
+    - A1'in alt komşusu yoktur. B2'nin üst komşusu C1'dir; C1 kaynağı hâlâ açık konu.
+    - Karar 10 (en az 2 hedef kelime) ve sadece komşu seviye kuralı geçerli.
+    - **Simülasyon (eski veri, her lemma tek anlam varsayımı, seviye başına 3 kullanım, A1–B2):**
+
+      | | Eski kural (N/3, bulmaca sınırı yok) | Sadece 10+13 eklenince (N/3) | Yeni kural (12+12, 10+13) |
+      |---|---|---|---|
+      | Bulmaca | 897 | 807 | 647 |
+      | Bulmaca başına hedef kelime (ort.) | 3,3–4,2 | — | 4,0–5,2 |
+      | Zayıf bulmaca (<0,65) | 63 | 45 | 35 |
+      | Ortalama kalite | 0,72 | — | 0,72 |
+      | Bulmacada geçen hedef kelime (A1/A2/B1/B2) | %67/52/52/49 | %56/52/49/47 | %56/47/46/40 |
+
+      Düşüşün çoğu %12 sınırından geliyor. B2 bu çalıştırmada 47 C1 (Openjam) kelimesi ödünç aldı. Rakamlar anlam bazlı tam üretimden sonra yeniden hesaplanacak.
+    - **%15 ile aynı simülasyon:** 727 bulmaca (A1 148, A2 169, B1 236, B2 174). Bulmacada geçen hedef kelime %56,5 / 49,9 / 47,0 / 41,9. Zayıf bulmaca 39. Bulmaca başına hedef kelime 3,7–5,1.
+15. **Yıldız = ipucu.** Kelime çözülmeden yıldıza basılınca kelime değil, ipucu verilir.
+    - Sıra (kesin): 1) tarif (hedef dilde tanım) → 2) ana dildeki karşılık → 3) boşluklu örnek cümle (`cloze`).
+    - Harf açma merdivende yok; Flutter isterse ayrı buton olarak ekler (veritabanı gerektirmez).
+    - Varsayım: kelime çözüldükten sonra yıldız tam öğrenme kartını açar (tanım + örnek + karşılık).
+    - İpuçları `content.db`'de tür etiketli ayrı satırlar olarak saklanır (`hint_types`, `hints`).
+    - Hangi ipucunun ücretsiz, reklamlı ya da jetonlu olacağına Flutter karar verir; veritabanında fiyat tutulmaz.
+    - İpucu cevabı ele vermemeli:
+      - Tarifte aynı kökten kelime yasak (caller → call).
+      - Karşılık cevaba çok benziyorsa (raket → RACKET) `gives_away=1` işaretlenir.
+16. **Bulmaca sonu özet popup'ı.** Her bulmaca bitince grid'deki her kelime için ana dil karşılığı ve hedef dildeki örnek cümle gösterilir.
+    - Yeni tablo gerekmez: `puzzle_words` → `translations` (rank 1) + `examples` (rank 1).
+    - Bonus kelimeler özete girmez (anlamları puzzle'a bağlı değil).
+    - Örnek cümle bağlamdan tahmin edilebilir olmalı, çünkü hem özet hem boşluklu ipucu aynı cümleyi kullanıyor.
+17. **Model ve fiyat kontrolü (2026-10-11):** Config'teki modeller ve fiyatlar hâlâ geçerli.
+    - `deepseek-flash` (DeepSeek-V4.1-Flash): giriş 0,30 / çıkış 1,20 $ (yoğun saat); yoğun saat dışı yarı fiyat. Yoğun saat: hafta içi 01–04 ve 06–10 UTC.
+    - `gpt-6-luna`: 0,10 / 0,50 $.
+    - Sol'un güncel adı `gpt-6.1-sol` (2 / 10 $).
+    - Alternatif hakem `deepseek-v4-pro`: 1,32 / 3,96 $ (yoğun saat).
+
+## v2 veri modeli — 2026-10-11 (kullanıcı onayı, koda geçti)
+
+18. **Yazılış + anlam modeli.** `words` (lang + lemma) birimdir; anlam aşaması bir kelimenin tüm sözcük türlerini birlikte görür. Her anlamın kendi POS'u ve CEFR'i var. `lexemes` (lemma + pos) artık sadece kaynak kaydı.
+    - Kelime başına en fazla 4 anlam (`limits.max_senses_per_word`).
+    - Prompt'lar: `senses_propose.v3`, `senses_vote.v3`, `senses_merge.v2`.
+    - Birleştirilen grubun POS'u: iki öneri aynıysa o; değilse kaynak listede önce gelen (en düşük kaynak seviyesi) POS.
+19. **Anlam bölme kuralı:** Anlam ancak belirgin şekilde farklıysa bölünür. Pratik test: öğrenci iki anlamı çoğu dilde farklı kelimelerle çevirir mi? (needle → 1 anlam, bank → 2 anlam). Aynı anlamın farklı POS'ları tek anlamdır.
+20. **Kavram katmanı:** Her onaylı anlam bir `concepts` satırına bağlanır. v1'de anlam başına bir kavram, AI çağrısı yok. Kavram anahtarı `en.bank.money_institution`. İkinci hedef dil eklenince kavram eşleme adımı yazılacak.
+21. **İpucu güvenliği (içerik aşaması):** Tanımda kelimenin kendisi, çekimleri ve aynı aileden kelimeler deterministik olarak reddedilir (caller → call). Örnek cümle, kelime boşlukla değiştirilince tahmin edilebilecek bağlam içermeli. Prompt'lar: `content_generate.v2`, `content_audit.v2` (yeni kontrol: `example_gives_context`), `content_arbiter.v2`. `examples.form_used` saklanır (boşluklu cümle için).
+22. **Çalışma veritabanı** `build/pipeline_v2.db`. Eski `build/pipeline.db` (pilot 1–2) dokunulmadan duruyor; kod eski şemalı dosyayı açmayı reddeder.
+23. **Kalıcı ID'ler:** `data/id_registry.tsv` (word / sense / concept / example). `content.db`'deki ID'ler buradan gelir, asla değişmez ve tekrar kullanılmaz. Yayından önce sense ID'si sense_key'e bağlı; yayından sonra yayınlanmış anlam silinmez, `retired` olur.
+24. **`export` komutu:** `dist/content.db` (içerik şeması v2) ve `dist/content_summary.txt` yazar. Sadece içerik aşaması `done` olan ve tanım + örnek + her ana dil için birincil karşılığı olan anlamlar girer. Curricula ve puzzles tabloları şimdilik boş oluşturulur.
+25. **Pilot 3 = aynı 92 kelime** (`data/pilot/pilot_words_v1.txt`, pilot 1–2'deki 100 lexeme'in yazılışları). Komut: `python -m vocbee run --pilot`.
+
+## Pilot 3 sonrası — 2026-10-11 (kullanıcı onayı, koda geçti)
+
+Ayrıntılar `docs/findings/pilot_3_findings.md` dosyasında.
+
+26. **Çeviri parmak izi.** `senses_propose.v4` her anlam için tr/de/es karşılık verir.
+    - Aynı kelimenin iki anlamı bu dillerin en az 2'sinde aynı karşılığı alıyorsa kod birleştirir. Bu oylamadan önce olur ve ek çağrı gerektirmez.
+    - Birleşen aday `sense_candidates`'te `status='merged'`, `merged_into=<anahtar>` olarak durur.
+    - Ayar: `senses.fingerprint_langs`, `senses.fingerprint_min_shared`.
+    - Örnekler: needle (iğne/Nadel/aguja) tek anlam olur. chicken kuş/et (tavuk ama Huhn/Hähnchen, gallina/pollo) iki anlam kalır.
+27. **Daha sıkı oylama (`senses_vote.v4`).** İlk anlamdan sonraki her aday için "emin değilsen atma" kuralı uygulanır. Phrasal/sabit ifade (bank on, in the pipeline, the Pill), bölgesel/teknik/argo (pulse = baklagil) ve yakın tekrar (parmak izine bakarak) atılır. Öneri prompt'undaki örnek 4 değil 2 anlamlı (bank).
+28. **İpucu sızıntısı.**
+    - Örnek cümlede hedef kelime dışındaki aynı aileden ya da kelimeyle biten sözcük (mail → email) deterministik olarak reddedilir. Pilot 3 verisinde sadece bu tek örneği yakaladı, yanlış alarm yok.
+    - `gives_away` eşiği 0,70 (türbülans, inisiyatif artık işaretleniyor; plaka değil).
+    - Boşluklu cümlede cevabı ele veren kelime kalırsa ipucu `gives_away=1` olur.
+29. **Pipeline şeması v4:** `sense_candidates.fingerprint` ve `merged_into` kolonları eklendi. Mevcut `pipeline_v2.db` açılınca bu kolonlar otomatik eklenir.
+30. **Tanım/örnek üreticisi kalıcı anahtarla seçilir.** Seçim `sha256(lemma:sense_key)` paritesiyle yapılıyor, artık sense_id ile değil.
+    - Eskiden `--redo` sonrası sense_id değiştiği için üretici model değişebiliyor, önbellek kaçıyor ve testler arada bir başarısız oluyordu.
+    - Artık aynı anlam her zaman aynı modele gider ve tekrar çalıştırmada önbellekten gelir.
+
+## Pilot 4 sonrası — 2026-10-11 (kullanıcı onayı: "kusursuz veri seti")
+
+Ayrıntılar `docs/findings/pilot_4_findings.md` dosyasında.
+
+31. **Parmak izi birleştirmesi oylamadan sonra.** Sadece onaylı adaylar arasında yapılıyor ve en yaygın olan (oylardaki commonness) tutuluyor. Pilot 4'te oylamadan önce yapılıyordu; derby'nin tüm anlamları bu yüzden kaybolmuştu. Birleşen aday oylarını saklar ve `status='merged'` olur.
+32. **4 dil, eşik 3.** `senses_propose.v5` = v4 + Fransızca. `fingerprint_langs: [tr, de, es, fr]`, `fingerprint_min_shared: 3`. band (şerit / müzik) gibi Almanca–İspanyolca eşsesli tesadüfler artık birleşmez. needle (iğne/Nadel/aguja/aiguille) birleşir.
+33. **Kardeş anlam metinleri farklı olmalı:** Aynı kelimenin başka bir anlamının tanım ya da örneğiyle kelime örtüşmesi (Jaccard) ≥ 0,6 ise deterministik geri bildirimle yeniden yazdırılır.
+34. **ABD yazımı tanım ve örnekleri de kapsar** (karar 2'nin devamı).
+    - Kurallar veri olarak `languages/en.yaml → spelling` altında (`words`, `stems`, `ise_stems`).
+    - Hedef kelimenin kendi biçimleri hariç tutulur.
+35. **Tanım biçimi:** Export'ta son nokta atılır. İlk kelime sözlükteki sıradan bir kelimeyse küçük harfle başlar.
+
+## Pilot 5 sonrası — 2026-10-11
+
+Ayrıntılar `docs/findings/pilot_5_findings.md` dosyasında. Elle kontrol: 50 anlamın 47'si doğru (%94); 3 hata da çeviriden.
+
+36. **Parmak izi birleştirmesinde ana dil şart.** 4 dilin en az 3'ü ortak olmalı VE bu dillerin içinde her zaman ana dil(ler) bulunmalı (`senses.fingerprint_required: [tr]`). Sebep: free "müsait" ile "özgür" ve initiative "girişim" ile "inisiyatif" birleşmişti, çünkü Almanca/İspanyolca/Fransızca iki anlam için aynı (çoğu zaman İngilizceyle aynı kökten) kelimeyi kullanıyor. Türkçe iki anlamı ayırıyorsa öğrenci için iki ayrı anlamdır.
+37. **Anlam sınırında eşitlik bozma:** `max_senses_per_word` aşılınca commonness eşitse düşük CEFR seviyesi kalır (right: "exactly" A2, "suitable" B1'in önüne geçer).
+38. **Fiil tanımları "to" ile başlar.** Deterministik kontrol, kural `languages/en.yaml → definition.verb_prefix` altında veri olarak duruyor (head, plant, steal).
+39. **Çeviri örnek cümleden SONRA ve onu görerek yapılır.** Bulmaca sonu özeti karşılık ile örnek cümleyi yan yana gösterdiği için karşılık o cümleye uymak zorunda.
+    - `translate.v2`, `translate_check.v3` ve `translate_arbiter.v2` örnek cümleyi ve kelimenin diğer anlamlarını görür.
+    - Çevirmen, başka bir anlamla aynı genel kelimeye düşüyorsa ve doğal, daha özel bir karşılık varsa onu seçer. Eskimiş kelimeler istenmez.
+    - Pilot 5'teki hatalar: figure "vücut şekli" (cümlede siluet), shadowy "gizemli" ("shadowy deals"), grocery "bakkaliye", match "uyum sağlamak" (ayakkabı ceketle uyuyor).
+    - **Alternatif karşılık sadece iki çevirmen de önerdiyse tutulur** (birincil ya da alternatif olarak); en fazla 3 tane. Hakem kararlarında hakemin alternatifleri kullanılır.
+40. **Kardeş anlamlarda farklı birincil karşılık (export).**
+    - Durum: bir anlamın birincil karşılığı daha yaygın bir kardeşininkiyle aynı, ama kendi doğrulanmış alternatifleri arasında boşta olan ve cevabı ele vermeyen bir karşılık var.
+    - Kural: o alternatif birincil olur, eski birincil 2. sıraya iner.
+    - Pilot 5 verisinde 3 değişiklik: head "leader" baş → yönetici, face "surface" yüz → ön yüz, compete "rival" yarışmak → rekabet etmek. target ("hedef" ×2) gibi alternatifi olmayanlar aynı kalır.
+    - `content_summary.txt` değişenleri listeler.
+41. **CEFR seviyesi kaynağı izler.** Ana anlamın seviyesi CEFR-J/Openjam'den gelir (widely A2, turbulence B1). Bazıları EVP'ye göre düşük görünse de bu bilinçli bir karar: lisanslı kaynak esas alınıyor.
+
+## Pilot 6 sonrası — 2026-10-11
+
+Ayrıntılar `docs/findings/pilot_6_findings.md` dosyasında.
+
+42. **Çeviride öncelik sırası: önce anlam, sonra örnek cümle** (`translate.v3`, `translate_check.v4`, `translate_arbiter.v3`).
+    - Karşılık, anlamın genel ve sözlük tipi karşılığı olmalı: 1–3 kelime, açıklama değil. Örnek cümleyle de çelişmemeli.
+    - Pilot 6'da v2 bazı karşılıkları sadece örneğe uydurdu: cease "dinmek" (The rain ceased), band "yüzük", collapse "katlayıp düzleştirmek".
+    - Hakem çoğunlukla dar ya da uzun olanı seçmişti. Artık ikisi de doğruysa kısa ve genel olan kazanıyor.
+    - Prompt'taki hata örnekleri pilot listesinde olmayan kelimelerden seçildi (wash, flatten, strap); pilot ölçümü şişmesin diye.
+43. **Yazım varyantı alternatif sayılmaz** (siluet/silüet, mahkum/mahkûm).
+    - Şapka atılınca eşitse ya da 5+ harfli, ilk 3 harfi aynı ve tek harf farklıysa alternatif listesinden düşer.
+
+## Pilot 7 sonrası — 2026-10-11
+
+Ayrıntılar `docs/findings/pilot_7_findings.md` dosyasında. Birincil karşılıklarda açık hata kalmadı; pilot aşaması kapandı.
+
+44. **Hakemin alternatifleri de iki model onayı ister.** Hakemin önerdiği alternatif ancak çevirmenlerden en az biri de önermişse tutulur (3 modelin 2'si). Pilot 7'de hakem tek başına "afedersin" yazım hatasını eklemişti. Önbellekten (API'siz) denendi: birincil karşılıkların hiçbiri değişmedi, sadece alternatif listeleri temizlendi ("afedersin", "bakkaliye" düştü).
+45. **Pilotlardan sonra ölçek testi.** Tam çalıştırmadan önce `--limit 500` ile tabakalı 500 kelime çalıştırılır.
+    - Amaç: pilot listesinde olmayan sorunları görmek (çok anlamlı A1 fiilleri get/take/make, fonksiyon kelimeleri, rate limit).
+    - `run.concurrency`: 10.
+
+## 500 kelimelik ölçek testi sonrası — 2026-10-11
+
+Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
+
+46. **Bilinen model kaymaları doğrulamadan önce onarılır** (`llm/schemas.py → REPAIRS`). DeepSeek `translate_check`'te "better" alanına own/proposed/equal yerine çevirinin kendisini yazdı ("müfettiş", "sahip"); 6 deneme de başarısız oldu ve 2 kelime düştü. Değer own ya da proposed ile aynıysa ona çevrilir, değilse "equal" sayılır. Şema ve prompt değişmediği için önbellek bozulmaz.
+47. **Kardeş anlamlarda birincil karşılığı zorla farklılaştırma kapandı** (karar 40 geri alındı, `export.distinct_primaries: false`).
+    - 500 kelimede 32 değişikliğin yaklaşık yarısı daha kötü bir kelime seçti: family "aile" → "grup", devil "şeytan" → "canavar", wrong "yanlış" → "kötü", place "yer" → "koltuk".
+    - Türkçe iki anlam için aynı kelimeyi kullanıyorsa aynı karşılığı göstermek doğrudur. `translate.v3` diğer anlamları zaten görüyor.
+48. **Tanımlıklar (a, an, the) içerik almaz** (`languages/en.yaml → content_skip`). Türkçede kelime karşılıkları yok; "belirli tanımlık" gibi sözlük dışı karşılıklar çıkıyordu. Diğer dilbilgisi kelimeleri (zamirler, edatlar, would/should…) kalır.
+49. **İçerik prompt'ları v3** (`content_generate.v3`, `content_audit.v3`, `content_arbiter.v3`):
+    - **Örnek tanımı tekrar etmez.** "She wore a dress with a top and skirt joined together" gibi cümleler çıkıyordu. Boşluklu cümle üçüncü ipucu (tanım ve karşılıktan sonra), kelimeyi tek başına belli etmesi gerekmez.
+    - **Hassas konu politikası:** kelime zaten din, siyaset, savaş, suç ya da hastalık alanındaysa nötr ve olgusal cümle serbest (monk, Christianity, revelation incelemeye düşüyordu). Saldırgan, ayrıntılı şiddet içeren, cinsel ve nefret içerikli cümle yasak.
+    - **Hakem otomatik kontrol hatalarını mutlaka düzeltir ve anlamı değiştirmez.** conversion "din değiştirme" örneği vejetaryenliğe kaydırılmıştı.
+    - Prompt örnekleri test setinde olmayan kelimelerden seçildi (coat, aunt, classroom, Buddhism).
+50. **Deterministik kontroller:**
+    - Örnekte kelime tam bir kez geçer ("Workers bottle juice in sealed bottles" iki boşluk üretiyordu).
+    - Ön ekli düzensiz fiiller tanınır (undo → undid, mislead → misled, overcome → overcame).
+51. **Tam çalıştırma:**
+    - `run.concurrency: 16`, `run.max_cost_usd: 15`.
+    - Önce aynı 500 kelimeyle v3 doğrulaması (`run --limit 500 --redo`), sonra `run --redo` ile tüm kelimeler. Daha önce yapılmış anlam aşaması önbellekten gelir.
+    - Bütün veri aynı prompt sürümleriyle üretilir.
+
+## İçerik v3 doğrulaması sonrası — 2026-10-11
+
+52. **v3 kabul edildi, tam çalıştırma `run --redo`.**
+    - Aynı 500 kelimede ilk denetimden geçme %81,6 → %91,7, içerikte hakem %8 → %2, inceleme kuyruğu 11 → 2, tanımı tekrar eden örnek 27 → 7.
+    - Ayrıntılar `docs/findings/scale_500_v3_findings.md` dosyasında. 6 dil maliyet modeli `docs/findings/cost_model_multilang.md` dosyasında.
+53. **Tam çalıştırmadan sonra Claude incelemesi.**
+    - Bütün anlamlar partiler halinde Claude'a okutulur; sadece hatalar düzeltme önerisiyle döner.
+    - Düzeltmeler deterministik kontrollerden geçer ve `decided_by='claude_review'` olarak pipeline veritabanına yazılır, sonra export edilir.
+    - Paralel ajanlar kullanılacaksa kullanıcının açık onayı gerekir (kullanım limiti).
+
+54. **C1 şimdilik content.db'ye girmez** (kullanıcı kararı, 2026-10-11).
+    - Pipeline C1 kelimelerini yine işler (maliyeti yaklaşık $0,4); veri saklanır.
+    - Export'ta `export.levels: [A1, A2, B1, B2]` ile seviye bazında süzülür: anlam seviyesi C1 olan anlamlar dışarıda kalır. Openjam'den gelen bir kelimenin B2 sayılan anlamı içeride kalır.
+    - Sebep: C1 kaynağı (Openjam) sıklıktan türetilmiş ve zayıf; yaklaşık %30'u özel isim. Tam çalıştırmada yalnızca 300–450 C1 anlamı bekleniyor, bu yüzden bulmaca seviyesi ince kalırdı.
+    - İleride listeye C1 eklenip `export` çalıştırılarak geri getirilir; daha iyi bir C1 kaynağı bulunursa yeniden üretilir.
+    - Kalıcı ID'ler ilk export edildikleri anda verilir.
+
+## Claude incelemesi — 2026-10-12
+
+55. **Bitmiş veri seti Claude ile tam incelendi.**
+    - 11.310 anlam, inceleyici ve ikinci kontrol ajanları.
+    - 1.220 düzeltme `vocbee apply-fixes` ile uygulandı; her düzeltme deterministik kontrolden geçti ve `manual_fixes` tablosuna kaydedildi (`decided_by='claude_review'`).
+    - Düzeltme dosyaları (`reports/claude_fixes*.jsonl`) kalıcı kayıttır; `run --redo` sonrasında tekrar uygulanır.
+    - Model kaymaları için ek onarım: `senses_vote`'ta fazladan anahtar.
+    - Sonuç: 6.682 kelime, 11.132 anlam (A1–B2). İnceleme kuyruğu 0. Toplam API maliyeti $10,99.
+
+## Repo düzeni — 2026-10-14
+
+56. **İki repo, yerel Claude Code.**
+    - `vocbee-database` (bu repo): pipeline, prompt'lar, kararlar, bulgular, düzeltme kayıtları. Çıktısı `dist/content.db`.
+    - `vocbee-app`: Flutter uygulaması. `content.db`'yi `assets/db/content.db` olarak taşır; şema ve veri sözleşmesi orada `docs/content_db.md`.
+    - Git'e girmeyen ama saklanması gerekenler: `.env`, `build/pipeline_v2.db` (LLM önbelleği; ayrıca yedeklenir).
+    - Bulmaca/eşleştirme dengesi açık konu: son veriyle tahmin ~700 bulmaca / ~5.080 eşleştirme (`docs/findings/puzzle_estimate_2026-10-14.md`). Kullanıcı uygulamanın kompakt ve bulmaca ağırlıklı olmasını istiyor; karar verilmeden bulmaca aşaması kodlanmaz.
+
+## A1 geliştirme fazı — 2026-10-15 (kullanıcı kararı)
+
+57. **5 dil × 5 dil, A1 ile başla; uygulama önce, veri en son.**
+    - Diller: EN, TR, DE, ES, FR; her biri hem ana dil hem hedef dil (20 çift).
+    - TR → EN mevcut haliyle A1–B2. Diğer 19 çift şimdilik sadece A1.
+    - Uygulama seviye listesini veriden okur (o çiftte o seviyede çevirisi olan anlam var mı); sabit kural yazılmaz.
+    - Geliştirme fazında lisansı ticari kullanıma uygun olmayan A1 listeleri de kullanılabilir (Goethe A1, FLELex/ELELex/DAFlex, OCR GCSE Turkish, TheLernen). `SOURCE.json`'da "DEV ONLY" yazar; yayından önce değiştirilir ya da izin alınır.
+    - Sıra: uygulama (çok dilli test veritabanıyla) → pipeline'ın çok hedefli hale gelmesi → A1 listeleri → ücretli üretim. Plan: `docs/plan_a1_multilang.md`.
+    - Dil profilleri taslak: `languages/de.yaml`, `es.yaml`, `fr.yaml`, `tr.yaml` (hedef alanları). Çarkta aksanlar, Türkçe fiil biçimi ve artikel gösterimi için varsayılanlar planda; kullanıcı onayı bekliyor.
+
+58. **Hedef dil gösterim kararları (kullanıcı, 2026-10-15):**
+    - **Çark ve ızgara (`play_form`):** FR tüm aksanlar atılır (œ → OE); ES á é í ó ú ü atılır, Ñ ayrı harf; DE Ä Ö Ü ayrı harf, ß → SS; TR tüm Türkçe harfler ayrı (Ç Ğ I İ Ö Ş Ü), şapkalı â î û → A I U. Asıl yazım özet, kelime kartı ve ipuçlarında görünür.
+    - **Türkçe fiiller (güncellendi aynı gün):** çark ve ızgarada **-mak/-mek atılmış kök**: gelmek → GEL, okumak → OKU, yazmak → YAZ. Sözlük biçimi (`words.lemma` = gelmek) özet, kelime kartı ve çevirilerde kalır. Sadece `pos = verb` için uygulanır (kaymak, yamak gibi isimler etkilenmez). 3 harften kısa kökler (ye, iç, al, ol, et, de) çarka girmez, eşleştirmeye gider. Kök bir isimle aynı olabilir (yaz, gül, at); anlam `sense_id` ile ayrıldığı için sorun değil, aynı bulmacaya ikisi birden konmaz.
+    - **Artikel:** bulmacada (çark/ızgara) gösterilmez. İpucu, özet ve kelime kartında isteğe bağlı gösterilebilir (der Tisch); öncelikli değil. Veri `senses.grammar.gender` olarak her durumda üretilir.
+
+## Bulmaca aşaması — 2026-10-17 (kullanıcı kararı)
+
+59. **Bulmacalar üretildi; uygulama bulmaca ağırlıklı.**
+    - Oran: **2 bulmacada 1 eşleştirme** (uygulamada `PathConfig.matchingEvery = 2`). Karar 12 ile uyumlu.
+    - Karar 9'daki "her kelime seviyesinde en az 3 kez görünür" **esnek hedef**: tutmazsa 2'ye inebilir; bulmaca ritmi önceliklidir (karar 12 ile çelişkinin çözümü, karar 56'daki açık konu kapandı).
+    - Boyut: çark **5–7 harf**, bulmaca başına **4–8 kelime**, ızgara en fazla **9 × 9** (`config.yaml → puzzle`).
+    - Kurallar 7, 10, 13, 14 aynen: seviye başına en fazla 3 kullanım, en az 2 hedef kelime, en fazla 1 üst seviye kelime, komşu seviyeden en fazla %15 × N ödünç.
+    - **Anlam bazlı:** bir kelime, anlamı olduğu her seviyede o seviyenin en yaygın oyuna uygun anlamıyla yer alabilir (ör. row A1 "sıra"; B2'de kendi B2 anlamıyla). Bu yüzden toplam ~700 tahmininden fazla.
+    - **Kalıcı ID:** `dil_no × 1 000 000 + seviye_no × 10 000 + sıra` (en A1 → 1 010 001). Bulmacalar `data/puzzles/<dil>.json`'a dondurulur; `export` bu dosyayı content.db'ye kopyalar. `puzzles --force` yeniden üretir ve ID'leri değiştirir (uygulamadaki ilerleme eşleşmez) — yalnızca bilerek.
+    - Seviye içi sıra kolaydan zora: küçük çark, az kelime önce.
+    - Sözleşme: `vocbee-app/docs/puzzle_data_contract.md`; her bulmaca yazılmadan önce `check_puzzle` ile denetlenir.
+    - Sonuç: content.db **1.1.0-en-tr**, 1.182 bulmaca (A1 137, A2 315, B1 448, B2 282). Ayrıntı: `docs/findings/puzzles_2026-10-17.md`.
+
+## Kapsam: 5 dilli son veritabanı — 2026-10-17 (kullanıcı kararı)
+
+60. **Tüm çiftlerde A1–C1, ticari kaynaklar** (karar 57'deki "diğer 19 çift sadece A1" kalktı). Görev tanımı: `docs/task_full_multilang_db.md`, ilerleme: `docs/progress_multilang.md`.
+    - Tek, son `dist/content.db`: 20 çift (EN, TR, DE, ES, FR her biri ana dil ve hedef dil), her çiftte A1–C1.
+    - TR → EN: mevcut A1–B2 verisi (1.1.0-en-tr, incelenmiş, 1.182 bulmaca) korunur; üstüne C1 eklenir. EN kelime, anlam ve bulmaca ID'leri değişmez.
+    - Seçimi belirleyen kelime listesi kaynakları ticari kullanıma açık ve share-alike'sız olmalı. Openjam (wordfreq kökenli, CC BY-SA) C1 kaynağı olmaktan çıkar (karar 1 ve 54'teki sorun).
+    - Karar 57'deki DEV ONLY listeler (Goethe, CEFRLex, OCR, TheLernen) son seçimi belirlemez.
+    - Görev 1 bulguları: `docs/findings/commercial_wordlists_2026-10-17.md`.
+
+## Uygulanan yorumlar
+
+- **Ingest:**
+  - İçinde nokta olan ya da tamamı büyük harf olan her varyant kısaltma sayılır ve elenir; bu kısaltmanın küçük harfli hali (`am`) de elenir.
+  - Büyük harf içeren varyant özel isim sayılır. Tire, kesme işareti veya aksanlı harf içeren varyant `non_alpha` olarak elenir.
+  - 1–2 harfli ve 8+ harfli lemmalar sözlükte kalır, sadece `game_length_ok=0` olarak işaretlenir.
+- **Çekimli haller:** `languages/en.yaml → blocked_forms` her zaman elenir (am, is, was, did, has…). Küratörsüz kaynaklarda (Openjam, `reject_inflections: true`) aynı POS'taki başka bir adayın çekimi olan kelime de elenir (`promising`/verb → `promise`). Küratörlü CEFR-J'nin `found` ve `glasses` gibi maddelerine dokunulmaz.
+- **Openjam'deki özel isimler** (collins, douglas, orlando) deterministik olarak ayıklanamıyor. 2a'da iki model de `unsuitable` derse lexeme düşer.
+- **Aşama 2:**
+  - `game_eligible` için iki model farklı derse muhafazakâr davranılır: `false`.
+  - Çarka sığmayan lemmanın sense'leri her zaman `game_eligible=0` olur.
+  - Hakemin C2 dediği sense kapsam dışı kalır ve düşer.
+  - Sense birleştirmede belirsizlik (benzerlik 0.2–0.5 arası ya da iki aday için rekabet) varsa tek bir `senses_merge` çağrısı yapılır.
+- **Aşama 3 çeviri (v2):** İki model de diğerinin önerisini kabul ederse birincil karşılık `better` oylarıyla seçilir:
+  - Oylar eşitse ve iki model de kendi önerisini daha iyi bulduysa karar hakeme gider.
+  - Diğer eşit durumlarda daha az kelimeli olan birincil olur.
+- **Aşama 3 tanım/örnek:** Deterministik kontrole takılan metin, hata listesiyle birlikte en fazla 2 kez üreticiye geri gönderilir. Bu geri dönüşler "1 yeniden üretim" hakkına sayılmaz; o hak denetimden kalan metin içindir.
+- **Model seçimi** (2026-09-26 fiyatları):
+
+  | Rol | Model | Fiyat (USD / 1M token, giriş/çıkış) |
+  |---|---|---|
+  | A | `deepseek-flash`, düşünme modu kapalı | 0.30 / 1.20 (yoğun saat; indirimli saatlerde yarı fiyat) |
+  | B | `gpt-6-luna`, `reasoning_effort=low` | 0.10 / 0.50 |
+  | Hakem | `gpt-6-luna`, `reasoning_effort=high` (pilot 1: `gpt-6-sol`, 2 / 10) | 0.10 / 0.50 |
+
+  Reasoning modelleri temperature parametresini desteklemeyebilir; bu yüzden OpenAI tarafında düşük temperature yerine düşük `reasoning_effort` kullanılıyor.
+- **Batch API** henüz uygulanmadı (`use_batch_api: false`). Pilot için gerekmiyor.

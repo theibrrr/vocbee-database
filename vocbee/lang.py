@@ -1,0 +1,101 @@
+"""Per-language rules loaded from languages/<code>.yaml.
+
+Nothing in the code base hard-codes a language: case folding, the game
+alphabet and POS normalisation all come from these profiles."""
+
+from __future__ import annotations
+
+from collections import Counter
+from dataclasses import dataclass, field
+from functools import lru_cache
+from pathlib import Path
+
+import yaml
+
+from vocbee.config import PROJECT_ROOT
+
+
+@dataclass(frozen=True)
+class LanguageProfile:
+    code: str
+    name: str
+    name_en: str
+    alphabet: str
+    lower_map: dict[str, str]
+    upper_map: dict[str, str]
+    pos_map: dict[str, str]
+    blocked_forms: dict[str, list[str]] = field(default_factory=dict)
+    extra_letters: str = ""
+    # preferred spelling (en: American). words: exact; stems: prefix; ise_stems: prefix + e/i/a
+    spelling_words: dict[str, str] = field(default_factory=dict)
+    spelling_stems: dict[str, str] = field(default_factory=dict)
+    spelling_ise_stems: dict[str, str] = field(default_factory=dict)
+    # definitions of verbs start with this (en: "to "); empty = no rule
+    verb_definition_prefix: str = ""
+    # lemmas that get no senses/content at all (en: the articles a, an, the)
+    content_skip: frozenset = frozenset()
+
+    def lower(self, text: str) -> str:
+        return "".join(self.lower_map.get(ch, ch.lower()) for ch in text)
+
+    def upper(self, text: str) -> str:
+        return "".join(self.upper_map.get(ch, ch.upper()) for ch in text)
+
+    def is_game_word(self, word: str, min_len: int, max_len: int) -> bool:
+        """True if `word` (already lower-cased) fits on the wheel/grid."""
+        return min_len <= len(word) <= max_len and all(ch in self.alphabet for ch in word)
+
+    def text_chars_ok(self, text: str) -> bool:
+        """Free text (e.g. a translation) uses only this language's letters,
+        extra letters, spaces, hyphens and apostrophes."""
+        allowed = set(self.alphabet) | set(self.extra_letters) | set(" -'’")
+        return all(ch in allowed for ch in self.lower(text))
+
+    def only_alphabet(self, word: str) -> bool:
+        return bool(word) and all(ch in self.alphabet for ch in word)
+
+    def normalize_pos(self, pos: str) -> str | None:
+        return self.pos_map.get(pos.strip().lower())
+
+    def letters(self, word: str) -> Counter:
+        return Counter(self.lower(word))
+
+    def preferred_spelling(self, token: str) -> str | None:
+        """US form of a British-spelled token ('organisation' -> 'organization'), else None."""
+        t = token.lower()
+        if t in self.spelling_words:
+            return self.spelling_words[t]
+        for uk, us in self.spelling_stems.items():
+            if t.startswith(uk):
+                return us + t[len(uk):]
+        for uk, us in self.spelling_ise_stems.items():
+            if t.startswith(uk) and len(t) > len(uk) and t[len(uk)] in "eia":
+                return us + t[len(uk):]
+        return None
+
+
+def load_language(code: str, languages_dir: Path | None = None) -> LanguageProfile:
+    return _load(code, str(languages_dir or PROJECT_ROOT / "languages"))
+
+
+@lru_cache(maxsize=None)
+def _load(code: str, languages_dir: str) -> LanguageProfile:
+    with open(Path(languages_dir) / f"{code}.yaml", encoding="utf-8") as f:
+        d = yaml.safe_load(f)
+    case_map = d.get("case_map") or {}
+    return LanguageProfile(
+        code=d["code"],
+        name=d["name"],
+        name_en=d.get("name_en", d["name"]),
+        alphabet=d["alphabet"],
+        lower_map=dict(case_map.get("lower") or {}),
+        upper_map=dict(case_map.get("upper") or {}),
+        pos_map={k.lower(): v for k, v in (d.get("pos_map") or {}).items()},
+        blocked_forms={k: list(v) for k, v in (d.get("blocked_forms") or {}).items()},
+        extra_letters=d.get("extra_letters") or "",
+        spelling_words={k.lower(): v for k, v in ((d.get("spelling") or {}).get("words") or {}).items()},
+        spelling_stems={k.lower(): v for k, v in ((d.get("spelling") or {}).get("stems") or {}).items()},
+        spelling_ise_stems={k.lower(): v for k, v in ((d.get("spelling") or {}).get("ise_stems") or {}).items()},
+        verb_definition_prefix=str((d.get("definition") or {}).get("verb_prefix") or ""),
+        content_skip=frozenset(str(w).lower() for w in (d.get("content_skip") or [])),
+    )

@@ -1,0 +1,24 @@
+code: tr
+name: Türkçe
+name_en: Turkish
+alphabet: abcçdefgğhıijklmnoöprsştuüvyz
+# Çeviri metinlerinde ek olarak izinli harfler (şapkalı ünlüler: mahkûm, kâr)
+extra_letters: âîû
+# Türkçe'ye özgü büyük/küçük harf kuralları: I↔ı, İ↔i
+case_map:
+  lower: {"I": "ı", "İ": "i"}
+  upper: {"i": "İ", "ı": "I"}
+pos_map: {}
+
+# --- Hedef dil (EN→TR) alanları (karar 57/58, 2026-10-15); henüz kodda okunmuyor — docs/plan_a1_multilang.md D2 ---
+play:
+  map: {}                     # Türkçe harflerin hepsi çarkta ayrı harf (ç ğ ı ö ş ü); şapkalı â î û → a i u
+  map_extra: {"â": "a", "î": "i", "û": "u"}
+  verb_strip_suffixes: [mak, mek]   # karar 58: çarkta fiil kökü (gelmek → GEL); sadece pos = verb
+grammar:
+  gender: false
+lemma:
+  verbs: infinitive           # lemma sözlük biçimi: gelmek (özet, kart, çeviriler)
+definition:
+  verb_prefix: ""             # Türkçe fiil tanımı mastarla biter ("...-mak/-mek"); kural metni prompt'ta
+content_skip: []

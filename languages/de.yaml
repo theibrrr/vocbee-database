@@ -1,0 +1,22 @@
+# 2026-10-15, A1 geliştirme fazı (karar 57); çark/artikel/fiil kuralları karar 58 ile onaylandı. Ana dil olarak kullanıma hazır; hedef dil alanları
+# (play, grammar, definition) henüz kodda okunmuyor — docs/plan_a1_multilang.md, adım D2.
+code: de
+name: Deutsch
+name_en: German
+# Çark/ızgara harfleri. ä ö ü ayrı harf; ß çarkta "ss" olarak yazılır (play.map).
+alphabet: abcdefghijklmnopqrstuvwxyzäöü
+extra_letters: ß
+case_map:
+  lower: {}
+  upper: {"ß": "SS"}
+pos_map: {}
+# Hedef dil alanları (karar 58 ile onaylandı):
+play:
+  map: {"ß": "ss"}            # play_form: heißen → HEISSEN (çarkta ẞ harfi yok)
+grammar:
+  gender: true                # senses.grammar {"gender": "m|f|n"}; artikel bulmacada yok, ipucu/özet/kartta isteğe bağlı (karar 58)
+  articles: {m: der, f: die, n: das, pl: die}
+definition:
+  verb_prefix: ""             # Almanca tanımlarda "to" karşılığı yok
+  noun_note: "Nouns are capitalized; give the gender in grammar, not in the definition."
+content_skip: [der, die, das, ein, eine]

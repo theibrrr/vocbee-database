@@ -1,0 +1,5 @@
+{"key": "do:auxiliary_question", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "auxiliary do has no Turkish word equivalent", "source": "claude_review"}
+{"key": "hiphop:music_genre", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "non-standard spelling of hip-hop; example cannot contain the lemma", "source": "claude_review"}
+{"key": "notice:formally_inform", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "rare legal use; example ungrammatical", "source": "claude_review"}
+{"key": "specially:particularly", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "informal near-duplicate of \"especially\"; example unnatural", "source": "claude_review"}
+{"key": "wornout:damaged_by_use", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "non-standard spelling of worn-out; example cannot contain the lemma", "source": "claude_review"}

@@ -1,0 +1,13 @@
+{
+  "source": "cefrj",
+  "name": "CEFR-J Vocabulary Profile 1.5",
+  "file": "cefrj-vocabulary-profile-1.5.csv",
+  "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv",
+  "raw_url": "https://raw.githubusercontent.com/openlanguageprofiles/olp-en-cefrj/master/cefrj-vocabulary-profile-1.5.csv",
+  "repo_commit": "d4e45b75b38f27b30dfc5c44d8c571aec7e7092f",
+  "downloaded_at": "2026-09-26T19:38:02Z",
+  "sha256": "b0dd3c635f1c9a4fdf1490c7e5b7c48e8bbe55b652ad0c9860a95f98e10ae498",
+  "license": "CEFR-J terms of use: free for research and commercial use with proper citation. Copyright Tono Laboratory, Tokyo University of Foreign Studies.",
+  "citation": "The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html on 1/20/2020.",
+  "note": "Only this file is used from the repo. octanove-vocabulary-profile-c1c2-1.0.csv in the same repo is CC BY-SA 4.0 and is deliberately NOT used."
+}

@@ -1,0 +1,383 @@
+"""Ticari kullanıma uygun kaynaklardan hedef dil başına A1–C1 aday kelime listesi (Görev 1). API yok.
+
+Girdiler (hepsi ticari kullanıma uygun, share-alike yok):
+  * data/derived/bridge/<dil>_from_en.tsv     kavram köprüsü (kendi verimiz; seviye CEFR-J'den miras)
+  * data/derived/freq/<dil>_tatoeba.tsv        Tatoeba sıklığı (CC BY 2.0 FR)
+  * data/derived/freq/<dil>_commonvoice.tsv    Common Voice sıklığı (CC0)          — varsa
+  * data/derived/freq/<dil>_ngram.tsv          Google Books Ngram (CC BY 3.0)      — varsa
+  * data/derived/wikidata/<dil>_lexemes.tsv    Wikidata Lexemes (CC0): lemma doğrulama, tür, cinsiyet — varsa
+  * data/derived/wikidata/<dil>_forms.tsv      Wikidata çekimli biçimler (CC0)     — varsa
+  * EN için: data/raw/cefrj + dist/content.db (A1–B2 hazır; sadece C1 adayı çıkarılır)
+
+    python tools/build_candidates.py de es fr tr en [--c1 1500]
+    → data/derived/candidates/<dil>.tsv + ekrana seviye sayıları ve örnekler
+
+Seviye (anchor): köprü seviyesi B (EN anlamların en düşüğü) ile sıklık kovası F birlikte:
+anchor = B, ama F'den en fazla bir seviye uzak (clamp(B, F-1, F+1)); köprüde yoksa F.
+Sıklık kovaları EN A1–B2 kelime dağılımına göre (content.db: 970 / 1.408 / 2.116 / 2.188) + C1 kotası.
+Bu seviye son karar değil: anlam aşamasında iki modelin oyu karar verir (çapa olarak verilir).
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import math
+import sqlite3
+import unicodedata
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DER = ROOT / "data" / "derived"
+LEVELS = ["A1", "A2", "B1", "B2", "C1"]
+EN_WORDS_PER_LEVEL = [970, 1408, 2116, 2188]  # content.db 1.1.0-en-tr, words by lowest sense level
+CORPUS_WEIGHTS = {"tatoeba": 0.5, "commonvoice": 0.25, "ngram": 0.25}
+CLOSED_POS = {"preposition", "pronoun", "determiner", "conjunction", "article", "particle", "postposition"}
+
+
+def lower(s: str, lang: str) -> str:
+    if lang == "tr":
+        s = s.replace("I", "ı").replace("İ", "i")
+    return s.lower()
+
+
+try:
+    import simplemma  # type: ignore
+except ImportError:  # pragma: no cover
+    simplemma = None
+
+
+def lemmatize(w: str, lang: str) -> str:
+    if simplemma is None:
+        return ""  # unknown: never confirms an inflection
+    try:
+        return simplemma.lemmatize(w, lang=lang)
+    except Exception:  # noqa: BLE001
+        return w
+
+
+def read_tsv(path: Path):
+    with open(path, encoding="utf-8") as f:
+        rows = (line for line in f if not line.startswith("#"))
+        yield from csv.DictReader(rows, delimiter="\t", quoting=csv.QUOTE_NONE)
+
+
+def load_freq(lang: str):
+    """Combined frequency: weighted geometric mean of per-million counts over the available corpora."""
+    per, caps, used = {}, defaultdict(list), []
+    for corpus in CORPUS_WEIGHTS:
+        p = DER / "freq" / f"{lang}_{corpus}.tsv"
+        if not p.exists():
+            continue
+        rows = list(read_tsv(p))
+        total = sum(int(r["count"]) for r in rows) or 1
+        d = {}
+        for r in rows:
+            k = r["lemma"]
+            d[k] = d.get(k, 0) + int(r["count"]) * 1e6 / total
+            if r.get("cap") not in (None, ""):
+                caps[k].append(float(r["cap"]))
+        per[corpus] = (d, min(d.values()) / 2)
+        used.append(corpus)
+    keys = set().union(*(d for d, _ in per.values())) if per else set()
+    wsum = sum(CORPUS_WEIGHTS[c] for c in used) or 1
+    score = {}
+    for k in keys:
+        s = sum(CORPUS_WEIGHTS[c] * math.log(per[c][0].get(k, per[c][1])) for c in used)
+        score[k] = math.exp(s / wsum)
+    present = {k: sum(k in per[c][0] for c in used) for k in keys}
+    cap = {k: sum(v) / len(v) for k, v in caps.items()}
+    return score, present, cap, used
+
+
+# Lexicons good enough to REJECT a word that is missing from them (Wikidata fr ≈31k lexemes, tr ≈2k: not strict;
+# Turkish uses the Zemberek lexicon instead). In non-strict languages a lexicon hit is positive evidence only.
+STRICT_LEXICON = {"de", "es", "en", "tr"}
+
+
+def load_lexemes(lang: str):
+    lex, forms = defaultdict(set), defaultdict(set)
+    gender = {}
+    files = [DER / "wikidata" / f"{lang}_lexemes.tsv", DER / "lexicon" / f"{lang}_zemberek.tsv"]
+    for p in files:
+        if p.exists():
+            for r in read_tsv(p):
+                lex[r["lemma"]].add(r["pos"])
+                if r["gender"]:
+                    gender.setdefault(r["lemma"], r["gender"])
+    fp = DER / "wikidata" / f"{lang}_forms.tsv"
+    if fp.exists():
+        for r in read_tsv(fp):
+            forms[r["form"]].add(r["lemma"])
+    strict = lang in STRICT_LEXICON and any(p.exists() for p in files)
+    return lex, forms, gender, strict
+
+
+def play_len(lemma: str, lang: str, pos: set[str]) -> int:
+    w = lemma
+    if lang == "tr" and w.endswith(("mak", "mek")) and ("verb" in pos or not pos):
+        w = w[:-3]
+    if lang == "de":
+        w = w.replace("ß", "ss")
+    if lang == "fr":
+        w = w.replace("œ", "oe").replace("æ", "ae")
+    w = "".join(c for c in unicodedata.normalize("NFC", w) if c.isalpha())
+    return len(w)
+
+
+def freq_key(lemma: str, lang: str) -> str:
+    """Bridge lemma → key used in the frequency lists (simplemma lemmas)."""
+    if lang == "tr" and " " not in lemma and lemma.endswith(("mak", "mek")) and len(lemma) > 4:
+        return lemma[:-3]  # simplemma tr gives verb stems: gelmek → gel
+    return lemma
+
+
+def level_of_rank(rank: int | None, cuts: list[int]) -> int | None:
+    if rank is None:
+        return None
+    for i, c in enumerate(cuts):
+        if rank <= c:
+            return i
+    return len(cuts)  # beyond C1 quota
+
+
+def en_existing() -> set[str]:
+    out = set()
+    db = ROOT / "dist" / "content.db"
+    if db.exists():
+        c = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
+        out |= {r[0].lower() for r in c.execute("SELECT lemma FROM words WHERE lang='en'")}
+    # pipeline_v2.db words are NOT excluded: its C1 words came from Openjam, which this list replaces
+    cj =ROOT / "data" / "raw" / "cefrj" / "cefrj-vocabulary-profile-1.5.csv"
+    with open(cj, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            for v in r["headword"].split("/"):
+                out.add(v.strip().lower())
+    return out
+
+
+def build(lang: str, c1_quota: int) -> dict:
+    score, present, cap, used = load_freq(lang)
+    lex, forms, gender, have_lex = load_lexemes(lang)
+    # lowercase index for case restoration (German nouns: fingerprint words are often lowercased)
+    by_lower = defaultdict(list)
+    for k in set(score) | set(lex):
+        by_lower[lower(k, lang)].append(k)
+
+    def resolve(w: str) -> str:
+        if w in score or w in lex:
+            return w
+        alts = by_lower.get(lower(w, lang), [])
+        if alts:
+            return max(alts, key=lambda a: (("noun" in lex.get(a, ())), score.get(a, 0)))
+        return w
+
+    # ---- candidates from the bridge
+    cand: dict[str, dict] = {}
+    bridge_path = DER / "bridge" / f"{lang}_from_en.tsv"
+    if lang != "en":
+        for r in read_tsv(bridge_path):
+            b = r["min_cefr"]
+            if b not in LEVELS[:4]:  # C1 in the bridge came from Openjam (not licensed): no level inherited
+                b = None
+            w = resolve(r["lemma"])
+            e = cand.setdefault(w, {"lemma": w, "bridge": None, "en": r["en_senses"], "src": set()})
+            if b and (e["bridge"] is None or LEVELS.index(b) < LEVELS.index(e["bridge"])):
+                e["bridge"] = b
+            e["src"].add("bridge")
+
+    # ---- frequency ranking over plausible single-word lemmas
+    def plausible(k: str) -> bool:
+        if not k or any(ch.isdigit() for ch in k) or "." in k:
+            return False
+        if len(k) > 1 and k.isupper():
+            return False  # abbreviation
+        if lang != "de" and cap.get(k, 0) >= 0.6:
+            return False  # proper noun (capitalized inside sentences)
+        pos = lex.get(k)
+        if have_lex and not pos:
+            return False
+        if pos and pos <= {"proper_noun", "abbreviation", "initialism", "acronym", "suffix", "prefix", "affix"}:
+            return False
+        if len(k) == 1 and not ((pos or set()) & (CLOSED_POS | {"conjunction", "preposition"})):
+            return False  # en "t" (don't), de "o"
+        if not pos and "-" in k:
+            return False  # fr "voulez-vous", en "t" (don't), unless a lexicon knows it
+        return True
+
+    stem_inf: dict[str, str] = {}
+    if lang == "tr":
+        # simplemma gives Turkish verb stems (gel); the dictionary form is the infinitive (gelmek).
+        # Only when the stem is not a word of its own (bile "even" is not bilemek; kan "blood" is not kanmak).
+        for k, pos in lex.items():
+            if "verb" in pos and k.endswith(("mak", "mek")) and " " not in k:
+                stem = k[:-3]
+                if stem in score and not (lex.get(stem, set()) - {"verb_stem"}):
+                    stem_inf.setdefault(stem, k)
+        for stem in stem_inf:
+            lex.setdefault(stem, set()).add("verb_stem")
+
+    ranked = [k for k in sorted(score, key=score.get, reverse=True) if plausible(k)]
+    rank = {k: i + 1 for i, k in enumerate(ranked)}
+    for stem, inf in stem_inf.items():  # infinitive shares its stem's rank
+        if stem in rank:
+            rank.setdefault(inf, rank[stem])
+    cuts, acc = [], 0
+    for n in EN_WORDS_PER_LEVEL:
+        acc += n
+        cuts.append(acc)
+
+    c1_band = cuts[-1] + c1_quota  # ranks inside the C1 band; beyond = rare in every licensed corpus
+    tr_morph = None
+    if lang == "tr":
+        try:
+            import logging  # noqa: PLC0415
+            import zeyrek  # noqa: PLC0415
+            logging.disable(logging.CRITICAL)  # zeyrek logs every analysis
+            tr_morph = zeyrek.MorphAnalyzer()
+        except Exception:  # noqa: BLE001
+            tr_morph = None
+
+    def tr_known(w: str) -> bool:
+        """Derived Turkish words (koşucu, gizlenmek) are not lexicon roots; Zemberek's analyzer still knows them."""
+        if tr_morph is None:
+            return False
+        try:
+            return any(a for a in tr_morph._parse(w))  # noqa: SLF001 — single-word parse, no nltk tokenizer
+        except Exception:  # noqa: BLE001
+            return False
+
+    def make_row(w: str, e: dict, c1: bool = False) -> dict:
+        fk = w if w in rank else freq_key(w, lang)
+        pos = lex.get(w, set())
+        flags = []
+        multi = " " in w
+        if multi:
+            flags.append("multiword")
+        if have_lex and not multi and not pos:
+            if lang == "tr" and tr_known(w):
+                flags.append("derived")
+            else:
+                flags.append("not_in_lexemes")
+        if pos and pos <= {"proper_noun"}:
+            flags.append("proper_noun")
+        elif lang != "de" and cap.get(fk, 0) >= 0.6:
+            flags.append("capitalized")
+        if not multi and w in forms and not (pos - {"proper_noun"}) and lemmatize(w, lang) != w:
+            flags.append("inflected_form")  # known only as a form of another lemma, and the lemmatizer agrees
+        if not multi and (len(w) > 1 and w.isupper() or "." in w or any(ch.isdigit() for ch in w)):
+            flags.append("abbrev_or_digit")
+        if not multi and w.startswith("-"):
+            flags.append("suffix")
+        r = rank.get(fk)
+        nofreq = fk not in score
+        if nofreq and not multi:
+            flags.append("no_freq")
+        f = level_of_rank(r, cuts)  # 0..3 = A1..B2, 4 = beyond B2
+        b = LEVELS.index(e["bridge"]) if e["bridge"] else None
+        if c1:
+            a = 4
+        elif b is not None:
+            # bridge level, moved at most one step by frequency; the bridge never yields C1 (no licensed EN C1)
+            a = b if f is None else min(max(min(b, f + 1), f - 1), 3)
+        else:
+            a = f if f is not None and f <= 3 else None
+        weak = (not multi) and nofreq and "not_in_lexemes" in flags  # odd bridge translation no source attests
+        # tail: bridge B1/B2 words that are rare or absent in every licensed corpus (rare synonyms, long compounds).
+        # Kept in the file for later recovery, not counted in the core list.
+        tail = (not c1) and b is not None and b >= 2 and (r is None or r > c1_band)
+        drop = weak or a is None or any(x in flags for x in
+                                         ("proper_noun", "capitalized", "inflected_form", "abbrev_or_digit", "suffix"))
+        return {
+            "lemma": w, "anchor_cefr": LEVELS[a] if a is not None else "", "bridge_cefr": e["bridge"] or "",
+            "freq_cefr": (LEVELS[:4] + ["C1+"])[f] if f is not None else "",
+            "freq_rank": r or "", "pos": ",".join(sorted(pos - {"verb_stem"})), "gender": gender.get(w, ""),
+            "play_len": 0 if multi else play_len(w, lang, pos),
+            "sources": ",".join(sorted(e["src"])), "flags": ",".join(flags), "keep": int(not drop),
+            "tier": "" if drop else ("tail" if tail else "core"),
+            "en_senses": e["en"],
+        }
+
+    def names_for(k: str) -> list[str]:
+        if lang == "tr" and k in stem_inf:
+            return [stem_inf[k]]
+        return [k]
+
+    existing = en_existing() if lang == "en" else set()
+    rows: list[dict] = []
+    done: set[str] = set()
+    if lang != "en":
+        # A1–B2: bridge words + frequency-only words inside the A1–B2 rank bands (language-specific words)
+        for k in ranked[:cuts[-1]]:
+            for nm in names_for(k):
+                cand.setdefault(nm, {"lemma": nm, "bridge": None, "en": "", "src": set()})["src"].add("freq")
+        for w, e in cand.items():
+            rows.append(make_row(w, e))
+            done.add(w)
+    # C1: next most frequent licensed-source lemmas that are not in the list yet (EN: not in CEFR-J / content.db)
+    n_c1 = 0
+    for k in ranked[cuts[-1]:] if lang != "en" else ranked:
+        if n_c1 >= c1_quota:
+            break
+        for nm in names_for(k):
+            if nm in done or (lang == "en" and lower(nm, lang) in existing):
+                continue
+            row = make_row(nm, {"lemma": nm, "bridge": None, "en": "", "src": {"freq"}}, c1=True)
+            done.add(nm)
+            rows.append(row)
+            n_c1 += row["keep"]
+    flags_n = Counter(x for r in rows for x in r["flags"].split(",") if x)
+    rows.sort(key=lambda x: (LEVELS.index(x["anchor_cefr"]) if x["anchor_cefr"] in LEVELS else 9,
+                             x["freq_rank"] if x["freq_rank"] != "" else 10 ** 9, x["lemma"]))
+    out = DER / "candidates" / f"{lang}.tsv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    cols = list(rows[0].keys()) if rows else []
+    with open(out, "w", encoding="utf-8", newline="") as f:
+        f.write(f"# Candidates for target '{lang}' (tools/build_candidates.py). Frequency corpora: {', '.join(used) or '-'}; "
+                f"lexemes: {'wikidata' if have_lex else '-'}. keep=0 rows are listed for review only.\n")
+        wr = csv.DictWriter(f, cols, delimiter="\t", lineterminator="\n")
+        wr.writeheader()
+        wr.writerows(rows)
+    return {"lang": lang, "rows": rows, "flags": flags_n, "used": used, "have_lex": have_lex, "out": out}
+
+
+def summary(res: dict, samples: int) -> None:
+    rows, lang = res["rows"], res["lang"]
+    kept = [r for r in rows if r["tier"] == "core"]
+    tail = [r for r in rows if r["tier"] == "tail"]
+    print(f"\n== {lang}: {len(rows)} aday, {len(kept)} tutuldu → {res['out'].relative_to(ROOT)}  "
+          f"(sıklık: {', '.join(res['used']) or '-'}; lexeme: {'var' if res['have_lex'] else 'yok'})")
+    print("   seviye  tümü  tek-kelime  çarka-uygun(3–7)  köprüden  sadece-sıklık")
+    for lv in LEVELS:
+        g = [r for r in kept if r["anchor_cefr"] == lv]
+        if not g:
+            continue
+        single = [r for r in g if "multiword" not in r["flags"]]
+        game = [r for r in single if 3 <= r["play_len"] <= 7]
+        br = sum("bridge" in r["sources"] for r in g)
+        print(f"   {lv}     {len(g):5}  {len(single):10}  {len(game):16}  {br:8}  {len(g) - br:13}")
+    print(f"   ÇEKİRDEK toplam {len(kept)} (tek kelime {sum('multiword' not in r['flags'] for r in kept)}); "
+          f"kuyruk (nadir köprü kelimesi, ayrıca tutuldu) {len(tail)}")
+    print("   bayraklar:", ", ".join(f"{k} {v}" for k, v in res["flags"].most_common()))
+    for lv in LEVELS:
+        g = [r["lemma"] for r in kept if r["anchor_cefr"] == lv and "multiword" not in r["flags"]]
+        if g:
+            step = max(1, len(g) // samples)
+            print(f"   {lv} örnek: {', '.join(g[::step][:samples])}")
+    dropped = [r for r in rows if not r["keep"]][:: max(1, len(rows) // 400)][:12]
+    print("   elenen örnek:", ", ".join(f"{r['lemma']}({r['flags'] or 'seviye yok'})" for r in dropped))
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("langs", nargs="*", default=["de", "es", "fr", "tr", "en"])
+    ap.add_argument("--c1", type=int, default=1500, help="C1 kotası (kelime)")
+    ap.add_argument("--samples", type=int, default=15)
+    a = ap.parse_args()
+    for lang in a.langs:
+        summary(build(lang, a.c1), a.samples)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,12 @@
+{
+  "files": {
+    "1-00000-of-00008.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/ger/1-00000-of-00008.gz",
+      "sha256": "c881e4bddb9da66995bb0d2181b6414279a16f46cea608c7a98d3946b9e76277",
+      "downloaded_at": "2026-10-17T14:02:32Z"
+    }
+  },
+  "source": "ngram",
+  "license": "CC BY 3.0 Unported (Google Books Ngram Viewer datasets, version 20200217; https://storage.googleapis.com/books/ngrams/books/datasetsv3.html). Attribution: Google Books Ngram Viewer.",
+  "note": "Streamed, not stored. Reduced by tools/build_freq_ngram.py (years >= 1980, untagged 1-grams)."
+}

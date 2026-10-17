@@ -1,0 +1,22 @@
+{
+  "files": {
+    "1-00000-of-00024.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/eng/1-00000-of-00024.gz",
+      "sha256": "d2568b44db1bf33e02b76373aa2861517332c84137ba3a8cee657441496c4b45",
+      "downloaded_at": "2026-10-17T13:59:56Z"
+    },
+    "1-00001-of-00024.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/eng/1-00001-of-00024.gz",
+      "sha256": "ea4828275463479b5acdb055e5f5bea9f9cd518f9613dc3a2ebd84c5d3061e3c",
+      "downloaded_at": "2026-10-17T14:01:47Z"
+    },
+    "1-00002-of-00024.gz": {
+      "url": "http://storage.googleapis.com/books/ngrams/books/20200217/eng/1-00002-of-00024.gz",
+      "sha256": "1ab1dba104d181b0aa883b0d7831cde48060c1e432204be19bb995c8efa34c1b",
+      "downloaded_at": "2026-10-17T14:03:30Z"
+    }
+  },
+  "source": "ngram",
+  "license": "CC BY 3.0 Unported (Google Books Ngram Viewer datasets, version 20200217; https://storage.googleapis.com/books/ngrams/books/datasetsv3.html). Attribution: Google Books Ngram Viewer.",
+  "note": "Streamed, not stored. Reduced by tools/build_freq_ngram.py (years >= 1980, untagged 1-grams)."
+}

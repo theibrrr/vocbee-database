@@ -1,0 +1,210 @@
+# Geliştirme test verisi (karar 57, plan D0) — YAYINA GİRMEZ.
+# 38 A1 kavramı × 5 dil. İngilizce anlamlar content.db'de zaten var (en: lemma:sense_key); burada
+# TR/DE/ES/FR hedef kelimeleri, cinsiyet, hedef dilde tanım ve örnek cümle var.
+# Örnek cümlede kelimenin geçtiği biçim {süslü parantez} içinde (boşluklu cümle buradan üretilir).
+# Çeviriler kavram tablosundan otomatik: bir dildeki kelime, diğer dillerde karşılık olur.
+# Yazan: Claude (elle, 2026-10-15). Üretici: tools/make_dev_fixture.py
+concepts:
+  - en: apple:fruit
+    tr: {w: elma, def: "kırmızı ya da yeşil, tatlı ve yuvarlak bir meyve", ex: "Her gün bir {elma} yerim."}
+    de: {w: Apfel, g: m, def: "eine runde Frucht, rot oder grün", ex: "Ich esse einen {Apfel}."}
+    es: {w: manzana, g: f, def: "fruta redonda, roja o verde", ex: "Como una {manzana} cada día."}
+    fr: {w: pomme, g: f, def: "un fruit rond, rouge ou vert", ex: "Je mange une {pomme} le matin."}
+  - en: book:written_work
+    tr: {w: kitap, def: "okumak için sayfaları olan şey", ex: "Akşam yatakta {kitap} okurum."}
+    de: {w: Buch, g: n, def: "viele Seiten mit Text zum Lesen", ex: "Das {Buch} ist sehr spannend."}
+    es: {w: libro, g: m, def: "muchas páginas con texto para leer", ex: "Leo un {libro} por la noche."}
+    fr: {w: livre, g: m, def: "des pages avec un texte à lire", ex: "Mon {livre} est sur la table."}
+  - en: house:building_home
+    tr: {w: ev, def: "insanların içinde yaşadığı bina", ex: "Bizim {evimiz} çok büyük değil."}
+    de: {w: Haus, g: n, def: "ein Gebäude, in dem Menschen wohnen", ex: "Unser {Haus} hat einen Garten."}
+    es: {w: casa, g: f, def: "edificio donde vive una familia", ex: "Mi {casa} tiene un jardín."}
+    fr: {w: maison, g: f, def: "un bâtiment où vit une famille", ex: "La {maison} de ma grand-mère est jolie."}
+  - en: water:liquid
+    tr: {w: su, def: "içtiğimiz, renksiz sıvı", ex: "Bir bardak {su} lütfen."}
+    de: {w: Wasser, g: n, def: "eine klare Flüssigkeit zum Trinken", ex: "Ich trinke viel {Wasser}."}
+    es: {w: agua, g: f, def: "líquido sin color que bebemos", ex: "Bebo {agua} con la comida."}
+    fr: {w: eau, g: f, def: "un liquide sans couleur qu'on boit", ex: "Je bois de l'{eau} froide."}
+  - en: dog:animal
+    tr: {w: köpek, def: "havlayan ev hayvanı", ex: "{Köpeğim} parkta koşuyor."}
+    de: {w: Hund, g: m, def: "ein Haustier, das bellt", ex: "Der {Hund} spielt im Park."}
+    es: {w: perro, g: m, def: "animal de casa que ladra", ex: "Mi {perro} se llama Toby."}
+    fr: {w: chien, g: m, def: "un animal de maison qui aboie", ex: "Le {chien} joue dans le jardin."}
+  - en: cat:animal
+    tr: {w: kedi, def: "miyavlayan küçük ev hayvanı", ex: "{Kedi} kanepede uyuyor."}
+    de: {w: Katze, g: f, def: "ein kleines Haustier, das miaut", ex: "Die {Katze} schläft auf dem Sofa."}
+    es: {w: gato, g: m, def: "animal pequeño de casa que maúlla", ex: "El {gato} duerme en el sofá."}
+    fr: {w: chat, g: m, def: "un petit animal de maison qui miaule", ex: "Mon {chat} dort sur le lit."}
+  - en: bread:food
+    tr: {w: ekmek, def: "undan yapılan, fırında pişen yiyecek", ex: "Kahvaltıda {ekmek} ve peynir yeriz."}
+    de: {w: Brot, g: n, def: "ein Essen aus Mehl, im Ofen gebacken", ex: "Zum Frühstück esse ich {Brot}."}
+    es: {w: pan, g: m, def: "comida de harina hecha en el horno", ex: "Compro {pan} en la tienda."}
+    fr: {w: pain, g: m, def: "un aliment fait avec de la farine", ex: "J'achète du {pain} chaque matin."}
+  - en: mother:female_parent
+    tr: {w: anne, def: "bir çocuğun kadın ebeveyni", ex: "{Annem} öğretmen."}
+    de: {w: Mutter, g: f, def: "die Frau, die ein Kind hat", ex: "Meine {Mutter} kocht gern."}
+    es: {w: madre, g: f, def: "mujer que tiene un hijo", ex: "Mi {madre} trabaja en un hospital."}
+    fr: {w: mère, g: f, def: "la femme qui a un enfant", ex: "Ma {mère} aime le café."}
+  - en: father:male_parent
+    tr: {w: baba, def: "bir çocuğun erkek ebeveyni", ex: "{Babam} her sabah işe gider."}
+    de: {w: Vater, g: m, def: "der Mann, der ein Kind hat", ex: "Mein {Vater} fährt ein rotes Auto."}
+    es: {w: padre, g: m, def: "hombre que tiene un hijo", ex: "Mi {padre} lee el periódico."}
+    fr: {w: père, g: m, def: "l'homme qui a un enfant", ex: "Mon {père} travaille à Paris."}
+  - en: friend:close_person
+    tr: {w: arkadaş, def: "sevdiğin ve birlikte vakit geçirdiğin kişi", ex: "Hafta sonu {arkadaşımla} sinemaya gittim."}
+    de: {w: Freund, g: m, def: "eine Person, die man gern hat und oft trifft", ex: "Mein {Freund} wohnt in Berlin."}
+    es: {w: amigo, g: m, def: "persona que quieres y con quien pasas tiempo", ex: "Voy al cine con un {amigo}."}
+    fr: {w: ami, g: m, def: "une personne qu'on aime bien et voit souvent", ex: "Mon {ami} habite à Lyon."}
+  - en: school:educational_institution
+    tr: {w: okul, def: "çocukların ders öğrendiği yer", ex: "{Okul} saat sekizde başlıyor."}
+    de: {w: Schule, g: f, def: "ein Ort, wo Kinder lernen", ex: "Die {Schule} beginnt um acht Uhr."}
+    es: {w: escuela, g: f, def: "lugar donde aprenden los niños", ex: "La {escuela} está cerca de mi casa."}
+    fr: {w: école, g: f, def: "le lieu où les enfants apprennent", ex: "L'{école} commence à huit heures."}
+  - en: car:road_vehicle
+    tr: {w: araba, def: "yolda giden, dört tekerlekli taşıt", ex: "Yeni bir {araba} aldık."}
+    de: {w: Auto, g: n, def: "ein Fahrzeug mit vier Rädern", ex: "Das {Auto} ist neu."}
+    es: {w: coche, g: m, def: "vehículo con cuatro ruedas", ex: "Vamos al trabajo en {coche}."}
+    fr: {w: voiture, g: f, def: "un véhicule à quatre roues", ex: "Notre {voiture} est bleue."}
+  - en: day:period_of_24_hours
+    tr: {w: gün, def: "yirmi dört saatlik zaman", ex: "Bir haftada yedi {gün} var."}
+    de: {w: Tag, g: m, def: "eine Zeit von vierundzwanzig Stunden", ex: "Heute ist ein schöner {Tag}."}
+    es: {w: día, g: m, def: "tiempo de veinticuatro horas", ex: "Hoy es un {día} bonito."}
+    fr: {w: jour, g: m, def: "un temps de vingt-quatre heures", ex: "Il y a sept {jours} dans une semaine."}
+  - en: night:dark_hours
+    tr: {w: gece, def: "güneş battıktan sonraki karanlık zaman", ex: "{Gece} yıldızlar çok parlak."}
+    de: {w: Nacht, g: f, def: "die dunkle Zeit, wenn man schläft", ex: "In der {Nacht} schlafe ich gut."}
+    es: {w: noche, g: f, def: "tiempo oscuro, cuando dormimos", ex: "Por la {noche} veo la televisión."}
+    fr: {w: nuit, g: f, def: "le temps sombre où on dort", ex: "La {nuit}, je dors huit heures."}
+  - en: eat:consume_food
+    tr: {w: yemek, pos: verb, def: "ağızdan yiyecek almak", ex: "Öğlen salata {yerim}."}
+    de: {w: essen, pos: verb, def: "Nahrung in den Mund nehmen", ex: "Wir {essen} um zwölf Uhr."}
+    es: {w: comer, pos: verb, def: "tomar comida por la boca", ex: "Siempre {como} fruta."}
+    fr: {w: manger, pos: verb, def: "prendre de la nourriture", ex: "Nous {mangeons} à midi."}
+  - en: drink:consume_liquid
+    tr: {w: içmek, pos: verb, def: "sıvıyı ağızdan almak", ex: "Sabahları çay {içerim}."}
+    de: {w: trinken, pos: verb, def: "eine Flüssigkeit in den Mund nehmen", ex: "Ich {trinke} morgens Tee."}
+    es: {w: beber, pos: verb, def: "tomar un líquido", ex: "Ella {bebe} café con leche."}
+    fr: {w: boire, pos: verb, def: "prendre un liquide", ex: "Je {bois} du thé le matin."}
+  - en: come:move_toward
+    tr: {w: gelmek, pos: verb, def: "bir yere doğru yaklaşmak", ex: "Yarın bize {gelir} misin?"}
+    de: {w: kommen, pos: verb, def: "an einen Ort gehen, wo jemand ist", ex: "{Kommst} du morgen zu uns?"}
+    es: {w: venir, pos: verb, def: "ir al lugar donde está alguien", ex: "¿{Vienes} a mi casa mañana?"}
+    fr: {w: venir, pos: verb, def: "aller vers le lieu où est quelqu'un", ex: "Tu {viens} chez moi demain ?"}
+  - en: big:large_size
+    tr: {w: büyük, pos: adjective, def: "boyu ya da miktarı fazla olan", ex: "Onların bahçesi çok {büyük}."}
+    de: {w: groß, pos: adjective, def: "nicht klein", ex: "Der Elefant ist sehr {groß}."}
+    es: {w: grande, pos: adjective, def: "que no es pequeño", ex: "El elefante es muy {grande}."}
+    fr: {w: grand, pos: adjective, def: "qui n'est pas petit", ex: "L'éléphant est très {grand}."}
+  - en: small:little_size
+    tr: {w: küçük, pos: adjective, def: "boyu ya da miktarı az olan", ex: "Bu ayakkabı bana {küçük}."}
+    de: {w: klein, pos: adjective, def: "nicht groß", ex: "Die Maus ist sehr {klein}."}
+    es: {w: pequeño, pos: adjective, def: "que no es grande", ex: "El ratón es muy {pequeño}."}
+    fr: {w: petit, pos: adjective, def: "qui n'est pas grand", ex: "La souris est très {petite}."}
+  - en: red:color
+    tr: {w: kırmızı, pos: adjective, def: "kan ve domates renginde", ex: "{Kırmızı} bir elbise aldım."}
+    de: {w: rot, pos: adjective, def: "die Farbe von Blut und Tomaten", ex: "Ich habe ein {rotes} Kleid."}
+    es: {w: rojo, pos: adjective, def: "del color de la sangre y el tomate", ex: "Tengo un coche {rojo}."}
+    fr: {w: rouge, pos: adjective, def: "de la couleur du sang et de la tomate", ex: "J'ai une robe {rouge}."}
+  - en: good:positive_quality
+    tr: {w: iyi, pos: adjective, def: "beğenilen, kötü olmayan", ex: "Bu film çok {iyi}."}
+    de: {w: gut, pos: adjective, def: "nicht schlecht", ex: "Der Film ist sehr {gut}."}
+    es: {w: bueno, pos: adjective, def: "que no es malo", ex: "Este libro es muy {bueno}."}
+    fr: {w: bon, pos: adjective, def: "qui n'est pas mauvais", ex: "Ce gâteau est très {bon}."}
+  - en: new:recently_made
+    tr: {w: yeni, pos: adjective, def: "az önce yapılmış ya da alınmış", ex: "{Yeni} telefonum siyah."}
+    de: {w: neu, pos: adjective, def: "gerade gekauft oder gemacht", ex: "Mein Handy ist {neu}."}
+    es: {w: nuevo, pos: adjective, def: "comprado o hecho hace poco", ex: "Mi teléfono es {nuevo}."}
+    fr: {w: nouveau, pos: adjective, def: "acheté ou fait récemment", ex: "J'ai un {nouveau} téléphone."}
+  - en: happy:feeling_pleasure
+    tr: {w: mutlu, pos: adjective, def: "neşeli ve memnun hisseden", ex: "Bugün çok {mutluyum}."}
+    de: {w: glücklich, pos: adjective, def: "voller Freude", ex: "Heute bin ich sehr {glücklich}."}
+    es: {w: feliz, pos: adjective, def: "con mucha alegría", ex: "Hoy estoy muy {feliz}."}
+    fr: {w: heureux, pos: adjective, def: "plein de joie", ex: "Aujourd'hui, je suis très {heureux}."}
+  - en: table:furniture
+    tr: {w: masa, def: "üstünde yemek yediğimiz ya da çalıştığımız eşya", ex: "Anahtarlar {masada}."}
+    de: {w: Tisch, g: m, def: "ein Möbel zum Essen oder Arbeiten", ex: "Die Schlüssel liegen auf dem {Tisch}."}
+    es: {w: mesa, g: f, def: "mueble para comer o trabajar", ex: "Las llaves están en la {mesa}."}
+    fr: {w: table, g: f, def: "un meuble pour manger ou travailler", ex: "Les clés sont sur la {table}."}
+  - en: door:entrance_panel
+    tr: {w: kapı, def: "bir odaya ya da eve girip çıktığımız yer", ex: "Lütfen {kapıyı} kapat."}
+    de: {w: Tür, g: f, def: "man öffnet sie, um in ein Zimmer zu gehen", ex: "Bitte mach die {Tür} zu."}
+    es: {w: puerta, g: f, def: "se abre para entrar en una habitación", ex: "Cierra la {puerta}, por favor."}
+    fr: {w: porte, g: f, def: "on l'ouvre pour entrer dans une pièce", ex: "Ferme la {porte}, s'il te plaît."}
+  - en: window:glass_opening
+    tr: {w: pencere, def: "duvarda, camdan ışık giren açıklık", ex: "{Pencereyi} açar mısın?"}
+    de: {w: Fenster, g: n, def: "Glas in der Wand, für Licht", ex: "Kannst du das {Fenster} öffnen?"}
+    es: {w: ventana, g: f, def: "cristal en la pared para la luz", ex: "¿Puedes abrir la {ventana}?"}
+    fr: {w: fenêtre, g: f, def: "une vitre dans le mur pour la lumière", ex: "Tu peux ouvrir la {fenêtre} ?"}
+  - en: sun:star_in_sky
+    tr: {w: güneş, def: "gündüz gökyüzünde ışık ve sıcaklık veren yıldız", ex: "Bugün {güneş} çok sıcak."}
+    de: {w: Sonne, g: f, def: "der helle Stern am Himmel am Tag", ex: "Heute scheint die {Sonne}."}
+    es: {w: sol, g: m, def: "la estrella que da luz de día", ex: "Hoy hace {sol}."}
+    fr: {w: soleil, g: m, def: "l'étoile qui donne la lumière du jour", ex: "Aujourd'hui, il y a du {soleil}."}
+  - en: milk:milk_as_food
+    tr: {w: süt, def: "inekten gelen beyaz içecek", ex: "Kahvaltıda bir bardak {süt} içerim."}
+    de: {w: Milch, g: f, def: "ein weißes Getränk von der Kuh", ex: "Ich trinke {Milch} zum Frühstück."}
+    es: {w: leche, g: f, def: "bebida blanca de la vaca", ex: "Tomo café con {leche}."}
+    fr: {w: lait, g: m, def: "une boisson blanche de la vache", ex: "Je bois du {lait} le soir."}
+  - en: name:identifier
+    tr: {w: isim, def: "bir kişiye ya da şeye verilen ad", ex: "Senin {ismin} ne?"}
+    de: {w: Name, g: m, def: "wie eine Person heißt", ex: "Mein {Name} ist Anna."}
+    es: {w: nombre, g: m, def: "cómo se llama una persona", ex: "Mi {nombre} es Ana."}
+    fr: {w: nom, g: m, def: "comment s'appelle une personne", ex: "Quel est ton {nom} ?"}
+  - en: pen:writing_instrument
+    tr: {w: kalem, def: "yazı yazmak için kullanılan araç", ex: "Bir {kalem} verir misin?"}
+    de: {w: Stift, g: m, def: "damit schreibt man auf Papier", ex: "Hast du einen {Stift}?"}
+    es: {w: bolígrafo, g: m, def: "sirve para escribir en papel", ex: "¿Tienes un {bolígrafo}?"}
+    fr: {w: stylo, g: m, def: "on écrit avec sur du papier", ex: "Tu as un {stylo} ?"}
+  - en: arm:body_part
+    tr: {w: kol, def: "omuzdan ele kadar olan vücut parçası", ex: "Futbol oynarken {kolum} acıdı."}
+    de: {w: Arm, g: m, def: "Körperteil zwischen Schulter und Hand", ex: "Mein {Arm} tut weh."}
+    es: {w: brazo, g: m, def: "parte del cuerpo entre el hombro y la mano", ex: "Me duele el {brazo}."}
+    fr: {w: bras, g: m, def: "partie du corps entre l'épaule et la main", ex: "J'ai mal au {bras}."}
+  - en: place:location
+    tr: {w: yer, def: "bir şeyin ya da kişinin bulunduğu nokta", ex: "Burası çok güzel bir {yer}."}
+    de: {w: Ort, g: m, def: "eine Stelle, wo etwas ist", ex: "Das ist ein schöner {Ort}."}
+    es: {w: lugar, g: m, def: "sitio donde está algo", ex: "Es un {lugar} muy bonito."}
+    fr: {w: lieu, g: m, def: "l'endroit où se trouve quelque chose", ex: "C'est un {lieu} très calme."}
+  - en: sister:female_sibling
+    tr: {w: kız kardeş, def: "aynı anne babanın kız çocuğu", ex: "Benim bir {kız kardeşim} var."}
+    de: {w: Schwester, g: f, def: "ein Mädchen mit denselben Eltern wie du", ex: "Meine {Schwester} ist zehn Jahre alt."}
+    es: {w: hermana, g: f, def: "chica con los mismos padres que tú", ex: "Mi {hermana} tiene diez años."}
+    fr: {w: sœur, g: f, def: "une fille qui a les mêmes parents que toi", ex: "Ma {sœur} a dix ans."}
+  - en: rose:flower
+    tr: {w: gül, def: "dikenli, güzel kokulu bir çiçek", ex: "Anneme kırmızı bir {gül} aldım."}
+    de: {w: Rose, g: f, def: "eine schöne Blume mit Dornen", ex: "Ich schenke ihr eine {Rose}."}
+    es: {w: rosa, g: f, def: "flor bonita con espinas", ex: "Le regalo una {rosa} a mi madre."}
+    fr: {w: rose, g: f, def: "une jolie fleur avec des épines", ex: "Il offre une {rose} à sa mère."}
+  - en: bear:animal
+    tr: {w: ayı, def: "ormanda yaşayan, büyük ve tüylü hayvan", ex: "Hayvanat bahçesinde bir {ayı} gördük."}
+    de: {w: Bär, g: m, def: "ein großes Tier mit Fell im Wald", ex: "Im Zoo sehen wir einen {Bären}."}
+    es: {w: oso, g: m, def: "animal grande con pelo que vive en el bosque", ex: "En el zoo vemos un {oso}."}
+    fr: {w: ours, g: m, def: "un grand animal avec de la fourrure", ex: "Au zoo, on voit un {ours}."}
+  - en: on:touching_surface
+    tr: {w: üstünde, pos: preposition, def: "bir şeyin yüzeyine değerek", ex: "Kitap masanın {üstünde}."}
+    de: {w: auf, pos: preposition, def: "oben, mit Kontakt", ex: "Das Buch liegt {auf} dem Tisch."}
+    es: {w: sobre, pos: preposition, def: "encima de algo, tocándolo", ex: "El libro está {sobre} la mesa."}
+    fr: {w: sur, pos: preposition, def: "au-dessus, en touchant", ex: "Le livre est {sur} la table."}
+  - en: soup:liquid_food
+    tr: {w: çorba, def: "sıcak içilen, sulu yemek", ex: "Kışın sıcak {çorba} içeriz."}
+    de: {w: Suppe, g: f, def: "ein warmes, flüssiges Essen", ex: "Im Winter esse ich gern {Suppe}."}
+    es: {w: sopa, g: f, def: "comida caliente y líquida", ex: "En invierno tomo {sopa}."}
+    fr: {w: soupe, g: f, def: "un plat chaud et liquide", ex: "En hiver, je mange de la {soupe}."}
+  - en: month:calendar_unit
+    tr: {w: ay, def: "yılın on iki bölümünden biri", ex: "Gelecek {ay} tatile gidiyoruz."}
+    de: {w: Monat, g: m, def: "ein Teil von zwölf im Jahr", ex: "Der {Monat} Mai ist schön."}
+    es: {w: mes, g: m, def: "una de las doce partes del año", ex: "El próximo {mes} voy a Madrid."}
+    fr: {w: mois, g: m, def: "une des douze parties de l'année", ex: "Le {mois} prochain, je pars en vacances."}
+
+# Elle tasarlanmış bulmaca çarkları (hedef dil → çark harfleri → ızgaraya girecek kelimeler).
+# Yerleşimi motor yapar (puzzle_investigate/generate_puzzles.py Grid). EN için gerçek veriden otomatik.
+puzzles:
+  tr:
+    - {wheel: KALEM, words: [kalem, elma]}
+    - {wheel: OKUL, words: [okul, kol]}
+  de:
+    - {wheel: BROT, words: [Brot, rot, Ort]}
+  es:
+    - {wheel: MESA, words: [mesa, mes]}
+  fr:
+    - {wheel: SOEUR, words: [sœur, rose, ours, sur]}

@@ -1,0 +1,27 @@
+{
+  "files": {
+    "sentence-collector.txt": {
+      "url": "https://raw.githubusercontent.com/common-voice/common-voice/main/server/data/en/sentence-collector.txt",
+      "note": "One sentence per line. Used only as a frequency signal (not shipped).",
+      "bytes": 2803252,
+      "sha256": "31ac8e200449ebd7aee4a8c6bd16d4dafd076cf11f7c3efe1035f0283712d136",
+      "downloaded_at": "2026-10-17T13:32:42Z"
+    },
+    "wiki.en.txt": {
+      "url": "https://raw.githubusercontent.com/common-voice/common-voice/main/server/data/en/wiki.en.txt",
+      "note": "One sentence per line. Used only as a frequency signal (not shipped).",
+      "bytes": 85658274,
+      "sha256": "438e55e8bc91dfa6cbe098a7233702c6b177c5ae07137a01d66b9c75c9789ae5",
+      "downloaded_at": "2026-10-17T13:32:52Z"
+    },
+    "wiki.en.rerun-2021-11.txt": {
+      "url": "https://raw.githubusercontent.com/common-voice/common-voice/main/server/data/en/wiki.en.rerun-2021-11.txt",
+      "note": "One sentence per line. Used only as a frequency signal (not shipped).",
+      "bytes": 12477483,
+      "sha256": "16647e64ba4124ccfeb7061e88ffb53261a16a15b7c4abcd2122b168b9f29639",
+      "downloaded_at": "2026-10-17T13:32:54Z"
+    }
+  },
+  "source": "commonvoice",
+  "license": "CC0 1.0 (Mozilla Common Voice sentence text, server/data/<lang>; repo README + data/en/LICENSE). wiki.*.txt = Wikipedia sentences extracted by cv-sentence-extractor (max 3 per article, Mozilla legal vetting, released as CC0). europarl-*.txt is NOT CC0 and is not downloaded."
+}

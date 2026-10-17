@@ -1,0 +1,31 @@
+# Study-only blocklist: lemmas never used in grids or bonus lists.
+# Not a complete list — a real one belongs in languages/en.yaml (game_blocklist).
+# Sexual / slur / profanity
+rape
+rapist
+sex
+sexy
+sexual
+gay
+queer
+porn
+nude
+slut
+whore
+bitch
+bastard
+damn
+piss
+crap
+shit
+fuck
+arse
+ass
+dick
+cock
+tit
+boob
+nazi
+# Proper names that leaked into the pool (seen in v1 output)
+brad
+cuba

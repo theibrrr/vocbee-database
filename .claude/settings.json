@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Edit(./.env)",
+      "Edit(./.env.*)",
+      "Bash(cat .env*)",
+      "Bash(type .env*)",
+      "Bash(Get-Content .env*)",
+      "Bash(printenv*)",
+      "Bash(env)",
+      "Bash(set)"
+    ],
+    "ask": [
+      "Bash(python -m vocbee run:*)",
+      "Bash(python -m vocbee smoke:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}

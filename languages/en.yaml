@@ -1,0 +1,185 @@
+code: en
+name: English
+name_en: English
+# Oyunda (çark/grid/bonus) izinli harfler
+alphabet: abcdefghijklmnopqrstuvwxyz
+# Standart str.lower()/upper() dışındaki özel eşlemeler (en için yok)
+case_map:
+  lower: {}
+  upper: {}
+# Hiç anlam/içerik üretilmeyen kelimeler (karar 48): Türkçede kelime karşılığı olmayan tanımlıklar.
+# Ölçek testinde "the" → "belirli tanımlık", "an" → "bir" gibi sözlük dışı karşılıklar çıktı.
+content_skip: [a, an, the]
+# Tanım (ilk ipucu) biçimi: fiil tanımları bu önekle başlar ("to direct the work of …").
+# Deterministik kontrol; uymayan tanım geri bildirimle yeniden yazdırılır (pilot 5: head, plant, steal).
+definition:
+  verb_prefix: "to "
+# Kaynak POS etiketlerini ortak etiket kümesine çevirir.
+# Ortak küme: noun, verb, adjective, adverb, pronoun, preposition, determiner,
+#             conjunction, numeral, modal, interjection, particle
+pos_map:
+  noun: noun
+  verb: verb
+  adjective: adjective
+  adverb: adverb
+  pronoun: pronoun
+  preposition: preposition
+  determiner: determiner
+  conjunction: conjunction
+  number: numeral
+  numeral: numeral
+  modal auxiliary: modal
+  be-verb: verb
+  do-verb: verb
+  have-verb: verb
+  interjection: interjection
+  infinitive-to: particle
+# Kaynakta ayrı madde olarak geçse de lemma olmayan çekimli haller (POS'a göre)
+blocked_forms:
+  verb: [am, is, are, was, were, been, being, did, does, doing, done, had, has, having]
+# American spelling for definitions and example sentences (decision 2: US spelling).
+# A word that is a form of the target lemma itself is never flagged.
+spelling:
+  # whole words (plural/inflected forms are listed where common)
+  words:
+    grey: gray
+    greyish: grayish
+    programme: program
+    programmes: programs
+    travelled: traveled
+    travelling: traveling
+    traveller: traveler
+    travellers: travelers
+    cancelled: canceled
+    cancelling: canceling
+    labelled: labeled
+    labelling: labeling
+    modelled: modeled
+    modelling: modeling
+    levelled: leveled
+    fuelled: fueled
+    signalled: signaled
+    quarrelled: quarreled
+    marvellous: marvelous
+    jewellery: jewelry
+    defence: defense
+    offence: offense
+    licence: license
+    pretence: pretense
+    tyre: tire
+    tyres: tires
+    aluminium: aluminum
+    cheque: check
+    cheques: checks
+    catalogue: catalog
+    catalogues: catalogs
+    mum: mom
+    mums: moms
+    maths: math
+    plough: plow
+    aeroplane: airplane
+    aeroplanes: airplanes
+    moustache: mustache
+    pyjamas: pajamas
+    sceptical: skeptical
+    ageing: aging
+    practise: practice
+    practised: practiced
+    practises: practices
+    practising: practicing
+    enrol: enroll
+    fulfil: fulfill
+    storey: story
+    kerb: curb
+    cosy: cozy
+    mould: mold
+    sulphur: sulfur
+    draught: draft
+    judgement: judgment
+    acknowledgement: acknowledgment
+    analyse: analyze
+    analysed: analyzed
+    analysing: analyzing
+    paralysed: paralyzed
+    learnt: learned
+    spelt: spelled
+    whilst: while
+    centre: center
+    centres: centers
+    centred: centered
+    theatre: theater
+    theatres: theaters
+    metre: meter
+    metres: meters
+    kilometre: kilometer
+    kilometres: kilometers
+    centimetre: centimeter
+    centimetres: centimeters
+    millimetre: millimeter
+    litre: liter
+    litres: liters
+    fibre: fiber
+    calibre: caliber
+    sombre: somber
+    meagre: meager
+    manoeuvre: maneuver
+  # stem -> US stem; matches a word that starts with the stem (colour, colours, coloured, colourful)
+  stems:
+    colour: color
+    favour: favor
+    neighbour: neighbor
+    behaviour: behavior
+    honour: honor
+    labour: labor
+    flavour: flavor
+    humour: humor
+    harbour: harbor
+    rumour: rumor
+    savour: savor
+    vapour: vapor
+    armour: armor
+    endeavour: endeavor
+    odour: odor
+    tumour: tumor
+    rigour: rigor
+    splendour: splendor
+    parlour: parlor
+    vigour: vigor
+  # -ise/-isation stems: match only when followed by e, i or a (organise, organising, organisation),
+  # so realism, criticism, specialist, optimist are not touched.
+  ise_stems:
+    organis: organiz
+    realis: realiz
+    recognis: recogniz
+    apologis: apologiz
+    criticis: criticiz
+    memoris: memoriz
+    prioritis: prioritiz
+    summaris: summariz
+    minimis: minimiz
+    maximis: maximiz
+    specialis: specializ
+    emphasis: emphasiz
+    categoris: categoriz
+    characteris: characteriz
+    civilis: civiliz
+    sympathis: sympathiz
+    visualis: visualiz
+    utilis: utiliz
+    standardis: standardiz
+    optimis: optimiz
+    personalis: personaliz
+    socialis: socializ
+    authoris: authoriz
+    finalis: finaliz
+    modernis: moderniz
+    legalis: legaliz
+    normalis: normaliz
+    globalis: globaliz
+    stabilis: stabiliz
+    harmonis: harmoniz
+    hospitalis: hospitaliz
+    agonis: agoniz
+    fantasis: fantasiz
+    familiaris: familiariz
+    jeopardis: jeopardiz

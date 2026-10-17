@@ -1,0 +1,20 @@
+{
+  "files": {
+    "fra_sentences.tsv.bz2": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2",
+      "note": "Sentence id, lang, text. Used to compute everyday word frequency (lemma counts).",
+      "bytes": 9774087,
+      "sha256": "b49a8777f4be14ba765eb591b7f4136b684e9d5a88a3b028a0ebcf172e1f6326",
+      "downloaded_at": "2026-10-17T13:27:28Z"
+    },
+    "eng-fra_links.tsv.bz2": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng-fra_links.tsv.bz2",
+      "note": "EN sentence id -> translation id. Optional: check translations against real parallel sentences.",
+      "bytes": 2668941,
+      "sha256": "5f441feb8914dd39dd2ed7b16367df827ad27768e21411397e132d36284aa672",
+      "downloaded_at": "2026-10-17T13:27:29Z"
+    }
+  },
+  "source": "tatoeba",
+  "license": "CC BY 2.0 FR (some sentences CC0 1.0). Attribution: Tatoeba (https://tatoeba.org), sentence authors listed per sentence in the detailed export."
+}

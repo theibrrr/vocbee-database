@@ -1,0 +1,13 @@
+{
+  "files": {
+    "eng_sentences.tsv.bz2": {
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+      "note": "Sentence id, lang, text. Used to compute everyday word frequency (lemma counts).",
+      "bytes": 24908986,
+      "sha256": "bb3dcc28a8984a26dc466ee14eb53c4210b0dd9bb111b9d686d1efc83ecf091c",
+      "downloaded_at": "2026-10-17T13:27:35Z"
+    }
+  },
+  "source": "tatoeba",
+  "license": "CC BY 2.0 FR (some sentences CC0 1.0). Attribution: Tatoeba (https://tatoeba.org), sentence authors listed per sentence in the detailed export."
+}

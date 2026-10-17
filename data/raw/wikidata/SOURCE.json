@@ -1,0 +1,13 @@
+{
+  "files": {
+    "latest-lexemes.json.gz": {
+      "url": "https://dumps.wikimedia.org/wikidatawiki/entities/latest-lexemes.json.gz",
+      "note": "All Wikidata lexemes (~650 MB gz): lemma, lexical category, gender, forms. Reduce with tools/reduce_wikidata_lexemes.py; the .gz can then be deleted.",
+      "bytes": 654332732,
+      "sha256": "405abf053d4ae075168dd5a08f3fa58996e97652977697e548baa2c7f15cb7d0",
+      "downloaded_at": "2026-10-17T13:31:59Z"
+    }
+  },
+  "source": "wikidata",
+  "license": "CC0 1.0 (Wikidata structured data incl. the Lexeme namespace, https://www.wikidata.org/wiki/Wikidata:Licensing). No attribution required."
+}

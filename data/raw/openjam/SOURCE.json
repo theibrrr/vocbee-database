@@ -1,0 +1,11 @@
+{
+  "source": "openjam",
+  "name": "Openjam words_en.json",
+  "file": "words_en.json",
+  "url": "https://github.com/amirj4m/openjam/blob/main/data/json/words_en.json",
+  "repo_commit": "e05622665494f18d414190b5f738dc1eb4b414fa",
+  "downloaded_at": "2026-09-26T20:04:32Z",
+  "sha256": "e7ede9a28085228daba6c42c64e897d1fce8d77ceed83f74b2803a9706873c65",
+  "license": "MIT (repo LICENSE). Note: CEFR levels are frequency-rank buckets derived from wordfreq (data CC BY-SA 4.0).",
+  "note": "Only level C1 is used. Levels are not a real CEFR classification (rank 5001-7000 => C1)."
+}

@@ -1,0 +1,1 @@
+{"key": "who:relative_person", "field": "translation", "new_value": "-en", "alternatives": ["-an", "ki"], "severity": "error", "reason": "duplicate alternatives after review import ('-en/-an / ki / -en / -an')", "source": "claude_review"}

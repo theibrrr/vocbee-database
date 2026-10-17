@@ -1,0 +1,165 @@
+# VocBee pipeline config. Bu dosya repo'ya girer; API anahtarı İÇERMEZ (anahtarlar .env'de).
+languages:
+  target: en
+  natives: [tr]
+cefr_levels: [A1, A2, B1, B2, C1]
+
+limits:
+  # v2 (2026-10-11): anlamlar yazılış (kelime) bazında; bir kelimenin tüm sözcük türleri birlikte.
+  max_senses_per_word: 4
+  word_min_len: 3
+  word_max_len: 7
+
+senses:
+  # Çeviri parmak izi: aynı kelimenin onaylanan iki anlamı bu dillerin en az `fingerprint_min_shared`
+  # tanesinde aynı karşılığı alıyorsa kod (oylamadan SONRA) daha yaygın olanı tutup diğerini birleştirir.
+  # Pilot 4: tr/de/es + 2'de 3 → band (şerit) yanlışlıkla band (müzik) ile birleşti (Band/banda).
+  # Pilot 5: fransızca eklendi, eşik 4'te 3. Dil listesi senses_propose.v5 ile aynı olmalı.
+  fingerprint_langs: [tr, de, es, fr]
+  fingerprint_min_shared: 3
+  # Pilot 5: free 'müsait' ile 'özgür' birleşti (frei/libre/libre ortak). Ana dil(ler) her zaman ortak olmalı:
+  # Türkçe iki anlamı ayırıyorsa öğrenci için iki ayrı anlamdır. Varsayılan: native_langs.
+  fingerprint_required: [tr]
+
+puzzle:
+  # Kararlar 2026-10-11 ve 59 (2026-10-17). `python -m vocbee puzzles` kullanır (vocbee/puzzle/generate.py).
+  borrow: {lower_share: 0.15, upper_share: 0.15}     # seviyenin N anlamının en fazla %15'i alttan, %15'i üstten
+  per_puzzle: {min_target_words: 2, max_upper_words: 1}
+  max_uses_per_level: 3
+  wheel_sizes: [5, 6, 7]                    # karar 59: çark 5–7 harf
+  min_words: {5: 4, 6: 5, 7: 5}             # karar 59: bulmaca başına 4–8 kelime
+  max_words: {5: 6, 6: 7, 7: 8}
+  max_grid: 9                               # ızgara en fazla 9 × 9 (uygulamada hücre ≈ 34 pt)
+  blocklist: languages/{lang}_game_blocklist.txt
+  # ESKİ kural — sadece puzzle/validator.py ve testleri kullanıyor; puzzles aşamasında kaldırılacak.
+  level_mix: {target: 0.75, neighbor: 0.25, max_upper_words: 1}
+  random_seed: 42
+
+# Kelime kaynakları (hedef dil başına). Ham dosyalar data/raw/<source>/ altında,
+# yanında SOURCE.json (URL, commit, indirme tarihi, sha256, lisans) ile durur.
+sources:
+  en:
+    - name: cefrj
+      adapter: cefrj
+      enabled: true
+      path: data/raw/cefrj/cefrj-vocabulary-profile-1.5.csv
+      levels: [A1, A2, B1, B2]
+    - name: openjam
+      adapter: openjam
+      # Test aşaması: kullanıcı kararıyla açık (2026-09-26). Seviye = sıklık sırası kovası;
+      # lisans notu için bkz. docs/decisions.md. Sadece C1 alınır, A1–B2'de CEFR-J esastır.
+      enabled: true
+      path: data/raw/openjam/words_en.json
+      levels: [C1]
+      reject_inflections: true        # küratörsüz kaynak: 'promising'/verb gibi çekimli halleri ele
+
+# Yazım varyantları ("color/colour"): hangi varyant lemma olsun?
+#   first = kaynakta ilk geçen geçerli varyant (CEFR-J'de ABD yazımı) — karar: ABD yazımı
+# Diğer varyantlar lexeme kaydında 'variants' olarak saklanır.
+spelling_variant: first
+
+paths:
+  # v2 şeması yeni dosyada; eski build/pipeline.db (pilot 1–2) olduğu gibi duruyor.
+  pipeline_db: build/pipeline_v2.db
+  content_db: dist/content.db
+  # Kalıcı ID kaydı (word/sense/concept/example). Git'e girer; ID'ler asla değişmez/tekrar kullanılmaz.
+  id_registry: data/id_registry.tsv
+  prompts_dir: prompts
+  languages_dir: languages
+
+# ---------------------------------------------------------------- modeller
+# Model adları ve fiyatlar 2026-09-26'da sağlayıcı dokümantasyonundan kontrol edildi:
+#   https://api-docs.deepseek.com/quick_start/pricing
+#   https://developers.openai.com/api/docs/pricing
+# Fiyatlar: USD / 1M token. OpenAI reasoning token'ları output olarak faturalanır.
+providers:
+  deepseek:
+    base_url: https://api.deepseek.com
+    model: deepseek-flash
+    api_key_env: DEEPSEEK_API_KEY
+    json_mode: json_object            # DeepSeek json_schema desteklemiyor; şema yerelde doğrulanır
+    params:
+      temperature: 0.2
+      max_tokens: 1500
+      thinking: {type: disabled}      # düşünme modu kapalı: temperature geçerli olur, daha ucuz
+    pricing: {input: 0.30, cached_input: 0.006, output: 1.20}   # yoğun saat tarifesi
+    offpeak:
+      discount: 0.5                   # indirimli saatlerde yarı fiyat
+      peak_utc: ["01:00-04:00", "06:00-10:00"]
+      weekdays_only: true
+  openai:
+    base_url: https://api.openai.com/v1
+    model: gpt-6-luna
+    api_key_env: OPENAI_API_KEY
+    json_mode: json_schema            # strict structured output
+    params:
+      reasoning_effort: low           # reasoning modellerinde temperature desteklenmeyebilir
+      max_completion_tokens: 4000
+    pricing: {input: 0.10, cached_input: 0.01, output: 0.50}
+  arbiter:
+    provider: openai                  # base_url / anahtar openai'den gelir
+    # Pilot 1'de gpt-6-sol'du ($2/$10, maliyetin %61'i). Kullanıcı isteğiyle en ucuz GPT'ye
+    # geçildi; sadece daha yüksek reasoning ile. Alternatif: provider: deepseek, model: deepseek-v4-pro
+    model: gpt-6-luna
+    params:
+      reasoning_effort: high
+      max_completion_tokens: 8000
+    pricing: {input: 0.10, cached_input: 0.01, output: 0.50}
+
+pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
+merge_role: openai                    # belirsiz sense birleştirmede tek çağrı
+
+prompts:                              # prompt sürümleri (prompts/<ad>.<sürüm>.md)
+  senses_propose: v5                  # v5: çeviri parmak izi tr/de/es/fr, 2 anlamlı örnek
+  senses_merge: v2
+  senses_vote: v4                     # v4: ikincil anlamlarda sıkı keep, phrasal/niş örnekleri
+  senses_arbiter: v1
+  translate: v3                        # v2: örnek cümleyi görür; v3: önce anlamın genel karşılığı, sonra cümleye uyum
+  translate_check: v4
+  translate_arbiter: v3
+  content_generate: v3                # v3: örnek tanımı tekrar etmez, kelime 1 kez, nötr din/siyaset cümlesi serbest
+  content_audit: v3
+  content_arbiter: v3                 # v3: otomatik kontrol hatalarını mutlaka düzeltir, anlamı değiştirmez
+
+llm:
+  max_retries: 5
+  backoff_base_s: 2
+  backoff_max_s: 60
+
+content:
+  max_deterministic_retries: 2        # deterministik kontrol hatasında modele geri dönüş sayısı
+
+run:
+  limit: null                         # pilot için 100
+  concurrency: 16                     # paralel kelime (6 → 10 → 16; 500 kelimede 10 ile hiç 429 gelmedi; gelirse gateway bekleyip tekrar dener)
+  max_cost_usd: 15.0                  # sert bütçe sınırı (bu çalıştırma için); tam çalıştırma tahmini ~$10
+  use_batch_api: false                # henüz desteklenmiyor
+  deepseek_offpeak_only: false        # true: yoğun saatlerde çalıştırmayı reddet
+
+pilot:
+  must_include: [bank, light, match, right, plate, late]
+  # `run --pilot`: pilot 1–2 ile aynı 92 kelime (eski 100 lexeme'in yazılışları)
+  word_list: data/pilot/pilot_words_v1.txt
+
+export:
+  content_version: 1.1.0-en-tr     # dist/content.db → meta.content_version (1.1.0: bulmacalar, karar 59)
+  distinct_primaries: false           # karar 47: kardeş anlamlarda birincil karşılığı zorla farklılaştırma kapalı
+  levels: [A1, A2, B1, B2]            # karar 54: C1 şimdilik content.db'ye girmez (veri pipeline'da üretilir, saklanır);
+                                      # C1'i eklemek için listeye C1 ekleyip `export` çalıştırmak yeter
+
+estimate:                             # maliyet tahmini varsayımları (pilot 1 gerçek değerleri)
+  senses_per_word: 2.2
+  candidates_per_word: 2.6
+  merge_call_rate: 0.4
+  sense_arbiter_rate: 0.10
+  translation_disagree_rate: 0.35
+  translation_arbiter_rate: 0.13
+  deterministic_retry_rate: 0.05
+  audit_fail_rate: 0.06
+  content_arbiter_rate: 0.03
+  reasoning_tokens: {deepseek: 0, openai: 60, arbiter: 600}
+
+# Kabul eşiği (kullanıcı onayı 2026-09-26): CEFR'de ±1 seviye ve çeviride karşılıklı kabul
+# "uyuşma" sayılır; tam eşleşme oranları raporda ayrıca gösterilir.
+acceptance:
+  min_agreement: 0.85

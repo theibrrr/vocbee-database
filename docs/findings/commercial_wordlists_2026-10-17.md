@@ -1,0 +1,182 @@
+# Ticari kullanıma uygun kelime listeleri (A1–C1, 5 hedef dil) — 2026-10-17
+
+> Görev 1 raporu (`docs/task_full_multilang_db.md`). API kullanılmadı, maliyet $0.
+> Kural: uygulamaya giden seçimi belirleyen kaynakta **ticari kullanım serbest** olmalı ve **share-alike olmamalı**.
+> İzin e-postası taslakları: `docs/findings/permission_emails_2026-10-17.md`.
+
+## Özet
+
+1. **DE, ES, FR, TR için ticari kullanıma uygun hazır bir CEFR listesi yok.** Önceki araştırmada elenenlerin hepsi hâlâ uygun değil. Yeni bulunan GerVLPro (Almanca, 2026) lisans belirtmiyor.
+2. **Önerilen yöntem uygulandı ve aday listeleri çıktı:**
+   - Kavram köprüsü (kendi verimiz; seviye CEFR-J'den miras);
+   - lisanslı sıklık: Tatoeba (CC BY) ve Common Voice (CC0);
+   - sözlük doğrulaması: Wikidata Lexemes (CC0) ve Zemberek (Apache 2.0).
+3. **Çekirdek aday sayıları:** TR 10.143, DE 9.163, ES 8.971, FR 8.997. EN için C1 1.500 (Openjam'in yerine).
+   - Hedeflenen 5.000–8.000'in biraz üstünde. Anlam aşaması (iki model oyu) bir kısmını eleyecek.
+4. **Cinsiyet:** Wikidata (CC0), DE/ES/FR isimlerinin %99'unda cinsiyet veriyor (DE 4.920 / 4.943). Artikel için Vikisözlük'e (CC BY-SA) gerek kalmıyor.
+5. **Kullanıcı kararı bekleyenler:**
+   - Common Voice'un Vikipedi cümleleri kullanılsın mı?
+   - Google Books Ngram (~19 GB) indirilsin mi?
+   - C1 kotası ne olsun?
+   - Kuyruk ve çok kelimeli ifadeler ne olsun?
+   - İzin e-postaları gönderilsin mi?
+
+   Hepsi "Açık kararlar" bölümünde.
+
+## 1. Kaynak tablosu (lisanslar birincil kaynaktan, 2026-10-17)
+
+### Kullanılabilir (seçimi belirleyebilir)
+
+| Kaynak | İçerik | Lisans (birincil kaynak) | Diller | Kullanım |
+|---|---|---|---|---|
+| **CEFR-J 1.5** | EN A1–B2 lemma + seviye | Atıfla ticari serbest ([repo](https://github.com/openlanguageprofiles/olp-en-cefrj)) | en | Zaten kullanımda; köprü seviyelerinin kaynağı |
+| **Kendi verimiz** (`pipeline_v2.db` parmak izleri + content.db çevirileri) | EN anlamlarının tr/de/es/fr karşılıkları | Bizim | tr de es fr | Kavram köprüsü: aday listesi ve miras seviye |
+| **Tatoeba** | Öğrenici odaklı cümleler | CC BY 2.0 FR, bir kısmı CC0. [downloads](https://tatoeba.org/en/downloads): "released under CC BY 2.0 FR". [terms](https://tatoeba.org/en/terms_of_use): "not generally opposed to … commercial purposes" | 5 dil | Ana sıklık sinyali (ağırlık 0,5) |
+| **Common Voice cümleleri** | Gönüllü cümleleri + Vikipedi'den seçilmiş cümleler | CC0. [README](https://github.com/common-voice/common-voice): `/server/data` metinleri CC0; `server/data/en/LICENSE` = CC0 1.0. `europarl-*.txt` hariç (indirilmedi) | 5 dil | İkinci sıklık sinyali (ağırlık 0,25) |
+| **Wikidata Lexemes** | Lemma, sözcük türü, cinsiyet, çekimli biçimler | CC0 ([Licensing](https://www.wikidata.org/wiki/Wikidata:Licensing): Lexeme namespace dahil) | de 242k, es 68k, en 99k, fr 31k, tr 2k lexeme | Lemma doğrulama, özel isim ve çekimli biçim ayıklama, cinsiyet |
+| **Zemberek sözlüğü** (zeyrek paketi içinde) | Türkçe kök sözlüğü + özel isim listeleri | Zemberek Apache 2.0, zeyrek MIT | tr (21k isim, 5k sıfat, 3,5k fiil, 61k özel isim) | Türkçe lemma doğrulama ve özel isim ayıklama |
+| **Google Books Ngram 2020** | Kitap 1-gram sıklıkları | CC BY 3.0. [datasetsv3](https://storage.googleapis.com/books/ngrams/books/datasetsv3.html) ve dil sayfaları: "This compilation is licensed under a Creative Commons Attribution 3.0 Unported License" | en, de, es, fr (**tr yok**) | **İndirilmedi** (~19 GB). Karar bekliyor. |
+
+### Uygun değil (yeniden kontrol edildi)
+
+| Kaynak | Durum (2026-10-17) |
+|---|---|
+| CEFRLex: FLELex, ELELex, DAFlex (UCLouvain) | İndirme sayfaları: **CC BY-NC-SA 4.0** (değişmedi). İzin istenebilir: Prof. Thomas François. |
+| Leipzig Corpora Collection | Kullanım şartları: indirmeler CC BY, ama "commercial use … prohibited without the written consent". Sayfa bot korumalı (Anubis), metin arama sonuçlarından doğrulandı. Yazılı izin istenebilir. |
+| Kelly listeleri | DE/ES/FR/TR yok. EN listesi ([ssharoff.github.io/kelly](https://ssharoff.github.io/kelly/)) lisans belirtmiyor; Yunanca ve İsveççe CC BY-NC-SA. |
+| FrequencyWords (OpenSubtitles) | README: "CC-by-sa-4.0 for content". LICENSE dosyası MIT, ama yalnızca kodu kapsıyor. |
+| wordfreq | README: veri CC BY-SA 4.0; güncellenmiyor. Openjam C1 seviyeleri buradan geliyor. |
+| Lexique 4 (fr) | lexique.org: "Partage dans les mêmes conditions 4.0". Bağlantı ise CC BY-NC 4.0'a gidiyor; her iki durumda da uygun değil. |
+| SUBTLEX-DE | CC BY-NC-ND 3.0 (OSF aynası). |
+| DeReWo (IDS Mannheim) | "Freeware değil", eski sürüm CC BY-NC-ND 3.0 DE. |
+| GerVLPro (DE A1–C2, LREC 2026) | [Repo](https://github.com/noahmanu/gervlpro) lisans belirtmiyor, bu yüzden kullanılamaz. Yazarlara sorulabilir. |
+| TS Corpus word list (tr) | Sayfada "MIT" rozeti var. Ama yalnızca kelime biçimleri var (lemma ve seviye yok), indirmek Google girişi istiyor, lisans metni yok. Kullanılmadı. |
+| Goethe, Profile Deutsch, PCIC (Cervantes), Türkçe tez listeleri | Telifli. |
+| UniMorph, Vikisözlük (wiktextract) | CC BY-SA. Daha önce kararlaştırıldığı gibi yalnızca derleme kontrolü için. Cinsiyet artık Wikidata'dan geliyor. |
+| Universal Dependencies (de/fr/es) | Eski sürümlerde çoğu NC; aday üretiminde gerekmedi. |
+
+## 2. Yöntem (uygulandı: `tools/build_candidates.py`)
+
+1. **Köprü** (`tools/bridge_candidates.py`): EN A1–B2 anlamlarının tr/de/es/fr karşılıkları.
+   - Kelime, karşılık olduğu anlamların en düşük seviyesini miras alır.
+   - Köprüdeki "C1" seviyeleri Openjam'den geldiği için seviye miras alınmaz.
+2. **Sıklık:** Tatoeba ve Common Voice'ta simplemma ile lemma sayımı yapılır.
+   - Birleşik skor: milyon başına sıklıkların ağırlıklı geometrik ortalaması.
+   - Sıralama sadece geçerli lemmalar üzerinde yapılır (sözlükte var, özel isim değil, kısaltma değil).
+3. **Seviye çapası:**
+   - Sıklık kovaları EN'in kelime dağılımına göre: A1 970, A2 1.408, B1 2.116, B2 2.188 (content.db).
+   - Köprüdeki kelime kendi köprü seviyesini alır. Sıklık en fazla bir seviye oynatabilir ve sonuç en fazla B2 olur.
+   - Köprüde olmayan kelime sıklık kovasını alır. Bunlar dile özgü kelimeler: DE doch, FR ça, TR birbiri.
+   - **C1:** B2 sınırından sonraki en sık, listede olmayan lemmalar; kota 1.500.
+   - Bu sadece çapa. Son seviyeyi anlam aşamasında iki modelin oyu verir.
+4. **Temizlik:**
+   - Özel isim:
+     - Wikidata ya da Zemberek'te yalnızca proper noun olarak geçiyorsa;
+     - DE dışı dillerde cümle içinde ≥ %60 büyük harfle yazılıyorsa.
+   - Kısaltma ve rakam.
+   - Çekimli biçim: Wikidata'da yalnızca başka bir lemmanın biçimi olarak geçiyor ve simplemma da başka bir lemma veriyorsa.
+   - Ek parçaları (`-a`, `-ir`).
+   - Hiçbir lisanslı kaynağın doğrulamadığı köprü kelimeleri.
+5. **Çekirdek / kuyruk:** köprüde B1–B2 olup lisanslı derlemlerin hiçbirinde sık geçmeyen kelimeler (sıra > C1 bandı) **kuyruk** olarak ayrıldı.
+   - Örnekler: nadir eşanlamlılar ve uzun birleşik kelimeler (Münzprägeanstalt, Servierwagen, admirativamente).
+   - Dosyada `tier=tail` olarak duruyorlar, çekirdek sayıma girmiyorlar.
+6. **Türkçe:**
+   - simplemma fiilleri köke indiriyor (gelmek → gel). Kök, kendi başına bir kelime değilse mastara eşlenir. Örneğin "bile" bilemek'e eşlenmez.
+   - Kesme işaretinden sonraki ekler sayılmıyor (Tom'un → Tom).
+   - Türetilmiş kelimeler (koşucu, gizlenmek) Zemberek kök sözlüğünde yok. Zemberek çözümleyicisi tanıyorsa geçerli sayılır (`derived` bayrağı).
+
+## 3. Aday sayıları (çekirdek, `data/derived/candidates/<dil>.tsv`)
+
+| Hedef | A1 | A2 | B1 | B2 | C1 | Çekirdek | Tek kelime | Çarka uygun (3–7) | Cinsiyetli isim | Kuyruk | Elenen |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| **EN** | (970) | (1.408) | (2.116) | (2.188) | **1.500** | 1.500 yeni | 1.500 | 866 | — | — | — |
+| **TR** | 1.313 | 2.646 | 2.226 | 2.458 | 1.500 | 10.143 | 9.283 | 7.318 | — | 5.108 | 515 |
+| **DE** | 912 | 1.621 | 2.487 | 2.643 | 1.500 | 9.163 | 9.134 | 3.925 | 4.920 / 4.943 | 2.507 | 456 |
+| **ES** | 900 | 1.650 | 2.358 | 2.563 | 1.500 | 8.971 | 8.853 | 4.399 | 5.497 / 5.538 | 1.591 | 573 |
+| **FR** | 897 | 1.641 | 2.346 | 2.613 | 1.500 | 8.997 | 8.784 | 4.595 | 4.206 / 4.232 | 1.810 | 388 |
+
+- EN satırında parantez içindeki sayılar mevcut A1–B2 kelimeleri (değişmez). EN için yeni olan yalnızca C1.
+- Çarka uygunluk: `play_form` uzunluğu 3–7.
+  - TR fiillerinde kök sayılır.
+  - DE'de ß → SS sayılır.
+  - DE'de oran düşük (%43), çünkü birleşik isimler uzun. Karar 58'de beklenen durum; bu kelimeler eşleştirmeye gider.
+- TR çekirdeğinde 860 çok kelimeli ifade var (çoğu "X etmek/olmak"; köprüden A1–A2). Kuyrukta 2.900 tane daha var.
+- Elenenler:
+  - TR: 104 özel isim, 55 büyük harfli, 28 ek, 231 nadir ve sözlükte yok, 91 seviyesiz.
+  - DE: 112 çekimli biçim, 176 nadir ve sözlükte yok.
+  - ES: 228 çekimli biçim, 227 nadir ve sözlükte yok.
+  - FR: 252 çekimli biçim (différents, tué, pouvais).
+
+### Örnekler (rastgele, çekirdek)
+
+- **DE:**
+  - A1: der, Zeit, einmal, Plan, Zahl, fremd, Musiker, Bühne, Toilette.
+  - B1: empfehlen, Behandlung, blöd, Fähre, Spielplatz.
+  - C1: gewissenhaft, Hefe, Doktorarbeit, weiterleiten, Verwechslung.
+- **ES:**
+  - A1: terminar, iglesia, avión, nueve, billete, plátano.
+  - B2: gratuito, ilustrar, pandilla, canguro, secuestrador.
+  - C1: ayuno, adelgazar, quehacer, indiscutible, titanio.
+- **FR:**
+  - A1: ça, porte, naître, pain, poule, banque, riz.
+  - B1: étendre, génie, abri, jeudi, écharpe.
+  - C1: abdominal, harmonieux, cigale, dégénérer, gastronomie.
+- **TR:**
+  - A1: bir, yüz, sorun, asla, yakalamak, boya, tavuk, salata.
+  - B2: taktik, devretmek, biyolog, kızamık, otogar.
+  - C1: kısayol, veresiye, deodorant, koordinat, baltalamak.
+- **EN C1:** spacecraft, render, footage, elevate, ridicule, encompass, censor, velvet, degrade, treason, confiscate, intensify, infrastructure, dismantle.
+  - Openjam C1 ile ortak: 100 kelime (Openjam C1 1.105 kelime).
+  - `pipeline_v2.db`'de C1 anlamı olan 293 kelimenin 97'si yeni listede; bunların anlam önbelleği yeniden kullanılır.
+
+### Görülen gürültü (anlam aşamasında elenir ya da kara listeye girer)
+
+- Seviye mirası bazen fazla düşük. Köprüde A1 gelenler: DE fressen, Johannes; FR frapper. Sebep: EN A1 anlamının ikincil karşılığı. İki modelin oyu ve çapa ±1 kuralı düzeltecek.
+- Kaba/argo kelimeler: ES cojón, FR emmerder. Dil başına `*_game_blocklist.txt` gerekli (Görev 2).
+- Bazı çekimli biçimler kaldı: TR memeliler, sanayii; EN won. Az sayıda; anlam aşamasında `unsuitable` olur.
+- FR'de Wikidata kapsaması zayıf (31k lexeme). Bu yüzden FR'de sözlük katı filtre değil, sadece destek.
+
+## 4. Riskler
+
+| Risk | Değerlendirme | Önlem |
+|---|---|---|
+| Common Voice Vikipedi cümleleri | Mozilla CC0 olarak yayınlıyor. Dayanak "fair use": makale başına en fazla 3 cümle, Mozilla hukuk incelemesi. Biz cümleleri dağıtmıyoruz; sadece kelime sayıyoruz. | Düşük. İstenirse yalnızca gönüllü cümleleri (`sentence-collector`) kullanılır: B2/C1 sıralaması zayıflar. |
+| Köprü seviyelerinin kaynağı | EN seviyeleri CEFR-J (atıfla ticari serbest) + bizim model kararlarımız. | Uygun. CEFR-J atfı zaten var. |
+| simplemma verisi | Kod MIT; sözlükleri farklı açık kaynaklardan derlenmiş. Yalnızca sayımı lemmaya çevirmek için araç. Çıktısı uygulamaya gitmiyor. | Araç olarak kabul (2026-10-15 kararıyla aynı). |
+| Sıklık listesinin sınırlı büyüklüğü | Tatoeba es 443k, tr 750k cümle. C1 bandında sıralama gürültülü. | Google Books Ngram eklenebilir (en/de/es/fr). TR için ek ticari kaynak bulunamadı. |
+| Wikidata çekimli biçim tabloları | CC0; doğrudan dağıtılabilir. | Morfoloji (Görev 2 D4) için UniMorph'a ek olarak da kullanılabilir. |
+
+## 5. Açık kararlar (öneriler)
+
+1. **Common Voice Vikipedi cümleleri:** (a) dahil — **öneri**; (b) sadece gönüllü cümleleri.
+2. **Google Books Ngram** (CC BY 3.0; en 6,4 GB, de 6,2 GB, es 3,2 GB, fr 3,2 GB; akış halinde işlenip ham dosya silinir):
+   - (a) indir; EN C1 ve DE/ES/FR B2–C1 sıralamasına %25 ağırlıkla ekle — **öneri**, ücretsiz ama birkaç saat sürer;
+   - (b) şimdilik gerek yok.
+3. **C1 kotası:** dil başına (a) 1.500 — **öneri**; (b) 1.000; (c) 2.000. Karşılaştırma: Openjam C1 ~1.100 kelime, tam çalıştırma tahmini 300–450 C1 anlam.
+4. **Kuyruk ve TR çok kelimeli ifadeler:**
+   - (a) kuyruk girmez; çok kelimeli ifadeler sadece eşleştirme için çekirdekte kalır — **öneri**;
+   - (b) kuyruk da girer (+1.600–5.100 kelime/dil, maliyet artar).
+5. **İzin e-postaları:**
+   - CEFRLex: (a) gönder — **öneri**, seviye sinyali olarak değerli; beklemeden ilerlenir;
+   - Leipzig: (b) gerek yok; Tatoeba + Common Voice + Ngram yeterli.
+
+## 6. Dosyalar ve komutlar
+
+```bash
+pip install -r requirements-multilang.txt
+python tools/fetch_sources.py tatoeba commonvoice wikidata      # ~1,1 GB (ngram ayrı: ~19 GB)
+python tools/reduce_wikidata_lexemes.py                          # → data/derived/wikidata/ (git'e girmez, 55 MB)
+python tools/reduce_zemberek_lexicon.py                          # → data/derived/lexicon/tr_zemberek.tsv
+python tools/bridge_candidates.py                                # → data/derived/bridge/{tr,de,es,fr}_from_en.tsv
+python tools/build_freq_tatoeba.py en de es fr tr                # → data/derived/freq/<dil>_tatoeba.tsv
+python tools/build_freq_tatoeba.py en de es fr tr --corpus commonvoice
+python tools/build_candidates.py de es fr tr en --c1 1500        # → data/derived/candidates/<dil>.tsv
+```
+
+- Windows'ta `PYTHONIOENCODING=utf-8` gerekli.
+- `SOURCE.json` dosyaları (url, tarih, sha256, lisans): `data/raw/{tatoeba,commonvoice,wikidata}/`.
+- `candidates/<dil>.tsv` sütunları:
+  - `lemma`, `anchor_cefr`, `bridge_cefr`, `freq_cefr`, `freq_rank`;
+  - `pos`, `gender`, `play_len`;
+  - `sources` (bridge/freq), `flags`, `keep`, `tier` (core/tail), `en_senses`.
+- **Uygulamaya atıf (attributions):** Tatoeba (CC BY 2.0 FR) zorunlu. Google Books Ngram (CC BY 3.0) kullanılırsa zorunlu. Common Voice, Wikidata ve Zemberek atıf istemiyor ya da isteğe bağlı; nezaketen eklenmesi önerilir. Openjam ve wordfreq kalkar.
