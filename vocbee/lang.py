@@ -14,6 +14,11 @@ import yaml
 
 from vocbee.config import PROJECT_ROOT
 
+# Shared part-of-speech set (content.db senses.pos). A source that already uses these names needs no pos_map;
+# "unknown" = the source gave no POS (the sense stage picks one).
+COMMON_POS = frozenset({"noun", "verb", "adjective", "adverb", "pronoun", "preposition", "determiner", "conjunction",
+                        "numeral", "modal", "interjection", "particle", "unknown"})
+
 
 @dataclass(frozen=True)
 class LanguageProfile:
@@ -34,6 +39,13 @@ class LanguageProfile:
     verb_definition_prefix: str = ""
     # lemmas that get no senses/content at all (en: the articles a, an, the)
     content_skip: frozenset = frozenset()
+    # decision 58 — wheel/grid form: letter map (fr é → e, de ß → ss), Turkish verb stems (gelmek → GEL)
+    play_map: dict[str, str] = field(default_factory=dict)
+    verb_strip_suffixes: tuple[str, ...] = ()
+    # German: nouns are written with a capital letter, so a capital does not mean a proper noun
+    nouns_capitalized: bool = False
+    # punctuation allowed inside a lemma (fr peut-être, aujourd'hui; de E-Mail); such words never go on the wheel
+    lemma_punct: str = ""
 
     def lower(self, text: str) -> str:
         return "".join(self.lower_map.get(ch, ch.lower()) for ch in text)
@@ -54,8 +66,32 @@ class LanguageProfile:
     def only_alphabet(self, word: str) -> bool:
         return bool(word) and all(ch in self.alphabet for ch in word)
 
+    def lemma_chars_ok(self, word: str) -> bool:
+        """A dictionary lemma may use the alphabet, the extra letters (ß, é, â …) and mapped letters."""
+        allowed = set(self.alphabet) | set(self.extra_letters) | set(self.play_map)
+        w = "".join(ch for ch in self.lower(word) if ch not in self.lemma_punct)
+        return bool(w) and all(ch in allowed for ch in w)
+
+    def play_form(self, lemma: str, pos: set[str] | frozenset[str] | tuple = (), min_len: int = 3,
+                  max_len: int = 7) -> str | None:
+        """Upper-case wheel/grid form (content.db words.play_form), None if it does not fit the wheel.
+        fr café → CAFE, de heißen → HEISSEN, es mañana → MAÑANA, tr gelmek (verb) → GEL."""
+        if not lemma or " " in lemma or "-" in lemma or "'" in lemma or "’" in lemma:
+            return None
+        w = self.lower(lemma)
+        if self.verb_strip_suffixes and "verb" in pos:
+            for suf in self.verb_strip_suffixes:
+                if w.endswith(suf) and len(w) > len(suf):
+                    w = w[: -len(suf)]
+                    break
+        w = "".join(self.play_map.get(ch, ch) for ch in w)
+        if not (min_len <= len(w) <= max_len) or not all(ch in self.alphabet for ch in w):
+            return None
+        return self.upper(w)
+
     def normalize_pos(self, pos: str) -> str | None:
-        return self.pos_map.get(pos.strip().lower())
+        p = pos.strip().lower()
+        return self.pos_map.get(p) or (p if p in COMMON_POS else None)
 
     def letters(self, word: str) -> Counter:
         return Counter(self.lower(word))
@@ -98,4 +134,8 @@ def _load(code: str, languages_dir: str) -> LanguageProfile:
         spelling_ise_stems={k.lower(): v for k, v in ((d.get("spelling") or {}).get("ise_stems") or {}).items()},
         verb_definition_prefix=str((d.get("definition") or {}).get("verb_prefix") or ""),
         content_skip=frozenset(str(w).lower() for w in (d.get("content_skip") or [])),
+        play_map={**((d.get("play") or {}).get("map") or {}), **((d.get("play") or {}).get("map_extra") or {})},
+        verb_strip_suffixes=tuple((d.get("play") or {}).get("verb_strip_suffixes") or ()),
+        nouns_capitalized=bool(d.get("nouns_capitalized", False)),
+        lemma_punct=str(d.get("lemma_punct") or ""),
     )

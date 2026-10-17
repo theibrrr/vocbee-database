@@ -1,10 +1,12 @@
 from vocbee.sources.base import RawEntry, SourceAdapter
+from vocbee.sources.candidates import CandidatesAdapter
 from vocbee.sources.cefrj import CefrjAdapter
 from vocbee.sources.openjam import OpenjamAdapter
 
 ADAPTERS: dict[str, type] = {
     "cefrj": CefrjAdapter,
     "openjam": OpenjamAdapter,
+    "candidates": CandidatesAdapter,
 }
 
 

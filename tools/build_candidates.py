@@ -311,7 +311,8 @@ def build(lang: str, c1_quota: int) -> dict:
             b = r["min_cefr"]
             if b not in LEVELS[:4]:  # C1 in the bridge came from Openjam (not licensed): no level inherited
                 b = None
-            raw = r["lemma"]
+            raw = r["lemma"].replace("_", " ").strip()  # fingerprints sometimes use snake_case (faire_un_pas)
+            raw = " ".join(raw.split())
             if lang == "fr" and " " in raw:
                 raw = FR_ELISION.sub(r"\1'", raw)  # être d accord → être d'accord
             w = resolve(base_verb(raw, lang) or raw)
@@ -583,7 +584,30 @@ def main() -> int:
     a = ap.parse_args()
     for lang in a.langs:
         summary(build(lang, a.c1), a.samples)
+    write_source_meta()
     return 0
+
+
+def write_source_meta() -> None:
+    """data/derived/candidates/SOURCE.json — provenance for `ingest` (vocbee/sources/candidates.py)."""
+    import hashlib  # noqa: PLC0415
+    import json  # noqa: PLC0415
+    from datetime import datetime, timezone  # noqa: PLC0415
+    d = DER / "candidates"
+    files = {}
+    for p in sorted(d.glob("*.tsv")):
+        files[p.name] = {"sha256": hashlib.sha256(p.read_bytes()).hexdigest(), "bytes": p.stat().st_size}
+    meta = {
+        "source": "candidates",
+        "built_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "tool": "tools/build_candidates.py",
+        "license": ("Own selection (decision 61). Inputs: concept bridge (own data; levels from CEFR-J 1.5, citation "
+                    "required), Tatoeba (CC BY 2.0 FR), Mozilla Common Voice sentences (CC0), Google Books Ngram "
+                    "2020 (CC BY 3.0), Wikidata Lexemes (CC0), Zemberek lexicon (Apache 2.0). No share-alike input."),
+        "report": "docs/findings/commercial_wordlists_2026-10-17.md",
+        "files": files,
+    }
+    (d / "SOURCE.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

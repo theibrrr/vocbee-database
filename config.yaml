@@ -2,6 +2,17 @@
 languages:
   target: en
   natives: [tr]
+
+# Çok hedefli çalışma (karar 60): `python -m vocbee --target <dil> <komut>`. Her hedefin kendi çalışma DB'si,
+# ana dilleri ve parmak izi dilleri var. --target verilmezse yukarıdaki tek hedefli ayarlar (en, tr) kullanılır.
+# EN'in DB'si eski pipeline_v2.db (LLM önbelleği orada; adı değişmez). Parmak izinde zorunlu dil: EN hedefinde
+# tr (karar 36); diğer hedeflerde en — kavram anahtarları İngilizce, İngilizce ayırıyorsa iki ayrı anlamdır.
+targets:
+  en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr]}
+  tr: {pipeline_db: build/pipeline_tr.db, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en]}
+  de: {pipeline_db: build/pipeline_de.db, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en]}
+  es: {pipeline_db: build/pipeline_es.db, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en]}
+  fr: {pipeline_db: build/pipeline_fr.db, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en]}
 cefr_levels: [A1, A2, B1, B2, C1]
 
 limits:
@@ -46,12 +57,31 @@ sources:
       levels: [A1, A2, B1, B2]
     - name: openjam
       adapter: openjam
-      # Test aşaması: kullanıcı kararıyla açık (2026-09-26). Seviye = sıklık sırası kovası;
-      # lisans notu için bkz. docs/decisions.md. Sadece C1 alınır, A1–B2'de CEFR-J esastır.
-      enabled: true
+      # Karar 60/61: kapandı (seviyeleri wordfreq CC BY-SA kökenli). Yerine candidates_en_c1.
+      # Not: pipeline_v2.db'de Openjam'den gelmiş C1 kelimeleri duruyor; ingest silmez (orphan uyarısı verir).
+      enabled: false
       path: data/raw/openjam/words_en.json
       levels: [C1]
       reject_inflections: true        # küratörsüz kaynak: 'promising'/verb gibi çekimli halleri ele
+    - name: candidates_en_c1
+      adapter: candidates             # karar 61: lisanslı sıklık (Tatoeba + Common Voice + Google Ngram), CEFR-J dışı
+      enabled: true
+      path: data/derived/candidates/en.tsv
+      levels: [C1]
+      reject_inflections: true
+  # Yeni hedef diller (karar 61): tools/build_candidates.py çıktısı, sadece tier=core; seviye = çapa
+  tr:
+    - {name: candidates_tr, adapter: candidates, enabled: true, path: data/derived/candidates/tr.tsv,
+       levels: [A1, A2, B1, B2, C1], allow_multiword: true}
+  de:
+    - {name: candidates_de, adapter: candidates, enabled: true, path: data/derived/candidates/de.tsv,
+       levels: [A1, A2, B1, B2, C1], allow_multiword: true}
+  es:
+    - {name: candidates_es, adapter: candidates, enabled: true, path: data/derived/candidates/es.tsv,
+       levels: [A1, A2, B1, B2, C1], allow_multiword: true}
+  fr:
+    - {name: candidates_fr, adapter: candidates, enabled: true, path: data/derived/candidates/fr.tsv,
+       levels: [A1, A2, B1, B2, C1], allow_multiword: true}
 
 # Yazım varyantları ("color/colour"): hangi varyant lemma olsun?
 #   first = kaynakta ilk geçen geçerli varyant (CEFR-J'de ABD yazımı) — karar: ABD yazımı

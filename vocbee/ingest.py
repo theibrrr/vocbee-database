@@ -44,18 +44,27 @@ def _is_abbreviation_form(v: str) -> bool:
     return "." in v or (len(v) >= 2 and v.isupper())
 
 
-def classify_variant(v: str, lang: LanguageProfile, abbrev_forms: set[str]) -> str | None:
-    """Return a rejection reason for a single spelling, or None if it is a valid lemma."""
+def _noun_caps_only(v: str, lang: LanguageProfile) -> bool:
+    """German capitalization: only the first letter of each word / hyphen part may be upper case."""
+    return all(seg[1:] == lang.lower(seg[1:]) for seg in v.replace("-", " ").split())
+
+
+def classify_variant(v: str, lang: LanguageProfile, abbrev_forms: set[str],
+                     allow_multiword: bool = False) -> str | None:
+    """Return a rejection reason for a single spelling, or None if it is a valid lemma.
+    allow_multiword (source option): fixed expressions are kept for the matching game (tr yardım etmek)."""
     if not v:
         return R_EMPTY
-    if any(ch.isspace() for ch in v):
+    parts = v.split()
+    if len(parts) > 1 and not allow_multiword:
         return R_MULTIWORD
     if _is_abbreviation_form(v):
         return R_ABBREVIATION
-    if v != lang.lower(v):
-        return R_PROPER_NOUN
-    if not lang.only_alphabet(v):
-        return R_NON_ALPHA
+    if v != lang.lower(v) and not (lang.nouns_capitalized and _noun_caps_only(v, lang)):
+        return R_PROPER_NOUN   # de: "Tisch", "E-Mail", "Rad fahren" are fine; "GmbH" is not
+    for part in parts:
+        if not lang.lemma_chars_ok(part.replace("'", "").replace("’", "") if len(parts) > 1 else part):
+            return R_NON_ALPHA
     if v in abbrev_forms:
         # e.g. "am" in "a.m./A.M./am/AM" — the lower-case form of an abbreviation
         return R_ABBREVIATION
@@ -70,7 +79,8 @@ class HeadwordResult:
     detail: str | None = None
 
 
-def normalize_headword(raw: str, lang: LanguageProfile, strategy: str = "first") -> HeadwordResult:
+def normalize_headword(raw: str, lang: LanguageProfile, strategy: str = "first",
+                       allow_multiword: bool = False) -> HeadwordResult:
     """'color/colour' -> lemma 'color', variants ('colour',).
 
     Slash-separated spellings are alternatives. The lemma is the first valid
@@ -87,7 +97,7 @@ def normalize_headword(raw: str, lang: LanguageProfile, strategy: str = "first")
     valid: list[str] = []
     reasons: list[tuple[str, str]] = []
     for p in parts:
-        reason = classify_variant(p, lang, abbrev_forms)
+        reason = classify_variant(p, lang, abbrev_forms, allow_multiword)
         if reason is None:
             if p not in valid:
                 valid.append(p)
@@ -131,14 +141,16 @@ def build_candidates(
     inflection_sources: set[str] | None = None,
     blocked_forms: dict[str, list[str]] | None = None,
 ) -> tuple[dict[tuple[str, str], Candidate], list[Rejection], int]:
-    """entries: (raw entry, allowed CEFR levels for that source).
+    """entries: (raw entry, allowed CEFR levels for that source[, source options dict]).
 
     Returns (candidates keyed by (lemma, pos), rejections, merged_duplicates)."""
     candidates: dict[tuple[str, str], Candidate] = {}
     rejections: list[Rejection] = []
     merged = 0
 
-    for e, allowed_levels in entries:
+    for item in entries:
+        e, allowed_levels = item[0], item[1]
+        opts = item[2] if len(item) > 2 else {}
         def reject(reason: str, detail: str | None = None) -> None:
             rejections.append(Rejection(e.source, lang.code, e.headword, e.pos, e.cefr, reason, detail))
 
@@ -153,7 +165,7 @@ def build_candidates(
         if pos is None:
             reject(R_UNKNOWN_POS, e.pos)
             continue
-        hw = normalize_headword(e.headword, lang, strategy)
+        hw = normalize_headword(e.headword, lang, strategy, bool(opts.get("allow_multiword")))
         if hw.lemma is None:
             reject(hw.reason or R_EMPTY, hw.detail)
             continue
@@ -250,6 +262,12 @@ class IngestResult:
     warnings: list[str]
 
 
+def fits_wheel(lang: LanguageProfile, lemma: str, pos: set[str], cfg: Config) -> bool:
+    """The wheel uses play_form (decision 58): fr café → CAFE, tr gelmek (verb) → GEL. Same as the old
+    alphabet + length test for English."""
+    return lang.play_form(lemma, pos, cfg.word_min_len, cfg.word_max_len) is not None
+
+
 def _now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -265,7 +283,7 @@ def _upsert_words(conn: sqlite3.Connection, lang_code: str, lang: LanguageProfil
     for lemma in sorted(by_lemma):
         cs = sorted(by_lemma[lemma], key=lambda c: (level_index(c.source_cefr), c.pos))
         pos_list = [{"pos": c.pos, "source_cefr": c.source_cefr} for c in cs]
-        game_ok = int(lang.is_game_word(lemma, cfg.word_min_len, cfg.word_max_len))
+        game_ok = int(fits_wheel(lang, lemma, {c.pos for c in cs}, cfg))
         conn.execute(
             """INSERT INTO words(lang, lemma, source_cefr, pos_list, game_length_ok, created_at)
                VALUES (?,?,?,?,?,?)
@@ -304,8 +322,9 @@ def run_ingest(cfg: Config, conn: sqlite3.Connection, lang_code: str | None = No
             warnings.append(f"{s['name']}: sha256 SOURCE.json ile uyuşmuyor (dosya değişmiş olabilir)")
         allowed = [lv for lv in s.get("levels", cfg.cefr_levels) if lv in scope]
         adapter = get_adapter(s["adapter"])
+        opts = {"allow_multiword": bool(s.get("allow_multiword"))}
         for e in adapter.read(path, s["name"]):
-            entries.append((e, allowed))
+            entries.append((e, allowed, opts))
         source_rows.append((s["name"], lang_code, str(path.relative_to(cfg.root)) if path.is_relative_to(cfg.root) else str(path),
                             meta.get("url"), meta.get("license"), sha, meta.get("downloaded_at")))
 
@@ -334,7 +353,7 @@ def run_ingest(cfg: Config, conn: sqlite3.Connection, lang_code: str | None = No
         word_ids = _upsert_words(conn, lang_code, lang, candidates, cfg, now)
         for key in sorted(candidates):
             c = candidates[key]
-            game_ok = int(lang.is_game_word(c.lemma, cfg.word_min_len, cfg.word_max_len))
+            game_ok = int(fits_wheel(lang, c.lemma, {c.pos}, cfg))
             conn.execute(
                 """INSERT INTO lexemes(word_id, lang, lemma, pos, source_cefr, variants, game_length_ok, created_at)
                    VALUES (?,?,?,?,?,?,?,?)
@@ -382,6 +401,6 @@ def run_ingest(cfg: Config, conn: sqlite3.Connection, lang_code: str | None = No
         merged_duplicates=merged,
         rejections_by_reason=dict(sorted(reasons.items(), key=lambda kv: -kv[1])),
         by_level=dict(sorted(by_level.items())),
-        game_length_ok=sum(lang.is_game_word(c.lemma, cfg.word_min_len, cfg.word_max_len) for c in candidates.values()),
+        game_length_ok=sum(fits_wheel(lang, c.lemma, {c.pos}, cfg) for c in candidates.values()),
         warnings=warnings,
     )

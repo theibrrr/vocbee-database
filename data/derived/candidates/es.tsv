@@ -787,7 +787,7 @@ tela	A1	A1	A2	2368	noun	f	4	bridge,freq		1	core	cloth:fabric_material@A1 | mater
 araña	A1	A1	A2	2369	noun	f	5	bridge,freq		1	core	spider:eight_legged_creature@A1
 Turquía	A1	A1			proper_noun		7	bridge	proper_noun	0		turkey:country@A1
 abuela	A1	A1				f	6	bridge	not_in_lexemes,gender_corpus	1	core	grandma:grandmother@A1 | grandmother:parent_of_parent@A1 | granny:grandmother@A2
-acabar_de	A1	A1					8	bridge	not_in_lexemes,no_freq	0		just:a_moment_ago@A1
+acabar de	A1	A1					0	bridge	multiword	1	core	just:a_moment_ago@A1
 afuera	A1	A1			adverb,interjection		6	bridge	no_freq	1	core	out:outside@A1 | outside:not_inside@A1 | outdoors:outside_open_air@B1
 alegre	A1	A1				f	6	bridge	not_in_lexemes,gender_corpus	1	core	merry:cheerful@A1 | cheerful:happy_mood@B1 | sunny:cheerful@B1 | bright:cheerful@B2
 algunos	A1	A1					7	bridge	not_in_lexemes,inflected_form,no_freq	0		some:unspecified_quantity@A1 | some:unspecified_quantity_pronoun@A1 | few:some_but_not_many@B1
@@ -814,7 +814,7 @@ computadora	A1	A1			noun	f	11	bridge	no_freq	1	core	computer:electronic_machine@
 corte de pelo	A1	A1					0	bridge	multiword	1	core	haircut:cutting_hair@A1
 cualquier	A1	A1			adjective		9	bridge	no_freq	1	core	any:no_matter_which@A1 | anywhere:in_any_place@A2 | whatever:any_kind_of@A2 | whatever:anything_at_all@B1
 cuán	A1	A1					4	bridge	not_in_lexemes	1	core	how:degree_extent@A1
-dar_un_paso	A1	A1					9	bridge	not_in_lexemes,no_freq	0		step:move_foot@A1
+dar un paso	A1	A1					0	bridge	multiword	1	core	step:move_foot@A1
 de quién	A1	A1					0	bridge	multiword	1	core	whose:possessive_question@A1
 deberes	A1	A1					7	bridge	not_in_lexemes,inflected_form,no_freq	0		homework:school_homework@A1 | assignment:school_homework@A2
 dejar caer	A1	A1			other:Q10976085		0	bridge	multiword	1	core	drop:fall@A1
@@ -900,7 +900,7 @@ té	A1	A1			noun	m	2	bridge		1	core	tea:drink@A1
 tía	A1	A1				f	3	bridge	not_in_lexemes,gender_corpus	1	core	aunt:parent_sister_or_uncle_wife@A1
 tímido	A1	A1					6	bridge	not_in_lexemes	1	core	shy:timid@A1
 tú	A1	A1			other:Q468801		2	bridge		1	core	you:person_addressed@A1
-una_vez	A1	A1					6	bridge	not_in_lexemes,no_freq	0		once:one_time@A1
+una vez	A1	A1			other:Q5978303		0	bridge	multiword	1	core	once:one_time@A1
 unir	A1	A1			verb		4	bridge	capitalized	0		join:become_member@A1 | unify:become_one@B1
 vacaciones	A1	A1					10	bridge	not_in_lexemes	1	core	holiday:time_off@A1 | vacation:time_off@A1
 vale	A1	A1					4	bridge	not_in_lexemes,inflected_form,no_freq	0		okay:agreeing@A1 | alright:expression_agreement@A2 | worth:value_in_money@B1
@@ -2467,7 +2467,7 @@ estornudo	A2	A2				m	9	bridge	not_in_lexemes,gender_corpus	1	core	sneeze:sneeze@
 faltante	A2	A2					8	bridge	not_in_lexemes	1	core	missing:not_included@A2
 fascinante	A2	A2					10	bridge	not_in_lexemes	1	core	fascinating:extremely_interesting@A2
 frito	A2	A2			noun	m	5	bridge	no_freq	1	core	fried:cooked_in_oil@A2
-fuego_artificial	A2	A2					15	bridge	not_in_lexemes,no_freq	0		firework:explosive_display@A2
+fuego artificial	A2	A2			other:Q29888377		0	bridge	multiword	1	core	firework:explosive_display@A2
 gafas de sol	A2	A2					0	bridge	multiword	1	core	sunglasses:dark_eyewear@A2
 gastos de envío	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	shipping:charge_for_delivery@A2
 gatear	A2	A2					6	bridge	not_in_lexemes	1	core	crawl:move_on_hands_knees@A2
@@ -2499,7 +2499,7 @@ levantado	A2	A2					9	bridge	not_in_lexemes,inflected_form,no_freq	0		up:awake_o
 librero	A2	A2					7	bridge	not_in_lexemes	1	core	bookcase:furniture_for_books@A2
 libro de lectura	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	reader:school_book@A2
 libro de texto	A2	A2					0	bridge	multiword	1	core	textbook:school_book@A2
-lugar_de_interés	A2	A2					14	bridge	not_in_lexemes,no_freq	0		sight:famous_place@A2
+lugar de interés	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	sight:famous_place@A2
 luz del día	A2	A2					0	bridge	multiword	1	core	daylight:natural_light@A2
 luz del sol	A2	A2					0	bridge	multiword	1	core	sunlight:natural_light@A2
 lámpara	A2	A2				f	7	bridge	not_in_lexemes,gender_corpus	1	core	lamp:light_fixture@A2
@@ -2565,14 +2565,13 @@ rombo	A2	A2				m	5	bridge	not_in_lexemes,gender_corpus	1	core	diamond:rhombus_sh
 ropa interior	A2	A2			other:Q29888377		0	bridge	multiword	1	core	underwear:clothing_worn_under@A2
 rá	A2	A2					2	bridge	not_in_lexemes,blocklist	0		shall:future_prediction@A2
 salado	A2	A2			adjective,noun		6	bridge	no_freq	1	core	salty:tasting_of_salt@A2
-saltar_cuerda	A2	A2					12	bridge	not_in_lexemes,no_freq	0		skip:jump_over_rope@A2
+saltar cuerda	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	skip:jump_over_rope@A2
 se	A2	A2			other:Q1989081		2	bridge	no_freq	1	core	herself:reflexive_own@A2 | himself:reflexive_male@A2 | itself:reflexive_thing@A2 | themselves:reflexive_pronoun@A2
 secador	A2	A2				m	7	bridge	not_in_lexemes,gender_corpus	1	core	hairdryer:hair_drying_device@A2
 sediento	A2	A2					8	bridge	not_in_lexemes	1	core	thirsty:needing_drink@A2
 separado	A2	A2					8	bridge	not_in_lexemes,inflected_form,no_freq	0		apart:separated@A2 | separate:not_joined@A2
 separados	A2	A2					9	bridge	not_in_lexemes,inflected_form,no_freq	0		apart:separated@A2
 si no	A2	A2			other:Q5978305		0	bridge	multiword	1	core	else:otherwise@A2 | or:otherwise@A2
-si_no	A2	A2					4	bridge	not_in_lexemes,no_freq	0		else:otherwise@A2 | otherwise:if_not@B1
 silla de ruedas	A2	A2					0	bridge	multiword	1	core	wheelchair:mobility_chair@A2
 sillón	A2	A2				m	6	bridge	not_in_lexemes,gender_corpus	1	core	armchair:comfortable_chair@A2
 sin embargo	A2	A2			adverb		0	bridge	multiword	1	core	however:nevertheless@A2 | nevertheless:despite_that@B1 | nonetheless:in_spite_of_that@B1 | still:nevertheless@B2
@@ -5050,8 +5049,8 @@ competidor	B1	B1				m	10	bridge	not_in_lexemes,gender_corpus	1	tail	competitor:r
 comportar	B1	B1					9	bridge	not_in_lexemes	1	tail	act:behave@B1 | behave:act_in_a_way@B1
 comprador	B1	B1				m	9	bridge	not_in_lexemes,gender_corpus	1	tail	buyer:purchaser@B1
 con curiosidad	B1	B1					0	bridge	multiword	1	tail	curiously:with_interest@B1
+con firmeza	B1	B1					0	bridge	multiword	1	tail	firmly:with_certainty@B1
 con gas	B1	B1					0	bridge	multiword	1	tail	sparkling:fizzy_drink@B1
-con_firmeza	B1	B1					10	bridge	not_in_lexemes,no_freq	0		firmly:with_certainty@B1
 conmocionado	B1	B1					12	bridge	not_in_lexemes,inflected_form,no_freq	0		shocked:surprised_upset@B1 | shaken:emotionally_upset@B2
 consonante	B1	B1				f	10	bridge	not_in_lexemes,gender_corpus	1	tail	consonant:letter@B1 | consonant:speech_sound@B1
 contraseña	B1	B1				f	10	bridge	not_in_lexemes,gender_corpus	1	tail	password:secret_access_code@B1
@@ -5074,7 +5073,6 @@ de moda	B1	B1					0	bridge	multiword	1	tail	fashionable:stylish_trendy@B1 | hot:
 de otro modo	B1	B1					0	bridge	multiword	1	tail	otherwise:in_other_ways@B1
 de pago	B1	B1					0	bridge	multiword	1	tail	paid:costs_money@B1
 de por vida	B1	B1			other:Q12734432,other:Q5978303		0	bridge	multiword	1	tail	lifelong:lasting_all_life@B1
-de_otro_modo	B1	B1					10	bridge	not_in_lexemes,no_freq	0		otherwise:in_other_ways@B1
 debilitado	B1	B1					10	bridge	not_in_lexemes,inflected_form,no_freq	0		unfit:physical_unfitness@B1
 del noreste	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	northeast:toward_northeast@B1
 del noroeste	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	northwest:coming_from_direction@B1
@@ -5173,7 +5171,7 @@ grasiento	B1	B1					9	bridge	not_in_lexemes	1	tail	oily:greasy_skin@B1
 gráficos	B1	B1					8	bridge	not_in_lexemes,inflected_form,no_freq	0		graphics:visual_images@B1
 gustito	B1	B1					7	bridge	not_in_lexemes	1	tail	treat:something_special@B1
 habitación libre	B1	B1					0	bridge	multiword	1	tail	vacancy:empty_room@B1
-hacer_cola	B1	B1					9	bridge	not_in_lexemes,no_freq	0		queue:line_of_people@B1
+hacer cola	B1	B1					0	bridge	multiword	1	tail	queue:line_of_people@B1
 hacia afuera	B1	B1					0	bridge	multiword	1	tail	outward:toward_outside@B1
 hacia arriba	B1	B1					0	bridge	multiword	1	tail	upward:toward_higher_position@B1 | skyward:toward_the_sky@B2
 hacia fuera	B1	B1					0	bridge	multiword	1	tail	outward:toward_outside@B1
@@ -5230,8 +5228,8 @@ ninguna parte	B1	B1					0	bridge	multiword	1	tail	nowhere:no_place@B1
 ningún lugar	B1	B1					0	bridge	multiword	1	tail	nowhere:no_place@B1
 nivelado	B1	B1					8	bridge	not_in_lexemes,inflected_form,no_freq	0		level:flat_or_even@B1
 niñera	B1	B1				f	6	bridge	not_in_lexemes,gender_corpus	1	tail	babysitter:child_carer@B1
+no deseado	B1	B1					0	bridge	multiword	1	tail	unwanted:not_wanted@B1
 no relacionado	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	unrelated:not_connected@B1
-no_deseado	B1	B1					9	bridge	not_in_lexemes,no_freq	0		unwanted:not_wanted@B1
 noroccidental	B1	B1					13	bridge	not_in_lexemes	1	tail	northwestern:northwest_direction@B1
 nororiental	B1	B1					11	bridge	not_in_lexemes	1	tail	northeast:toward_northeast@B1 | northeastern:northeastern_region@B1
 novato	B1	B1				m	6	bridge	not_in_lexemes,gender_corpus	1	tail	freshman:first_year_student@B1 | newcomer:beginner_member@B1 | rookie:inexperienced_person@B2
@@ -5263,16 +5261,15 @@ planchado	B1	B1					9	bridge	not_in_lexemes	1	tail	ironing:pressing_clothes@B1
 poco claro	B1	B1					0	bridge	multiword	1	tail	unclear:not_understandable@B1
 poco hecho	B1	B1					0	bridge	multiword	1	tail	rare:lightly_cooked@B1
 poco profundo	B1	B1					0	bridge	multiword	1	tail	shallow:not_deep@B1
-poco_hecho	B1	B1					9	bridge	not_in_lexemes,no_freq	0		rare:lightly_cooked@B1
 podrido	B1	B1			adjective		7	bridge	no_freq	1	tail	rotten:decayed@B1
 politizado	B1	B1					10	bridge	not_in_lexemes,inflected_form,no_freq	0		political:interested_in_politics@B1
 polo	B1	B1				m	4	bridge	not_in_lexemes,gender_corpus	1	tail	pole:opposite_end@B1 | polo:polo_shirt@B1 | polo:horseback_ball_sport@B2
 poner en peligro	B1	B1					0	bridge	multiword	1	tail	endanger:put_at_risk@B1 | jeopardize:put_at_risk@B2
 por alguna razón	B1	B1					0	bridge	multiword	1	tail	somehow:for_unknown_reason@B1
+por aquí	B1	B1					0	bridge	multiword	1	tail	about:in_places_around@B1
 por ciento	B1	B1					0	bridge	multiword	1	tail	percent:one_in_hundred@B1
 por consiguiente	B1	B1					0	bridge	multiword	1	tail	consequently:as_a_result@B1
 por todo	B1	B1					0	bridge	multiword	1	tail	across:throughout_an_area@B1 | throughout:all_parts_of_place@B1
-por_aquí	B1	B1					7	bridge	not_in_lexemes,no_freq	0		about:in_places_around@B1
 productos	B1	B1					9	bridge	not_in_lexemes,inflected_form,no_freq	0		goods:merchandise@B1
 prohibido	B1	B1					9	bridge	not_in_lexemes,inflected_form	0		forbidden:not_allowed@B1
 prometedor	B1	B1					10	bridge	not_in_lexemes	1	tail	encouraging:promising_sign@B1 | bright:cheerful@B2 | hopeful:promising@B2 | promising:likely_to_succeed@B2 | rosy:promising@B2
@@ -5290,7 +5287,6 @@ ralo	B1	B1					4	bridge	not_in_lexemes	1	tail	thin:sparse@B1
 rayo de sol	B1	B1					0	bridge	multiword	1	tail	sunbeam:ray_of_sunlight@B1
 recién llegado	B1	B1					0	bridge	multiword	1	tail	newcomer:recent_arrival@B1 | latecomer:recent_joiner@B2
 recién nacido	B1	B1					0	bridge	multiword	1	tail	newborn:recently_born@B1
-recién_llegado	B1	B1					13	bridge	not_in_lexemes,no_freq	0		newcomer:recent_arrival@B1
 relajante	B1	B1					9	bridge	not_in_lexemes	1	tail	relaxing:calming@B1
 rellano	B1	B1					7	bridge	not_in_lexemes	1	tail	landing:stairway_landing@B1
 reloj de sol	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	sundial:time_device@B1
@@ -5321,7 +5317,6 @@ sin aliento	B1	B1					0	bridge	multiword	1	tail	breathless:out_of_breath@B1
 sin dinero	B1	B1					0	bridge	multiword	1	tail	penniless:having_no_money@B1
 sin hogar	B1	B1					0	bridge	multiword	1	tail	homeless:without_home@B1
 sin procesar	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	raw:unprocessed@B1
-sin_dinero	B1	B1					9	bridge	not_in_lexemes,no_freq	0		penniless:having_no_money@B1
 sinhogar	B1	B1					8	bridge	not_in_lexemes,no_freq	0		homeless:without_home@B1
 sobrina	B1	B1			noun	f	7	bridge	no_freq	1	tail	niece:sibling_daughter@B1
 socorrista	B1	B1					10	bridge	not_in_lexemes	1	tail	lifeguard:lifeguard@B1
@@ -5348,7 +5343,7 @@ tartamudear	B1	B1					11	bridge	not_in_lexemes	1	tail	stumble:speak_with_errors@
 tejer	B1	B1					5	bridge	not_in_lexemes	1	tail	knit:make_fabric@B1
 telecomunicaciones	B1	B1					18	bridge	not_in_lexemes,inflected_form,no_freq	0		telecommunications:telecommunications_systems@B1
 templado	B1	B1					8	bridge	not_in_lexemes,inflected_form,no_freq	0		mild:gentle_weather@B1 | temperate:mild_climate@B2
-tener_intención	B1	B1					14	bridge	not_in_lexemes,no_freq	0		mean:intend@B1
+tener intención	B1	B1					0	bridge	multiword	1	tail	mean:intend@B1
 tenso	B1	B1					5	bridge	not_in_lexemes	1	tail	tense:nervous_anxious@B1 | stiff:formal_unfriendly@B2
 terco	B1	B1					5	bridge	not_in_lexemes	1	tail	stubborn:refusing_to_change@B1
 texto manuscrito	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	handwriting:writing_by_hand@B1
@@ -8847,7 +8842,7 @@ apreciativo	B2	B2	C1+	24058	adjective		11	bridge		1	tail	appreciative:showing_en
 limitadamente	B2	B2	C1+	24074	adverb		13	bridge		1	tail	narrowly:limited_scope@B2
 sonajero	B2	A2	C1+	24174	noun	m	8	bridge		1	core	rattle:baby_toy@A2
 cartear	B2	B2	C1+	24414	verb		7	bridge		1	tail	correspond:exchange_messages@B2
-marcapáginas	B2	B2	C1+	24547	noun	m	12	bridge		1	tail	bookmark:page_marker@B2
+marcapáginas	B2	B2	C1+	24545	noun	m	12	bridge		1	tail	bookmark:page_marker@B2
 apaisado	B2	B1	C1+	24847	adjective		8	bridge		1	tail	landscape:horizontal_format@B1
 resumidamente	B2	B1	C1+	25096	adverb		13	bridge		1	tail	briefly:in_few_words@B1
 glamoroso	B2	B2	C1+	25476	adjective		9	bridge		1	tail	glamorous:glamorous_attractive_stylish@B2
@@ -8863,7 +8858,7 @@ rúcula	B2	B2	C1+	27786	noun	f	6	bridge		1	tail	rocket:leafy_vegetable@B2
 contraargumento	B2	B2	C1+	27790	noun	m	15	bridge		1	tail	counter:opposing_response@B2
 improvisadamente	B2	B2	C1+	28257	adverb		16	bridge		1	tail	offhand:without_preparation@B2
 flexiblemente	B2	B2	C1+	29092	adverb		13	bridge		1	tail	flexibly:adaptably@B2
-flojamente	B2	B2	C1+	29170	adverb		10	bridge		1	tail	loosely:not_tightly@B2
+flojamente	B2	B2	C1+	29171	adverb		10	bridge		1	tail	loosely:not_tightly@B2
 noticiable	B2	B2	C1+	29316	adjective		10	bridge		1	tail	newsworthy:worth_reporting@B2
 abrillantador	B2	B1	C1+	30069	adjective,noun		13	bridge		1	tail	polish:polishing_substance@B1
 antirreglamentario	B2	B2	C1+	30238	adjective		18	bridge		1	tail	foul:unfair_play@B2
@@ -8872,7 +8867,7 @@ microonda	B2	B2	C1+	30977	noun	f	9	bridge		1	tail	microwave:radio_wave@B2
 bebible	B2	B2	C1+	31455	adjective		7	bridge		1	tail	drinkable:pleasant_to_drink@B2
 discapacitar	B2	B1	C1+	31753	verb		12	bridge		1	tail	disable:make_unable@B1
 ajustado	B2	A1	C1+	32324	adjective		8	bridge		1	core	tight:close_fitting_or_firmly_held@A1 | tightly:closely_fitted@B1
-antiestático	B2	B2	C1+	33063	adjective		12	bridge		1	tail	antistatic:preventing_static@B2
+antiestático	B2	B2	C1+	33060	adjective		12	bridge		1	tail	antistatic:preventing_static@B2
 espesamente	B2	B2	C1+	33155	adverb		11	bridge		1	tail	thickly:in_thick_layer@B2
 inquietamente	B2	B2	C1+	33191	adverb		13	bridge		1	tail	uneasily:uneasily@B2
 abandonado	B2	B2			adjective		10	bridge	no_freq	1	tail	abandoned:given_up@B2 | abandoned:left_behind@B2
@@ -8941,7 +8936,7 @@ caminar de puntillas	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	tipto
 campo de batalla	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	battlefield:combat_area@B2
 carey	B2	B2					5	bridge	not_in_lexemes,capitalized	0		tortoiseshell:shell_material@B2
 carne de cordero	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	mutton:sheep_meat@B2
-carta_de_recomendación	B2	B2					20	bridge	not_in_lexemes,no_freq	0		recommendation:letter_of_support@B2
+carta de recomendación	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	recommendation:letter_of_support@B2
 casa de empeños	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	pawnshop:lending_shop@B2
 casera	B2	B2					6	bridge	not_in_lexemes,inflected_form,no_freq	0		landlady:female_landlord@B2
 catering	B2	B2					8	bridge	not_in_lexemes	1	tail	catering:food_service@B2
@@ -8974,7 +8969,7 @@ considerando	B2	B2					12	bridge	not_in_lexemes,inflected_form,no_freq	0		consid
 contagiado	B2	B2					10	bridge	not_in_lexemes,no_freq	0		infected:infected_with_disease_causing_organisms@B2
 contagiar	B2	B2					9	bridge	not_in_lexemes	1	tail	transmit:spread_disease@B2
 contratista	B2	B2				m	11	bridge	not_in_lexemes,gender_corpus	1	tail	contractor:building_company@B2
-control_de_fronteras	B2	B2					18	bridge	not_in_lexemes,no_freq	0		immigration:border_control@B2
+control de fronteras	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	immigration:border_control@B2
 copia de seguridad	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	backup:reserve_copy@B2
 cotilla	B2	B2					7	bridge	not_in_lexemes	1	tail	gossip:person_who_talks@B2
 creciente	B2	B2					9	bridge	not_in_lexemes	1	tail	growing:increasing@B2
@@ -9029,6 +9024,7 @@ empleada	B2	B2				f	8	bridge	not_in_lexemes,inflected_form,gender_corpus,no_freq
 en cambio	B2	B2			other:Q5978303		0	bridge	multiword	1	tail	meanwhile:contrast_transition@B2
 en crecimiento	B2	B2					0	bridge	multiword	1	tail	growing:developing@B2
 en desarrollo	B2	B2					0	bridge	multiword	1	tail	developing:growing_economy@B2
+en espera	B2	B2					0	bridge	multiword	1	tail	standby:on_waiting_list@B2
 en evolución	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	developing:in_progress@B2
 en general	B2	B2			other:Q5978303		0	bridge	multiword	1	tail	broadly:generally@B2 | overall:in_general@B2
 en la práctica	B2	B2					0	bridge	multiword	1	tail	practically:in_practice@B2
@@ -9037,7 +9033,6 @@ en secreto	B2	B2			other:Q5978303		0	bridge	multiword	1	tail	privately:in_secret
 en tercer lugar	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	thirdly:as_third_point@B2
 en toda la ciudad	B2	B2					0	bridge	multiword	1	tail	citywide:citywide@B2
 en última instancia	B2	B2					0	bridge	multiword	1	tail	ultimately:fundamentally@B2
-en_espera	B2	B2					8	bridge	not_in_lexemes,no_freq	0		standby:on_waiting_list@B2
 encogerse de hombros	B2	B2			other:Q10976085		0	bridge	multiword	1	tail	shrug:raise_shoulders@B2
 encrucijada	B2	B2				f	11	bridge	not_in_lexemes,gender_corpus	1	tail	crossroads:decision_point@B2
 endeudado	B2	B2					9	bridge	not_in_lexemes,no_freq	0		indebted:owing_money@B2
@@ -9090,7 +9085,7 @@ guiso	B2	B2				m	5	bridge	not_in_lexemes,gender_corpus	1	tail	stew:cooked_dish@B
 guiño	B2	B2				m	5	bridge	not_in_lexemes,gender_corpus	1	tail	wink:close_one_eye@B2
 gélido	B2	B2					6	bridge	not_in_lexemes	1	tail	icy:very_cold@B2
 góspel	B2	B2					6	bridge	not_in_lexemes	1	tail	gospel:gospel_music@B2
-habilidad_para_vender	B2	B2					19	bridge	not_in_lexemes,no_freq	0		salesmanship:selling_skill@B2
+habilidad para vender	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	salesmanship:selling_skill@B2
 hacer añicos	B2	B2					0	bridge	multiword	1	tail	shatter:break_into_pieces@B2
 hacer cumplir	B2	B2					0	bridge	multiword	1	tail	enforce:make_obey@B2
 hacerse añicos	B2	B2					0	bridge	multiword	1	tail	shatter:break_into_pieces@B2
@@ -9105,7 +9100,6 @@ hirviendo	B2	B2					9	bridge	not_in_lexemes,inflected_form,no_freq	0		boiling:ex
 hoja de cálculo	B2	B2					0	bridge	multiword	1	tail	spreadsheet:spreadsheet_document@B2
 honrado	B2	B2					7	bridge	not_in_lexemes,inflected_form,no_freq	0		decent:respectable@B2 | upright:honest@B2
 horas extra	B2	B2					0	bridge	multiword	1	tail	overtime:extra_working_hours@B2
-horas_extra	B2	B2					10	bridge	not_in_lexemes,no_freq	0		overtime:extra_working_hours@B2
 huesudo	B2	B2					7	bridge	not_in_lexemes	1	tail	bony:thin_person@B2
 humillante	B2	B2					10	bridge	not_in_lexemes	1	tail	humiliating:causing_shame@B2
 idea errónea	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	misconception:false_belief@B2
@@ -9151,7 +9145,6 @@ localizado	B2	B2					10	bridge	not_in_lexemes,inflected_form,no_freq	0		local:no
 lozanía	B2	B2					7	bridge	not_in_lexemes	1	tail	glow:healthy_appearance@B2
 luces	B2	B2					5	bridge	not_in_lexemes,inflected_form,no_freq	0		lighting:lighting_equipment@B2
 lugar de nacimiento	B2	B2					0	bridge	multiword	1	tail	birthplace:place_of_birth@B2
-lugar_de_nacimiento	B2	B2					17	bridge	not_in_lexemes,no_freq	0		birthplace:place_of_birth@B2
 luz de la luna	B2	B2					0	bridge	multiword	1	tail	moonlight:light_of_moon@B2
 lápida	B2	B2				f	6	bridge	not_in_lexemes,gender_corpus	1	tail	gravestone:burial_marker@B2
 línea costera	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	coastline:coastline@B2
@@ -9179,7 +9172,6 @@ microcomputadora	B2	B2					16	bridge	not_in_lexemes,no_freq	0		microcomputer:sma
 microordenador	B2	B2					14	bridge	not_in_lexemes	1	tail	microcomputer:small_computer@B2
 mil millones	B2	B2					0	bridge	multiword	1	tail	billion:number@B2
 ministro de hacienda	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	chancellor:finance_minister@B2
-ministro_de_hacienda	B2	B2					18	bridge	not_in_lexemes,no_freq	0		chancellor:finance_minister@B2
 minorista	B2	B2					9	bridge	not_in_lexemes	1	tail	retailer:shop_seller@B2
 misericordia	B2	B2				f	12	bridge	not_in_lexemes,gender_corpus	1	tail	mercy:compassion_leniency@B2
 moneda de diez centavos	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	dime:ten_cent_coin@B2
@@ -9249,13 +9241,12 @@ pijo	B2	B2					4	bridge	not_in_lexemes	1	tail	posh:upper_class@B2
 pirateo	B2	B2					7	bridge	not_in_lexemes	1	tail	hack:computer_intrusion@B2
 poco atractivo	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unattractive:not_appealing@B2 | unattractive:not_good_looking@B2
 poco común	B2	B2					0	bridge	multiword	1	tail	uncommon:not_frequent@B2
+poco entusiasmado	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unenthusiastic:not_excited@B2
 poco familiarizado	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unfamiliar:not_experienced@B2
 poco fiable	B2	B2					0	bridge	multiword	1	tail	unreliable:not_dependable@B2
 poco práctico	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	impractical:not_practical@B2
 poco realista	B2	B2					0	bridge	multiword	1	tail	unrealistic:not_realistic@B2
-poco_entusiasmado	B2	B2					16	bridge	not_in_lexemes,no_freq	0		unenthusiastic:not_excited@B2
 poner en cursiva	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	italicize:set_in_italics@B2
-poner_en_peligro	B2	B2					14	bridge	not_in_lexemes,no_freq	0		jeopardize:put_at_risk@B2
 por entregas	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	serial:in_instalments@B2
 por hora	B2	B2					0	bridge	multiword	1	tail	hourly:paid_per_hour@B2
 por la borda	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	overboard:off_ship@B2
@@ -9263,7 +9254,6 @@ por lo demás	B2	B2					0	bridge	multiword	1	tail	otherwise:apart_from_that@B2
 por naturaleza	B2	B2					0	bridge	multiword	1	tail	naturally:inherently@B2
 por poco	B2	B2					0	bridge	multiword	1	tail	narrowly:by_small_margin@B2
 por separado	B2	B2					0	bridge	multiword	1	tail	independently:separately@B2
-por_consiguiente	B2	B2					15	bridge	not_in_lexemes,no_freq	0		accordingly:as_a_result@B2
 portafolio	B2	B2					10	bridge	not_in_lexemes	1	tail	portfolio:collection_of_work@B2
 porte	B2	B2					5	bridge	not_in_lexemes	1	tail	bearing:way_of_standing@B2
 pose	B2	B2					4	bridge	not_in_lexemes	1	tail	pose:adopt_a_pose@B2
@@ -9327,8 +9317,8 @@ sin prisa	B2	B2					0	bridge	multiword	1	tail	leisurely:without_hurry@B2
 sin recortar	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	untrimmed:not_cut_short@B2
 sin talento	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	untalented:lacking_skill@B2
 sin tratar	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	untreated:not_medically_treated@B2 | untreated:not_processed@B2
+sin valor	B2	B2					0	bridge	multiword	1	tail	worthless:no_value@B2
 sin vida	B2	B2					0	bridge	multiword	1	tail	lifeless:dead_or_without_life@B2
-sin_valor	B2	B2					8	bridge	not_in_lexemes,no_freq	0		worthless:no_value@B2
 sir	B2	B2					3	bridge	not_in_lexemes,capitalized	0		sir:knight_title@B2
 sirviente	B2	B2				m	9	bridge	not_in_lexemes,gender_corpus	1	tail	servant:domestic_worker@B2
 skater	B2	B2					6	bridge	not_in_lexemes	1	tail	skateboarder:person_who_skateboards@B2
@@ -9346,7 +9336,7 @@ supervisar	B2	B2					10	bridge	not_in_lexemes	1	tail	supervise:oversee_work@B2
 tabloide	B2	B2					8	bridge	not_in_lexemes	1	tail	tabloid:tabloid_newspaper@B2
 tactuosamente	B2	B2					13	bridge	not_in_lexemes,no_freq	0		delicately:with_tact@B2
 talentos	B2	B2					8	bridge	not_in_lexemes,inflected_form,no_freq	0		talent:talented_people@B2
-talla_en_madera	B2	B2					13	bridge	not_in_lexemes,no_freq	0		woodcarving:carved_object@B2 | woodcarving:carving_art@B2
+talla en madera	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	woodcarving:carved_object@B2 | woodcarving:carving_art@B2
 tallado	B2	B2					7	bridge	not_in_lexemes	1	tail	woodcarving:carving_art@B2
 tambalear	B2	B2					9	bridge	not_in_lexemes	1	tail	falter:stumble_walk@B2
 tapado	B2	B2					6	bridge	not_in_lexemes,inflected_form,no_freq	0		outsider:unfavored_candidate@B2

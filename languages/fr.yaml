@@ -9,6 +9,8 @@ case_map:
   lower: {}
   upper: {}
 pos_map: {}
+# Lemma içinde izinli işaretler (peut-être, aujourd'hui, E-Mail, e-posta): bu kelimeler çarka girmez, eşleştirmeye gider.
+lemma_punct: "-'’"
 play:
   map: {"à": "a", "â": "a", "æ": "ae", "ç": "c", "é": "e", "è": "e", "ê": "e", "ë": "e", "î": "i", "ï": "i",
         "ô": "o", "œ": "oe", "ù": "u", "û": "u", "ü": "u", "ÿ": "y"}

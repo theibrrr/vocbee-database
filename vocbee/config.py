@@ -74,10 +74,29 @@ class Config:
         return os.environ.get(env_name) if env_name else None
 
 
-def load_config(path: str | Path | None = None, root: Path | None = None) -> Config:
+def apply_target(raw: dict[str, Any], target: str) -> dict[str, Any]:
+    """`--target <lang>` (decision 60): one working DB per target language and its own native languages
+    and fingerprint languages, from config.yaml → targets.<lang>. Without --target the legacy single-target
+    settings (languages / paths / senses) are used unchanged."""
+    targets = raw.get("targets") or {}
+    if target not in targets:
+        raise ValueError(f"config.yaml → targets: {target!r} yok (var olanlar: {', '.join(targets) or '-'})")
+    t = targets[target]
+    raw = {**raw, "languages": {**raw["languages"], "target": target, "natives": list(t["natives"])},
+           "paths": {**raw["paths"], "pipeline_db": t["pipeline_db"]},
+           "senses": {**raw.get("senses", {}),
+                      "fingerprint_langs": list(t.get("fingerprint_langs", t["natives"])),
+                      "fingerprint_required": list(t.get("fingerprint_required", t["natives"][:1]))},
+           "active_target": target}
+    return raw
+
+
+def load_config(path: str | Path | None = None, root: Path | None = None, target: str | None = None) -> Config:
     root = root or PROJECT_ROOT
     cfg_path = Path(path) if path else root / "config.yaml"
     load_dotenv(root / ".env")
     with open(cfg_path, encoding="utf-8") as f:
         raw = yaml.safe_load(f)
+    if target:
+        raw = apply_target(raw, target)
     return Config(raw=raw, root=root)

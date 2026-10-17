@@ -7,6 +7,10 @@ import argparse
 from vocbee import db
 from vocbee.config import load_config
 
+def _cfg(args: argparse.Namespace):
+    return load_config(args.config, target=getattr(args, "target", None))
+
+
 NOT_YET = {
     "curriculum": "müfredat",
 }
@@ -15,7 +19,7 @@ NOT_YET = {
 def cmd_ingest(args: argparse.Namespace) -> int:
     from vocbee.ingest import run_ingest
 
-    cfg = load_config(args.config)
+    cfg = _cfg(args)
     conn = db.connect(cfg.path("pipeline_db"))
     res = run_ingest(cfg, conn, args.lang)
     print(f"ingest [{res.lang}] kaynaklar: {', '.join(res.sources)}")
@@ -34,7 +38,7 @@ def cmd_ingest(args: argparse.Namespace) -> int:
 def cmd_run(args: argparse.Namespace) -> int:
     from vocbee.stages.run import run_ai
 
-    return run_ai(load_config(args.config), limit=args.limit, yes=args.yes, estimate_only=args.estimate_only,
+    return run_ai(_cfg(args), limit=args.limit, yes=args.yes, estimate_only=args.estimate_only,
                   redo=args.redo, pilot=args.pilot)
 
 
@@ -44,7 +48,7 @@ def cmd_smoke(args: argparse.Namespace) -> int:
 
     from vocbee.llm import LLMGateway
 
-    cfg = load_config(args.config)
+    cfg = _cfg(args)
     conn = db.connect(cfg.path("pipeline_db"))
     llm = LLMGateway(cfg, conn, threading.Lock())
     if not args.yes:
@@ -66,39 +70,56 @@ def cmd_smoke(args: argparse.Namespace) -> int:
     return rc
 
 
+def _single_target_only(args: argparse.Namespace, what: str) -> int | None:
+    """export/puzzles still write one target into dist/content.db; a non-EN target would overwrite the
+    real TR→EN file. Refuse until the multi-DB export (task 2, D1) exists."""
+    if getattr(args, "target", None) not in (None, "en"):
+        print(f"'{what} --target {args.target}' henüz yok: çoklu DB export'u yazılınca açılacak "
+              f"(dist/content.db'nin üzerine yazılmasın diye durduruldu).")
+        return 2
+    return None
+
+
 def cmd_export(args: argparse.Namespace) -> int:
     from vocbee.export import run_export
 
-    return run_export(load_config(args.config))
+    if (rc := _single_target_only(args, "export")) is not None:
+        return rc
+    return run_export(_cfg(args))
 
 
 def cmd_puzzles(args: argparse.Namespace) -> int:
     from vocbee.puzzle.stage import run_puzzles
 
-    return run_puzzles(load_config(args.config), force=args.force)
+    if (rc := _single_target_only(args, "puzzles")) is not None:
+        return rc
+    return run_puzzles(_cfg(args), force=args.force)
 
 
 def cmd_report(args: argparse.Namespace) -> int:
     from vocbee.report import run_report
 
-    return run_report(load_config(args.config))
+    return run_report(_cfg(args))
 
 
 def cmd_apply_fixes(args: argparse.Namespace) -> int:
     from vocbee.fixes import run_apply_fixes
-    return run_apply_fixes(load_config(args.config), args.file)
+    return run_apply_fixes(_cfg(args), args.file)
 
 
 def cmd_review(args: argparse.Namespace) -> int:
     from vocbee.review import export_review, import_review
 
-    cfg = load_config(args.config)
+    cfg = _cfg(args)
     return import_review(cfg, args.import_file) if args.import_file else export_review(cfg)
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="vocbee")
     parser.add_argument("--config", default=None, help="config.yaml yolu")
+    parser.add_argument("--target", default=None,
+                        help="hedef dil (config targets: en tr de es fr) — kendi çalışma DB'si build/pipeline_<dil>.db; "
+                             "en = build/pipeline_v2.db. Verilmezse eski tek hedefli ayarlar (en, ana dil tr)")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p = sub.add_parser("ingest", help="Aşama 1: kaynakları oku, normalize et, kelime ve lexeme adaylarını yaz")

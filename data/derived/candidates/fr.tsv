@@ -811,7 +811,7 @@ du	A1	A1					2	bridge		1	core	any:unspecified_amount@A1
 en colère	A1	A1					0	bridge	multiword	1	core	angry:feeling_anger@A1
 er	A1	A1				m	2	bridge	blocklist,gender_corpus	0		to:infinitive_marker@A1
 faire mal	A1	A1			other:Q10976085		0	bridge	multiword	1	core	hurt:feel_pain@A1 | ache:feel_pain@B2
-faire_un_pas	A1	A1					10	bridge	no_freq	1	core	step:move_foot@A1
+faire un pas	A1	A1					0	bridge	multiword	1	core	step:move_foot@A1
 grand mère	A1	A1					0	bridge	multiword	1	core	grandma:grandmother@A1 | grandmother:parent_of_parent@A1 | granny:grandmother@A2
 grand parent	A1	A1					0	bridge	multiword	1	core	grandparent:parent_of_parent@A1
 grand père	A1	A1					0	bridge	multiword	1	core	grandfather:grandfather@A1 | grandpa:grandfather@A1 | granddad:grandfather@A2
@@ -823,7 +823,7 @@ jusqu'à	A1	A1			other:Q10319522		6	bridge	no_freq	1	core	until:up_to_time@A1 | 
 la	A1	A1					2	bridge	inflected_form,no_freq	0		her:female_person_object@A1
 laisser tomber	A1	A1					0	bridge	multiword	1	core	drop:fall@A1
 le	A1	A1			other:Q2865743		2	bridge		1	core	him:male_person_object@A1 | on:specific_day@A1
-le_sien	A1	A1					6	bridge	no_freq	1	core	his:that_thing_of_his@A1
+le sien	A1	A1					0	bridge	multiword	1	core	his:that_thing_of_his@A1
 les	A1	A1				m	3	bridge	inflected_form,gender_corpus,no_freq	0		them:object_pronoun_people@A1
 leur	A1	A1			other:Q5051		4	bridge	no_freq	1	core	their:belonging_to_them@A1 | theirs:belonging_to_them@A2
 lunettes	A1	A1					8	bridge	inflected_form,no_freq	0		glasses:eyewear@A1
@@ -861,15 +861,14 @@ soixante dix	A1	A1					0	bridge	multiword	1	core	seventy:number_70@A1
 te	A1	A1					2	bridge	inflected_form,no_freq	0		yourself:reflexive_you@A1
 toilettes	A1	A1					9	bridge	inflected_form,no_freq	0		toilet:washroom@A1 | bathroom:public_toilet@A2 | sanitation:toilet_facilities@B2
 tous les deux	A1	A1					0	bridge	multiword	1	core	both:two_together@A1
+tout de suite	A1	A1			adverb		0	bridge	multiword	1	core	now:immediately@A1
 tout le monde	A1	A1			other:Q956030		0	bridge	multiword	1	core	everybody:all_people@A1 | everyone:all_people@A1
-tout_de_suite	A1	A1					11	bridge	no_freq	1	core	now:immediately@A1
 tu	A1	A1			other:Q468801		2	bridge		1	core	you:person_addressed@A1
 turquie	A1	A1				f	7	bridge	capitalized,gender_corpus	0		turkey:country@A1
 un	A1	A1			noun,numeral,other:Q3813849		2	bridge		1	core	one:number_one@A1 | either:one_or_the_other@B1
 une fois	A1	A1					0	bridge	multiword	1	core	once:one_time@A1
-une_fois	A1	A1					7	bridge	no_freq	1	core	once:one_time@A1
 vacances	A1	A1					8	bridge	inflected_form,no_freq	0		holiday:time_off@A1 | vacation:time_off@A1
-venir_de	A1	A1					7	bridge	no_freq	1	core	just:a_moment_ago@A1
+venir de	A1	A1					0	bridge	multiword	1	core	just:a_moment_ago@A1
 ville natale	A1	A1					0	bridge	multiword	1	core	hometown:place_where_raised@A1
 volley ball	A1	A1					0	bridge	multiword	1	core	volleyball:sport_game@A1
 voudriez	A1	A1					8	bridge	inflected_form,no_freq	0		would:hypothetical_or_polite_use@A1
@@ -879,9 +878,9 @@ y a	A1	A1					0	bridge	multiword	1	core	ago:time_before_now@A1 | there:existence
 à côté	A1	A1					0	bridge	multiword	1	core	beside:next_to@A1 | alongside:next_to@B2
 à la fois	A1	A1					0	bridge	multiword	1	core	both:both_as_well@A1
 à partir de	A1	A1			other:Q10319522		0	bridge	multiword	1	core	from:starting_time@A1
+à propos	A1	A1			other:Q5978305		0	bridge	multiword	1	core	about:on_the_subject_of@A1
 à qui	A1	A1					0	bridge	multiword	1	core	whose:possessive_question@A1
 à travers	A1	A1			other:Q10319522		0	bridge	multiword	1	core	over:above_across@A1 | through:movement_across@A1 | across:from_one_side_to_other@A2
-à_propos	A1	A1					7	bridge	no_freq	1	core	about:on_the_subject_of@A1
 été	A1	A1			noun	m	3	bridge	no_freq	1	core	summer:warm_season@A1
 être d'accord	A1	A1					0	bridge	multiword	1	core	agree:share_opinion@A1
 être	A2	A2	A1	2	noun,verb		4	bridge,freq		1	core	being:creature@A2 | stand:be_upright@A2 | be:exist@B1
@@ -2430,7 +2429,7 @@ en forme	A2	A2					0	bridge	multiword	1	core	fit:healthy@A2
 en haut	A2	A2					0	bridge	multiword	1	core	upstairs:to_upper_floor@A2
 en ligne	A2	A2			other:Q12734432		0	bridge	multiword	1	core	online:connected_to_internet@A2
 en panne	A2	A2			other:Q12734432		0	bridge	multiword	1	core	dead:not_working@A2
-en_plus	A2	A2					6	bridge	no_freq	1	core	extra:in_addition@A2
+en plus	A2	A2					0	bridge	multiword	1	core	extra:in_addition@A2
 escalier mécanique	A2	A2					0	bridge	multiword	1	core	escalator:moving_stairs@A2
 espèces	A2	A2				f	7	bridge	inflected_form,gender_corpus,no_freq	0		cash:cash_money@A2
 est	A2	A2			adjective,noun		3	bridge	no_freq	1	core	east:compass_direction@A2 | eastward:toward_the_east@B2
@@ -2440,10 +2439,9 @@ faire semblant	A2	A2					0	bridge	multiword	1	core	pretend:act_as_if@A2
 faire signe	A2	A2					0	bridge	multiword	1	core	sign:gesture_signal@A2
 fauteuil roulant	A2	A2					0	bridge	multiword	1	core	wheelchair:mobility_chair@A2
 femme d'affaires	A2	A2					0	bridge	multiword	1	core	businesswoman:female_entrepreneur@A2
-femme_d affaires	A2	A2					0	bridge	multiword	1	core	businesswoman:female_entrepreneur@A2
 fermeture éclair	A2	A2					0	bridge	multiword	1	core	zip:fastener@A2
 fesses	A2	A2					6	bridge	inflected_form,no_freq	0		bottom:buttocks@A2
-feu_d artifice	A2	A2					0	bridge	multiword	1	core	firework:explosive_display@A2
+feu d'artifice	A2	A2			other:Q29888377		0	bridge	multiword	1	core	firework:explosive_display@A2
 frais de port	A2	A2					0	bridge	multiword	1	core	shipping:charge_for_delivery@A2
 fruits de mer	A2	A2					0	bridge	multiword	1	core	seafood:seafood_as_food@A2
 fruitsdemer	A2	A2					11	bridge	no_freq	1	core	seafood:seafood_as_food@A2
@@ -2488,7 +2486,6 @@ petit fils	A2	A2					0	bridge	multiword	1	core	grandchild:child_of_ones_child@A2
 petit pain	A2	A2			other:Q29888377		0	bridge	multiword	1	core	bun:bread_roll@A2 | roll:bread_shape@A2
 petite fille	A2	A2					0	bridge	multiword	1	core	granddaughter:child_of_child@A2
 pièce jointe	A2	A2			other:Q29888377		0	bridge	multiword	1	core	attachment:email_file@A2
-pièce_jointe	A2	A2					11	bridge	no_freq	1	core	attachment:email_file@A2
 policière	A2	A2			noun	f	9	bridge	no_freq	1	core	policewoman:female_officer@A2
 pop corn	A2	A2					0	bridge	multiword	1	core	popcorn:popcorn_snack@A2
 porte bonheur	A2	A2					0	bridge	multiword	1	core	lucky:bringing_good_fortune@A2
@@ -2511,9 +2508,9 @@ réparé	A2	A2					6	bridge	inflected_form,no_freq	0		fixed:repaired@A2
 sac à dos	A2	A2					0	bridge	multiword	1	core	backpack:backpack@A2
 sac à main	A2	A2					0	bridge	multiword	1	core	handbag:handbag@A2
 sans difficulté	A2	A2					0	bridge	multiword	1	core	smoothly:without_difficulty@A2
+sans importance	A2	A2					0	bridge	multiword	1	core	unimportant:not_important@A2
 sans problème	A2	A2					0	bridge	multiword	1	core	smoothly:without_difficulty@A2
-sans_importance	A2	A2					14	bridge	no_freq	1	core	unimportant:not_important@A2
-sauter_à_la_corde	A2	A2					14	bridge	no_freq	1	core	skip:jump_over_rope@A2
+sauter à la corde	A2	A2					0	bridge	multiword	1	core	skip:jump_over_rope@A2
 sciences	A2	A2					8	bridge	inflected_form,no_freq	0		science:school_subject@A2
 se donner la peine	A2	A2					0	bridge	multiword	1	core	bother:trouble_someone@A2
 se rendre compte	A2	A2					0	bridge	multiword	1	core	realize:become_aware@A2
@@ -2536,7 +2533,7 @@ terrain de jeux	A2	A2			other:Q29888377		0	bridge	multiword	1	core	playground:ch
 texter	A2	A2					6	bridge	no_freq	1	core	text:send_message@A2
 textoter	A2	A2					8	bridge	no_freq	1	core	text:send_message@A2
 toi même	A2	A2					0	bridge	multiword	1	core	yourself:you_personally@A2
-tomber_en_panne	A2	A2					13	bridge	no_freq	1	core	break:stop_working@A2
+tomber en panne	A2	A2					0	bridge	multiword	1	core	break:stop_working@A2
 touche	A2	A2			noun	f	6	bridge	no_freq	1	core	key:keyboard_button@A2 | touch:small_amount@B1
 trucs	A2	A2					5	bridge	inflected_form,no_freq	0		stuff:general_things@A2
 vaisseau spatial	A2	A2			other:Q29888377		0	bridge	multiword	1	core	spaceship:space_vehicle@A2
@@ -4955,8 +4952,8 @@ au dessous de zéro	B1	B1					0	bridge	multiword	1	tail	minus:below_zero@B1
 au total	B1	B1					0	bridge	multiword	1	tail	altogether:in_total@B1
 augmenté	B1	B1					8	bridge	inflected_form,no_freq	0		up:increase_higher_level@B1
 avancer lentement	B1	B1					0	bridge	multiword	1	tail	crawl:move_slowly@B1
-avec_enthousiasme	B1	B1					16	bridge	no_freq	1	tail	excitedly:with_enthusiasm@B1
-avec_fermeté	B1	B1					11	bridge	no_freq	1	tail	firmly:with_certainty@B1
+avec enthousiasme	B1	B1					0	bridge	multiword	1	tail	excitedly:with_enthusiasm@B1
+avec fermeté	B1	B1					0	bridge	multiword	1	tail	firmly:with_certainty@B1
 avoir envie	B1	B1					0	bridge	multiword	1	tail	fancy:want_desire@B1
 avoir l'intention	B1	B1					0	bridge	multiword	1	tail	intend:plan_to_do@B1
 avoir lieu	B1	B1			other:Q10976085		0	bridge	multiword	1	tail	be:take_place@B1
@@ -4968,7 +4965,7 @@ bas côté	B1	B1					0	bridge	multiword	1	tail	shoulder:road_edge@B1
 biens	B1	B1					5	bridge	inflected_form,no_freq	0		possession:belongings@B1
 bleu marine	B1	B1					0	bridge	multiword	1	tail	navy:dark_blue@B1
 bleumarine	B1	B1					10	bridge	no_freq	1	tail	navy:dark_blue@B1
-bon_sens	B1	B1					7	bridge	no_freq	1	tail	sense:good_judgment@B1
+bon sens	B1	B1					0	bridge	multiword	1	tail	sense:good_judgment@B1
 bord de la route	B1	B1					0	bridge	multiword	1	tail	roadside:edge_of_road@B1
 bord de route	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	roadside:edge_of_road@B1
 boîte aux lettres	B1	B1					0	bridge	multiword	1	tail	mailbox:letter_box@B1
@@ -4981,11 +4978,10 @@ chambre libre	B1	B1					0	bridge	multiword	1	tail	vacancy:empty_room@B1
 chant de noël	B1	B1					0	bridge	multiword	1	tail	carol:christmas_song@B1
 chaque fois que	B1	B1					0	bridge	multiword	1	tail	whenever:every_time@B1
 chemin de fer	B1	B1			other:Q29888377		0	bridge	multiword	1	tail	railroad:railway_system@B1 | railway:rail_transport_system@B1
-chemin_de_fer	B1	B1					11	bridge	no_freq	1	tail	rail:railway_transport@B1
 ci dessus	B1	B1					0	bridge	multiword	1	tail	above:earlier_in_text@B1
 concerné	B1	B1					8	bridge	inflected_form,no_freq	0		concerned:involved@B1
 conseils	B1	B1					8	bridge	inflected_form,no_freq	0		guidance:advice@B1
-coup_d_oeil	B1	B1					9	bridge	no_freq	1	tail	glance:quick_look@B1
+coup d'oeil	B1	B1					0	bridge	multiword	1	tail	glance:quick_look@B1
 cow boy	B1	B1					0	bridge	multiword	1	tail	cowboy:cattle_worker@B1
 cuivres	B1	B1					7	bridge	inflected_form,no_freq	0		brass:brass_instruments@B1
 cv	B1	B1					2	bridge	capitalized	0		resume:summary_document@B1
@@ -5017,14 +5013,14 @@ eux mêmes	B1	B1					0	bridge	multiword	1	tail	themselves:emphatic_pronoun@B1
 fair play	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	sportsmanship:fair_play@B1
 faire de la publicité	B1	B1					0	bridge	multiword	1	tail	advertise:promote_product@B1
 faire la mise au point	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	focus:adjust_lens@B1
-faire_la_queue	B1	B1					12	bridge	no_freq	1	tail	queue:line_of_people@B1
+faire la queue	B1	B1					0	bridge	multiword	1	tail	queue:line_of_people@B1
 farcie	B1	B1					6	bridge	inflected_form,no_freq	0		stuffed:filled_with_something@B1
 forêt tropicale	B1	B1					0	bridge	multiword	1	tail	rainforest:dense_tropical_forest@B1
 garde robe	B1	B1					0	bridge	multiword	1	tail	wardrobe:clothing_collection@B1
 graphiques	B1	B1					10	bridge	inflected_form,no_freq	0		graphics:visual_images@B1
 gratte ciel	B1	B1					0	bridge	multiword	1	tail	skyscraper:tall_building@B1
 grimpante	B1	B1					9	bridge	no_freq	1	tail	climber:climbing_plant@B1
-haut_en_couleur	B1	B1					13	bridge	no_freq	1	tail	colorful:vivid_interesting@B1
+haut en couleur	B1	B1					0	bridge	multiword	1	tail	colorful:vivid_interesting@B1
 haute	B1	B1				f	5	bridge	inflected_form,gender_corpus,no_freq	0		aloud:audibly@B1
 hors la loi	B1	B1					0	bridge	multiword	1	tail	outlaw:criminal_fugitive@B1
 impliqué	B1	B1					8	bridge	inflected_form,no_freq	0		involved:taking_part@B1
@@ -5055,7 +5051,6 @@ nord est	B1	B1					0	bridge	multiword	1	tail	northeast:direction@B1 | northeast:
 nord ouest	B1	B1					0	bridge	multiword	1	tail	northwest:coming_from_direction@B1 | northwest:direction_region@B1 | northwestern:northwest_direction@B1
 nouveau né	B1	B1					0	bridge	multiword	1	tail	newborn:recently_born@B1
 nouveau venu	B1	B1					0	bridge	multiword	1	tail	newcomer:recent_arrival@B1 | latecomer:recent_joiner@B2
-nouveau_venu	B1	B1					11	bridge	no_freq	1	tail	newcomer:recent_arrival@B1
 noël	B1	B1				m	4	bridge	capitalized,gender_corpus	0		carol:christmas_song@B1
 nu	B1	B1			adjective		2	bridge		1	tail	bare:not_covered@B1 | naked:no_clothes@B1 | undressed:not_wearing_clothes@B2
 oh	B1	B1			interjection		2	bridge	capitalized	0		gee:surprise_exclamation@B1
@@ -5105,10 +5100,10 @@ république	B1	B1			noun	f	10	bridge	capitalized	0		republic:form_of_government@
 rôle principal	B1	B1					0	bridge	multiword	1	tail	lead:main_role@B1
 salle de sport	B1	B1					0	bridge	multiword	1	tail	gym:exercise_facility@B1
 sans abri	B1	B1					0	bridge	multiword	1	tail	homeless:without_home@B1
+sans argent	B1	B1					0	bridge	multiword	1	tail	penniless:having_no_money@B1
 sans danger	B1	B1					0	bridge	multiword	1	tail	safely:without_danger@B1
 sans le sou	B1	B1					0	bridge	multiword	1	tail	penniless:having_no_money@B1
 sans rapport	B1	B1					0	bridge	multiword	1	tail	unrelated:not_connected@B1
-sans_argent	B1	B1					10	bridge	no_freq	1	tail	penniless:having_no_money@B1
 se porter volontaire	B1	B1					0	bridge	multiword	1	tail	volunteer:offer_help@B1
 secomporter	B1	B1					11	bridge	no_freq	1	tail	act:behave@B1
 sefaner	B1	B1					7	bridge	no_freq	1	tail	wither:plant_dry_up@B1
@@ -5127,7 +5122,6 @@ terres agricoles	B1	B1					0	bridge	multiword	1	tail	farmland:agricultural_land@
 thanksgiving	B1	B1					12	bridge	capitalized	0		thanksgiving:holiday@B1
 tic tac	B1	B1					0	bridge	multiword	1	tail	tick:clock_tick_sound@B1
 tictaquer	B1	B1					9	bridge	no_freq	1	tail	tick:make_ticking_sound@B1
-tomber en panne	B1	B1					0	bridge	multiword	1	tail	fail:stop_working@B1
 tout au long de	B1	B1					0	bridge	multiword	1	tail	throughout:whole_period@B1
 tout à fait	B1	B1					0	bridge	multiword	1	tail	absolutely:yes_certainly@B1 | thoroughly:very_much@B2
 travail d'équipe	B1	B1					0	bridge	multiword	1	tail	teamwork:teamwork@B1
@@ -5156,7 +5150,6 @@ zone humide	B1	B1					0	bridge	multiword	1	tail	wetland:marshy_area@B1
 à moitié	B1	B1					0	bridge	multiword	1	tail	halfway:partially@B1
 à plusieurs reprises	B1	B1					0	bridge	multiword	1	tail	repeatedly:repeatedly@B1
 à vie	B1	B1					0	bridge	multiword	1	tail	lifelong:lasting_all_life@B1
-à_moitié	B1	B1					7	bridge	no_freq	1	tail	half:partly@B1
 étage supérieur	B1	B1					0	bridge	multiword	1	tail	upstairs:upper_floor@B1
 étudiant de deuxième année	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	sophomore:second_year_student@B1
 étudiant de première année	B1	B1					0	bridge	multiword	1	tail	freshman:first_year_student@B1
@@ -8985,7 +8978,7 @@ camelote	B2	B1	C1+	20102			8	bridge		1	tail	trash:worthless_stuff@B1
 punch	B2	B2	C1+	20136	noun	m	5	bridge		1	tail	punch:mixed_drink@B2
 semonce	B2	B2	C1+	20177			7	bridge		1	tail	lecture:scolding@B2
 ruineux	B2	B2	C1+	20197			7	bridge		1	tail	ruinous:causing_ruin@B2
-gloussement	B2	B1	C1+	20295			11	bridge		1	tail	chuckle:quiet_laugh@B1
+gloussement	B2	B1	C1+	20296			11	bridge		1	tail	chuckle:quiet_laugh@B1
 affaissement	B2	B2	C1+	20313	noun	m	12	bridge		1	tail	droop:hang_down@B2 | sag:downward_droop@B2
 surdimensionné	B2	B2	C1+	20376			14	bridge		1	tail	oversize:oversized@B2
 cirage	B2	B1	C1+	20386	noun	m	6	bridge		1	tail	polish:polishing_substance@B1
@@ -9118,7 +9111,7 @@ plaquage	B2	B2	C1+	33391			8	bridge		1	tail	tackle:sports_tackle@B2
 similairement	B2	B1	C1+	33742	adverb		13	bridge		1	tail	similarly:in_a_similar_way@B1
 antipollution	B2	B2	C1+	34057	noun	f	13	bridge		1	tail	antipollution:preventing_pollution@B2
 décalquer	B2	B1	C1+	34142	verb		9	bridge		1	tail	trace:copy_outline@B1
-interminablement	B2	B2	C1+	34418			16	bridge		1	tail	endlessly:without_stopping@B2
+interminablement	B2	B2	C1+	34416			16	bridge		1	tail	endlessly:without_stopping@B2
 prédicatif	B2	B2	C1+	34627			10	bridge		1	tail	predicative:predicative_complement@B2
 hébétude	B2	B1	C1+	34767			8	bridge		1	tail	daze:confused_state@B1
 socialiser	B2	B2	C1+	35152	verb		10	bridge		1	tail	socialize:spend_time_with_others@B2
@@ -9131,38 +9124,38 @@ jogger	B2	B1	C1+	36504	verb		6	bridge		1	tail	jog:run_slowly@B1
 considérant	B2	B2	C1+	36737	noun	m	11	bridge		1	tail	considering:taking_into_account@B2
 subculture	B2	B2	C1+	36751			10	bridge		1	tail	subculture:subcultural_group@B2
 mésestimer	B2	B2	C1+	37456	verb		10	bridge		1	tail	underestimate:not_appreciate@B2
-impoliment	B2	B1	C1+	38946			10	bridge		1	tail	rudely:impolitely@B1 | impolitely:rude_manner@B2
-inarrêtable	B2	B2	C1+	38961			11	bridge		1	tail	unstoppable:cannot_be_stopped@B2
-téléverser	B2	B1	C1+	38977			10	bridge		1	tail	upload:transfer_data@B1
+inarrêtable	B2	B2	C1+	38935			11	bridge		1	tail	unstoppable:cannot_be_stopped@B2
+impoliment	B2	B1	C1+	38953			10	bridge		1	tail	rudely:impolitely@B1 | impolitely:rude_manner@B2
+téléverser	B2	B1	C1+	38957			10	bridge		1	tail	upload:transfer_data@B1
 embouteiller	B2	B2	C1+	39745	verb		12	bridge		1	tail	bottle:put_in_bottles@B2
 punaiser	B2	B2	C1+	40324	verb		8	bridge		1	tail	tack:fasten_temporarily@B2
 praticité	B2	B2	C1+	41178			9	bridge		1	tail	practicality:usefulness@B2
-pépiement	B2	B2	C1+	41856			9	bridge		1	tail	chirp:bird_sound@B2
-skateur	B2	B2	C1+	44033	noun	m	7	bridge		1	tail	skateboarder:person_who_skateboards@B2
+pépiement	B2	B2	C1+	41855			9	bridge		1	tail	chirp:bird_sound@B2
+skateur	B2	B2	C1+	44013	noun	m	7	bridge		1	tail	skateboarder:person_who_skateboards@B2
 centigrade	B2	B2	C1+	44589			10	bridge		1	tail	centigrade:temperature_scale@B2
 prédicteur	B2	B2	C1+	44738			10	bridge		1	tail	predictor:predictive_indicator@B2
-écaler	B2	B2	C1+	45369	verb		6	bridge		1	tail	shell:remove_covering@B2
-commérer	B2	B2	C1+	45567	verb		8	bridge		1	tail	gossip:spread_rumors@B2
+commérer	B2	B2	C1+	45449	verb		8	bridge		1	tail	gossip:spread_rumors@B2
+écaler	B2	B2	C1+	45474	verb		6	bridge		1	tail	shell:remove_covering@B2
 écologue	B2	B2	C1+	48869	noun	f,m	8	bridge	gender_ambiguous	1	tail	ecologist:environment_scientist@B2
-surprotecteur	B2	B2	C1+	52301			13	bridge		1	tail	protective:caring_too_much@B2
+surprotecteur	B2	B2	C1+	52300			13	bridge		1	tail	protective:caring_too_much@B2
 fantastiquement	B2	B2	C1+	52634			15	bridge		1	tail	fantastically:extremely@B2 | fantastically:wonderfully@B2
 feint	B2	B1	C1+	53798	adjective		5	bridge		1	tail	fake:insincere@B1
-pandémique	B2	B2	C1+	54823			10	bridge		1	tail	pandemic:pandemic_disease_spread@B2
-wrap	B2	B1	C1+	55958			4	bridge		1	tail	wrap:rolled_sandwich@B1
-critiquement	B2	B2	C1+	55978			12	bridge		1	tail	critically:evaluating@B2
-appréciatif	B2	B2	C1+	57104			11	bridge		1	tail	appreciative:showing_enjoyment@B2
-baissier	B2	B1	C1+	57212			8	bridge		1	tail	downward:decreasing@B1
+pandémique	B2	B2	C1+	54824			10	bridge		1	tail	pandemic:pandemic_disease_spread@B2
+wrap	B2	B1	C1+	55957			4	bridge		1	tail	wrap:rolled_sandwich@B1
+critiquement	B2	B2	C1+	55980			12	bridge		1	tail	critically:evaluating@B2
+appréciatif	B2	B2	C1+	57103			11	bridge		1	tail	appreciative:showing_enjoyment@B2
+baissier	B2	B1	C1+	57208			8	bridge		1	tail	downward:decreasing@B1
 inconfortablement	B2	B2	C1+	58430			17	bridge		1	tail	uncomfortably:physically_uneasy@B2
-crucialement	B2	B2	C1+	66138			12	bridge		1	tail	critically:crucially@B2
-préindustriel	B2	B2	C1+	66280			13	bridge		1	tail	preindustrial:before_industrialization@B2
-estampiller	B2	B2	C1+	72200	verb		11	bridge		1	tail	stamp:print_mark@B2
-milkshake	B2	A2	C1+	75223			9	bridge		1	core	shake:milkshake@A2
-bizut	B2	B1	C1+	75227			5	bridge		1	tail	freshman:first_year_student@B1
-privément	B2	B2	C1+	76914			9	bridge		1	tail	privately:not_publicly@B2
+crucialement	B2	B2	C1+	66136			12	bridge		1	tail	critically:crucially@B2
+préindustriel	B2	B2	C1+	66282			13	bridge		1	tail	preindustrial:before_industrialization@B2
+estampiller	B2	B2	C1+	72206	verb		11	bridge		1	tail	stamp:print_mark@B2
+milkshake	B2	A2	C1+	75222			9	bridge		1	core	shake:milkshake@A2
+bizut	B2	B1	C1+	75233			5	bridge		1	tail	freshman:first_year_student@B1
+privément	B2	B2	C1+	76910			9	bridge		1	tail	privately:not_publicly@B2
 antistatique	B2	B2	C1+	77719			12	bridge		1	tail	antistatic:preventing_static@B2
-publiciser	B2	B2	C1+	80126			10	bridge		1	tail	publicize:make_known@B2
-visualiseur	B2	B2	C1+	85267			11	bridge		1	tail	viewer:image_viewing_software@B2
-diplômer	B2	A2	C1+	88012	verb		8	bridge		1	core	graduate:complete_studies@A2 | qualify:pass_exams@B1
+publiciser	B2	B2	C1+	80125			10	bridge		1	tail	publicize:make_known@B2
+diplômer	B2	A2	C1+	83099	verb		8	bridge		1	core	graduate:complete_studies@A2 | qualify:pass_exams@B1
+visualiseur	B2	B2	C1+	86627			11	bridge		1	tail	viewer:image_viewing_software@B2
 accro au travail	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	workaholic:addicted_to_work@B2
 accuser réception	B2	B2					0	bridge	multiword	1	tail	acknowledge:acknowledge_receipt@B2
 admirativement	B2	B2					14	bridge	no_freq	1	tail	admiringly:with_admiration@B2
@@ -9174,14 +9167,14 @@ animal de compagnie virtuel	B2	B2					0	bridge	multiword,phrase_unattested	1	tai
 arme à feu	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	firearm:gun_weapon@B2
 arrière cour	B2	B2					0	bridge	multiword	1	tail	backyard:private_garden_area@B2
 arrière pays	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	outback:remote_interior@B2
-art_de_vendre	B2	B2					11	bridge	no_freq	1	tail	salesmanship:selling_skill@B2
+art de vendre	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	salesmanship:selling_skill@B2
 arêteux	B2	B2					7	bridge	no_freq	1	tail	bony:full_of_bones@B2
 avc	B2	B2					3	bridge	capitalized	0		stroke:medical_brain_event@B2
 avec assurance	B2	B2					0	bridge	multiword	1	tail	confidently:with_assurance@B2
 avec espoir	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	hopefully:in_hopeful_way@B2
+avec force	B2	B2					0	bridge	multiword	1	tail	forcefully:with_strong_conviction@B2
 avec impatience	B2	B2					0	bridge	multiword	1	tail	eagerly:with_enthusiasm@B2
-avec_force	B2	B2					9	bridge	no_freq	1	tail	forcefully:with_strong_conviction@B2
-avec_insistance	B2	B2					14	bridge	no_freq	1	tail	emphatically:with_force@B2
+avec insistance	B2	B2					0	bridge	multiword	1	tail	emphatically:with_force@B2
 avoir mal	B2	B2					0	bridge	multiword	1	tail	ache:feel_pain@B2
 bactéries	B2	B2					9	bridge	inflected_form,no_freq	0		bacteria:microorganisms@B2
 bains	B2	B2					5	bridge	inflected_form,no_freq	0		bathhouse:public_bathing_building@B2
@@ -9215,9 +9208,8 @@ clin d'œil	B2	B2					0	bridge	multiword	1	tail	wink:close_one_eye@B2
 comédie musicale	B2	B2			other:Q29888377		0	bridge	multiword,phrase_unattested	1	tail	musical:stage_show@B2
 contaminé	B2	B2					9	bridge	inflected_form,no_freq	0		infected:infected_with_disease_causing_organisms@B2
 contre argument	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	counter:opposing_response@B2
-contrôle_des_frontières	B2	B2					21	bridge	no_freq	1	tail	immigration:border_control@B2
+contrôle des frontières	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	immigration:border_control@B2
 corps enseignant	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	faculty:teaching_staff@B2
-corps_enseignant	B2	B2					15	bridge	no_freq	1	tail	faculty:teaching_staff@B2
 coup de feu	B2	B2					0	bridge	multiword	1	tail	gunshot:firing_of_gun@B2
 couverts	B2	B2					8	bridge	inflected_form,no_freq	0		silverware:eating_utensils@B2
 créativement	B2	B2					12	bridge	no_freq	1	tail	creatively:in_creative_way@B2
@@ -9260,7 +9252,6 @@ en revanche	B2	B2					0	bridge	multiword	1	tail	meanwhile:contrast_transition@B2
 en suspens	B2	B2					0	bridge	multiword	1	tail	outstanding:unpaid_or_pending@B2
 en vigueur	B2	B2					0	bridge	multiword	1	tail	effective:in_force@B2
 en évolution	B2	B2					0	bridge	multiword	1	tail	developing:in_progress@B2
-en_vigueur	B2	B2					9	bridge	no_freq	1	tail	effective:in_force@B2
 enregistré	B2	B2					10	bridge	inflected_form,no_freq	0		canned:recorded_in_advance@B2
 enthousiasmement	B2	B2					16	bridge	no_freq	1	tail	enthusiastically:with_eagerness@B2
 entrer en éruption	B2	B2					0	bridge	multiword	1	tail	erupt:volcano@B2
@@ -9286,7 +9277,6 @@ genoux	B2	B2					6	bridge	inflected_form,no_freq	0		lap:upper_legs_seated@B2
 hausser les épaules	B2	B2					0	bridge	multiword	1	tail	shrug:raise_shoulders@B2
 haut débit	B2	B2					0	bridge	multiword	1	tail	broadband:high_speed_internet@B2
 heures supplémentaires	B2	B2					0	bridge	multiword	1	tail	overtime:extra_working_hours@B2
-heures_supplémentaires	B2	B2					21	bridge	no_freq	1	tail	overtime:extra_working_hours@B2
 holocauste	B2	B2					10	bridge	capitalized	0		holocaust:the_nazi_genocide@B2
 homme d'État	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	statesman:respected_political_leader@B2
 idée fausse	B2	B2					0	bridge	multiword	1	tail	misconception:false_belief@B2
@@ -9304,15 +9294,13 @@ juger d'avance	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	prejudge:fo
 lait infantile	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	formula:baby_milk@B2
 lampes	B2	B2					6	bridge	inflected_form,no_freq	0		lighting:lighting_equipment@B2
 larsen	B2	B2					6	bridge	capitalized	0		feedback:audio_feedback@B2
-lettre_de_recommandation	B2	B2					22	bridge	no_freq	1	tail	recommendation:letter_of_support@B2
+lettre de recommandation	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	recommendation:letter_of_support@B2
 lieu de naissance	B2	B2					0	bridge	multiword	1	tail	birthplace:place_of_birth@B2
 lieu de tournage	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	location:film_setting@B2
-lieu_de_naissance	B2	B2					15	bridge	no_freq	1	tail	birthplace:place_of_birth@B2
 mal comprendre	B2	B2					0	bridge	multiword	1	tail	misunderstand:misunderstand@B2
 marcher sur la pointe des pieds	B2	B2					0	bridge	multiword	1	tail	tiptoe:walk_quietly@B2
 marque page	B2	B2					0	bridge	multiword	1	tail	bookmark:page_marker@B2
 mauvaise herbe	B2	B2					0	bridge	multiword	1	tail	weed:unwanted_plant@B2
-mauvaise_herbe	B2	B2					13	bridge	no_freq	1	tail	weed:unwanted_plant@B2
 maître de conférences	B2	B2					0	bridge	multiword	1	tail	lecturer:university_teacher@B2
 mettre en italique	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	italicize:set_in_italics@B2
 micro onde	B2	B2					0	bridge	multiword	1	tail	microwave:radio_wave@B2
@@ -9321,7 +9309,6 @@ milliards	B2	B2					9	bridge	inflected_form,no_freq	0		billion:large_amount@B2
 ministre des finances	B2	B2					0	bridge	multiword	1	tail	chancellor:finance_minister@B2
 mise en page	B2	B2					0	bridge	multiword	1	tail	layout:arrangement_of_parts@B2 | layout:page_design@B2
 mise à jour	B2	B2					0	bridge	multiword	1	tail	update:latest_news@B2
-mode_de_vie	B2	B2					9	bridge	no_freq	1	tail	living:way_of_life@B2
 monde du spectacle	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	showbiz:entertainment_industry@B2
 mont de piété	B2	B2					0	bridge	multiword	1	tail	pawnshop:lending_shop@B2
 mot clé	B2	B2					0	bridge	multiword	1	tail	tag:content_keyword@B2
@@ -9353,10 +9340,10 @@ paroles	B2	B2					7	bridge	inflected_form,no_freq	0		lyrics:song_words@B2
 patient ambulatoire	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	outpatient:outpatient@B2
 perspectives	B2	B2					12	bridge	inflected_form,no_freq	0		outlook:future_prospect@B2
 peu attrayant	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unattractive:not_appealing@B2 | unattractive:not_good_looking@B2
+peu enthousiaste	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unenthusiastic:not_excited@B2
 peu familier	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unfamiliar:not_experienced@B2
 peu fiable	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	unreliable:not_dependable@B2
 peu pratique	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	impractical:not_practical@B2
-peu_enthousiaste	B2	B2					15	bridge	no_freq	1	tail	unenthusiastic:not_excited@B2
 pi	B2	B2					2	bridge		1	tail	pi:mathematical_constant@B2
 pierre angulaire	B2	B2					0	bridge	multiword	1	tail	cornerstone:basic_foundation@B2
 pierre tombale	B2	B2					0	bridge	multiword	1	tail	gravestone:burial_marker@B2
@@ -9388,11 +9375,10 @@ sans mot	B2	B2					0	bridge	multiword	1	tail	wordlessly:without_speaking@B2
 sans mot dire	B2	B2					0	bridge	multiword	1	tail	wordlessly:without_speaking@B2
 sans papier	B2	B2					0	bridge	multiword	1	tail	paperless:without_paper@B2
 sans talent	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	untalented:lacking_skill@B2
+sans valeur	B2	B2					0	bridge	multiword	1	tail	worthless:no_value@B2
 sans vie	B2	B2					0	bridge	multiword	1	tail	lifeless:dead_or_without_life@B2
 sans âge	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	ageless:not_aging@B2
-sans_valeur	B2	B2					10	bridge	no_freq	1	tail	worthless:no_value@B2
-sculpture sur bois	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	woodcarving:carving_art@B2
-sculpture_sur_bois	B2	B2					16	bridge	no_freq	1	tail	woodcarving:carved_object@B2 | woodcarving:carving_art@B2
+sculpture sur bois	B2	B2			other:Q29888377		0	bridge	multiword	1	tail	woodcarving:carved_object@B2 | woodcarving:carving_art@B2
 se mettre d'accord	B2	B2					0	bridge	multiword	1	tail	compromise:make_concession@B2
 select	B2	B2					6	bridge	capitalized	0		exclusive:high_class@B2 | select:exclusive@B2
 sens pratique	B2	B2					0	bridge	multiword	1	tail	practicality:realistic_sense@B2
@@ -9422,7 +9408,7 @@ trait d'union	B2	B2					0	bridge	multiword	1	tail	hyphen:punctuation_mark@B2
 troubles	B2	B2					8	bridge	inflected_form,no_freq	0		unrest:public_unrest@B2
 vagues	B2	B2					6	bridge	inflected_form,no_freq	0		surf:breaking_waves@B2
 vendeuse	B2	B2			noun	f	8	bridge	no_freq	1	tail	saleswoman:female_seller@B2
-venir_à_l_esprit	B2	B2					13	bridge	no_freq	1	tail	occur:come_to_mind@B2
+venir à l'esprit	B2	B2					0	bridge	multiword	1	tail	occur:come_to_mind@B2
 vers la maison	B2	B2					0	bridge	multiword	1	tail	homeward:toward_home@B2
 vers le ciel	B2	B2					0	bridge	multiword	1	tail	skyward:toward_the_sky@B2
 vieilli	B2	B2					7	bridge	inflected_form,no_freq	0		aged:matured_product@B2
@@ -9431,12 +9417,12 @@ vivants	B2	B2					7	bridge	inflected_form,no_freq	0		living:living_people@B2
 vol à l'étalage	B2	B2					0	bridge	multiword	1	tail	shoplifting:stealing_from_store@B2
 vu	B2	B2				m	2	bridge	inflected_form,gender_corpus	0		considering:taking_into_account@B2
 à couper le souffle	B2	B2					0	bridge	multiword	1	tail	breathtaking:astonishingly_beautiful@B2
+à destination	B2	B2					0	bridge	multiword	1	tail	bound:traveling_toward@B2
 à juste titre	B2	B2					0	bridge	multiword	1	tail	rightly:justifiably@B2
 à l'aveugle	B2	B2					0	bridge	multiword	1	tail	blindly:without_sight@B2
 à l'envers	B2	B2					0	bridge	multiword	1	tail	backward:in_reverse_order@B2
 à l'origine	B2	B2					0	bridge	multiword	1	tail	originally:at_first@B2
 à vif	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	raw:sore_exposed@B2
-à_destination	B2	B2					12	bridge	no_freq	1	tail	bound:traveling_toward@B2
 ébranlé	B2	B2					7	bridge	inflected_form,no_freq	0		shaken:emotionally_upset@B2
 école en ligne	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	cyberschool:online_school@B2
 écosser	B2	B2			verb		7	bridge	capitalized	0		shell:remove_covering@B2
@@ -11269,12 +11255,12 @@ concentrateur			C1+	34141			13	bridge		0		hub:device_connecting@C1
 significativité			C1+	38536			15	bridge		0		significance:statistical_meaning@C1
 pudibond			C1+	43629			8	bridge		0		victorian:old_fashioned_moral@C1
 mutable			C1+	63807			7	bridge		0		mutable:changeable@C1
-congressionnel			C1+	84497			14	bridge		0		congressional:relating_to_congress@C1
+congressionnel			C1+	83393			14	bridge		0		congressional:relating_to_congress@C1
 balivernes							10	bridge	inflected_form,no_freq	0		humbug:deceptive_nonsense@C1
 conférencer							11	bridge	no_freq	0		lecture:give_talk@C1
 congressional							13	bridge	capitalized	0		congressional:relating_to_congress@C1
 donner une conférence							0	bridge	multiword	0		lecture:give_talk@C1
-en_attente							9	bridge	no_freq	0		pending:awaiting_decision@C1
+en attente							0	bridge	multiword	0		pending:awaiting_decision@C1
 fusion nucléaire					other:Q29888377		0	bridge	multiword,phrase_unattested	0		fusion:nuclear_reaction@C1
 locaux							6	bridge	inflected_form,no_freq	0		premise:business_premises@C1
 machines							8	bridge	inflected_form,no_freq	0		machinery:machines_collectively@C1
@@ -11284,7 +11270,7 @@ première						f	8	bridge	inflected_form,gender_corpus,no_freq	0		premiere:first
 recettes							8	bridge	inflected_form,no_freq	0		proceeds:money_from_event@C1
 selles							6	bridge	inflected_form,no_freq	0		stool:body_waste@C1
 sous tendre							0	bridge	multiword	0		underlie:be_the_basis@C1
-série_éliminatoire							17	bridge	no_freq	0		playoff:championship_playoff_series@C1
+série éliminatoire							0	bridge	multiword,phrase_unattested	0		playoff:championship_playoff_series@C1
 torture					noun	f	7	bridge	no_freq	0		torture:severe_pain@C1
 va et vient							0	bridge	multiword	0		seesaw:changing_situation@C1
 à savoir							0	bridge	multiword	0		namely:that_is_to_say@C1

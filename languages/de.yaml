@@ -5,14 +5,18 @@ name: Deutsch
 name_en: German
 # Çark/ızgara harfleri. ä ö ü ayrı harf; ß çarkta "ss" olarak yazılır (play.map).
 alphabet: abcdefghijklmnopqrstuvwxyzäöü
-extra_letters: ß
+extra_letters: ßéèàç
 case_map:
   lower: {}
   upper: {"ß": "SS"}
 pos_map: {}
+# Lemma içinde izinli işaretler (peut-être, aujourd'hui, E-Mail, e-posta): bu kelimeler çarka girmez, eşleştirmeye gider.
+lemma_punct: "-'’"
+# İsimler büyük harfle yazılır: ingest'te büyük harf özel isim sayılmaz (özel isimler aday listesinde zaten ayıklandı).
+nouns_capitalized: true
 # Hedef dil alanları (karar 58 ile onaylandı):
 play:
-  map: {"ß": "ss"}            # play_form: heißen → HEISSEN (çarkta ẞ harfi yok)
+  map: {"ß": "ss", "é": "e", "è": "e", "à": "a", "ç": "c"}   # heißen → HEISSEN (çarkta ẞ yok); ödünç: Café → CAFE
 grammar:
   gender: true                # senses.grammar {"gender": "m|f|n"}; artikel bulmacada yok, ipucu/özet/kartta isteğe bağlı (karar 58)
   articles: {m: der, f: die, n: das, pl: die}

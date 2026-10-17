@@ -3,12 +3,14 @@ name: Türkçe
 name_en: Turkish
 alphabet: abcçdefgğhıijklmnoöprsştuüvyz
 # Çeviri metinlerinde ek olarak izinli harfler (şapkalı ünlüler: mahkûm, kâr)
-extra_letters: âîû
+extra_letters: âîûqwx
 # Türkçe'ye özgü büyük/küçük harf kuralları: I↔ı, İ↔i
 case_map:
   lower: {"I": "ı", "İ": "i"}
   upper: {"i": "İ", "ı": "I"}
 pos_map: {}
+# Lemma içinde izinli işaretler (peut-être, aujourd'hui, E-Mail, e-posta): bu kelimeler çarka girmez, eşleştirmeye gider.
+lemma_punct: "-'’"
 
 # --- Hedef dil (EN→TR) alanları (karar 57/58, 2026-10-15); henüz kodda okunmuyor — docs/plan_a1_multilang.md D2 ---
 play:
