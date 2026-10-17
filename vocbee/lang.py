@@ -46,6 +46,11 @@ class LanguageProfile:
     nouns_capitalized: bool = False
     # punctuation allowed inside a lemma (fr peut-être, aujourd'hui; de E-Mail); such words never go on the wheel
     lemma_punct: str = ""
+    # prompt texts (decision 62): `prompt` when this is the target language, `translation` when it is the native one
+    # nouns carry a grammatical gender (de m/f/n, es/fr m/f) → senses.grammar {"gender": …}
+    has_gender: bool = False
+    prompt: dict = field(default_factory=dict, compare=False, hash=False)
+    translation: dict = field(default_factory=dict, compare=False, hash=False)
 
     def lower(self, text: str) -> str:
         return "".join(self.lower_map.get(ch, ch.lower()) for ch in text)
@@ -138,4 +143,7 @@ def _load(code: str, languages_dir: str) -> LanguageProfile:
         verb_strip_suffixes=tuple((d.get("play") or {}).get("verb_strip_suffixes") or ()),
         nouns_capitalized=bool(d.get("nouns_capitalized", False)),
         lemma_punct=str(d.get("lemma_punct") or ""),
+        has_gender=bool((d.get("grammar") or {}).get("gender", False)),
+        prompt=dict(d.get("prompt") or {}),
+        translation=dict(d.get("translation") or {}),
     )

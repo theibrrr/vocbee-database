@@ -20,3 +20,39 @@ grammar:
 definition:
   verb_prefix: ""
 content_skip: [le, la, les, un, une, des]
+# --------------------------------------------------------------------------------------------------------------
+# Prompt metinleri (karar 62); bkz. languages/en.yaml.
+prompt:
+  lemma_note: "Words are given in their dictionary form (masculine singular for nouns and adjectives, infinitive for verbs)."
+  senses_example:
+    word: glace
+    pos_list: "noun (A1)"
+    senses:
+      - {sense_key: ice_cream, pos: noun, gloss: "a sweet frozen food made from milk or fruit",
+         fingerprint: {en: ice cream, tr: dondurma, de: Eis, es: helado, fr: glace}}
+      - {sense_key: frozen_water, pos: noun, gloss: "water that has frozen and become hard",
+         fingerprint: {en: ice, tr: buz, de: Eis, es: hielo, fr: glace}}
+  vote_example:
+    - {sense_key: ice_cream, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
+    - {sense_key: frozen_water, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2, reason: "Common concrete meaning."}
+  cefr_guide:
+    A1: "basic everyday concrete words: family, food, home, colours, numbers, simple actions (manger, aller, grand, pain, glace as ice cream)"
+    A2: "everyday situations and routines: shopping, travel, work, health basics (billet, rendez-vous, facture)"
+    B1: "familiar topics, opinions, feelings, less frequent concrete words (rive, expérience, se plaindre)"
+    B2: "abstract ideas, work/study topics, common idiomatic uses (obligation, exigence, durable)"
+    C1: "precise, formal, academic or specialised general words (juridiction, primordial, élucider)"
+  definition_rules:
+    - "Starts with a lower-case letter."
+    - "A verb definition is an infinitive phrase (\"enlever la saleté avec de l'eau\"), not a full sentence."
+    - "Do not mention the gender in the definition; it goes into the gender field."
+  word_family_examples: 'for "enseigner" do not use "enseignant" or "enseignement"; for "boulangerie" do not use "boulanger"; for "cuisiner" do not use "cuisine" or "cuisinier"'
+  example_pairs:
+    - ["Un manteau est un vêtement chaud que l'on porte dehors.", "Mets ton manteau, il fait froid dehors."]
+    - ["La sœur de ma mère est ma tante.", "Ma tante nous rend visite chaque été."]
+  example_length: "5–12"
+  gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (le) or "f" (la). Empty string for every other part of speech.'
+  content_example: {word: glace, sense_key: ice_cream, cefr: A1, definition: "dessert froid et sucré fait avec du lait ou des fruits",
+                    example: "Les enfants mangent une glace au chocolat sur la plage.", form_used: glace, gender: f}
+translation:
+  form_note: "No article (table, not la table). Verbs in the infinitive; a pronominal verb (se laver) only when the meaning needs it."
+  examples: 'washing in the sense of cleaning (example: washing dishes) → "laver", not "faire la vaisselle" (narrowed to the example''s object); peeling fruit → "éplucher", not "enlever la peau" (a description); a strap (example: around a wrist) → "sangle", not "bracelet de montre" (only one use)'

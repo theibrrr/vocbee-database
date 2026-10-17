@@ -24,3 +24,39 @@ lemma:
 definition:
   verb_prefix: ""             # Türkçe fiil tanımı mastarla biter ("...-mak/-mek"); kural metni prompt'ta
 content_skip: []
+# --------------------------------------------------------------------------------------------------------------
+# Prompt metinleri (karar 62); bkz. languages/en.yaml.
+prompt:
+  lemma_note: "Verbs are given in the infinitive (-mak/-mek). Turkish has no grammatical gender."
+  senses_example:
+    word: yüz
+    pos_list: "noun (A1), numeral (A1)"
+    senses:
+      - {sense_key: face_body_part, pos: noun, gloss: "the front of the head, with the eyes, nose and mouth",
+         fingerprint: {en: face, tr: yüz, de: Gesicht, es: cara, fr: visage}}
+      - {sense_key: number_hundred, pos: numeral, gloss: "the number 100",
+         fingerprint: {en: hundred, tr: yüz, de: hundert, es: cien, fr: cent}}
+  vote_example:
+    - {sense_key: face_body_part, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
+    - {sense_key: number_hundred, keep: true, cefr: A1, game_eligible: true, commonness_rank: 2, reason: "Basic number."}
+  cefr_guide:
+    A1: "basic everyday concrete words: family, food, home, colours, numbers, simple actions (yemek, gitmek, büyük, ekmek, yüz as face)"
+    A2: "everyday situations and routines: shopping, travel, work, health basics (bilet, randevu, fatura)"
+    B1: "familiar topics, opinions, feelings, less frequent concrete words (kıyı, deneyim, şikâyet etmek)"
+    B2: "abstract ideas, work/study topics, common idiomatic uses (yükümlülük, önkoşul, sürdürülebilir)"
+    C1: "precise, formal, academic or specialised general words (yetki alanı, belirleyici, irdelemek)"
+  definition_rules:
+    - "Starts with a lower-case letter."
+    - "A verb definition is a phrase that ends in an infinitive (-mak/-mek), e.g. for \"yıkamak\": \"su ve sabunla kirini gidermek\"."
+    - "Use standard spelling (TDK)."
+  word_family_examples: 'for "öğretmen" do not use "öğretmek" or "öğrenci"; for "yazar" do not use "yazmak" or "yazı"; for "gözlük" do not use "göz"'
+  example_pairs:
+    - ["Palto, dışarıda giyilen kalın bir giysidir.", "Paltonu giy, dışarısı çok soğuk."]
+    - ["Annemin kız kardeşi benim teyzemdir.", "Teyzem her yaz bizi ziyaret eder."]
+  example_length: "4–10"
+  gender_rule: "gender: always an empty string (Turkish has no grammatical gender)."
+  content_example: {word: yüz, sense_key: face_body_part, cefr: A1, definition: "başın gözlerin, burnun ve ağzın bulunduğu ön kısmı",
+                    example: "Sabahları yüzümü soğuk suyla yıkarım.", form_used: yüzümü, gender: ""}
+translation:
+  form_note: "Verbs in the infinitive with -mak/-mek (yıkamak). Grammatical words may use suffix notation (-de, -mek)."
+  examples: 'washing in the sense of cleaning (example: washing dishes) → "yıkamak", not "bulaşık yıkamak" (narrowed to the example''s object); flattening something → "düzleştirmek", not "ezip düzleştirmek" (a description); a strap (example: around a wrist) → "kayış", not "saat kayışı" (only one use)'

@@ -183,3 +183,41 @@ spelling:
     fantasis: fantasiz
     familiaris: familiariz
     jeopardis: jeopardiz
+# --------------------------------------------------------------------------------------------------------------
+# Prompt metinleri (karar 62). senses_propose.v6 / senses_vote.v5 / content_*.v4 bu dili HEDEF dil olarak,
+# translate.v4 / translate_check.v5 / translate_arbiter.v4 ise `translation` bölümünü ANA dil olarak kullanır.
+# Örnek kelimeler pilot listelerinde olmamalı (kullanılanlar docs/decisions.md karar 62'de).
+prompt:
+  lemma_note: "Words are given in American spelling."
+  senses_example:
+    word: bank
+    pos_list: "noun (A1), verb (A2)"
+    senses:
+      - {sense_key: money_institution, pos: noun, gloss: "an organization where people keep and borrow money",
+         fingerprint: {en: bank, tr: banka, de: Bank, es: banco, fr: banque}}
+      - {sense_key: river_side, pos: noun, gloss: "the land along the side of a river",
+         fingerprint: {en: bank, tr: kıyı, de: Ufer, es: orilla, fr: rive}}
+  vote_example:
+    - {sense_key: money_institution, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
+    - {sense_key: river_side, keep: true, cefr: B1, game_eligible: true, commonness_rank: 2, reason: "Common concrete meaning, learnt later."}
+  cefr_guide:
+    A1: "basic everyday concrete words: family, food, home, colours, numbers, simple actions (eat, go, big, bank as money place)"
+    A2: "everyday situations and routines: shopping, travel, work, health basics (match as sports game, plate as dish)"
+    B1: "familiar topics, opinions, feelings, less frequent concrete words (bank as river side, collapse, informative)"
+    B2: "abstract ideas, work/study topics, idiomatic but common uses (obligation, yield as produce, equity as fairness)"
+    C1: "precise, formal, academic or specialised general words (jurisdiction, realm, notable)"
+  definition_rules:
+    - "Starts with a lower-case letter."
+    - "A verb definition starts with \"to\"."
+    - "American spelling."
+  word_family_examples: 'for "caller" do not use "call"; for "teacher" do not use "teach"; for "classroom" do not use "class"; for "Buddhism" do not use "Buddha"'
+  example_pairs:
+    - ["A coat is a warm piece of clothing that you wear outside.", "Put on your coat; it is cold outside."]
+    - ["My mother's sister is my aunt.", "My aunt visits us every summer."]
+  example_length: "5–12"
+  gender_rule: "gender: always an empty string (English nouns have no grammatical gender)."
+  content_example: {word: bank, sense_key: money_institution, cefr: A1, definition: "a business where people keep and borrow money",
+                    example: "I took my salary to the bank and saved it.", form_used: bank, gender: ""}
+translation:
+  form_note: 'Verbs as "to" + base form (to wash); nouns without an article (bench, not "a bench").'
+  examples: 'washing in the sense of cleaning (example: washing dishes) → "to wash", not "to do the dishes" (narrowed to the example''s object); peeling fruit → "to peel", not "to remove the skin" (a description); a strap (example: around a wrist) → "strap", not "watch strap" (only one use)'

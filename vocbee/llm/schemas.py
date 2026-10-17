@@ -114,6 +114,32 @@ SCHEMAS["content_audit.v3"] = obj(
 )
 
 
+# ---------------------------------------------------------------- decision 62: any target language
+GENDER = {"type": "string", "enum": ["m", "f", "n", ""]}
+SCHEMAS["senses_propose.v6"] = SCHEMAS["senses_propose.v5"]       # same shape; fingerprint languages are a parameter
+SCHEMAS["senses_vote.v5"] = SCHEMAS["senses_vote"]
+SCHEMAS["content_generate.v4"] = obj(definition=NESTR, example=NESTR, form_used=NESTR, gender=GENDER)
+SCHEMAS["content_audit.v4"] = obj(
+    passed=BOOL,
+    checks=obj(
+        definition_matches_sense=BOOL,
+        definition_avoids_lemma=BOOL,
+        example_matches_sense=BOOL,
+        example_level_ok=BOOL,
+        example_not_definition=BOOL,
+        natural_and_grammatical=BOOL,
+        no_sensitive_content=BOOL,
+        gender_ok=BOOL,
+    ),
+    feedback=STR,
+)
+SCHEMAS["content_arbiter.v4"] = obj(accept=BOOL, definition=NESTR, example=NESTR, form_used=NESTR, gender=GENDER,
+                                    confident=BOOL, reason=STR)
+SCHEMAS["translate.v4"] = SCHEMAS["translate"]
+SCHEMAS["translate_check.v5"] = SCHEMAS["translate_check.v2"]
+SCHEMAS["translate_arbiter.v4"] = SCHEMAS["translate_arbiter"]
+
+
 def schema_for(name: str, version: str) -> dict:
     return SCHEMAS.get(f"{name}.{version}", SCHEMAS[name])
 

@@ -87,6 +87,7 @@ def apply_target(raw: dict[str, Any], target: str) -> dict[str, Any]:
            "senses": {**raw.get("senses", {}),
                       "fingerprint_langs": list(t.get("fingerprint_langs", t["natives"])),
                       "fingerprint_required": list(t.get("fingerprint_required", t["natives"][:1]))},
+           "prompts": {**raw.get("prompts", {}), **(t.get("prompts") or {})},   # decision 62
            "active_target": target}
     return raw
 

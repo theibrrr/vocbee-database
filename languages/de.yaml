@@ -24,3 +24,40 @@ definition:
   verb_prefix: ""             # Almanca tanımlarda "to" karşılığı yok
   noun_note: "Nouns are capitalized; give the gender in grammar, not in the definition."
 content_skip: [der, die, das, ein, eine]
+# --------------------------------------------------------------------------------------------------------------
+# Prompt metinleri (karar 62); bkz. languages/en.yaml.
+prompt:
+  lemma_note: "German nouns are written with a capital letter. Words are given in their dictionary form (infinitive for verbs)."
+  senses_example:
+    word: Bank
+    pos_list: "noun (A1)"
+    senses:
+      - {sense_key: money_institution, pos: noun, gloss: "an organization where people keep and borrow money",
+         fingerprint: {en: bank, tr: banka, de: Bank, es: banco, fr: banque}}
+      - {sense_key: bench_seat, pos: noun, gloss: "a long seat for several people, often outdoors",
+         fingerprint: {en: bench, tr: bank, de: Bank, es: banco, fr: banc}}
+  vote_example:
+    - {sense_key: money_institution, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
+    - {sense_key: bench_seat, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2, reason: "Common concrete everyday meaning."}
+  cefr_guide:
+    A1: "basic everyday concrete words: family, food, home, colours, numbers, simple actions (essen, gehen, groß, Brot, Bank as money place)"
+    A2: "everyday situations and routines: shopping, travel, work, health basics (Fahrkarte, Termin, Rechnung)"
+    B1: "familiar topics, opinions, feelings, less frequent concrete words (Ufer, Erfahrung, sich beschweren)"
+    B2: "abstract ideas, work/study topics, common idiomatic uses (Verpflichtung, Voraussetzung, nachhaltig)"
+    C1: "precise, formal, academic or specialised general words (Zuständigkeit, maßgeblich, erörtern)"
+  definition_rules:
+    - "Starts with a lower-case letter unless its first word is a noun (German nouns keep their capital)."
+    - "No article in front of the whole definition is required; write it like a dictionary gloss (\"ein Unternehmen, bei dem …\" is fine)."
+    - "A verb definition is an infinitive phrase (\"etwas mit Wasser sauber machen\"), not a full sentence."
+    - "Do not mention the gender in the definition; it goes into the gender field."
+  word_family_examples: 'for "Lehrer" do not use "lehren" or "Lehre"; for "Klassenzimmer" do not use "Klasse" or "Zimmer"; for "fahren" do not use "Fahrt" or "Fahrer"'
+  example_pairs:
+    - ["Ein Mantel ist ein warmes Kleidungsstück für draußen.", "Zieh deinen Mantel an, es ist kalt draußen."]
+    - ["Die Schwester meiner Mutter ist meine Tante.", "Meine Tante besucht uns jeden Sommer."]
+  example_length: "5–12"
+  gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (der), "f" (die) or "n" (das). Empty string for every other part of speech.'
+  content_example: {word: Bank, sense_key: money_institution, cefr: A1, definition: "ein Unternehmen, bei dem man Geld aufbewahrt und leiht",
+                    example: "Ich bringe mein Gehalt jeden Monat zur Bank.", form_used: Bank, gender: f}
+translation:
+  form_note: "Nouns with a capital letter and without an article (Tisch, not der Tisch). Verbs in the infinitive."
+  examples: 'washing in the sense of cleaning (example: washing dishes) → "waschen", not "Geschirr spülen" (narrowed to the example''s object); peeling fruit → "schälen", not "die Schale entfernen" (a description); a strap (example: around a wrist) → "Riemen", not "Uhrarmband" (only one use)'

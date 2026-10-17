@@ -7,7 +7,7 @@
 - **Görev 1 (ticari kelime listeleri): tamam (2026-10-17).** Rapor: `docs/findings/commercial_wordlists_2026-10-17.md`; izin e-postaları: `docs/findings/permission_emails_2026-10-17.md` (kullanıcı gönderir).
 - Çekirdek adaylar (Ngram + 2. tur düzeltmeler, son): TR 9.859, DE 9.133, ES 8.989, FR 8.712, EN C1 1.500 → `data/derived/candidates/<dil>.tsv`.
 - Repo `git init` ile açıldı (kullanıcı isteği, 2026-10-17); ilk commit `a1d4f76`.
-- **Görev 2 (çok hedefli üretim): kod kısmı sürüyor (~%10).** Adım listesi aşağıda. **Onaysız ücretli kısma geçilmez.** Ücretli hiçbir komut çalışmadı.
+- **Görev 2 (çok hedefli üretim): kod kısmı sürüyor (~%25).** Adım listesi aşağıda. **Onaysız ücretli kısma geçilmez.** Ücretli hiçbir komut çalışmadı.
 - Karar 60 (kapsam A1–C1 tüm çiftler, ticari kaynaklar) `decisions.md`'ye yazıldı; `plan_a1_multilang.md` başına kapsam notu eklendi.
 
 ## Ortam notları
@@ -41,8 +41,8 @@
 | G1 | `--target <dil>` (config `targets`), hedef başına DB (`build/pipeline_<dil>.db`; en = `pipeline_v2.db`), parmak izi dilleri hedefe göre (zorunlu: EN hedefinde tr, diğerlerinde en) | ✅ |
 | G2 | `candidates` kaynak adaptörü; ingest: DE büyük harfli isimler, ek harfler, tire/kesme (`lemma_punct`), çok kelimeli (`allow_multiword`), POS "unknown"; `play_form` (karar 58) dil profilinde | ✅ |
 | G3 | Yeni hedeflerin ingest'i: TR 9.859, DE 9.132, ES 8.993, FR 8.709 kelime (yeni DB'ler; `pipeline_v2.db`'ye dokunulmadı). EN: Openjam kapalı, `candidates_en_c1` eklendi (EN için ingest henüz çalıştırılmadı) | ✅ |
-| G4 | Prompt sürümleri: `senses_propose.v6` (parmak izi dilleri parametre, POS "unknown"), `senses_vote.v5`, `content_*.v4` (dile özgü tanım kuralları + DE/ES/FR isimde cinsiyet), `translate*.v4` (ana dile özgü örnekler) | sıradaki |
-| G5 | Senses/content aşamaları: hedef dil adı, cinsiyet (`senses.grammar`), TR fiil kökü play_form'u anlam POS'una göre | bekliyor |
+| G4 | Prompt sürümleri (karar 62): `senses_propose.v6`, `senses_vote.v5`, `content_*.v4` (+ cinsiyet), `translate.v4`/`translate_check.v5`/`translate_arbiter.v4`; metinler `languages/*.yaml → prompt/translation`; `vocbee/prompt_vars.py`; EN eski sürümlerde (önbellek korunur, testli) | ✅ |
+| G5 | Aşamalar: cinsiyetin aday listesi (Wikidata + artikel) ile karşılaştırılması, TR fiil kökü play_form'u anlam POS'una göre, `report` çok hedefli, pilot listeleri (prompt örnek kelimeleri hariç) | sıradaki |
 | G6 | Morfoloji `vocbee/morph/{de,es,fr,tr}.py` (cloze, kelime ailesi) + örnek cümlede vurgu aralığı (yeni alan; uygulama sözleşmesiyle) | bekliyor |
 | G7 | EN için eksik ana dil çevirisi modu (de/es/fr; `--redo` olmadan) | bekliyor |
 | G8 | Export: birden çok DB → tek content.db, `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank` | bekliyor |
@@ -81,3 +81,4 @@ Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidate
 - **2026-10-17 (devam 2)** — Kullanıcı kararları 1–4 (önerilenler). Ngram indirildi/işlendi (~40 dk). Dönüşlü fiil eşlemesi (mudarse→mudar). CEFRLex karşılaştırması: kelime seçiminde %90 örtüşme; ±1 seviye uyumu %75–78 (uzman listeleri arası uyum düzeyinde). git init + ilk commit.
 - **2026-10-17 (devam 3)** — Kullanıcı 30'ar örnek inceledi; 5 düzeltme uygulandı (rapor 3c). `tools/corpus_grammar.py` eklendi. Görev 1 kapandı, Görev 2 (API'siz kod) başlıyor.
 - **2026-10-17 (devam 4)** — Görev 2 G1–G3: `--target`, candidates adaptörü, play_form, ingest kuralları; 4 yeni hedef DB'si dolduruldu. Testler 121/121.
+- **2026-10-17 (devam 5)** — G4 tamam (karar 62). Bulmaca tahmini: `docs/findings/puzzle_estimate_multilang_2026-10-17.md` (TR ~1.450, EN ~1.290 [1.182 + C1], FR ~790, ES ~720, DE ~580). Testler 129/129.

@@ -7,12 +7,27 @@ languages:
 # ana dilleri ve parmak izi dilleri var. --target verilmezse yukarıdaki tek hedefli ayarlar (en, tr) kullanılır.
 # EN'in DB'si eski pipeline_v2.db (LLM önbelleği orada; adı değişmez). Parmak izinde zorunlu dil: EN hedefinde
 # tr (karar 36); diğer hedeflerde en — kavram anahtarları İngilizce, İngilizce ayırıyorsa iki ayrı anlamdır.
+# Karar 62: yeni hedefler dile göre parametreli prompt sürümlerini kullanır (metinler languages/<dil>.yaml → prompt /
+# translation). EN hedefi aşağıdaki `prompts` bloğundaki eski sürümlerde kalır (önbellek ve incelenmiş veri korunur).
+prompts_multitarget: &prompts_multitarget
+  senses_propose: v6
+  senses_vote: v5
+  content_generate: v4
+  content_audit: v4
+  content_arbiter: v4
+  translate: v4
+  translate_check: v5
+  translate_arbiter: v4
 targets:
   en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr]}
-  tr: {pipeline_db: build/pipeline_tr.db, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en]}
-  de: {pipeline_db: build/pipeline_de.db, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en]}
-  es: {pipeline_db: build/pipeline_es.db, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en]}
-  fr: {pipeline_db: build/pipeline_fr.db, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en]}
+  tr: {pipeline_db: build/pipeline_tr.db, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en],
+       prompts: *prompts_multitarget}
+  de: {pipeline_db: build/pipeline_de.db, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],
+       prompts: *prompts_multitarget}
+  es: {pipeline_db: build/pipeline_es.db, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en],
+       prompts: *prompts_multitarget}
+  fr: {pipeline_db: build/pipeline_fr.db, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en],
+       prompts: *prompts_multitarget}
 cefr_levels: [A1, A2, B1, B2, C1]
 
 limits:

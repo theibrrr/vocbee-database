@@ -267,6 +267,29 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - CEFRLex ve Leipzig izni beklenmez. İzin gelirse ek seviye/sıklık sinyali olur. E-posta taslakları: `docs/findings/permission_emails_2026-10-17.md`.
     - Çekirdek: TR 9.859, DE 9.133, ES 8.989, FR 8.712, EN C1 1.500 (`data/derived/candidates/<dil>.tsv`).
 
+62. **Dile göre parametreli prompt sürümleri** (Görev 2 / G4, 2026-10-17; kullanıcı isteği: "yeni prompt sürümlerini yaz, eskiler değişmesin").
+    - **Yeni sürümler** (TR/DE/ES/FR hedefleri, `config.yaml → prompts_multitarget`):
+      - `senses_propose.v6`, `senses_vote.v5`;
+      - `content_generate.v4`, `content_audit.v4`, `content_arbiter.v4`;
+      - `translate.v4`, `translate_check.v5`, `translate_arbiter.v4`.
+      - `senses_merge.v2` ve `senses_arbiter.v1` dilden bağımsız olduğu için aynen kalır.
+    - **EN hedefi eski sürümlerde kalır** (v5/v4/v3). Aşamalar yeni değişkenleri her zaman verir, ama eski prompt'larda bu yer tutucular yok. İşlenmiş metin, dolayısıyla `pipeline_v2.db` önbellek anahtarı değişmez (`tests/test_prompts_multitarget.py`).
+    - **Dile özgü metinler** kodda değil, `languages/<dil>.yaml` içinde (`vocbee/prompt_vars.py` okur):
+      - `prompt` (hedef dil olarak): örnek kelime ve çıktı, CEFR rehberi, tanım kuralları, kelime ailesi örnekleri, kötü/iyi örnek cümleler, örnek uzunluğu (TR 4–10, diğerleri 5–12), cinsiyet kuralı;
+      - `translation` (ana dil olarak): biçim notu ve tipik hatalar.
+    - `sense_key` ve `gloss` her dilde İngilizce kalır; diller arası ortak kavram anahtarı bunlar.
+    - Kaynak listesi POS vermediyse ("unknown") modeller POS'u ortak kümeden seçer (`prompt_vars.allowed_pos`).
+    - **Cinsiyet:** `content_generate.v4` DE/ES/FR isimleri için `gender` üretir (DE m/f/n, ES/FR m/f). Denetimde `gender_ok` kontrolü var. Deterministik kontrol: isimde cinsiyet zorunlu, ES/FR'de n yok. Değer `senses.grammar = {"gender": …}` olarak saklanır (pipeline şemasına `senses.grammar` kolonu eklendi). Aday listesindeki Wikidata/artikel cinsiyetiyle karşılaştırma G5'te yapılacak.
+    - **İngilizce ana dilde fiil biçimi:** "to wash" ("to" + yalın biçim). Bunu Claude seçti; kullanıcı değiştirebilir.
+    - **Prompt örneklerinde kullanılan kelimeler pilot listelerine konmaz:**
+      - en: bank, coat, aunt, caller, teacher, classroom, Buddhism, wash, peel, strap;
+      - de: Bank, Mantel, Tante, Lehrer, Klassenzimmer, fahren;
+      - es: banco, abrigo, tía, enseñar, panadería, cocinar;
+      - fr: glace, manteau, tante, enseigner, boulangerie, cuisiner;
+      - tr: yüz, palto, teyze, öğretmen, yazar, gözlük, yıkamak, düzleştirmek, kayış.
+      - Ayrıca her dilin CEFR rehberindeki örnek kelimeler.
+    - **Parmak izinde zorunlu dil** (G1): EN hedefinde tr (karar 36), diğer hedeflerde en. Kullanıcı onayı bekliyor.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

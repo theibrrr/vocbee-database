@@ -33,6 +33,7 @@ import re
 import unicodedata
 from dataclasses import dataclass, field
 
+from vocbee import prompt_vars
 from vocbee.cefr import level_diff, level_index
 from vocbee.stages.common import StageContext, add_review, lang_name, now, record_comparison
 
@@ -276,9 +277,16 @@ def pos_list_of(word) -> list[dict]:
     return json.loads(word["pos_list"])
 
 
+def fingerprint_langs(ctx: StageContext) -> list[str]:
+    return [str(l) for l in ctx.cfg.raw.get("senses", {}).get("fingerprint_langs", ["tr", "de", "es", "fr"])]
+
+
 def _vars(ctx: StageContext, word) -> dict:
-    return {"target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"],
-            "pos_list": ", ".join(f"{p['pos']} ({p['source_cefr']})" for p in pos_list_of(word))}
+    pl = pos_list_of(word)
+    return {**prompt_vars.target_vars(ctx.target, fingerprint_langs(ctx)),
+            "target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"],
+            "pos_list": ", ".join(f"{p['pos']} ({p['source_cefr']})" for p in pl),
+            "pos_rule": prompt_vars.pos_rule(pl)}
 
 
 def max_senses_per_word(ctx: StageContext) -> int:
@@ -329,7 +337,7 @@ def process_word(ctx: StageContext, word) -> str:
     A, B = ctx.pair
     wid = word["word_id"]
     base = _vars(ctx, word)
-    pos_order = [p["pos"] for p in pos_list_of(word)]
+    pos_order = prompt_vars.allowed_pos([p["pos"] for p in pos_list_of(word)])  # "unknown" → any shared POS
     call = lambda role, name, v: ctx.llm.call(role, name, v, stage=STAGE, entity="word", entity_id=wid)  # noqa: E731
     scope = ctx.cfg.cefr_levels
     max_senses = max_senses_per_word(ctx)
@@ -373,7 +381,7 @@ def process_word(ctx: StageContext, word) -> str:
 
     # fingerprints (shown to the voters; used for the dedupe after the vote) --
     scfg = ctx.cfg.raw.get("senses", {})
-    fp_langs = [str(l) for l in scfg.get("fingerprint_langs", ["tr", "de", "es", "fr"])]
+    fp_langs = fingerprint_langs(ctx)
     min_shared = int(scfg.get("fingerprint_min_shared", 3))
     fp_required = [str(l) for l in scfg.get("fingerprint_required", ctx.cfg.native_langs)]
     fps = [group_fingerprint(g, list_a, list_b, fp_langs) for g in groups]

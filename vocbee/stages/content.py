@@ -23,10 +23,12 @@ with the audit feedback -> still failing -> arbiter -> still failing -> review.
 from __future__ import annotations
 
 import hashlib
+import json
 
-from vocbee import checks
+from vocbee import checks, prompt_vars
 from vocbee.lang import load_language
 from vocbee.stages.common import StageContext, add_review, lang_name, record_comparison
+from vocbee.stages.senses import fingerprint_langs
 
 STAGE = "content"
 
@@ -99,7 +101,7 @@ def translate_sense(ctx: StageContext, s, base: dict, native: str) -> dict:
     A, B = ctx.pair
     sid = s["sense_id"]
     nat = load_language(native, ctx.cfg.path("languages_dir"))
-    v = {**base, "native_lang_name": lang_name(native)}
+    v = {**base, **prompt_vars.native_vars(ctx.target, nat), "native_lang_name": lang_name(native)}
     call = lambda role, name, vv: ctx.llm.call(role, name, vv, stage=STAGE, entity="sense", entity_id=sid)  # noqa: E731
 
     ra = call(A, "translate", v)
@@ -146,7 +148,27 @@ def _det_problems(ctx: StageContext, lemma: str, out: dict, others_def: list[str
     p += checks.check_not_duplicate(out["example"], others_ex, "example")
     if checks.normalize_basic(out["definition"]) == checks.normalize_basic(out["example"]):
         p.append("definition and example must be different texts")
+    p += gender_problems(ctx, out, pos)
     return p
+
+
+def gender_problems(ctx: StageContext, out: dict, pos: str) -> list[str]:
+    """decision 62: German/Spanish/French nouns need a gender (content_generate.v4). Older prompt versions have
+    no gender field: nothing is checked then."""
+    if "gender" not in out or not ctx.target.has_gender:
+        return []
+    g = out.get("gender") or ""
+    allowed = {"m", "f", "n"} if ctx.target.code == "de" else {"m", "f"}
+    if pos == "noun" and g not in allowed:
+        return [f"gender must be one of {', '.join(sorted(allowed))} for this noun"]
+    return []
+
+
+def grammar_json(ctx: StageContext, out: dict, pos: str) -> str | None:
+    g = out.get("gender") or ""
+    if ctx.target.has_gender and pos == "noun" and g:
+        return json.dumps({"gender": g})
+    return None
 
 
 def write_content(ctx: StageContext, s, base: dict, others_def: list[str], others_ex: list[str]) -> dict:
@@ -170,7 +192,8 @@ def write_content(ctx: StageContext, s, base: dict, others_def: list[str], other
         return out, probs
 
     def audit(out: dict) -> dict:
-        return call(aud, "content_audit", {**base, "definition": out["definition"], "example": out["example"]})
+        return call(aud, "content_audit", {**base, "definition": out["definition"], "example": out["example"],
+                                            "gender": out.get("gender", "")})
 
     history = []
     out, probs = generate("")
@@ -191,9 +214,12 @@ def write_content(ctx: StageContext, s, base: dict, others_def: list[str], other
             feedback = a2["feedback"]
 
     arb = ctx.llm.call("arbiter", "content_arbiter", {**base, "definition": out["definition"],
-                       "example": out["example"], "feedback": feedback or "deterministic checks failed"},
+                       "example": out["example"], "gender": out.get("gender", ""),
+                       "feedback": feedback or "deterministic checks failed"},
                        stage=STAGE, entity="sense", entity_id=sid)
     arb_out = {"definition": arb["definition"], "example": arb["example"], "form_used": arb["form_used"]}
+    if "gender" in arb:
+        arb_out["gender"] = arb["gender"]
     arb_probs = _det_problems(ctx, lemma, arb_out, others_def, others_ex, base["pos"])
     review = None
     if not (arb["accept"] and arb["confident"] and not arb_probs):
@@ -220,7 +246,8 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
         others_ex = [r["text"] for r in ctx.q(
             "SELECT e.text FROM examples e JOIN senses x ON x.sense_id=e.sense_id WHERE x.word_id=? AND x.sense_id!=?",
             (wid, s["sense_id"]))]
-        base = {"target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"], "pos": s["pos"],
+        base = {**prompt_vars.target_vars(ctx.target, fingerprint_langs(ctx)),
+                "target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"], "pos": s["pos"],
                 "sense_key": s["sense_key"], "gloss": s["gloss"], "cefr": s["cefr"],
                 "other_senses": [k for k in all_keys if k["sense_key"] != s["sense_key"]]}
         ct = write_content(ctx, s, base, others_def, others_ex)
@@ -238,6 +265,8 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
                          (sid, ctx.target.code, ct["out"]["definition"], ct["decided_by"]))
             conn.execute("INSERT INTO examples(sense_id, lang, text, form_used, decided_by) VALUES (?,?,?,?,?)",
                          (sid, ctx.target.code, ct["out"]["example"], ct["out"].get("form_used"), ct["decided_by"]))
+            if "gender" in ct["out"]:
+                conn.execute("UPDATE senses SET grammar=? WHERE sense_id=?", (grammar_json(ctx, ct["out"], s["pos"]), sid))
             record_comparison(conn, "content_audit_first_pass", "sense", sid, ct["first_pass"], ct["generator"])
             payload_base = {"lemma": word["lemma"], "pos": s["pos"], "sense_key": s["sense_key"],
                             "gloss": s["gloss"], "cefr": s["cefr"]}

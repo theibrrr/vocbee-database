@@ -19,3 +19,39 @@ grammar:
 definition:
   verb_prefix: ""
 content_skip: [el, la, los, las, un, una, unos, unas]
+# --------------------------------------------------------------------------------------------------------------
+# Prompt metinleri (karar 62); bkz. languages/en.yaml.
+prompt:
+  lemma_note: "Words are given in their dictionary form (masculine singular for nouns and adjectives, infinitive for verbs; verbs that are used only reflexively end in -se)."
+  senses_example:
+    word: banco
+    pos_list: "noun (A1)"
+    senses:
+      - {sense_key: money_institution, pos: noun, gloss: "an organization where people keep and borrow money",
+         fingerprint: {en: bank, tr: banka, de: Bank, es: banco, fr: banque}}
+      - {sense_key: bench_seat, pos: noun, gloss: "a long seat for several people, often outdoors",
+         fingerprint: {en: bench, tr: bank, de: Bank, es: banco, fr: banc}}
+  vote_example:
+    - {sense_key: money_institution, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
+    - {sense_key: bench_seat, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2, reason: "Common concrete everyday meaning."}
+  cefr_guide:
+    A1: "basic everyday concrete words: family, food, home, colours, numbers, simple actions (comer, ir, grande, pan, banco as money place)"
+    A2: "everyday situations and routines: shopping, travel, work, health basics (billete, cita, factura)"
+    B1: "familiar topics, opinions, feelings, less frequent concrete words (orilla, experiencia, quejarse)"
+    B2: "abstract ideas, work/study topics, common idiomatic uses (obligación, requisito, sostenible)"
+    C1: "precise, formal, academic or specialised general words (jurisdicción, primordial, dilucidar)"
+  definition_rules:
+    - "Starts with a lower-case letter."
+    - "A verb definition is an infinitive phrase (\"quitar la suciedad con agua\"), not a full sentence."
+    - "Do not mention the gender in the definition; it goes into the gender field."
+  word_family_examples: 'for "enseñar" do not use "enseñanza"; for "panadería" do not use "pan" or "panadero"; for "cocinar" do not use "cocina" or "cocinero"'
+  example_pairs:
+    - ["Un abrigo es una prenda caliente para salir a la calle.", "Ponte el abrigo, que hace frío fuera."]
+    - ["La hermana de mi madre es mi tía.", "Mi tía nos visita cada verano."]
+  example_length: "5–12"
+  gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (el) or "f" (la; also feminine nouns that take "el", like agua). Empty string for every other part of speech.'
+  content_example: {word: banco, sense_key: money_institution, cefr: A1, definition: "empresa donde la gente guarda dinero y pide préstamos",
+                    example: "Cada mes llevo mi sueldo al banco.", form_used: banco, gender: m}
+translation:
+  form_note: "No article (mesa, not la mesa). Verbs in the infinitive; add -se only when the meaning needs it (quejarse)."
+  examples: 'washing in the sense of cleaning (example: washing dishes) → "lavar", not "fregar los platos" (narrowed to the example''s object); peeling fruit → "pelar", not "quitar la piel" (a description); a strap (example: around a wrist) → "correa", not "correa del reloj" (only one use)'

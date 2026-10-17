@@ -270,6 +270,7 @@ class OldSchemaError(RuntimeError):
 MIGRATIONS = [
     ("sense_candidates", "fingerprint", "TEXT"),
     ("sense_candidates", "merged_into", "TEXT"),
+    ("senses", "grammar", "TEXT"),          # decision 62: {"gender": "f"} for de/es/fr nouns (content_generate.v4)
 ]
 
 
