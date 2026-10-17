@@ -26,6 +26,7 @@ HINT_TYPES = [
     ("cloze", "target", 3, 2),
 ]
 
+_LETTERS = re.compile(r"[^\W\d_]+", re.UNICODE)
 _WORD = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?", re.UNICODE)
 
 
@@ -35,6 +36,8 @@ def word_spans(example: str, lang: str, lemma: str, form_used: str | None = None
       * en: the word without an apostrophe ending (the cat's → "cat"), as before;
       * fr: the word after an elision (l'eau → "eau");
       * tr, de, es: the whole token, suffixes included (yüzümü, Ankara'ya → whole word; decision 58/D4)."""
+    if " " in lemma.strip():
+        return phrase_spans(example, lang, lemma)
     fu = form_used.strip().lower() if form_used else None
     spans = []
     for m in _WORD.finditer(example):
@@ -56,10 +59,30 @@ def word_spans(example: str, lang: str, lemma: str, form_used: str | None = None
     return spans
 
 
+def phrase_spans(example: str, lang: str, lemma: str) -> list[tuple[int, int]]:
+    """Multiword lemma (tr yardım etmek, de Rad fahren): one span per word of the lemma; words that come
+    in between (Ich fahre jeden Morgen Rad) stay visible."""
+    found = list(_LETTERS.finditer(example))
+    words = [m.group(0).lower() for m in found]
+    spans = [(found[k].start(), found[k].end()) for h in checks.phrase_hits_any_order(words, lang, lemma)
+             for k in sorted(h)]
+    merged: list[tuple[int, int]] = []
+    for a, b in spans:   # adjacent words of the lemma become one blank (yardım ettim → ____, d'accord → ____)
+        if merged and not example[merged[-1][1]:a].strip(" '’"):
+            merged[-1] = (merged[-1][0], b)
+        else:
+            merged.append((a, b))
+    return merged
+
+
 def highlight_span(example: str, lang: str, lemma: str, form_used: str | None = None) -> tuple[int, int] | None:
     """First occurrence (the example contains the word exactly once — checks.check_example)."""
     sp = word_spans(example, lang, lemma, form_used)
-    return sp[0] if sp else None
+    if not sp:
+        return None
+    if " " in lemma.strip():   # multiword: from its first to its last word
+        return min(a for a, _ in sp), max(b for _, b in sp)
+    return sp[0]
 
 
 def cloze(example: str, lang: str, lemma: str, form_used: str | None = None) -> str | None:

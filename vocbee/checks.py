@@ -44,12 +44,85 @@ def is_form_token(token: str, lang: str, lemma: str) -> bool:
     return any(morph.is_form(lang, b, lemma) for b in bases(token, lang) if b)
 
 
+# Light verbs of multiword lemmas (yardım etmek, faire attention): not "the same word family" on their own.
+LIGHT_WORDS = {
+    "tr": {"etmek", "olmak", "yapmak", "vermek", "almak", "çekmek", "kılmak", "eylemek", "tutmak", "düşmek", "bir"},
+    "fr": {"être", "avoir", "faire", "se", "de", "d", "du", "la", "le", "les", "un", "une", "à", "en"},
+    "es": {"ser", "estar", "tener", "hacer", "dar", "de", "del", "la", "el", "los", "las", "un", "una", "a", "en"},
+    "de": {"sein", "haben", "machen", "werden", "sich", "der", "die", "das", "ein", "eine", "zu", "in", "an"},
+    "en": {"be", "have", "make", "do", "get", "take", "a", "an", "the", "to", "of"},
+}
+
+
+def phrase_hits(words: list[str], lang: str, lemma: str, max_gap: int = 2) -> list[list[int]]:
+    """Index ranges (first, last+1) of a multiword lemma in a word list. Every part may be inflected
+    (yardım ettim, a fait attention) and up to `max_gap` words may come between two parts
+    (nous sommes enfin d'accord, ich habe es ihm leicht gemacht)."""
+    parts = tokens(lemma.replace("'", " ").replace("’", " "))
+    if not parts:
+        return []
+
+    def match(w: str, part: str) -> bool:
+        return w == part or morph.is_form(lang, w, part)
+
+    out, i = [], 0
+    while i < len(words):
+        if not match(words[i], parts[0]):
+            i += 1
+            continue
+        idx, ok = [i], True
+        for part in parts[1:]:
+            pos = idx[-1]
+            nxt = next((k for k in range(pos + 1, min(pos + 2 + max_gap, len(words))) if match(words[k], part)), None)
+            if nxt is None:
+                ok = False
+                break
+            idx.append(nxt)
+        if ok:
+            out.append(idx)        # word indexes of the parts (words in between are not part of the lemma)
+            i = idx[-1] + 1
+        else:
+            i += 1
+    return out
+
+
+def phrase_ranges(words: list[str], lang: str, lemma: str, max_gap: int = 2) -> list[tuple[int, int]]:
+    return [(h[0], h[-1] + 1) for h in phrase_hits(words, lang, lemma, max_gap)]
+
+
+def phrase_hits_any_order(words: list[str], lang: str, lemma: str) -> list[list[int]]:
+    """German verb-second order: "Rad fahren" → "Ich fahre jeden Morgen Rad" (verb first, noun later)."""
+    found = phrase_hits(words, lang, lemma)
+    parts = tokens(lemma)
+    if found or lang != "de" or len(parts) != 2:
+        return found
+    return phrase_hits(words, lang, f"{parts[1]} {parts[0]}", max_gap=4)
+
+
+def phrase_ranges_any_order(words: list[str], lang: str, lemma: str) -> list[tuple[int, int]]:
+    return [(min(h), max(h) + 1) for h in phrase_hits_any_order(words, lang, lemma)]
+
+
+def phrase_matches(text: str, lang: str, lemma: str) -> list[tuple[int, int]]:
+    return phrase_ranges_any_order(tokens(text.replace("'", " ").replace("’", " ")), lang, lemma)
+
+
 def contains_lemma(text: str, lang: str, lemma: str) -> bool:
+    if " " in lemma.strip():
+        return bool(phrase_matches(text, lang, lemma))
     return any(is_form_token(t, lang, lemma) for t in tokens(text))
 
 
 def count_lemma(text: str, lang: str, lemma: str) -> int:
+    if " " in lemma.strip():
+        return len(phrase_matches(text, lang, lemma))
     return sum(is_form_token(t, lang, lemma) for t in tokens(text))
+
+
+def content_parts(lemma: str, lang: str) -> list[str]:
+    """The words of a multiword lemma that would give it away (not the light verb / articles)."""
+    light = LIGHT_WORDS.get(lang, set())
+    return [p for p in tokens(lemma.replace("'", " ")) if p not in light and len(p) >= 3]
 
 
 # Common definition words that are never treated as "same family" (unless an exact form).
@@ -86,7 +159,10 @@ def compound_part(token: str, lemma: str, lang: str) -> bool:
 
 
 def family_words(text: str, lang: str, lemma: str) -> list[str]:
-    """Tokens of `text` that are a form of `lemma` or look like the same word family."""
+    """Tokens of `text` that are a form of `lemma` or look like the same word family.
+    Multiword lemma: any form / family member of its content words (yardım etmek: "yardımcı")."""
+    if " " in lemma.strip():
+        return sorted({w for part in content_parts(lemma, lang) for w in family_words(text, lang, part)})
     l = lemma.lower()
     out = []
     for t in tokens(text):
@@ -145,6 +221,15 @@ def leaking_words(text: str, lang: str, lemma: str) -> list[str]:
     """Words other than the target word itself that would give it away once the
     target is blanked out: the same family ('teaches' for 'teacher') or a word that
     ends with it ('email' for 'mail')."""
+    if " " in lemma.strip():
+        # tokens of the phrase itself are fine; other members of its content words' families leak
+        inside = set()
+        toks = tokens(text.replace("'", " ").replace("’", " "))
+        for a, b in phrase_matches(text, lang, lemma):
+            inside |= set(toks[a:b])
+        return sorted({w for part in content_parts(lemma, lang) for w in leaking_words(text, lang, part)
+                       if w not in inside} | {t for part in content_parts(lemma, lang) for t in toks
+                                              if t not in inside and morph.is_form(lang, t, part)})
     l = lemma.lower()
     out = []
     for t in tokens(text):
