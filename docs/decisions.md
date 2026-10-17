@@ -256,6 +256,17 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - Karar 57'deki DEV ONLY listeler (Goethe, CEFRLex, OCR, TheLernen) son seçimi belirlemez.
     - Görev 1 bulguları: `docs/findings/commercial_wordlists_2026-10-17.md`.
 
+61. **Ticari kelime listesi kaynakları ve aday seçimi** (Görev 1, kullanıcı onayı 2026-10-17). Ayrıntı: `docs/findings/commercial_wordlists_2026-10-17.md`.
+    - Seçimi belirleyen kaynaklar:
+      - kavram köprüsü (kendi verimiz; seviye CEFR-J'den);
+      - sıklık: Tatoeba (CC BY 2.0 FR, ağırlık 0,5), Common Voice cümleleri (CC0; Vikipedi cümleleri dahil, 0,25), Google Books Ngram 2020 (CC BY 3.0, 0,25; TR'de yok);
+      - doğrulama: Wikidata Lexemes (CC0) ve TR için Zemberek sözlüğü (Apache 2.0).
+    - Seviye çapası: köprü seviyesi, sıklıkla en fazla ±1 kayar, köprü en fazla B2 verir. C1 = B2 sınırından sonraki en sık 1.500 lemma/dil (EN dahil; Openjam'in yerine).
+    - Kuyruk (hiçbir lisanslı derlemde sık geçmeyen köprü kelimeleri) ve bileşimsel çok kelimeli ifadeler üretime girmez; dosyada `tier=tail` olarak durur. Çekirdekteki çok kelimeli ifadeler sadece eşleştirme içindir.
+    - DE/ES/FR isim cinsiyeti: Wikidata + artikel sayımı (`tools/corpus_grammar.py`). Bu bir ipucudur; son değeri anlam aşaması verir.
+    - CEFRLex ve Leipzig izni beklenmez. İzin gelirse ek seviye/sıklık sinyali olur. E-posta taslakları: `docs/findings/permission_emails_2026-10-17.md`.
+    - Çekirdek: TR 9.859, DE 9.133, ES 8.989, FR 8.712, EN C1 1.500 (`data/derived/candidates/<dil>.tsv`).
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
