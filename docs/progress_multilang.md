@@ -89,9 +89,12 @@ Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidate
 |---|---|---|---|
 | 2026-10-17 | `smoke --yes` | $0,00024 | 3 rol OK (smoke değişken hatası düzeltildi) |
 | 2026-10-17 | `--target tr run --pilot --yes` | $0,2154 | uyuşma %92,6, elle kontrol 45/50 → `docs/findings/pilot_tr_1_findings.md` |
+| 2026-10-17 | `--target tr run --pilot --redo --yes` (+ eksik 2 kelime) | $0,071 | %92,2; 47/48 → `docs/findings/pilots_multilang_2026-10-17.md` |
+| 2026-10-17 | `--target de/es/fr run --pilot --yes` | $0,208 / $0,235 / $0,241 | %94,4 / %93,5 / %92,7; 48 / 48 / 50 (50'de) |
 
 ## Sıradaki adım (pilot öncesi)
 
 Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only` (ücretsiz) → kullanıcı onayı.
 - **2026-10-17 (devam 6)** — G5 + G6 tamam (karar 63). Testler 144/144. Pilot listeleri hazır. Sıradaki: kullanıcı onayıyla `smoke`, sonra hedef başına `run --target X --pilot --estimate-only`.
 - **2026-10-17 (devam 7)** — Çok kelimeli lemma desteği + TR/DE kuru çalıştırma testi (146/146). smoke + TR pilot 1 ($0,22; %92,6; 45/50). Öneriler bulgu dosyasında; kullanıcı kararı bekliyor.
+- **2026-10-17 (devam 8)** — TR aday düzeltmeleri + senses_vote.v6; TR pilot 2 ve DE/ES/FR pilotları (toplam ücretli ~$1,03 bugün). Seviye şeması deneyi: az seviye = az bulmaca. Açık: DE çok kelimeli ifadelerde isim büyük harfi (aday listesi), G7–G9.

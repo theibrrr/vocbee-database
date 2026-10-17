@@ -49,11 +49,10 @@ def select_words(cfg: Config, conn, limit: int | None, run_name: str | None = No
     active = ("EXISTS (SELECT 1 FROM lexemes l JOIN lexeme_sources s ON s.lexeme_id=l.lexeme_id "
               "WHERE l.word_id = words.word_id)")
     if pilot:
+        # The pilot list file is the truth: a renamed entry (TR pilot 2: birgün → bir gün) must not keep the old
+        # word from an earlier selection. Every id ever chosen stays in run_selection (history), but the run
+        # works on the words of the current list.
         run_name = run_name or "pilot_list"
-        existing = [r[0] for r in conn.execute(
-            "SELECT word_id FROM run_selection WHERE run_name=? ORDER BY word_id", (run_name,))]
-        if existing:
-            return existing
         chosen, missing = {}, []
         for lemma in load_pilot_words(cfg):
             r = conn.execute(f"SELECT word_id FROM words WHERE lang=? AND lemma=? AND {active}", (lang, lemma)).fetchone()
