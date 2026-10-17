@@ -37,6 +37,7 @@ prompt:
          fingerprint: {en: face, tr: yüz, de: Gesicht, es: cara, fr: visage}}
       - {sense_key: number_hundred, pos: numeral, gloss: "the number 100",
          fingerprint: {en: hundred, tr: yüz, de: hundert, es: cien, fr: cent}}
+  derived_word_example: 'for "satış" (sale), a sense "a person who sells" belongs to "satıcı", not to "satış"'   # senses_vote.v6 (karar 64)
   vote_example:
     - {sense_key: face_body_part, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1, reason: "Core everyday meaning."}
     - {sense_key: number_hundred, keep: true, cefr: A1, game_eligible: true, commonness_rank: 2, reason: "Basic number."}

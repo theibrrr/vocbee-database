@@ -118,6 +118,7 @@ SCHEMAS["content_audit.v3"] = obj(
 GENDER = {"type": "string", "enum": ["m", "f", "n", ""]}
 SCHEMAS["senses_propose.v6"] = SCHEMAS["senses_propose.v5"]       # same shape; fingerprint languages are a parameter
 SCHEMAS["senses_vote.v5"] = SCHEMAS["senses_vote"]
+SCHEMAS["senses_vote.v6"] = SCHEMAS["senses_vote"]               # decision 64: derived-word rule
 SCHEMAS["content_generate.v4"] = obj(definition=NESTR, example=NESTR, form_used=NESTR, gender=GENDER)
 SCHEMAS["content_audit.v4"] = obj(
     passed=BOOL,

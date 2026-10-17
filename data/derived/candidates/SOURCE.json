@@ -1,6 +1,6 @@
 {
   "source": "candidates",
-  "built_at": "2026-10-17T15:38:50Z",
+  "built_at": "2026-10-17T18:23:50Z",
   "tool": "tools/build_candidates.py",
   "license": "Own selection (decision 61). Inputs: concept bridge (own data; levels from CEFR-J 1.5, citation required), Tatoeba (CC BY 2.0 FR), Mozilla Common Voice sentences (CC0), Google Books Ngram 2020 (CC BY 3.0), Wikidata Lexemes (CC0), Zemberek lexicon (Apache 2.0). No share-alike input.",
   "report": "docs/findings/commercial_wordlists_2026-10-17.md",
@@ -22,8 +22,8 @@
       "bytes": 896257
     },
     "tr.tsv": {
-      "sha256": "6d7a6073f77da68fda55def9240a18c632d1bb451d15a2402e1c1dd114fa46c6",
-      "bytes": 1582759
+      "sha256": "1288f0dd7835226496dc2af17089041aa0dc931f88b2818bd4ed2618c8709182",
+      "bytes": 1585313
     }
   }
 }

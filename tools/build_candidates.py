@@ -212,6 +212,72 @@ def attest_phrases(lang: str, phrases: list[str]) -> Counter:
     return hits
 
 
+def tr_corpus_stats(words: set[str], pairs: set[tuple[str, str]]) -> tuple[dict, Counter]:
+    """One pass over Tatoeba tur (TR pilot 1):
+    * light-verb use: word -> [occurrences, followed by et-/ed-, followed by ol- (not "olarak")];
+    * bigram counts for the given (a, b) pairs (birgün vs "bir gün")."""
+    src = ROOT / "data" / "raw" / "tatoeba" / "tur" / "tur_sentences.tsv.bz2"
+    out: dict[str, list[int]] = {w: [0, 0, 0] for w in words}
+    bigrams: Counter = Counter()
+    if not src.exists():
+        return {}, bigrams
+    with bz2.open(src, "rt", encoding="utf-8") as f:
+        for line in f:
+            parts = line.rstrip("\n").split("\t")
+            if len(parts) < 3:
+                continue
+            toks = [lower(t, "tr") for t in PHRASE_WORD.findall(re.sub(r"[’'][^\W\d_]+", "", parts[2]))]
+            for i, t in enumerate(toks):
+                nxt = toks[i + 1] if i + 1 < len(toks) else ""
+                if pairs and (t, nxt) in pairs:
+                    bigrams[(t, nxt)] += 1
+                c = out.get(t)
+                if c is None:
+                    continue
+                c[0] += 1
+                if nxt.startswith(("et", "ed")):
+                    c[1] += 1
+                elif nxt.startswith("ol") and not nxt.startswith("olarak"):   # "doktor olarak" = as a doctor
+                    c[2] += 1
+    use = {w: (n, e + o, "etmek" if e >= o else "olmak") for w, (n, e, o) in out.items() if n}
+    return use, bigrams
+
+
+def tr_light_verb_compounds(rows: list[dict], lexicon: set[str]) -> list[dict]:
+    """Two Turkish fixes from TR pilot 1, both for frequency-only words (bridge words are words of their own):
+    * a wrong join (birgün, birşey): both halves are dictionary words, Tatoeba writes them apart >= 5x more often
+      and the spaced form is already a candidate → the joined one is dropped;
+    * a word that occurs >= 90 % before etmek/olmak (>= 5 times) becomes the compound verb
+      (empoze → empoze etmek), keeping its level. yardım / kabul (bridge) stay nouns."""
+    cands = {r["lemma"] for r in rows if r["tier"] == "core" and r["sources"] == "freq" and " " not in r["lemma"]}
+    splits = {w: (w[:i], w[i:]) for w in cands for i in range(2, len(w) - 1)
+              if w[:i] in lexicon and w[i:] in lexicon}
+    use, bigrams = tr_corpus_stats(cands, set(splits.values()))
+    by_lemma = {r["lemma"]: r for r in rows}
+    out = []
+    for r in rows:
+        w = r["lemma"]
+        if w in splits:
+            a, b = splits[w]
+            n_join = (use.get(w) or (0,))[0]
+            spaced = f"{a} {b}"
+            # only when the spaced form is already a candidate: many joins are correct (birtakım, binyıl)
+            if bigrams[(a, b)] >= max(5, 5 * n_join) and spaced in by_lemma and by_lemma[spaced]["tier"] == "core":
+                out.append({**r, "tier": "", "keep": 0, "flags": ",".join(x for x in [r["flags"], "wrong_join"] if x)})
+                continue
+        u = use.get(r["lemma"])
+        if r["lemma"] in cands and u and u[0] >= 5 and u[1] / u[0] >= 0.9:
+            new = f"{r['lemma']} {u[2]}"
+            old = by_lemma.get(new)
+            if old is not None:           # the compound was already a (tail) bridge candidate: replace it
+                old["tier"], old["keep"] = "", 0
+                old["flags"] = ",".join(x for x in [old["flags"], "merged_light_verb"] if x)
+            r = {**r, "lemma": new, "play_len": 0, "pos": "verb",
+                 "flags": ",".join(x for x in [r["flags"], "multiword", "light_verb_compound"] if x)}
+        out.append(r)
+    return out
+
+
 def play_len(lemma: str, lang: str, pos: set[str]) -> int:
     w = lemma
     if lang == "tr" and w.endswith(("mak", "mek")) and ("verb" in pos or not pos):
@@ -534,6 +600,8 @@ def build(lang: str, c1_quota: int) -> dict:
             done.add(nm)
             rows.append(row)
             n_c1 += row["keep"]
+    if lang == "tr":
+        rows = tr_light_verb_compounds(rows, {k for k, v in lex.items() if v - {"proper_noun", "verb_stem"}})
     flags_n = Counter(x for r in rows for x in r["flags"].split(",") if x)
     rows.sort(key=lambda x: (LEVELS.index(x["anchor_cefr"]) if x["anchor_cefr"] in LEVELS else 9,
                              x["freq_rank"] if x["freq_rank"] != "" else 10 ** 9, x["lemma"]))

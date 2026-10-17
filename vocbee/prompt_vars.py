@@ -64,6 +64,7 @@ def target_vars(target: LanguageProfile, fp_langs: list[str]) -> dict:
         "example_output": json.dumps({"unsuitable": False, "unsuitable_reason": "", "senses": senses},
                                      ensure_ascii=False),
         "vote_example": json.dumps({"votes": p["vote_example"]}, ensure_ascii=False),
+        "derived_word_example": p.get("derived_word_example", ""),
         "cefr_guide": _bullets([f"{lv}: {p['cefr_guide'][lv]}." for lv in LEVELS]),
         "definition_rules": _bullets(p["definition_rules"]),
         "word_family_examples": p["word_family_examples"],

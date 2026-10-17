@@ -11,7 +11,7 @@ languages:
 # translation). EN hedefi aşağıdaki `prompts` bloğundaki eski sürümlerde kalır (önbellek ve incelenmiş veri korunur).
 prompts_multitarget: &prompts_multitarget
   senses_propose: v6
-  senses_vote: v5
+  senses_vote: v6                       # karar 64: türemiş kelimeye ait anlam tutulmaz (TR pilot 1: görüş ~ görüşme)
   content_generate: v4
   content_audit: v4
   content_arbiter: v4

@@ -18,7 +18,7 @@ from vocbee.llm.schemas import schema_for
 from vocbee.stages.common import lang_name
 
 PROMPTS = PROJECT_ROOT / "prompts"
-NEW = {"senses_propose": "v6", "senses_vote": "v5", "content_generate": "v4", "content_audit": "v4",
+NEW = {"senses_propose": "v6", "senses_vote": "v6", "content_generate": "v4", "content_audit": "v4",
        "content_arbiter": "v4", "translate": "v4", "translate_check": "v5", "translate_arbiter": "v4"}
 OLD = {"senses_propose": "v5", "senses_vote": "v4", "content_generate": "v3", "content_audit": "v3",
        "content_arbiter": "v3", "translate": "v3", "translate_check": "v4", "translate_arbiter": "v3"}
@@ -96,7 +96,8 @@ class ExamplesMatchSchemas(unittest.TestCase):
             v = prompt_vars.target_vars(t, fp)
             with self.subTest(target=target):
                 validate(json.loads(v["example_output"]), schema_for("senses_propose", "v6"))
-                validate(json.loads(v["vote_example"]), schema_for("senses_vote", "v5"))
+                validate(json.loads(v["vote_example"]), schema_for("senses_vote", "v6"))
+                self.assertIn("a person who sells", v["derived_word_example"])
                 validate(json.loads(v["content_example"]), schema_for("content_generate", "v4"))
                 g = json.loads(v["content_example"])["gender"]
                 self.assertEqual(bool(g), t.has_gender)

@@ -48,6 +48,8 @@ def parse(line: str) -> tuple[str, str] | None:
 
 def main() -> int:
     res = resources()
+    # non-tdk.dict also holds valid joined spellings (alçakgönüllü); wrong joins like "birgün" are split by
+    # tools/build_candidates.py using Tatoeba (TR pilot 1)
     files = {"master-dictionary.dict": None, "non-tdk.dict": None, "proper.dict": "proper_noun",
              "person-names.dict": "proper_noun", "locations-tr.dict": "proper_noun",
              "proper-from-corpus.dict": "proper_noun", "abbreviations.dict": "abbreviation"}
