@@ -47,14 +47,14 @@
 
 ## Sıradaki komut
 
-Onaydan sonra seçilen ayarlarla adayları yeniden üret (testler: `python -m unittest discover -s tests` yeşil):
+Aday listeleri son ayarlarla üretildi (yeniden üretmek gerekirse; testler yeşil):
 
 ```bash
 set PYTHONIOENCODING=utf-8
 .venv\Scripts\python tools\build_candidates.py de es fr tr en --c1 1500
 ```
 
-Sonra Görev 2'nin kod kısmı (API'siz): `--target`, `candidates` kaynak adaptörü, dil profilleri, morfoloji.
+Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidates` kaynak adaptörü, dil profilleri, morfoloji.
 
 ## Günlük
 
