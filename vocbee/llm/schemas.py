@@ -3,6 +3,8 @@ list every property as required and forbid extras (OpenAI strict mode)."""
 
 from __future__ import annotations
 
+import difflib
+
 CEFR = {"type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"]}
 STR = {"type": "string"}
 NESTR = {"type": "string", "minLength": 1}
@@ -164,12 +166,27 @@ def _repair_translate_check(out, v: dict):
 _VOTE_KEYS = ("sense_key", "keep", "cefr", "game_eligible", "commonness_rank", "reason")
 
 
+def _fix_misspelled_keys(x: dict, keys: tuple[str, ...]) -> dict:
+    """TR full run (2026-10-17): DeepSeek wrote 'cef' for 'cefr' ('rağmen') in all six retries, twice.
+    An unknown key that is the only close match of a missing key (difflib ≥ 0.75) is renamed."""
+    missing = [k for k in keys if k not in x]
+    extra = [k for k in x if k not in keys]
+    for k in missing:
+        close = difflib.get_close_matches(k, extra, n=2, cutoff=0.75)
+        if len(close) == 1:
+            x = {(k if key == close[0] else key): val for key, val in x.items()}
+            extra.remove(close[0])
+    return x
+
+
 def _repair_senses_vote(out, v: dict):
     """Full run (2026-10-12): DeepSeek added an extra 'pos' key to a vote ('broken');
-    six retries failed. Extra keys are dropped; missing keys still fail validation."""
+    six retries failed. Extra keys are dropped; missing keys still fail validation
+    (unless an extra key is a misspelling of the missing one)."""
     if isinstance(out, dict) and isinstance(out.get("votes"), list):
+        votes = [_fix_misspelled_keys(x, _VOTE_KEYS) if isinstance(x, dict) else x for x in out["votes"]]
         out = {**out, "votes": [{k: x[k] for k in _VOTE_KEYS if k in x} if isinstance(x, dict) else x
-                                for x in out["votes"]]}
+                                for x in votes]}
     return out
 
 

@@ -347,6 +347,13 @@ class PrimaryTranslation(unittest.TestCase):
         vote = {"votes": [{"sense_key": "k", "keep": True, "cefr": "A1", "game_eligible": True,
                            "commonness_rank": 1, "reason": "r", "pos": "noun"}]}
         self.assertNotIn("pos", repair("senses_vote", vote, {})["votes"][0])
+        # TR full run: 'cef' for 'cefr' in every retry ('rağmen') → renamed; unrelated keys still dropped
+        typo = {"votes": [{"sense_key": "despite", "keep": True, "cef": "A2", "game_eligible": True,
+                           "commonness_rank": 1, "reason": "r", "pos": "postposition"}]}
+        fixed = repair("senses_vote", typo, {})["votes"][0]
+        self.assertEqual(fixed["cefr"], "A2")
+        self.assertNotIn("cef", fixed)
+        self.assertNotIn("pos", fixed)
 
     def test_arbiter_alternatives_confirmed(self):
         """Pilot 7: an arbiter-only alternative (the misspelling 'afedersin') is dropped."""
