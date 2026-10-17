@@ -148,6 +148,7 @@ class PipelineE2E(unittest.TestCase):
         cfg = yaml.safe_load((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"))
         cfg["sources"]["en"] = [dict(cfg["sources"]["en"][0], path="data/raw/cefrj/mini.csv")]
         cfg["run"]["concurrency"] = 2
+        cfg["export"].pop("targets", None)   # this test covers the single-target export (1.x); multi: test_export_multi
         (self.tmp / "config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8")
         self.cfg = load_config(self.tmp / "config.yaml", root=self.tmp)
         conn = db.connect(self.cfg.path("pipeline_db"))

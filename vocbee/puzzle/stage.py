@@ -16,7 +16,10 @@ def _now() -> str:
 
 
 def frozen_path(cfg: Config, lang: str) -> Path:
-    return cfg.root / "data" / "puzzles" / f"{lang}.json"
+    """data/puzzles/<lang>.json (config paths.puzzles_dir can point elsewhere, e.g. for a dry run)."""
+    d = cfg.raw.get("paths", {}).get("puzzles_dir") or "data/puzzles"
+    d = Path(d) if Path(d).is_absolute() else cfg.root / d
+    return d / f"{lang}.json"
 
 
 def blocklist_for(cfg: Config, lang: str) -> set[str]:
@@ -89,3 +92,78 @@ def run_puzzles(cfg: Config, force: bool = False) -> int:
         return 1
     print("Sonra: python tools/publish_to_app.py")
     return 0
+
+
+# ---------------------------------------------------------------- decision 65: several target languages
+LEVEL_ORDER = ["A1", "A2", "B1", "B2", "C1"]
+
+
+def apply_frozen_puzzles_multi(cfg: Config, content_db: Path, langs: list[str]) -> dict:
+    """Copies data/puzzles/<lang>.json of every target into a multi-target content.db."""
+    results = {}
+    con = sqlite3.connect(content_db)
+    try:
+        con.execute("PRAGMA foreign_keys = ON")
+        for lang in langs:
+            path = frozen_path(cfg, lang)
+            if path.exists():
+                results[lang] = apply_puzzles(con, lang, load_frozen(path)["puzzles"])
+        counts_row = con.execute("SELECT value FROM meta WHERE key = 'counts'").fetchone()
+        counts = json.loads(counts_row[0]) if counts_row else {}
+        counts["puzzles"] = con.execute("SELECT count(*) FROM puzzles").fetchone()[0]
+        con.execute("INSERT OR REPLACE INTO meta (key, value) VALUES ('counts', ?)", (json.dumps(counts),))
+        con.commit()
+        fk = len(con.execute("PRAGMA foreign_key_check").fetchall())
+        ic = con.execute("PRAGMA integrity_check").fetchone()[0]
+    finally:
+        con.close()
+    for r in results.values():
+        r["fk_problems"], r["integrity"] = fk, ic
+    return results
+
+
+def run_puzzles_multi(cfg: Config, force: bool = False) -> int:
+    """Every target of the multi-target content.db. A language with a frozen file keeps it and gets only the
+    levels it does not cover yet, appended with new ids (English: C1 after the frozen A1–B2)."""
+    content_db = Path(cfg.path("content_db"))
+    if not content_db.exists():
+        print(f"{content_db} yok. Önce: python -m vocbee export")
+        return 2
+    src = sqlite3.connect(f"file:{content_db.as_posix()}?mode=ro", uri=True)
+    meta = dict(src.execute("SELECT key, value FROM meta").fetchall())
+    langs = json.loads(meta.get("target_langs") or "[]")
+    pairs = json.loads(meta.get("pairs") or "[]")
+    rules = Rules.from_config(cfg.raw.get("puzzle", {}))
+    try:
+        for lang in langs:
+            natives = sorted({p["native"] for p in pairs if p["target"] == lang})
+            have = [r[0] for r in src.execute(
+                "SELECT DISTINCT s.cefr FROM senses s JOIN words w USING(word_id) WHERE w.lang=?", (lang,))]
+            levels = [lv for lv in LEVEL_ORDER if lv in have]
+            path = frozen_path(cfg, lang)
+            frozen = load_frozen(path) if path.exists() and not force else None
+            covered = {p["cefr"] for p in frozen["puzzles"]} if frozen else set()
+            todo = [lv for lv in levels if lv not in covered]
+            if not todo:
+                print(f"[{lang}] dondurulmuş bulmacalar tam ({len(frozen['puzzles'])}); yeni seviye yok")
+                continue
+            print(f"[{lang}] bulmaca üretimi: {', '.join(todo)} (ana diller {', '.join(natives)}) — API yok")
+            puzzles, stats = generate(src, lang, levels, rules, blocklist_for(cfg, lang), natives=natives, only=todo)
+            if frozen:
+                ids = {p["puzzle_id"] for p in frozen["puzzles"]}
+                clash = [p["puzzle_id"] for p in puzzles if p["puzzle_id"] in ids]
+                if clash:
+                    print(f"HATA [{lang}]: yeni bulmaca ID'leri dondurulmuş ID'lerle çakışıyor: {clash[:5]}")
+                    return 1
+                puzzles = frozen["puzzles"] + puzzles
+                stats = {**frozen.get("stats", {}), **stats}
+            save_frozen(path, lang, puzzles, stats, rules, _now())
+            print(f"  [{lang}] {len(puzzles)} bulmaca → {path.relative_to(cfg.root)}")
+    finally:
+        src.close()
+    results = apply_frozen_puzzles_multi(cfg, content_db, langs)
+    bad = False
+    for lang, r in results.items():
+        print(f"content.db [{lang}]: {r['written']} bulmaca, atlanan {len(r['skipped'])}")
+        bad |= r["integrity"] != "ok" or bool(r["fk_problems"])
+    return 1 if bad else 0

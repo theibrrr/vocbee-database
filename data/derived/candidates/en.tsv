@@ -14,6 +14,7 @@ fourth	C1		A2	1562	adjective,adverb,noun		6	freq		1	core
 ought	C1		A2	1574	verb		5	freq		1	core	
 closer	C1		A2	1581	noun		6	freq		1	core	
 sales	C1		A2	1616	noun		5	freq		1	core	
+fig	C1		C1+	1728	noun,verb		3	published,freq		1	core	
 alien	C1		A2	1846	adjective,noun,verb		5	freq		1	core	
 excite	C1		A2	1890	verb		6	freq		1	core	
 boundary	C1		A2	1980	noun		8	freq		1	core	
@@ -26,7 +27,9 @@ sacrifice	C1		A2	2171	noun,verb		9	freq		1	core
 attorney	C1		A2	2188	noun		8	freq		1	core	
 zero	C1		A2	2239	adjective,noun,numeral,verb		4	freq		1	core	
 colony	C1		A2	2293	noun		6	freq		1	core	
+depress	C1		C1+	2315	verb		7	published,freq		1	core	
 isolate	C1		A2	2333	adjective,noun,verb		7	freq		1	core	
+nest	C1		C1+	2350	noun,verb		4	published,freq		1	core	
 cutting	C1		A2	2364	adjective,noun		7	freq		1	core	
 sin	C1		A2	2367	noun,verb		3	freq		1	core	
 thou	C1		B1	2425	noun,other:Q468801		4	freq		1	core	
@@ -42,6 +45,7 @@ distinct	C1		B1	2587	adjective		8	freq		1	core
 app	C1		B1	2591	noun		3	freq		1	core	
 dialect	C1		B1	2594	noun		7	freq		1	core	
 saint	C1		B1	2596	noun,verb		5	freq		1	core	
+convict	C1		C1+	2600	adjective,noun,verb		7	published,freq		1	core	
 infrastructure	C1		B1	2606	noun		14	freq		1	core	
 sibling	C1		B1	2611	noun		7	freq		1	core	
 random	C1		B1	2616	adjective		6	freq		1	core	
@@ -57,6 +61,7 @@ closing	C1		B1	2744	adjective,noun		7	freq		1	core
 designate	C1		B1	2746	adjective,verb		9	freq		1	core	
 mining	C1		B1	2782	noun		6	freq		1	core	
 knight	C1		B1	2788	noun,verb		6	freq		1	core	
+frustrate	C1		C1+	2793	adjective,verb		9	published,freq		1	core	
 rifle	C1		B1	2822	noun,verb		5	freq		1	core	
 situate	C1		B1	2826	adjective,verb		7	freq		1	core	
 diversity	C1		B1	2835	noun		9	freq		1	core	
@@ -67,32 +72,40 @@ sixth	C1		B1	2857	adjective,noun		5	freq		1	core
 goodbye	C1		B1	2880	interjection,noun		7	freq		1	core	
 fuck	C1		B1	2884	interjection,noun,verb		4	freq		1	core	
 gathering	C1		B1	2885	noun		9	freq		1	core	
-variable	C1		B1	2892	adjective,noun		8	freq		1	core	
+variable	C1		C1+	2892	adjective,noun		8	published,freq		1	core	
 disgust	C1		B1	2915	noun,verb		7	freq		1	core	
 domain	C1		B1	2918	noun		6	freq		1	core	
 asset	C1		B1	2923	noun		5	freq		1	core	
 trans	C1		B1	2925	adjective,noun		5	freq		1	core	
-reign	C1		B1	2933	noun,verb		5	freq		1	core	
+magnetic	C1		C1+	2931	adjective		8	published,freq		1	core	
+reign	C1		C1+	2933	noun,verb		5	published,freq		1	core	
 incorporate	C1		B1	2940	adjective,verb		11	freq		1	core	
 mechanism	C1		B1	2952	noun		9	freq		1	core	
-algorithm	C1		B1	2953	noun		9	freq		1	core	
+algorithm	C1		C1+	2953	noun		9	published,freq		1	core	
 funding	C1		B1	2971	noun		7	freq		1	core	
 bass	C1		B1	2984	adjective,noun		4	freq		1	core	
 depict	C1		B1	2990	verb		6	freq		1	core	
 bias	C1		B1	2995	adjective,adverb,noun,verb		4	freq		1	core	
 civilian	C1		B1	3026	adjective,noun		8	freq		1	core	
+diplomatic	C1		C1+	3028	adjective		10	published,freq		1	core	
 wee	C1		B1	3049	adjective,noun,verb		3	freq		1	core	
+demon	C1		C1+	3051	noun		5	published,freq		1	core	
 belonging	C1		B1	3075	adjective,noun		9	freq		1	core	
 comprise	C1		B1	3082	verb		8	freq		1	core	
 fossil	C1		B1	3091	adjective,noun		6	freq		1	core	
 reside	C1		B1	3092	verb		6	freq		1	core	
+gamble	C1		C1+	3117	noun,verb		6	published,freq		1	core	
+closet	C1		C1+	3123	adjective,noun,verb		6	published,freq		1	core	
 feeding	C1		B1	3124	noun		7	freq		1	core	
+partially	C1		C1+	3125	adverb		9	published,freq		1	core	
 vulnerable	C1		B1	3128	adjective		10	freq		1	core	
+grocery	C1		C1+	3137	noun		7	published,freq		1	core	
 mammal	C1		B1	3138	noun		6	freq		1	core	
 bacterium	C1		B1	3152	noun		9	freq		1	core	
 galaxy	C1		B1	3153	noun		6	freq		1	core	
 drift	C1		B1	3177	noun,verb		5	freq		1	core	
 shark	C1		B1	3189	noun,verb		5	freq		1	core	
+echo	C1		C1+	3196	noun,verb		4	published,freq		1	core	
 beating	C1		B1	3202	noun		7	freq		1	core	
 emission	C1		B1	3205	noun		8	freq		1	core	
 cite	C1		B1	3214	noun,verb		4	freq		1	core	
@@ -102,8 +115,10 @@ squirrel	C1		B1	3247	noun		8	freq		1	core
 diagnose	C1		B1	3252	verb		8	freq		1	core	
 clay	C1		B1	3254	noun,verb		4	freq		1	core	
 prey	C1		B1	3256	noun,verb		4	freq		1	core	
+witch	C1		C1+	3259	noun,verb		5	published,freq		1	core	
 conviction	C1		B1	3261	noun		10	freq		1	core	
 socialist	C1		B1	3263	adjective,noun		9	freq		1	core	
+harsh	C1		C1+	3264	adjective		5	published,freq		1	core	
 automobile	C1		B1	3273	adjective,noun,verb		10	freq		1	core	
 carrier	C1		B1	3277	noun		7	freq		1	core	
 representation	C1		B1	3286	noun		14	freq		1	core	
@@ -112,10 +127,13 @@ handling	C1		B1	3308	noun		8	freq		1	core
 custody	C1		B1	3314	noun		7	freq		1	core	
 carpenter	C1		B1	3316	noun,verb		9	freq		1	core	
 trading	C1		B1	3321	noun		7	freq		1	core	
+vacuum	C1		C1+	3329	adjective,noun,verb		6	published,freq		1	core	
 ex	C1		B1	3337	adjective,noun,preposition,verb		2	freq		1	core	
 hence	C1		B1	3342	adverb,conjunction		5	freq		1	core	
 manuscript	C1		B1	3348	adjective,noun		10	freq		1	core	
+poorly	C1		C1+	3350	adjective,adverb		6	published,freq		1	core	
 unity	C1		B1	3354	noun		5	freq		1	core	
+chill	C1		C1+	3356	adjective,noun,verb		5	published,freq		1	core	
 founder	C1		B1	3366	noun,verb		7	freq		1	core	
 defendant	C1		B1	3370	noun		9	freq		1	core	
 descent	C1		B1	3377	noun		7	freq		1	core	
@@ -129,11 +147,14 @@ linguistic	C1		B1	3422	adjective		10	freq		1	core
 hypothesis	C1		B1	3423	noun		10	freq		1	core	
 entity	C1		B1	3430	noun		6	freq		1	core	
 bachelor	C1		B1	3437	noun		8	freq		1	core	
+gravity	C1		C1+	3443	noun		7	published,freq		1	core	
 nursing	C1		B1	3452	noun		7	freq		1	core	
 virgin	C1		B1	3466	adjective,noun		6	freq		1	core	
 coordinate	C1		B1	3474	adjective,noun,verb		10	freq		1	core	
 cult	C1		B1	3475	noun		4	freq		1	core	
+rod	C1		C1+	3490	noun		3	published,freq		1	core	
 twentieth	C1		B1	3495	adjective,noun		9	freq		1	core	
+buck	C1		C1+	3499	noun,verb		4	published,freq		1	core	
 administer	C1		B1	3503	verb		10	freq		1	core	
 amend	C1		B1	3505	verb		5	freq		1	core	
 elaborate	C1		B1	3507	adjective,verb		9	freq		1	core	
@@ -146,9 +167,11 @@ ongoing	C1		B1	3553	adjective		7	freq		1	core
 amateur	C1		B1	3561	adjective,noun		7	freq		1	core	
 beetle	C1		B1	3566	adjective,noun,verb		6	freq		1	core	
 sting	C1		B1	3580	noun,verb		5	freq		1	core	
+kidney	C1		C1+	3584	noun		6	published,freq		1	core	
 wive	C1		B1	3592	verb		4	freq		1	core	
 clearing	C1		B1	3603	noun		8	freq		1	core	
 cluster	C1		B1	3614	noun,verb		7	freq		1	core	
+hurricane	C1		C1+	3637	noun,verb		9	published,freq		1	core	
 prophet	C1		B1	3642	noun		7	freq		1	core	
 protocol	C1		B1	3646	noun,verb		8	freq		1	core	
 collective	C1		B1	3647	adjective,noun		10	freq		1	core	
@@ -162,11 +185,12 @@ dominant	C1		B1	3700	adjective,noun		8	freq		1	core
 graze	C1		B1	3705	noun,verb		5	freq		1	core	
 hydrogen	C1		B1	3706	noun		8	freq		1	core	
 clinical	C1		B1	3707	adjective		8	freq		1	core	
+violation	C1		C1+	3712	noun		9	published,freq		1	core	
 maid	C1		B1	3717	noun		4	freq		1	core	
 flush	C1		B1	3730	adjective,adverb,noun,verb		5	freq		1	core	
 pierce	C1		B1	3731	verb		6	freq		1	core	
-infinite	C1		B1	3735	adjective,noun		8	freq		1	core	
-criterion	C1		B1	3737	noun		9	freq		1	core	
+infinite	C1		C1+	3735	adjective,noun		8	published,freq		1	core	
+criterion	C1		C1+	3737	noun		9	published,freq		1	core	
 scenario	C1		B1	3739	noun		8	freq		1	core	
 meadow	C1		B1	3740	noun		6	freq		1	core	
 defect	C1		B1	3741	noun,verb		6	freq		1	core	
@@ -176,6 +200,8 @@ ruling	C1		B1	3755	adjective,noun		6	freq		1	core
 poll	C1		B1	3759	noun,verb		4	freq		1	core	
 intrigue	C1		B1	3761	noun,verb		8	freq		1	core	
 illusion	C1		B1	3762	noun		8	freq		1	core	
+accommodate	C1		C1+	3768	verb		11	published,freq		1	core	
+ranch	C1		C1+	3769	noun,verb		5	published,freq		1	core	
 escort	C1		B1	3771	noun,verb		6	freq		1	core	
 transaction	C1		B1	3772	noun		11	freq		1	core	
 developer	C1		B1	3781	noun		9	freq		1	core	
@@ -184,6 +210,7 @@ compel	C1		B1	3789	verb		6	freq		1	core
 sustainable	C1		B1	3791	adjective		11	freq		1	core	
 vampire	C1		B1	3793	noun,verb		7	freq		1	core	
 adjacent	C1		B1	3794	adjective		8	freq		1	core	
+warehouse	C1		C1+	3800	noun,verb		9	published,freq		1	core	
 spouse	C1		B1	3806	noun		6	freq		1	core	
 predator	C1		B1	3808	noun		8	freq		1	core	
 shit	C1		B1	3815	interjection,noun,verb		4	freq		1	core	
@@ -211,10 +238,14 @@ resin	C1		B1	3930	noun		5	freq		1	core
 norm	C1		B1	3932	noun		4	freq		1	core	
 quantum	C1		B1	3937	adjective,noun		7	freq		1	core	
 spit	C1		B1	3941	noun,verb		4	freq		1	core	
-metropolitan	C1		B1	3943	adjective,noun		12	freq		1	core	
+metropolitan	C1		C1+	3943	adjective,noun		12	published,freq		1	core	
 accelerate	C1		B1	3945	verb		10	freq		1	core	
+imperial	C1		C1+	3950	adjective,noun		8	published,freq		1	core	
 guardian	C1		B1	3954	noun		8	freq		1	core	
+inn	C1		C1+	3955	noun		3	published,freq		1	core	
 fist	C1		B1	3957	noun,verb		4	freq		1	core	
+vertical	C1		C1+	3959	adjective,noun		8	published,freq		1	core	
+dairy	C1		C1+	3963	adjective,noun		5	published,freq		1	core	
 halt	C1		B1	3964	adjective,noun,verb		4	freq		1	core	
 immune	C1		B1	3967	adjective,noun		6	freq		1	core	
 scrap	C1		B1	3973	noun,verb		5	freq		1	core	
@@ -228,11 +259,14 @@ canoe	C1		B1	3993	noun,verb		5	freq		1	core
 skeptical	C1		B1	4010	adjective		9	freq		1	core	
 allege	C1		B1	4011	verb		6	freq		1	core	
 subsequent	C1		B1	4018	adjective		10	freq		1	core	
-structural	C1		B1	4025	adjective		10	freq		1	core	
+structural	C1		C1+	4025	adjective		10	published,freq		1	core	
 array	C1		B1	4030	noun,verb		5	freq		1	core	
+halfway	C1		C1+	4031	adjective,adverb		7	published,freq		1	core	
 intervene	C1		B1	4034	verb		9	freq		1	core	
 sanction	C1		B1	4035	noun,verb		8	freq		1	core	
-merit	C1		B1	4049	noun,verb		5	freq		1	core	
+diagnosis	C1		C1+	4036	noun		9	published,freq		1	core	
+throne	C1		C1+	4038	noun,verb		6	published,freq		1	core	
+merit	C1		C1+	4049	noun,verb		5	published,freq		1	core	
 poker	C1		B1	4050	noun		5	freq		1	core	
 grove	C1		B1	4052	noun		5	freq		1	core	
 amendment	C1		B1	4061	noun		9	freq		1	core	
@@ -240,6 +274,7 @@ consistently	C1		B1	4067	adverb		12	freq		1	core
 tech	C1		B1	4068	adjective,noun		4	freq		1	core	
 cord	C1		B1	4075	noun,verb		4	freq		1	core	
 framework	C1		B1	4077	noun		9	freq		1	core	
+skull	C1		C1+	4078	noun		5	published,freq		1	core	
 petition	C1		B1	4080	noun,verb		8	freq		1	core	
 secular	C1		B1	4081	adjective,noun		7	freq		1	core	
 stalk	C1		B1	4082	noun,verb		5	freq		1	core	
@@ -253,11 +288,13 @@ charter	C1		B1	4104	noun,verb		7	freq		1	core
 vegetation	C1		B1	4107	noun		10	freq		1	core	
 historically	C1		B1	4108	adverb		12	freq		1	core	
 wick	C1		B1	4111	noun,verb		4	freq		1	core	
+diabetes	C1		C1+	4114	noun		8	published,freq		1	core	
 drummer	C1		B1	4121	noun		7	freq		1	core	
 riot	C1		B1	4124	noun,verb		4	freq		1	core	
+vocal	C1		C1+	4130	adjective,noun		5	published,freq		1	core	
 preach	C1		B1	4134	verb		6	freq		1	core	
 incline	C1		B1	4136	noun,verb		7	freq		1	core	
-counsel	C1		B1	4137	noun,verb		7	freq		1	core	
+counsel	C1		C1+	4137	noun,verb		7	published,freq		1	core	
 commissioner	C1		B1	4138	noun		12	freq		1	core	
 purely	C1		B1	4140	adverb		6	freq		1	core	
 legacy	C1		B1	4142	noun		6	freq		1	core	
@@ -283,20 +320,25 @@ junction	C1		B1	4194	noun		8	freq		1	core
 specimen	C1		B1	4198	noun		8	freq		1	core	
 recipient	C1		B1	4201	adjective,noun		9	freq		1	core	
 ratio	C1		B1	4204	noun		5	freq		1	core	
+acre	C1		C1+	4208	noun		4	published,freq		1	core	
 spine	C1		B1	4209	noun		5	freq		1	core	
+cargo	C1		C1+	4216	noun		5	published,freq		1	core	
 notable	C1		B1	4218	adjective,noun		7	freq		1	core	
 flooding	C1		B1	4221	noun		8	freq		1	core	
 municipal	C1		B1	4222	adjective		9	freq		1	core	
 interface	C1		B1	4225	noun,verb		9	freq		1	core	
 franchise	C1		B1	4226	noun,verb		9	freq		1	core	
+eighth	C1		C1+	4228	adjective,noun		6	published,freq		1	core	
 heir	C1		B1	4229	noun		4	freq		1	core	
 raid	C1		B1	4231	noun,verb		4	freq		1	core	
 vendor	C1		B1	4236	noun		6	freq		1	core	
+tolerance	C1		C1+	4237	noun		9	published,freq		1	core	
 theoretical	C1		B1	4239	adjective		11	freq		1	core	
 coverage	C1		B1	4240	noun		8	freq		1	core	
 locker	C1		B1	4241	noun		6	freq		1	core	
 hallway	C1		B1	4242	noun		7	freq		1	core	
 distinctive	C1		B1	4244	adjective		11	freq		1	core	
+tactic	C1		C1+	4245	noun		6	published,freq		1	core	
 refine	C1		B1	4247	verb		6	freq		1	core	
 hostage	C1		B1	4248	noun		7	freq		1	core	
 contributor	C1		B1	4250	noun		11	freq		1	core	
@@ -305,6 +347,7 @@ lesbian	C1		B1	4258	adjective,noun		7	freq		1	core
 comply	C1		B1	4261	verb		6	freq		1	core	
 goose	C1		B1	4267	noun,verb		5	freq		1	core	
 overhead	C1		B1	4268	adjective,adverb,noun		8	freq		1	core	
+activate	C1		C1+	4269	verb		8	published,freq		1	core	
 sexually	C1		B1	4274	adverb		8	freq		1	core	
 pigeon	C1		B1	4277	noun		6	freq		1	core	
 descendant	C1		B1	4281	adjective,noun		10	freq		1	core	
@@ -312,7 +355,9 @@ baking	C1		B1	4286	adjective,noun		6	freq		1	core
 summon	C1		B1	4289	verb		6	freq		1	core	
 hostile	C1		B1	4292	adjective,noun		7	freq		1	core	
 shrine	C1		B1	4298	noun,verb		6	freq		1	core	
+chapel	C1		C1+	4300	noun		6	published,freq		1	core	
 renovate	C1		B1	4301	verb		8	freq		1	core	
+cowboy	C1		C1+	4308	noun		6	published,freq		1	core	
 hen	C1		B1	4309	noun		3	freq		1	core	
 swamp	C1		B1	4310	noun,verb		5	freq		1	core	
 brace	C1		B1	4311	noun,verb		5	freq		1	core	
@@ -324,6 +369,7 @@ livestock	C1		B1	4327	noun		9	freq		1	core
 forum	C1		B1	4328	noun		5	freq		1	core	
 shelve	C1		B1	4329	verb		6	freq		1	core	
 spike	C1		B1	4331	noun,verb		5	freq		1	core	
+compact	C1		C1+	4333	adjective,noun,verb		7	published,freq		1	core	
 populate	C1		B1	4335	verb		8	freq		1	core	
 abortion	C1		B1	4337	noun		8	freq		1	core	
 profound	C1		B1	4350	adjective		8	freq		1	core	
@@ -344,6 +390,7 @@ canyon	C1		B1	4386	noun,verb		6	freq		1	core
 restrain	C1		B1	4390	verb		8	freq		1	core	
 processor	C1		B1	4391	noun		9	freq		1	core	
 bulk	C1		B1	4393	adjective,noun,verb		4	freq		1	core	
+ninth	C1		C1+	4394	adjective,noun		5	published,freq		1	core	
 bluff	C1		B1	4398	adjective,noun,verb		5	freq		1	core	
 generator	C1		B1	4400	noun		9	freq		1	core	
 constitutional	C1		B1	4402	adjective,noun		14	freq		1	core	
@@ -362,15 +409,16 @@ tenth	C1		B1	4425	adjective,noun		5	freq		1	core
 implementation	C1		B1	4427	noun		14	freq		1	core	
 marker	C1		B1	4432	noun		6	freq		1	core	
 loser	C1		B1	4435	noun		5	freq		1	core	
-parish	C1		B1	4438	noun		6	freq		1	core	
+parish	C1		C1+	4438	noun		6	published,freq		1	core	
 donor	C1		B1	4440	noun		5	freq		1	core	
 crane	C1		B1	4441	noun,verb		5	freq		1	core	
+adaptation	C1		C1+	4442	noun		10	published,freq		1	core	
 healthcare	C1		B1	4447	noun		10	freq		1	core	
 accomplishment	C1		B1	4449	noun		14	freq		1	core	
 inappropriate	C1		B1	4452	adjective		13	freq		1	core	
 jerk	C1		B1	4455	noun,verb		4	freq		1	core	
 reluctantly	C1		B1	4456	adverb		11	freq		1	core	
-trauma	C1		B1	4460	noun		6	freq		1	core	
+trauma	C1		C1+	4460	noun		6	published,freq		1	core	
 intensity	C1		B1	4464	noun		9	freq		1	core	
 parameter	C1		B1	4467	noun		9	freq		1	core	
 timber	C1		B1	4470	interjection,noun,verb		6	freq		1	core	
@@ -381,17 +429,19 @@ respective	C1		B1	4481	adjective		10	freq		1	core
 migrate	C1		B1	4487	verb		7	freq		1	core	
 removal	C1		B1	4489	noun		7	freq		1	core	
 cement	C1		B1	4490	noun,verb		6	freq		1	core	
+handful	C1		C1+	4492	noun		7	published,freq		1	core	
 commodity	C1		B1	4493	noun		9	freq		1	core	
 renowned	C1		B2	4498	adjective		8	freq		1	core	
 propaganda	C1		B2	4499	noun		10	freq		1	core	
 deploy	C1		B2	4500	verb		6	freq		1	core	
+valve	C1		C1+	4501	noun		5	published,freq		1	core	
 pillar	C1		B2	4503	noun		6	freq		1	core	
 accounting	C1		B2	4505	noun		10	freq		1	core	
 tenant	C1		B2	4507	noun,verb		6	freq		1	core	
 fraction	C1		B2	4509	noun,verb		8	freq		1	core	
 auction	C1		B2	4511	noun,verb		7	freq		1	core	
 mandatory	C1		B2	4512	adjective,noun		9	freq		1	core	
-jurisdiction	C1		B2	4518	noun		12	freq		1	core	
+jurisdiction	C1		C1+	4518	noun		12	published,freq		1	core	
 hormone	C1		B2	4520	noun		7	freq		1	core	
 elevation	C1		B2	4521	noun		9	freq		1	core	
 maiden	C1		B2	4523	adjective,noun		6	freq		1	core	
@@ -399,6 +449,7 @@ pasture	C1		B2	4525	noun,verb		7	freq		1	core
 hawk	C1		B2	4526	noun,verb		4	freq		1	core	
 shuttle	C1		B2	4529	noun,verb		7	freq		1	core	
 martial	C1		B2	4532	adjective		7	freq		1	core	
+orientation	C1		C1+	4535	noun		11	published,freq		1	core	
 miner	C1		B2	4537	noun		5	freq		1	core	
 texture	C1		B2	4538	noun		7	freq		1	core	
 spear	C1		B2	4539	noun,verb		5	freq		1	core	
@@ -411,11 +462,13 @@ ethical	C1		B2	4554	adjective		7	freq		1	core
 shear	C1		B2	4556	noun,verb		5	freq		1	core	
 disclose	C1		B2	4561	verb		8	freq		1	core	
 hemisphere	C1		B2	4562	noun		10	freq		1	core	
+transit	C1		C1+	4565	noun,verb		7	published,freq		1	core	
 tailor	C1		B2	4566	noun,verb		6	freq		1	core	
 asylum	C1		B2	4567	noun		6	freq		1	core	
 landmark	C1		B2	4568	noun		8	freq		1	core	
 pitcher	C1		B2	4570	noun		7	freq		1	core	
-realm	C1		B2	4574	noun		5	freq		1	core	
+calorie	C1		C1+	4573	noun		7	published,freq		1	core	
+realm	C1		C1+	4574	noun		5	published,freq		1	core	
 optical	C1		B2	4578	adjective		7	freq		1	core	
 corpus	C1		B2	4579	noun		6	freq		1	core	
 liquor	C1		B2	4581	noun		6	freq		1	core	
@@ -427,7 +480,7 @@ architectural	C1		B2	4594	adjective		13	freq		1	core
 occurrence	C1		B2	4597	noun		10	freq		1	core	
 module	C1		B2	4598	noun		6	freq		1	core	
 acquaint	C1		B2	4599	verb		8	freq		1	core	
-parliamentary	C1		B2	4609	adjective		13	freq		1	core	
+parliamentary	C1		C1+	4609	adjective		13	published,freq		1	core	
 pier	C1		B2	4612	noun		4	freq		1	core	
 bundle	C1		B2	4614	noun,verb		6	freq		1	core	
 sow	C1		B2	4618	noun,verb		3	freq		1	core	
@@ -453,10 +506,14 @@ triple	C1		B2	4657	adjective,noun,verb		6	freq		1	core
 flashlight	C1		B2	4664	noun		10	freq		1	core	
 revolt	C1		B2	4665	noun,verb		6	freq		1	core	
 linguistics	C1		B2	4669	noun		11	freq		1	core	
+locally	C1		C1+	4670	adverb		7	published,freq		1	core	
 affiliate	C1		B2	4674	noun,verb		9	freq		1	core	
 psychiatric	C1		B2	4677	adjective		11	freq		1	core	
+feminist	C1		C1+	4678	adjective,noun		8	published,freq		1	core	
 mechanics	C1		B2	4683	noun		9	freq		1	core	
 prostitute	C1		B2	4685	noun,verb		10	freq		1	core	
+installation	C1		C1+	4688	noun		12	published,freq		1	core	
+casino	C1		C1+	4694	noun		6	published,freq		1	core	
 binding	C1		B2	4695	adjective,noun		7	freq		1	core	
 flirt	C1		B2	4696	noun,verb		5	freq		1	core	
 eldest	C1		B2	4697	noun		6	freq		1	core	
@@ -467,7 +524,7 @@ vector	C1		B2	4704	noun		6	freq		1	core
 compartment	C1		B2	4709	noun		11	freq		1	core	
 nominate	C1		B2	4713	adjective,verb		8	freq		1	core	
 expertise	C1		B2	4715	noun		9	freq		1	core	
-linear	C1		B2	4716	adjective		6	freq		1	core	
+linear	C1		C1+	4716	adjective		6	published,freq		1	core	
 suspension	C1		B2	4717	noun		10	freq		1	core	
 inheritance	C1		B2	4718	noun		11	freq		1	core	
 dub	C1		B2	4719	noun,verb		3	freq		1	core	
@@ -485,6 +542,7 @@ glue	C1		B2	4755	noun,verb		4	freq		1	core
 predominantly	C1		B2	4756	adverb		13	freq		1	core	
 crosse	C1		B2	4759	noun		6	freq		1	core	
 simulation	C1		B2	4760	noun		10	freq		1	core	
+subscription	C1		C1+	4761	noun		12	published,freq		1	core	
 clash	C1		B2	4762	noun,verb		5	freq		1	core	
 presume	C1		B2	4763	verb		7	freq		1	core	
 genus	C1		B2	4767	noun		5	freq		1	core	
@@ -501,6 +559,8 @@ wrestling	C1		B2	4786	noun		9	freq		1	core
 perish	C1		B2	4794	verb		6	freq		1	core	
 accordance	C1		B2	4795	noun		10	freq		1	core	
 terrain	C1		B2	4805	noun		7	freq		1	core	
+hub	C1		C1+	4813	noun		3	published,freq		1	core	
+chick	C1		C1+	4817	noun		5	published,freq		1	core	
 theology	C1		B2	4821	noun		8	freq		1	core	
 complication	C1		B2	4822	noun		12	freq		1	core	
 upcoming	C1		B2	4823	adjective		8	freq		1	core	
@@ -511,10 +571,12 @@ devise	C1		B2	4844	noun,verb		6	freq		1	core
 blues	C1		B2	4845	noun		5	freq		1	core	
 lunar	C1		B2	4846	adjective		5	freq		1	core	
 fitting	C1		B2	4848	adjective,noun		7	freq		1	core	
-verdict	C1		B2	4850	noun		7	freq		1	core	
+verdict	C1		C1+	4850	noun		7	published,freq		1	core	
 cognitive	C1		B2	4851	adjective		9	freq		1	core	
+ace	C1		C1+	4860	adjective,noun,verb		3	published,freq		1	core	
 marsh	C1		B2	4861	noun		5	freq		1	core	
-duration	C1		B2	4862	noun		8	freq		1	core	
+duration	C1		C1+	4862	noun		8	published,freq		1	core	
+receiver	C1		C1+	4865	noun		8	published,freq		1	core	
 sovereign	C1		B2	4868	adjective,noun		9	freq		1	core	
 decease	C1		B2	4870	noun,verb		7	freq		1	core	
 prototype	C1		B2	4873	noun,verb		9	freq		1	core	
@@ -524,6 +586,8 @@ rebellion	C1		B2	4878	noun		9	freq		1	core
 dwelling	C1		B2	4879	noun		8	freq		1	core	
 default	C1		B2	4883	adjective,noun,verb		7	freq		1	core	
 edible	C1		B2	4884	adjective,noun		6	freq		1	core	
+lens	C1		C1+	4888	noun		4	published,freq		1	core	
+gauge	C1		C1+	4889	noun,verb		5	published,freq		1	core	
 economically	C1		B2	4890	adverb		12	freq		1	core	
 fishery	C1		B2	4892	noun		7	freq		1	core	
 solitary	C1		B2	4894	adjective,noun		8	freq		1	core	
@@ -532,7 +596,7 @@ cardinal	C1		B2	4896	adjective,noun		8	freq		1	core
 fuse	C1		B2	4899	noun,verb		4	freq		1	core	
 grid	C1		B2	4901	noun,verb		4	freq		1	core	
 beverage	C1		B2	4902	noun		8	freq		1	core	
-minimal	C1		B2	4905	adjective,noun		7	freq		1	core	
+minimal	C1		C1+	4905	adjective,noun		7	published,freq		1	core	
 atmospheric	C1		B2	4906	adjective		11	freq		1	core	
 oyster	C1		B2	4908	noun,verb		6	freq		1	core	
 fascist	C1		B2	4910	adjective,noun		7	freq		1	core	
@@ -544,10 +608,12 @@ dough	C1		B2	4918	noun		5	freq		1	core
 theorem	C1		B2	4920	noun		7	freq		1	core	
 horizontal	C1		B2	4922	adjective,noun		10	freq		1	core	
 atheist	C1		B2	4923	adjective,noun		7	freq		1	core	
-molecular	C1		B2	4925	adjective		9	freq		1	core	
+molecular	C1		C1+	4925	adjective		9	published,freq		1	core	
+hack	C1		C1+	4927	noun,verb		4	published,freq		1	core	
 nineteenth	C1		B2	4929	adjective,noun		10	freq		1	core	
 injustice	C1		B2	4930	noun		9	freq		1	core	
 precision	C1		B2	4935	adjective,noun		9	freq		1	core	
+subscribe	C1		C1+	4936	verb		9	published,freq		1	core	
 ego	C1		B2	4937	noun		3	freq		1	core	
 brandy	C1		B2	4939	noun		6	freq		1	core	
 zombie	C1		B2	4940	noun		6	freq		1	core	
@@ -570,7 +636,7 @@ glacier	C1		B2	4973	noun		7	freq		1	core
 fungus	C1		B2	4978	noun,verb		6	freq		1	core	
 prosecutor	C1		B2	4982	noun		10	freq		1	core	
 scarce	C1		B2	4984	adjective,adverb		6	freq		1	core	
-breach	C1		B2	4985	noun,verb		6	freq		1	core	
+breach	C1		C1+	4985	noun,verb		6	published,freq		1	core	
 saddle	C1		B2	4986	noun,verb		6	freq		1	core	
 genocide	C1		B2	4987	noun,verb		8	freq		1	core	
 prolong	C1		B2	4990	verb		7	freq		1	core	
@@ -595,14 +661,19 @@ territorial	C1		B2	5022	adjective,noun		11	freq		1	core
 antenna	C1		B2	5024	noun		7	freq		1	core	
 reptile	C1		B2	5025	noun		7	freq		1	core	
 deity	C1		B2	5026	noun		5	freq		1	core	
+warfare	C1		C1+	5029	noun		7	published,freq		1	core	
 consolidate	C1		B2	5030	verb		11	freq		1	core	
 incomplete	C1		B2	5033	adjective		10	freq		1	core	
 sensitivity	C1		B2	5035	noun		11	freq		1	core	
+suite	C1		C1+	5038	noun		5	published,freq		1	core	
 den	C1		B2	5039	noun,verb		3	freq		1	core	
 transplant	C1		B2	5040	noun,verb		10	freq		1	core	
 token	C1		B2	5044	adjective,noun,verb		5	freq		1	core	
+facial	C1		C1+	5045	adjective,noun		6	published,freq		1	core	
+cannon	C1		C1+	5047	noun,verb		6	published,freq		1	core	
 parasite	C1		B2	5048	noun		8	freq		1	core	
 discourse	C1		B2	5049	noun,verb		9	freq		1	core	
+thermal	C1		C1+	5052	adjective,noun		7	published,freq		1	core	
 forgiveness	C1		B2	5053	noun		11	freq		1	core	
 technician	C1		B2	5055	noun		10	freq		1	core	
 nitrogen	C1		B2	5056	noun		8	freq		1	core	
@@ -617,13 +688,14 @@ plateau	C1		B2	5076	noun,verb		7	freq		1	core
 sodium	C1		B2	5077	noun		6	freq		1	core	
 imam	C1		B2	5078	noun		4	freq		1	core	
 binary	C1		B2	5079	adjective,noun		6	freq		1	core	
-provincial	C1		B2	5082	adjective,noun		10	freq		1	core	
+provincial	C1		C1+	5082	adjective,noun		10	published,freq		1	core	
 psychiatrist	C1		B2	5084	noun		12	freq		1	core	
 petroleum	C1		B2	5085	noun		9	freq		1	core	
 detain	C1		B2	5086	verb		6	freq		1	core	
 sharpen	C1		B2	5090	verb		7	freq		1	core	
 parole	C1		B2	5092	noun,verb		6	freq		1	core	
 debut	C1		B2	5095	noun,verb		5	freq		1	core	
+gut	C1		C1+	5096	noun,verb		3	published,freq		1	core	
 velocity	C1		B2	5097	noun		8	freq		1	core	
 humanitarian	C1		B2	5100	adjective,noun		12	freq		1	core	
 plasma	C1		B2	5101	noun		6	freq		1	core	
@@ -634,6 +706,7 @@ inmate	C1		B2	5110	noun		6	freq		1	core
 morale	C1		B2	5111	noun		6	freq		1	core	
 vent	C1		B2	5113	noun,verb		4	freq		1	core	
 resistant	C1		B2	5114	adjective		9	freq		1	core	
+rotation	C1		C1+	5115	noun		8	published,freq		1	core	
 claw	C1		B2	5116	noun,verb		4	freq		1	core	
 footage	C1		B2	5119	noun		7	freq		1	core	
 urine	C1		B2	5120	noun		5	freq		1	core	
@@ -641,6 +714,7 @@ integration	C1		B2	5121	noun		11	freq		1	core
 surpass	C1		B2	5124	verb		7	freq		1	core	
 thieve	C1		B2	5126	verb		6	freq		1	core	
 robe	C1		B2	5127	noun,verb		4	freq		1	core	
+indication	C1		C1+	5129	noun		10	published,freq		1	core	
 robber	C1		B2	5130	noun		6	freq		1	core	
 oat	C1		B2	5132	noun		3	freq		1	core	
 saxophone	C1		B2	5133	noun		9	freq		1	core	
@@ -648,11 +722,14 @@ manifest	C1		B2	5134	adjective,noun,verb		8	freq		1	core
 moor	C1		B2	5136	noun,verb		4	freq		1	core	
 tribute	C1		B2	5137	noun,verb		7	freq		1	core	
 orchard	C1		B2	5139	noun		7	freq		1	core	
+streak	C1		C1+	5141	noun,verb		6	published,freq		1	core	
+contractor	C1		C1+	5146	noun		10	published,freq		1	core	
 inequality	C1		B2	5147	noun		10	freq		1	core	
 diner	C1		B2	5149	noun		5	freq		1	core	
 sling	C1		B2	5150	noun,verb		5	freq		1	core	
 align	C1		B2	5151	verb		5	freq		1	core	
 eclipse	C1		B2	5153	noun,verb		7	freq		1	core	
+operational	C1		C1+	5154	adjective		11	published,freq		1	core	
 pony	C1		B2	5156	noun,other:Q468801,verb		4	freq		1	core	
 dual	C1		B2	5157	adjective,noun		4	freq		1	core	
 millennium	C1		B2	5158	noun		10	freq		1	core	
@@ -664,6 +741,7 @@ sexuality	C1		B2	5165	noun		9	freq		1	core
 notably	C1		B2	5166	adverb		7	freq		1	core	
 prone	C1		B2	5167	adjective		5	freq		1	core	
 hum	C1		B2	5171	interjection,noun,verb		3	freq		1	core	
+punk	C1		C1+	5173	adjective,noun,verb		4	published,freq		1	core	
 enlist	C1		B2	5175	verb		6	freq		1	core	
 pinch	C1		B2	5176	noun,verb		5	freq		1	core	
 hinder	C1		B2	5177	adjective,verb		6	freq		1	core	
@@ -671,6 +749,7 @@ grammatical	C1		B2	5180	adjective		11	freq		1	core
 growl	C1		B2	5182	noun,verb		5	freq		1	core	
 pest	C1		B2	5183	noun		4	freq		1	core	
 freight	C1		B2	5184	noun,verb		7	freq		1	core	
+stance	C1		C1+	5185	noun		6	published,freq		1	core	
 seizure	C1		B2	5188	noun		7	freq		1	core	
 chord	C1		B2	5189	noun,verb		5	freq		1	core	
 shovel	C1		B2	5190	noun,verb		6	freq		1	core	
@@ -678,8 +757,10 @@ practitioner	C1		B2	5191	noun		12	freq		1	core
 renewable	C1		B2	5194	adjective,noun		9	freq		1	core	
 shove	C1		B2	5195	noun,verb		5	freq		1	core	
 dart	C1		B2	5203	noun,verb		4	freq		1	core	
+arc	C1		C1+	5205	adjective,noun,verb		3	published,freq		1	core	
 premier	C1		B2	5206	adjective,noun,verb		7	freq		1	core	
 artifact	C1		B2	5207	noun		8	freq		1	core	
+brutal	C1		C1+	5208	adjective		6	published,freq		1	core	
 grind	C1		B2	5209	noun,verb		5	freq		1	core	
 rigid	C1		B2	5210	adjective		5	freq		1	core	
 compass	C1		B2	5211	adjective,noun,verb		7	freq		1	core	
@@ -693,6 +774,7 @@ cling	C1		B2	5223	noun,verb		5	freq		1	core
 ascend	C1		B2	5224	verb		6	freq		1	core	
 backing	C1		B2	5225	noun		7	freq		1	core	
 denounce	C1		B2	5226	verb		8	freq		1	core	
+threshold	C1		C1+	5227	noun,verb		9	published,freq		1	core	
 juvenile	C1		B2	5229	adjective,noun		8	freq		1	core	
 spontaneous	C1		B2	5230	adjective		11	freq		1	core	
 decree	C1		B2	5232	noun,verb		6	freq		1	core	
@@ -706,6 +788,7 @@ font	C1		B2	5241	noun		4	freq		1	core
 discard	C1		B2	5242	noun,verb		7	freq		1	core	
 chorus	C1		B2	5246	noun,verb		6	freq		1	core	
 jealousy	C1		B2	5249	noun		8	freq		1	core	
+consecutive	C1		C1+	5251	adjective		11	published,freq		1	core	
 physicist	C1		B2	5252	noun		9	freq		1	core	
 smelt	C1		B2	5254	noun,verb		5	freq		1	core	
 rig	C1		B2	5255	noun,verb		3	freq		1	core	
@@ -725,6 +808,7 @@ coup	C1		B2	5283	noun,verb		4	freq		1	core
 epidemic	C1		B2	5287	adjective,noun		8	freq		1	core	
 dictate	C1		B2	5292	noun,verb		7	freq		1	core	
 ensue	C1		B2	5297	verb		5	freq		1	core	
+mob	C1		C1+	5301	noun,verb		3	published,freq		1	core	
 lounge	C1		B2	5302	noun,verb		6	freq		1	core	
 differentiate	C1		B2	5304	noun,verb		13	freq		1	core	
 attacker	C1		B2	5308	noun		8	freq		1	core	
@@ -735,6 +819,7 @@ recreational	C1		B2	5320	adjective		12	freq		1	core
 wig	C1		B2	5321	noun		3	freq		1	core	
 larva	C1		B2	5323	noun		5	freq		1	core	
 computing	C1		B2	5325	noun		9	freq		1	core	
+meantime	C1		C1+	5326	adverb,noun		8	published,freq		1	core	
 integer	C1		B2	5327	noun		7	freq		1	core	
 sentiment	C1		B2	5329	noun		9	freq		1	core	
 statute	C1		B2	5330	noun		7	freq		1	core	
@@ -745,6 +830,7 @@ famine	C1		B2	5334	noun		6	freq		1	core
 renovation	C1		B2	5338	noun		10	freq		1	core	
 emigrate	C1		B2	5343	verb		8	freq		1	core	
 swap	C1		B2	5344	noun,verb		4	freq		1	core	
+elder	C1		C1+	5346	adjective,noun		5	published,freq		1	core	
 opt	C1		B2	5348	verb		3	freq		1	core	
 brigade	C1		B2	5350	noun,verb		7	freq		1	core	
 observatory	C1		B2	5353	noun		11	freq		1	core	
@@ -754,9 +840,10 @@ gravel	C1		B2	5359	noun,verb		6	freq		1	core
 broadcasting	C1		B2	5361	noun		12	freq		1	core	
 subordinate	C1		B2	5369	adjective,noun,verb		11	freq		1	core	
 vault	C1		B2	5370	noun,verb		5	freq		1	core	
+pipeline	C1		C1+	5371	noun		8	published,freq		1	core	
 turbine	C1		B2	5372	noun		7	freq		1	core	
 puppet	C1		B2	5373	adjective,noun		6	freq		1	core	
-detection	C1		B2	5374	noun		9	freq		1	core	
+detection	C1		C1+	5374	noun		9	published,freq		1	core	
 presently	C1		B2	5375	adverb		9	freq		1	core	
 cylinder	C1		B2	5377	noun		8	freq		1	core	
 pawn	C1		B2	5379	noun,verb		4	freq		1	core	
@@ -850,6 +937,7 @@ syrup	C1		B2	5566	noun		5	freq		1	core
 socialism	C1		B2	5568	noun		9	freq		1	core	
 thereby	C1		B2	5569	adverb		7	freq		1	core	
 scroll	C1		B2	5570	noun,verb		6	freq		1	core	
+banner	C1		C1+	5571	adjective,noun		6	published,freq		1	core	
 remarry	C1		B2	5572	verb		7	freq		1	core	
 typhoon	C1		B2	5574	noun		7	freq		1	core	
 rename	C1		B2	5578	verb		6	freq		1	core	
@@ -870,11 +958,12 @@ affirm	C1		B2	5601	verb		6	freq		1	core
 protagonist	C1		B2	5603	noun		11	freq		1	core	
 denote	C1		B2	5604	verb		6	freq		1	core	
 skinny	C1		B2	5605	adjective,noun		6	freq		1	core	
-proceeding	C1		B2	5606	noun		10	freq		1	core	
+proceeding	C1		C1+	5606	noun		10	published,freq		1	core	
 prosecution	C1		B2	5609	noun		11	freq		1	core	
+controller	C1		C1+	5612	noun		10	published,freq		1	core	
 strap	C1		B2	5614	noun,verb		5	freq		1	core	
 clarity	C1		B2	5615	noun		7	freq		1	core	
-reportedly	C1		B2	5616	adverb		10	freq		1	core	
+reportedly	C1		C1+	5616	adverb		10	published,freq		1	core	
 explicitly	C1		B2	5618	adverb		10	freq		1	core	
 township	C1		B2	5620	noun		8	freq		1	core	
 mandate	C1		B2	5621	noun,verb		7	freq		1	core	
@@ -885,6 +974,7 @@ restroom	C1		B2	5626	noun		8	freq		1	core
 bead	C1		B2	5627	noun,verb		4	freq		1	core	
 nationalism	C1		B2	5629	noun		11	freq		1	core	
 restless	C1		B2	5630	adjective		8	freq		1	core	
+portfolio	C1		C1+	5631	noun		9	published,freq		1	core	
 wavelength	C1		B2	5632	noun		10	freq		1	core	
 mountainous	C1		B2	5634	adjective		11	freq		1	core	
 applicable	C1		B2	5640	adjective		10	freq		1	core	
@@ -895,10 +985,12 @@ spawn	C1		B2	5645	noun,verb		5	freq		1	core
 lesser	C1		B2	5646	adjective		6	freq		1	core	
 anthem	C1		B2	5648	noun		6	freq		1	core	
 verge	C1		B2	5649	noun,verb		5	freq		1	core	
+diesel	C1		C1+	5651	noun,verb		6	published,freq		1	core	
 autobiography	C1		B2	5653	noun		13	freq		1	core	
 lag	C1		B2	5655	noun,verb		3	freq		1	core	
 unfinished	C1		B2	5657	adjective		10	freq		1	core	
 diversify	C1		B2	5658	verb		9	freq		1	core	
+aesthetic	C1		C1+	5660	adjective,noun		9	published,freq		1	core	
 petal	C1		B2	5662	noun		5	freq		1	core	
 armor	C1		B2	5663	noun,verb		5	freq		1	core	
 bodyguard	C1		B2	5667	noun		9	freq		1	core	
@@ -935,7 +1027,7 @@ correlation	C1		B2	5716	noun		11	freq		1	core
 stroll	C1		B2	5717	noun,verb		6	freq		1	core	
 premium	C1		B2	5718	adjective,noun		7	freq		1	core	
 sect	C1		B2	5721	noun		4	freq		1	core	
-hull	C1		B2	5723	noun,verb		4	freq		1	core	
+hull	C1		C1+	5723	noun,verb		4	published,freq		1	core	
 synthesis	C1		B2	5727	noun		9	freq		1	core	
 allegedly	C1		B2	5730	adverb		9	freq		1	core	
 moth	C1		B2	5731	noun		4	freq		1	core	
@@ -1004,6 +1096,7 @@ expenditure	C1		B2	5839	noun		11	freq		1	core
 coil	C1		B2	5840	noun,verb		4	freq		1	core	
 drone	C1		B2	5842	noun,verb		5	freq		1	core	
 burrow	C1		B2	5844	noun,verb		6	freq		1	core	
+commentary	C1		C1+	5845	noun		10	published,freq		1	core	
 infrared	C1		B2	5846	adjective,noun		8	freq		1	core	
 agitate	C1		B2	5848	verb		7	freq		1	core	
 alley	C1		B2	5849	noun		5	freq		1	core	
@@ -1047,12 +1140,14 @@ almond	C1		B2	5913	adjective,noun		6	freq		1	core
 recount	C1		B2	5914	noun,verb		7	freq		1	core	
 instrumental	C1		B2	5916	adjective,noun		12	freq		1	core	
 poke	C1		B2	5917	noun,verb		4	freq		1	core	
+static	C1		C1+	5918	adjective,noun		6	published,freq		1	core	
 bleach	C1		B2	5919	noun,verb		6	freq		1	core	
 slay	C1		B2	5920	verb		4	freq		1	core	
 linguist	C1		B2	5922	noun		8	freq		1	core	
 humidity	C1		B2	5923	noun		8	freq		1	core	
 dune	C1		B2	5925	noun		4	freq		1	core	
 contend	C1		B2	5927	verb		7	freq		1	core	
+layout	C1		C1+	5928	noun		6	published,freq		1	core	
 peek	C1		B2	5930	noun,verb		4	freq		1	core	
 allocate	C1		B2	5931	adjective,noun,verb		8	freq		1	core	
 stimulus	C1		B2	5932	noun		8	freq		1	core	
@@ -1125,6 +1220,7 @@ dependence	C1		B2	6039	noun		10	freq		1	core
 plea	C1		B2	6040	noun,verb		4	freq		1	core	
 referendum	C1		B2	6043	noun		10	freq		1	core	
 explicit	C1		B2	6045	adjective		8	freq		1	core	
+consultation	C1		C1+	6046	noun		12	published,freq		1	core	
 harassment	C1		B2	6048	noun		10	freq		1	core	
 foremost	C1		B2	6052	adjective,adverb		8	freq		1	core	
 vintage	C1		B2	6053	adjective,noun		7	freq		1	core	
@@ -1138,6 +1234,7 @@ sarcastic	C1		B2	6063	adjective		9	freq		1	core
 aerial	C1		B2	6064	adjective,noun		6	freq		1	core	
 siege	C1		B2	6065	noun		5	freq		1	core	
 congratulation	C1		B2	6066	noun		14	freq		1	core	
+momentum	C1		C1+	6067	noun		8	published,freq		1	core	
 excavation	C1		B2	6071	noun		10	freq		1	core	
 proton	C1		B2	6072	noun		6	freq		1	core	
 mound	C1		B2	6073	noun,verb		5	freq		1	core	
@@ -1179,7 +1276,7 @@ leftover	C1		B2	6120	adjective,noun		8	freq		1	core
 upstream	C1		B2	6123	adjective,adverb		8	freq		1	core	
 voltage	C1		B2	6124	noun		7	freq		1	core	
 evolutionary	C1		B2	6126	adjective		12	freq		1	core	
-shooter	C1		B2	6127	noun		7	freq		1	core	
+shooter	C1		C1+	6127	noun		7	published,freq		1	core	
 checker	C1		B2	6128	noun,verb		7	freq		1	core	
 inflict	C1		B2	6129	verb		7	freq		1	core	
 pend	C1		B2	6130	verb		4	freq		1	core	
@@ -1263,7 +1360,7 @@ steroid	C1		B2	6251	noun		7	freq		1	core
 moan	C1		B2	6253	noun,verb		4	freq		1	core	
 abduct	C1		B2	6254	verb		6	freq		1	core	
 documentation	C1		B2	6255	noun		13	freq		1	core	
-inclusion	C1		B2	6257	noun		9	freq		1	core	
+inclusion	C1		C1+	6257	noun		9	published,freq		1	core	
 restart	C1		B2	6258	verb		7	freq		1	core	
 sewer	C1		B2	6259	noun		5	freq		1	core	
 facade	C1		B2	6260	noun		6	freq		1	core	
@@ -1327,6 +1424,7 @@ multitude	C1		B2	6351	noun		9	freq		1	core
 improvise	C1		B2	6352	verb		9	freq		1	core	
 kidnapping	C1		B2	6353	noun		10	freq		1	core	
 homosexuality	C1		B2	6358	noun		13	freq		1	core	
+buffalo	C1		C1+	6360	noun,verb		7	published,freq		1	core	
 botanical	C1		B2	6362	adjective,noun		9	freq		1	core	
 validity	C1		B2	6363	noun		8	freq		1	core	
 exploitation	C1		B2	6365	noun		12	freq		1	core	
@@ -1378,6 +1476,7 @@ onset	C1		B2	6439	noun,verb		5	freq		1	core
 manipulation	C1		B2	6440	noun		12	freq		1	core	
 splitting	C1		B2	6442	adjective,noun		9	freq		1	core	
 moose	C1		B2	6443	noun		5	freq		1	core	
+metro	C1		C1+	6446	noun		5	published,freq		1	core	
 firewood	C1		B2	6447	noun		8	freq		1	core	
 bathtub	C1		B2	6448	noun		7	freq		1	core	
 adhere	C1		B2	6451	verb		6	freq		1	core	
@@ -1494,8 +1593,10 @@ uranium	C1		B2	6613	noun		7	freq		1	core
 cactus	C1		B2	6614	adjective,noun		6	freq		1	core	
 jack	C1		B2	6615	noun,verb		4	freq		1	core	
 grenade	C1		B2	6617	noun		7	freq		1	core	
+beta	C1		C1+	6618	noun,prefix		4	published,freq		1	core	
 allude	C1		B2	6620	verb		6	freq		1	core	
 blouse	C1		B2	6621	noun		6	freq		1	core	
+par	C1		C1+	6623	adjective,noun,verb		3	published,freq		1	core	
 rum	C1		B2	6624	adjective,noun		3	freq		1	core	
 accredit	C1		B2	6626	verb		8	freq		1	core	
 aggregate	C1		B2	6631	adjective,noun,verb		9	freq		1	core	
@@ -1504,3 +1605,73 @@ inclusive	C1		B2	6635	adjective		9	freq		1	core
 fraternity	C1		B2	6637	noun		10	freq		1	core	
 lethal	C1		B2	6639	adjective		6	freq		1	core	
 lament	C1		B2	6640	noun,verb		6	freq		1	core	
+heartbroken	C1		B2	6641	adjective		11	freq		1	core	
+consistency	C1		B2	6642	noun		11	freq		1	core	
+graveyard	C1		B2	6644	noun		9	freq		1	core	
+damned	C1		B2	6645	adjective,noun		6	freq		1	core	
+adjoin	C1		B2	6646	verb		6	freq		1	core	
+remorse	C1		B2	6648	noun		7	freq		1	core	
+reproductive	C1		B2	6649	adjective,noun		12	freq		1	core	
+methane	C1		B2	6650	noun		7	freq		1	core	
+plaintiff	C1		B2	6651	noun		9	freq		1	core	
+gazelle	C1		B2	6652	noun		7	freq		1	core	
+peck	C1		B2	6653	noun,verb		4	freq		1	core	
+socket	C1		B2	6654	noun		6	freq		1	core	
+nymph	C1		B2	6655	noun		5	freq		1	core	
+utmost	C1		B2	6656	adjective,noun		6	freq		1	core	
+compliance	C1		B2	6657	noun		10	freq		1	core	
+estuary	C1		B2	6658	noun		7	freq		1	core	
+insignificant	C1		B2	6659	adjective		13	freq		1	core	
+forage	C1		B2	6660	noun,verb		6	freq		1	core	
+bout	C1		B2	6661	noun		4	freq		1	core	
+arcade	C1		B2	6662	noun,verb		6	freq		1	core	
+puncture	C1		B2	6663	noun,verb		8	freq		1	core	
+financing	C1		B2	6665	adjective,noun		9	freq		1	core	
+flicker	C1		B2	6666	noun,verb		7	freq		1	core	
+archaeology	C1		B2	6667	noun		11	freq		1	core	
+cellphone	C1		B2	6668	noun		9	freq		1	core	
+cue	C1		B2	6669	noun,verb		3	freq		1	core	
+accountability	C1		B2	6670	noun		14	freq		1	core	
+pathetic	C1		C1+	6734	adjective		8	published,freq		1	core	
+wrestle	C1		C1+	6802	noun,verb		7	published,freq		1	core	
+victor	C1		C1+	7019	noun		6	published,freq		1	core	
+babe	C1		C1+	7139	noun		4	published,freq		1	core	
+starter	C1		C1+	7149	noun		7	published,freq		1	core	
+rookie	C1		C1+	8035	noun		6	published,freq		1	core	
+median	C1		C1+	8419	adjective,noun		6	published,freq		1	core	
+playoff	C1		C1+	8573	noun		7	published,freq		1	core	
+dimensional	C1		C1+	8950	adjective		11	published,freq		1	core	
+setup	C1		C1+	9914	noun		5	published,freq		1	core	
+comeback	C1		C1+	10038	noun		8	published,freq		1	core	
+lineup	C1		C1+	10182	noun		6	published,freq		1	core	
+roster	C1		C1+	10301	noun		6	published,freq		1	core	
+bacteria	C1		C1+	10354	noun		8	published,freq		1	core	
+carol	C1		C1+	12099	noun,verb		5	published,freq		1	core	
+screening	C1		C1+	15220	noun		9	published,freq		1	core	
+welsh	C1		C1+	16090	verb		5	published,freq		1	core	
+mercury	C1		C1+	22627	noun		7	published,freq		1	core	
+loading	C1		C1+	22767	noun		7	published,freq		1	core	
+ordering	C1		C1+	26164	noun		8	published,freq		1	core	
+brook	C1		C1+		noun,verb		5	published,freq	no_freq,published_unattested	0		
+christianity	C1		C1+				12	published,freq	no_freq,published_unattested	0		
+chuck	C1		C1+		noun,verb		5	published,freq	no_freq,published_unattested	0		
+derby	C1		C1+		noun		5	published,freq	no_freq,published_unattested	0		
+disturbing	C1		C1+		adjective		10	published,freq	no_freq,published_unattested	0		
+earl	C1		C1+		noun		4	published,freq	no_freq,published_unattested	0		
+egyptian	C1		C1+				8	published,freq	no_freq,published_unattested	0		
+fisher	C1		C1+		noun		6	published,freq	no_freq,published_unattested	0		
+gospel	C1		C1+		noun		6	published,freq	no_freq,published_unattested	0		
+halloween	C1		C1+				9	published,freq	no_freq,published_unattested	0		
+majesty	C1		C1+		noun		7	published,freq	no_freq,published_unattested	0		
+mason	C1		C1+		noun,verb		5	published,freq	no_freq,published_unattested	0		
+o	C1		C1+		noun		1	published,freq	no_freq,published_unattested	0		
+portuguese	C1		C1+				10	published,freq	no_freq,published_unattested	0		
+proceeds	C1		C1+		noun		8	published,freq	no_freq,published_unattested	0		
+promising	C1		C1+		adjective		9	published,freq	no_freq,published_unattested	0		
+rev	C1		C1+		noun,verb		3	published,freq	no_freq,published_unattested	0		
+swiss	C1		C1+				5	published,freq	no_freq,published_unattested	0		
+syrian	C1		C1+				6	published,freq	no_freq,published_unattested	0		
+thai	C1		C1+				4	published,freq	no_freq,published_unattested	0		
+thanksgiving	C1		C1+		noun		12	published,freq	no_freq,published_unattested	0		
+turner	C1		C1+		noun		6	published,freq	no_freq,published_unattested	0		
+victorian	C1		C1+				9	published,freq	no_freq,published_unattested	0		

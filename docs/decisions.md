@@ -314,6 +314,33 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - karar 62'nin prompt örnek kelimeleri hariç;
       - `targets.<dil>.pilot_list`.
 
+64. **`senses_vote.v6` ve TR aday düzeltmeleri** (Görev 2, TR pilot 1 bulguları, kullanıcı onayı 2026-10-17; `docs/findings/pilot_tr_1_findings.md`).
+    - `senses_vote.v6`: kelimeden türemiş başka bir kelimeye ait anlam tutulmaz (görüş ~ görüşme). Örnek her dilde satış ~ satıcı (`languages/<dil>.yaml → prompt.derived_word_example`). Tüm yeni hedeflerde (`prompts_multitarget`) geçerli; EN eski sürümünde kalır.
+    - TR aday listesi (`tools/build_candidates.py`):
+      - Sıklıktan gelen ve Tatoeba'da en az %90 oranında etmek/olmak ile geçen kelime bileşik fiil olarak alınır (empoze → empoze etmek; 66 kelime). "olarak" sayılmaz.
+      - Yanlış bitişik yazım (birgün, herşey) yalnızca ayrı yazımı da aday olduğunda düşer (birtakım, binyıl gibi doğru kelimeler kalır).
+      - `languages/tr_game_blocklist.txt`: bulmaca çarkına girmeyecek kelimeler.
+    - DE çok kelimeli ifadeler: sadece sözlükte isim olan parça büyük harfle yazılır (heute Abend, Rad fahren); sözlükte ya da sıklık listesinde tireli biçim varsa tire geri gelir (E-Mail).
+    - Pilotlar (TR 2, DE, ES, FR): model uyuşması %92–94, elle kontrol 47–50/50 (`docs/findings/pilots_multilang_2026-10-17.md`).
+
+65. **Tek content.db, birden çok hedef; kapsam şimdilik TR ↔ EN** (Görev 2 / G7–G9; kullanıcı kararı 2026-10-17: "şimdilik TR EN C1; EN-TR tamamını yapalım … TR ve EN hem anadil hem hedefdil olarak net çalışabilir olmalı").
+    - **Kapsam:**
+      - EN hedef, TR ana dil: A1–B2 (1.1.0, incelenmiş) aynen kalır, üstüne C1 eklenir;
+      - TR hedef, EN ana dil: A1–C1;
+      - DE/ES/FR sonraya kaldı. Pipeline DB'leri ve pilotları duruyor; `export.targets`'a eklenince aynı yoldan girer.
+    - **Eksik ana dil çevirisi (aşama 3b, `run --natives`):** var olan anlamlara sadece eksik ana dillerin çevirisi eklenir; anlam ve içerik yeniden üretilmez. Prompt sürümü ana dile göre seçilir (`targets.en.prompts_by_native`: EN→TR v3 kalır, EN→DE/ES/FR v4).
+    - **Kapatılan kaynak:** ingest, devre dışı kaynağın `lexeme_sources` satırlarını siler. Kaynağı kalmayan kelime export'a girmez; ID'ler silinmez.
+    - **Yayımlanmış EN kelimeleri korunur:** 1.x'te yayımlanmış ama yalnızca Openjam'den gelen EN kelimeleri (`data/id_registry.tsv`) lisanslı bir sıklık kaynağında (Tatoeba / Common Voice / Ngram) geçiyorsa aday listesine `published` olarak geri girer; bu 148 kelimedir. Kaynağı olmayan 23 kelime düşer (halloween, promising, thai, swiss, thanksgiving …); bunları kullanan dondurulmuş bulmacalar export'ta atlanır. C1 kotası (1.500) bu kelimelerden sonra doldurulur.
+    - **Export (`vocbee/export_multi.py`):** `export.targets` doluysa ve `--target` verilmemişse kullanılır. Her hedefin pipeline DB'si salt okunur açılır.
+      - Kalıcı ID'ler dil önekli tek `data/id_registry.tsv`'den gelir; EN ID'leri değişmez.
+      - content.db'ye yazılanlar: `meta.pairs` (çift başına seviyeler), `languages.is_target` / `is_native`, `attributions` (`export.attributions`: tatoeba, google_books_ngram, common_voice, wikidata; Openjam yok), `words.freq_rank`, `senses.grammar` (cinsiyet), `examples.highlight_start` / `highlight_end`.
+      - Eski tek hedefli yol (`export.targets` yok) aynen çalışır (testli).
+    - **Bulmacalar:** her hedef dil için ayrı dondurulmuş `data/puzzles/<dil>.json` dosyası. Var olan dosya korunur, yalnızca kapsamadığı seviyeler üretilip sona eklenir (EN: A1–B2'ye C1 eklenir).
+      - ID = dil no × 10⁶ + seviye no × 10⁴ + sıra (en 1, tr 2, de 3, es 4, fr 5). Çakışma olursa üretim durur.
+      - Izgara anlamının, hedefin tüm ana dillerinde birincil çevirisi olmalı.
+    - **İlerleme:** `tools/progress.py [--watch N] [hedefler]` (salt okunur, API yok).
+    - **Ölçek çalıştırması (2026-10-17):** EN C1 $2,05; TR A1–C1 $12,51 (9.759 kelime). Uyuşma EN %92,4, TR %91,7; elle kontrol EN 50/50, TR 48/50.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

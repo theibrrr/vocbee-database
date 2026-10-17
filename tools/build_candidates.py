@@ -325,18 +325,46 @@ def level_of_rank(rank: int | None, cuts: list[int]) -> int | None:
     return len(cuts)  # beyond C1 quota
 
 
-def en_existing() -> set[str]:
+def en_published() -> set[str]:
+    """English words that have ever been exported (data/id_registry.tsv, kind word, key en:<lemma>)."""
+    reg = ROOT / "data" / "id_registry.tsv"
     out = set()
-    db = ROOT / "dist" / "content.db"
-    if db.exists():
-        c = sqlite3.connect(f"file:{db.as_posix()}?mode=ro", uri=True)
-        out |= {r[0].lower() for r in c.execute("SELECT lemma FROM words WHERE lang='en'")}
-    # pipeline_v2.db words are NOT excluded: its C1 words came from Openjam, which this list replaces
-    cj =ROOT / "data" / "raw" / "cefrj" / "cefrj-vocabulary-profile-1.5.csv"
+    if reg.exists():
+        for line in reg.read_text(encoding="utf-8").splitlines()[1:]:
+            kind, key, _ = (line.split("	") + ["", "", ""])[:3]
+            if kind == "word" and key.startswith("en:"):
+                out.add(key[3:].lower())
+    return out
+
+
+def en_existing() -> set[str]:
+    """CEFR-J headwords + every English word already published (1.x). C1 candidates come after these.
+    (pipeline_v2.db words are NOT excluded: its unpublished C1 words came from Openjam, which this list replaces.)"""
+    out = set(en_published())
+    cj = ROOT / "data" / "raw" / "cefrj" / "cefrj-vocabulary-profile-1.5.csv"
     with open(cj, encoding="utf-8-sig") as f:
         for r in csv.DictReader(f):
             for v in r["headword"].split("/"):
                 out.add(v.strip().lower())
+    return out
+
+
+def en_published_rows(rank: dict[str, int], lex) -> list[dict]:
+    """English words of content.db 1.x that only Openjam had brought in (134; 129 frozen puzzles use them).
+    They stay when a licensed frequency source attests them (Tatoeba / Common Voice / Ngram rank), so the
+    published sense and puzzle ids keep working; otherwise they are dropped (halloween, promising)."""
+    cj = ROOT / "data" / "raw" / "cefrj" / "cefrj-vocabulary-profile-1.5.csv"
+    cefrj = set()
+    with open(cj, encoding="utf-8-sig") as f:
+        for r in csv.DictReader(f):
+            cefrj |= {v.strip().lower() for v in r["headword"].split("/")}
+    out = []
+    for w in sorted(en_published() - cefrj):
+        r = rank.get(w) or rank.get(w.capitalize())
+        out.append({"lemma": w, "anchor_cefr": "C1", "bridge_cefr": "", "freq_cefr": "C1+", "freq_rank": r or "",
+                    "pos": ",".join(sorted(lex.get(w, set()) - {"verb_stem"})), "gender": "", "play_len": len(w),
+                    "sources": "published,freq", "flags": "" if r else "no_freq,published_unattested",
+                    "keep": int(bool(r)), "tier": "core" if r else "", "en_senses": ""})
     return out
 
 
@@ -615,6 +643,8 @@ def build(lang: str, c1_quota: int) -> dict:
             n_c1 += row["keep"]
     if lang == "tr":
         rows = tr_light_verb_compounds(rows, {k for k, v in lex.items() if v - {"proper_noun", "verb_stem"}})
+    if lang == "en":
+        rows += en_published_rows(rank, lex)
     flags_n = Counter(x for r in rows for x in r["flags"].split(",") if x)
     rows.sort(key=lambda x: (LEVELS.index(x["anchor_cefr"]) if x["anchor_cefr"] in LEVELS else 9,
                              x["freq_rank"] if x["freq_rank"] != "" else 10 ** 9, x["lemma"]))

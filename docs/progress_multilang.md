@@ -45,9 +45,9 @@
 | G5 | Cinsiyet ipucu (`words.extra`, `gender_hint`, inceleme türü `gender`), `word_play` (TR fiil kökü), hedef başına `report`, pilot listeleri 4×90 (karar 63) | ✅ |
 | G6 | Morfoloji (Wikidata CC0 + kurallar; TR zeyrek), `morph.is_form`, dile göre kontroller, cloze + vurgu aralığı (`examples.highlight_*`; content.db/sözleşme G8'de) (karar 63) | ✅ |
 | G7 | Eksik ana dil çevirisi (aşama 3b), `run --natives`, ana dile göre prompt sürümü (EN→TR v3, EN→DE/ES/FR v4), kapatılan kaynak (Openjam) ingest'te düşer; EN ingest: 1.385 yeni C1 kelimesi (yedek: build/pipeline_v2.backup_2026-10-17.db) | ✅ |
-| G8 | Export: birden çok DB → tek content.db, `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank` | bekliyor |
-| G9 | Bulmacalar hedef dil başına (ID önekleri tr 2, de 3, es 4, fr 5), `languages/<dil>_game_blocklist.txt` | bekliyor |
-| G10 | Testler (dil başına morfoloji + uçtan uca), `report` çok hedefli | bekliyor |
+| G8 | Export: birden çok DB → tek content.db (`vocbee/export_multi.py`, salt okunur), `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank`, `grammar`, vurgu aralığı (karar 65) | ✅ |
+| G9 | Bulmacalar hedef dil başına (ID önekleri tr 2, de 3, es 4, fr 5), dondurulmuşa sadece eksik seviye eklenir, `languages/<dil>_game_blocklist.txt` (karar 65) | ✅ |
+| G10 | Testler (dil başına morfoloji + uçtan uca + `test_export_multi`), `report` hedef başına; 148/148 | ✅ |
 
 Not: `export --target X` ve `puzzles --target X` (X ≠ en) G8'e kadar bilerek reddediliyor; dist/content.db'nin üzerine yazılmasın diye.
 
@@ -91,6 +91,8 @@ Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidate
 | 2026-10-17 | `--target tr run --pilot --yes` | $0,2154 | uyuşma %92,6, elle kontrol 45/50 → `docs/findings/pilot_tr_1_findings.md` |
 | 2026-10-17 | `--target tr run --pilot --redo --yes` (+ eksik 2 kelime) | $0,071 | %92,2; 47/48 → `docs/findings/pilots_multilang_2026-10-17.md` |
 | 2026-10-17 | `--target de/es/fr run --pilot --yes` | $0,208 / $0,235 / $0,241 | %94,4 / %93,5 / %92,7; 48 / 48 / 50 (50'de) |
+| 2026-10-17 | `run --yes` (EN C1, 1.385 kelime) | $2,05 | %92,4; elle 50/50 |
+| 2026-10-17 | `--target tr run --natives en --yes` (TR A1–C1, 9.759 kelime) | $12,51 | %91,7; elle 48/50 (bomba=pump, zımba=staple); 1 başarısız (rağmen) |
 
 ## Sıradaki adım (pilot öncesi)
 
@@ -99,3 +101,4 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
 - **2026-10-17 (devam 7)** — Çok kelimeli lemma desteği + TR/DE kuru çalıştırma testi (146/146). smoke + TR pilot 1 ($0,22; %92,6; 45/50). Öneriler bulgu dosyasında; kullanıcı kararı bekliyor.
 - **2026-10-17 (devam 8)** — TR aday düzeltmeleri + senses_vote.v6; TR pilot 2 ve DE/ES/FR pilotları (toplam ücretli ~$1,03 bugün). Seviye şeması deneyi: az seviye = az bulmaca. Açık: DE çok kelimeli ifadelerde isim büyük harfi (aday listesi), G7–G9.
 - **2026-10-17 (devam 9)** — Kullanıcı kapsamı daralttı: şimdilik **EN C1 (→TR) + TR A1–C1 (→EN)**; DE/ES/FR sonra. G7 tamam. Tahmin: EN C1 ~$2, TR ~$17 (indirimli), süre TR ~9 saat (16 paralel). Kullanıcı onayı bekleniyor. Sonra G8–G9.
+- **2026-10-17 (devam 10)** — G8–G10 tamam (karar 64, 65 yazıldı). Ölçek çalıştırmaları bitti: EN C1 $2,05, TR $12,51. TR seviye: A1 1.298, A2 3.099, B1 3.641, B2 3.410, C1 1.053 anlam; EN C1 1.460 anlam. Yayımlanmış EN kelimeleri lisanslı sıklıkla geri alındı (148; 23 düştü) → EN ingest: 25 yeni C1 kelimesi. **Kullanıcı çalıştıracak (~$0,10):** `run --yes` (EN 25 kelime) ve `--target tr run --natives en --yes` (rağmen). Sonra: Claude incelemesi (kullanıcı onayı) → apply-fixes → export → puzzles.

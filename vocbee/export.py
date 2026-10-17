@@ -447,6 +447,9 @@ def write_summary(content_path: Path, summary_path: Path, stats: dict, sample: i
 
 
 def run_export(cfg: Config) -> int:
+    if cfg.raw.get("export", {}).get("targets") and not cfg.raw.get("active_target"):
+        from vocbee.export_multi import run_export_multi   # decision 65: all targets into one content.db
+        return run_export_multi(cfg)
     conn = db.connect(cfg.path("pipeline_db"))
     out_path = Path(cfg.path("content_db"))
     out_path.parent.mkdir(parents=True, exist_ok=True)

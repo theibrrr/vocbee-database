@@ -102,7 +102,11 @@ def cmd_puzzles(args: argparse.Namespace) -> int:
 
     if (rc := _single_target_only(args, "puzzles")) is not None:
         return rc
-    return run_puzzles(_cfg(args), force=args.force)
+    cfg = _cfg(args)
+    if cfg.raw.get("export", {}).get("targets") and not cfg.raw.get("active_target"):
+        from vocbee.puzzle.stage import run_puzzles_multi   # decision 65
+        return run_puzzles_multi(cfg, force=args.force)
+    return run_puzzles(cfg, force=args.force)
 
 
 def cmd_report(args: argparse.Namespace) -> int:

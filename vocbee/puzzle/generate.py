@@ -86,13 +86,23 @@ class Entry:
     sense_at: dict[str, int] = field(default_factory=dict)  # cefr -> sense_id
 
 
-def load_entries(con: sqlite3.Connection, lang: str, blocklist: set[str]) -> dict[str, Entry]:
+def load_entries(con: sqlite3.Connection, lang: str, blocklist: set[str],
+                 natives: list[str] | None = None) -> dict[str, Entry]:
+    """natives (decision 65): a grid sense needs a primary translation into every native language of the target
+    (summary popup and hint 2 for each pair; puzzle_data_contract §3)."""
+    need = ""
+    args: list = [lang]
+    if natives:
+        q = ",".join("?" * len(natives))
+        need = (f" AND (SELECT COUNT(DISTINCT t.native_lang) FROM translations t WHERE t.sense_id = s.sense_id "
+                f"AND t.rank = 1 AND t.native_lang IN ({q})) = ?")
+        args += [*natives, len(natives)]
     rows = con.execute(
-        """SELECT w.word_id, w.play_form, w.lemma, s.sense_id, s.cefr, s.pos, COALESCE(s.commonness, 99)
+        f"""SELECT w.word_id, w.play_form, w.lemma, s.sense_id, s.cefr, s.pos, COALESCE(s.commonness, 99)
            FROM senses s JOIN words w USING(word_id)
-           WHERE w.lang = ? AND s.status = 'active' AND s.game_eligible = 1 AND w.play_form IS NOT NULL
+           WHERE w.lang = ? AND s.status = 'active' AND s.game_eligible = 1 AND w.play_form IS NOT NULL{need}
            ORDER BY w.word_id, s.cefr, COALESCE(s.commonness, 99), s.sense_id""",
-        (lang,),
+        args,
     ).fetchall()
     entries: dict[str, Entry] = {}
     for word_id, play_form, lemma, sense_id, cefr, pos, _ in rows:
@@ -401,11 +411,14 @@ def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules:
 
 
 def generate(con: sqlite3.Connection, lang: str, levels: list[str], rules: Rules,
-             blocklist: set[str], log=print) -> tuple[list[dict], dict]:
-    entries = load_entries(con, lang, blocklist)
+             blocklist: set[str], log=print, natives: list[str] | None = None,
+             only: list[str] | None = None) -> tuple[list[dict], dict]:
+    """only: build just these levels (decision 65: English keeps its frozen A1–B2 set and gets C1);
+    `levels` still defines the neighbours a level may borrow from."""
+    entries = load_entries(con, lang, blocklist, natives)
     bonus_idx = load_bonus_index(con, lang, blocklist, rules.min_word_len)
     all_puzzles, stats = [], {}
-    for level in levels:
+    for level in (only or levels):
         puzzles, st = build_level(level, entries, levels, rules, lang, bonus_idx)
         for p in puzzles:
             problems = check_puzzle(p, rules)
