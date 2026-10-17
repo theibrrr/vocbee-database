@@ -21,7 +21,7 @@ from pathlib import Path
 from vocbee import checks, db, hints
 from vocbee.config import Config
 from vocbee.lang import load_language
-from vocbee.stages.content import clean_alternatives
+from vocbee.stages.content import clean_alternatives, example_length_for
 
 FIELDS = ("definition", "example", "translation", "cefr", "game_eligible", "drop_sense")
 
@@ -50,7 +50,9 @@ def check_fix(fix: dict, sense, lemma: str, target, native, levels: list[str]) -
                 + checks.check_definition_form(v, pos=sense["pos"], profile=target)
                 + checks.check_spelling(v, lang=target, lemma=lemma))
     if f == "example":
-        p = checks.check_example(v, lang=target.code, lemma=lemma) + checks.check_spelling(v, lang=target, lemma=lemma)
+        lo, hi = example_length_for(target)   # Turkish 4–10 (decision 63), English 5–12
+        p = (checks.check_example(v, lang=target.code, lemma=lemma, min_words=lo, max_words=hi)
+             + checks.check_spelling(v, lang=target, lemma=lemma))
         if not p and hints.cloze(v, target.code, lemma, fix.get("form_used") or None) is None:
             p.append("no cloze could be made from the example")
         return p

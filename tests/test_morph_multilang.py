@@ -64,6 +64,17 @@ class Turkish(unittest.TestCase):
                            ("evlerimizde", "ev"), ("geldim", "gelmek"), ("Ankara'ya", "Ankara")]:
             self.assertTrue(checks.is_form_token(tok.lower(), "tr", lemma), (tok, lemma))
         self.assertFalse(morph.is_form("tr", "banyoda", "banka"))
+        # zeyrek reduces derived verbs to their root (adlandırdı → ad, adlanmak); review of 2026-10-17
+        for tok in ("adlandırdı", "adlandırmadı"):
+            self.assertTrue(checks.is_form_token(tok, "tr", "adlandırmak"), tok)
+        self.assertFalse(checks.is_form_token("yüzük", "tr", "yüz"))
+
+    def test_fix_example_length_follows_target(self):
+        from vocbee.fixes import check_fix
+        from vocbee.lang import load_language
+        tr, en = load_language("tr"), load_language("en")
+        fix = {"field": "example", "new_value": "Toplantıya gelmemesini saygısızlık addettiler.", "form_used": "addettiler"}
+        self.assertEqual(check_fix(fix, {"pos": "verb"}, "addetmek", tr, en, ["A1", "C1"]), [])
 
     def test_example_check(self):
         self.assertEqual(checks.check_example("Sabahları yüzümü soğuk suyla yıkarım.", lang="tr", lemma="yüz",

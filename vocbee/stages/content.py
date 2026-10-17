@@ -173,8 +173,12 @@ def gender_hint(word) -> str:
 
 
 def example_length(ctx: StageContext) -> tuple[int, int]:
+    return example_length_for(ctx.target)
+
+
+def example_length_for(profile) -> tuple[int, int]:
     """languages/<target>.yaml → prompt.example_length ("4–10" for Turkish); 5–12 otherwise (English)."""
-    raw = str((ctx.target.prompt or {}).get("example_length") or "5–12")
+    raw = str((getattr(profile, "prompt", None) or {}).get("example_length") or "5–12")
     try:
         lo, hi = (int(x) for x in raw.replace("-", "–").split("–"))
         return lo, hi

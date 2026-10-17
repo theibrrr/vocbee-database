@@ -70,10 +70,17 @@ def is_form(token: str, lemma: str, pos: str | None = None) -> bool:
     if t == w:
         return True
     found = lemmas_of(t)
+    fallback = any(t.startswith(s) and len(t) - len(s) <= 8 for s in stems(w, pos) if len(s) >= 2)
     if found:
-        return w in found
+        if w in found:
+            return True
+        # zeyrek reduces a derived verb to its root (adlandırdı → ad, adlanmak; never adlandırmak): accept when
+        # the token is the lemma's stem + suffixes and every analysis root is a prefix of the lemma's stem
+        # (gözlük for göz stays rejected: its root gözlük is not a prefix of göz)
+        stem = min(stems(w, pos), key=len)
+        return fallback and all(stem.startswith(min(stems(f), key=len)) for f in found)
     # fallback (zeyrek missing or the word is unknown to it)
-    return any(t.startswith(s) and len(t) - len(s) <= 8 for s in stems(w, pos) if len(s) >= 2)
+    return fallback
 
 
 def forms(lemma: str, pos: str | None = None) -> set[str]:
