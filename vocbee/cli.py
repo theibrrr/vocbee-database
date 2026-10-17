@@ -56,7 +56,8 @@ def cmd_smoke(args: argparse.Namespace) -> int:
         if ans not in ("e", "evet", "y", "yes"):
             return 1
     v = {"target_lang_name": "English", "native_lang_name": "Turkish", "lemma": "tea", "pos": "noun",
-         "sense_key": "drink", "gloss": "a hot drink made from dried leaves", "cefr": "A1"}
+         "sense_key": "drink", "gloss": "a hot drink made from dried leaves", "cefr": "A1",
+         "example": "I drink a cup of tea every morning.", "other_senses": []}   # translate.v2+ needs both
     rc = 0
     for role in ("deepseek", "openai", "arbiter"):
         spec = llm.spec(role)

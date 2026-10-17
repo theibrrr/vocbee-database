@@ -83,7 +83,15 @@ Görev 1 onaylanınca Görev 2'nin kod kısmı (API'siz): `--target`, `candidate
 - **2026-10-17 (devam 4)** — Görev 2 G1–G3: `--target`, candidates adaptörü, play_form, ingest kuralları; 4 yeni hedef DB'si dolduruldu. Testler 121/121.
 - **2026-10-17 (devam 5)** — G4 tamam (karar 62). Bulmaca tahmini: `docs/findings/puzzle_estimate_multilang_2026-10-17.md` (TR ~1.450, EN ~1.290 [1.182 + C1], FR ~790, ES ~720, DE ~580). Testler 129/129.
 
+## Ücretli çalıştırmalar
+
+| Tarih | Komut | Maliyet | Sonuç |
+|---|---|---|---|
+| 2026-10-17 | `smoke --yes` | $0,00024 | 3 rol OK (smoke değişken hatası düzeltildi) |
+| 2026-10-17 | `--target tr run --pilot --yes` | $0,2154 | uyuşma %92,6, elle kontrol 45/50 → `docs/findings/pilot_tr_1_findings.md` |
+
 ## Sıradaki adım (pilot öncesi)
 
 Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only` (ücretsiz) → kullanıcı onayı.
 - **2026-10-17 (devam 6)** — G5 + G6 tamam (karar 63). Testler 144/144. Pilot listeleri hazır. Sıradaki: kullanıcı onayıyla `smoke`, sonra hedef başına `run --target X --pilot --estimate-only`.
+- **2026-10-17 (devam 7)** — Çok kelimeli lemma desteği + TR/DE kuru çalıştırma testi (146/146). smoke + TR pilot 1 ($0,22; %92,6; 45/50). Öneriler bulgu dosyasında; kullanıcı kararı bekliyor.
