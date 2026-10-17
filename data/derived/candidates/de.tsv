@@ -846,7 +846,6 @@ deins	A1	A1					5	bridge	not_in_lexemes,inflected_form,no_freq	0		yours:belongin
 dich	A1	A1					4	bridge	not_in_lexemes,inflected_form,no_freq	0		yourself:reflexive_you@A1
 diese	A1	A1					5	bridge	not_in_lexemes,inflected_form,no_freq	0		these:plural_near_determiner@A1
 du	A1	A1			other:Q468801		2	bridge		1	core	you:person_addressed@A1
-e mail	A1	A1					0	bridge	multiword	1	core	email:electronic_message@A1 | mail:electronic_messages@A2
 einige	A1	A1					6	bridge	not_in_lexemes	1	core	some:unspecified_quantity@A1 | some:unspecified_quantity_pronoun@A1 | few:some_but_not_many@B1
 er	A1	A1			other:Q468801		2	bridge		1	core	he:male_person@A1
 erste	A1	A1			adjective		5	bridge	no_freq	1	core	first:before_all_others@A1
@@ -854,7 +853,7 @@ es	A1	A1			other:Q468801		2	bridge		1	core	it:referring_to_thing@A1
 es gibt	A1	A1					0	bridge	multiword	1	core	there:existence@A1
 fallen lassen	A1	A1			verb		0	bridge	multiword	1	core	drop:fall@A1
 hausaufgaben	A1	A1					12	bridge	not_in_lexemes,no_freq	0		homework:school_homework@A1
-heute abend	A1	A1					0	bridge	multiword	1	core	tonight:tonight@A1
+heute Abend	A1	A1					0	bridge	multiword	1	core	tonight:tonight@A1
 ihn	A1	A1					3	bridge	not_in_lexemes,inflected_form,no_freq	0		him:male_person_object@A1 | them:singular_gender_neutral@B1
 ihre	A1	A1					4	bridge	not_in_lexemes,inflected_form,no_freq	0		hers:belonging_to_her@A1 | theirs:belonging_to_them@A2
 in Ordnung	A1	A1			phrase		0	bridge	multiword	1	core	okay:all_right@A1 | alright:acceptable_okay@A2
@@ -876,7 +875,6 @@ noch ein	A1	A1					0	bridge	multiword	1	core	another:additional_one@A1
 seine	A1	A1					5	bridge	not_in_lexemes,inflected_form,no_freq	0		his:that_thing_of_his@A1
 sollte	A1	A1					6	bridge	not_in_lexemes,inflected_form,no_freq	0		should:advice_recommendation@A1
 später	A1	A1			adjective,adverb		6	bridge	no_freq	1	core	later:at_a_future_time@A1 | later:more_recent@B2 | latter:toward_the_end@B2
-u bahn	A1	A1					0	bridge	multiword,phrase_unattested	1	tail	subway:underground_railway@A1 | metro:underground_railway@A2 | tube:underground_railway@B1
 uns	A1	A1					3	bridge	not_in_lexemes,inflected_form,no_freq	0		us:object_form_of_we@A1 | ourselves:reflexive_we@A2
 unserer	A1	A1					7	bridge	not_in_lexemes,inflected_form,no_freq	0		ours:belonging_to_us@A1
 verspätet	A1	A1					9	bridge	not_in_lexemes	1	core	late:after_expected_time@A1
@@ -2463,12 +2461,12 @@ glatt	A2	A2					5	bridge	not_in_lexemes	1	core	smooth:even_surface@A2
 glücksbringend	A2	A2			adjective		14	bridge	no_freq	1	core	lucky:bringing_good_fortune@A2
 grundschul	A2	A2					10	bridge	not_in_lexemes,no_freq	0		elementary:school_level@A2
 ihrer	A2	A2					5	bridge	not_in_lexemes,inflected_form,no_freq	0		theirs:belonging_to_them@A2
-im ausland	A2	A2					0	bridge	multiword	1	core	abroad:foreign_country@A2 | overseas:abroad@A2
-im grunde	A2	A2					0	bridge	multiword	1	core	basically:in_essence@A2
-in den ruhestand gehen	A2	A2					0	bridge	multiword	1	core	retire:stop_working@A2
-in der innenstadt	A2	A2					0	bridge	multiword	1	core	downtown:city_center@A2
-in der nähe	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	around:nearby@A2 | nearby:close_by_adverb@B1
-in rente gehen	A2	A2					0	bridge	multiword	1	core	retire:stop_working@A2
+im Ausland	A2	A2					0	bridge	multiword	1	core	abroad:foreign_country@A2 | overseas:abroad@A2
+im Grunde	A2	A2					0	bridge	multiword	1	core	basically:in_essence@A2
+in Rente gehen	A2	A2					0	bridge	multiword	1	core	retire:stop_working@A2
+in den Ruhestand gehen	A2	A2					0	bridge	multiword	1	core	retire:stop_working@A2
+in der Innenstadt	A2	A2					0	bridge	multiword	1	core	downtown:city_center@A2
+in der Nähe	A2	A2					0	bridge	multiword	1	core	around:nearby@A2 | nearby:close_by_adverb@B1
 konnte	A2	A2					6	bridge	not_in_lexemes,inflected_form,no_freq	0		could:past_ability@A2
 könnten	A2	A2					7	bridge	not_in_lexemes,inflected_form,no_freq	0		could:polite_request@A2
 lebend	A2	A2					6	bridge	not_in_lexemes	1	core	live:not_dead@A2
@@ -2479,7 +2477,7 @@ mehrere	A2	A2					7	bridge	not_in_lexemes,no_freq	0		several:more_than_two@A2 | 
 mich	A2	A2					4	bridge	not_in_lexemes,inflected_form,no_freq	0		myself:reflexive_speaker@A2
 millionen	A2	A2					9	bridge	not_in_lexemes,no_freq	0		million:large_amount@A2
 modern	A2	A2					6	bridge	not_in_lexemes	1	core	modern:contemporary@A2 | advanced:modern_developed@B1 | contemporary:of_the_present_time@B2
-nach hause	A2	A2					0	bridge	multiword,phrase_unattested	1	tail	home:toward_ones_residence@A2
+nach Hause	A2	A2					0	bridge	multiword	1	core	home:toward_ones_residence@A2
 neblig	A2	A2					6	bridge	not_in_lexemes	1	core	foggy:misty_weather@A2 | misty:covered_with_mist@B1
 neueste	A2	A2					7	bridge	not_in_lexemes,no_freq	0		latest:most_recent@A2
 neunte	A2	A2					6	bridge	not_in_lexemes,no_freq	0		ninth:ordinal_number@A2
@@ -2500,8 +2498,8 @@ skateboardfahren	A2	A2					16	bridge	not_in_lexemes,no_freq	0		skateboarding:rid
 skaten	A2	A2			verb		6	bridge	no_freq	1	core	skating:ice_sport@A2 | skating:roller_activity@A2
 solch	A2	A2					5	bridge	not_in_lexemes,no_freq	0		such:of_this_kind@A2
 solche	A2	A2					6	bridge	not_in_lexemes,no_freq	0		such:of_this_kind@A2
-unter null	A2	A2					0	bridge	multiword	1	core	negative:below_zero@A2 | minus:below_zero@B1
-unter wasser	A2	A2					0	bridge	multiword	1	core	underwater:below_water_surface@A2
+unter Null	A2	A2					0	bridge	multiword	1	core	negative:below_zero@A2 | minus:below_zero@B1
+unter Wasser	A2	A2					0	bridge	multiword	1	core	underwater:below_water_surface@A2
 untere	A2	A2					6	bridge	not_in_lexemes,inflected_form,no_freq	0		downstairs:lower_floor@A2
 verheiratet	A2	A2					11	bridge	not_in_lexemes	1	core	married:having_spouse@A2
 verschwunden	A2	A2					12	bridge	not_in_lexemes,inflected_form	0		lost:missing_gone@A2
@@ -4936,6 +4934,7 @@ Macht	B1	A2	B2	6433	noun	f	5	bridge,freq		1	core	power:control_authority@A2 | au
 Raub	B1	A2	B2	6453	noun	m	4	bridge,freq		1	core	robbery:theft_with_force@A2
 Ziegel	B1	B1	B2	6455	noun	m	6	bridge,freq		1	core	brick:building_block@B1
 Pinguin	B1	A2	B2	6456	noun	m	7	bridge,freq		1	core	penguin:flightless_seabird@A2
+E-Mail	B1	A1	B2	6457	noun	f,n	5	bridge,freq	gender_ambiguous	1	core	email:electronic_message@A1 | mail:electronic_messages@A2
 vertrauenswürdig	B1	B1	B2	6458	adjective		16	bridge,freq		1	core	trustworthy:reliable_person@B1
 Trommel	B1	A1	B2	6463	noun	f	7	bridge,freq		1	core	drum:musical_instrument@A1
 Nachtisch	B1	A2	B2	6465	noun	m	9	bridge,freq		1	core	dessert:sweet_course@A2
@@ -5019,7 +5018,9 @@ Prozess	B1	B1			noun	m	7	bridge	no_freq	1	tail	case:legal_proceeding@B1 | proces
 Rochen	B1	B1					6	bridge	not_in_lexemes	1	tail	ray:sea_fish@B1
 Rucksacktourismus	B1	B1			noun	m	17	bridge	no_freq	1	tail	backpacking:budget_travel@B1
 Schauer	B1	B1					7	bridge	not_in_lexemes	1	tail	shower:rain@B1 | chill:fear_tingle@B2
+Schlittschuh laufen	B1	B1					0	bridge	multiword	1	tail	skate:glide_on_skates@B1
 Schmelzen	B1	B1			noun	n	9	bridge	no_freq	1	tail	melt:become_liquid@B1
+Schwarzes Brett	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	noticeboard:notice_display_board@B1
 Sportsgeist	B1	B1			noun	m	11	bridge	no_freq	1	tail	sportsmanship:fair_play@B1
 Spüler	B1	B1			noun	m	6	bridge	no_freq	1	tail	dishwasher:person@B1
 Thai	B1	B1					4	bridge	not_in_lexemes	1	tail	thai:thai_language@B1
@@ -5033,15 +5034,15 @@ am weitesten	B1	B1					0	bridge	multiword	1	tail	farthest:greatest_distance@B1 |
 animiert	B1	B1					8	bridge	not_in_lexemes,inflected_form	0		animated:animated_images@B1
 anschwellen	B1	B1					11	bridge	not_in_lexemes	1	tail	swell:grow_larger@B1
 arbeitend	B1	B1					9	bridge	not_in_lexemes	1	tail	working:having_a_job@B1
-auf der bühne	B1	B1					0	bridge	multiword	1	tail	onstage:performing_on_stage@B1
-auf halbem weg	B1	B1					0	bridge	multiword	1	tail	halfway:midpoint@B1
+auf der Bühne	B1	B1					0	bridge	multiword	1	tail	onstage:performing_on_stage@B1
+auf halbem Weg	B1	B1					0	bridge	multiword	1	tail	halfway:midpoint@B1
 aufgeheitert	B1	B1					12	bridge	not_in_lexemes,inflected_form,no_freq	0		uplifted:emotionally_raised@B1
 aufzählungszeichen	B1	B1					18	bridge	not_in_lexemes,no_freq	0		bullet:list_marker@B1
 ausgeruht	B1	B1					9	bridge	not_in_lexemes,inflected_form	0		fresh:clean_and_rested@B1
 ausstehend	B1	B1					10	bridge	not_in_lexemes	1	tail	owing:unpaid_debt@B1 | outstanding:unpaid_or_pending@B2 | pending:awaiting_decision@C1
 auswendig lernen	B1	B1					0	bridge	multiword	1	tail	memorize:commit_to_memory@B1
 befragter	B1	B1					9	bridge	not_in_lexemes,no_freq	0		interviewee:person_being_interviewed@B1
-bei bewusstsein	B1	B1					0	bridge	multiword	1	tail	conscious:awake_aware@B1
+bei Bewusstsein	B1	B1					0	bridge	multiword	1	tail	conscious:awake_aware@B1
 bekannter	B1	B1					9	bridge	not_in_lexemes,no_freq	0		acquaintance:person_you_know@B1
 beleidigend	B1	B1					11	bridge	not_in_lexemes	1	tail	offensive:insulting@B1
 beschämt	B1	B1					8	bridge	not_in_lexemes	1	tail	ashamed:feeling_shame@B1
@@ -5067,7 +5068,7 @@ erstaunt	B1	B1					8	bridge	not_in_lexemes	1	tail	amazed:very_surprised@B1 | ast
 es sei denn	B1	B1					0	bridge	multiword	1	tail	unless:except_if@B1
 festgelegt	B1	B1					10	bridge	not_in_lexemes,inflected_form	0		fixed:arranged_set@B1
 feststeckend	B1	B1					12	bridge	not_in_lexemes,no_freq	0		stuck:unable_to_move@B1
-freies zimmer	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	vacancy:empty_room@B1
+freies Zimmer	B1	B1					0	bridge	multiword	1	tail	vacancy:empty_room@B1
 frustriert	B1	B1					10	bridge	not_in_lexemes,inflected_form	0		frustrated:annoyed_impatient@B1
 funktionierend	B1	B1					14	bridge	not_in_lexemes	1	tail	working:functioning@B1
 gebräunt	B1	B1					8	bridge	not_in_lexemes,inflected_form,no_freq	0		tanned:skin_darkened@B1
@@ -5085,9 +5086,9 @@ herausragend	B1	B1					12	bridge	not_in_lexemes	1	tail	outstanding:excellent@B1
 hunderte	B1	B1					8	bridge	not_in_lexemes,no_freq	0		hundred:large_amount@B1
 hängend	B1	B1					7	bridge	not_in_lexemes	1	tail	hanging:suspended@B1
 im freien	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	outdoor:outdoors@B1
-in betrieb	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	active:functioning@B1
-in bewegung	B1	B1					0	bridge	multiword	1	tail	moving:changing_position@B1
-in letzter zeit	B1	B1					0	bridge	multiword	1	tail	lately:recently@B1
+in Betrieb	B1	B1					0	bridge	multiword	1	tail	active:functioning@B1
+in Bewegung	B1	B1					0	bridge	multiword	1	tail	moving:changing_position@B1
+in letzter Zeit	B1	B1					0	bridge	multiword	1	tail	lately:recently@B1
 instand halten	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	maintain:keep_in_good_condition@B1
 keiner	B1	B1					6	bridge	not_in_lexemes,no_freq	0		none:not_any@B1 | neither:not_one_nor_other@B2
 kohlensäurehaltig	B1	B1			adjective		17	bridge	no_freq	1	tail	sparkling:fizzy_drink@B1
@@ -5097,7 +5098,7 @@ lieber	B1	B1			adverb		6	bridge	no_freq	1	tail	rather:instead@B1
 markiert	B1	B1					8	bridge	not_in_lexemes,inflected_form	0		marked:having_visible_marks@B1
 massen	B1	B1					6	bridge	not_in_lexemes,no_freq	0		mass:involving_many_people@B1
 meeres	B1	B1					6	bridge	not_in_lexemes,no_freq	0		marine:sea_related@B1
-meine güte	B1	B1					0	bridge	multiword	1	tail	goodness:exclamation_surprise@B1
+meine Güte	B1	B1					0	bridge	multiword	1	tail	goodness:exclamation_surprise@B1
 milchprodukte	B1	B1					13	bridge	not_in_lexemes,no_freq	0		dairy:milk_products@B1
 modernste	B1	B1					9	bridge	not_in_lexemes,no_freq	0		latest:most_fashionable@B1
 nach außen	B1	B1					0	bridge	multiword	1	tail	outward:toward_outside@B1
@@ -5113,10 +5114,8 @@ rollend	B1	B1					7	bridge	not_in_lexemes	1	tail	rolling:moving_by_turning@B1
 rucksackreisen	B1	B1					14	bridge	not_in_lexemes,no_freq	0		backpacking:budget_travel@B1
 rückenschmerzen	B1	B1					15	bridge	not_in_lexemes,no_freq	0		backache:pain_in_back@B1
 rückgängig machen	B1	B1					0	bridge	multiword	1	tail	undo:reverse_action@B1
-schlittschuh laufen	B1	B1					0	bridge	multiword	1	tail	skate:glide_on_skates@B1
 schockiert	B1	B1					10	bridge	not_in_lexemes	1	tail	shocked:surprised_upset@B1
 schutzwand	B1	B1					10	bridge	not_in_lexemes,no_freq	0		screen:protective_barrier@B1
-schwarzes brett	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	noticeboard:notice_display_board@B1
 schützend	B1	B1					9	bridge	not_in_lexemes	1	tail	protective:giving_protection@B1
 sich freiwillig melden	B1	B1					0	bridge	multiword	1	tail	volunteer:offer_help@B1
 single	B1	B1			adjective		6	bridge	no_freq	1	tail	single:music_release@B1
@@ -5126,7 +5125,6 @@ steigend	B1	B1					8	bridge	not_in_lexemes	1	tail	upward:increasing_amount@B1
 takeaway	B1	B1					8	bridge	not_in_lexemes,no_freq	0		takeaway:food_to_go@B1
 tbar	B1	B1					4	bridge	not_in_lexemes,no_freq	0		visible:able_to_be_seen@B1 | visibly:in_a_visible_way@B2
 toilettenkabine	B1	B1					15	bridge	not_in_lexemes,no_freq	0		stall:cubicle@B1
-u boot	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	submarine:underwater_vessel@B1
 umgebend	B1	B1					8	bridge	not_in_lexemes,inflected_form	0		surrounding:encircling@B1
 umsortieren	B1	B1			verb		11	bridge	no_freq	1	tail	rearrange:change_order@B1
 umweltbezogen	B1	B1					13	bridge	not_in_lexemes,no_freq	0		environmental:relating_to_nature@B1 | environmentally:in_relation_to_nature@B2
@@ -5142,7 +5140,7 @@ verlobt	B1	B1					7	bridge	not_in_lexemes	1	tail	engaged:having_agreed_to_marry@
 verpflichtet	B1	B1					12	bridge	not_in_lexemes,inflected_form	0		bound:obliged@B1 | indebted:grateful_obliged@B2
 verschlafen	B1	B1					11	bridge	not_in_lexemes	1	tail	sleepy:quiet_place@B1
 verspannt	B1	B1					9	bridge	not_in_lexemes	1	tail	stiff:muscle_pain@B1
-vierzehn tage	B1	B1					0	bridge	multiword,phrase_unattested	1	tail	fortnight:two_weeks@B1
+vierzehn Tage	B1	B1					0	bridge	multiword	1	tail	fortnight:two_weeks@B1
 vorbereitet	B1	B1					11	bridge	not_in_lexemes	1	tail	prepared:ready@B1
 vorräte	B1	B1					7	bridge	not_in_lexemes,no_freq	0		supply:provisions@B1
 wann immer	B1	B1					0	bridge	multiword	1	tail	whenever:every_time@B1
@@ -5157,9 +5155,9 @@ willen	B1	B1			preposition		6	bridge	no_freq	1	tail	sake:benefit_purpose@B1
 wo auch immer	B1	B1					0	bridge	multiword	1	tail	wherever:any_place@B1
 wärmend	B1	B1					7	bridge	not_in_lexemes,inflected_form	0		thermal:warm_clothing@B1
 zuspätkommender	B1	B1					15	bridge	not_in_lexemes,no_freq	0		latecomer:arrives_late@B1
-zwei wochen	B1	B1					0	bridge	multiword	1	tail	fortnight:two_weeks@B1
+zwei Wochen	B1	B1					0	bridge	multiword	1	tail	fortnight:two_weeks@B1
 zweitsemester	B1	B1					13	bridge	not_in_lexemes,no_freq	0		sophomore:second_year_student@B1
-über nacht	B1	B1					0	bridge	multiword	1	tail	overnight:during_the_night@B1
+über Nacht	B1	B1					0	bridge	multiword	1	tail	overnight:during_the_night@B1
 überall in	B1	B1					0	bridge	multiword	1	tail	across:throughout_an_area@B1 | throughout:all_parts_of_place@B1
 übereilt	B1	B1					8	bridge	not_in_lexemes,inflected_form,no_freq	0		hasty:too_quick@B1
 übergangs	B1	B1					9	bridge	not_in_lexemes,no_freq	0		transitional:in_between_stage@B1
@@ -6852,7 +6850,6 @@ Annäherung	B2		B2	6450	noun	f	10	freq		1	core
 unterstehen	B2		B2	6451	verb		11	freq		1	core	
 Deckung	B2		B2	6452	noun	f	7	freq		1	core	
 Mikroskop	B2	B2	B2	6454	noun	n	9	bridge,freq		1	core	microscope:optical_instrument@B2
-E-Mail	B2		B2	6457	noun	f,n	5	freq	gender_ambiguous	1	core	
 ausrufen	B2	B2	B2	6459	verb		8	bridge,freq		1	core	exclaim:cry_out@B2
 montieren	B2		B2	6460	verb		9	freq		1	core	
 Einzug	B2		B2	6461	noun	m	6	freq		1	core	
@@ -7222,6 +7219,7 @@ fesseln	B2	B1	C1+	7158	verb		7	bridge		1	core	engage:attract_interest@B1 | absor
 Kappe	B2	A1	C1+	7159	noun	f	5	bridge		1	core	cap:hat@A1
 Rabatt	B2	B1	C1+	7160	noun	m	6	bridge		1	core	discount:price_reduction@B1 | reduction:discount@B1
 Mechaniker	B2	B1	C1+	7162	noun	m	10	bridge		1	core	mechanic:repair_worker@B1
+U-Bahn	B2	A1	C1+	7166	noun	f	5	bridge		1	core	subway:underground_railway@A1 | metro:underground_railway@A2 | tube:underground_railway@B1
 Bürgersteig	B2	A2	C1+	7168	noun	m	11	bridge		1	core	sidewalk:paved_path@A2 | pavement:sidewalk@B1
 Untergrund	B2	B2	C1+	7171	noun	m	10	bridge		1	core	underground:secret_resistance@B2
 Elternteil	B2	A1	C1+	7172	noun	m	10	bridge		1	core	parent:mother_or_father@A1
@@ -8198,6 +8196,7 @@ Verschwendung	B2	B1	C1+	10713	noun	f	13	bridge		1	tail	waste:pointless_loss@B1
 begierig	B2	B1	C1+	10716	adjective		8	bridge		1	tail	anxious:eager@B1 | impatient:eager_to_act@B1 | hungry:eager_for@B2 | keen:enthusiastic@B2
 unwissend	B2	B2	C1+	10721	adjective		9	bridge		1	tail	ignorant:lacking_knowledge@B2 | unaware:not_knowing@B2
 Fußnote	B2	B2	C1+	10722	noun	f	8	bridge		1	tail	footnote:extra_note@B2
+U-Boot	B2	B1	C1+	10731	noun	n	5	bridge		1	tail	submarine:underwater_vessel@B1
 gemächlich	B2	B2	C1+	10735	adjective		10	bridge		1	tail	leisurely:without_hurry@B2
 stündlich	B2	B2	C1+	10745	adjective		9	bridge		1	tail	hourly:every_hour@B2
 aufsagen	B2	B1	C1+	10752	verb		8	bridge		1	tail	recite:say_aloud_from_memory@B1
@@ -8810,7 +8809,7 @@ bewegungslos	B2	B1	C1+	14694	adjective		12	bridge		1	tail	motionless:not_moving@
 Analyst	B2	B2	C1+	14720	noun	m	7	bridge		1	tail	analyst:expert_analyzer@B2
 Kapsel	B2	B1	C1+	14734	noun	f	6	bridge		1	tail	capsule:medicine_container@B1
 Reggae	B2	B2	C1+	14736	noun	m	6	bridge		1	tail	reggae:music_genre@B2
-Selbstständigkeit	B2	B1	C1+	14739	noun	f	17	bridge		1	tail	independence:self_reliance@B1
+Selbstständigkeit	B2	B1	C1+	14738	noun	f	17	bridge		1	tail	independence:self_reliance@B1
 ungezogen	B2	A2	C1+	14750	adjective		9	bridge		1	core	naughty:badly_behaved@A2
 eintauchen	B2	B1	C1+	14778	verb		10	bridge		1	tail	dip:put_into_liquid@B1 | immerse:put_into_liquid@B2
 Arithmetik	B2	B1	C1+	14779	noun	f	10	bridge		1	tail	arithmetic:math_of_numbers@B1
@@ -9185,6 +9184,7 @@ behaart	B2	B2	C1+	19471	adjective		7	bridge		1	tail	hairy:covered_with_hair@B2
 verantwortungsbewusst	B2	B1	C1+	19512	adjective		21	bridge		1	tail	responsible:sensible@B1
 Netzhaut	B2	B2	C1+	19534	noun	f	8	bridge		1	tail	retina:eye_membrane@B2
 Dock	B2	B2	C1+	19535	noun	n	4	bridge		1	tail	dock:harbor_dock@B2
+Make-up	B2	B2	C1+	19551	noun	n	6	bridge		1	tail	foundation:face_makeup@B2
 Nahrungsergänzungsmittel	B2	B2	C1+	19557	noun	n	24	bridge		1	tail	supplement:dietary_product@B2
 Belastbarkeit	B2	B2	C1+	19613	noun	f	13	bridge		1	tail	tolerance:ability_to_endure@B2
 Vorwarnung	B2	B2	C1+	19652	noun	f	10	bridge		1	tail	warning:advance_notice@B2
@@ -9512,7 +9512,7 @@ beflecken	B2	B1	C1+	26889	verb		9	bridge		1	tail	stain:make_dirty@B1
 Beschluss	B2	B2	C1+	26926	noun	m	9	bridge		1	tail	resolution:official_decision@B2
 abzweigen	B2	B2	C1+	27023	verb		9	bridge		1	tail	branch:divide_into_parts@B2
 he	B2	A2	C1+	27040	interjection		2	bridge		1	core	hey:get_attention@A2
-trinkbar	B2	B2	C1+	27057	adjective		8	bridge		1	tail	drinkable:safe_to_drink@B2
+trinkbar	B2	B2	C1+	27060	adjective		8	bridge		1	tail	drinkable:safe_to_drink@B2
 Ausreißer	B2	B1	C1+	27103	noun	m	10	bridge		1	tail	runaway:escaping_person@B1
 Einzelhändler	B2	B2	C1+	27153	noun	m	13	bridge		1	tail	retailer:shop_seller@B2
 gefährdet	B2	A2	C1+	27187	adjective		9	bridge		1	core	endangered:at_risk_of_extinction@A2
@@ -9546,7 +9546,7 @@ Lesebuch	B2	A2	C1+	28060	noun	n	8	bridge		1	core	reader:school_book@A2
 fiskalisch	B2	B2	C1+	28156	adjective		10	bridge		1	tail	fiscal:relating_to_government_money@B2
 Hinzufügung	B2	B1	C1+	28251	noun	f	11	bridge		1	tail	addition:adding@B1
 Badehaus	B2	B2	C1+	28351	noun	n	8	bridge		1	tail	bathhouse:public_bathing_building@B2
-Brieffreund	B2	A2	C1+	28443	noun	m	11	bridge		1	core	penfriend:letter_writer@A2
+Brieffreund	B2	A2	C1+	28440	noun	m	11	bridge		1	core	penfriend:letter_writer@A2
 Wucherung	B2	B2	C1+	28474	noun	f	9	bridge		1	tail	growth:physical_lump@B2
 Impressionist	B2	B2	C1+	28493	noun	m	13	bridge		1	tail	impressionist:impressionist_painter@B2
 abmühen	B2	B2	C1+	28533	verb		7	bridge		1	tail	struggle:have_difficulty@B2
@@ -9615,7 +9615,7 @@ Zwangslage	B2	B2	C1+	30888	noun	f	10	bridge		1	tail	predicament:difficult_situat
 einkreisen	B2	B1	C1+	30895	verb		10	bridge		1	tail	circle:mark_round@B1
 Nervenkitzel	B2	B2	C1+	30904	noun	m	12	bridge		1	tail	rush:thrill@B2 | thrill:excitement@B2
 ausfragen	B2	B2	C1+	30943	verb		9	bridge		1	tail	grill:question_intensely@B2
-Düsenflugzeug	B2	B1	C1+	30966	noun	n	13	bridge		1	tail	jet:aircraft@B1
+Düsenflugzeug	B2	B1	C1+	30970	noun	n	13	bridge		1	tail	jet:aircraft@B1
 Kernaussage	B2	B2	C1+	30973	noun	f	11	bridge		1	tail	takeaway:main_point@B2
 witzeln	B2	B1	C1+	30997	verb		7	bridge		1	tail	joke:say_funnily@B1
 Piraterie	B2	B2	C1+	31072	noun	f	9	bridge		1	tail	piracy:sea_robbery@B2
@@ -9690,7 +9690,7 @@ klonen	B2	B2	C1+	35035	verb		6	bridge		1	tail	clone:make_genetic_copy@B2
 Besatz	B2	B2	C1+	35047	noun	m	6	bridge		1	tail	trim:decorative_edging@B2
 Totenwache	B2	B2	C1+	35134	noun	f	10	bridge		1	tail	wake:funeral_gathering@B2
 Dienstplan	B2	B2	C1+	35171	noun	m	10	bridge		1	tail	roster:duty_schedule@B2 | roster:list_of_names@C1
-Hühnerauge	B2	B1	C1+	35199	noun	n	10	bridge		1	tail	corn:hard_skin_on_foot@B1
+Hühnerauge	B2	B1	C1+	35200	noun	n	10	bridge		1	tail	corn:hard_skin_on_foot@B1
 Madam	B2	B2	C1+	35237	noun	f	5	bridge		1	tail	madam:polite_address_woman@B2
 sandfarben	B2	A2	C1+	35306	adjective		10	bridge		1	core	sandy:sand_colored@A2
 Lammfleisch	B2	B1	C1+	35311	noun	n	11	bridge		1	tail	lamb:lamb_meat@B1
@@ -9707,10 +9707,10 @@ mitteilsam	B2	B2	C1+	35879	adjective		10	bridge		1	tail	communicative:willing_to
 Blechbläser	B2	B1	C1+	35970	noun	m	11	bridge		1	tail	brass:brass_instruments@B1
 Arbeitstisch	B2	B2	C1+	36108	noun	m	12	bridge		1	tail	worktable:work_surface@B2
 Hüpfer	B2	B1	C1+	36126	noun	m	6	bridge		1	tail	hop:jump_on_one_leg@B1
-qualifiziert	B2	B1	C1+	36144	adjective		12	bridge		1	tail	qualified:having_qualifications@B1 | skilled:requiring_skill@B2
+qualifiziert	B2	B1	C1+	36145	adjective		12	bridge		1	tail	qualified:having_qualifications@B1 | skilled:requiring_skill@B2
 Rippchen	B2	B2	C1+	36254	noun	n	8	bridge		1	tail	rib:meat_cut@B2 | sparerib:pork_rib@B2
 aufblitzen	B2	B2	C1+	36379	verb		10	bridge		1	tail	flash:shine_briefly@B2 | gleam:brief_expression@B2
-Entscheidungsspiel	B2	B2	C1+	36530	noun	n	18	bridge		1	tail	playoff:tie_breaking_game@B2
+Entscheidungsspiel	B2	B2	C1+	36529	noun	n	18	bridge		1	tail	playoff:tie_breaking_game@B2
 hochexplosiv	B2	B2	C1+	36578	adjective		12	bridge		1	tail	explosive:likely_to_become_violent@B2
 Anker	B2	B2	C1+	36594	noun	m	5	bridge		1	tail	anchor:heavy_object_for_boat@B2
 Barmann	B2	B1	C1+	36714	noun	m	7	bridge		1	tail	barman:serves_drinks@B1
@@ -9752,7 +9752,7 @@ Scan	B2	B1	C1+	38948	noun	m	4	bridge		1	tail	scan:medical_image@B1
 Gratwanderung	B2	B2	C1+	38950	noun	f	13	bridge		1	tail	tightrope:risky_situation@B2
 Mikrometer	B2	B2	C1+	39061	noun	m,n	10	bridge	gender_ambiguous	1	tail	micrometer:measuring_instrument@B2
 zunichtemachen	B2	B2	C1+	39089	verb		14	bridge		1	tail	shatter:destroy_hope@B2
-Freilos	B2	B2	C1+	39125	noun	n	7	bridge		1	tail	bye:sports_advance@B2
+Freilos	B2	B2	C1+	39124	noun	n	7	bridge		1	tail	bye:sports_advance@B2
 Aufstrich	B2	A2	C1+	39264	noun	m	9	bridge		1	core	spread:food_spread@A2
 Qualitätsstufe	B2	B1	C1+	39299	noun	f	14	bridge		1	tail	grade:quality_level@B1
 Kniff	B2	B1	C1+	39325	noun	m	5	bridge		1	tail	trick:clever_method@B1
@@ -9761,7 +9761,7 @@ knifflig	B2	B2	C1+	39456	adjective		8	bridge		1	tail	tricky:difficult@B2
 Bulimie	B2	B2	C1+	39462	noun	f	7	bridge		1	tail	bulimia:eating_disorder@B2
 Vogelkäfig	B2	B2	C1+	39504	noun	m	10	bridge		1	tail	birdcage:cage_for_birds@B2
 zivilrechtlich	B2	B2	C1+	39505	adjective		14	bridge		1	tail	civil:legal_matters@B2
-Lkw	B2	A1	C1+	39607	noun	m	3	bridge		1	core	truck:large_vehicle@A1
+Lkw	B2	A1	C1+	39609	noun	m	3	bridge		1	core	truck:large_vehicle@A1
 Outback	B2	B2	C1+	39710	noun	m,n	7	bridge	gender_ambiguous	1	tail	outback:remote_interior@B2
 lohnenswert	B2	B1	C1+	39725	adjective		11	bridge		1	tail	worthwhile:worth_the_effort@B1
 Soll	B2	B2	C1+	39920	noun	n	4	bridge		1	tail	debit:account_debit@B2
@@ -9777,8 +9777,8 @@ Follower	B2	B2	C1+	41624	noun	m	8	bridge		1	tail	follower:supporter@B2
 Kegel	B2	B2	C1+	41707	noun	m	5	bridge		1	tail	cone:geometric_shape@B2
 Herzklappe	B2	B2	C1+	41753	noun	f	10	bridge		1	tail	valve:body_part@B2
 Trainingsanzug	B2	B1	C1+	41789	noun	m	14	bridge		1	tail	tracksuit:sports_clothing@B1
-Obdachlosenheim	B2	B1	C1+	41853	noun		15	bridge		1	tail	shelter:housing_for_homeless@B1
-Seilspringen	B2	A2	C1+	41865	noun	n	12	bridge		1	core	skip:jump_over_rope@A2
+Obdachlosenheim	B2	B1	C1+	41832	noun		15	bridge		1	tail	shelter:housing_for_homeless@B1
+Seilspringen	B2	A2	C1+	41839	noun	n	12	bridge		1	core	skip:jump_over_rope@A2
 Zeitform	B2	B1	C1+	41930	noun	f	8	bridge		1	tail	tense:verb_form@B1
 widerhallen	B2	B1	C1+	41945	verb		11	bridge		1	tail	echo:repeat_sound@B1
 Zurücknahme	B2	B2	C1+	42185	noun	f	11	bridge		1	tail	withdrawal:retracting_or_withdrawing@B2
@@ -9794,7 +9794,7 @@ aufeinanderfolgend	B2	B1	C1+	42626	adjective		18	bridge		1	tail	straight:consecu
 Edelmut	B2	B2	C1+	42713	noun	m	7	bridge		1	tail	nobility:good_character@B2
 Abhebung	B2	B2	C1+	42890	noun	f	8	bridge		1	tail	withdrawal:withdrawing_money@B2
 vereint	B2	B2	C1+	42905	adjective		7	bridge		1	tail	united:joined_together@B2
-Tastendruck	B2	B2	C1+	43279	noun	m	11	bridge		1	tail	keystroke:key_press@B2
+Tastendruck	B2	B2	C1+	43275	noun	m	11	bridge		1	tail	keystroke:key_press@B2
 Publicity	B2	B2	C1+	43333	noun	f	9	bridge		1	tail	publicity:media_attention@B2
 Prädiktor	B2	B2	C1+	43406	noun	m	9	bridge		1	tail	predictor:predictive_indicator@B2
 Aerobic	B2	B1	C1+	43410	noun	f,n	7	bridge	gender_ambiguous	1	tail	aerobics:fitness_exercise@B1
@@ -9802,7 +9802,7 @@ Kettenglied	B2	B1	C1+	43608	noun	n	11	bridge		1	tail	link:chain_element@B1
 Spray	B2	B2	C1+	43671	noun	m,n	5	bridge	gender_ambiguous	1	tail	spray:cloud_of_liquid_droplets@B2
 gereift	B2	B2	C1+	43689	adjective		7	bridge		1	tail	aged:matured_product@B2
 zusammenklappen	B2	B2	C1+	43764	verb		15	bridge		1	tail	collapse:fold_together@B2
-Unterhaltungsbranche	B2	B2	C1+	43842	noun	f	20	bridge		1	tail	showbiz:entertainment_industry@B2
+Unterhaltungsbranche	B2	B2	C1+	43853	noun	f	20	bridge		1	tail	showbiz:entertainment_industry@B2
 Brainstorming	B2	B1	C1+	43937	noun	n	13	bridge		1	tail	brainstorm:idea_session@B1 | brainstorming:group_idea_generation@B1
 Bluterguss	B2	B2	C1+	43940	noun	m	10	bridge		1	tail	bruise:skin_mark@B2
 anhänglich	B2	B2	C1+	43996	adjective		10	bridge		1	tail	needy:wanting_attention@B2
@@ -9816,7 +9816,7 @@ scharlachrot	B2	B2	C1+	44545	adjective		12	bridge		1	tail	scarlet:bright_red_col
 Werkbank	B2	B1	C1+	44583	noun	f	8	bridge		1	tail	bench:workbench@B1 | workbench:workbench_table@B2
 Unterwasser	B2	A2	C1+	44738	noun	n	11	bridge		1	core	underwater:below_water_surface@A2 | undersea:below_sea_surface@B2 | underwater:beneath_the_water@B2
 Ernährungswissenschaft	B2	B2	C1+	45359	noun	f	22	bridge		1	tail	nutrition:study_of_diet@B2
-Nachhilfelehrer	B2	B1	C1+	45377	noun	m	15	bridge		1	tail	coach:private_tutor@B1 | tutor:private_teacher@B2
+Nachhilfelehrer	B2	B1	C1+	45381	noun	m	15	bridge		1	tail	coach:private_tutor@B1 | tutor:private_teacher@B2
 Rundkurs	B2	B2	C1+	45402	noun	m	8	bridge		1	tail	circuit:circular_route@B2
 Spitzhacke	B2	B2	C1+	45464	noun	f	10	bridge		1	tail	pick:pointed_tool@B2
 Cyberspace	B2	B2	C1+	45689	noun	m	10	bridge		1	tail	cyberspace:online_world@B2
@@ -9831,7 +9831,7 @@ verreißen	B2	B2	C1+	47414	verb		10	bridge		1	tail	roast:criticize_harshly@B2
 Treppenabsatz	B2	B1	C1+	47537	noun	m	13	bridge		1	tail	flight:stairs_between_floors@B1 | landing:stairway_landing@B1
 Querformat	B2	B1	C1+	47655	noun	n	10	bridge		1	tail	landscape:horizontal_format@B1
 Räucherwerk	B2	B2	C1+	47701	noun	n	11	bridge		1	tail	incense:aromatic_substance@B2
-Walnussbaum	B2	B2	C1+	47816	noun	m	11	bridge		1	tail	walnut:walnut_tree@B2
+Walnussbaum	B2	B2	C1+	47802	noun	m	11	bridge		1	tail	walnut:walnut_tree@B2
 Laderampe	B2	B2	C1+	47954	noun	f	9	bridge		1	tail	dock:loading_dock@B2
 Selbstlaut	B2	B1	C1+	48226	noun	m	10	bridge		1	tail	vowel:letter@B1
 begriffsstutzig	B2	B2	C1+	48247	adjective		15	bridge		1	tail	dense:stupid@B2 | dim:not_intelligent@B2 | thick:stupid@B2
@@ -9852,16 +9852,16 @@ Vorlesungsverzeichnis	B2	B2	C1+	50761	noun	n	21	bridge		1	tail	catalog:course_gu
 süffig	B2	B2	C1+	50775	adjective		6	bridge		1	tail	drinkable:pleasant_to_drink@B2
 Ökologe	B2	B2	C1+	50807	noun	m	7	bridge		1	tail	ecologist:environment_scientist@B2
 Trekking	B2	B1	C1+	50809	noun	n	8	bridge		1	tail	backpacking:wilderness_camping@B1
-Gewürzgurke	B2	B2	C1+	50984	noun	f	11	bridge		1	tail	pickle:preserved_cucumber@B2
+Gewürzgurke	B2	B2	C1+	50971	noun	f	11	bridge		1	tail	pickle:preserved_cucumber@B2
 wahrheitsgemäß	B2	B2	C1+	51358	adjective		15	bridge		1	tail	truthful:accurate@B2 | truthful:honest@B2
 lochen	B2	B2	C1+	51650	verb		6	bridge		1	tail	punch:make_hole@B2
 Sucht	B2	B2	C1+	51749	noun	f	5	bridge		1	tail	addiction:dependence_on_substance@B2
-untalentiert	B2	B2	C1+	51854	adjective		12	bridge		1	tail	untalented:lacking_skill@B2
-Heizgerät	B2	A2	C1+	51937	noun	n	9	bridge		1	core	heater:warming_device@A2
-Prominente	B2	B1	C1+	51957	noun	f,m	10	bridge	gender_ambiguous	1	tail	celebrity:famous_person@B1
+untalentiert	B2	B2	C1+	51849	adjective		12	bridge		1	tail	untalented:lacking_skill@B2
+Prominente	B2	B1	C1+	51854	noun	f,m	10	bridge	gender_ambiguous	1	tail	celebrity:famous_person@B1
+Heizgerät	B2	A2	C1+	51861	noun	n	9	bridge		1	core	heater:warming_device@A2
 Mikrocomputer	B2	B2	C1+	52112	noun	m	13	bridge		1	tail	microcomputer:small_computer@B2
 Holzscheit	B2	B1	C1+	52196	noun	n	10	bridge		1	tail	log:wood_piece@B1
-alkoholabhängig	B2	B2	C1+	52479	adjective		15	bridge		1	tail	alcoholic:dependent_on_alcohol@B2
+alkoholabhängig	B2	B2	C1+	52477	adjective		15	bridge		1	tail	alcoholic:dependent_on_alcohol@B2
 benoten	B2	B1	C1+	52554	verb		7	bridge		1	tail	mark:assign_a_grade@B1 | grade:evaluate_work@B2
 abfedern	B2	B2	C1+	52713	verb		8	bridge		1	tail	absorb:reduce_impact@B2
 schniefen	B2	B2	C1+	53003	verb		9	bridge		1	tail	sniff:sniffle@B2
@@ -9872,23 +9872,23 @@ desillusionieren	B2	B2	C1+	53392	verb		16	bridge		1	tail	disillusion:lose_faith@
 Handzettel	B2	B2	C1+	53584	noun	m	10	bridge		1	tail	handout:printed_material@B2
 schwächeln	B2	B2	C1+	53611	verb		10	bridge		1	tail	falter:weaken_or_fail@B2
 Werbegeschenk	B2	B2	C1+	53737	noun	n	13	bridge		1	tail	giveaway:free_item@B2
-Showgeschäft	B2	B2	C1+	53939	noun	n	12	bridge		1	tail	showbiz:entertainment_industry@B2
+Showgeschäft	B2	B2	C1+	53945	noun	n	12	bridge		1	tail	showbiz:entertainment_industry@B2
 Inkasso	B2	B2	C1+	54088	noun	n	7	bridge		1	tail	collector:debt_collector@B2
 Überredung	B2	B2	C1+	54343	noun	f	10	bridge		1	tail	persuasion:act_of_convincing@B2
 Dating	B2	B1	C1+	54389	noun	n	6	bridge		1	tail	dating:romantic_meetings@B1
 Kissenbezug	B2	B2	C1+	54467	noun	m	11	bridge		1	tail	pillowcase:pillow_cover@B2
-Flugabwehr	B2	B2	C1+	54532	noun	f	10	bridge		1	tail	antiaircraft:against_aircraft@B2
-Öhr	B2	B1	C1+	54557	noun	n	3	bridge		1	tail	eye:hole_of_needle@B1
+Flugabwehr	B2	B2	C1+	54590	noun	f	10	bridge		1	tail	antiaircraft:against_aircraft@B2
+Öhr	B2	B1	C1+	54622	noun	n	3	bridge		1	tail	eye:hole_of_needle@B1
 Biegsamkeit	B2	B2	C1+	54935	noun	f	11	bridge		1	tail	flexibility:physical_bendiness@B2
 tranchieren	B2	B1	C1+	55068	verb		11	bridge		1	tail	carve:cut_meat@B1
-Rutsche	B2	A2	C1+	55178	noun	f	7	bridge		1	core	slide:playground_equipment@A2
+Rutsche	B2	A2	C1+	55183	noun	f	7	bridge		1	core	slide:playground_equipment@A2
 Kurbad	B2	B2	C1+	55273	noun	n	6	bridge		1	tail	spa:health_spa@B2
 Irrglaube	B2	B2	C1+	55504	noun	m	9	bridge		1	tail	myth:false_belief@B2
 Treppenlauf	B2	B1	C1+	55553	noun	m	11	bridge		1	tail	flight:stairs_between_floors@B1
 babysitten	B2	B1	C1+	55617	verb		10	bridge		1	tail	babysit:care_for_child@B1
-Wasserspringen	B2	B1	C1+	55780	noun	n	14	bridge		1	tail	diving:diving_into_water@B1
-Eiswaffel	B2	A2	C1+	55863	noun	f	9	bridge		1	core	cone:ice_cream_holder@A2
-Haartrockner	B2	A2	C1+	55865	noun	m	12	bridge		1	core	hairdryer:hair_drying_device@A2
+Wasserspringen	B2	B1	C1+	55777	noun	n	14	bridge		1	tail	diving:diving_into_water@B1
+Eiswaffel	B2	A2	C1+	55844	noun	f	9	bridge		1	core	cone:ice_cream_holder@A2
+Haartrockner	B2	A2	C1+	55859	noun	m	12	bridge		1	core	hairdryer:hair_drying_device@A2
 Verbannte	B2	B2	C1+	55914	noun	f,m	9	bridge	gender_ambiguous	1	tail	exile:exiled_person@B2
 Götzenbild	B2	B1	C1+	55986	noun	n	10	bridge		1	tail	idol:object_of_worship@B1
 Zivilisierung	B2	B2	C1+	56011	noun	f	13	bridge		1	tail	civilization:process_of_development@B2
@@ -9898,24 +9898,24 @@ Nahrungsergänzung	B2	B2	C1+	56890	noun	f	17	bridge		1	tail	supplement:dietary_p
 ermutigend	B2	B1	C1+	57018	adjective		10	bridge		1	tail	encouraging:giving_hope@B1
 Prahlerei	B2	B2	C1+	57025	noun	f	9	bridge		1	tail	brag:boastful_talk@B2
 Imitator	B2	B2	C1+	57052	noun	m	8	bridge		1	tail	impressionist:celebrity_impersonator@B2
-faxen	B2	B1	C1+	57390	verb		5	bridge		1	tail	fax:send_by_fax@B1
-abpausen	B2	B1	C1+	57413	verb		8	bridge		1	tail	trace:copy_outline@B1
-Junkfood	B2	B1	C1+	57420	noun	n	8	bridge		1	tail	junk:unhealthy_food@B1
-Schwimmkörper	B2	B2	C1+	57429	noun	m	13	bridge		1	tail	float:floating_object@B2
-Neuerer	B2	B1	C1+	57442	noun	m	7	bridge		1	tail	innovator:person_who_innovates@B1
-daten	B2	B2	C1+	57482	verb		5	bridge		1	tail	data:information_facts@B2
-Regalboden	B2	A1	C1+	57494	noun	m	10	bridge		1	core	shelf:shelf_board@A1
-Klatschbase	B2	B2	C1+	57510	noun	f	11	bridge		1	tail	gossip:person_who_talks@B2
-simsen	B2	A2	C1+	57576	verb		6	bridge		1	core	text:send_message@A2
+Klatschbase	B2	B2	C1+	57225	noun	f	11	bridge		1	tail	gossip:person_who_talks@B2
+abpausen	B2	B1	C1+	57270	verb		8	bridge		1	tail	trace:copy_outline@B1
+Junkfood	B2	B1	C1+	57271	noun	n	8	bridge		1	tail	junk:unhealthy_food@B1
+Schwimmkörper	B2	B2	C1+	57303	noun	m	13	bridge		1	tail	float:floating_object@B2
+Neuerer	B2	B1	C1+	57382	noun	m	7	bridge		1	tail	innovator:person_who_innovates@B1
+simsen	B2	A2	C1+	57404	verb		6	bridge		1	core	text:send_message@A2
+daten	B2	B2	C1+	57406	verb		5	bridge		1	tail	data:information_facts@B2
+faxen	B2	B1	C1+	57425	verb		5	bridge		1	tail	fax:send_by_fax@B1
+Regalboden	B2	A1	C1+	57441	noun	m	10	bridge		1	core	shelf:shelf_board@A1
 Kakaopulver	B2	B1	C1+	57683	noun	n	11	bridge		1	tail	cocoa:brown_powder@B1
 Kurzurlaub	B2	B2	C1+	57737	noun	m	10	bridge		1	tail	getaway:short_holiday@B2
 aufblähen	B2	B2	C1+	57845	verb		9	bridge		1	tail	inflate:increase_or_exaggerate@B2
 Leder	B2	A2	C1+	58094	noun	n	5	bridge		1	core	leather:animal_material@A2
 Schuppen	B2	B2	C1+	58877	noun	m	8	bridge		1	tail	shed:small_building@B2
 Gewinnspanne	B2	B2	C1+	58930	noun	f	12	bridge		1	tail	margin:profit_share@B2
-Skateboarder	B2	B2	C1+	59143	noun	m	12	bridge		1	tail	skateboarder:person_who_skateboards@B2
+Skateboarder	B2	B2	C1+	59033	noun	m	12	bridge		1	tail	skateboarder:person_who_skateboards@B2
 Unehrlichkeit	B2	B2	C1+	59191	noun	f	13	bridge		1	tail	dishonesty:deceitfulness@B2
-herauswachsen	B2	B2	C1+	59302	verb		13	bridge		1	tail	outgrow:become_too_big@B2
+herauswachsen	B2	B2	C1+	59303	verb		13	bridge		1	tail	outgrow:become_too_big@B2
 Empfangsbestätigung	B2	B2	C1+	59403	noun	f	19	bridge		1	tail	acknowledgment:confirmation_of_receipt@B2
 unvertraut	B2	B2	C1+	59717	adjective		10	bridge		1	tail	unfamiliar:not_experienced@B2
 Adverbial	B2	B1	C1+	59759	noun	n	9	bridge		1	tail	adverbial:grammar_related@B1
@@ -9923,41 +9923,41 @@ einebnen	B2	B2	C1+	60126	verb		8	bridge		1	tail	level:make_flat_or_even@B2
 täuschend	B2	B2	C1+	60281	adjective		9	bridge		1	tail	deceptive:misleading@B2
 unförmig	B2	B1	C1+	60474	adjective		8	bridge		1	tail	irregular:not_even_or_smooth@B1
 orchestral	B2	B2	C1+	60587	adjective		10	bridge		1	tail	orchestral:relating_to_orchestra@B2
-Büffel	B2	B1	C1+	60665	noun	m	6	bridge		1	tail	buffalo:large_bovine@B1
-Schulabbrecher	B2	B2	C1+	61027	noun	m	14	bridge		1	tail	dropout:education_dropout@B2
-stadtweit	B2	B2	C1+	61040	adjective		9	bridge		1	tail	citywide:citywide@B2
+Büffel	B2	B1	C1+	60666	noun	m	6	bridge		1	tail	buffalo:large_bovine@B1
+Schulabbrecher	B2	B2	C1+	60948	noun	m	14	bridge		1	tail	dropout:education_dropout@B2
+stadtweit	B2	B2	C1+	61066	adjective		9	bridge		1	tail	citywide:citywide@B2
 Realitätssinn	B2	B2	C1+	61270	noun	m	13	bridge		1	tail	practicality:realistic_sense@B2
 taktil	B2	B2	C1+	61402	adjective		6	bridge		1	tail	tactile:touch_related@B2
 protzig	B2	B2	C1+	61748	adjective		7	bridge		1	tail	gaudy:tastelessly_showy@B2
-bronzefarben	B2	B2	C1+	62074	adjective		12	bridge		1	tail	bronze:colour@B2
+bronzefarben	B2	B2	C1+	62015	adjective		12	bridge		1	tail	bronze:colour@B2
 Zahlenkombination	B2	B1	C1+	62479	noun	f	17	bridge		1	tail	combination:number_lock_code@B1
 Sweatshirt	B2	B1	C1+	62561	noun	n	10	bridge		1	tail	sweatshirt:casual_top@B1
 Kompresse	B2	B2	C1+	62653	noun	f	9	bridge		1	tail	compress:medical_pad@B2
 platschen	B2	B2	C1+	62997	verb		9	bridge		1	tail	splash:liquid_sound@B2
 Werbebanner	B2	B2	C1+	63003	noun	n	11	bridge		1	tail	banner:web_ad@B2
 unbesonnen	B2	B2	C1+	63023	adjective		10	bridge		1	tail	rash:reckless@B2
-nachgemacht	B2	B2	C1+	63094	adjective		11	bridge		1	tail	mock:not_real@B2
+nachgemacht	B2	B2	C1+	63093	adjective		11	bridge		1	tail	mock:not_real@B2
 papierlos	B2	B2	C1+	63277	adjective		9	bridge		1	tail	paperless:without_paper@B2
-rekultivieren	B2	B2	C1+	63288	verb		13	bridge		1	tail	reclaim:make_land_usable@B2
+rekultivieren	B2	B2	C1+	63531	verb		13	bridge		1	tail	reclaim:make_land_usable@B2
 Bowle	B2	B2	C1+	63748	noun	f	5	bridge		1	tail	punch:mixed_drink@B2
 praktischerweise	B2	B2	C1+	63810	adverb		16	bridge		1	tail	conveniently:in_a_useful_way@B2
 genussvoll	B2	B2	C1+	64199	adjective		10	bridge		1	tail	indulgent:self_gratifying@B2
 Unternehmungsgeist	B2	B2	C1+	64200	noun	m	18	bridge		1	tail	enterprise:initiative@B2
 umschwenken	B2	B2	C1+	64408	verb		11	bridge		1	tail	swing:change_suddenly@B2
-Schlussverkauf	B2	A2	C1+	64738	noun	m	14	bridge		1	core	sale:selling_at_lower_price@A2
-herzerwärmend	B2	B2	C1+	64842	adjective		13	bridge		1	tail	heartwarming:emotionally_touching@B2
-marineblau	B2	B1	C1+	65449	adjective		10	bridge		1	tail	navy:dark_blue@B1
-Mitlaut	B2	B1	C1+	65553	noun	m	7	bridge		1	tail	consonant:letter@B1
+Schlussverkauf	B2	A2	C1+	64709	noun	m	14	bridge		1	core	sale:selling_at_lower_price@A2
+herzerwärmend	B2	B2	C1+	64922	adjective		13	bridge		1	tail	heartwarming:emotionally_touching@B2
+Mitlaut	B2	B1	C1+	65292	noun	m	7	bridge		1	tail	consonant:letter@B1
+marineblau	B2	B1	C1+	65387	adjective		10	bridge		1	tail	navy:dark_blue@B1
 Eingabeaufforderung	B2	B2	C1+	66693	noun	f	19	bridge		1	tail	prompt:computer_message@B2
-Großelternteil	B2	A1	C1+	67660	noun	m	15	bridge		1	core	grandparent:parent_of_parent@A1
-Pfandhaus	B2	B2	C1+	67710	noun	n	9	bridge		1	tail	pawnshop:lending_shop@B2
+Pfandhaus	B2	B2	C1+	66995	noun	n	9	bridge		1	tail	pawnshop:lending_shop@B2
+Großelternteil	B2	A1	C1+	67504	noun	m	15	bridge		1	core	grandparent:parent_of_parent@A1
 abfüllen	B2	B2	C1+	67769	verb		8	bridge		1	tail	bottle:put_in_bottles@B2
 empörend	B2	B2	C1+	68050	adjective		8	bridge		1	tail	outrageous:shocking_offensive@B2
 zuschnappen	B2	B2	C1+	68305	verb		11	bridge		1	tail	snap:close_with_click@B2
 erleichtert	B2	B2	C1+	68333	adjective,adverb		11	bridge		1	tail	relieved:less_worried@B2
 wuseln	B2	B2	C1+	68571	verb		6	bridge		1	tail	bustle:move_busily@B2
-Flugzeugbesatzung	B2	B2	C1+	69115	noun	f	17	bridge		1	tail	aircrew:flight_personnel@B2
-Denim	B2	B2	C1+	69598	noun	f,m,n	5	bridge	gender_ambiguous	1	tail	denim:sturdy_cotton_fabric@B2
+Flugzeugbesatzung	B2	B2	C1+	69432	noun	f	17	bridge		1	tail	aircrew:flight_personnel@B2
+Denim	B2	B2	C1+	69548	noun	f,m,n	5	bridge	gender_ambiguous	1	tail	denim:sturdy_cotton_fabric@B2
 Schildpatt	B2	B2	C1+	69788	noun	n	10	bridge		1	tail	tortoiseshell:shell_material@B2
 Rucola	B2	B2	C1+	70016	noun	m	6	bridge		1	tail	rocket:leafy_vegetable@B2
 Vortragsweise	B2	B2	C1+	70069	noun	f	13	bridge		1	tail	delivery:manner_of_speaking@B2
@@ -9965,19 +9965,19 @@ nacherzählen	B2	B1	C1+	70084	verb		12	bridge		1	tail	retell:tell_again@B1
 erschöpft	B2	B1	C1+	70144	adjective		9	bridge		1	tail	exhausted:very_tired@B1 | worn:tired_look@B1 | wornout:extremely_tired@B2
 Pferch	B2	B1	C1+	70792	noun	m	6	bridge		1	tail	pen:enclosure@B1
 Auspuffgas	B2	B2	C1+	70980	noun	n	10	bridge		1	tail	exhaust:waste_gas@B2
-Hackerangriff	B2	B2	C1+	71579	noun	m	13	bridge		1	tail	hack:computer_intrusion@B2
+Hackerangriff	B2	B2	C1+	71630	noun	m	13	bridge		1	tail	hack:computer_intrusion@B2
 überstrahlen	B2	B2	C1+	72450	verb		12	bridge		1	tail	outshine:shine_brighter@B2 | overshadow:make_less_important@B2
 seihen	B2	B2	C1+	72539	verb		6	bridge		1	tail	strain:filter_liquid@B2
 pflichtig	B2	B2	C1+	72680	adjective		9	bridge		1	tail	compulsory:required_by_rule@B2
 unterbewusst	B2	B1	C1+	73262	adjective		12	bridge		1	tail	subconscious:mental_processes@B1
 ausbluten	B2	B1	C1+	73496	verb		9	bridge		1	tail	bleed:color_run@B1
 Durchwahl	B2	B1	C1+	73503	noun		9	bridge		1	tail	extension:telephone_extension@B1
-Lichtstreifen	B2	B2	C1+	73906	noun	m	13	bridge		1	tail	streak:strip_of_light@B2
-brutto	B2	B2	C1+	74503	adverb		6	bridge		1	tail	gross:total_amount_before_deductions@B2
-Erdrutschsieg	B2	B2	C1+	74536	noun	m	13	bridge		1	tail	landslide:election_victory@B2
-Drehknopf	B2	B1	C1+	74737	noun	m	9	bridge		1	tail	dial:control_knob@B1
-scharfstellen	B2	B1	C1+	74746	verb		13	bridge		1	tail	focus:adjust_lens@B1
-Ballwechsel	B2	B2	C1+	74759	noun	m	11	bridge		1	tail	rally:tennis_exchange@B2
+Lichtstreifen	B2	B2	C1+	73907	noun	m	13	bridge		1	tail	streak:strip_of_light@B2
+Drehknopf	B2	B1	C1+	74351	noun	m	9	bridge		1	tail	dial:control_knob@B1
+Erdrutschsieg	B2	B2	C1+	74684	noun	m	13	bridge		1	tail	landslide:election_victory@B2
+brutto	B2	B2	C1+	74704	adverb		6	bridge		1	tail	gross:total_amount_before_deductions@B2
+Ballwechsel	B2	B2	C1+	74831	noun	m	11	bridge		1	tail	rally:tennis_exchange@B2
+scharfstellen	B2	B1	C1+	75112	verb		13	bridge		1	tail	focus:adjust_lens@B1
 Dachsparren	B2	B2	C1+	76450	noun	m	11	bridge		1	tail	rafter:roof_support@B2
 Bürgersinn	B2	B2	C1+	76858	noun	m	10	bridge		1	tail	citizenship:responsible_behavior@B2
 gestresst	B2	B1	C1+	77664	adjective		9	bridge		1	tail	stressed:anxious@B1
@@ -9986,59 +9986,59 @@ Säuglingsnahrung	B2	B2	C1+	78059	noun	f	16	bridge		1	tail	formula:baby_milk@B2
 zinsen	B2	A2	C1+	78450	verb		6	bridge		1	core	interest:money_paid_on_loan@A2
 Tagesdecke	B2	B2	C1+	78631	noun	f	10	bridge		1	tail	throw:decorative_covering@B2
 Wrap	B2	B1	C1+	78669	noun	m,n	4	bridge	gender_ambiguous	1	tail	wrap:rolled_sandwich@B1
-ehrfurchtgebietend	B2	B2	C1+	78827	adjective		18	bridge		1	tail	awesome:inspiring_awe@B2
-überbuchen	B2	B2	C1+	78863	verb		10	bridge		1	tail	overbook:reserve_too_many@B2
-Telefonist	B2	B2	C1+	79417	noun	m	10	bridge		1	tail	operator:telephone_operator@B2
-muttersprachlich	B2	A2	C1+	79643	adjective		16	bridge		1	core	native:first_language@A2
-Kricket	B2	A2	C1+	79774	noun	n	7	bridge		1	core	cricket:sport@A2
-beteiligt	B2	B1	C1+	80148	adjective		9	bridge		1	tail	involved:taking_part@B1
-Guerillakämpfer	B2	B2	C1+	80374	noun	m	15	bridge		1	tail	guerrilla:irregular_fighter@B2
-Rucksacktourist	B2	B1	C1+	80471	noun	m	15	bridge		1	tail	backpacker:budget_traveller@B1
-Stylist	B2	B2	C1+	80670	noun	m	7	bridge		1	tail	stylist:style_adviser@B2
-Handspiel	B2	B2	C1+	80974	noun	n	9	bridge		1	tail	handball:handball_violation@B2
-Barbershop	B2	A2	C1+	81234	noun	m	10	bridge		1	core	barbershop:barbershop@A2
-Schulsprecher	B2	B2	C1+	81485	noun	m	13	bridge		1	tail	prefect:school_official@B2
-narzisstisch	B2	B2	C1+	82590	adjective		12	bridge		1	tail	narcissistic:self_admiring@B2
+ehrfurchtgebietend	B2	B2	C1+	78934	adjective		18	bridge		1	tail	awesome:inspiring_awe@B2
+überbuchen	B2	B2	C1+	78994	verb		10	bridge		1	tail	overbook:reserve_too_many@B2
+Telefonist	B2	B2	C1+	79587	noun	m	10	bridge		1	tail	operator:telephone_operator@B2
+muttersprachlich	B2	A2	C1+	79629	adjective		16	bridge		1	core	native:first_language@A2
+beteiligt	B2	B1	C1+	80027	adjective		9	bridge		1	tail	involved:taking_part@B1
+Kricket	B2	A2	C1+	80094	noun	n	7	bridge		1	core	cricket:sport@A2
+Guerillakämpfer	B2	B2	C1+	80876	noun	m	15	bridge		1	tail	guerrilla:irregular_fighter@B2
+Schulsprecher	B2	B2	C1+	81536	noun	m	13	bridge		1	tail	prefect:school_official@B2
+Stylist	B2	B2	C1+	81563	noun	m	7	bridge		1	tail	stylist:style_adviser@B2
+Barbershop	B2	A2	C1+	82019	noun	m	10	bridge		1	core	barbershop:barbershop@A2
+Handspiel	B2	B2	C1+	82091	noun	n	9	bridge		1	tail	handball:handball_violation@B2
+Rucksacktourist	B2	B1	C1+	82106	noun	m	15	bridge		1	tail	backpacker:budget_traveller@B1
+narzisstisch	B2	B2	C1+	82589	adjective		12	bridge		1	tail	narcissistic:self_admiring@B2
 Unterscheidungsvermögen	B2	B2	C1+	82661	noun	n	23	bridge		1	tail	discrimination:telling_apart@B2
-Kühlbox	B2	A2	C1+	82896	noun	f	7	bridge		1	core	cooler:insulated_container@A2
+Kühlbox	B2	A2	C1+	82895	noun	f	7	bridge		1	core	cooler:insulated_container@A2
 weltgewandt	B2	B2	C1+	82907	adjective		11	bridge		1	tail	sophisticated:cultured_refined@B2 | worldly:experienced_in_life@B2
-hospitalisieren	B2	B2	C1+	83434	verb		15	bridge		1	tail	hospitalize:admit_to_hospital@B2
+hospitalisieren	B2	B2	C1+	83433	verb		15	bridge		1	tail	hospitalize:admit_to_hospital@B2
 gesetzgebend	B2	B2	C1+	83584	adjective		12	bridge		1	tail	legislative:relating_to_laws@B2
 fairerweise	B2	B1	C1+	83634	adverb		11	bridge		1	tail	fairly:in_fair_way@B1
-Gekritzel	B2	B2	C1+	84766	noun	n	9	bridge		1	tail	scribble:hasty_writing@B2
+Gekritzel	B2	B2	C1+	84767	noun	n	9	bridge		1	tail	scribble:hasty_writing@B2
 Hammelfleisch	B2	B2	C1+	85335	noun	n	13	bridge		1	tail	mutton:sheep_meat@B2
 volltönend	B2	B2	C1+	86086	adjective		10	bridge		1	tail	resonant:deep_full_sound@B2
 umändern	B2	B1	C1+	86195	verb		8	bridge		1	tail	adapt:modify_for_use@B1 | alter:clothing@B2
-Lesestück	B2	A2	C1+	86234	noun	n	9	bridge		1	core	reading:written_material@A2
+Lesestück	B2	A2	C1+	86235	noun	n	9	bridge		1	core	reading:written_material@A2
 bevollmächtigen	B2	B2	C1+	86369	verb		15	bridge		1	tail	authorize:give_power@B2
 überbetonen	B2	B2	C1+	86413	verb		11	bridge		1	tail	overemphasize:give_too_much_importance@B2
-Anstecker	B2	B2	C1+	86803	noun	m	9	bridge		1	tail	pin:badge@B2
-Klempner	B2	B1	C1+	87434	noun	m	8	bridge		1	tail	plumber:pipe_repairer@B1
-überhöht	B2	B2	C1+	89663	adjective		8	bridge		1	tail	outrageous:excessive@B2
+Anstecker	B2	B2	C1+	87291	noun	m	9	bridge		1	tail	pin:badge@B2
+Klempner	B2	B1	C1+	88505	noun	m	8	bridge		1	tail	plumber:pipe_repairer@B1
+überhöht	B2	B2	C1+	89661	adjective		8	bridge		1	tail	outrageous:excessive@B2
 Poloshirt	B2	B1	C1+	89798	noun	n	9	bridge		1	tail	polo:polo_shirt@B1
 Mörtel	B2	B2	C1+	90227	noun	m	6	bridge		1	tail	mortar:building_material@B2
 humanisieren	B2	B2	C1+	90340	verb		12	bridge		1	tail	humanize:make_more_humane@B2
-Druckempfindlichkeit	B2	B2	C1+	90481	noun	f	20	bridge		1	tail	tenderness:physical_soreness@B2
-Servierwagen	B2	B2	C1+	90558	noun	m	12	bridge		1	tail	trolley:serving_cart@B2
-Dioxid	B2	B1	C1+	90673	noun	n	6	bridge		1	tail	dioxide:oxide_with_two_oxygens@B1
-unbelebt	B2	B2	C1+	90722	adjective		8	bridge		1	tail	inanimate:not_alive@B2
+Druckempfindlichkeit	B2	B2	C1+	90482	noun	f	20	bridge		1	tail	tenderness:physical_soreness@B2
+Servierwagen	B2	B2	C1+	90557	noun	m	12	bridge		1	tail	trolley:serving_cart@B2
+Dioxid	B2	B1	C1+	90674	noun	n	6	bridge		1	tail	dioxide:oxide_with_two_oxygens@B1
+unbelebt	B2	B2	C1+	90720	adjective		8	bridge		1	tail	inanimate:not_alive@B2
 lockig	B2	B1	C1+	91269	adjective		6	bridge		1	tail	curly:having_curls@B1
-besserwisserisch	B2	B2	C1+	91457	adjective		16	bridge		1	tail	pedantic:showing_off_learning@B2
+besserwisserisch	B2	B2	C1+	91459	adjective		16	bridge		1	tail	pedantic:showing_off_learning@B2
 foulen	B2	B2	C1+	91506	verb		6	bridge		1	tail	foul:break_rules@B2
 glamourös	B2	B2	C1+	91515	adjective		9	bridge		1	tail	glamorous:glamorous_attractive_stylish@B2
 Rezeptionist	B2	A2	C1+	91790	noun	m	12	bridge		1	core	receptionist:front_desk_worker@A2
-Seitenstechen	B2	B2	C1+	92362	noun	n	13	bridge		1	tail	stitch:sharp_pain@B2
+Seitenstechen	B2	B2	C1+	92361	noun	n	13	bridge		1	tail	stitch:sharp_pain@B2
 Artikelwort	B2	B2	C1+	92567	noun	n	11	bridge		1	tail	determiner:grammar_word@B2
-Milchshake	B2	A2	C1+	92672	noun	m	10	bridge		1	core	shake:milkshake@A2
-Geheimcode	B2	A2	C1+	93053	noun	m	10	bridge		1	core	code:secret_message_code@A2
+Milchshake	B2	A2	C1+	92673	noun	m	10	bridge		1	core	shake:milkshake@A2
+Geheimcode	B2	A2	C1+	93052	noun	m	10	bridge		1	core	code:secret_message_code@A2
 umordnen	B2	B1	C1+	94475	verb		8	bridge		1	tail	rearrange:change_order@B1
 Grillfest	B2	A2	C1+	94567	noun	n	9	bridge		1	core	barbecue:outdoor_barbecue_meal@A2
 abblättern	B2	B2	C1+	95070	verb		10	bridge		1	tail	peel:come_off_in_layers@B2
 zitierfähig	B2	B2	C1+	95692	adjective		11	bridge		1	tail	quotable:worth_quoting@B2
-happig	B2	B2	C1+	96190	adjective		6	bridge		1	tail	steep:too_expensive@B2
-Aufschieberitis	B2	B1	C1+	97097	noun	f	15	bridge		1	tail	procrastination:delaying_tasks@B1
-knospen	B2	B2	C1+	98687	verb		7	bridge		1	tail	bud:begin_to_grow@B2
-Geheimdienstinformation	B2	B2	C1+	99573	noun	f	23	bridge		1	tail	intelligence:secret_information@B2
+Geheimdienstinformation	B2	B2	C1+	97204	noun	f	23	bridge		1	tail	intelligence:secret_information@B2
+happig	B2	B2	C1+	97675	adjective		6	bridge		1	tail	steep:too_expensive@B2
+knospen	B2	B2	C1+	98182	verb		7	bridge		1	tail	bud:begin_to_grow@B2
+Aufschieberitis	B2	B1	C1+	98378	noun	f	15	bridge		1	tail	procrastination:delaying_tasks@B1
 Abgeordneter	B2	B2					12	bridge	not_in_lexemes	1	tail	deputy:parliament_member@B2 | lawmaker:legislator@B2
 Adliger	B2	B2					7	bridge	not_in_lexemes	1	tail	nobleman:aristocrat@B2
 Antivirenprogramm	B2	B2					17	bridge	not_in_lexemes	1	tail	antivirus:software_protection@B2
@@ -10049,6 +10049,7 @@ Beta	B2	B2					4	bridge	not_in_lexemes	1	tail	beta:software_test_version@B2
 Blonde	B2	B2					6	bridge	not_in_lexemes	1	tail	blonde:person_with_light_hair@B2
 Celsius	B2	B2					7	bridge	not_in_lexemes	1	tail	centigrade:temperature_scale@B2
 Cyberkriminalität	B2	B2			noun	f	17	bridge	no_freq	1	tail	cybercrime:online_illegal_activity@B2
+Desktop-Computer	B2	B2					15	bridge	not_in_lexemes	1	tail	desktop:computer@B2
 Duplizierung	B2	B2			noun	f	12	bridge	no_freq	1	tail	duplication:copying@B2
 Eingangsbestätigung	B2	B2			noun	f	19	bridge	no_freq	1	tail	acknowledgment:confirmation_of_receipt@B2
 Eisenwaren	B2	B2					10	bridge	not_in_lexemes	1	tail	hardware:tools_equipment@B2
@@ -10056,7 +10057,9 @@ Erbrochenes	B2	B2					11	bridge	not_in_lexemes	1	tail	vomit:expelled_stomach_con
 Finanzen	B2	B2			noun		8	bridge	no_freq	1	tail	finance:money_management@B2
 Funke	B2	B2			noun	m	5	bridge	no_freq	1	tail	spark:small_flash@B2
 Geschworener	B2	B2					12	bridge	not_in_lexemes	1	tail	juror:jury_member@B2
+Gesetze erlassen	B2	B2					0	bridge	multiword	1	tail	legislate:make_laws@B2
 Handout	B2	B2					7	bridge	not_in_lexemes	1	tail	handout:printed_material@B2
+Hip-Hop-Kultur	B2	B2					12	bridge	not_in_lexemes	1	tail	hiphop:subculture@B2
 Hochseil	B2	B2			noun	n	8	bridge	no_freq	1	tail	tightrope:rope_for_walking@B2
 Hosenaufschlag	B2	B2			noun	m	14	bridge	no_freq	1	tail	cuff:trouser_hem@B2
 Inneres	B2	B2					7	bridge	not_in_lexemes,inflected_form	0		interior:inside_part@B2
@@ -10084,6 +10087,7 @@ Radikale	B2	B2			noun	f,m	8	bridge	gender_ambiguous,no_freq	1	tail	radical:far_r
 Raser	B2	B2					5	bridge	not_in_lexemes	1	tail	speeder:fast_driver@B2
 Rechtzeitigkeit	B2	B2					15	bridge	not_in_lexemes	1	tail	timeliness:being_opportune@B2
 Regensturm	B2	B2			noun	m	10	bridge	no_freq	1	tail	rainstorm:heavy_rain@B2
+Roter Faden	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	thread:connecting_sequence@B2
 Rückwärtsfahren	B2	B2					15	bridge	not_in_lexemes	1	tail	reverse:go_backwards@B2
 Salsa	B2	B2					5	bridge	not_in_lexemes	1	tail	salsa:dance_music@B2
 Schoß	B2	B2					6	bridge	not_in_lexemes	1	tail	lap:upper_legs_seated@B2
@@ -10110,9 +10114,9 @@ abwesender	B2	B2					10	bridge	not_in_lexemes,no_freq	0		absentee:person_absent@
 adoptiert	B2	B2					9	bridge	not_in_lexemes,inflected_form,no_freq	0		adopted:taken_as_own_child@B2
 alterlos	B2	B2					8	bridge	not_in_lexemes,no_freq	0		ageless:not_aging@B2
 altlasten	B2	B2					9	bridge	not_in_lexemes,no_freq	0		baggage:emotional_burden@B2
-ambulanter patient	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	outpatient:outpatient@B2
+ambulanter Patient	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	outpatient:outpatient@B2
 ambulanzpatient	B2	B2					15	bridge	not_in_lexemes,no_freq	0		outpatient:outpatient@B2
-anderer meinung sein	B2	B2					0	bridge	multiword	1	tail	differ:disagree@B2
+anderer Meinung sein	B2	B2					0	bridge	multiword	1	tail	differ:disagree@B2
 anerkennend	B2	B2					11	bridge	not_in_lexemes	1	tail	appreciative:showing_enjoyment@B2
 angesteckt	B2	B2					10	bridge	not_in_lexemes,no_freq	0		infected:infected_with_disease_causing_organisms@B2
 angewachsen	B2	B2					11	bridge	not_in_lexemes,inflected_form	0		swollen:increased_in_size@B2
@@ -10120,7 +10124,7 @@ angloamerikanisch	B2	B2			adjective		17	bridge	no_freq	1	tail	imperial:of_measur
 antistatisch	B2	B2			adjective		12	bridge	no_freq	1	tail	antistatic:preventing_static@B2
 arbeitssüchtig	B2	B2			adjective		14	bridge	no_freq	1	tail	workaholic:addicted_to_work@B2
 auch nicht	B2	B2					0	bridge	multiword	1	tail	neither:also_not@B2
-auf zehenspitzen gehen	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	tiptoe:walk_quietly@B2
+auf Zehenspitzen gehen	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	tiptoe:walk_quietly@B2
 aufgebraucht	B2	B2					12	bridge	not_in_lexemes	1	tail	exhausted:used_up@B2
 aufgegeben	B2	B2					10	bridge	not_in_lexemes,inflected_form	0		abandoned:given_up@B2
 aufgenommen	B2	B2					11	bridge	not_in_lexemes,inflected_form	0		canned:recorded_in_advance@B2
@@ -10153,7 +10157,7 @@ bestimmend	B2	B2					10	bridge	not_in_lexemes	1	tail	authoritative:commanding@B2
 beunruhigt	B2	B2					10	bridge	not_in_lexemes,inflected_form,no_freq	0		bothered:concerned_worried@B2
 bewiesen	B2	B2					8	bridge	not_in_lexemes,inflected_form	0		proven:shown_to_be_true@B2
 bewundernd	B2	B2					10	bridge	not_in_lexemes	1	tail	admiringly:with_admiration@B2
-blauer fleck	B2	B2					0	bridge	multiword	1	tail	bruise:skin_mark@B2
+blauer Fleck	B2	B2					0	bridge	multiword	1	tail	bruise:skin_mark@B2
 brütend	B2	B2					7	bridge	not_in_lexemes	1	tail	boiling:extremely_hot@B2
 bundes	B2	B2					6	bridge	not_in_lexemes,no_freq	0		federal:national_government@B2
 bücherwurmartig	B2	B2					15	bridge	not_in_lexemes,no_freq	0		bookish:studious_formal@B2
@@ -10161,7 +10165,6 @@ büromäßig	B2	B2					10	bridge	not_in_lexemes,no_freq	0		clerical:office_work@
 damit nicht	B2	B2					0	bridge	multiword	1	tail	lest:in_order_to_avoid@B2
 datiert	B2	B2					7	bridge	not_in_lexemes,inflected_form	0		dated:marked_with_date@B2
 demütigend	B2	B2					10	bridge	not_in_lexemes,inflected_form	0		humiliating:causing_shame@B2
-desktop computer	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	desktop:computer@B2
 determinativ	B2	B2			adjective		12	bridge	no_freq	1	tail	determiner:grammar_word@B2
 dicke	B2	B2			adverb		5	bridge	no_freq	1	tail	thickness:thickness_measurement@B2
 domestiziert	B2	B2					12	bridge	not_in_lexemes	1	tail	domestic:kept_or_raised_by_people@B2
@@ -10204,7 +10207,6 @@ geraderichten	B2	B2			verb		13	bridge	no_freq	1	tail	straighten:make_straight@B2
 geschworenenjury	B2	B2					16	bridge	not_in_lexemes,no_freq	0		jury:court_panel@B2
 geschätzt	B2	B2					9	bridge	not_in_lexemes,inflected_form	0		estimated:approximate@B2
 gesellig sein	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	socialize:spend_time_with_others@B2
-gesetze erlassen	B2	B2					0	bridge	multiword	1	tail	legislate:make_laws@B2
 gesetzgeben	B2	B2					11	bridge	not_in_lexemes,no_freq	0		legislate:make_laws@B2
 gesunken	B2	B2					8	bridge	not_in_lexemes,inflected_form	0		down:reduced_level@B2
 geteilt	B2	B2					7	bridge	not_in_lexemes,inflected_form	0		divided:split_apart@B2 | into:division@B2 | split:divided_state@B2
@@ -10219,12 +10221,11 @@ heranwinken	B2	B2			verb		11	bridge	no_freq	1	tail	hail:call_to@B2
 herauskristallisieren	B2	B2			verb		21	bridge	no_freq	1	tail	crystallize:become_clear@B2
 hervorstehend	B2	B2					13	bridge	not_in_lexemes,inflected_form	0		prominent:projecting@B2
 hintere	B2	B2					7	bridge	not_in_lexemes,no_freq	0		rear:rear_position@B2
-hip hop kultur	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	hiphop:subculture@B2
 hochstufen	B2	B2					10	bridge	not_in_lexemes,no_freq	0		upgrade:better_seat_or_room@B2
 im wesentlichen	B2	B2					0	bridge	multiword	1	tail	essentially:basically@B2
 imaginiert	B2	B2					10	bridge	not_in_lexemes,inflected_form,no_freq	0		pretend:imaginary@B2
-in frage kommend	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	possible:suitable_for_person@B2
-in panik geraten	B2	B2					0	bridge	multiword	1	tail	panic:feel_fear@B2
+in Frage kommend	B2	B2					0	bridge	multiword	1	tail	possible:suitable_for_person@B2
+in Panik geraten	B2	B2					0	bridge	multiword	1	tail	panic:feel_fear@B2
 industrialisiert	B2	B2					16	bridge	not_in_lexemes	1	tail	industrial:highly_developed@B2
 infiziert	B2	B2					9	bridge	not_in_lexemes,inflected_form	0		infected:infected_with_disease_causing_organisms@B2
 inkassobeauftragter	B2	B2					19	bridge	not_in_lexemes,no_freq	0		collector:debt_collector@B2
@@ -10243,12 +10244,11 @@ lesebegeistert	B2	B2					14	bridge	not_in_lexemes,no_freq	0		bookish:fond_of_rea
 letztere	B2	B2			adjective,noun		8	bridge	no_freq	1	tail	latter:second_of_two@B2
 letzterer	B2	B2					9	bridge	not_in_lexemes,no_freq	0		latter:second_of_two@B2
 machtspiele	B2	B2					11	bridge	not_in_lexemes,no_freq	0		politics:power_relations@B2
-make up	B2	B2					0	bridge	multiword	1	tail	foundation:face_makeup@B2
 medien	B2	B2					6	bridge	not_in_lexemes,no_freq	0		media:mass_communication@B2
 meinungsstark	B2	B2			adjective		13	bridge	no_freq	1	tail	vocal:outspoken@B2
 miet	B2	B2					4	bridge	not_in_lexemes,no_freq	0		rental:available_for_rent@B2
 milliarden	B2	B2					10	bridge	not_in_lexemes,no_freq	0		billion:large_amount@B2
-mit abstand	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	easily:by_far@B2
+mit Abstand	B2	B2					0	bridge	multiword	1	tail	easily:by_far@B2
 nicht erreichbar	B2	B2					0	bridge	multiword	1	tail	unavailable:not_free_to_meet@B2
 nicht verfügbar	B2	B2					0	bridge	multiword	1	tail	unavailable:not_accessible@B2
 nicht verwandt	B2	B2					0	bridge	multiword	1	tail	unrelated:not_family@B2
@@ -10269,7 +10269,6 @@ raubkopieren	B2	B2			verb		12	bridge	no_freq	1	tail	piracy:illegal_copying@B2
 rauschend	B2	B2					9	bridge	not_in_lexemes,inflected_form	0		static:radio_interference@B2
 reflektierend	B2	B2					13	bridge	not_in_lexemes	1	tail	reflective:throwing_back_light@B2
 reste	B2	B2					5	bridge	not_in_lexemes,no_freq	0		remains:leftover_parts@B2
-roter faden	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	thread:connecting_sequence@B2
 sachen	B2	B2					6	bridge	not_in_lexemes,no_freq	0		belongings:personal_possessions@B2
 sanitäranlagen	B2	B2					14	bridge	not_in_lexemes,no_freq	0		sanitation:toilet_facilities@B2
 sanitärversorgung	B2	B2					17	bridge	not_in_lexemes,no_freq	0		sanitation:public_hygiene@B2
@@ -10307,8 +10306,8 @@ verlaufs	B2	B2					8	bridge	not_in_lexemes,no_freq	0		progressive:ongoing_gramma
 verschlingen	B2	B2					12	bridge	not_in_lexemes	1	tail	engulf:swallow_up@B2
 vertrautmachen	B2	B2					14	bridge	not_in_lexemes,no_freq	0		familiarize:make_acquainted@B2
 verwaltungs	B2	B2					11	bridge	not_in_lexemes,no_freq	0		administrative:management_related@B2
-virtuelles haustier	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	cyberpet:virtual_pet@B2
-von natur aus	B2	B2					0	bridge	multiword	1	tail	naturally:inherently@B2
+virtuelles Haustier	B2	B2					0	bridge	multiword,phrase_unattested	1	tail	cyberpet:virtual_pet@B2
+von Natur aus	B2	B2					0	bridge	multiword	1	tail	naturally:inherently@B2
 voraussehen	B2	B2			verb		11	bridge	no_freq	1	tail	foresee:predict_future@B2
 vorauszahlen	B2	B2			verb		12	bridge	no_freq	1	tail	advance:pay_early@B2
 vorbeugend	B2	B2					10	bridge	not_in_lexemes	1	tail	preventive:stopping_harm@B2
@@ -10329,12 +10328,12 @@ wissend	B2	B2					7	bridge	not_in_lexemes	1	tail	knowingly:with_awareness@B2
 zehncentstück	B2	B2					13	bridge	not_in_lexemes,no_freq	0		dime:ten_cent_coin@B2
 zitierbar	B2	B2			adjective		9	bridge	no_freq	1	tail	quotable:worth_quoting@B2
 zitternd	B2	B2					8	bridge	not_in_lexemes,inflected_form	0		shaky:trembling@B2
-zu recht	B2	B2					0	bridge	multiword	1	tail	rightly:justifiably@B2
+zu Recht	B2	B2					0	bridge	multiword	1	tail	rightly:justifiably@B2
 zu unrecht	B2	B2					0	bridge	multiword	1	tail	wrongly:unfairly@B2
 zugegeben	B2	B2					9	bridge	not_in_lexemes,inflected_form	0		admittedly:as_conceded@B2
 Ältere	B2	B2			noun	f,m	6	bridge	gender_ambiguous,no_freq	1	tail	senior:older_person@B2 | elder:older_person@C1
 Übersetzungsprogramm	B2	B2					20	bridge	not_in_lexemes	1	tail	translator:software_tool@B2
-über bord	B2	B2					0	bridge	multiword	1	tail	overboard:off_ship@B2
+über Bord	B2	B2					0	bridge	multiword	1	tail	overboard:off_ship@B2
 überfürsorglich	B2	B2					15	bridge	not_in_lexemes	1	tail	protective:caring_too_much@B2
 übermantel	B2	B2					10	bridge	not_in_lexemes,no_freq	0		overcoat:warm_outer_garment@B2
 überreste	B2	B2					9	bridge	not_in_lexemes,no_freq	0		remains:dead_body@B2 | remains:leftover_parts@B2
@@ -10614,7 +10613,6 @@ ausspielen	C1		C1+	7161	verb		10	freq		1	core
 ersuchen	C1		C1+	7163	verb		8	freq		1	core	
 Nachbarland	C1		C1+	7164	noun	n	11	freq		1	core	
 Nachkriegszeit	C1		C1+	7165	noun	f	14	freq		1	core	
-U-Bahn	C1		C1+	7166	noun	f	5	freq		1	core	
 höchstwahrscheinlich	C1		C1+	7167	adverb		20	freq		1	core	
 Matte	C1		C1+	7169	noun	f	5	freq		1	core	
 Weintraube	C1		C1+	7170	noun	f	10	freq		1	core	
@@ -11850,6 +11848,7 @@ Zimt	C1		C1+	8977	noun	m	4	freq		1	core
 Halle	C1		C1+	8978	noun	f	5	freq		1	core	
 Pfand	C1		C1+	8979	noun	n	5	freq		1	core	
 Schulung	C1		C1+	8980	noun	f	8	freq		1	core	
+intakt	C1		C1+	8981	adjective		6	freq		1	core	
 chirurgisch			C1+	7011	adjective		11	bridge		0		surgical:relating_to_surgery@C1
 Verurteilung			C1+	7070	noun	f	12	bridge		0		conviction:legal_conviction@C1
 bestechen			C1+	7106	verb		9	bridge		0		corrupt:make_dishonest@C1
@@ -11984,6 +11983,7 @@ Kernfusion			C1+	33135	noun	f	10	bridge		0		fusion:nuclear_reaction@C1
 figürlich			C1+	33163	adjective		9	bridge		0		figurative:art_representation@C1
 Signifikanz			C1+	33373	noun	f	11	bridge		0		significance:statistical_meaning@C1
 tänzeln			C1+	33590	verb		7	bridge		0		prance:lively_springing_movement@C1
+Play-off			C1+	34236	noun	n	7	bridge		0		playoff:championship_playoff_series@C1
 Diphtherie			C1+	34642	noun	f	10	bridge		0		diphtheria:bacterial_disease@C1
 Hauptverkehrsstraße			C1+	35088	noun	f	20	bridge		0		artery:main_route@C1
 Ödland			C1+	35227	noun	n	6	bridge		0		moonscape:barren_landscape@C1
@@ -11991,12 +11991,12 @@ Trostlosigkeit			C1+	35744	noun	f	14	bridge		0		desolation:great_sadness@C1
 begründet			C1+	37488	adjective		9	bridge		0		motivated:having_a_reason@C1
 großstädtisch			C1+	40217	adjective		14	bridge		0		metropolitan:of_a_large_city@C1
 Voreingenommenheit			C1+	42950	noun	f	18	bridge		0		bias:unfair_preference@C1
-Inning			C1+	44736	noun	n	6	bridge		0		inning:baseball_division@C1
+Inning			C1+	44702	noun	n	6	bridge		0		inning:baseball_division@C1
 oliv			C1+	51413	adjective		4	bridge		0		olive:greenish_color@C1
 Polizeimeister			C1+	53686	noun	m	14	bridge		0		sergeant:police_rank@C1
 Mondlandschaft			C1+	54487	noun	f	14	bridge		0		moonscape:lunar_surface@C1
 zirkulär			C1+	54772	adjective		8	bridge		0		circular:repeated_argument@C1
-Rohrblatt			C1+	62178	noun	n	9	bridge		0		reed:instrument_part@C1
+Rohrblatt			C1+	62035	noun	n	9	bridge		0		reed:instrument_part@C1
 Hub							3	bridge	not_in_lexemes	0		hub:device_connecting@C1
 Normanne							8	bridge	not_in_lexemes	0		norman:historical_people@C1
 Vorzug							6	bridge	not_in_lexemes	0		merit:advantage@C1
@@ -12010,7 +12010,6 @@ cliquen							7	bridge	not_in_lexemes,no_freq	0		tribal:group_loyalty@C1
 getänzel							8	bridge	not_in_lexemes,no_freq	0		prance:lively_springing_movement@C1
 innings							7	bridge	not_in_lexemes,no_freq	0		inning:baseball_division@C1
 maschinen							9	bridge	not_in_lexemes,no_freq	0		machinery:machines_collectively@C1
-play off							0	bridge	multiword,phrase_unattested	0		playoff:championship_playoff_series@C1
 schütze							7	bridge	not_in_lexemes,inflected_form,no_freq	0		shooter:person_who_shoots@C1
 stammes							7	bridge	not_in_lexemes,no_freq	0		tribal:of_a_tribe@C1
 tragend							7	bridge	not_in_lexemes,inflected_form	0		structural:load_bearing@C1

@@ -382,6 +382,19 @@ def build(lang: str, c1_quota: int) -> dict:
             if lang == "fr" and " " in raw:
                 raw = FR_ELISION.sub(r"\1'", raw)  # être d accord → être d'accord
             w = resolve(base_verb(raw, lang) or raw)
+            if " " in w:
+                hy = resolve(w.replace(" ", "-"))
+                if hy in lex or hy in score:            # "e mail" (hyphen lost in a fingerprint) → E-Mail
+                    w = hy
+            if lang == "de" and " " in w:   # pilot DE: "heute abend" → "heute Abend", "in den Ruhestand gehen"
+                def de_case(part: str) -> str:
+                    r = resolve(part) if len(part) >= 3 else part
+                    cap = part[:1].upper() + part[1:]
+                    if r == part and part.islower() and part not in lex and (score.get(cap, 0) > 3 * score.get(part, 0)
+                                                         or "noun" in lex.get(lemmatize(cap, "de"), ())):
+                        r = cap                         # "im grunde" → "im Grunde" (inflected form of the noun Grund)
+                    return r
+                w = " ".join(de_case(part) for part in w.split())
             w = pronominal(w)
             e = cand.setdefault(w, {"lemma": w, "bridge": None, "en": r["en_senses"], "src": set()})
             if b and (e["bridge"] is None or LEVELS.index(b) < LEVELS.index(e["bridge"])):
