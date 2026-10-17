@@ -11,8 +11,8 @@ dist/
 # vocbee review çıktıları (geçici). Kalıcı karar kaydı reports/ altında.
 review/
 # report komutunun ürettikleri
-reports/report.txt
-reports/check_50_senses.csv
+reports/report*.txt
+reports/check_50_senses*.csv
 # Bulmaca araştırma çıktıları (scriptlerle yeniden üretilir)
 puzzle_investigate/out*/
 

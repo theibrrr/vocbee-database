@@ -16,6 +16,8 @@ class RawEntry:
     headword: str
     pos: str
     cefr: str | None
+    # optional source hints kept on the word (decision 63): {"gender": "f", "freq_rank": 812}
+    extra: tuple[tuple[str, object], ...] = ()
 
 
 class SourceAdapter(Protocol):

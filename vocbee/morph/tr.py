@@ -1,0 +1,81 @@
+"""Turkish: is a token a form of a lemma? (deterministic checks only)
+
+Turkish is agglutinative, so the forms of a word cannot be listed; `is_form` asks the Zemberek analyser
+(zeyrek, MIT; lexicon Apache 2.0) whether the token's lemma is the given lemma (yüzümü → yüz, gidiyor → gitmek,
+kitabı → kitap, ağzı → ağız). Without zeyrek, or for words it does not know, a rule fallback is used:
+lemma / verb stem + suffix, with consonant softening (kitap → kitab-, renk → reng-, git → gid-) and the
+dropped vowel of ağız → ağz-."""
+
+from __future__ import annotations
+
+import logging
+from functools import lru_cache
+
+SOFT = {"p": "b", "ç": "c", "t": "d", "k": "ğ"}
+VOWELS = set("aeıioöuü")
+
+
+def lower(s: str) -> str:
+    return s.replace("I", "ı").replace("İ", "i").lower()
+
+
+@lru_cache(maxsize=1)
+def _analyzer():
+    try:
+        logging.disable(logging.CRITICAL)  # zeyrek logs every analysis
+        import zeyrek  # noqa: PLC0415
+        return zeyrek.MorphAnalyzer()
+    except Exception:  # noqa: BLE001
+        return None
+    finally:
+        logging.disable(logging.NOTSET)
+
+
+@lru_cache(maxsize=200_000)
+def lemmas_of(token: str) -> frozenset[str]:
+    a = _analyzer()
+    if a is None:
+        return frozenset()
+    prev = logging.root.manager.disable
+    logging.disable(logging.CRITICAL)
+    try:
+        return frozenset(lower(x.dict_item.lemma) for x in a._parse(lower(token)))  # noqa: SLF001
+    except Exception:  # noqa: BLE001
+        return frozenset()
+    finally:
+        logging.disable(prev)
+
+
+def stems(lemma: str, pos: str | None = None) -> set[str]:
+    """Written stems a suffixed form can start with."""
+    w = lower(lemma)
+    out = {w}
+    if w.endswith(("mak", "mek")) and pos in (None, "verb", "unknown") and len(w) > 4:
+        v = w[:-3]
+        out.add(v)
+        if v[-1] in SOFT and len(v) <= 3:          # git → gid-iyor, et → ed-iyor (one-syllable stems)
+            out.add(v[:-1] + SOFT[v[-1]])
+    else:
+        if w[-1] in SOFT and len(w) >= 3:          # kitap → kitab-ı, renk → reng-i
+            out.add(w[:-1] + SOFT[w[-1]])
+            if w.endswith("nk"):
+                out.add(w[:-1] + "g")
+        if len(w) >= 4 and w[-1] not in VOWELS and w[-2] in "ıiuü" and w[-3] not in VOWELS:
+            out.add(w[:-2] + w[-1])                # ağız → ağz-ı, burun → burn-u
+    return out
+
+
+def is_form(token: str, lemma: str, pos: str | None = None) -> bool:
+    t, w = lower(token), lower(lemma)
+    if t == w:
+        return True
+    found = lemmas_of(t)
+    if found:
+        return w in found
+    # fallback (zeyrek missing or the word is unknown to it)
+    return any(t.startswith(s) and len(t) - len(s) <= 8 for s in stems(w, pos) if len(s) >= 2)
+
+
+def forms(lemma: str, pos: str | None = None) -> set[str]:
+    """Finite set for callers that need one (the lemma and its stems); prefer is_form."""
+    return stems(lemma, pos)

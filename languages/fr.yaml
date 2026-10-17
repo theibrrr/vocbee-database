@@ -19,6 +19,7 @@ grammar:
   articles: {m: le, f: la, pl: les, elided: "l'"}
 definition:
   verb_prefix: ""
+  verb_first_endings: [er, ir, re, oir, ïr]   # karar 63: tanım mastarla başlar
 content_skip: [le, la, les, un, une, des]
 # --------------------------------------------------------------------------------------------------------------
 # Prompt metinleri (karar 62); bkz. languages/en.yaml.

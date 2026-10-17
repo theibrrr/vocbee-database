@@ -290,6 +290,30 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Ayrıca her dilin CEFR rehberindeki örnek kelimeler.
     - **Parmak izinde zorunlu dil** (G1): EN hedefinde tr (karar 36), diğer hedeflerde en. Kullanıcı onayı bekliyor.
 
+63. **Çok dilli morfoloji, deterministik kontroller, pilot listeleri** (Görev 2 / G5–G6, 2026-10-17; kullanıcı kararı: "UniMorph yerine Wikidata biçimleri (CC0)").
+    - **Morfoloji** (`vocbee/morph/`):
+      - DE/ES/FR: Wikidata Lexeme biçimleri (CC0, `data/derived/wikidata/<dil>_forms.tsv`) + kurala dayalı yedek. DE'de çoğul/ümlaut, çekim, ayrılabilen önek; ES'te -ar/-er/-ir tabloları ve enklitikler; FR'de -er/-ir/-re ve dişil/çoğul.
+      - TR: Zemberek çözümleyicisi (zeyrek, MIT). Yedek kural: ünsüz yumuşaması, ünlü düşmesi, fiil kökü.
+      - UniMorph ve Vikisözlük (CC BY-SA) hiç kullanılmıyor. Böylece derleme kontrollerinde de share-alike kaynak kalmadı.
+      - Arayüz `morph.is_form(dil, token, lemma)`: Türkçede biçimler listelenemediği için kontroller bu soruyu soruyor. EN davranışı aynı.
+    - **Kontroller** (`vocbee/checks.py`):
+      - FR elizyonda kelime kesme işaretinden sonra gelir (l'eau → eau); EN ve TR'de önce.
+      - DE birleşik kelimeler aynı aile sayılır (Klassenzimmer ~ Klasse/Zimmer, Bankkonto ~ Bank).
+      - Fiil tanımı biçimi `languages/<dil>.yaml → definition`: TR -mak/-mek, DE -en/-n ile biter; ES/FR mastarla başlar.
+      - Örnek uzunluğu `prompt.example_length`'ten (TR 4–10).
+    - **Cloze ve vurgu aralığı** (`hints.word_spans`): TR/DE/ES'de kelime + ekleri birlikte (yüzümü, Ankara'ya), FR'de elizyondan sonrası (l'____), EN eskisi gibi (____'s).
+      - EN'in 11.132 örneğinde cloze çıktısı eski fonksiyonla birebir aynı (regresyon kontrolü yapıldı).
+      - Pipeline `examples.highlight_start` / `highlight_end`: karakter konumu, 0 tabanlı, bitiş hariç.
+      - **content.db ve uygulama sözleşmesine eklenmesi G8'de.** `vocbee-app/docs/content_db.md` güncellemesini uygulama tarafı yapar (bu repo vocbee-app'e yazmaz). Dart UTF-16 kullanıyor; bu dillerde BMP dışı karakter olmadığı için konumlar aynı.
+    - **Cinsiyet ipucu:** aday listesindeki cinsiyet ve sıra ingest ile `words.extra`'ya taşınır. Model cinsiyeti ipucuyla uyuşmazsa `gender_hint` karşılaştırması kaydedilir ve inceleme kuyruğuna `gender` türünde bir satır eklenir (`vocbee review`: accept = modelinki, edit = `translation` sütununa m/f/n). Belirsiz ipucu (der/die/das Band) kullanılmaz.
+    - **Kelime düzeyi play_form** (`LanguageProfile.word_play`): TR'de en yaygın anlam fiilse kök (KAY), isimse tam kelime (KAYMAK). Diğer okumanın anlamları çarka girmez. Export'ta kullanılacak (G8).
+    - **Hedef başına rapor:** `reports/report_<dil>.txt`, `check_50_senses_<dil>.csv`. EN dosyaları değişmez.
+    - **Pilot listeleri** `data/pilot/pilot_words_<dil>.txt` (`tools/make_pilot_lists.py`):
+      - 90 kelime, seviye başına 18;
+      - içerik: çok anlamlı köprü kelimeleri, diğer köprü kelimeleri, sadece sıklıktan gelenler, varsa 2 çok kelimeli ifade;
+      - karar 62'nin prompt örnek kelimeleri hariç;
+      - `targets.<dil>.pilot_list`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

@@ -88,6 +88,9 @@ def apply_target(raw: dict[str, Any], target: str) -> dict[str, Any]:
                       "fingerprint_langs": list(t.get("fingerprint_langs", t["natives"])),
                       "fingerprint_required": list(t.get("fingerprint_required", t["natives"][:1]))},
            "prompts": {**raw.get("prompts", {}), **(t.get("prompts") or {})},   # decision 62
+           # decision 63: each target has its own pilot list (the English pilot words mean nothing elsewhere)
+           "pilot": ({**raw.get("pilot", {}), "word_list": t["pilot_list"], "must_include": []}
+                     if t.get("pilot_list") else raw.get("pilot", {})),
            "active_target": target}
     return raw
 

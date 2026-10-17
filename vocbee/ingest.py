@@ -120,6 +120,7 @@ class Candidate:
     source_cefr: str
     variants: list[str] = field(default_factory=list)
     provenance: list[tuple[str, str, str, str | None]] = field(default_factory=list)
+    extra: dict = field(default_factory=dict)
     # (source, raw_headword, raw_pos, source_cefr)
 
 
@@ -174,8 +175,10 @@ def build_candidates(
         prov = (e.source, e.headword, e.pos, level)
         cand = candidates.get(key)
         if cand is None:
-            candidates[key] = Candidate(lang.code, hw.lemma, pos, level, list(hw.variants), [prov])
+            candidates[key] = Candidate(lang.code, hw.lemma, pos, level, list(hw.variants), [prov], dict(e.extra))
         else:
+            for k, v in e.extra:
+                cand.extra.setdefault(k, v)
             merged += 1
             if level_index(level) < level_index(cand.source_cefr):
                 cand.source_cefr = level
@@ -284,12 +287,17 @@ def _upsert_words(conn: sqlite3.Connection, lang_code: str, lang: LanguageProfil
         cs = sorted(by_lemma[lemma], key=lambda c: (level_index(c.source_cefr), c.pos))
         pos_list = [{"pos": c.pos, "source_cefr": c.source_cefr} for c in cs]
         game_ok = int(fits_wheel(lang, lemma, {c.pos for c in cs}, cfg))
+        extra: dict = {}
+        for c in cs:
+            for k, v in c.extra.items():
+                extra.setdefault(k, v)
         conn.execute(
-            """INSERT INTO words(lang, lemma, source_cefr, pos_list, game_length_ok, created_at)
-               VALUES (?,?,?,?,?,?)
+            """INSERT INTO words(lang, lemma, source_cefr, pos_list, game_length_ok, created_at, extra)
+               VALUES (?,?,?,?,?,?,?)
                ON CONFLICT(lang, lemma) DO UPDATE SET source_cefr=excluded.source_cefr,
-                 pos_list=excluded.pos_list, game_length_ok=excluded.game_length_ok""",
-            (lang_code, lemma, cs[0].source_cefr, json.dumps(pos_list), game_ok, now),
+                 pos_list=excluded.pos_list, game_length_ok=excluded.game_length_ok, extra=excluded.extra""",
+            (lang_code, lemma, cs[0].source_cefr, json.dumps(pos_list), game_ok, now,
+             json.dumps(extra, ensure_ascii=False) if extra else None),
         )
         wid = conn.execute("SELECT word_id FROM words WHERE lang=? AND lemma=?", (lang_code, lemma)).fetchone()[0]
         ids[lemma] = wid

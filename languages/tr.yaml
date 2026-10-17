@@ -23,6 +23,7 @@ lemma:
   verbs: infinitive           # lemma sözlük biçimi: gelmek (özet, kart, çeviriler)
 definition:
   verb_prefix: ""             # Türkçe fiil tanımı mastarla biter ("...-mak/-mek"); kural metni prompt'ta
+  verb_last_endings: [mak, mek]       # karar 63: fiil tanımı mastarla biter
 content_skip: []
 # --------------------------------------------------------------------------------------------------------------
 # Prompt metinleri (karar 62); bkz. languages/en.yaml.

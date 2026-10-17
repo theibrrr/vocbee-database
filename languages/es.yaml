@@ -18,6 +18,7 @@ grammar:
   articles: {m: el, f: la, mpl: los, fpl: las}
 definition:
   verb_prefix: ""
+  verb_first_endings: [ar, er, ir, ír, arse, erse, irse]   # karar 63: tanım mastarla başlar
 content_skip: [el, la, los, las, un, una, unos, unas]
 # --------------------------------------------------------------------------------------------------------------
 # Prompt metinleri (karar 62); bkz. languages/en.yaml.

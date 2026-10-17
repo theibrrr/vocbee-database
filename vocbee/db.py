@@ -271,6 +271,9 @@ MIGRATIONS = [
     ("sense_candidates", "fingerprint", "TEXT"),
     ("sense_candidates", "merged_into", "TEXT"),
     ("senses", "grammar", "TEXT"),          # decision 62: {"gender": "f"} for de/es/fr nouns (content_generate.v4)
+    ("examples", "highlight_start", "INTEGER"),  # decision 63: character span of the word in the sentence
+    ("examples", "highlight_end", "INTEGER"),
+    ("words", "extra", "TEXT"),             # decision 63: source hints, e.g. {"gender": "f", "freq_rank": 812}
 ]
 
 

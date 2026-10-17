@@ -25,7 +25,7 @@ from __future__ import annotations
 import hashlib
 import json
 
-from vocbee import checks, prompt_vars
+from vocbee import checks, hints, prompt_vars
 from vocbee.lang import load_language
 from vocbee.stages.common import StageContext, add_review, lang_name, record_comparison
 from vocbee.stages.senses import fingerprint_langs
@@ -142,7 +142,8 @@ def _det_problems(ctx: StageContext, lemma: str, out: dict, others_def: list[str
     lang = ctx.target.code
     p = checks.check_definition(out["definition"], lang=lang, lemma=lemma)
     p += checks.check_definition_form(out["definition"], pos=pos, profile=ctx.target)
-    p += checks.check_example(out["example"], lang=lang, lemma=lemma)
+    lo, hi = example_length(ctx)
+    p += checks.check_example(out["example"], lang=lang, lemma=lemma, min_words=lo, max_words=hi)
     p += checks.check_spelling(out["definition"] + " " + out["example"], lang=ctx.target, lemma=lemma)
     p += checks.check_not_duplicate(out["definition"], others_def, "definition")
     p += checks.check_not_duplicate(out["example"], others_ex, "example")
@@ -150,6 +151,26 @@ def _det_problems(ctx: StageContext, lemma: str, out: dict, others_def: list[str
         p.append("definition and example must be different texts")
     p += gender_problems(ctx, out, pos)
     return p
+
+
+def gender_hint(word) -> str:
+    """Gender from the candidate list (Wikidata CC0 + article counts), stored by ingest in words.extra."""
+    try:
+        extra = json.loads(word["extra"] or "{}") if "extra" in word.keys() else {}
+    except (TypeError, ValueError):
+        extra = {}
+    g = extra.get("gender") or ""
+    return g if g in ("m", "f", "n") else ""
+
+
+def example_length(ctx: StageContext) -> tuple[int, int]:
+    """languages/<target>.yaml → prompt.example_length ("4–10" for Turkish); 5–12 otherwise (English)."""
+    raw = str((ctx.target.prompt or {}).get("example_length") or "5–12")
+    try:
+        lo, hi = (int(x) for x in raw.replace("-", "–").split("–"))
+        return lo, hi
+    except ValueError:
+        return 5, 12
 
 
 def gender_problems(ctx: StageContext, out: dict, pos: str) -> list[str]:
@@ -265,11 +286,22 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
                          (sid, ctx.target.code, ct["out"]["definition"], ct["decided_by"]))
             conn.execute("INSERT INTO examples(sense_id, lang, text, form_used, decided_by) VALUES (?,?,?,?,?)",
                          (sid, ctx.target.code, ct["out"]["example"], ct["out"].get("form_used"), ct["decided_by"]))
-            if "gender" in ct["out"]:
-                conn.execute("UPDATE senses SET grammar=? WHERE sense_id=?", (grammar_json(ctx, ct["out"], s["pos"]), sid))
-            record_comparison(conn, "content_audit_first_pass", "sense", sid, ct["first_pass"], ct["generator"])
             payload_base = {"lemma": word["lemma"], "pos": s["pos"], "sense_key": s["sense_key"],
                             "gloss": s["gloss"], "cefr": s["cefr"]}
+            span = hints.highlight_span(ct["out"]["example"], ctx.target.code, word["lemma"], ct["out"].get("form_used"))
+            if span:
+                conn.execute("UPDATE examples SET highlight_start=?, highlight_end=? WHERE sense_id=? AND lang=?",
+                             (span[0], span[1], sid, ctx.target.code))
+            if "gender" in ct["out"]:
+                conn.execute("UPDATE senses SET grammar=? WHERE sense_id=?", (grammar_json(ctx, ct["out"], s["pos"]), sid))
+                hint = gender_hint(word)
+                g = ct["out"].get("gender") or ""
+                if hint and s["pos"] == "noun" and ctx.target.has_gender:
+                    record_comparison(conn, "gender_hint", "sense", sid, g == hint, {"model": g, "hint": hint})
+                    if g != hint:   # Wikidata + article counts disagree with the model: Claude review decides
+                        add_review(conn, "gender", "sense", sid, {**payload_base, "model": g, "hint": hint},
+                                   reason="gender differs from Wikidata/article-count hint", lang=ctx.target.code)
+            record_comparison(conn, "content_audit_first_pass", "sense", sid, ct["first_pass"], ct["generator"])
             if ct["review"]:
                 add_review(conn, "content", "sense", sid, {**payload_base, **ct["review"],
                            "current": ct["out"]}, reason="content not settled by arbiter", lang=ctx.target.code)

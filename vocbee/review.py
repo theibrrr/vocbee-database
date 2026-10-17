@@ -29,6 +29,8 @@ def _options(kind: str, p: dict) -> tuple[str, str, str, str]:
             json.dumps(p.get("arbiter"), ensure_ascii=False), ""
     if kind == "translation":
         return p.get("a", ""), p.get("b", ""), json.dumps(p.get("arbiter"), ensure_ascii=False), p.get("current", "")
+    if kind == "gender":   # decision 63: option_a = model, option_b = Wikidata/article-count hint
+        return p.get("model", ""), p.get("hint", ""), "", p.get("model", "")
     cur = p.get("current", {})
     return "", "", json.dumps(p.get("arbiter"), ensure_ascii=False), f"DEF: {cur.get('definition', '')} | EX: {cur.get('example', '')}"
 
@@ -126,6 +128,17 @@ def import_review(cfg: Config, path: str) -> int:
                                  (eid, rq["lang"]))
                 else:
                     warnings.append(f"review_id {rq['review_id']}: çeviri için accept/edit kullanın")
+                    continue
+            elif kind == "gender":
+                # accept = keep the model's gender; edit = the gender written in the "translation" column (m/f/n)
+                if decision == "edit":
+                    g = (row.get("translation") or "").strip().lower()
+                    if g not in ("m", "f", "n"):
+                        warnings.append(f"review_id {rq['review_id']}: cinsiyet m/f/n olmalı (translation sütunu), atlandı")
+                        continue
+                    conn.execute("UPDATE senses SET grammar=? WHERE sense_id=?", (json.dumps({"gender": g}), eid))
+                elif decision != "accept":
+                    warnings.append(f"review_id {rq['review_id']}: cinsiyet için accept/edit kullanın")
                     continue
             elif kind == "content":
                 if decision == "edit":

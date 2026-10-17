@@ -23,6 +23,7 @@ grammar:
 definition:
   verb_prefix: ""             # Almanca tanımlarda "to" karşılığı yok
   noun_note: "Nouns are capitalized; give the gender in grammar, not in the definition."
+  verb_last_endings: [en, ern, eln, n] # karar 63: Infinitivphrase (… sauber machen)
 content_skip: [der, die, das, ein, eine]
 # --------------------------------------------------------------------------------------------------------------
 # Prompt metinleri (karar 62); bkz. languages/en.yaml.

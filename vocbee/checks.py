@@ -21,10 +21,35 @@ def word_count(text: str) -> int:
     return len(tokens(text))
 
 
+def bases(token: str, lang: str) -> list[str]:
+    """Candidate words inside a token with an apostrophe: en don't → don, tr Ankara'ya → ankara,
+    fr l'eau / d'accord → eau / accord (elision: the word follows the apostrophe)."""
+    if "'" not in token:
+        return [token]
+    head, _, tail = token.partition("'")
+    if lang == "fr":
+        return [token, tail, head]
+    return [token, head]
+
+
+def main_base(token: str, lang: str) -> str:
+    """The word part of a token: fr l'eau → eau, en don't → don, tr Ankara'ya → ankara."""
+    if "'" not in token:
+        return token
+    head, _, tail = token.partition("'")
+    return tail if lang == "fr" else head
+
+
+def is_form_token(token: str, lang: str, lemma: str) -> bool:
+    return any(morph.is_form(lang, b, lemma) for b in bases(token, lang) if b)
+
+
 def contains_lemma(text: str, lang: str, lemma: str) -> bool:
-    fs = morph.forms(lang, lemma, None)
-    toks = tokens(text)
-    return any(t in fs or t.split("'")[0] in fs for t in toks)
+    return any(is_form_token(t, lang, lemma) for t in tokens(text))
+
+
+def count_lemma(text: str, lang: str, lemma: str) -> int:
+    return sum(is_form_token(t, lang, lemma) for t in tokens(text))
 
 
 # Common definition words that are never treated as "same family" (unless an exact form).
@@ -50,13 +75,23 @@ def same_family(token: str, lemma: str, min_prefix: int = 4) -> bool:
     return p >= min_prefix and p >= min(len(t), len(l)) - 1
 
 
+def compound_part(token: str, lemma: str, lang: str) -> bool:
+    """German compounds share words: Klassenzimmer ~ Klasse / Zimmer, Bankkonto ~ Bank."""
+    if lang != "de":
+        return False
+    t, l = token.lower(), lemma.lower()
+    if t == l or min(len(t), len(l)) < 4:
+        return False
+    return l in t or (len(t) >= 5 and (l.startswith(t) or l.endswith(t)))
+
+
 def family_words(text: str, lang: str, lemma: str) -> list[str]:
     """Tokens of `text` that are a form of `lemma` or look like the same word family."""
-    fs = morph.forms(lang, lemma, None)
+    l = lemma.lower()
     out = []
     for t in tokens(text):
-        base = t.split("'")[0]
-        if t in fs or base in fs or same_family(base, lemma):
+        b = main_base(t, lang)
+        if is_form_token(t, lang, lemma) or same_family(b, l) or compound_part(b, l, lang):
             out.append(t)
     return out
 
@@ -79,11 +114,30 @@ def check_definition(text: str, *, lang: str, lemma: str, max_words: int = 15) -
 
 
 def check_definition_form(text: str, *, pos: str, profile) -> list[str]:
-    """Language-specific shape of a definition (en: a verb definition starts with 'to ')."""
+    """Language-specific shape of a verb definition (languages/<lang>.yaml → definition):
+    en starts with 'to '; tr ends with an infinitive (-mak/-mek); de ends with an infinitive (-en/-n);
+    es / fr start with an infinitive."""
+    if pos != "verb":
+        return []
     prefix = getattr(profile, "verb_definition_prefix", "")
-    if pos == "verb" and prefix and not text.strip().lower().startswith(prefix.lower()):
+    if prefix and not text.strip().lower().startswith(prefix.lower()):
         return [f"a verb definition must start with '{prefix.strip()}' "
                 f"(e.g. '{prefix}direct the work of a group', not 'direct the work of a group')"]
+    toks = tokens(text)
+    if not toks:
+        return []
+    last = getattr(profile, "verb_def_last_endings", ())
+    if last and not toks[-1].endswith(tuple(last)):
+        return [f"a verb definition must be a phrase that ends with an infinitive "
+                f"(last word ending in {' / '.join('-' + e for e in last)})"]
+    first = getattr(profile, "verb_def_first_endings", ())
+    if first:
+        head = toks[0].split("'")[-1] if "'" in toks[0] else toks[0]
+        if head in ("se", "s") and len(toks) > 1:
+            head = toks[1]
+        if not head.endswith(tuple(first)):
+            return [f"a verb definition must start with an infinitive "
+                    f"(first word ending in {' / '.join('-' + e for e in first)})"]
     return []
 
 
@@ -91,14 +145,14 @@ def leaking_words(text: str, lang: str, lemma: str) -> list[str]:
     """Words other than the target word itself that would give it away once the
     target is blanked out: the same family ('teaches' for 'teacher') or a word that
     ends with it ('email' for 'mail')."""
-    fs = morph.forms(lang, lemma, None)
     l = lemma.lower()
     out = []
     for t in tokens(text):
-        base = t.split("'")[0]
-        if base in fs or t in fs:
+        if is_form_token(t, lang, lemma):
             continue
-        if same_family(base, l) or (len(l) >= 4 and base.endswith(l) and len(base) <= len(l) + 2):
+        base = main_base(t, lang)
+        if (same_family(base, l) or (len(l) >= 4 and base.endswith(l) and len(base) <= len(l) + 2)
+                or compound_part(base, l, lang)):
             out.append(t)
     return out
 
@@ -113,8 +167,7 @@ def check_example(text: str, *, lang: str, lemma: str, min_words: int = 5, max_w
     if not contains_lemma(text, lang, lemma):
         problems.append(f"example must contain the word '{lemma}' (an inflected form is fine)")
     else:
-        fs = morph.forms(lang, lemma, None)
-        n_used = sum(t in fs or t.split("'")[0] in fs for t in tokens(text))
+        n_used = count_lemma(text, lang, lemma)
         if n_used > 1:   # scale test: "Workers bottle juice in sealed bottles", "We danced at the school dance"
             problems.append(f"example must contain the word '{lemma}' only once (found {n_used} times); "
                             f"the sentence is shown with every form of it blanked out")
@@ -155,11 +208,10 @@ def check_spelling(text: str, *, lang, lemma: str) -> list[str]:
     """Preferred spelling of the language (en: American). Forms of the lemma itself are skipped."""
     if lang is None or not (lang.spelling_words or lang.spelling_stems or lang.spelling_ise_stems):
         return []
-    fs = morph.forms(lang.code, lemma, None)
     fixes = []
     for t in tokens(text):
         base = t.split("'")[0]
-        if base in fs:
+        if morph.is_form(lang.code, base, lemma):
             continue
         us = lang.preferred_spelling(base)
         if us and us != base:

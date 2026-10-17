@@ -33,6 +33,11 @@ class CandidatesAdapter:
                     m = POS_MAP.get(p.strip())
                     if m and m not in poses:
                         poses.append(m)
+                extra = []
+                if row.get("gender") and "," not in row["gender"]:   # ambiguous genders are not hints
+                    extra.append(("gender", row["gender"]))
+                if row.get("freq_rank"):
+                    extra.append(("freq_rank", int(row["freq_rank"])))
                 for pos in poses or ["unknown"]:
                     yield RawEntry(source=source_name, headword=row["lemma"].strip(), pos=pos,
-                                   cefr=row.get("anchor_cefr") or None)
+                                   cefr=row.get("anchor_cefr") or None, extra=tuple(extra))

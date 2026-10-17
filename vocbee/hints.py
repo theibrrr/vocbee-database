@@ -29,26 +29,52 @@ HINT_TYPES = [
 _WORD = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?", re.UNICODE)
 
 
+def word_spans(example: str, lang: str, lemma: str, form_used: str | None = None) -> list[tuple[int, int]]:
+    """Character spans (start, end) of the word in the example sentence — the cloze blanks and the app
+    highlights (decision 63). What is covered:
+      * en: the word without an apostrophe ending (the cat's → "cat"), as before;
+      * fr: the word after an elision (l'eau → "eau");
+      * tr, de, es: the whole token, suffixes included (yüzümü, Ankara'ya → whole word; decision 58/D4)."""
+    fu = form_used.strip().lower() if form_used else None
+    spans = []
+    for m in _WORD.finditer(example):
+        tok = m.group(0)
+        low = tok.lower()
+        head, sep, tail = low.partition("'")
+        if lang == "fr" and sep:
+            cand = [(tail, m.start() + len(head) + 1, m.end()), (low, m.start(), m.end())]
+        elif lang == "en" and sep:  # the cat's → ____'s (as before decision 63)
+            cand = [(head, m.start(), m.start() + len(head)), (low, m.start(), m.end())]
+        elif sep:  # tr Ankara'ya: the suffix belongs to the word
+            cand = [(low, m.start(), m.end()), (head, m.start(), m.end())]
+        else:
+            cand = [(low, m.start(), m.end())]
+        for word, a, b in cand:
+            if word and (word == fu or morph.is_form(lang, word, lemma)):
+                spans.append((a, b))
+                break
+    return spans
+
+
+def highlight_span(example: str, lang: str, lemma: str, form_used: str | None = None) -> tuple[int, int] | None:
+    """First occurrence (the example contains the word exactly once — checks.check_example)."""
+    sp = word_spans(example, lang, lemma, form_used)
+    return sp[0] if sp else None
+
+
 def cloze(example: str, lang: str, lemma: str, form_used: str | None = None) -> str | None:
     """Replace every occurrence of the word (any inflected form, or the recorded
     form_used) with a blank. None if the word cannot be found."""
-    targets = {f.lower() for f in morph.forms(lang, lemma, None)}
-    if form_used:
-        targets.add(form_used.strip().lower())
-    hit = False
-
-    def repl(m: re.Match) -> str:
-        nonlocal hit
-        tok = m.group(0)
-        low = tok.lower()
-        if low in targets or low.split("'")[0] in targets:
-            hit = True
-            rest = tok[len(low.split("'")[0]):] if "'" in tok and low.split("'")[0] in targets else ""
-            return BLANK + rest
-        return tok
-
-    out = _WORD.sub(repl, example)
-    return out if hit else None
+    sp = word_spans(example, lang, lemma, form_used)
+    if not sp:
+        return None
+    out, last = [], 0
+    for a, b in sp:
+        out.append(example[last:a])
+        out.append(BLANK)
+        last = b
+    out.append(example[last:])
+    return "".join(out)
 
 
 def _fold(text: str) -> str:

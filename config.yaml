@@ -20,13 +20,13 @@ prompts_multitarget: &prompts_multitarget
   translate_arbiter: v4
 targets:
   en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr]}
-  tr: {pipeline_db: build/pipeline_tr.db, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en],
+  tr: {pipeline_db: build/pipeline_tr.db, pilot_list: data/pilot/pilot_words_tr.txt, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
-  de: {pipeline_db: build/pipeline_de.db, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],
+  de: {pipeline_db: build/pipeline_de.db, pilot_list: data/pilot/pilot_words_de.txt, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
-  es: {pipeline_db: build/pipeline_es.db, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en],
+  es: {pipeline_db: build/pipeline_es.db, pilot_list: data/pilot/pilot_words_es.txt, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
-  fr: {pipeline_db: build/pipeline_fr.db, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en],
+  fr: {pipeline_db: build/pipeline_fr.db, pilot_list: data/pilot/pilot_words_fr.txt, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en],
        prompts: *prompts_multitarget}
 cefr_levels: [A1, A2, B1, B2, C1]
 

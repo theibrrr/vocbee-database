@@ -134,7 +134,7 @@ def build_report(cfg: Config, conn, sample_size: int = 50) -> tuple[str, Path | 
         pick = sorted(rng.sample(ids, min(sample_size, len(ids))))
         reports = cfg.root / "reports"
         reports.mkdir(exist_ok=True)
-        out_path = reports / f"check_{len(pick)}_senses.csv"
+        out_path = reports / f"check_{len(pick)}_senses{target_suffix(cfg)}.csv"
         natives = cfg.native_langs
         with open(out_path, "w", encoding="utf-8-sig", newline="") as f:
             w = csvio.writer(f)
@@ -156,11 +156,17 @@ def build_report(cfg: Config, conn, sample_size: int = 50) -> tuple[str, Path | 
     return "\n".join(lines), out_path
 
 
+def target_suffix(cfg: Config) -> str:
+    """reports/report.txt stays the English (legacy) report; other targets get report_<lang>.txt (decision 63)."""
+    t = cfg.raw.get("active_target")
+    return f"_{t}" if t and t != "en" else ""
+
+
 def run_report(cfg: Config) -> int:
     conn = db.connect(cfg.path("pipeline_db"))
     text, _ = build_report(cfg, conn)
     print(text)
     reports = cfg.root / "reports"
     reports.mkdir(exist_ok=True)
-    (reports / "report.txt").write_text(text, encoding="utf-8")
+    (reports / f"report{target_suffix(cfg)}.txt").write_text(text, encoding="utf-8")
     return 0

@@ -47,6 +47,9 @@ class LanguageProfile:
     # punctuation allowed inside a lemma (fr peut-être, aujourd'hui; de E-Mail); such words never go on the wheel
     lemma_punct: str = ""
     # prompt texts (decision 62): `prompt` when this is the target language, `translation` when it is the native one
+    # verb definition shape (decision 63): tr/de end with an infinitive, es/fr start with one
+    verb_def_last_endings: tuple[str, ...] = ()
+    verb_def_first_endings: tuple[str, ...] = ()
     # nouns carry a grammatical gender (de m/f/n, es/fr m/f) → senses.grammar {"gender": …}
     has_gender: bool = False
     prompt: dict = field(default_factory=dict, compare=False, hash=False)
@@ -93,6 +96,22 @@ class LanguageProfile:
         if not (min_len <= len(w) <= max_len) or not all(ch in self.alphabet for ch in w):
             return None
         return self.upper(w)
+
+    def word_play(self, lemma: str, sense_pos: list[str], min_len: int = 3,
+                  max_len: int = 7) -> tuple[str | None, set[str]]:
+        """play_form of a WORD whose senses have these POS (most common sense first), and the POS whose senses
+        may go on the wheel with it. Turkish verbs show the stem (gelmek → GEL), nouns the full word
+        (kaymak 'cream' → KAYMAK): a word with both readings uses the most common sense's reading, and the
+        senses of the other reading are not game-eligible (they stay in the matching game)."""
+        if not sense_pos:
+            return self.play_form(lemma, (), min_len, max_len), set()
+        main_is_verb = sense_pos[0] == "verb"
+        strips = bool(self.verb_strip_suffixes) and self.play_form(lemma, {"verb"}, min_len, max_len) !=             self.play_form(lemma, (), min_len, max_len)
+        if not strips:
+            return self.play_form(lemma, set(sense_pos), min_len, max_len), set(sense_pos)
+        if main_is_verb:
+            return self.play_form(lemma, {"verb"}, min_len, max_len), {"verb"}
+        return self.play_form(lemma, (), min_len, max_len), set(sense_pos) - {"verb"}
 
     def normalize_pos(self, pos: str) -> str | None:
         p = pos.strip().lower()
@@ -143,6 +162,8 @@ def _load(code: str, languages_dir: str) -> LanguageProfile:
         verb_strip_suffixes=tuple((d.get("play") or {}).get("verb_strip_suffixes") or ()),
         nouns_capitalized=bool(d.get("nouns_capitalized", False)),
         lemma_punct=str(d.get("lemma_punct") or ""),
+        verb_def_last_endings=tuple((d.get("definition") or {}).get("verb_last_endings") or ()),
+        verb_def_first_endings=tuple((d.get("definition") or {}).get("verb_first_endings") or ()),
         has_gender=bool((d.get("grammar") or {}).get("gender", False)),
         prompt=dict(d.get("prompt") or {}),
         translation=dict(d.get("translation") or {}),
