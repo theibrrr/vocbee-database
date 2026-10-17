@@ -1,12 +1,20 @@
 """content.db -> review batches (~150 senses, a word never split) + entries.json + index.json.
-Usage: python tools/build_review_batches.py dist/content.db review/  [--size 150] [--native tr]"""
+Usage: python tools/build_review_batches.py dist/content.db review/  [--size 150] [--native tr]
+       [--lang tr] [--new-vs ../vocbee-app/assets/db/content.db]   (decision 65: one target of a multi-target
+       content.db; --new-vs keeps only senses whose id is not in an older, already reviewed content.db)"""
 import argparse, json, sqlite3
 from pathlib import Path
 
 ap = argparse.ArgumentParser()
 ap.add_argument("db"); ap.add_argument("out")
 ap.add_argument("--size", type=int, default=150); ap.add_argument("--native", default="tr")
+ap.add_argument("--lang", default=None); ap.add_argument("--new-vs", default=None)
 a = ap.parse_args()
+old_ids = set()
+if a.new_vs:
+    old = sqlite3.connect(f"file:{Path(a.new_vs).as_posix()}?mode=ro", uri=True)
+    old_ids = {r[0] for r in old.execute("SELECT sense_id FROM senses")}
+    old.close()
 out = Path(a.out); (out / "batches").mkdir(parents=True, exist_ok=True)
 c = sqlite3.connect(a.db)
 rows = c.execute("""
@@ -14,9 +22,11 @@ rows = c.execute("""
          (SELECT text FROM definitions d WHERE d.sense_id=s.sense_id),
          (SELECT text FROM examples e WHERE e.sense_id=s.sense_id AND e.rank=1)
   FROM senses s JOIN words w USING(word_id) JOIN concepts co USING(concept_id)
-  WHERE s.status='active' ORDER BY w.lemma, s.commonness""").fetchall()
+  WHERE s.status='active' AND (? IS NULL OR w.lang = ?) ORDER BY w.lemma, s.commonness""", (a.lang, a.lang)).fetchall()
 words, entries = {}, {}
 for lemma, play, sid, key, pos, cefr, game, gloss, d, ex in rows:
+    if sid in old_ids:
+        continue
     tr = [t for (t,) in c.execute("SELECT text FROM translations WHERE sense_id=? AND native_lang=? ORDER BY rank", (sid, a.native))]
     k = f"{lemma}:{key}"
     entries[k] = dict(lemma=lemma, sense_key=key, pos=pos, cefr=cefr, game=game, gloss=gloss, definition=d, example=ex, tr=tr)

@@ -9,7 +9,7 @@ build/
 # dist/content.db = export çıktısı; vocbee-app/assets/db/ altına kopyalanır.
 dist/
 # vocbee review çıktıları (geçici). Kalıcı karar kaydı reports/ altında.
-review/
+/review/
 # report komutunun ürettikleri
 reports/report*.txt
 reports/check_50_senses*.csv
@@ -58,3 +58,6 @@ desktop.ini
 .vscode/
 data/derived/wikidata/
 data/derived/freq/ngram_parts/
+
+# Claude incelemesi çalışma klasörleri (karar 65)
+review_work*/

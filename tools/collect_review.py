@@ -1,5 +1,6 @@
 """Workflow sonucu (review fixes + verify decisions) -> deterministik kontrolden geçmiş fixes JSONL.
-Kullanım (repo kökünden): python tools/collect_review.py results.json review/entries.json fixes_ok.jsonl fixes_bad.jsonl"""
+Kullanım (repo kökünden): python tools/collect_review.py results.json review/entries.json fixes_ok.jsonl fixes_bad.jsonl [hedef ana_dil]
+(varsayılan en tr; TR hedefi için: ... tr en)"""
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,7 +13,8 @@ results = json.load(open(sys.argv[1], encoding='utf-8'))
 entries = json.load(open(sys.argv[2], encoding='utf-8'))
 out_ok, out_bad = sys.argv[3], sys.argv[4]
 cfg = load_config(ROOT / 'config.yaml', root=ROOT)
-target = load_language('en'); native = load_language('tr'); levels = list(cfg.cefr_levels)
+tcode, ncode = (sys.argv[5], sys.argv[6]) if len(sys.argv) > 6 else ("en", "tr")
+target = load_language(tcode); native = load_language(ncode); levels = list(cfg.cefr_levels)
 ok, bad, stats = [], [], {"proposed": 0, "accept": 0, "amend": 0, "reject": 0, "unmatched": 0, "det_fail": 0}
 for r in results:
     proposed = {(f["key"], f["field"]): f for f in r.get("fixes", [])}
