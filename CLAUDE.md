@@ -35,6 +35,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 ## Durum (2026-10-14)
 
 - **TR→EN tamam:** content.db 1.0.0-en-tr — 6.682 kelime, 11.132 anlam (A1–B2), 20.417 çeviri, 33.396 ipucu. Toplam API maliyeti $10,99. Tüm anlamlar Claude ile incelendi (1.220 düzeltme).
+- **content.db 2.0.0-en-tr (2026-10-18, karar 65–66):** tek dosya, TR↔EN A1–C1 — EN hedef 13.567 anlam / 1.227 bulmaca, TR hedef 12.263 anlam / 1.614 bulmaca; tüm yeni anlamlar Claude ile incelendi (TR 1.627 + kuyruk, EN 261 düzeltme). Uygulamaya kopyalama kullanıcıda (`python tools/publish_to_app.py`). DE/ES/FR sonra.
 - **Sırada:**
   1. ~~Bulmaca dengesi~~ ve **bulmaca aşaması tamam (karar 59, 2026-10-17):** `python -m vocbee puzzles` → `data/puzzles/en.json` (kalıcı) → content.db 1.1.0-en-tr, 1.182 bulmaca. Müfredat (`curriculum`) henüz yok; eşleştirme turlarını uygulama seçiyor.
   3. **A1 geliştirme fazı (karar 57):** EN, TR, DE, ES, FR her biri ana dil + hedef dil; TR→EN A1–B2 kalır, diğer 19 çift sadece A1. **Uygulama önce, veri en son.** Adım adım plan: `docs/plan_a1_multilang.md` (D0 test veritabanı → D1–D4 çok hedefli pipeline, dil profilleri, prompt sürümleri, morfoloji → D5 A1 listeleri → D6–D8 ücretli üretim ~$12). Kaynaklar: `python tools/fetch_sources.py a1` (DEV ONLY listeler) ve `docs/findings/multilang_sources_2026-10-15.md`. **Güncel (2026-10-17): kapsam tüm çiftlerde A1–C1 ve ticari kaynaklar → `docs/task_full_multilang_db.md`.**

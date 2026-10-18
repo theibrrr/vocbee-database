@@ -190,7 +190,7 @@ pilot:
   word_list: data/pilot/pilot_words_v1.txt
 
 export:
-  content_version: 2.0.0-dev       # 2.x: çok hedefli tek content.db (karar 65); yayında 2.0.0-en-tr gibi kesinleşir
+  content_version: 2.0.0-en-tr     # 2.x: çok hedefli tek content.db (karar 65); TR↔EN A1–C1, Claude incelemeli (karar 66)
   # Karar 65: `export` (--target olmadan) bu hedeflerin çalışma DB'lerini tek dist/content.db'ye yazar.
   # Şimdilik TR↔EN (kullanıcı kararı 2026-10-17); DE/ES/FR veri gelince buraya eklenir.
   targets:
