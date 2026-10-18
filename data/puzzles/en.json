@@ -1,6 +1,6 @@
 {
  "lang": "en",
- "generated_at": "2026-10-17T06:55:24Z",
+ "generated_at": "2026-10-18T14:05:52Z",
  "rules": {
   "wheel_sizes": [
    5,
@@ -139,6 +139,34 @@
     "too_few_words": 2319,
     "no_seed": 177,
     "no_valid_layout": 210
+   }
+  },
+  "C1": {
+   "puzzles": 52,
+   "target_words": 496,
+   "target_covered": 130,
+   "coverage_pct": 26.2,
+   "borrowed": {
+    "lower": 74
+   },
+   "borrow_limit": 74,
+   "by_wheel": {
+    "5": 4,
+    "6": 10,
+    "7": 38
+   },
+   "by_words": {
+    "4": 3,
+    "5": 25,
+    "6": 7,
+    "7": 4,
+    "8": 13
+   },
+   "quality_mean": 0.713,
+   "fails": {
+    "too_few_words": 1295,
+    "no_valid_layout": 284,
+    "no_seed": 640
    }
   }
  },
@@ -87450,6 +87478,3969 @@
     6567,
     6613,
     6618
+   ]
+  },
+  {
+   "puzzle_id": 1050001,
+   "cefr": "C1",
+   "wheel": "DELLW",
+   "rows": 5,
+   "cols": 5,
+   "quality": 0.6967,
+   "words": [
+    {
+     "answer": "DWELL",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12310,
+     "level_role": "target"
+    },
+    {
+     "answer": "WELD",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13941,
+     "level_role": "target"
+    },
+    {
+     "answer": "WELL",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11307,
+     "level_role": "lower"
+    },
+    {
+     "answer": "WED",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 1068,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": []
+  },
+  {
+   "puzzle_id": 1050002,
+   "cefr": "C1",
+   "wheel": "WVAEE",
+   "rows": 5,
+   "cols": 5,
+   "quality": 0.6767,
+   "words": [
+    {
+     "answer": "WEAVE",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13939,
+     "level_role": "target"
+    },
+    {
+     "answer": "EWE",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12399,
+     "level_role": "target"
+    },
+    {
+     "answer": "WEE",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13940,
+     "level_role": "lower"
+    },
+    {
+     "answer": "AWE",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 1762,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    524
+   ]
+  },
+  {
+   "puzzle_id": 1050003,
+   "cefr": "C1",
+   "wheel": "BUTDE",
+   "rows": 5,
+   "cols": 5,
+   "quality": 0.6767,
+   "words": [
+    {
+     "answer": "DEBUT",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12154,
+     "level_role": "target"
+    },
+    {
+     "answer": "DUB",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12305,
+     "level_role": "target"
+    },
+    {
+     "answer": "TUB",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 10787,
+     "level_role": "lower"
+    },
+    {
+     "answer": "BUD",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 2274,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1045,
+    1080,
+    1279,
+    1925,
+    2232,
+    6262
+   ]
+  },
+  {
+   "puzzle_id": 1050004,
+   "cefr": "C1",
+   "wheel": "ODEWN",
+   "rows": 6,
+   "cols": 5,
+   "quality": 0.78,
+   "words": [
+    {
+     "answer": "ENDOW",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 12356,
+     "level_role": "target"
+    },
+    {
+     "answer": "NODE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13017,
+     "level_role": "target"
+    },
+    {
+     "answer": "WON",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13952,
+     "level_role": "target"
+    },
+    {
+     "answer": "DOWN",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 3895,
+     "level_role": "lower"
+    },
+    {
+     "answer": "WED",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 1068,
+     "level_role": "lower"
+    },
+    {
+     "answer": "DEN",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 12177,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    2357,
+    4116,
+    4140,
+    4177,
+    4241,
+    4352,
+    4355
+   ]
+  },
+  {
+   "puzzle_id": 1050005,
+   "cefr": "C1",
+   "wheel": "RCSEOT",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.719,
+   "words": [
+    {
+     "answer": "ESCORT",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12388,
+     "level_role": "target"
+    },
+    {
+     "answer": "SECT",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13496,
+     "level_role": "target"
+    },
+    {
+     "answer": "CREST",
+     "row": 4,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 12122,
+     "level_role": "target"
+    },
+    {
+     "answer": "STORE",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 9926,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SORE",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 9643,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1751,
+    1769,
+    7686,
+    5121,
+    5205,
+    7909,
+    5317,
+    5346,
+    5385,
+    5617,
+    6141
+   ]
+  },
+  {
+   "puzzle_id": 1050006,
+   "cefr": "C1",
+   "wheel": "UQEAPL",
+   "rows": 6,
+   "cols": 6,
+   "quality": 0.7012,
+   "words": [
+    {
+     "answer": "PLAQUE",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 13164,
+     "level_role": "target"
+    },
+    {
+     "answer": "PLEA",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13176,
+     "level_role": "target"
+    },
+    {
+     "answer": "EQUAL",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 4248,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LEAP",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 6266,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LAP",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 6199,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    805,
+    4377,
+    4379,
+    4453
+   ]
+  },
+  {
+   "puzzle_id": 1050007,
+   "cefr": "C1",
+   "wheel": "BKCLUE",
+   "rows": 6,
+   "cols": 6,
+   "quality": 0.6942,
+   "words": [
+    {
+     "answer": "BUCKLE",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11849,
+     "level_role": "lower"
+    },
+    {
+     "answer": "BULK",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 11850,
+     "level_role": "target"
+    },
+    {
+     "answer": "BUCK",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 11846,
+     "level_role": "target"
+    },
+    {
+     "answer": "CUBE",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 3297,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUE",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12135,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    123,
+    1525,
+    1526,
+    7104,
+    3754
+   ]
+  },
+  {
+   "puzzle_id": 1050008,
+   "cefr": "C1",
+   "wheel": "ALEEGL",
+   "rows": 6,
+   "cols": 6,
+   "quality": 0.6873,
+   "words": [
+    {
+     "answer": "ALLEGE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11630,
+     "level_role": "target"
+    },
+    {
+     "answer": "GALL",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 4991,
+     "level_role": "target"
+    },
+    {
+     "answer": "GLEE",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 5101,
+     "level_role": "lower"
+    },
+    {
+     "answer": "GEL",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12568,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LAG",
+     "row": 3,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12824,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    672,
+    704,
+    2252,
+    2857,
+    3636,
+    3637
+   ]
+  },
+  {
+   "puzzle_id": 1050009,
+   "cefr": "C1",
+   "wheel": "TSBORU",
+   "rows": 6,
+   "cols": 6,
+   "quality": 0.6873,
+   "words": [
+    {
+     "answer": "ROBUST",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13436,
+     "level_role": "target"
+    },
+    {
+     "answer": "BOUT",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 11817,
+     "level_role": "target"
+    },
+    {
+     "answer": "RUST",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13451,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TUB",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 10787,
+     "level_role": "lower"
+    },
+    {
+     "answer": "ROT",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13442,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1269,
+    1271,
+    1275,
+    1279,
+    4295,
+    4296,
+    4298,
+    5188,
+    5219,
+    5575,
+    5617,
+    5622,
+    6172
+   ]
+  },
+  {
+   "puzzle_id": 1050010,
+   "cefr": "C1",
+   "wheel": "DBTCUA",
+   "rows": 6,
+   "cols": 5,
+   "quality": 0.6595,
+   "words": [
+    {
+     "answer": "ABDUCT",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 11567,
+     "level_role": "target"
+    },
+    {
+     "answer": "DUB",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12305,
+     "level_role": "target"
+    },
+    {
+     "answer": "BUD",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 2274,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUT",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 3348,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TUB",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 10787,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    600,
+    971,
+    8,
+    1279,
+    1289,
+    1368,
+    7104,
+    8088
+   ]
+  },
+  {
+   "puzzle_id": 1050011,
+   "cefr": "C1",
+   "wheel": "IPREEC",
+   "rows": 7,
+   "cols": 6,
+   "quality": 0.7479,
+   "words": [
+    {
+     "answer": "PIERCE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13144,
+     "level_role": "target"
+    },
+    {
+     "answer": "CREEP",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12117,
+     "level_role": "target"
+    },
+    {
+     "answer": "PIER",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13142,
+     "level_role": "target"
+    },
+    {
+     "answer": "EPIC",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12376,
+     "level_role": "target"
+    },
+    {
+     "answer": "PEER",
+     "row": 3,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 13112,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIPE",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 8856,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    3225,
+    4467,
+    4485,
+    384,
+    4548,
+    4728,
+    4964,
+    5164,
+    5176
+   ]
+  },
+  {
+   "puzzle_id": 1050012,
+   "cefr": "C1",
+   "wheel": "LEMTAN",
+   "rows": 6,
+   "cols": 8,
+   "quality": 0.7056,
+   "words": [
+    {
+     "answer": "LAMENT",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12826,
+     "level_role": "target"
+    },
+    {
+     "answer": "LEAN",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 6264,
+     "level_role": "target"
+    },
+    {
+     "answer": "LAME",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 6175,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MEAN",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 6654,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MEAT",
+     "row": 1,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 6670,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MATE",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 6631,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    782,
+    2267,
+    3582,
+    48,
+    3658,
+    3789,
+    3792,
+    7597,
+    3844,
+    3869,
+    3876,
+    3893,
+    4060,
+    4087,
+    4111,
+    5967,
+    5973,
+    5974,
+    5986,
+    5990,
+    6017
+   ]
+  },
+  {
+   "puzzle_id": 1050013,
+   "cefr": "C1",
+   "wheel": "HNSEIR",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.7012,
+   "words": [
+    {
+     "answer": "SHRINE",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 13547,
+     "level_role": "target"
+    },
+    {
+     "answer": "RESIN",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 13402,
+     "level_role": "target"
+    },
+    {
+     "answer": "HEIR",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12647,
+     "level_role": "target"
+    },
+    {
+     "answer": "SHINE",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 9328,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SIR",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 9440,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SIN",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 13566,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    7415,
+    3112,
+    3118,
+    3138,
+    3139,
+    5178,
+    5417,
+    7983
+   ]
+  },
+  {
+   "puzzle_id": 1050014,
+   "cefr": "C1",
+   "wheel": "NEMAID",
+   "rows": 7,
+   "cols": 8,
+   "quality": 0.8066,
+   "words": [
+    {
+     "answer": "MAIDEN",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12899,
+     "level_role": "target"
+    },
+    {
+     "answer": "MEDIAN",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12945,
+     "level_role": "target"
+    },
+    {
+     "answer": "AMEND",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 11652,
+     "level_role": "target"
+    },
+    {
+     "answer": "DINE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12232,
+     "level_role": "target"
+    },
+    {
+     "answer": "MEDIA",
+     "row": 2,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 6675,
+     "level_role": "lower"
+    },
+    {
+     "answer": "ANIME",
+     "row": 2,
+     "col": 7,
+     "direction": "down",
+     "sense_id": 11663,
+     "level_role": "lower"
+    },
+    {
+     "answer": "DIME",
+     "row": 3,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 3687,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    687,
+    688,
+    6809,
+    762,
+    1890,
+    7127,
+    1983,
+    2055,
+    2071,
+    2357,
+    3228,
+    3767,
+    7575,
+    3779,
+    3792,
+    3845,
+    3875,
+    7612,
+    3922,
+    3923,
+    4060
+   ]
+  },
+  {
+   "puzzle_id": 1050015,
+   "cefr": "C1",
+   "wheel": "EVREOES",
+   "rows": 5,
+   "cols": 7,
+   "quality": 0.7607,
+   "words": [
+    {
+     "answer": "OVERSEE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13076,
+     "level_role": "target"
+    },
+    {
+     "answer": "SEVER",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 13521,
+     "level_role": "target"
+    },
+    {
+     "answer": "VERSE",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 1046,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SERVE",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 881,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SORE",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 9643,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    2448,
+    7686,
+    4327,
+    5205,
+    5349,
+    5395
+   ]
+  },
+  {
+   "puzzle_id": 1050016,
+   "cefr": "C1",
+   "wheel": "ROUEBSC",
+   "rows": 7,
+   "cols": 6,
+   "quality": 0.7012,
+   "words": [
+    {
+     "answer": "OBSCURE",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13042,
+     "level_role": "target"
+    },
+    {
+     "answer": "SOBER",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 13613,
+     "level_role": "target"
+    },
+    {
+     "answer": "ROBE",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13434,
+     "level_role": "target"
+    },
+    {
+     "answer": "CUBE",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 3297,
+     "level_role": "lower"
+    },
+    {
+     "answer": "BORE",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 2145,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1271,
+    1751,
+    1789,
+    7104,
+    7105,
+    7108,
+    1856,
+    1867,
+    2438,
+    7686,
+    4295,
+    4296,
+    5188,
+    5205,
+    5219,
+    5317,
+    7934,
+    5575,
+    5615,
+    5622,
+    5623,
+    5844,
+    5896,
+    6435,
+    6438
+   ]
+  },
+  {
+   "puzzle_id": 1050017,
+   "cefr": "C1",
+   "wheel": "NOUTICA",
+   "rows": 7,
+   "cols": 6,
+   "quality": 0.6952,
+   "words": [
+    {
+     "answer": "AUCTION",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 11725,
+     "level_role": "target"
+    },
+    {
+     "answer": "ICON",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12691,
+     "level_role": "target"
+    },
+    {
+     "answer": "ACTION",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 1206,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TON",
+     "row": 6,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 10593,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUT",
+     "row": 4,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 3348,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    600,
+    782,
+    783,
+    932,
+    6864,
+    1315,
+    1368,
+    154,
+    1536,
+    1545,
+    7046,
+    1778,
+    3438,
+    7512,
+    4163,
+    4187,
+    7668,
+    4298,
+    5974,
+    6128,
+    6269,
+    6371
+   ]
+  },
+  {
+   "puzzle_id": 1050018,
+   "cefr": "C1",
+   "wheel": "OIASTLE",
+   "rows": 5,
+   "cols": 7,
+   "quality": 0.6881,
+   "words": [
+    {
+     "answer": "ISOLATE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12800,
+     "level_role": "target"
+    },
+    {
+     "answer": "SLATE",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13590,
+     "level_role": "target"
+    },
+    {
+     "answer": "SOLE",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13623,
+     "level_role": "target"
+    },
+    {
+     "answer": "TAIL",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 10274,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LOT",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 6476,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    695,
+    720,
+    2263,
+    2267,
+    45,
+    318,
+    3590,
+    48,
+    3629,
+    6735,
+    3658,
+    3672,
+    3702,
+    3736,
+    3738,
+    7668,
+    4232,
+    5248,
+    5253,
+    5261,
+    5330,
+    5331,
+    5336,
+    5385,
+    5497,
+    5498,
+    5545,
+    5589,
+    78,
+    5967,
+    5986,
+    482,
+    6120,
+    6141,
+    6144
+   ]
+  },
+  {
+   "puzzle_id": 1050019,
+   "cefr": "C1",
+   "wheel": "PORHTPE",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.6833,
+   "words": [
+    {
+     "answer": "PROPHET",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13272,
+     "level_role": "target"
+    },
+    {
+     "answer": "PROP",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 13265,
+     "level_role": "target"
+    },
+    {
+     "answer": "OPT",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13057,
+     "level_role": "target"
+    },
+    {
+     "answer": "ROT",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 13442,
+     "level_role": "lower"
+    },
+    {
+     "answer": "PORT",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 7918,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    3112,
+    3117,
+    3166,
+    3167,
+    3183,
+    7686,
+    4293,
+    4485,
+    4518,
+    4597,
+    4626,
+    4653,
+    4752,
+    5204,
+    6141,
+    6161
+   ]
+  },
+  {
+   "puzzle_id": 1050020,
+   "cefr": "C1",
+   "wheel": "PNEANRL",
+   "rows": 4,
+   "cols": 7,
+   "quality": 0.6827,
+   "words": [
+    {
+     "answer": "PLANNER",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13160,
+     "level_role": "target"
+    },
+    {
+     "answer": "PLEA",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13176,
+     "level_role": "target"
+    },
+    {
+     "answer": "LEAN",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 6264,
+     "level_role": "target"
+    },
+    {
+     "answer": "LEAP",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 6266,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LAP",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 6199,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    805,
+    2253,
+    2255,
+    2415,
+    3582,
+    3624,
+    4061,
+    4084,
+    4377,
+    4379,
+    4382,
+    4384,
+    4391,
+    4453,
+    4460,
+    4461,
+    378,
+    4485,
+    4569,
+    4570,
+    4916,
+    404
+   ]
+  },
+  {
+   "puzzle_id": 1050021,
+   "cefr": "C1",
+   "wheel": "URECTEL",
+   "rows": 4,
+   "cols": 7,
+   "quality": 0.6827,
+   "words": [
+    {
+     "answer": "LECTURE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12837,
+     "level_role": "target"
+    },
+    {
+     "answer": "LURE",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 12891,
+     "level_role": "target"
+    },
+    {
+     "answer": "CULT",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12139,
+     "level_role": "target"
+    },
+    {
+     "answer": "CURL",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 3322,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUE",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 12135,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1526,
+    1839,
+    1856,
+    1874,
+    1875,
+    2305,
+    2416,
+    3658,
+    5228,
+    6227,
+    6250
+   ]
+  },
+  {
+   "puzzle_id": 1050022,
+   "cefr": "C1",
+   "wheel": "USNLCOE",
+   "rows": 5,
+   "cols": 7,
+   "quality": 0.681,
+   "words": [
+    {
+     "answer": "COUNSEL",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 488,
+     "level_role": "target"
+    },
+    {
+     "answer": "SOLE",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 13623,
+     "level_role": "target"
+    },
+    {
+     "answer": "LONE",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12869,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LENS",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 6312,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUE",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 12135,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1514,
+    1515,
+    1526,
+    7046,
+    1652,
+    3736,
+    4161,
+    4240,
+    4241,
+    4294,
+    5608,
+    5618,
+    5844,
+    5865,
+    6742,
+    6435
+   ]
+  },
+  {
+   "puzzle_id": 1050023,
+   "cefr": "C1",
+   "wheel": "EEUSRDI",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6706,
+   "words": [
+    {
+     "answer": "RESIDUE",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13401,
+     "level_role": "target"
+    },
+    {
+     "answer": "RESIDE",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13399,
+     "level_role": "target"
+    },
+    {
+     "answer": "REED",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 13360,
+     "level_role": "target"
+    },
+    {
+     "answer": "DESIRE",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 3583,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SIR",
+     "row": 4,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 9440,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1949,
+    2055,
+    7160,
+    2232,
+    4984,
+    5166,
+    5168,
+    5178,
+    5222,
+    5349,
+    5350,
+    5462,
+    5844,
+    5896,
+    6435,
+    508,
+    6438
+   ]
+  },
+  {
+   "puzzle_id": 1050024,
+   "cefr": "C1",
+   "wheel": "TAANEDM",
+   "rows": 5,
+   "cols": 8,
+   "quality": 0.6604,
+   "words": [
+    {
+     "answer": "MANDATE",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12905,
+     "level_role": "target"
+    },
+    {
+     "answer": "AMEND",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 11652,
+     "level_role": "target"
+    },
+    {
+     "answer": "MEAN",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 6654,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MATE",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 6631,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MEAT",
+     "row": 0,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 6670,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    762,
+    782,
+    1890,
+    1904,
+    193,
+    7127,
+    2267,
+    2357,
+    3767,
+    3792,
+    7597,
+    3875,
+    4060,
+    4087,
+    4111,
+    5973,
+    5974,
+    5986,
+    5990,
+    6017,
+    6018
+   ]
+  },
+  {
+   "puzzle_id": 1050025,
+   "cefr": "C1",
+   "wheel": "TDCVERI",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6604,
+   "words": [
+    {
+     "answer": "VERDICT",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 1044,
+     "level_role": "target"
+    },
+    {
+     "answer": "EVICT",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12395,
+     "level_role": "target"
+    },
+    {
+     "answer": "CITE",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 11940,
+     "level_role": "target"
+    },
+    {
+     "answer": "DIRE",
+     "row": 3,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12236,
+     "level_role": "target"
+    },
+    {
+     "answer": "VICE",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11124,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1815,
+    2055,
+    2057,
+    2081,
+    2084,
+    2159,
+    2160,
+    2163,
+    2220,
+    228,
+    3225,
+    4984,
+    5164,
+    5166,
+    5168,
+    5181,
+    6114,
+    482,
+    6132,
+    485,
+    514
+   ]
+  },
+  {
+   "puzzle_id": 1050026,
+   "cefr": "C1",
+   "wheel": "IEVAGTN",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6553,
+   "words": [
+    {
+     "answer": "VINTAGE",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13903,
+     "level_role": "target"
+    },
+    {
+     "answer": "NAIVE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13008,
+     "level_role": "target"
+    },
+    {
+     "answer": "VENT",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13888,
+     "level_role": "target"
+    },
+    {
+     "answer": "NEAT",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 7027,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TAN",
+     "row": 3,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 10296,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    672,
+    677,
+    782,
+    783,
+    2267,
+    2832,
+    2849,
+    2882,
+    2886,
+    7371,
+    2894,
+    2895,
+    4075,
+    4111,
+    5962,
+    5986,
+    6017,
+    482,
+    6128,
+    6452,
+    6459,
+    8166,
+    6471,
+    514,
+    515,
+    8180
+   ]
+  },
+  {
+   "puzzle_id": 1050027,
+   "cefr": "C1",
+   "wheel": "RELSDEN",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6553,
+   "words": [
+    {
+     "answer": "SLENDER",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13593,
+     "level_role": "target"
+    },
+    {
+     "answer": "ELDER",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12326,
+     "level_role": "target"
+    },
+    {
+     "answer": "REED",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13360,
+     "level_role": "target"
+    },
+    {
+     "answer": "LENS",
+     "row": 5,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 6312,
+     "level_role": "lower"
+    },
+    {
+     "answer": "DEN",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12177,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1949,
+    1984,
+    233,
+    2357,
+    3649,
+    4093,
+    4984,
+    5349,
+    5350,
+    5366,
+    5561
+   ]
+  },
+  {
+   "puzzle_id": 1050028,
+   "cefr": "C1",
+   "wheel": "STNDEIY",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6553,
+   "words": [
+    {
+     "answer": "DENSITY",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12184,
+     "level_role": "target"
+    },
+    {
+     "answer": "DEITY",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12173,
+     "level_role": "target"
+    },
+    {
+     "answer": "DINE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12232,
+     "level_role": "target"
+    },
+    {
+     "answer": "DEN",
+     "row": 4,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 12177,
+     "level_role": "lower"
+    },
+    {
+     "answer": "NEST",
+     "row": 2,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 755,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    199,
+    203,
+    2055,
+    2057,
+    2245,
+    228,
+    2357,
+    318,
+    4111,
+    5366,
+    5385,
+    5462,
+    7979,
+    5497,
+    5498,
+    6017,
+    6018,
+    6114,
+    6115,
+    482,
+    6128,
+    6129,
+    8217,
+    536,
+    6718
+   ]
+  },
+  {
+   "puzzle_id": 1050029,
+   "cefr": "C1",
+   "wheel": "LVAAYRC",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6502,
+   "words": [
+    {
+     "answer": "CAVALRY",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11894,
+     "level_role": "target"
+    },
+    {
+     "answer": "LARVA",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 12831,
+     "level_role": "target"
+    },
+    {
+     "answer": "ARC",
+     "row": 6,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11688,
+     "level_role": "target"
+    },
+    {
+     "answer": "LAVA",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 6226,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CRY",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 3294,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1335,
+    7002,
+    3608,
+    4933,
+    6465
+   ]
+  },
+  {
+   "puzzle_id": 1050030,
+   "cefr": "C1",
+   "wheel": "OGILSNC",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6502,
+   "words": [
+    {
+     "answer": "CLOSING",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11968,
+     "level_role": "target"
+    },
+    {
+     "answer": "SLING",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 13596,
+     "level_role": "target"
+    },
+    {
+     "answer": "ICON",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12691,
+     "level_role": "target"
+    },
+    {
+     "answer": "CON",
+     "row": 4,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 12026,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SIN",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13566,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    7005,
+    1513,
+    7016,
+    1545,
+    7371,
+    7512,
+    3699,
+    3725,
+    3726,
+    3731,
+    4232,
+    441,
+    5490,
+    5589,
+    5608,
+    5609
+   ]
+  },
+  {
+   "puzzle_id": 1050031,
+   "cefr": "C1",
+   "wheel": "ARHECVI",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.6429,
+   "words": [
+    {
+     "answer": "ARCHIVE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11694,
+     "level_role": "target"
+    },
+    {
+     "answer": "CHAIR",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 11904,
+     "level_role": "target"
+    },
+    {
+     "answer": "HEIR",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 12647,
+     "level_role": "target"
+    },
+    {
+     "answer": "ARC",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 11688,
+     "level_role": "target"
+    },
+    {
+     "answer": "VICE",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 11124,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    589,
+    590,
+    598,
+    689,
+    835,
+    1335,
+    1341,
+    1357,
+    1381,
+    2248,
+    2253,
+    2415,
+    273,
+    7401,
+    3073,
+    3088,
+    3112,
+    3138,
+    3225,
+    4883,
+    4935,
+    5164,
+    5165,
+    515
+   ]
+  },
+  {
+   "puzzle_id": 1050032,
+   "cefr": "C1",
+   "wheel": "RAHNOCM",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.6369,
+   "words": [
+    {
+     "answer": "MONARCH",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12979,
+     "level_role": "target"
+    },
+    {
+     "answer": "MANOR",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12913,
+     "level_role": "target"
+    },
+    {
+     "answer": "NORM",
+     "row": 5,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 13021,
+     "level_role": "target"
+    },
+    {
+     "answer": "RAM",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 13331,
+     "level_role": "target"
+    },
+    {
+     "answer": "CON",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12026,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    757,
+    834,
+    835,
+    845,
+    1315,
+    1335,
+    1425,
+    1563,
+    181,
+    3032,
+    275,
+    3172,
+    3792,
+    3810,
+    7621,
+    4152,
+    4912
+   ]
+  },
+  {
+   "puzzle_id": 1050033,
+   "cefr": "C1",
+   "wheel": "FROCMNO",
+   "rows": 6,
+   "cols": 7,
+   "quality": 0.6369,
+   "words": [
+    {
+     "answer": "CONFORM",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12043,
+     "level_role": "target"
+    },
+    {
+     "answer": "NORM",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13021,
+     "level_role": "target"
+    },
+    {
+     "answer": "MOOR",
+     "row": 5,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12984,
+     "level_role": "target"
+    },
+    {
+     "answer": "ROOM",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 8907,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CON",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 12026,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    181,
+    2736,
+    2752,
+    2800,
+    3986,
+    4152,
+    5199
+   ]
+  },
+  {
+   "puzzle_id": 1050034,
+   "cefr": "C1",
+   "wheel": "NPASTAE",
+   "rows": 7,
+   "cols": 5,
+   "quality": 0.7086,
+   "words": [
+    {
+     "answer": "PEASANT",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13107,
+     "level_role": "target"
+    },
+    {
+     "answer": "SPAN",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13639,
+     "level_role": "target"
+    },
+    {
+     "answer": "APT",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11683,
+     "level_role": "target"
+    },
+    {
+     "answer": "NEST",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 755,
+     "level_role": "lower"
+    },
+    {
+     "answer": "NEAT",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 7027,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TAN",
+     "row": 6,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 10296,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    782,
+    805,
+    2263,
+    2267,
+    4061,
+    4111,
+    4382,
+    4386,
+    4430,
+    4431,
+    7706,
+    7709,
+    4453,
+    378,
+    7724,
+    4518,
+    5330,
+    5336,
+    5385,
+    5559,
+    5631,
+    5735,
+    5977,
+    5978,
+    5986,
+    6017
+   ]
+  },
+  {
+   "puzzle_id": 1050035,
+   "cefr": "C1",
+   "wheel": "OIRNEPE",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6956,
+   "words": [
+    {
+     "answer": "PIONEER",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13153,
+     "level_role": "target"
+    },
+    {
+     "answer": "PRONE",
+     "row": 5,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 13263,
+     "level_role": "target"
+    },
+    {
+     "answer": "PEER",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13112,
+     "level_role": "target"
+    },
+    {
+     "answer": "ION",
+     "row": 2,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 12796,
+     "level_role": "target"
+    },
+    {
+     "answer": "PIER",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13142,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIPE",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 8856,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    316,
+    4152,
+    4241,
+    363,
+    7686,
+    4467,
+    378,
+    4485,
+    384,
+    4556,
+    4557,
+    4752,
+    7878,
+    5176,
+    5204
+   ]
+  },
+  {
+   "puzzle_id": 1050036,
+   "cefr": "C1",
+   "wheel": "OPTMAIL",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.6803,
+   "words": [
+    {
+     "answer": "OPTIMAL",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13060,
+     "level_role": "target"
+    },
+    {
+     "answer": "OMIT",
+     "row": 3,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13053,
+     "level_role": "target"
+    },
+    {
+     "answer": "APT",
+     "row": 4,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 11683,
+     "level_role": "target"
+    },
+    {
+     "answer": "LAP",
+     "row": 4,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 6199,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LOT",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 6476,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TAIL",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 10274,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    688,
+    905,
+    6855,
+    3574,
+    3693,
+    3700,
+    50,
+    3806,
+    7597,
+    7668,
+    4232,
+    7681,
+    4377,
+    4381,
+    7709,
+    4555,
+    4564,
+    4588,
+    4653,
+    5977,
+    6130,
+    6144,
+    6161
+   ]
+  },
+  {
+   "puzzle_id": 1050037,
+   "cefr": "C1",
+   "wheel": "ELZGEAL",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.7697,
+   "words": [
+    {
+     "answer": "GAZELLE",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12566,
+     "level_role": "target"
+    },
+    {
+     "answer": "ALLEGE",
+     "row": 4,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11630,
+     "level_role": "target"
+    },
+    {
+     "answer": "GALL",
+     "row": 3,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 4991,
+     "level_role": "target"
+    },
+    {
+     "answer": "GLEE",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 5101,
+     "level_role": "lower"
+    },
+    {
+     "answer": "GAZE",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 5024,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LAG",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12824,
+     "level_role": "lower"
+    },
+    {
+     "answer": "GEL",
+     "row": 4,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12568,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    672,
+    704,
+    2252,
+    2857,
+    3636,
+    3637
+   ]
+  },
+  {
+   "puzzle_id": 1050038,
+   "cefr": "C1",
+   "wheel": "ORUCTRP",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.7595,
+   "words": [
+    {
+     "answer": "CORRUPT",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 12094,
+     "level_role": "target"
+    },
+    {
+     "answer": "COURT",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12103,
+     "level_role": "target"
+    },
+    {
+     "answer": "COUP",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 12101,
+     "level_role": "target"
+    },
+    {
+     "answer": "OPT",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13057,
+     "level_role": "target"
+    },
+    {
+     "answer": "PORT",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 7918,
+     "level_role": "lower"
+    },
+    {
+     "answer": "ROT",
+     "row": 3,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 13442,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CUT",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 3348,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1745,
+    1830,
+    1854,
+    4295,
+    4298,
+    4653,
+    4659,
+    4752,
+    4854,
+    6161,
+    6172
+   ]
+  },
+  {
+   "puzzle_id": 1050039,
+   "cefr": "C1",
+   "wheel": "NCOAIGT",
+   "rows": 8,
+   "cols": 8,
+   "quality": 0.7449,
+   "words": [
+    {
+     "answer": "COATING",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 11976,
+     "level_role": "target"
+    },
+    {
+     "answer": "ACTING",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 11594,
+     "level_role": "target"
+    },
+    {
+     "answer": "ICON",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12691,
+     "level_role": "target"
+    },
+    {
+     "answer": "ION",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 12796,
+     "level_role": "target"
+    },
+    {
+     "answer": "ACTION",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 1206,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TAN",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 10296,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TON",
+     "row": 5,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 10593,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    600,
+    680,
+    782,
+    783,
+    1315,
+    1368,
+    1536,
+    1545,
+    7046,
+    2832,
+    2886,
+    7371,
+    2920,
+    3438,
+    4163,
+    7668,
+    5962,
+    6128
+   ]
+  },
+  {
+   "puzzle_id": 1050040,
+   "cefr": "C1",
+   "wheel": "VSEOEBR",
+   "rows": 8,
+   "cols": 8,
+   "quality": 0.8172,
+   "words": [
+    {
+     "answer": "OBSERVE",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 7194,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SEVER",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13521,
+     "level_role": "target"
+    },
+    {
+     "answer": "ROBE",
+     "row": 4,
+     "col": 4,
+     "direction": "across",
+     "sense_id": 13434,
+     "level_role": "target"
+    },
+    {
+     "answer": "SOBER",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13613,
+     "level_role": "target"
+    },
+    {
+     "answer": "VERSE",
+     "row": 0,
+     "col": 7,
+     "direction": "down",
+     "sense_id": 1046,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SERVE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 881,
+     "level_role": "lower"
+    },
+    {
+     "answer": "BORE",
+     "row": 4,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 2145,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SORE",
+     "row": 7,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 9643,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    116,
+    1049,
+    2448,
+    7686,
+    4327,
+    5188,
+    5205,
+    5349,
+    5575,
+    6743
+   ]
+  },
+  {
+   "puzzle_id": 1050041,
+   "cefr": "C1",
+   "wheel": "LARVEMO",
+   "rows": 7,
+   "cols": 8,
+   "quality": 0.8089,
+   "words": [
+    {
+     "answer": "REMOVAL",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 13378,
+     "level_role": "target"
+    },
+    {
+     "answer": "MARVEL",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12927,
+     "level_role": "target"
+    },
+    {
+     "answer": "MORALE",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 12987,
+     "level_role": "target"
+    },
+    {
+     "answer": "REALM",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 312,
+     "level_role": "target"
+    },
+    {
+     "answer": "RAM",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 13331,
+     "level_role": "target"
+    },
+    {
+     "answer": "ORE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13063,
+     "level_role": "target"
+    },
+    {
+     "answer": "MOVER",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 6925,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LAME",
+     "row": 5,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 6175,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    845,
+    2253,
+    2415,
+    3745,
+    3747,
+    3789,
+    7586,
+    3844,
+    7626,
+    3989,
+    3991,
+    4023,
+    4268,
+    4325,
+    4327,
+    404,
+    5195
+   ]
+  },
+  {
+   "puzzle_id": 1050042,
+   "cefr": "C1",
+   "wheel": "IABSELN",
+   "rows": 7,
+   "cols": 7,
+   "quality": 0.7993,
+   "words": [
+    {
+     "answer": "LESBIAN",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12842,
+     "level_role": "target"
+    },
+    {
+     "answer": "BIAS",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 11785,
+     "level_role": "target"
+    },
+    {
+     "answer": "ALIEN",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11625,
+     "level_role": "target"
+    },
+    {
+     "answer": "BAIL",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 11752,
+     "level_role": "target"
+    },
+    {
+     "answer": "LEAN",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 6264,
+     "level_role": "target"
+    },
+    {
+     "answer": "SIN",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13566,
+     "level_role": "lower"
+    },
+    {
+     "answer": "BAN",
+     "row": 4,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 1824,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LENS",
+     "row": 6,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 6312,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    543,
+    695,
+    1011,
+    1016,
+    1034,
+    1096,
+    45,
+    3563,
+    3582,
+    3672,
+    3694,
+    4058,
+    5248,
+    5253,
+    5330,
+    5331,
+    8000
+   ]
+  },
+  {
+   "puzzle_id": 1050043,
+   "cefr": "C1",
+   "wheel": "RLECSUT",
+   "rows": 8,
+   "cols": 8,
+   "quality": 0.7839,
+   "words": [
+    {
+     "answer": "CLUSTER",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11970,
+     "level_role": "target"
+    },
+    {
+     "answer": "SECT",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13496,
+     "level_role": "target"
+    },
+    {
+     "answer": "CULT",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 12139,
+     "level_role": "target"
+    },
+    {
+     "answer": "CREST",
+     "row": 2,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 12122,
+     "level_role": "target"
+    },
+    {
+     "answer": "LURE",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 12891,
+     "level_role": "target"
+    },
+    {
+     "answer": "RESULT",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 8774,
+     "level_role": "lower"
+    },
+    {
+     "answer": "RUST",
+     "row": 5,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 13451,
+     "level_role": "lower"
+    },
+    {
+     "answer": "CURL",
+     "row": 4,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 3322,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    1526,
+    1839,
+    7102,
+    7105,
+    1856,
+    1867,
+    1874,
+    1875,
+    6735,
+    3658,
+    5121,
+    5228,
+    5385,
+    5844,
+    5896,
+    6250,
+    6435,
+    6438
+   ]
+  },
+  {
+   "puzzle_id": 1050044,
+   "cefr": "C1",
+   "wheel": "MTAINAE",
+   "rows": 8,
+   "cols": 8,
+   "quality": 0.7799,
+   "words": [
+    {
+     "answer": "ANIMATE",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11662,
+     "level_role": "target"
+    },
+    {
+     "answer": "INMATE",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 12752,
+     "level_role": "target"
+    },
+    {
+     "answer": "EMIT",
+     "row": 4,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 12345,
+     "level_role": "target"
+    },
+    {
+     "answer": "TIME",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 10545,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MATE",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 6631,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MEAN",
+     "row": 1,
+     "col": 7,
+     "direction": "down",
+     "sense_id": 6654,
+     "level_role": "lower"
+    },
+    {
+     "answer": "MEAT",
+     "row": 4,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 6670,
+     "level_role": "lower"
+    },
+    {
+     "answer": "NEAT",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 7027,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    688,
+    6814,
+    782,
+    783,
+    2267,
+    3485,
+    3779,
+    3792,
+    7597,
+    3923,
+    3931,
+    4060,
+    4111,
+    5973,
+    5974,
+    5986,
+    5990,
+    6017,
+    482,
+    6128
+   ]
+  },
+  {
+   "puzzle_id": 1050045,
+   "cefr": "C1",
+   "wheel": "EMARHCB",
+   "rows": 8,
+   "cols": 8,
+   "quality": 0.7799,
+   "words": [
+    {
+     "answer": "CHAMBER",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 11907,
+     "level_role": "target"
+    },
+    {
+     "answer": "BREACH",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 397,
+     "level_role": "target"
+    },
+    {
+     "answer": "AMBER",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 11648,
+     "level_role": "target"
+    },
+    {
+     "answer": "BRACE",
+     "row": 6,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 11822,
+     "level_role": "target"
+    },
+    {
+     "answer": "ARC",
+     "row": 1,
+     "col": 7,
+     "direction": "down",
+     "sense_id": 11688,
+     "level_role": "target"
+    },
+    {
+     "answer": "RAM",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13331,
+     "level_role": "target"
+    },
+    {
+     "answer": "BARE",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 1843,
+     "level_role": "lower"
+    },
+    {
+     "answer": "HERB",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 5450,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    589,
+    590,
+    598,
+    835,
+    845,
+    996,
+    1030,
+    1033,
+    1035,
+    1190,
+    1289,
+    1335,
+    1341,
+    1425,
+    1800,
+    1807,
+    2248,
+    2253,
+    2415,
+    3032,
+    7401,
+    275,
+    3088,
+    3112,
+    3810,
+    7586,
+    4883,
+    4935
+   ]
+  },
+  {
+   "puzzle_id": 1050046,
+   "cefr": "C1",
+   "wheel": "TIAVLRU",
+   "rows": 9,
+   "cols": 9,
+   "quality": 0.7716,
+   "words": [
+    {
+     "answer": "VIRTUAL",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13912,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIVAL",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 257,
+     "level_role": "target"
+    },
+    {
+     "answer": "VAULT",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 13874,
+     "level_role": "target"
+    },
+    {
+     "answer": "VITAL",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 11168,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TRAIL",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 10664,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TRIAL",
+     "row": 4,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 1016,
+     "level_role": "lower"
+    },
+    {
+     "answer": "TAIL",
+     "row": 8,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 10274,
+     "level_role": "lower"
+    },
+    {
+     "answer": "RITUAL",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 8864,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    689,
+    859,
+    3662,
+    4898,
+    4924,
+    515,
+    8185
+   ]
+  },
+  {
+   "puzzle_id": 1050047,
+   "cefr": "C1",
+   "wheel": "PTRUOSE",
+   "rows": 7,
+   "cols": 8,
+   "quality": 0.7667,
+   "words": [
+    {
+     "answer": "POSTURE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13211,
+     "level_role": "target"
+    },
+    {
+     "answer": "SETUP",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 887,
+     "level_role": "target"
+    },
+    {
+     "answer": "OPUS",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "sense_id": 13061,
+     "level_role": "target"
+    },
+    {
+     "answer": "OPT",
+     "row": 4,
+     "col": 5,
+     "direction": "across",
+     "sense_id": 13057,
+     "level_role": "target"
+    },
+    {
+     "answer": "ORE",
+     "row": 4,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13063,
+     "level_role": "target"
+    },
+    {
+     "answer": "STORE",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 9926,
+     "level_role": "lower"
+    },
+    {
+     "answer": "PROSE",
+     "row": 6,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 827,
+     "level_role": "lower"
+    },
+    {
+     "answer": "SPOT",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "sense_id": 9761,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    2418,
+    2438,
+    4295,
+    4296,
+    4298,
+    4305,
+    4485,
+    7724,
+    4518,
+    4597,
+    4633,
+    4638,
+    4649,
+    392,
+    4653,
+    4659,
+    4752,
+    4846,
+    4851,
+    4854,
+    5121,
+    5204,
+    5205,
+    7909,
+    5214,
+    7914,
+    5385,
+    5615,
+    5617,
+    5621,
+    5622,
+    5678,
+    5686,
+    5735,
+    5760,
+    5844,
+    5876,
+    5896,
+    6141,
+    6161,
+    6172,
+    6250,
+    6427,
+    6435,
+    6438
+   ]
+  },
+  {
+   "puzzle_id": 1050048,
+   "cefr": "C1",
+   "wheel": "DPIEESR",
+   "rows": 9,
+   "cols": 9,
+   "quality": 0.7623,
+   "words": [
+    {
+     "answer": "PRESIDE",
+     "row": 5,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 13244,
+     "level_role": "target"
+    },
+    {
+     "answer": "RESIDE",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 13399,
+     "level_role": "target"
+    },
+    {
+     "answer": "PIER",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 13142,
+     "level_role": "target"
+    },
+    {
+     "answer": "PEER",
+     "row": 3,
+     "col": 8,
+     "direction": "down",
+     "sense_id": 13112,
+     "level_role": "target"
+    },
+    {
+     "answer": "DIRE",
+     "row": 3,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 12236,
+     "level_role": "target"
+    },
+    {
+     "answer": "REED",
+     "row": 5,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13360,
+     "level_role": "target"
+    },
+    {
+     "answer": "DESIRE",
+     "row": 2,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 3583,
+     "level_role": "lower"
+    },
+    {
+     "answer": "RIPE",
+     "row": 7,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 8856,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    195,
+    1949,
+    2055,
+    2077,
+    7197,
+    4467,
+    4485,
+    384,
+    4731,
+    4984,
+    5166,
+    5168,
+    5176,
+    5178,
+    5349,
+    5350,
+    5462,
+    7982,
+    5495,
+    5655,
+    5664
+   ]
+  },
+  {
+   "puzzle_id": 1050049,
+   "cefr": "C1",
+   "wheel": "SNLTEOV",
+   "rows": 8,
+   "cols": 7,
+   "quality": 0.7622,
+   "words": [
+    {
+     "answer": "SOLVENT",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 9617,
+     "level_role": "lower"
+    },
+    {
+     "answer": "ONSET",
+     "row": 3,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13055,
+     "level_role": "target"
+    },
+    {
+     "answer": "VEST",
+     "row": 3,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 13894,
+     "level_role": "target"
+    },
+    {
+     "answer": "VENT",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 13888,
+     "level_role": "target"
+    },
+    {
+     "answer": "SOLE",
+     "row": 5,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 13623,
+     "level_role": "target"
+    },
+    {
+     "answer": "NEST",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 755,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LONE",
+     "row": 1,
+     "col": 3,
+     "direction": "across",
+     "sense_id": 12869,
+     "level_role": "lower"
+    },
+    {
+     "answer": "LOT",
+     "row": 5,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 6476,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    3653,
+    6735,
+    3658,
+    3736,
+    3738,
+    3745,
+    4111,
+    4161,
+    4163,
+    4164,
+    4175,
+    4241,
+    4326,
+    5385,
+    5545,
+    5596,
+    5608,
+    5757,
+    5769,
+    6017,
+    6141,
+    6152,
+    6153,
+    514,
+    6524
+   ]
+  },
+  {
+   "puzzle_id": 1050050,
+   "cefr": "C1",
+   "wheel": "DRIEABG",
+   "rows": 9,
+   "cols": 9,
+   "quality": 0.7562,
+   "words": [
+    {
+     "answer": "BRIGADE",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 11837,
+     "level_role": "target"
+    },
+    {
+     "answer": "ABIDE",
+     "row": 2,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 11568,
+     "level_role": "target"
+    },
+    {
+     "answer": "BARGE",
+     "row": 3,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 11765,
+     "level_role": "target"
+    },
+    {
+     "answer": "RAID",
+     "row": 2,
+     "col": 5,
+     "direction": "across",
+     "sense_id": 13325,
+     "level_role": "target"
+    },
+    {
+     "answer": "DIRE",
+     "row": 4,
+     "col": 5,
+     "direction": "across",
+     "sense_id": 12236,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIG",
+     "row": 6,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 13427,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIDGE",
+     "row": 0,
+     "col": 8,
+     "direction": "down",
+     "sense_id": 8842,
+     "level_role": "lower"
+    },
+    {
+     "answer": "DEAR",
+     "row": 0,
+     "col": 5,
+     "direction": "across",
+     "sense_id": 3424,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    672,
+    673,
+    687,
+    689,
+    971,
+    972,
+    975,
+    996,
+    1000,
+    6892,
+    1035,
+    1036,
+    1045,
+    1051,
+    1088,
+    1090,
+    1103,
+    1190,
+    1192,
+    6927,
+    1202,
+    136,
+    1219,
+    1899,
+    2055,
+    2063,
+    2204,
+    2253,
+    2415,
+    2856,
+    2940,
+    2944,
+    7387,
+    3228,
+    403,
+    4897,
+    4938,
+    4984,
+    5162,
+    5166,
+    5168
+   ]
+  },
+  {
+   "puzzle_id": 1050051,
+   "cefr": "C1",
+   "wheel": "ROFENGI",
+   "rows": 8,
+   "cols": 7,
+   "quality": 0.7333,
+   "words": [
+    {
+     "answer": "FOREIGN",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 4834,
+     "level_role": "lower"
+    },
+    {
+     "answer": "REIGN",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "sense_id": 845,
+     "level_role": "target"
+    },
+    {
+     "answer": "FRINGE",
+     "row": 7,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 12545,
+     "level_role": "target"
+    },
+    {
+     "answer": "FORGE",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "sense_id": 12507,
+     "level_role": "target"
+    },
+    {
+     "answer": "RIG",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 13427,
+     "level_role": "target"
+    },
+    {
+     "answer": "EGO",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12322,
+     "level_role": "target"
+    },
+    {
+     "answer": "ORE",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 13063,
+     "level_role": "target"
+    },
+    {
+     "answer": "ION",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 12796,
+     "level_role": "target"
+    }
+   ],
+   "bonus_word_ids": [
+    246,
+    7298,
+    2660,
+    2662,
+    7302,
+    2665,
+    7318,
+    2718,
+    2736,
+    255,
+    7371,
+    2985,
+    2989,
+    3244,
+    42,
+    316,
+    4152,
+    4241,
+    5015,
+    5175
+   ]
+  },
+  {
+   "puzzle_id": 1050052,
+   "cefr": "C1",
+   "wheel": "TIEVPAC",
+   "rows": 9,
+   "cols": 7,
+   "quality": 0.7294,
+   "words": [
+    {
+     "answer": "CAPTIVE",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 2426,
+     "level_role": "lower"
+    },
+    {
+     "answer": "EVICT",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "sense_id": 12395,
+     "level_role": "target"
+    },
+    {
+     "answer": "CITE",
+     "row": 2,
+     "col": 6,
+     "direction": "down",
+     "sense_id": 11940,
+     "level_role": "target"
+    },
+    {
+     "answer": "APT",
+     "row": 5,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 11683,
+     "level_role": "target"
+    },
+    {
+     "answer": "EPIC",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "sense_id": 12376,
+     "level_role": "target"
+    },
+    {
+     "answer": "PAVE",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "sense_id": 7626,
+     "level_role": "lower"
+    },
+    {
+     "answer": "PACE",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "sense_id": 7483,
+     "level_role": "lower"
+    },
+    {
+     "answer": "VICE",
+     "row": 5,
+     "col": 5,
+     "direction": "down",
+     "sense_id": 11124,
+     "level_role": "lower"
+    }
+   ],
+   "bonus_word_ids": [
+    589,
+    600,
+    603,
+    805,
+    1327,
+    1368,
+    1381,
+    2267,
+    3225,
+    7709,
+    4453,
+    4518,
+    384,
+    4564,
+    5977,
+    5978,
+    5986,
+    482,
+    6130,
+    514,
+    515
    ]
   }
  ]

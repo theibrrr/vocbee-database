@@ -37,7 +37,13 @@ def word_spans(example: str, lang: str, lemma: str, form_used: str | None = None
       * fr: the word after an elision (l'eau → "eau");
       * tr, de, es: the whole token, suffixes included (yüzümü, Ankara'ya → whole word; decision 58/D4)."""
     if " " in lemma.strip():
-        return phrase_spans(example, lang, lemma)
+        sp = phrase_spans(example, lang, lemma)
+        if sp or not (form_used or "").strip():
+            return sp
+        # review of 2026-10-18: the analyser misses some forms (aynı fikirde olmadık, uygun olur); the recorded
+        # form_used, found as is in the sentence, is the span then
+        m = re.search(re.escape(form_used.strip()), example, re.IGNORECASE)
+        return [(m.start(), m.end())] if m else []
     fu = form_used.strip().lower() if form_used else None
     spans = []
     for m in _WORD.finditer(example):

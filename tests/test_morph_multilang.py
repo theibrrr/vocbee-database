@@ -75,6 +75,15 @@ class Turkish(unittest.TestCase):
         tr, en = load_language("tr"), load_language("en")
         fix = {"field": "example", "new_value": "Toplantıya gelmemesini saygısızlık addettiler.", "form_used": "addettiler"}
         self.assertEqual(check_fix(fix, {"pos": "verb"}, "addetmek", tr, en, ["A1", "C1"]), [])
+        for lemma, ex, fu in [("kaşık", "Çorbayı kaşıkla yavaşça karıştırdım.", "kaşıkla"),
+                              ("isabet", "İsabet oldu, ben de tam seni arayacaktım.", "İsabet"),
+                              ("ihtiyacı olmak", "Bu akşam senin yardımına ihtiyacım olacak.", "ihtiyacım olacak")]:
+            fix = {"field": "example", "new_value": ex, "form_used": fu}
+            self.assertEqual(check_fix(fix, {"pos": "noun"}, lemma, tr, en, ["A1"]), [], lemma)
+        fix = {"field": "example", "new_value": "Bu elbise düğün için uygun olur mu?", "form_used": "uygun olur"}
+        self.assertEqual(check_fix(fix, {"pos": "verb"}, "uygun olmak", tr, en, ["A1"]), [])
+        bad = {"field": "example", "new_value": "Çorbayı tabakla yavaşça karıştırdım.", "form_used": "tabakla"}
+        self.assertTrue(check_fix(bad, {"pos": "noun"}, "kaşık", tr, en, ["A1"]))
 
     def test_example_check(self):
         self.assertEqual(checks.check_example("Sabahları yüzümü soğuk suyla yıkarım.", lang="tr", lemma="yüz",

@@ -14,7 +14,8 @@ _TOKEN = re.compile(r"[^\W\d_]+(?:'[^\W\d_]+)?", re.UNICODE)
 
 
 def tokens(text: str) -> list[str]:
-    return [t.lower() for t in _TOKEN.findall(text)]
+    # "İ".lower() is "i" + a combining dot, so "İsabet" would never match "isabet" (review of 2026-10-18)
+    return [t.replace("İ", "i").lower() for t in _TOKEN.findall(text)]
 
 
 def word_count(text: str) -> int:

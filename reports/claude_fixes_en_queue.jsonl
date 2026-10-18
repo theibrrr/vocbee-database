@@ -1,0 +1,3 @@
+{"key": "founder:establish", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "the 'establish' meaning belongs to 'found'; 'founder' as a verb means to sink or fail", "source": "claude_review_queue"}
+{"key": "serving:tennis_delivery", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "the tennis meaning belongs to 'serve'; 'serving' is a portion of food", "source": "claude_review_queue"}
+{"key": "slack:slacken_off", "field": "example", "new_value": "The rope began to slack as the boat drifted closer.", "form_used": "slack", "severity": "error", "reason": "example used 'slackened', a different word", "source": "claude_review_queue"}

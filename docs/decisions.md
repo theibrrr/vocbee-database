@@ -341,6 +341,18 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **İlerleme:** `tools/progress.py [--watch N] [hedefler]` (salt okunur, API yok).
     - **Ölçek çalıştırması (2026-10-17):** EN C1 $2,05; TR A1–C1 $12,51 (9.759 kelime). Uyuşma EN %92,4, TR %91,7; elle kontrol EN 50/50, TR 48/50.
 
+66. **Claude incelemesi: TR hedef ve EN'in 1.1.0 sonrası anlamları** (kullanıcı isteği, 2026-10-18: "TR-EN C1 ve EN-TR A1–C1 tüm kelimeleri tek tek review edeceksin ve sorunlu olanların sorunlarını çözeceksin"). Bulgular: `docs/findings/claude_review_tr_en_2026-10-18.md`.
+    - **Yöntem:** Workflow aracı olmadığı için Claude Code alt ajanlarıyla çalışıldı (`tools/review/AGENT_REVIEW.md`, `AGENT_VERIFY.md`). Parti başına bir inceleyici ve şüpheci bir doğrulayıcı; ikisi de partinin tamamını okudu.
+      - Sonuçlar `<work>/results/<parti>.review|verify.json` dosyalarına yazıldı, `tools/review/merge_agent_results.py` ile birleştirildi ve `collect_review.py <hedef> <ana dil>` ile toplandı.
+      - Kurallar: TR için `RULES_tr.md` (TDK, fiil tanımı mastarla biter, İngilizce karşılık "to" + fiil); EN için `RULES.md` (C1 artık kapsamda).
+    - **EN kapsamı:** 1.1.0'da yayımlanmamış her anlam (`build_review_batches.py --new-vs`). 1.1.0'daki anlamlar zaten incelenmişti.
+    - **İnceleme kuyruğu:** export'a girmediği için normal partilerde görünmüyor. `tools/review/build_queue_batches.py` ile ayrı partiler oluşturulup ajanla karara bağlandı (`AGENT_QUEUE.md`). Düzeltme ve silmeler `apply-fixes` ile uygulandı, kuyruk satırları `review --import` ile kapatıldı (`apply_queue_decisions.py`).
+    - **Uygulanan düzeltmeler:**
+      - TR: 1.627 (`reports/claude_fixes_tr.jsonl`) + kuyruk 96 (`claude_fixes_tr_queue.jsonl`);
+      - EN: 261 (`claude_fixes_en_c1.jsonl`) + kuyruk 3 (`claude_fixes_en_queue.jsonl`).
+      - `run --redo` sonrasında bunlar da yeniden uygulanır (CLAUDE.md kural 7).
+    - **Kontrol düzeltmeleri:** TR türemiş fiil biçimleri, büyük İ, form_used geri dönüşü, bağlaçlarda tekrar, zeyrek kilidi (ayrıntı bulgu dosyasında).
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

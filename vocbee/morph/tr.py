@@ -9,6 +9,7 @@ dropped vowel of ağız → ağz-."""
 from __future__ import annotations
 
 import logging
+import threading
 from functools import lru_cache
 
 SOFT = {"p": "b", "ç": "c", "t": "d", "k": "ğ"}
@@ -31,19 +32,34 @@ def _analyzer():
         logging.disable(logging.NOTSET)
 
 
+_LOCK = threading.Lock()   # zeyrek is not thread-safe; the pipeline checks content from many threads
+
+
+class _ParseError(Exception):
+    pass
+
+
 @lru_cache(maxsize=200_000)
-def lemmas_of(token: str) -> frozenset[str]:
+def _lemmas_cached(token: str) -> frozenset[str]:
     a = _analyzer()
     if a is None:
         return frozenset()
-    prev = logging.root.manager.disable
-    logging.disable(logging.CRITICAL)
+    with _LOCK:
+        prev = logging.root.manager.disable
+        logging.disable(logging.CRITICAL)
+        try:
+            return frozenset(lower(x.dict_item.lemma) for x in a._parse(token))  # noqa: SLF001
+        except Exception as e:  # noqa: BLE001
+            raise _ParseError from e   # not cached: a failed parse must not stick as "unknown word"
+        finally:
+            logging.disable(prev)
+
+
+def lemmas_of(token: str) -> frozenset[str]:
     try:
-        return frozenset(lower(x.dict_item.lemma) for x in a._parse(lower(token)))  # noqa: SLF001
-    except Exception:  # noqa: BLE001
+        return _lemmas_cached(lower(token))
+    except _ParseError:
         return frozenset()
-    finally:
-        logging.disable(prev)
 
 
 def stems(lemma: str, pos: str | None = None) -> set[str]:
@@ -77,8 +93,8 @@ def is_form(token: str, lemma: str, pos: str | None = None) -> bool:
         # zeyrek reduces a derived verb to its root (adlandırdı → ad, adlanmak; never adlandırmak): accept when
         # the token is the lemma's stem + suffixes and every analysis root is a prefix of the lemma's stem
         # (gözlük for göz stays rejected: its root gözlük is not a prefix of göz)
-        stem = min(stems(w, pos), key=len)
-        return fallback and all(stem.startswith(min(stems(f), key=len)) for f in found)
+        own = stems(w, pos)
+        return fallback and all(any(o.startswith(r) for o in own for r in stems(f)) for f in found)
     # fallback (zeyrek missing or the word is unknown to it)
     return fallback
 

@@ -42,6 +42,27 @@ def _drop_sense(conn, sense_id: int, candidate_id: int | None, source: str) -> N
                      (source, candidate_id))
 
 
+def _form_used_ok(text: str, form_used: str, lemma: str, lang: str) -> bool:
+    """Review fallback (2026-10-18): the analyser misses some inflected or multiword forms (kaşıkla, evladını,
+    aynı fikirde olmadık, ihtiyacım olacak). Accept them when the reviewer's form_used is in the sentence and each
+    of its words starts with a stem of the matching lemma word."""
+    fu = checks.tokens(form_used)
+    parts = checks.tokens(lemma)
+    if not fu or len(fu) != len(parts) or " ".join(fu) not in " ".join(checks.tokens(text)):
+        return False
+    for f, l in zip(fu, parts):
+        if f == l:
+            continue
+        if lang == "tr":
+            from vocbee.morph import tr as tr_morph   # noqa: PLC0415
+            cands = tr_morph.stems(l)
+        else:
+            cands = {l[:max(3, len(l) - 2)]}
+        if not any(f.startswith(c) and len(f) - len(c) <= 8 for c in cands if len(c) >= 2):
+            return False
+    return True
+
+
 def check_fix(fix: dict, sense, lemma: str, target, native, levels: list[str]) -> list[str]:
     """Deterministic problems of one fix (empty list = OK)."""
     f, v = fix["field"], (fix.get("new_value") or "").strip()
@@ -53,6 +74,10 @@ def check_fix(fix: dict, sense, lemma: str, target, native, levels: list[str]) -
         lo, hi = example_length_for(target)   # Turkish 4–10 (decision 63), English 5–12
         p = (checks.check_example(v, lang=target.code, lemma=lemma, min_words=lo, max_words=hi)
              + checks.check_spelling(v, lang=target, lemma=lemma))
+        if sense["pos"] == "conjunction":   # correlative conjunctions repeat: hem … hem, ne … ne, ha … ha
+            p = [x for x in p if not x.startswith(f"example must contain the word '{lemma}' only once")]
+        if _form_used_ok(v, fix.get("form_used") or "", lemma, target.code):
+            p = [x for x in p if x != f"example must contain the word '{lemma}' (an inflected form is fine)"]
         if not p and hints.cloze(v, target.code, lemma, fix.get("form_used") or None) is None:
             p.append("no cloze could be made from the example")
         return p
