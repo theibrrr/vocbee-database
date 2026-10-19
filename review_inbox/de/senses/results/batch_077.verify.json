@@ -1,0 +1,140 @@
+{
+ "decisions": [
+  {
+   "key": "zurücklegen:travel_distance",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yol almak",
+   "alternatives": [
+    "kat etmek"
+   ],
+   "reason": "TDK writes 'kat etmek' separately; fix is correct."
+  },
+  {
+   "key": "zurücknehmen:take_back",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine verkaufte Ware vom Kunden wieder akzeptieren",
+   "reason": "Old definition described zurückbringen; new one matches Duden sense (take back sold goods) without the root 'nehmen'."
+  },
+  {
+   "key": "zurücknehmen:take_back",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Laden will die kaputte Jacke nicht zurücknehmen.",
+   "form_used": "zurücknehmen",
+   "reason": "Old example was really zurückbringen; new sentence is natural and fits the sense."
+  },
+  {
+   "key": "zurücknehmen:take_back",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "geri almak",
+   "alternatives": [
+    "iade almak"
+   ],
+   "reason": "'geri götürmek' means carry back; 'geri almak' fits the shop example."
+  },
+  {
+   "key": "zurücktreten:step_back",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "einen Schritt nach hinten machen",
+   "reason": "'rückwärts' shares the root of 'zurück'; new definition is clean."
+  },
+  {
+   "key": "zurückweisen:repel_attack",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Physical repelling is abwehren/zurückschlagen; this use of zurückweisen is rare and verbal rejection is covered by the sibling sense."
+  },
+  {
+   "key": "zusammenkommen:coincide_occur_together",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to come together",
+   "alternatives": [
+    "to accumulate",
+    "to pile up"
+   ],
+   "reason": "'to coincide' does not fit problems piling up; new primary and alternatives fit the example."
+  },
+  {
+   "key": "zusammenkommen:coincide_occur_together",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bir araya gelmek",
+   "alternatives": [
+    "birikmek"
+   ],
+   "reason": "'birikmek' fits accumulating problems better than 'birleşmek'."
+  },
+  {
+   "key": "zusammenziehen:move_in_together",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "aynı eve taşınmak",
+   "alternatives": [
+    "birlikte yaşamaya başlamak"
+   ],
+   "reason": "'birlikte yaşamak' is zusammenleben; 'aynı eve taşınmak' is the actual sense."
+  },
+  {
+   "key": "zustimmen:agree_consent",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "zustimmen is B1 (Goethe), not A1."
+  },
+  {
+   "key": "zweisprachig:bilingual",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass zum Beispiel Deutsch und Englisch beide vorkommen oder beherrscht werden",
+   "reason": "Old definition restricted to German/English, miscapitalized and used 'sprechend' (family of Sprache); new one is correct."
+  },
+  {
+   "key": "zünden:catch_fire",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach mehreren Versuchen zündete der Motor endlich.",
+   "form_used": "zündete",
+   "reason": "'wollte ... endlich zünden' is unnatural in the positive; new sentence is natural."
+  },
+  {
+   "key": "Änderung:change_modification",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Korrektur oder Umgestaltung, zum Beispiel an einem Text oder Plan",
+   "reason": "'Andersmachen' shares the root of ändern; new definition avoids it."
+  },
+  {
+   "key": "Ärger:anger_annoyance",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Sie konnte ihren Ärger über den Lärm kaum verbergen.",
+   "form_used": "Ärger",
+   "reason": "'großen Ärger haben' reads as the trouble sense; new example clearly shows the feeling."
+  },
+  {
+   "key": "Öffentlichkeit:public_visibility",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "public eye",
+   "alternatives": [
+    "public",
+    "public attention"
+   ],
+   "reason": "'publicity' means promotion; 'public eye' fits 'in der Öffentlichkeit bekannt'."
+  },
+  {
+   "key": "Öffnung:act_of_opening",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach der Öffnung der Grenze konnten sich die Familien wieder besuchen.",
+   "form_used": "Öffnung",
+   "reason": "'Bei der Öffnung der Tür' is stilted; 'Öffnung der Grenze' is a natural collocation for this sense."
+  }
+ ]
+}
