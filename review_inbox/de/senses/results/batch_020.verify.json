@@ -1,0 +1,139 @@
+{
+ "decisions": [
+  {
+   "key": "Käufer:buyer_person",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Person, die etwas gegen Bezahlung erwirbt",
+   "reason": "Original 'gegen Geld nimmt' is vague; new definition is clear and avoids the root kauf-."
+  },
+  {
+   "key": "Köchin:female_cook",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Basic job noun; B2 is clearly too high, A2 fits."
+  },
+  {
+   "key": "Kündigung:termination_of_contract",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Kündigung des Mietvertrags muss schriftlich erfolgen.",
+   "form_used": "Kündigung",
+   "reason": "Original example is a resignation; new example shows contract termination and fits 'termination'/'fesih'."
+  },
+  {
+   "key": "Kürzel:abbreviation",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Protokoll steht statt des vollen Namens nur sein Kürzel.",
+   "form_used": "Kürzel",
+   "reason": "'kurzes Kürzel' is redundant and leaks the root 'kurz'; new sentence is natural."
+  },
+  {
+   "key": "Ladung:cargo_load",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren oder Materialien, die ein Fahrzeug oder Tier transportiert",
+   "reason": "Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "Lager:storage_warehouse",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Warehouse is not A1 vocabulary; B1 is appropriate."
+  },
+  {
+   "key": "Lager:stock_inventory",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren, die für den Verkauf oder Gebrauch bereitliegen",
+   "reason": "Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "Lautstärke:volume_sound_level",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Maß dafür, wie kräftig ein Geräusch oder Musik zu hören ist",
+   "reason": "'Maß' must be capitalized and 'stark' shares the root of 'Lautstärke'."
+  },
+  {
+   "key": "Leben:biography",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Not a distinct sense; example uses ordinary 'life' and 'biyografi' does not fit it."
+  },
+  {
+   "key": "Lebensform:way_of_life",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Für viele junge Menschen ist die Wohngemeinschaft eine beliebte Lebensform.",
+   "form_used": "Lebensform",
+   "reason": "'Die digitale Lebensform' is unnatural; new example is natural and on-sense."
+  },
+  {
+   "key": "Lebensgeschichte:life_story",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "hayat hikâyesi",
+   "alternatives": [
+    "yaşam öyküsü"
+   ],
+   "reason": "TDK spelling is 'hikâye'."
+  },
+  {
+   "key": "Lebenslauf:course_of_life",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ihr Lebenslauf war von vielen Umzügen und Neuanfängen geprägt.",
+   "form_used": "Lebenslauf",
+   "reason": "Old example (a house) is unnatural for this sense; new example is natural."
+  },
+  {
+   "key": "Lebenslauf:course_of_life",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "course of life",
+   "alternatives": [
+    "life path"
+   ],
+   "reason": "'life story' is a narrative, not the course of a life; 'course of life' fits."
+  },
+  {
+   "key": "Lebensweg:life_path",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "path in life",
+   "alternatives": [
+    "life path"
+   ],
+   "reason": "Bare 'path' is too vague; 'path in life' is natural."
+  },
+  {
+   "key": "Lebzeit:lifetime",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden: used only in the fixed phrases 'zu/bei Lebzeiten'; singular headword not used on its own."
+  },
+  {
+   "key": "Lehrbuch:textbook",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein gedrucktes Werk, mit dem man in der Schule oder im Kurs lernt",
+   "reason": "Original definition contained 'Buch', a part of the compound."
+  },
+  {
+   "key": "Leine:dog_leash",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tasma kayışı",
+   "alternatives": [
+    "kayış"
+   ],
+   "reason": "'tasma' is the collar (Halsband in the example); 'tasma kayışı' is the leash."
+  }
+ ]
+}

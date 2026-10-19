@@ -1,0 +1,171 @@
+{
+ "decisions": [
+  {
+   "key": "Innenraum:interior_space",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der umschlossene Bereich eines Gebäudes, Fahrzeugs oder Behälters",
+   "reason": "'innerhalb' shares the root of 'innen'; new definition is clean and accurate"
+  },
+  {
+   "key": "Inschrift:inscription",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Text, der in Stein oder Metall gemeißelt oder geritzt ist",
+   "reason": "'geschrieben' is in the 'Schrift' family; new definition is correct"
+  },
+  {
+   "key": "Intelligenz:mental_ability",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "zekâ",
+   "alternatives": [],
+   "reason": "TDK spelling is 'zekâ'"
+  },
+  {
+   "key": "Interpunktion:punctuation_marks",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der richtige Gebrauch von Kommas und anderen Satzzeichen in Texten",
+   "reason": "'Punkten' shares the root; 'Satzzeichen' avoids it"
+  },
+  {
+   "key": "Isolation:state_of_being_isolated",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "soyutlanma",
+   "alternatives": [
+    "izolasyon",
+    "yalnızlık"
+   ],
+   "reason": "'soyutlanma' is the natural primary and fits the example"
+  },
+  {
+   "key": "Italiener:italian_person",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mann aus dem südeuropäischen Land mit der Hauptstadt Rom",
+   "reason": "original fits any southern European country; new one is precise"
+  },
+  {
+   "key": "Jahrtausend:thousand_years",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein sehr langer Zeitraum, zum Beispiel von 1001 bis 2000",
+   "reason": "'Jahrhunderten' contains 'Jahr'; new definition avoids it and stays clear"
+  },
+  {
+   "key": "Jahrzehnt:period_ten_years",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Zeitraum von 120 Monaten, zum Beispiel von 2010 bis 2019",
+   "reason": "'zehn' is part of the headword; new definition avoids it"
+  },
+  {
+   "key": "Jubiläum:anniversary_celebration",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yıl dönümü",
+   "alternatives": [],
+   "reason": "TDK writes 'yıl dönümü' as two words; consistent with Jahrestag"
+  },
+  {
+   "key": "Jude:jewish_person",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Person, die zur Gemeinschaft gehört, deren heilige Schrift die Tora ist",
+   "reason": "original definition also fits other Middle-Eastern religions; Tora is precise"
+  },
+  {
+   "key": "Jude:jewish_person",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mein Kollege ist Jude und feiert im Frühling das Pessachfest.",
+   "form_used": "Jude",
+   "reason": "'Der Jude aus unserer Nachbarschaft' is an othering label; predicative use is natural"
+  },
+  {
+   "key": "Judentum:jewish_religion",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Religion, deren wichtigste heilige Schrift die Tora ist",
+   "reason": "original fits any religion; Tora pins it down"
+  },
+  {
+   "key": "Jüdin:jewish_woman",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "C1 far too high for a basic word; B1 fits"
+  },
+  {
+   "key": "Jünger:disciple_follower",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "havari",
+   "alternatives": [
+    "mürit"
+   ],
+   "reason": "'havari' is the right word for Jesus's disciples in the example"
+  },
+  {
+   "key": "Jungtier:young_animal",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Lebewesen, das noch nicht ausgewachsen ist, zum Beispiel ein Kalb",
+   "reason": "'aus der Fauna' is stilted; new definition is simple and avoids the root"
+  },
+  {
+   "key": "Kaffee:coffee_beverage",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein heißes, dunkles Getränk aus gerösteten Bohnen",
+   "reason": "original also fits tea; new one is specific"
+  },
+  {
+   "key": "Kaiserin:female_emperor",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "should match Kaiser (B1); C1 too high"
+  },
+  {
+   "key": "Kampf:fight_struggle",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "A1 is clearly wrong for Kampf; B1 fits"
+  },
+  {
+   "key": "Kampf:sports_match",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "fight",
+   "alternatives": [
+    "bout",
+    "match"
+   ],
+   "reason": "'fight' is the natural English word for a boxing contest"
+  },
+  {
+   "key": "Kanzel:pulpit_church",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kürsü",
+   "alternatives": [
+    "vaaz kürsüsü"
+   ],
+   "reason": "'minber' is the mosque pulpit; 'kürsü' fits a church"
+  },
+  {
+   "key": "Kanzler:head_of_government",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "şansölye",
+   "alternatives": [
+    "başbakan"
+   ],
+   "reason": "'şansölye' is the standard Turkish term for the German chancellor"
+  }
+ ]
+}

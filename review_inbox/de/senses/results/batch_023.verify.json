@@ -1,0 +1,124 @@
+{
+ "decisions": [
+  {
+   "key": "Moment:point_in_time",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "an",
+   "alternatives": [
+    "şu an"
+   ],
+   "reason": "'an' is the dictionary equivalent of the noun; 'şu an' kept as alternative for 'im Moment'."
+  },
+  {
+   "key": "Motorrad:motorcycle",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein schnelles Fahrzeug auf zwei Reifen mit einem starken Antrieb",
+   "reason": "Old definition used 'Rädern' (root of the headword); new one avoids it and is correct."
+  },
+  {
+   "key": "Mund:body_part_mouth",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem Essen wische ich mir den Mund ab.",
+   "form_used": "Mund",
+   "reason": "'sich den Mund putzen' is odd; 'den Mund abwischen' is natural."
+  },
+  {
+   "key": "Muttersprache:native_language",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "ana dili",
+   "alternatives": [],
+   "reason": "TDK form is 'ana dili'."
+  },
+  {
+   "key": "Mühe:trouble_difficulty",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Es macht mir überhaupt keine Mühe, dir zu helfen.",
+   "form_used": "Mühe",
+   "reason": "'zur Mühe machen' is unidiomatic; 'keine Mühe machen' is natural and fits the trouble sense."
+  },
+  {
+   "key": "Münchner:from_munich",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Münih",
+   "alternatives": [
+    "Münihli"
+   ],
+   "reason": "Adjective in 'Münchner Theater' is 'Münih'; consistent with Moskauer."
+  },
+  {
+   "key": "Nachbarschaft:neighborly_relations",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "neighborly relations",
+   "alternatives": [
+    "neighborliness"
+   ],
+   "reason": "'neighborhood' duplicates the area sibling; relationship sense is better rendered as 'neighborly relations'."
+  },
+  {
+   "key": "Nachbarschaft:neighborly_relations",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wir pflegen mit allen im Haus eine gute Nachbarschaft.",
+   "form_used": "Nachbarschaft",
+   "reason": "'gute Nachbarschaft pflegen' clearly shows the relationship sense; natural sentence."
+  },
+  {
+   "key": "Nachdruck:emphasis",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "vurgu",
+   "alternatives": [
+    "ısrar"
+   ],
+   "reason": "'önem' is not an equivalent; 'ısrar' fits 'mit Nachdruck'."
+  },
+  {
+   "key": "Nachdruck:reprint",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yeniden baskı",
+   "alternatives": [
+    "tıpkıbasım"
+   ],
+   "reason": "'tıpkıbasım' means facsimile; 'yeniden baskı' is the general reprint."
+  },
+  {
+   "key": "Nachhinein:afterwards_retrospect",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden: occurs only in the fixed phrase 'im Nachhinein'."
+  },
+  {
+   "key": "Nacken:back_of_neck",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "neck",
+   "alternatives": [
+    "nape"
+   ],
+   "reason": "'neck' is the natural English for 'Mir tut der Nacken weh'; 'nape' rare."
+  },
+  {
+   "key": "Name:person_name",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Wort, mit dem man einen Menschen oder eine Sache bezeichnet",
+   "reason": "'nennen' is of the same word family as 'Name'; new definition is clean."
+  },
+  {
+   "key": "Narr:fool_jester",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Narr is not an A2 word; B2 is reasonable."
+  }
+ ]
+}

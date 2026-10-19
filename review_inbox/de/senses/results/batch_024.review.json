@@ -1,0 +1,15 @@
+{"batch": "batch_024", "reviewed": 150, "fixes": [
+  {"key": "Nomen:grammatical_noun", "field": "cefr", "new_value": "A2", "severity": "error", "reason": "Basic grammar term met in beginner German courses; C1 is far too high."},
+  {"key": "Nordwesten:compass_direction", "field": "definition", "new_value": "die Richtung schräg nach oben und links auf einer üblichen Karte", "severity": "error", "reason": "Definition used 'Norden', same root as the headword 'Nordwesten'."},
+  {"key": "Not:emergency_situation", "field": "example", "new_value": "Bei dem Sturm geriet das kleine Boot in Not.", "form_used": "Not", "severity": "improvement", "reason": "'leckschlagen' is a rare verb, too hard for a B1 example."},
+  {"key": "Note:banknote", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "'Note' for a banknote is chiefly Swiss/rare in Germany (Schein, Banknote); regional sense."},
+  {"key": "Nuss:hard_shelled_fruit", "field": "example", "new_value": "Im Herbst sammeln die Kinder Nüsse unter dem Baum.", "form_used": "Nüsse", "severity": "improvement", "reason": "'eine Nuss im Müsli' is unnatural; one would say 'Nüsse im Müsli'."},
+  {"key": "Ober:waiter", "field": "definition", "new_value": "ein Mann, der Gästen in einem Restaurant Essen und Getränke bringt", "severity": "error", "reason": "Definition started with lower-case noun 'mann' and lacked the article."},
+  {"key": "Offizier:military_officer", "field": "cefr", "new_value": "B2", "severity": "error", "reason": "Military rank term is not A2 vocabulary; B2 fits."},
+  {"key": "Oma:grandmother", "field": "translation_tr", "new_value": "büyükanne", "alternatives": ["anneanne", "babaanne"], "severity": "improvement", "reason": "Oma covers both grandmothers; 'anneanne' was missing beside 'babaanne'."},
+  {"key": "Order:purchase_request", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "'Order' as an order is commercial jargon only; a food order is 'Bestellung', the example is not idiomatic German."},
+  {"key": "Ordnung:rules_regulations", "field": "translation_tr", "new_value": "yönetmelik", "alternatives": ["kurallar", "düzen"], "severity": "improvement", "reason": "A set of rules (Hausordnung, Prüfungsordnung) is 'yönetmelik'; 'düzen' duplicated the tidiness sense."},
+  {"key": "Orkan:violent_storm", "field": "translation", "new_value": "hurricane", "alternatives": ["windstorm", "storm"], "severity": "improvement", "reason": "An Orkan is hurricane-force wind; 'gale' is a weaker storm (Sturm)."},
+  {"key": "Ost:east_direction", "field": "example", "new_value": "Nach der Wende trafen sich Menschen aus Ost und West.", "form_used": "Ost", "severity": "error", "reason": "Old example used 'Osten', a different headword, not 'Ost'."},
+  {"key": "Papa:father_dad", "field": "definition", "new_value": "ein Wort, mit dem Kinder ihren Vater nennen", "severity": "error", "reason": "'für es sorgt' is ungrammatical, and the definition missed the informal family-word sense."}
+]}

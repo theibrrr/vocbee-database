@@ -1,0 +1,21 @@
+{"decisions": [
+ {"key": "Lesebuch:reader_textbook", "field": "definition", "verdict": "accept", "new_value": "ein Band mit Geschichten und Gedichten für den Unterricht in der Schule", "reason": "Original contained 'Buch' (part of the compound); new definition is correct and family-free."},
+ {"key": "Lesebuch:reader_textbook", "field": "example", "verdict": "accept", "new_value": "In der zweiten Klasse hatten wir ein Lesebuch mit bunten Bildern.", "form_used": "Lesebuch", "reason": "A new reader every day is unnatural; new sentence is natural."},
+ {"key": "Lesestück:reading_passage", "field": "example", "verdict": "reject", "reason": "'besprecht ihr' is grammatical and acceptable; change is a matter of taste."},
+ {"key": "Lexikon:dictionary", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Duden marks Lexikon = Wörterbuch as veraltet; encyclopedia sense remains."},
+ {"key": "Licht:illumination", "field": "example", "verdict": "accept", "new_value": "Durch das große Fenster kommt viel Licht ins Zimmer.", "form_used": "Licht", "reason": "Old example showed the lamp sense and duplicated the sibling example."},
+ {"key": "Liebhaber:romantic_partner", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Liebhaber (lover) is not A2 vocabulary."},
+ {"key": "Liebhaber:romantic_partner", "field": "example", "verdict": "accept", "new_value": "In dem Roman hat die Gräfin einen heimlichen Liebhaber.", "form_used": "Liebhaber", "reason": "Introducing a Liebhaber to one's parents is unnatural; new example fits the sense."},
+ {"key": "Lied:song_music", "field": "definition", "verdict": "accept", "new_value": "ein kurzes Musikstück mit Text, das man singt", "reason": "'mit der Stimme macht' is clumsy; new definition is simple and correct."},
+ {"key": "Lippe:body_part_lip", "field": "example", "verdict": "accept", "new_value": "Er hat sich beim Essen auf die Lippe gebissen.", "form_used": "Lippe", "reason": "Wiping one lip is unnatural; new sentence is idiomatic."},
+ {"key": "Lizenz:official_permit", "field": "translation", "verdict": "accept", "new_value": "license", "alternatives": ["permit"], "reason": "American spelling required."},
+ {"key": "Lot:fate_destiny", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Fate is 'Los'; German 'Lot' does not mean fate."},
+ {"key": "Luftwaffe:air_force", "field": "definition", "verdict": "accept", "new_value": "Teil des Militärs eines Landes, der mit Flugzeugen kämpft", "reason": "Fixes lower-case noun 'teil' and wrong relative pronoun."},
+ {"key": "Made:maggot_larva", "field": "example", "verdict": "accept", "new_value": "In dem alten Apfel war eine kleine Made.", "form_used": "Made", "reason": "Maggots do not 'sich bilden'; new example is natural."},
+ {"key": "Mahl:meal_occasion", "field": "definition", "verdict": "accept", "new_value": "ein festliches Essen, oft mit vielen Gästen", "reason": "Mahl is the meal itself, not the occasion."},
+ {"key": "Mahlzeit:meal", "field": "definition", "verdict": "amend", "new_value": "das Essen, das man zum Beispiel morgens, mittags oder abends isst", "reason": "Original contained 'Zeit'; proposed 'gemeinsam' adds a wrong restriction (a meal need not be shared)."},
+ {"key": "Mama:mother", "field": "definition", "verdict": "amend", "new_value": "ein Wort, das Kinder für ihre Mutter benutzen", "reason": "Original was vague; 'mit dem Kinder ihre Mutter nennen' is unidiomatic, simpler phrasing used."},
+ {"key": "Mantel:book_cover", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Book cover is Schutzumschlag/Einband; Mantel in this sense is rare/technical, not learner vocabulary."},
+ {"key": "Manuskript:manuscript_for_publication", "field": "translation_tr", "verdict": "accept", "new_value": "taslak", "alternatives": ["müsvedde"], "reason": "'el yazması' suggests an old handwritten manuscript, not a text sent to a publisher."},
+ {"key": "Marine:marine_soldier", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "'der Marine' (US marine) is a rare anglicism, not B2 learner vocabulary."}
+]}

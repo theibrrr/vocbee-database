@@ -1,0 +1,14 @@
+{"decisions": [
+  {"key": "Kasten:cupboard_cabinet", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Kasten = Schrank is marked regional (southern German/Austrian/Swiss) in Duden; rules drop regional senses."},
+  {"key": "Kenntnis:knowledge_awareness", "field": "definition", "verdict": "accept", "new_value": "das Wissen über ein bestimmtes Thema oder eine Sache", "reason": "Original lower-case 'wissen' was ungrammatical; 'Wissen' is not of the kennen family."},
+  {"key": "Klamotte:clothing_garment", "field": "translation", "verdict": "accept", "new_value": "clothes", "alternatives": ["piece of clothing"], "reason": "Colloquial word; 'clothes' matches register and the plural example, 'garment' is formal."},
+  {"key": "Klavierspiel:piano_playing", "field": "definition", "verdict": "accept", "new_value": "das Musizieren auf einem Instrument mit schwarzen und weißen Tasten", "reason": "Noun phrase fits a noun headword; no Klavier/Spiel family words."},
+  {"key": "Kleid:dress_garment", "field": "definition", "verdict": "amend", "new_value": "ein Teil für Frauen oder Mädchen, bei dem Oberteil und Rock verbunden sind", "reason": "Real vagueness problem, but bare 'ein Stück' reads oddly; colloquial 'ein Teil' (garment) is natural and avoids Kleidung family."},
+  {"key": "Klippe:difficulty_hazard", "field": "example", "verdict": "accept", "new_value": "Das Projekt hat noch einige Klippen, die wir umschiffen müssen.", "form_used": "Klippen", "reason": "Natural collocation 'Klippen umschiffen'; 10 words, word used once."},
+  {"key": "Klischee:stereotyped_idea", "field": "translation", "verdict": "accept", "new_value": "stereotype", "alternatives": ["cliché"], "reason": "'cliché' is the direct common equivalent and was missing from the alternatives."},
+  {"key": "Klo:toilet_wc", "field": "definition", "verdict": "accept", "new_value": "umgangssprachliches Wort für Toilette", "reason": "Original was circular and awkward; register-marked synonym is clear and rule-compliant."},
+  {"key": "Klosett:toilet", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Klosett is dated (Duden: veraltend) and rarely met; covered by Klo/Toilette."},
+  {"key": "Knabe:boy_child", "field": "cefr", "verdict": "accept", "new_value": "C1", "reason": "Old-fashioned/literary word; B1 is too low."},
+  {"key": "Knoten:body_lump", "field": "translation_tr", "verdict": "accept", "new_value": "yumru", "alternatives": ["şişlik", "nodül"], "reason": "'beze' primarily means gland; 'yumru'/'nodül' fit a lump found by a doctor."},
+  {"key": "Knöchel:knuckle_of_finger", "field": "definition", "verdict": "amend", "new_value": "ein Gelenk am Finger, das man bei einer geballten Faust deutlich sieht", "reason": "Original used 'Knochen' (same root); 'Faustmachen' is not standard German, rephrased."}
+]}
