@@ -26,8 +26,9 @@ ap = argparse.ArgumentParser()
 ap.add_argument("target")
 ap.add_argument("out")
 ap.add_argument("--size", type=int, default=120)
-ap.add_argument("--native", default="en")
+ap.add_argument("--native", default="en", help="native languages, comma-separated (e.g. en,tr)")
 a = ap.parse_args()
+natives = [x for x in a.native.split(",") if x]
 cfg = load_config(target=a.target)
 prof = load_language(a.target, cfg.path("languages_dir"))
 lo, hi = example_length_for(prof)
@@ -38,7 +39,7 @@ ACTIVE = "EXISTS (SELECT 1 FROM lexemes l JOIN lexeme_sources ls USING(lexeme_id
 items, blocks = {}, []
 for r in c.execute("SELECT * FROM review_queue WHERE status='open' ORDER BY review_id"):
     p = json.loads(r["payload"])
-    if r["kind"] == "translation" and r["lang"] != a.native:
+    if r["kind"] == "translation" and r["lang"] not in natives:
         continue
     if r["kind"] == "sense":
         cand = c.execute("SELECT * FROM sense_candidates WHERE candidate_id=?", (r["entity_id"],)).fetchone()
@@ -61,8 +62,10 @@ for r in c.execute("SELECT * FROM review_queue WHERE status='open' ORDER BY revi
             continue
         d = c.execute("SELECT text FROM definitions WHERE sense_id=?", (s["sense_id"],)).fetchone()
         e = c.execute("SELECT text, form_used FROM examples WHERE sense_id=?", (s["sense_id"],)).fetchone()
-        tr = [x[0] for x in c.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? "
-                                      "ORDER BY is_primary DESC, rowid", (s["sense_id"], a.native))]
+        trs = {n: [x[0] for x in c.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? "
+                                           "ORDER BY is_primary DESC, rowid", (s["sense_id"], n))] for n in natives}
+        tr = trs[natives[0]]
+        gram = json.loads(s["grammar"]) if "grammar" in s.keys() and s["grammar"] else {}
         d, ex = (d[0] if d else ""), (e[0] if e else "")
         probs = []
         if d:
@@ -70,15 +73,21 @@ for r in c.execute("SELECT * FROM review_queue WHERE status='open' ORDER BY revi
             probs += checks.check_definition_form(d, pos=s["pos"], profile=prof)
         if ex:
             probs += checks.check_example(ex, lang=a.target, lemma=s["lemma"], min_words=lo, max_words=hi)
-        item = dict(review_id=r["review_id"], kind=r["kind"], lemma=s["lemma"], pos=s["pos"], sense_key=s["sense_key"],
-                    gloss=s["gloss"], cefr=s["cefr"], definition=d, example=ex, translations=tr, problems=probs,
-                    arbiter=p.get("arbiter"), a=p.get("a"), b=p.get("b"))
-        head = "CONTENT" if r["kind"] == "content" else "TRANSLATION"
+        item = dict(review_id=r["review_id"], kind=r["kind"], lang=r["lang"], lemma=s["lemma"], pos=s["pos"],
+                    sense_key=s["sense_key"], gloss=s["gloss"], cefr=s["cefr"], definition=d, example=ex,
+                    translations=tr, translations_by_lang=trs, gender=gram.get("gender", ""), problems=probs,
+                    arbiter=p.get("arbiter"), a=p.get("a"), b=p.get("b"), model=p.get("model"), hint=p.get("hint"))
+        head = {"content": "CONTENT", "translation": f"TRANSLATION ({r['lang']})",
+                "gender": "GENDER"}.get(r["kind"], r["kind"].upper())
         text = (f"[{r['review_id']}] {head}  {s['lemma']} ({s['pos']}, {s['cefr']})  {s['sense_key']}: {s['gloss']}\n"
-                f"  definition: {d}\n  example: {ex}\n  {a.native}: {' / '.join(tr) or '-'}\n"
-                f"  automatic check problems: {'; '.join(probs) or 'none'}")
+                f"  definition: {d}\n  example: {ex}\n"
+                + "".join(f"  {n}: {' / '.join(trs[n]) or '-'}\n" for n in natives)
+                + (f"  gender: {gram.get('gender') or '-'}\n" if gram.get("gender") or r["kind"] == "gender" else "")
+                + f"  automatic check problems: {'; '.join(probs) or 'none'}")
         if r["kind"] == "translation":
             text += f"\n  translator A: {p.get('a')}   translator B: {p.get('b')}"
+        if r["kind"] == "gender":
+            text += f"\n  model gender: {p.get('model')}   dictionary/article-count hint: {p.get('hint')}"
         text += f"\n  arbiter: {json.dumps(p.get('arbiter'), ensure_ascii=False)[:600]}"
     items[str(r["review_id"])] = item
     blocks.append(text)
