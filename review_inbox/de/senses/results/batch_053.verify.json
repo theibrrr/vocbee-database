@@ -1,0 +1,195 @@
+{
+ "decisions": [
+  {
+   "key": "euer:possessive_your_plural",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "zeigt, dass etwas mehreren Personen gehört, die man mit ihr anspricht",
+   "reason": "Original wrongly refers to 'du'; 'euer' belongs to plural 'ihr'. New definition is correct and gives no letters of the word away."
+  },
+  {
+   "key": "europäisch:european",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Avrupa",
+   "alternatives": [
+    "Avrupalı"
+   ],
+   "reason": "'Avrupa ülkeleri' fits the example; 'Avrupalı' is mainly for people."
+  },
+  {
+   "key": "evangelisch:protestant",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Protestan",
+   "alternatives": [],
+   "reason": "TDK capitalizes denomination names: 'Protestan'."
+  },
+  {
+   "key": "extrem:extreme_intense",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bei extremer Hitze solltest du viel Wasser trinken.",
+   "form_used": "extremer",
+   "reason": "Adjective sense now used attributively; natural, 8 words, form_used correct."
+  },
+  {
+   "key": "extrem:extreme_intense",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "extreme",
+   "alternatives": [
+    "extremely"
+   ],
+   "reason": "Adjective sense needs 'extreme' as primary; fits the new example."
+  },
+  {
+   "key": "exportieren:sell_abroad",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren in ein anderes Land verkaufen",
+   "reason": "Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "faktisch:actual_in_reality",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das neue Gesetz bedeutet ein faktisches Verbot für kleine Läden.",
+   "form_used": "faktisches",
+   "reason": "Old example was adverbial and duplicated the sibling sense; new one is attributive and natural."
+  },
+  {
+   "key": "faktisch:actual_in_reality",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "de facto",
+   "alternatives": [
+    "actual",
+    "effective"
+   ],
+   "reason": "'de facto ban' is the natural English for 'faktisches Verbot'; alternatives are valid."
+  },
+  {
+   "key": "fallen:fall_down",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Vorsicht, das Glas fällt gleich vom Tisch!",
+   "form_used": "fällt",
+   "reason": "Old example used separable 'hinfallen'; new example uses the headword itself, natural."
+  },
+  {
+   "key": "fallen lassen:drop_let_fall",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Pass auf, dass du das Glas nicht fallen lässt!",
+   "form_used": "fallen lässt",
+   "reason": "Old sentence 'sonst kannst du ... fallen lassen' is unidiomatic; new is natural."
+  },
+  {
+   "key": "fallenlassen:drop_let_fall",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Literal sense is only written separately ('fallen lassen'), which exists as sibling headword."
+  },
+  {
+   "key": "fassen:comprehend_understand",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ich kann einfach nicht fassen, dass der Urlaub schon vorbei ist.",
+   "form_used": "fassen",
+   "reason": "'nicht fassen können, dass ...' is the typical use; old example unnatural."
+  },
+  {
+   "key": "fatal:deadly_lethal",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "German 'fatal' means disastrous/embarrassing, not 'deadly' (tödlich); false friend."
+  },
+  {
+   "key": "fehlend:missing_absent",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die fehlenden Teile schicken wir Ihnen morgen nach.",
+   "form_used": "fehlenden",
+   "reason": "Predicative 'waren zwei Teile fehlend' is ungrammatical; new attributive example is natural."
+  },
+  {
+   "key": "fertigen:manufacture_produce",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren in einer Werkstatt oder Fabrik herstellen",
+   "reason": "Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "festnehmen:arrest_detain",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "als Polizei jemanden fangen und auf die Wache bringen",
+   "reason": "Old definition says the opposite (taking someone from the police); new one is correct and avoids 'nehmen'."
+  },
+  {
+   "key": "festnehmen:arrest_detain",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gözaltına almak",
+   "alternatives": [
+    "yakalamak",
+    "tutuklamak"
+   ],
+   "reason": "festnehmen = police custody = 'gözaltına almak'; 'tutuklamak' corresponds to verhaften."
+  },
+  {
+   "key": "feurig:burning_hot",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'feurig' is not used for hot temperature of food ('feurig heiß' is non-standard); sense invalid."
+  },
+  {
+   "key": "finster:sinister_menacing",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tekinsiz",
+   "alternatives": [
+    "ürkütücü",
+    "tehditkâr"
+   ],
+   "reason": "At most 3 alternatives allowed; 'kötücül' is the weakest fit."
+  },
+  {
+   "key": "fix:quick_fast",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "çabuk",
+   "alternatives": [
+    "hızlı"
+   ],
+   "reason": "'çabuk' fits finishing a task quickly; 'çevik' means agile."
+  },
+  {
+   "key": "fix:fixed_unchanging",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Termin für das Treffen ist jetzt fix.",
+   "form_used": "fix",
+   "reason": "'steht fix fest' is redundant; 'Der Termin ist jetzt fix' is natural."
+  },
+  {
+   "key": "flach:flat_level",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Norden des Landes ist die Landschaft ganz flach.",
+   "form_used": "flach",
+   "reason": "A wobbly table is 'nicht eben/gerade'; new landscape example is natural."
+  },
+  {
+   "key": "flehen:beg_plead",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Literary, emotional verb; B1 is clearly too low."
+  }
+ ]
+}

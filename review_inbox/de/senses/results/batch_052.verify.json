@@ -1,0 +1,20 @@
+{"decisions": [
+  {"key": "erhellen:clarify_explain", "field": "definition", "verdict": "accept", "new_value": "Zusammenhänge und Gründe verständlicher machen", "reason": "Noun at start must be capitalized."},
+  {"key": "erklären:declare_state", "field": "example", "verdict": "accept", "new_value": "Die Regierung hat für die ganze Region den Notstand erklärt.", "form_used": "erklärt", "reason": "Old example (war declared after an accident) was illogical; new one is natural and fits the sense."},
+  {"key": "erheben:voice_objection", "field": "definition", "verdict": "accept", "new_value": "eine Forderung, einen Vorwurf oder Protest offiziell äußern", "reason": "Old definition restated the example's object; new one covers the sense and has no family words."},
+  {"key": "erheben:voice_objection", "field": "translation_tr", "verdict": "accept", "new_value": "dile getirmek", "alternatives": ["ileri sürmek"], "reason": "Verb-level equivalent consistent with English 'to raise' and the broadened definition."},
+  {"key": "erheben:gather_data", "field": "translation_tr", "verdict": "accept", "new_value": "toplamak", "alternatives": ["derlemek"], "reason": "Primary should be the verb alone, not verb plus object."},
+  {"key": "erheblich:considerable_significant", "field": "example", "verdict": "accept", "new_value": "Der Sturm hat erhebliche Schäden an vielen Häusern verursacht.", "form_used": "erhebliche", "reason": "Attributive use matches the adjective translations; natural sentence."},
+  {"key": "erheblich:considerable_significant", "field": "translation_tr", "verdict": "accept", "new_value": "ciddi", "alternatives": ["önemli", "kayda değer", "büyük"], "reason": "'önemli ölçüde' is adverbial; 'ciddi' fits 'erhebliche Schäden'."},
+  {"key": "erliegen:fall_victim_to", "field": "translation", "verdict": "accept", "new_value": "to succumb", "alternatives": ["to give in", "to yield"], "reason": "Removes duplicate alternative; new alternatives fit 'der Versuchung erliegen'."},
+  {"key": "ernst:serious", "field": "example", "verdict": "accept", "new_value": "Warum bist du heute so ernst?", "form_used": "ernst", "reason": "More natural everyday sentence."},
+  {"key": "ernähren:feed_nourish", "field": "example", "verdict": "accept", "new_value": "Viele Vögel ernähren ihre Jungen mit Insekten.", "form_used": "ernähren", "reason": "Farmer feeding sheep daily is 'füttern'; new example is typical use."},
+  {"key": "erotisch:sexual_desire", "field": "game_eligible", "verdict": "accept", "new_value": "false", "reason": "Sexual meaning; unsuitable for family-friendly puzzle."},
+  {"key": "erregen:excite_interest", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Near-duplicate of arouse_emotion with same EN and TR translations."},
+  {"key": "errichten:build_construct", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Formal verb, not A2 vocabulary."},
+  {"key": "erschießen:kill_by_shooting", "field": "translation_tr", "verdict": "accept", "new_value": "vurup öldürmek", "alternatives": ["vurmak", "kurşunlayarak öldürmek"], "reason": "erschießen means shoot dead; 'kurşunlamak' does not imply death."},
+  {"key": "erschüttern:shake_physically", "field": "example", "verdict": "accept", "new_value": "Die Explosion erschütterte die Fenster im ganzen Viertel.", "form_used": "erschütterte", "reason": "Removes stilted modal construction; natural sentence."},
+  {"key": "erstmalig:first_time", "field": "example", "verdict": "accept", "new_value": "Die erstmalige Anmeldung ist für alle Kunden kostenlos.", "form_used": "erstmalige", "reason": "Attributive adjective use matches 'first-time' and distinguishes from 'erstmals'."},
+  {"key": "erstmalig:first_time", "field": "translation_tr", "verdict": "accept", "new_value": "ilk", "alternatives": ["ilk kez yapılan"], "reason": "Adjective sense needs 'ilk'; fits the new example."},
+  {"key": "erwerben:earn_money", "field": "example", "verdict": "accept", "new_value": "Er hat sein Vermögen mit harter Arbeit erworben.", "form_used": "erworben", "reason": "'ein Vermögen erwerben' is the typical use; old 'Geld erwerben' was unnatural."}
+]}
