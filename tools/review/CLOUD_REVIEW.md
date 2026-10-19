@@ -11,7 +11,9 @@ Do the work with subagents (the Agent tool), never yourself:
 - **Model: pass `model: "sonnet"` on EVERY Agent call** (the user's choice, to save credit), unless the phase below says otherwise.
 - Run at most 8 subagents at the same time; start the next one when one finishes.
 - Give each subagent the exact text in the task tables below, with the placeholders filled in. All paths are relative
-  to the repository root; tell the subagent the absolute root path you are in (`pwd`).
+  to the repository root; tell the subagent the absolute root path you are in (`pwd`). The AGENT_*.md files name a
+  Windows path (C:\Users\...) and use backslashes: tell the subagent to ignore that path, use the cloud root you give
+  it, and use forward slashes.
 - A subagent answers with one short line. Read its result file only to check that it exists and is valid JSON; do not
   read batch files yourself (it wastes credit).
 
