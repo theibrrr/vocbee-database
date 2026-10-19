@@ -1,0 +1,263 @@
+{
+ "decisions": [
+  {
+   "key": "verschlüsseln:encrypt_encode",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Daten mit einem Code so verändern, dass Fremde sie nicht lesen können",
+   "reason": "Confirmed: Definition uses 'Schlüssel', the root of the headword."
+  },
+  {
+   "key": "verschränken:cross_arms_legs",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Arme, Beine oder Finger so übereinanderlegen, dass sie sich kreuzen",
+   "reason": "Confirmed: Noun 'Arme' must be capitalized; 'übereinanderlegen' is written as one word."
+  },
+  {
+   "key": "verschärfen:make_stricter",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Regeln oder Gesetze strenger machen",
+   "reason": "Confirmed: Noun 'Regeln' must be capitalized."
+  },
+  {
+   "key": "verschüttet:spilled",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wisch bitte die verschüttete Milch vom Boden auf.",
+   "form_used": "verschüttete",
+   "reason": "Confirmed: 'auf dem Boden ist Milch verschüttet' is unnatural German."
+  },
+  {
+   "key": "versenken:sink_submerge",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Krieg wurde das Schiff von einem U-Boot versenkt.",
+   "form_used": "versenkt",
+   "reason": "Confirmed: Sinking a ball briefly under water is an odd use; ships being sunk is the typical context."
+  },
+  {
+   "key": "versenken:embed_recess",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Confirmed: Carpentry/technical sense (countersinking), beyond C1 for learners."
+  },
+  {
+   "key": "versprechen:misspeak_slip",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dili sürçmek",
+   "alternatives": [
+    "yanlış söylemek"
+   ],
+   "reason": "Confirmed: 'dili sürçmek' is the natural Turkish idiom; 'dil sürçmesi yapmak' is stilted."
+  },
+  {
+   "key": "verspäten:be_late",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "nicht zur geplanten oder vereinbarten Zeit ankommen, sondern erst danach",
+   "reason": "Original wrongly adds 'postpone'; 'geplant' also covers trains as in the example."
+  },
+  {
+   "key": "verspäten:be_late",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to be late",
+   "alternatives": [
+    "to be delayed"
+   ],
+   "reason": "Confirmed: Active 'to delay' does not match reflexive 'sich verspäten' (the train is delayed)."
+  },
+  {
+   "key": "verspätet:delayed_late",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "nicht pünktlich, erst nach der geplanten Zeit",
+   "reason": "Confirmed: Definition uses 'später', same root as the headword."
+  },
+  {
+   "key": "verstehen:understand",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A1",
+   "reason": "Lesson-one verb ('Ich verstehe nicht'); A1 is obviously right."
+  },
+  {
+   "key": "verstimmt:annoyed_upset",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "leicht ärgerlich oder schlecht gelaunt wegen einer Sache",
+   "reason": "Confirmed: Definition uses 'Stimmung', same family as 'verstimmt'."
+  },
+  {
+   "key": "verstimmt:out_of_tune",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem Umzug war das alte Klavier völlig verstimmt.",
+   "form_used": "verstimmt",
+   "reason": "Confirmed: 'seit der Umzug vorbei ist' is awkward."
+  },
+  {
+   "key": "versuchen:try_attempt",
+   "field": "cefr",
+   "verdict": "reject",
+   "reason": "Only one level apart and A2 is defensible; rules require a clear mismatch."
+  },
+  {
+   "key": "vertragen:tolerate_food",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kaldırmak",
+   "alternatives": [
+    "tolere etmek"
+   ],
+   "reason": "Confirmed: 'dokunmamak' inverts the polarity and is confusing; 'midem sütü kaldırmıyor' is the natural equivalent."
+  },
+  {
+   "key": "vertreiben:sell_goods",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren geschäftlich an Kunden verkaufen oder liefern",
+   "reason": "Confirmed: Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "verursachen:cause_bring_about",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der Grund dafür sein, dass etwas passiert",
+   "reason": "Confirmed: 'etwas passieren lassen' means to let something happen, not to cause it."
+  },
+  {
+   "key": "verwehren:deny_refuse",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "izin vermemek",
+   "alternatives": [
+    "mahrum bırakmak",
+    "esirgemek"
+   ],
+   "reason": "Old list had 3 alts, but 'izin vermemek' fits the entry-denial example better than 'mahrum bırakmak'."
+  },
+  {
+   "key": "verwerfen:throw_away",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Confirmed: Near-duplicate of reject_discard; the example (drafts discarded) is the same reject/abandon sense."
+  },
+  {
+   "key": "verwunden:injure_wound",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Soldat wurde im Krieg schwer verwundet.",
+   "form_used": "verwundet",
+   "reason": "Confirmed: 'verwunden' is used for weapon/combat injuries; accident injuries are 'verletzt'."
+  },
+  {
+   "key": "verwundern:surprise_astonish",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Seine ruhige Antwort hat mich wirklich verwundert.",
+   "form_used": "verwundert",
+   "reason": "Confirmed: 'konnte mich verwundern' is stilted."
+  },
+  {
+   "key": "verzweifeln:lose_hope",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach vielen erfolglosen Versuchen verzweifelte sie fast.",
+   "form_used": "verzweifelte",
+   "reason": "Confirmed: 'wollte sie fast verzweifeln' is stilted."
+  },
+  {
+   "key": "verändern:change_make_different",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "machen, dass etwas nicht mehr so ist wie vorher",
+   "reason": "Confirmed: Definition uses 'anders', the root of 'verändern'."
+  },
+  {
+   "key": "verängstigt:frightened",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Confirmed: 'verängstigt' is not A2 vocabulary; B2 fits."
+  },
+  {
+   "key": "vielerorts:in_many_places",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "an zahlreichen Stellen und in verschiedenen Gegenden",
+   "reason": "Confirmed: Definition uses 'Orten', part of the headword."
+  },
+  {
+   "key": "viermal:four_times",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "so oft, wie die Zahl zwischen drei und fünf angibt",
+   "reason": "Original is wrong; 'zwei plus zwei ergibt' is awkward, use the numeral pattern without 'vier'/'mal'."
+  },
+  {
+   "key": "vierzehn:number_fourteen",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Zahl zwischen dreizehn und fünfzehn",
+   "reason": "Confirmed: Noun 'Zahl' must be capitalized (and article added like sibling numerals)."
+  },
+  {
+   "key": "vierzig:number_forty",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mein Vater wird nächste Woche vierzig Jahre alt.",
+   "form_used": "vierzig",
+   "reason": "Confirmed: A grandmother turning forty is implausible."
+  },
+  {
+   "key": "vietnamesisch:from_vietnam",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Vietnam",
+   "alternatives": [
+    "Vietnamlı",
+    "Vietnam usulü"
+   ],
+   "reason": "Confirmed: 'Vietnamlı' refers to people; cooking Vietnamese is 'Vietnam usulü / Vietnam yemekleri'."
+  },
+  {
+   "key": "voll:full_not_empty",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass nichts mehr hineinpasst",
+   "reason": "Confirmed: 'gefüllt' (füllen) is from the same root as 'voll'."
+  },
+  {
+   "key": "voller:full_of",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "mit sehr viel von einer Sache, sodass kaum Platz bleibt",
+   "reason": "Confirmed: 'gefüllt' (füllen) is from the same root as 'voller'."
+  },
+  {
+   "key": "vollkommen:complete_total",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "completely",
+   "alternatives": [
+    "totally",
+    "entirely"
+   ],
+   "reason": "Confirmed: Example uses it adverbially ('vollkommen leer'); 'complete' does not fit, and the Turkish is already 'tamamen'."
+  },
+  {
+   "key": "vollständig:complete_entire",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Liste ist jetzt endlich vollständig.",
+   "form_used": "vollständig",
+   "reason": "Confirmed: Adverbial example ('vollständig ausfüllen') does not fit the adjective translation 'complete'."
+  }
+ ]
+}
