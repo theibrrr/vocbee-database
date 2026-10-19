@@ -1,0 +1,22 @@
+{"decisions": [
+  {"key": "Faden:thread_string", "field": "example", "verdict": "accept", "new_value": "Ich brauche einen roten Faden, um den Knopf anzunähen.", "form_used": "Faden", "reason": "'einfädeln' is a family member that leaks the answer; new sentence is natural"},
+  {"key": "Fahrgast:transport_passenger", "field": "definition", "verdict": "accept", "new_value": "eine Person, die in einem Bus, Zug oder anderen öffentlichen Verkehrsmittel reist", "reason": "'mitfährt' shares the root fahren; new definition is clean and 12 words"},
+  {"key": "Faktum:fact", "field": "cefr", "verdict": "accept", "new_value": "C1", "reason": "Faktum is a formal variant of Fakt, far above B1"},
+  {"key": "Fall:fall_drop", "field": "example", "verdict": "accept", "new_value": "Beim Fall aus großer Höhe brach er sich das Bein.", "form_used": "Fall", "reason": "'Fall vom Fahrrad' is unidiomatic (Sturz); 'Fall aus großer Höhe' is a natural collocation"},
+  {"key": "Fall:fall_drop", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "The 'act of falling' sense is much rarer than 'case'; A2 is too low"},
+  {"key": "Familienname:surname", "field": "definition", "verdict": "amend", "new_value": "die gemeinsame Bezeichnung von Eltern und Kindern, zum Beispiel Müller oder Schmidt", "reason": "Proposed value contains 'Name', a component of the headword (original too, via 'Personennamens'); amended to avoid it"},
+  {"key": "Fassade:building_front", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Fassade is not an A2 word"},
+  {"key": "Feierabend:end_of_workday", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Very common everyday word on A2 lists"},
+  {"key": "Feierabend:end_of_workday", "field": "translation", "verdict": "accept", "new_value": "quitting time", "alternatives": ["end of work"], "reason": "Primary had four words; quitting time is natural American English"},
+  {"key": "Fernbedienung:remote_control", "field": "definition", "verdict": "accept", "new_value": "ein kleines Gerät mit Tasten, mit dem man vom Sofa aus das TV-Gerät steuert", "reason": "'Fernseher' shares the component 'fern'; new definition avoids it"},
+  {"key": "Fernglas:binoculars", "field": "definition", "verdict": "accept", "new_value": "ein Gerät mit zwei Röhren, durch das man Dinge in großer Distanz größer sieht", "reason": "'entfernte' shares the root 'fern'; new definition avoids it"},
+  {"key": "Fernsehsendung:television_programme", "field": "definition", "verdict": "amend", "new_value": "ein Beitrag mit Bild und Ton, der zu einer bestimmten Zeit im TV läuft", "reason": "Original too hard, but proposed value uses 'sieht' (sehen is a component of the headword); amended"},
+  {"key": "Fernsehsendung:television_programme", "field": "translation", "verdict": "accept", "new_value": "TV show", "alternatives": ["television program", "TV program"], "reason": "Alternatives must use American spelling"},
+  {"key": "Festland:mainland", "field": "definition", "verdict": "accept", "new_value": "der große zusammenhängende Teil eines Kontinents, im Gegensatz zu den Inseln", "reason": "Original contains 'Land', a component of the headword"},
+  {"key": "Fingerabdruck:fingerprint_mark", "field": "definition", "verdict": "accept", "new_value": "ein Muster aus feinen Linien, das die Haut der Hand auf einer Oberfläche hinterlässt", "reason": "'Fingerspitze' contains the component 'Finger'"},
+  {"key": "Fingernagel:fingernail", "field": "definition", "verdict": "accept", "new_value": "die harte, flache Schicht an der Hand, die man schneiden oder lackieren kann", "reason": "'Hornplatte ... Handglieds' is stilted and too hard for A2"},
+  {"key": "Finne:fish_fin", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Fish fin is 'Flosse'; 'Finne' as fin is specialist (shark/whale) and the trout example is wrong"},
+  {"key": "First:ridge", "field": "translation_tr", "verdict": "accept", "new_value": "çatı sırtı", "alternatives": ["mahya", "sırt"], "reason": "First is mainly the roof ridge; 'çatı sırtı' fits the example clearly"},
+  {"key": "Fischfang:catching_fish", "field": "definition", "verdict": "accept", "new_value": "die Arbeit, bei der man mit Netzen oder Angeln Tiere aus dem Meer holt", "reason": "'Erbeuten von Flossentieren aus Gewässern' is stilted"},
+  {"key": "Fischfang:fish_catch", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Duden gives only the activity; the amount caught is 'Fang'"}
+]}

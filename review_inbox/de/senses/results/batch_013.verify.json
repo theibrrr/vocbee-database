@@ -1,0 +1,163 @@
+{
+ "decisions": [
+  {
+   "key": "Garage:repair_shop",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden marks the repair-shop sense as Austrian/Swiss or dated; standard word is Werkstatt."
+  },
+  {
+   "key": "Geburtstag:birthday",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Datum im Jahr, an dem jemand auf die Welt kam",
+   "reason": "Old definition contained 'Tag', part of the compound; new one is correct and clear."
+  },
+  {
+   "key": "Geburtstagsfeier:birthday_party",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Party zu Ehren von jemandem, der ein Jahr älter wird",
+   "reason": "Old definition contained 'Tag' and 'geboren'; new one avoids the word family."
+  },
+  {
+   "key": "Gedächtnis:memory_ability",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not an A1 word; B1 fits."
+  },
+  {
+   "key": "Gefangene:prisoner",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "mahkûm",
+   "alternatives": [
+    "tutsak",
+    "esir"
+   ],
+   "reason": "mahkûm is the common word for a prisoner; tutsak/esir fine as alternatives."
+  },
+  {
+   "key": "Gegensatz:opposite_counterpart",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of the contrast sense; example shows the same meaning."
+  },
+  {
+   "key": "Gegenstand:physical_object",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not an A1 word; B1 fits."
+  },
+  {
+   "key": "Gegenteil:opposite_contrary",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das Gegenteil von heiß ist kalt.",
+   "form_used": "Gegenteil",
+   "reason": "New example is clear and natural."
+  },
+  {
+   "key": "Gegenteil:opposite_contrary",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "zıt",
+   "alternatives": [
+    "ters",
+    "karşıt"
+   ],
+   "reason": "'tersi' is a possessive form; zıt/ters/karşıt are dictionary forms."
+  },
+  {
+   "key": "Gegner:opponent_rival",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "eine Person oder Gruppe, die man in einem Spiel oder Wettkampf besiegen will",
+   "reason": "'gegen' in old definition is a real problem, but 'mit der man kämpft' is ambiguous (could mean fighting alongside)."
+  },
+  {
+   "key": "Gegner:enemy_foe",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Krieg griff der Gegner das Dorf in der Nacht an.",
+   "form_used": "Gegner",
+   "reason": "New example clearly shows the enemy sense."
+  },
+  {
+   "key": "Geheimdienst:intelligence_agency",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine staatliche Organisation, die verdeckt Informationen über andere Länder sammelt",
+   "reason": "'heimlich' shares the root of 'geheim'; 'verdeckt' avoids it."
+  },
+  {
+   "key": "Gehirn:brain_organ",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not an A1 word; B1 fits."
+  },
+  {
+   "key": "Geldschein:banknote",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kağıt para",
+   "alternatives": [
+    "banknot"
+   ],
+   "reason": "kağıt para is the common everyday word."
+  },
+  {
+   "key": "Gelee:fruit_jelly",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Zum Frühstück esse ich gern Gelee auf meinem Brötchen.",
+   "form_used": "Gelee",
+   "reason": "New sentence is more natural and grammatical."
+  },
+  {
+   "key": "Gemeinschaft:community_group",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Gruppe von Menschen mit ähnlichen Interessen oder demselben Wohnort",
+   "reason": "'gemeinsamen' is from the same family; new definition avoids it."
+  },
+  {
+   "key": "Gemälde:painting_artwork",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not an A1 word; B1 fits."
+  },
+  {
+   "key": "Geographie:study_of_earth",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Common school subject; C1 far too high."
+  },
+  {
+   "key": "Germanistik:german_studies",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Alman filolojisi",
+   "alternatives": [],
+   "reason": "Old primary had 4 words; Alman filolojisi is standard."
+  },
+  {
+   "key": "Geschirr:dishes_tableware",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tabak çanak",
+   "alternatives": [
+    "bulaşık",
+    "sofra takımı"
+   ],
+   "reason": "tabak çanak is the general dictionary equivalent; bulaşık kept as alternative."
+  }
+ ]
+}
