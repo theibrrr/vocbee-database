@@ -1,0 +1,214 @@
+{
+ "decisions": [
+  {
+   "key": "gegenüberstehen:be_opposed_to",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "In dieser Frage stehen sich zwei Meinungen klar gegenüber.",
+   "form_used": "stehen",
+   "reason": "Original is vague; new sentence is natural, shows the contrast sense, split verb with form_used 'stehen'."
+  },
+  {
+   "key": "gehoben:elevated_refined",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "resmî",
+   "alternatives": [
+    "ağdalı",
+    "seçkin"
+   ],
+   "reason": "'ağır' is ambiguous; 'resmî' fits the example, 'seçkin' covers the upscale use."
+  },
+  {
+   "key": "gehörig:proper_appropriate",
+   "field": "example",
+   "verdict": "amend",
+   "new_value": "Er behandelt seine Großeltern immer mit dem gehörigen Respekt.",
+   "form_used": "gehörigen",
+   "reason": "Real problem (old example reads as 'considerable'), but 'den gehörigen Abstand' can also read as 'considerable distance'; 'mit dem gehörigen Respekt' is the classic Duden use for 'proper'."
+  },
+  {
+   "key": "geistig:mental_intellectual",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "zihinsel",
+   "alternatives": [
+    "aklî"
+   ],
+   "reason": "TDK spelling 'aklî'."
+  },
+  {
+   "key": "gemeinnützig:nonprofit_charitable",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass eine Organisation dem Wohl aller Menschen dient und keinen Gewinn anstrebt",
+   "reason": "'Allgemeinheit' shares the root 'gemein'; new definition is clean and 13 words."
+  },
+  {
+   "key": "gemeinnützig:nonprofit_charitable",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Spenden gehen an eine gemeinnützige Organisation in unserer Stadt.",
+   "form_used": "gemeinnützige",
+   "reason": "Original was factually misleading; new example is natural."
+  },
+  {
+   "key": "gemeinsam:shared_joint",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "together",
+   "alternatives": [
+    "joint",
+    "shared",
+    "common"
+   ],
+   "reason": "Example is adverbial; 'together' fits it and matches tr 'birlikte'."
+  },
+  {
+   "key": "gemäßigt:moderate_not_extreme",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Partei vertritt eher gemäßigte Positionen.",
+   "form_used": "gemäßigte",
+   "reason": "'gemäßigtes Wetter' is unidiomatic; new example fits 'moderate'/'ılımlı'."
+  },
+  {
+   "key": "genau:exactly_precisely",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sagt man, wenn man jemandem völlig recht gibt",
+   "reason": "Old definition duplicated the adjective sense; new one matches the confirming 'Genau!'."
+  },
+  {
+   "key": "generell:general_overall",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das ist ein generelles Problem an vielen Schulen.",
+   "form_used": "generelles",
+   "reason": "Old example used the adverb, not fitting 'general'/'genel'."
+  },
+  {
+   "key": "gerade:exactly",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Du kommst gerade richtig, das Essen ist fertig.",
+   "form_used": "gerade",
+   "reason": "'liegt gerade hier' is unnatural/ambiguous; 'gerade richtig' clearly shows the 'exactly' sense."
+  },
+  {
+   "key": "geradezu:downright_intensifier",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of sibling (same 'geradezu perfekt' example, one Duden sense). Note: the kept sibling's 'almost/neredeyse' might be worth revisiting (e.g. 'virtually', 'adeta')."
+  },
+  {
+   "key": "gerecht:fair_just",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "'gerecht' is B1 vocabulary, not A1."
+  },
+  {
+   "key": "geschickt:skillful_clever",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "skillful",
+   "alternatives": [
+    "clever"
+   ],
+   "reason": "American spelling 'skillful'."
+  },
+  {
+   "key": "gestehen:grant_allow",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "The 'grant' meaning belongs to 'zugestehen'; example is ungrammatical."
+  },
+  {
+   "key": "gewalttätig:violent_using_force",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "şiddete eğilimli",
+   "alternatives": [
+    "saldırgan",
+    "şiddet uygulayan"
+   ],
+   "reason": "'şiddet yanlısı' suggests advocating violence; 'şiddete eğilimli' fits a violent person."
+  },
+  {
+   "key": "gewiss:certain_sure",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Eines ist gewiss: Wir finden den Weg zurück.",
+   "form_used": "gewiss",
+   "reason": "'Ich bin gewiss, dass' is ungrammatical; 'Eines ist gewiss' is idiomatic."
+  },
+  {
+   "key": "gewiss:certain_sure",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kesin",
+   "alternatives": [
+    "emin",
+    "belli"
+   ],
+   "reason": "'kesin' fits the new example; 'emin' kept as alternative."
+  },
+  {
+   "key": "gierig:greedy_desire",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "'gierig' is not basic A2 vocabulary."
+  },
+  {
+   "key": "gleichbedeutend:same_meaning",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "eş anlamlı",
+   "alternatives": [
+    "eşdeğer"
+   ],
+   "reason": "TDK spelling 'eş anlamlı'; old alternative was a spelling variant."
+  },
+  {
+   "key": "gleichfalls:likewise_same_to_you",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ich wünsche dir ein schönes Wochenende! – Danke, gleichfalls!",
+   "form_used": "gleichfalls",
+   "reason": "Natural reply is 'Danke, gleichfalls!'; old sentence was awkward."
+  },
+  {
+   "key": "gleichsam:as_it_were",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Elevated written adverb; C1 fits better than B1."
+  },
+  {
+   "key": "gleichsam:as_it_were",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "âdeta",
+   "alternatives": [
+    "sanki",
+    "bir bakıma"
+   ],
+   "reason": "TDK spelling 'âdeta'."
+  },
+  {
+   "key": "gleichzeitig:at_the_same_time",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "at the same time",
+   "alternatives": [
+    "simultaneously",
+    "simultaneous"
+   ],
+   "reason": "Example is adverbial; 'at the same time' fits it."
+  }
+ ]
+}

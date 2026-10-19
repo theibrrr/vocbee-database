@@ -1,0 +1,15 @@
+{"decisions": [
+  {"key": "importieren:bring_in_goods", "field": "definition", "verdict": "accept", "new_value": "Waren aus einem anderen Land ins eigene Land bringen", "reason": "noun Waren must be capitalized"},
+  {"key": "in der Innenstadt:city_centre", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "free prepositional phrase, not a dictionary headword; the noun is Innenstadt"},
+  {"key": "infolgedessen:as_a_result", "field": "definition", "verdict": "accept", "new_value": "aus diesem Grund; deshalb", "reason": "original contains Folge, same root as the headword"},
+  {"key": "irgend:unspecified_some", "field": "example", "verdict": "accept", "new_value": "Vorhin hat irgend so ein Mann für dich angerufen.", "form_used": "irgend", "reason": "'Irgend jemand' is old spelling of irgendjemand; new sentence uses standalone irgend correctly"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "translation", "verdict": "accept", "new_value": "centuries-long", "alternatives": ["for centuries", "lasting centuries"], "reason": "centuries-old corresponds to jahrhundertealt, not lasting for centuries"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "translation_tr", "verdict": "accept", "new_value": "yüzyıllarca süren", "alternatives": ["yüzyıllardır süren"], "reason": "asırlık/yüzyıllık mean centuries-old; removing them is correct"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "example", "verdict": "accept", "new_value": "Nach jahrhundertelanger Herrschaft verlor die Familie ihre Macht.", "form_used": "jahrhundertelanger", "reason": "natural attributive use that fits centuries-long; old sentence was stilted"},
+  {"key": "jeder:anyone_anybody", "field": "translation", "verdict": "reject", "reason": "anyone fits the example (anyone can take part) and the sense key; everyone already an alternative; matter of taste"},
+  {"key": "jenseits:beyond_side", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "formal preposition with genitive, clearly not A2"},
+  {"key": "jubeln:cheer_joyfully", "field": "translation_tr", "verdict": "accept", "new_value": "sevinçle bağırmak", "alternatives": ["tezahürat yapmak", "sevinç çığlıkları atmak"], "reason": "tezahürat yapmak is the natural Turkish for fans cheering; alternatives are correct"},
+  {"key": "jährig:years_old", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "-jährig is only a compound element (8-jährig, dreijährig), not a standalone learner word"},
+  {"key": "jährig:lasting_years", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "-jährig is only a compound element (3-jährig), not a standalone learner word"},
+  {"key": "kaputtgehen:break_go_broken", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "very common everyday verb built on A1 kaputt; B2 is clearly too high"}
+]}

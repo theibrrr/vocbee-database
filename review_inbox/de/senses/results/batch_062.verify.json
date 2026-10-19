@@ -1,0 +1,22 @@
+{"decisions": [
+  {"key": "mithilfe:with_the_help_of", "field": "translation", "verdict": "accept", "new_value": "with the help of", "alternatives": ["using", "by means of"], "reason": "Standard equivalent; fits 'Mithilfe eines Wörterbuchs'."},
+  {"key": "mitkommen:come_along", "field": "translation_tr", "verdict": "accept", "new_value": "birlikte gelmek", "alternatives": ["gelmek", "eşlik etmek"], "reason": "Keeps the 'along with someone' meaning; fits the example."},
+  {"key": "mitkommen:keep_up", "field": "translation_tr", "verdict": "accept", "new_value": "takip etmek", "alternatives": ["yetişmek"], "reason": "'takip edebilmek' is not a dictionary infinitive."},
+  {"key": "mitnehmen:take_away_food", "field": "definition", "verdict": "accept", "new_value": "Essen oder Getränke kaufen, um sie woanders zu essen oder zu trinken", "reason": "Noun 'Essen' must be capitalized; 12 words, no family member."},
+  {"key": "mobil:mobile_portable", "field": "example", "verdict": "accept", "new_value": "Für unterwegs brauche ich ein kleines mobiles Gerät.", "form_used": "mobiles", "reason": "Natural sentence; old one was stilted."},
+  {"key": "monatelang:lasting_months", "field": "translation", "verdict": "accept", "new_value": "for months", "alternatives": ["months-long"], "reason": "Example is adverbial ('dauerten monatelang')."},
+  {"key": "monatelang:lasting_months", "field": "translation_tr", "verdict": "accept", "new_value": "aylarca", "alternatives": ["aylarca süren"], "reason": "Adverbial example needs 'aylarca'."},
+  {"key": "motivieren:justify_give_reasons", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "'motivieren' = 'begründen' is rare educated usage; learners read it as 'motivate'; definition also misspelled."},
+  {"key": "männlich:manly_masculine", "field": "translation_tr", "verdict": "accept", "new_value": "maskülen", "alternatives": ["erkeksi"], "reason": "'maskülen' fits a man's manner better; 'erkeksi' kept as alternative."},
+  {"key": "nachgeben:give_way_loosen", "field": "translation", "verdict": "accept", "new_value": "to give way", "alternatives": ["to yield"], "reason": "Bare 'to give' is unclear."},
+  {"key": "nachmittags:in_the_afternoon", "field": "cefr", "verdict": "accept", "new_value": "A1", "reason": "Basic time adverb on A1 lists."},
+  {"key": "nachts:at_night", "field": "cefr", "verdict": "accept", "new_value": "A1", "reason": "Basic time adverb on A1 lists."},
+  {"key": "nachvollziehen:reconstruct_sequence", "field": "example", "verdict": "accept", "new_value": "Die Polizei konnte den Weg des Täters genau nachvollziehen.", "form_used": "nachvollziehen", "reason": "Clearly shows the reconstruct sense; old example blurred with 'understand'."},
+  {"key": "nahe:close_relationship", "field": "example", "verdict": "accept", "new_value": "Zur Feier kamen nur nahe Freunde und Verwandte.", "form_used": "nahe", "reason": "Old example used the verb 'nahestehen'; new one uses the adjective."},
+  {"key": "nahen:approach_come_near", "field": "example", "verdict": "accept", "new_value": "Der Winter naht, und die Tage werden kürzer.", "form_used": "naht", "reason": "'nahen' with dative object is not current usage; new example is natural."},
+  {"key": "nahezu:almost_nearly", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Formal synonym of 'fast'; A2 far too low."},
+  {"key": "namentlich:namely", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Adverb 'namentlich' means 'besonders, vor allem' (Duden); example duplicates the 'especially' sibling."},
+  {"key": "nebenbei:in_addition", "field": "translation", "verdict": "accept", "new_value": "by the way", "alternatives": ["incidentally", "in addition"], "reason": "Example is a side remark: 'by the way' fits, 'also' does not."},
+  {"key": "nebenbei:in_addition", "field": "translation_tr", "verdict": "accept", "new_value": "bu arada", "alternatives": ["ayrıca"], "reason": "Matches the side-remark example."},
+  {"key": "nennen:mention_state", "field": "definition", "verdict": "accept", "new_value": "eine bestimmte Information sagen oder angeben", "reason": "Old definition used family word 'Namen' and did not fit the example."}
+]}

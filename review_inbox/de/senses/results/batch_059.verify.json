@@ -1,0 +1,156 @@
+{
+ "decisions": [
+  {
+   "key": "kauen:chew_food",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Essen mit den Zähnen kleiner machen",
+   "reason": "Noun 'Essen' must be capitalized; new definition is correct."
+  },
+  {
+   "key": "keinesfalls:not_at_all",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "asla",
+   "alternatives": [
+    "hiçbir şekilde",
+    "katiyen"
+   ],
+   "reason": "'kesinlikle' alone means 'definitely'; new alternatives correctly express 'by no means'."
+  },
+  {
+   "key": "klammern:put_in_brackets",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Bracket sense belongs to 'einklammern' (example even uses 'klammert ... ein'); rare for plain 'klammern'."
+  },
+  {
+   "key": "klingend:sounding",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Present participle of 'klingen', not a separate dictionary headword for learners."
+  },
+  {
+   "key": "klopfen:knock_on_door",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kapıyı çalmak",
+   "alternatives": [
+    "vurmak"
+   ],
+   "reason": "'kapıyı çalmak' is the natural Turkish for knocking before entering a room."
+  },
+  {
+   "key": "kochen:prepare_food",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Essen durch Hitze zubereiten",
+   "reason": "Noun 'Essen' must be capitalized; new definition is correct."
+  },
+  {
+   "key": "kombinieren:match_clothes",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "kombinieren is not intransitive 'to go with'; the example shows transitive combining, a near-duplicate of the sibling sense."
+  },
+  {
+   "key": "kommen:originate_from",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gelmek",
+   "alternatives": [
+    "kökenli olmak",
+    "kaynaklanmak"
+   ],
+   "reason": "'gelmek' is the natural Turkish ('İsviçre'den geliyor'); 'kökenli olmak' is stilted as primary."
+  },
+  {
+   "key": "kooperativ:willing_to_cooperate",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "iş birliğine açık",
+   "alternatives": [
+    "yardımsever",
+    "uyumlu"
+   ],
+   "reason": "'işbirlikçi' is non-TDK and suggests 'collaborator'; new values fit the example."
+  },
+  {
+   "key": "kooperieren:work_together",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "iş birliği yapmak",
+   "alternatives": [
+    "birlikte çalışmak"
+   ],
+   "reason": "TDK spelling 'iş birliği yapmak'; removes the duplicate."
+  },
+  {
+   "key": "korrigieren:correct_mistakes",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Fehler in einem Text oder einer Arbeit suchen und verbessern",
+   "reason": "Noun 'Fehler' must be capitalized."
+  },
+  {
+   "key": "kostbar:valuable_precious",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "von großem Wert und deshalb sehr teuer",
+   "reason": "Original used 'kostet' (same root); new definition is root-free and correct."
+  },
+  {
+   "key": "kosten:have_a_price",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tutmak",
+   "alternatives": [
+    "mal olmak"
+   ],
+   "reason": "'mal olmak' is a correct common equivalent of 'to cost'."
+  },
+  {
+   "key": "kostspielig:expensive_costly",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so teuer, dass man viel Geld dafür bezahlen muss",
+   "reason": "Original used 'kostend' (same root); new definition is correct and root-free."
+  },
+  {
+   "key": "kratzen:itch",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "auf der Haut ein unangenehmes, juckendes Gefühl verursachen",
+   "reason": "Duden sense is causative (der Pullover kratzt); new definition matches it."
+  },
+  {
+   "key": "kratzen:itch",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der neue Wollpullover kratzt leider sehr auf der Haut.",
+   "form_used": "kratzt",
+   "reason": "'Die Wunde kratzt' is unnatural; scratchy-sweater sentence is the typical usage, 9 words, word once."
+  },
+  {
+   "key": "kratzen:itch",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to be scratchy",
+   "alternatives": [
+    "to itch"
+   ],
+   "reason": "Must fit the causative usage; 'to be scratchy' / 'to itch' (this wool itches) both fit."
+  },
+  {
+   "key": "kratzen:itch",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kaşındırmak",
+   "alternatives": [],
+   "reason": "Causative 'kaşındırmak' fits 'der Pullover kratzt'."
+  }
+ ]
+}

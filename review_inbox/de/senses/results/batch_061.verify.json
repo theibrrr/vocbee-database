@@ -1,0 +1,20 @@
+{"decisions": [
+  {"key": "lindern:relieve_ease", "field": "definition", "verdict": "accept", "new_value": "Schmerzen oder eine schwierige Lage weniger stark machen", "reason": "Noun must be capitalized."},
+  {"key": "live:not_recorded_performance", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Same en/tr as broadcast_live and the example is the broadcast sense again; near-duplicate."},
+  {"key": "lockern:relax_rules", "field": "definition", "verdict": "accept", "new_value": "Regeln oder Bedingungen weniger streng machen", "reason": "Noun must be capitalized."},
+  {"key": "los:away_from_here", "field": "definition", "verdict": "accept", "new_value": "als Aufforderung, sofort anzufangen oder sich zu beeilen", "reason": "'Los!' urges to start or hurry; 'leave' comes from other words."},
+  {"key": "los:away_from_here", "field": "example", "verdict": "accept", "new_value": "Los, wir müssen uns beeilen, der Bus kommt gleich!", "form_used": "Los", "reason": "Natural sentence showing the real sense; word once, 9 words."},
+  {"key": "los:away_from_here", "field": "translation", "verdict": "accept", "new_value": "come on", "alternatives": ["go", "hurry up"], "reason": "Matches the corrected sense and example."},
+  {"key": "los:away_from_here", "field": "translation_tr", "verdict": "accept", "new_value": "hadi", "alternatives": ["haydi", "çabuk"], "reason": "'defol' is wrong; 'hadi' fits."},
+  {"key": "längst:for_a_long_time", "field": "definition", "verdict": "accept", "new_value": "schon seit einer ganzen Weile oder viel früher als erwartet", "reason": "Removes misleading 'Monate' specificity."},
+  {"key": "mahnen:remind", "field": "drop_sense", "verdict": "reject", "new_value": "", "reason": "'an etwas mahnen' (remind of a duty) is a real Duden sense with different en/tr (remind/hatırlatmak); overlap alone is not enough to drop."},
+  {"key": "mal:times_multiplier", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Counting 'times' is the noun 'Mal' / '-mal' compounds; example uses the noun 'drei Mal'."},
+  {"key": "marschieren:march_walk", "field": "translation_tr", "verdict": "accept", "new_value": "uygun adım yürümek", "alternatives": ["yürümek", "yürüyüş yapmak"], "reason": "'marş etmek' is not Turkish for march."},
+  {"key": "maschinell:by_machine", "field": "translation", "verdict": "accept", "new_value": "by machine", "alternatives": ["machine-made", "automated", "mechanical"], "reason": "Fits 'maschinell sortiert' better."},
+  {"key": "mehrfach:multiple_repeated", "field": "translation", "verdict": "accept", "new_value": "several times", "alternatives": ["repeatedly", "multiple times"], "reason": "Example uses the word adverbially; 'multiple' does not fit."},
+  {"key": "mehrfach:multiple_repeated", "field": "translation_tr", "verdict": "accept", "new_value": "birkaç kez", "alternatives": ["birçok kez", "defalarca"], "reason": "Fits the adverbial example."},
+  {"key": "messen:measure_determine", "field": "definition", "verdict": "accept", "new_value": "Größe, Menge oder Stärke von etwas mit einem Gerät bestimmen", "reason": "Noun must be capitalized."},
+  {"key": "melden:register_or_volunteer", "field": "translation_tr", "verdict": "accept", "new_value": "gönüllü olmak", "alternatives": ["başvurmak"], "reason": "Example is volunteering; 'gönüllü olmak' fits better as primary."},
+  {"key": "misstrauisch:distrustful_suspicious", "field": "translation_tr", "verdict": "accept", "new_value": "şüpheci", "alternatives": ["kuşkucu"], "reason": "'güvensiz' means insecure/unreliable; 'şüpheci' is the natural equivalent."},
+  {"key": "mitbringen:bring_along", "field": "cefr", "verdict": "accept", "new_value": "A1", "reason": "Basic A1 verb (Goethe A1 list); B1 is two levels too high."}
+]}
