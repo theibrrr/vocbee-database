@@ -4,7 +4,7 @@ You are given WORK (e.g. review_work_tr_queue), BATCH (e.g. queue_001) and RULES
 Paths are relative to the repo root C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database.
 
 These are dictionary entries (words of the target language, with their translations) that two models and an arbiter could not settle.
-They are NOT published until you decide. You are an expert lexicographer of Turkish and English; decide each one
+They are NOT published until you decide. You are an expert lexicographer of the target language and of the translation languages; decide each one
 yourself, using the rules. The arbiter's suggestion is only a hint; it is often wrong.
 
 1. Read RULES.
@@ -18,10 +18,10 @@ yourself, using the rules. The arbiter's suggestion is only a hint; it is often 
        false alarms (multiword or suffix headwords like "-den önce", a word used twice on purpose like "kâh ... kâh",
        circumflex forms like "askerî"); accept if the text is really fine.
      - "edit": give a corrected "definition" and/or "example" (+ "form_used": the exact form of the word in your
-       sentence). Only fields you change. Must follow the rules (definition ≤15 words, lower-case start, no word of
-       the same family; verb definition ends in -mak/-mek; example 4–10 words, the word exactly once).
-     - "drop": the sense or the headword is wrong (e.g. a misspelled headword without Turkish letters such as "afis"
-       for "afiş" or "akis" for "akış", a headword that is not a Turkish word, a meaning that belongs to another word).
+       sentence). Only fields you change. Must follow RULES (definition length, capitals, verb definition form, no word
+       of the same family; example length, the word exactly once).
+     - "drop": the sense or the headword is wrong (e.g. a misspelled headword such as Turkish "afis" for "afiş", an
+       inflected form, a headword that is not a word of the target language, a meaning that belongs to another word).
        Say the correct word in "reason" if there is one.
    - TRANSLATION items: the header says the language, e.g. "TRANSLATION (en)" or "TRANSLATION (tr)". "accept" (current
      primary of that language is right) or "edit" with "translation" = the correct primary in THAT language (English:
