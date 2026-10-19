@@ -1,0 +1,15 @@
+{"batch": "batch_058", "reviewed": 150, "fixes": [
+  {"key": "importieren:bring_in_goods", "field": "definition", "new_value": "Waren aus einem anderen Land ins eigene Land bringen", "severity": "error", "reason": "noun 'Waren' must be capitalized"},
+  {"key": "in der Innenstadt:city_centre", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "prepositional phrase, not a noun headword; the noun is 'Innenstadt'"},
+  {"key": "infolgedessen:as_a_result", "field": "definition", "new_value": "aus diesem Grund; deshalb", "severity": "error", "reason": "definition contains 'Folge', same root as the headword"},
+  {"key": "irgend:unspecified_some", "field": "example", "new_value": "Vorhin hat irgend so ein Mann für dich angerufen.", "form_used": "irgend", "severity": "error", "reason": "'Irgend jemand' is outdated spelling (now 'irgendjemand', a different word)"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "translation", "new_value": "centuries-long", "alternatives": ["for centuries", "lasting centuries"], "severity": "error", "reason": "'centuries-old' means jahrhundertealt, not lasting for centuries"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "translation_tr", "new_value": "yüzyıllarca süren", "alternatives": ["yüzyıllardır süren"], "severity": "error", "reason": "'asırlık/yüzyıllık' mean centuries-old, not lasting for centuries"},
+  {"key": "jahrhundertelang:lasting_centuries", "field": "example", "new_value": "Nach jahrhundertelanger Herrschaft verlor die Familie ihre Macht.", "form_used": "jahrhundertelanger", "severity": "improvement", "reason": "clearer attributive use matching 'centuries-long'"},
+  {"key": "jeder:anyone_anybody", "field": "translation", "new_value": "everyone", "alternatives": ["everybody", "anyone"], "severity": "improvement", "reason": "pronoun jeder primarily means everyone; matches Turkish 'herkes'"},
+  {"key": "jenseits:beyond_side", "field": "cefr", "new_value": "B2", "severity": "error", "reason": "formal preposition, not A2 vocabulary"},
+  {"key": "jubeln:cheer_joyfully", "field": "translation_tr", "new_value": "sevinçle bağırmak", "alternatives": ["tezahürat yapmak", "sevinç çığlıkları atmak"], "severity": "improvement", "reason": "add common equivalents fitting the fans example"},
+  {"key": "jährig:years_old", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "not a standalone word; only used as suffix in compounds like 8-jährig, dreijährig"},
+  {"key": "jährig:lasting_years", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "not a standalone word; only used as suffix in compounds like 3-jährig"},
+  {"key": "kaputtgehen:break_go_broken", "field": "cefr", "new_value": "A2", "severity": "error", "reason": "basic everyday verb, A2 like kaputt"}
+]}
