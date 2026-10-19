@@ -1,0 +1,20 @@
+{"decisions": [
+  {"key": "Turner:gymnast", "field": "translation_tr", "verdict": "accept", "new_value": "jimnastikçi", "alternatives": [], "reason": "TDK spelling is 'jimnastik'; the 'cimnastikçi' alternative is non-standard."},
+  {"key": "Typ:kind_or_category", "field": "example", "verdict": "accept", "new_value": "Er ist nicht der Typ, der schnell aufgibt.", "form_used": "Typ", "reason": "'Welchen Typ von Kaffee' is stilted; new sentence is natural and fits the sense."},
+  {"key": "Täuschung:illusion_mistaken_impression", "field": "example", "verdict": "accept", "new_value": "Das Wasser auf der heißen Straße ist nur eine optische Täuschung.", "form_used": "Täuschung", "reason": "Original mirror-in-fog sentence is unclear; new one is a clear optical illusion."},
+  {"key": "Türe:door", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "'Türe' is a regional variant of 'Tür', which already has the identical sense."},
+  {"key": "Türke:person_from_turkey", "field": "example", "verdict": "accept", "new_value": "Mein Kollege ist Türke und kommt aus Izmir.", "form_used": "Türke", "reason": "Neutral nationality statement is more natural than 'der Türke aus unserer Nachbarschaft'."},
+  {"key": "Ukrainer:person_from_ukraine", "field": "cefr", "verdict": "accept", "new_value": "B1", "reason": "Basic nationality noun; C1 is clearly too high."},
+  {"key": "Umarmung:embrace_hug", "field": "example", "verdict": "accept", "new_value": "Zum Abschied gab es eine lange Umarmung.", "form_used": "Umarmung", "reason": "'gab ihrer Mutter eine Umarmung' is an anglicism; new sentence is idiomatic."},
+  {"key": "Umbruch:line_break", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Typesetting jargon (Druckwesen); learners meet Zeilenumbruch/Seitenumbruch instead."},
+  {"key": "Umfeld:social_circle", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Duden has one sense; near-duplicate of the surroundings/environment sense (both tr 'çevre')."},
+  {"key": "Umweg:detour_route", "field": "translation_tr", "verdict": "accept", "new_value": "dolambaçlı yol", "alternatives": [], "reason": "'dolambaçlı yol' is the natural equivalent of a detour; bare 'dolambaç' is weaker."},
+  {"key": "Union:association_union", "field": "example", "verdict": "accept", "new_value": "Die Europäische Union hat ein gemeinsames Parlament in Straßburg.", "form_used": "Union", "reason": "'Die Union der Studenten' is not idiomatic; EU is the typical learner context."},
+  {"key": "Union:association_union", "field": "translation", "verdict": "accept", "new_value": "union", "alternatives": ["alliance"], "reason": "German 'Union' is not a club-type association."},
+  {"key": "Union:association_union", "field": "translation_tr", "verdict": "accept", "new_value": "birlik", "alternatives": [], "reason": "'dernek' corresponds to Verein, not Union."},
+  {"key": "Untergrund:clandestine_resistance", "field": "translation_tr", "verdict": "accept", "new_value": "yer altı örgütü", "alternatives": ["gizli örgüt"], "reason": "TDK writes 'yer altı' separately; 'örgütü' makes the political sense clear."},
+  {"key": "Van:van_vehicle", "field": "translation", "verdict": "accept", "new_value": "minivan", "alternatives": ["van"], "reason": "German 'Van' is mainly a large passenger car (Großraumlimousine); fits the luggage example."},
+  {"key": "Van:van_vehicle", "field": "translation_tr", "verdict": "accept", "new_value": "minivan", "alternatives": ["panelvan"], "reason": "Turkish 'minibüs' suggests a public minibus; 'minivan' matches the German car type."},
+  {"key": "Verabredung:appointment_meeting", "field": "translation", "verdict": "accept", "new_value": "date", "alternatives": ["meeting", "arrangement"], "reason": "'appointment' is Termin; Verabredung is a private arranged meeting as in the café example."},
+  {"key": "Verabredung:appointment_meeting", "field": "translation_tr", "verdict": "accept", "new_value": "buluşma", "alternatives": ["randevu"], "reason": "'buluşma' best fits a private meeting; 'randevu' kept as alternative."}
+]}

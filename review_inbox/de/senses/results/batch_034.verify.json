@@ -1,0 +1,10 @@
+{"decisions": [
+{"key": "Tempel:place_of_worship", "field": "cefr", "verdict": "accept", "new_value": "B1", "reason": "Tempel is not an A1 word; two levels off, B1 fits"},
+{"key": "Terminus:end_point", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "German Terminus means a technical term; end of a transport line is Endstation/Endhaltestelle"},
+{"key": "Testament:bible_section", "field": "translation_tr", "verdict": "accept", "new_value": "ahit", "alternatives": [], "reason": "Turkish translation must be lower case"},
+{"key": "Tierarzt:veterinarian", "field": "definition", "verdict": "accept", "new_value": "eine Person, die kranke Hunde, Katzen, Pferde oder Kühe behandelt", "reason": "Original 'Vertreter der Fauna' is stilted and far above B1; new one is simple, no word-family members"},
+{"key": "Tonus:muscle_tone", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Medical jargon, beyond C1 for learners"},
+{"key": "Tor:large_gate", "field": "translation_tr", "verdict": "accept", "new_value": "kapı", "alternatives": ["büyük kapı"], "reason": "geçit means pass/passage, not gate"},
+{"key": "Trinkwasser:drinking_water", "field": "definition", "verdict": "accept", "new_value": "saubere Flüssigkeit aus der Leitung oder Quelle, die man ohne Gefahr zu sich nehmen kann", "reason": "More specific hint, 15 words, avoids trinken/Wasser"},
+{"key": "Tretroller:kick_scooter", "field": "translation_tr", "verdict": "amend", "new_value": "trotinet", "alternatives": ["scooter"], "reason": "trotinet is the standard Turkish (TDK) word for a kick scooter and unambiguous; scooter can mean a motor scooter, keep as alternative"}
+]}
