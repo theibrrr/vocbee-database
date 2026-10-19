@@ -1,0 +1,22 @@
+{"decisions": [
+  {"key": "Geschwindigkeit:speed_rate", "field": "definition", "verdict": "accept", "new_value": "Maß dafür, wie schnell sich etwas bewegt oder passiert", "reason": "Noun at start must be capitalized"},
+  {"key": "Geschäftsmann:businessman", "field": "translation_tr", "verdict": "accept", "new_value": "iş adamı", "alternatives": ["iş insanı"], "reason": "'iş adamı' is the common term for a male businessman"},
+  {"key": "Gesichtsausdruck:facial_expression", "field": "definition", "verdict": "accept", "new_value": "die Art, wie man Gefühle an Augen und Mund eines Menschen sieht", "reason": "'Antlitz' is poetic/archaic; new hint is simple and avoids the word family"},
+  {"key": "Gestalt:form_shape", "field": "translation_tr", "verdict": "amend", "new_value": "siluet", "alternatives": ["şekil", "biçim"], "reason": "Silhouette fits the example, but TDK spelling is 'siluet'"},
+  {"key": "Gestank:bad_smell", "field": "translation_tr", "verdict": "accept", "new_value": "pis koku", "alternatives": ["kötü koku"], "reason": "'koku' alone is neutral; Gestank is a bad smell"},
+  {"key": "Gewissheit:certainty", "field": "definition", "verdict": "accept", "new_value": "der Zustand, in dem man ganz sicher ist, dass etwas stimmt", "reason": "gewiss is related to wissen; new definition avoids the root"},
+  {"key": "Gips:plaster_material", "field": "example", "verdict": "accept", "new_value": "Der Maler füllt die Löcher in der Wand mit Gips.", "form_used": "Gips", "reason": "Old example showed the cast sense, not the material"},
+  {"key": "Glanz:shine_lustre", "field": "translation", "verdict": "accept", "new_value": "shine", "alternatives": ["gloss", "luster"], "reason": "American spelling required"},
+  {"key": "Glied:part_member", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Near-duplicate of chain_link (same 'link', chain example)"},
+  {"key": "Glut:burning_embers", "field": "definition", "verdict": "accept", "new_value": "kleine, heiße Stücke Holz oder Kohle, die im Feuer rot leuchten", "reason": "Embers glow in a dying fire, not after it is extinguished"},
+  {"key": "Glücksspiel:game_of_chance", "field": "definition", "verdict": "accept", "new_value": "eine Wette um Geld, bei der der Zufall über Gewinn oder Verlust entscheidet", "reason": "'Wettspiel' contains part of the compound headword"},
+  {"key": "Gott:deity_god", "field": "translation", "verdict": "accept", "new_value": "God", "alternatives": ["god"], "reason": "Example 'zu Gott beten' refers to God as a proper noun"},
+  {"key": "Gott:deity_god", "field": "translation_tr", "verdict": "accept", "new_value": "Tanrı", "alternatives": ["Allah", "tanrı"], "reason": "Proper-noun use in example; 'Allah' is very common in Turkish"},
+  {"key": "Grabmal:tomb_monument", "field": "translation", "verdict": "accept", "new_value": "tomb", "alternatives": ["monument", "funerary monument"], "reason": "'grave monument' is unnatural; 'tombstone' belongs to Grabstein"},
+  {"key": "Gramm:unit_of_weight", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Basic shopping unit (A1-level list word); B1 is too high"},
+  {"key": "Grausamkeit:cruel_act", "field": "example", "verdict": "accept", "new_value": "Im Krieg wurden viele Grausamkeiten an Zivilisten begangen.", "form_used": "Grausamkeiten", "reason": "Old example showed the quality sense; countable act sense now clear"},
+  {"key": "Grausamkeit:cruel_act", "field": "translation", "verdict": "accept", "new_value": "atrocity", "alternatives": ["act of cruelty"], "reason": "Distinguishes the countable act sense from the quality sense"},
+  {"key": "Grieche:greek_person", "field": "translation_tr", "verdict": "accept", "new_value": "Yunanlı", "alternatives": [], "reason": "A Greek person is 'Yunanlı'"},
+  {"key": "Grille:insect_cricket", "field": "cefr", "verdict": "reject", "new_value": "B2", "reason": "Not clearly wrong by two levels for a common animal word; when in doubt, keep"},
+  {"key": "Großmutter:grandmother", "field": "translation_tr", "verdict": "accept", "new_value": "büyükanne", "alternatives": ["anneanne", "babaanne"], "reason": "Covers both maternal and paternal grandmother"}
+]}

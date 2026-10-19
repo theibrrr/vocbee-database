@@ -1,0 +1,19 @@
+{"decisions": [
+  {"key": "Durchfall:failure", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Failure sense of Durchfall is colloquial/rare (flop); exam failure is Durchfallen/Nichtbestehen"},
+  {"key": "Dänisch:danish_language", "field": "cefr", "verdict": "accept", "new_value": "B1", "reason": "Language names are basic vocabulary; C1 is two levels too high"},
+  {"key": "Dänisch:danish_language", "field": "definition", "verdict": "accept", "new_value": "die Sprache, die man im Land mit der Hauptstadt Kopenhagen spricht", "reason": "Simpler wording, no root, within rules"},
+  {"key": "Effekt:impressive_show", "field": "translation_tr", "verdict": "accept", "new_value": "efekt", "alternatives": ["gösteriş"], "reason": "Showy light/visual effect is 'efekt' in Turkish; 'etki' belongs to the sibling sense"},
+  {"key": "Einbruch:sudden_onset", "field": "translation_tr", "verdict": "accept", "new_value": "başlangıç", "alternatives": ["bastırma", "çökme"], "reason": "'çöküş' means collapse; 'çökme' (karanlığın çökmesi) and 'bastırma' fit as alternatives"},
+  {"key": "Einfahrt:arrival_coming_in", "field": "definition", "verdict": "accept", "new_value": "das Ankommen eines Zuges oder Autos an einem Ort", "reason": "Old definition used 'Fahrzeug' (root fahren)"},
+  {"key": "Einkommen:income_earnings", "field": "definition", "verdict": "accept", "new_value": "Geld, das jemand regelmäßig durch Arbeit verdient oder aus Anlagen erhält", "reason": "Old definition used 'bekommt' (root kommen); new one is clean"},
+  {"key": "Einnahme:taking_medication", "field": "translation", "verdict": "accept", "new_value": "intake", "alternatives": ["taking"], "reason": "'intake' is the natural English noun for taking medicine"},
+  {"key": "Einnahme:taking_medication", "field": "translation_tr", "verdict": "accept", "new_value": "kullanım", "alternatives": ["alma", "alım"], "reason": "'ilaç kullanımı' is the usual Turkish expression"},
+  {"key": "Einschränkung:reduction_cutback", "field": "example", "verdict": "accept", "new_value": "Der Arzt empfiehlt eine Einschränkung des Zuckerkonsums.", "form_used": "Einschränkung", "reason": "Old example showed the sibling 'restriction' sense; new one shows reduction, 7 words, natural"},
+  {"key": "Einschränkung:reduction_cutback", "field": "translation_tr", "verdict": "accept", "new_value": "azaltma", "alternatives": ["kısma", "kısıtlama"], "reason": "Transitive reduction is 'azaltma'; fits the new example"},
+  {"key": "Einwohnerzahl:population_count", "field": "definition", "verdict": "accept", "new_value": "wie viele Menschen an einem bestimmten Ort leben", "reason": "Old definition used 'Anzahl' (root Zahl)"},
+  {"key": "Einzug:moving_in", "field": "translation", "verdict": "accept", "new_value": "moving in", "alternatives": ["move-in"], "reason": "'moving in' is the natural noun phrase; 'move-in' is mostly attributive"},
+  {"key": "Eiswaffel:ice_cream_cone", "field": "definition", "verdict": "accept", "new_value": "eine knusprige, essbare Tüte, in die man kalte, süße Kugeln füllt", "reason": "Old definition used 'Speiseeis' (headword part Eis)"},
+  {"key": "Eiweiß:protein", "field": "definition", "verdict": "accept", "new_value": "ein Nährstoff in Fleisch, Milch und Bohnen, der den Körper aufbaut", "reason": "Old definition used 'Eiern' (headword part Ei)"},
+  {"key": "Eiweiß:egg_white", "field": "definition", "verdict": "accept", "new_value": "der durchsichtige Teil um den gelben Dotter, der beim Kochen fest wird", "reason": "Old definition used 'Vogeleis' (headword part Ei); new one is accurate"},
+  {"key": "Elektron:subatomic_particle", "field": "definition", "verdict": "accept", "new_value": "ein sehr kleines, negativ geladenes Teilchen in einem Atom", "reason": "Old definition used 'elektrischer' (same root)"}
+]}
