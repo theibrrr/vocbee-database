@@ -1,0 +1,177 @@
+{
+ "decisions": [
+  {
+   "key": "neutral:impartial",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass man in einem Streit keine Seite unterstützt",
+   "reason": "Adjective needs an adjectival definition; new one is correct and short."
+  },
+  {
+   "key": "nie:never",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "hiç",
+   "alternatives": [
+    "hiçbir zaman",
+    "asla"
+   ],
+   "reason": "'hiç' fits the example; standard alternatives added."
+  },
+  {
+   "key": "nieder:down_low",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Free adverb 'nieder' is only used in fixed phrases or as a verb particle; example is 'niederlegen'."
+  },
+  {
+   "key": "niederländisch:dutch_language",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "zu dem Land mit der Hauptstadt Amsterdam, seinen Menschen oder seiner Sprache gehörend",
+   "reason": "Old definition used 'Niederlanden' (same root); new one avoids it."
+  },
+  {
+   "key": "niederländisch:dutch_language",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Urlaub haben wir niederländischen Käse auf dem Markt gekauft.",
+   "form_used": "niederländischen",
+   "reason": "New example uses the adjective clearly and naturally."
+  },
+  {
+   "key": "niederländisch:dutch_language",
+   "field": "translation_tr",
+   "verdict": "amend",
+   "new_value": "Hollanda",
+   "alternatives": [
+    "Hollandalı",
+    "Hollandaca"
+   ],
+   "reason": "Primary 'Hollanda' is right for the adjective; keep 'Hollandaca' for the language use, drop dated 'Felemenk'."
+  },
+  {
+   "key": "nimmer:never_again",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Regional/literary; standard only in 'nie und nimmer'."
+  },
+  {
+   "key": "noch ein:one_more",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Not a dictionary headword; combination of noch + ein."
+  },
+  {
+   "key": "nordöstlich:northeast_direction",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "auf einer Karte oben rechts gelegen oder in diese Richtung",
+   "reason": "Old definition contained Norden/Osten (roots)."
+  },
+  {
+   "key": "nördlich:northern_direction",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "auf einer Karte weiter oben gelegen oder in diese Richtung",
+   "reason": "Old definition contained 'Norden' (root)."
+  },
+  {
+   "key": "nördlich:northern_direction",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Weiter nördlich wird das Wetter im Winter deutlich kälter.",
+   "form_used": "nördlich",
+   "reason": "New example uses the adverb, not the prepositional sibling sense."
+  },
+  {
+   "key": "nördlich:north_of",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "auf einer Karte oberhalb von einem Ort oder Gebiet gelegen",
+   "reason": "Old definition contained 'Nordseite' (root)."
+  },
+  {
+   "key": "ostwärts:toward_the_east",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "in die Richtung, in der morgens die Sonne aufgeht",
+   "reason": "Old definition contained 'Osten' (root)."
+  },
+  {
+   "key": "okay:acceptable_fine",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tamam",
+   "alternatives": [
+    "olur",
+    "uygun"
+   ],
+   "reason": "'tamam' is the natural equivalent of 'okay'."
+  },
+  {
+   "key": "online:connected_to_internet",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Basic everyday word; B2 too high."
+  },
+  {
+   "key": "optimal:best_ideal",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das Wetter war heute optimal für eine lange Radtour.",
+   "form_used": "optimal",
+   "reason": "Old example was stilted; new one is natural."
+  },
+  {
+   "key": "organisch:food_without_chemicals",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "German uses 'Bio-/biologisch' here; near-duplicate of the biological sense."
+  },
+  {
+   "key": "orientalisch:eastern_oriental",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "Middle Eastern",
+   "alternatives": [
+    "oriental"
+   ],
+   "reason": "German 'orientalisch' means Middle Eastern; 'oriental' suggests East Asia in American English."
+  },
+  {
+   "key": "parallel:similar_analogous",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "parallel",
+   "alternatives": [
+    "simultaneous",
+    "analogous"
+   ],
+   "reason": "'similar' does not fit 'verliefen parallel'; 'parallel' does."
+  },
+  {
+   "key": "peinlich:embarrassed",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'peinlich' does not describe the person's feeling; same construction as the sibling sense."
+  },
+  {
+   "key": "peinlich:embarrassing",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "utanç verici",
+   "alternatives": [
+    "utandırıcı",
+    "mahcup edici"
+   ],
+   "reason": "'utanç verici' is the most common equivalent."
+  }
+ ]
+}
