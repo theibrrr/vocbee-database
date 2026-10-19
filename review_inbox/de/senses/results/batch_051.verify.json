@@ -1,0 +1,204 @@
+{
+ "decisions": [
+  {
+   "key": "einweihen:initiate_into_secret",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to let in on",
+   "alternatives": [
+    "to initiate",
+    "to fill in"
+   ],
+   "reason": "'to let in on' is the natural equivalent for letting someone in on a secret; fits the example."
+  },
+  {
+   "key": "eiskalt:very_cold",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "mit sehr niedriger Temperatur, fast wie gefroren",
+   "reason": "Original contains 'Eis', but proposed value contains 'kalt', also part of the headword; reworded without either."
+  },
+  {
+   "key": "elektronisch:electronic",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Viele Bücher gibt es heute auch in elektronischer Form.",
+   "form_used": "elektronischer",
+   "reason": "'per elektronischer Post' is stilted; new sentence is natural."
+  },
+  {
+   "key": "emotional:related_to_emotions",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of sibling sense with identical translations."
+  },
+  {
+   "key": "endgültig:final_definitive",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das ist meine endgültige Entscheidung.",
+   "form_used": "endgültige",
+   "reason": "New example fits the adjective translation 'final' better; natural."
+  },
+  {
+   "key": "endlich:finally_at_last",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach drei Stunden Warten kam der Zug endlich an.",
+   "form_used": "endlich",
+   "reason": "Original was two sentences; new one is a single natural sentence."
+  },
+  {
+   "key": "endlich:finite_limited",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Vorräte an Öl und Gas auf der Erde sind endlich.",
+   "form_used": "endlich",
+   "reason": "'nach oben hin endlich' is unidiomatic; finite resources is the typical use."
+  },
+  {
+   "key": "energisch:forceful_determined",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "forceful",
+   "alternatives": [
+    "firm",
+    "vigorous"
+   ],
+   "reason": "Adjective headword; adjective primary is correct."
+  },
+  {
+   "key": "eng:close_relationship",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die beiden Schwestern haben ein sehr enges Verhältnis.",
+   "form_used": "enges",
+   "reason": "'ein enges Verhältnis' is the natural collocation."
+  },
+  {
+   "key": "engagieren:commit_oneself",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "aktif rol almak",
+   "alternatives": [
+    "kendini adamak",
+    "çaba göstermek"
+   ],
+   "reason": "'çalışmak' is too generic; 'aktif rol almak' fits 'sich engagieren für'."
+  },
+  {
+   "key": "enorm:very_large",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Kosten für das neue Stadion sind enorm.",
+   "form_used": "enorm",
+   "reason": "New example uses the adjective predicatively, matching 'huge'."
+  },
+  {
+   "key": "entbehren:lack_be_without",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ohne etwas auskommen müssen, das man eigentlich braucht",
+   "reason": "Clearer, more precise definition without family words."
+  },
+  {
+   "key": "entfachen:spark_arouse",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "alevlendirmek",
+   "alternatives": [
+    "başlatmak",
+    "körüklemek"
+   ],
+   "reason": "'alevlendirmek' is the common collocation for sparking debates/feelings."
+  },
+  {
+   "key": "entfernt:far_distant",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wir wohnen ziemlich weit entfernt von der Schule.",
+   "form_used": "entfernt",
+   "reason": "'weit entfernt' is the idiomatic phrase."
+  },
+  {
+   "key": "entfernt:slightly_related",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "uzaktan",
+   "alternatives": [
+    "dolaylı"
+   ],
+   "reason": "'uzaktan' is the natural Turkish for 'entfernt verwandt/relevant'."
+  },
+  {
+   "key": "entfernt:removed",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Plain past participle of entfernen, not a separate adjective sense."
+  },
+  {
+   "key": "entgegen:towards_against",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Directional use is met almost only via separable verbs (own headwords); example itself is entgegengehen."
+  },
+  {
+   "key": "entgegenkommen:move_towards",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "sich aus der anderen Richtung auf jemanden zubewegen",
+   "reason": "Good idea, but 'zubewegen' is one word (sich auf jemanden zubewegen)."
+  },
+  {
+   "key": "entgegenkommen:move_towards",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Auf der schmalen Straße kam uns ein Lkw entgegen.",
+   "form_used": "kam",
+   "reason": "Oncoming traffic is the typical natural use; form_used 'kam' carries the stem."
+  },
+  {
+   "key": "entgegenkommen:move_towards",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "karşıdan gelmek",
+   "alternatives": [
+    "doğru gelmek",
+    "yaklaşmak"
+   ],
+   "reason": "'karşılamak' means to welcome; 'karşıdan gelmek' is correct and fits the new example."
+  },
+  {
+   "key": "entladen:unload_cargo",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren aus einem Fahrzeug oder Schiff herausnehmen",
+   "reason": "Noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "entziehen:avoid_escape",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Konzern konnte sich seiner Verantwortung nicht entziehen.",
+   "form_used": "entziehen",
+   "reason": "'Trotz der neuen Vorschriften' made the sentence illogical; new one is clean."
+  },
+  {
+   "key": "erbitten:request_ask_for",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "jemanden höflich oder offiziell um etwas fragen",
+   "reason": "'ersuchen' is rarer than the headword; 'um etwas fragen' is simple and avoids 'bitten'."
+  },
+  {
+   "key": "erfolgreich:successful",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not A1; B1 is appropriate (two levels off)."
+  }
+ ]
+}

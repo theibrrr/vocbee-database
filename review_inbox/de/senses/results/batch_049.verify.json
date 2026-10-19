@@ -1,0 +1,23 @@
+{"decisions": [
+  {"key": "dicht:not_leaking", "field": "example", "verdict": "accept", "new_value": "Die Flasche ist nicht dicht, das Wasser läuft aus.", "form_used": "dicht", "reason": "Old sentence used 'als' with present tense; new one is grammatical and clearly shows the sealed sense."},
+  {"key": "differenzieren:distinguish_differentiate", "field": "definition", "verdict": "accept", "new_value": "Unterschiede zwischen Dingen erkennen oder deutlich machen", "reason": "Noun must be capitalized."},
+  {"key": "dortig:located_there", "field": "translation", "verdict": "accept", "new_value": "local", "alternatives": [], "reason": "'there' is not an adjectival equivalent; primary unchanged."},
+  {"key": "dreijährig:three_years_old", "field": "definition", "verdict": "accept", "new_value": "im Alter von 36 bis 47 Monaten", "reason": "'genau 36 Monate alt' is inaccurate; new value is correct and avoids family words."},
+  {"key": "dringen:urge_insist", "field": "cefr", "verdict": "accept", "new_value": "C1", "reason": "'auf etwas dringen' is formal and rare; B1 is far too low."},
+  {"key": "dringend:urgent_pressing", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Basic everyday word; B2 is two levels too high."},
+  {"key": "durch:finished_or_over", "field": "example", "verdict": "accept", "new_value": "Endlich ist der lange Winter durch, und es wird warm.", "form_used": "durch", "reason": "Old example was illogical; new one is natural colloquial 'durch sein'."},
+  {"key": "durch:throughout_a_period", "field": "example", "verdict": "accept", "new_value": "Es hat die ganze Nacht durch stark geregnet.", "form_used": "durch", "reason": "Postposed temporal 'durch' is the idiomatic pattern."},
+  {"key": "durchaus:absolutely_entirely", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "'durchaus' does not mean 'from beginning to end'; definition and example are wrong and the valid 'quite/entirely' use overlaps the sibling sense."},
+  {"key": "durchfallen:fail_exam", "field": "example", "verdict": "accept", "new_value": "Ich hoffe, dass ich bei der Prüfung nicht durchfalle.", "form_used": "durchfalle", "reason": "Intransitive verb; 'die Prüfung durchfallen' is ungrammatical."},
+  {"key": "durchsichtig:easy_to_understand", "field": "definition", "verdict": "accept", "new_value": "so, dass man die wahre Absicht dahinter leicht erkennt", "reason": "Figurative sense is 'easy to see through'; new definition is correct and rule-compliant."},
+  {"key": "durchsichtig:easy_to_understand", "field": "example", "verdict": "accept", "new_value": "Seine Ausrede war so durchsichtig, dass ihm niemand glaubte.", "form_used": "durchsichtig", "reason": "Natural collocation for the figurative sense."},
+  {"key": "durchsichtig:easy_to_understand", "field": "translation", "verdict": "accept", "new_value": "transparent", "alternatives": ["obvious", "flimsy"], "reason": "'a transparent/flimsy excuse' fits the sense and the example."},
+  {"key": "durchsichtig:easy_to_understand", "field": "translation_tr", "verdict": "amend", "new_value": "belli", "alternatives": ["apaçık", "sudan"], "reason": "Correct, but add 'sudan' (as in 'sudan bahane'), the idiomatic Turkish for a see-through excuse."},
+  {"key": "dänisch:danish_denmark", "field": "translation_tr", "verdict": "accept", "new_value": "Danimarka", "alternatives": ["Danimarkalı", "Danca"], "reason": "Sense covers people and language; alternatives are correct."},
+  {"key": "dürftig:meager_scanty", "field": "example", "verdict": "accept", "new_value": "Die Ernte fiel wegen des trockenen Sommers sehr dürftig aus.", "form_used": "dürftig", "reason": "A dry summer is a plausible cause of a poor harvest."},
+  {"key": "eher:rather_preferably", "field": "cefr", "verdict": "accept", "new_value": "B1", "reason": "'eher' is not A1 vocabulary."},
+  {"key": "eifern:zealously_strive", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "'nach etwas eifern' is elevated and rare (C2+); modern usage is 'nacheifern' or 'streben'."},
+  {"key": "eifersüchtig:jealous_envious", "field": "definition", "verdict": "accept", "new_value": "voller Angst, dass eine geliebte Person jemand anderen lieber hat", "reason": "Old definition described envy, not jealousy."},
+  {"key": "eifersüchtig:jealous_envious", "field": "example", "verdict": "accept", "new_value": "Er wird eifersüchtig, wenn seine Freundin mit anderen Männern tanzt.", "form_used": "eifersüchtig", "reason": "Shows jealousy rather than envy."},
+  {"key": "eifersüchtig:jealous_envious", "field": "translation", "verdict": "accept", "new_value": "jealous", "alternatives": [], "reason": "'envious' corresponds to 'neidisch'."}
+]}
