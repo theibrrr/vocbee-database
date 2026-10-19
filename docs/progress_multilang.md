@@ -109,3 +109,12 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - Export 2.0.0-dev: EN 13.567 anlam / 1.227 bulmaca, TR 12.263 anlam / 1.614 bulmaca; bütünlük temiz.
   - Sıradaki: kullanıcı `python tools/publish_to_app.py` ile uygulamaya kopyalar. Uygulama tarafında kontrol edilecekler: TR fiil kökleri ve çok kelimeli lemmalar, highlight alanı, `content_dev.db`'nin kaldırılması. Ardından DE/ES/FR.
 - **2026-10-19 (devam 13):** OpenAI explicit önbellek (karar 67) ve DE için çalışılmış örnekli prompt'lar (karar 68) eklendi. DE pilotu ($0,11): OpenAI önbellek oranı %88, uyuşma %95,1. Sıradaki adım: DE tam çalıştırması (~$11–13) ve EN/TR'ye DE çevirisi (~$5), kullanıcı onayıyla.
+- **2026-10-19 (devam 14) — DE verisi hazır, Claude incelemesi bekliyor.**
+  - API maliyeti toplam ~$16,0: DE hedef $11,25 (EN+TR ana dil); EN anlamlarına DE çevirisi $2,40; TR anlamlarına DE çevirisi $2,35.
+  - Export (content.db 2.1.0-dev): 6 çift. DE 8.952 kelime ve 11.692 anlamla, kuyruktaki 113 anlam hariç.
+  - Bulmacalar: DE 686, EN 1.227, TR 1.614.
+  - **`data/puzzles/de.json` geçici:** henüz commit edilmedi ve yayımlanmadı. İnceleme düzeltmeleri uygulandıktan sonra bu dosya silinip `python -m vocbee puzzles` yeniden çalıştırılacak, böylece DE bulmacaları incelenmiş veriden üretilir. EN ve TR dondurulmuş dosyaları değişmez.
+  - **Sıradaki:** Claude incelemesi bulutta, $100 kredi ile.
+    - Kapsam: DE tam inceleme (11.692 + kuyruk 148) ve EN-DE/TR-DE çevirileri (~25.700, sadece çeviri kontrolü).
+    - İlk iş: Sonnet kalibrasyonu, DE pilotunun Opus kör incelemesiyle karşılaştırılarak.
+

@@ -199,12 +199,13 @@ pilot:
   word_list: data/pilot/pilot_words_v1.txt
 
 export:
-  content_version: 2.0.0-en-tr     # 2.x: çok hedefli tek content.db (karar 65); TR↔EN A1–C1, Claude incelemeli (karar 66)
+  content_version: 2.1.0-dev       # 2.1: + DE (DE↔EN, DE↔TR); DE Claude incelemesi bekliyor. Yayımlanan son sürüm 2.0.0-en-tr
   # Karar 65: `export` (--target olmadan) bu hedeflerin çalışma DB'lerini tek dist/content.db'ye yazar.
   # Şimdilik TR↔EN (kullanıcı kararı 2026-10-17); DE/ES/FR veri gelince buraya eklenir.
   targets:
-    en: {natives: [tr], levels: [A1, A2, B1, B2, C1]}
-    tr: {natives: [en], levels: [A1, A2, B1, B2, C1]}
+    en: {natives: [tr, de], levels: [A1, A2, B1, B2, C1]}
+    tr: {natives: [en, de], levels: [A1, A2, B1, B2, C1]}
+    de: {natives: [en, tr], levels: [A1, A2, B1, B2, C1]}   # 2026-10-19
   attributions:                     # credits ekranı (content.db attributions); CEFR-J satırı SOURCE.json'dan gelir
     - {source: tatoeba, name: Tatoeba, url: "https://tatoeba.org", license: "CC BY 2.0 FR",
        citation: "Word frequencies computed from Tatoeba sentences (tatoeba.org), CC BY 2.0 FR."}
