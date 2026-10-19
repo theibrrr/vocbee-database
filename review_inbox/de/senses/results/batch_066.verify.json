@@ -1,0 +1,163 @@
+{
+ "decisions": [
+  {
+   "key": "schalten:change_gear",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "beim Auto oder Fahrrad einen anderen Gang wählen",
+   "reason": "'Übersetzung' is technical/confusing; new wording is simple, correct, no word-family member."
+  },
+  {
+   "key": "scheiden:separate",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "'scheiden' = separate is formal/literary; B1 is clearly too low."
+  },
+  {
+   "key": "scheuen:spare_expense",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden treats 'keine Mühe/Kosten scheuen' under the avoid sense; near-duplicate, and 'to spare' misleads."
+  },
+  {
+   "key": "schieben:push_move",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "itmek",
+   "alternatives": [
+    "kaydırmak"
+   ],
+   "reason": "'sürüklemek' is drag; 'kaydırmak' is a correct alternative for pushing furniture."
+  },
+  {
+   "key": "schief:wrong_incorrect",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er hat ein ganz schiefes Bild von unserer Arbeit.",
+   "form_used": "schiefes",
+   "reason": "Old example is the separable verb 'schieflaufen'; 'ein schiefes Bild' shows the adjective in this sense."
+  },
+  {
+   "key": "schlafend:sleeping",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Present participle of 'schlafen', not a separate dictionary headword."
+  },
+  {
+   "key": "schlagartig:sudden_abrupt",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "suddenly",
+   "alternatives": [
+    "abruptly",
+    "all of a sudden"
+   ],
+   "reason": "Example uses the word adverbially; 'suddenly' fits, 'sudden' does not."
+  },
+  {
+   "key": "schleudern:skid_out_of_control",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Auf der nassen Straße schleuderte das Auto in der Kurve.",
+   "form_used": "schleuderte",
+   "reason": "'in der Kurve' is the natural phrasing; new sentence is correct."
+  },
+  {
+   "key": "schlucken:swallow_food",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Essen oder Trinken durch den Hals in den Magen bringen",
+   "reason": "Noun 'Essen' must be capitalized; new definition is correct."
+  },
+  {
+   "key": "schläfrig:sleepy_drowsy",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so müde, dass einem fast die Augen zufallen",
+   "reason": "Old definition used 'schlafen' (same root); new one avoids it and is natural."
+  },
+  {
+   "key": "schmerzhaft:painful",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass es körperlich oder seelisch wehtut",
+   "reason": "Current Duden spelling is 'wehtut'."
+  },
+  {
+   "key": "schmieden:devise_plan",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sich Pläne oder Ideen für die Zukunft ausdenken",
+   "reason": "Plans need not be secret; new definition matches the example."
+  },
+  {
+   "key": "schonen:spare_protect",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to protect",
+   "alternatives": [
+    "to spare",
+    "to go easy on"
+   ],
+   "reason": "'to protect / go easy on' fits 'das Knie schonen' better than 'to spare'."
+  },
+  {
+   "key": "schonen:conserve_resources",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wir sollten die natürlichen Ressourcen der Erde schonen.",
+   "form_used": "schonen",
+   "reason": "'Ressourcen schonen' is the typical collocation; 'Wasser schonen' is odd."
+  },
+  {
+   "key": "schrecklich:terrible_awful",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sehr schlecht oder so, dass es große Angst macht",
+   "reason": "Fixes ungrammatical coordination in the definition."
+  },
+  {
+   "key": "schreiben:spell",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Wort mit den richtigen Buchstaben in der richtigen Reihenfolge darstellen",
+   "reason": "'Buchstaben nennen' describes 'buchstabieren'; new definition fits written spelling."
+  },
+  {
+   "key": "schreiten:walk_with_dignity",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Elevated/literary verb; B1 is too low."
+  },
+  {
+   "key": "schroff:steep_rugged",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die schroffen Felsen fallen hier steil ins Meer ab.",
+   "form_used": "schroffen",
+   "reason": "'schroff' typically describes rocks; new example is natural."
+  },
+  {
+   "key": "schwarz:illegal_unofficial",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "off the books",
+   "alternatives": [
+    "under the table",
+    "illegally"
+   ],
+   "reason": "English 'black' does not fit 'schwarz verkauft'; 'off the books' does."
+  },
+  {
+   "key": "schwinden:decrease_diminish",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Literary verb; B1 is too low."
+  }
+ ]
+}

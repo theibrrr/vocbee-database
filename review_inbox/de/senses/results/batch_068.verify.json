@@ -1,0 +1,169 @@
+{
+ "decisions": [
+  {
+   "key": "sowas:such_a_thing",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Sache dieser Art oder etwas Ähnliches",
+   "reason": "'so' is part of the headword; new definition avoids it and is correct."
+  },
+  {
+   "key": "sozusagen:so_to_speak",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "gewissermaßen; nicht ganz wörtlich, sondern im übertragenen Sinn gemeint",
+   "reason": "'gesagt' shares the root of the headword; new definition is clean."
+  },
+  {
+   "key": "sparsam:thrifty_frugal",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "so, dass man beim Einkaufen auf Preise achtet und nicht unnötig viel Geld ausgibt",
+   "reason": "Adjective definition now uses the 'so, dass' pattern; 14 words."
+  },
+  {
+   "key": "sparsam:sparse",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das kleine Zimmer war nur sehr sparsam möbliert.",
+   "form_used": "sparsam",
+   "reason": "'sparsam möbliert' is the typical, natural use of this sense."
+  },
+  {
+   "key": "spiegeln:express_show",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Seine Lieder spiegeln das Leben der einfachen Leute.",
+   "form_used": "spiegeln",
+   "reason": "Old example used widerspiegeln; plain 'spiegeln' is valid in this sense."
+  },
+  {
+   "key": "spitzen:sharpen",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "sivriltmek",
+   "alternatives": [
+    "açmak"
+   ],
+   "reason": "'bilemek' is for blades; 'açmak' is used for pencils."
+  },
+  {
+   "key": "sprechen:talk_speak",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "konuşmak",
+   "alternatives": [],
+   "reason": "'söylemek' means 'to say', not 'to speak'."
+  },
+  {
+   "key": "springen:crack_break",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Risse bekommen oder in Stücke brechen, besonders bei Glas oder Eis",
+   "reason": "Noun 'Risse' must be capitalized; new wording fits the sense."
+  },
+  {
+   "key": "spuken:haunt_ghost",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "perili olmak",
+   "alternatives": [
+    "hayalet dolaşmak"
+   ],
+   "reason": "'perili olmak' conveys haunting; bare 'dolaşmak' does not."
+  },
+  {
+   "key": "spülen:rinse_wash",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas mit klarem Wasser säubern, um Seife oder Schmutz zu entfernen",
+   "reason": "Separates the rinse sense from the dish-washing sibling."
+  },
+  {
+   "key": "spülen:rinse_wash",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem Zähneputzen spült er den Mund mit Wasser.",
+   "form_used": "spült",
+   "reason": "Old example used abspülen and the sibling's sense; new one is natural."
+  },
+  {
+   "key": "spülen:rinse_wash",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to rinse",
+   "alternatives": [
+    "to wash out"
+   ],
+   "reason": "'to rinse' matches the refocused sense."
+  },
+  {
+   "key": "spülen:rinse_wash",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "durulamak",
+   "alternatives": [
+    "çalkalamak"
+   ],
+   "reason": "'durulamak' fits the rinse sense."
+  },
+  {
+   "key": "spülen:wash_dishes",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to do the dishes",
+   "alternatives": [
+    "to wash the dishes",
+    "to wash up"
+   ],
+   "reason": "'to wash up' is British; 'to do the dishes' is the natural American equivalent."
+  },
+  {
+   "key": "spülen:wash_dishes",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bulaşık yıkamak",
+   "alternatives": [
+    "yıkamak"
+   ],
+   "reason": "'bulaşık yıkamak' is the specific Turkish expression."
+  },
+  {
+   "key": "starten:set_vehicle_in_motion",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "den Motor eines Fahrzeugs oder eine Maschine anmachen",
+   "reason": "Sense and tr/example are about starting the engine."
+  },
+  {
+   "key": "statt:instead_of",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Genitive preposition 'statt' is in the B1 list, not A1."
+  },
+  {
+   "key": "stimmen:tune_instrument",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "akort etmek",
+   "alternatives": [],
+   "reason": "'akort etmek' is the standard form; dropping the colloquial alternative is fine."
+  },
+  {
+   "key": "strategisch:planned_tactical",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Firma trifft eine wichtige strategische Entscheidung für die Zukunft.",
+   "form_used": "strategische",
+   "reason": "Old sentence was unnatural; new one is a common collocation."
+  },
+  {
+   "key": "streichen:paint_surface",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Painting walls is not A1 vocabulary; B1 is appropriate."
+  }
+ ]
+}
