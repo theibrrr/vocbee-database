@@ -158,3 +158,21 @@ class CandidatesIngest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SingleRunLock(unittest.TestCase):
+    """2026-10-19: two `run` processes on the same pipeline DB must not run at the same time."""
+
+    def test_second_run_is_refused(self):
+        import tempfile
+        from pathlib import Path
+        from vocbee.stages.run import RunLock, RunLocked
+        d = Path(tempfile.mkdtemp())
+        db_path = d / "pipeline_x.db"
+        with RunLock(db_path):
+            with self.assertRaises(RunLocked):
+                with RunLock(db_path):
+                    pass
+        with RunLock(db_path):      # released after the first run ends
+            pass
+

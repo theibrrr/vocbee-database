@@ -3,6 +3,7 @@ estimate + confirmation, stages 2–3."""
 
 from __future__ import annotations
 
+import os
 import random
 import threading
 import traceback
@@ -250,8 +251,62 @@ def reset_words(conn, ids: list[int]) -> None:
         conn.execute(f"UPDATE stage_status SET status='pending', error=NULL WHERE entity='word' AND entity_id IN ({q})", ids)
 
 
+class RunLocked(RuntimeError):
+    pass
+
+
+class RunLock:
+    """One paid `run` per pipeline DB at a time (2026-10-19: a second DE run started two minutes after the first;
+    both processes worked on the same words, paid some calls twice and failed 8,874 words on duplicate cache keys).
+    An OS file lock next to the DB; the OS releases it when the process ends, even after a crash."""
+
+    def __init__(self, db_path: Path):
+        self.path = Path(str(db_path) + ".run.lock")
+        self.f = None
+
+    def __enter__(self):
+        self.f = open(self.path, "a+")
+        try:
+            if os.name == "nt":
+                import msvcrt  # noqa: PLC0415
+                self.f.seek(0)
+                msvcrt.locking(self.f.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl  # noqa: PLC0415
+                fcntl.flock(self.f.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            self.f.close()
+            raise RunLocked(f"{self.path.name}: bu veritabanında başka bir `run` zaten çalışıyor") from None
+        return self
+
+    def __exit__(self, *exc):
+        try:
+            if os.name == "nt":
+                import msvcrt  # noqa: PLC0415
+                self.f.seek(0)
+                msvcrt.locking(self.f.fileno(), msvcrt.LK_UNLCK, 1)
+        except OSError:
+            pass
+        self.f.close()
+        return False
+
+
 def run_ai(cfg: Config, *, limit: int | None, yes: bool = False, estimate_only: bool = False,
            providers: dict | None = None, input_fn=input, redo: bool = False, pilot: bool = False) -> int:
+    if estimate_only:
+        return _run_ai(cfg, limit=limit, yes=yes, estimate_only=True, providers=providers, input_fn=input_fn,
+                       redo=redo, pilot=pilot)
+    try:
+        with RunLock(cfg.path("pipeline_db")):
+            return _run_ai(cfg, limit=limit, yes=yes, estimate_only=False, providers=providers, input_fn=input_fn,
+                           redo=redo, pilot=pilot)
+    except RunLocked as e:
+        print(f"DURDU: {e}. Önce onun bitmesini bekleyin (ilerleme: python tools/progress.py).")
+        return 3
+
+
+def _run_ai(cfg: Config, *, limit: int | None, yes: bool = False, estimate_only: bool = False,
+            providers: dict | None = None, input_fn=input, redo: bool = False, pilot: bool = False) -> int:
     run_cfg = cfg.raw.get("run", {})
     if run_cfg.get("use_batch_api"):
         print("use_batch_api henüz desteklenmiyor (pilot için gerekmez). config.yaml'da false yapın.")
