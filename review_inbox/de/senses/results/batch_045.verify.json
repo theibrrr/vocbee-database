@@ -1,0 +1,134 @@
+{
+ "decisions": [
+  {
+   "key": "bearbeiten:edit_text",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "einen Text oder ein Bild verbessern und Änderungen daran vornehmen",
+   "reason": "Original started with lower-case noun and was awkward; new definition is correct, 10 words, no family word."
+  },
+  {
+   "key": "bedecken:cover_over",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Herbst bedecken Blätter den ganzen Weg im Garten.",
+   "form_used": "bedecken",
+   "reason": "Leaves covering the path fits autumn better; sentence natural, 9 words."
+  },
+  {
+   "key": "befallen:infest",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "istila etmek",
+   "alternatives": [
+    "sarmak",
+    "musallat olmak"
+   ],
+   "reason": "'istila etmek' is the standard Turkish for pests infesting plants."
+  },
+  {
+   "key": "befallen:infest",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im warmen Sommer befallen Blattläuse oft die jungen Pflanzen im Garten.",
+   "form_used": "befallen",
+   "reason": "'Blattläuse' is the right pest for plants; natural, 11 words."
+  },
+  {
+   "key": "befriedigen:satisfy_needs",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to satisfy",
+   "alternatives": [
+    "to meet",
+    "to fulfill"
+   ],
+   "reason": "American spelling 'fulfill' required."
+  },
+  {
+   "key": "behaaren:grow_hair",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'sich behaaren' is very rare (beyond C1); example and definition were also unnatural."
+  },
+  {
+   "key": "behindert:disabled_handicapped",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "disabled",
+   "alternatives": [],
+   "reason": "'handicapped' is dated/offensive; 'disabled' alone is correct."
+  },
+  {
+   "key": "behindert:disabled_handicapped",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "engelli",
+   "alternatives": [],
+   "reason": "'özürlü' is outdated and pejorative; 'engelli' is standard."
+  },
+  {
+   "key": "behindert:hindered",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Only the participle of 'behindern'; example uses the finite verb."
+  },
+  {
+   "key": "beim:at_the",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Heute Nachmittag bin ich beim Arzt.",
+   "form_used": "beim",
+   "reason": "'beim Arzt' is the typical standard A1 use; 'beim Eingang warten' is regional."
+  },
+  {
+   "key": "beißen:sting_insect",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "als Insekt die Haut von Menschen oder Tieren verletzen",
+   "reason": "Verb definition must describe the action, not the passive experience; new one is correct."
+  },
+  {
+   "key": "bekannt:familiar_with",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ihr Gesicht ist mir irgendwie bekannt.",
+   "form_used": "bekannt",
+   "reason": "'mit einer Gegend bekannt sein' is unidiomatic; new sentence is natural."
+  },
+  {
+   "key": "bekannt:familiar_with",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "familiar",
+   "alternatives": [
+    "known"
+   ],
+   "reason": "'familiar' fits the new example ('familiar to me')."
+  },
+  {
+   "key": "bekannt:familiar_with",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tanıdık",
+   "alternatives": [
+    "aşina",
+    "bilinen"
+   ],
+   "reason": "'tanıdık' fits 'Ihr Gesicht ist mir bekannt' best."
+  },
+  {
+   "key": "bekennen:declare_allegiance",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "benimsemek",
+   "alternatives": [
+    "sahip çıkmak",
+    "açıkça desteklemek"
+   ],
+   "reason": "'bağlanmak' is wrong and 'bağlılık bildirmek' stilted; new list fits 'sich zu Zielen bekennen'."
+  }
+ ]
+}

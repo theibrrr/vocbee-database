@@ -1,0 +1,175 @@
+{
+ "decisions": [
+  {
+   "key": "Wasserkocher:electric_kettle",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein elektrisches Gerät, das Flüssigkeit für Tee oder Kaffee schnell sehr heiß macht",
+   "reason": "Original uses 'Kochen' (same root as Kocher); new definition is root-free and within 15 words"
+  },
+  {
+   "key": "Waschbecken:washbasin_sink",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Zahnbürste liegt im Bad neben dem Waschbecken.",
+   "form_used": "Waschbecken",
+   "reason": "Original example is unnatural; new one is simple and natural"
+  },
+  {
+   "key": "Wehr:defense_resistance",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Feminine Wehr as defense survives only in 'sich zur Wehr setzen'; example is archaic"
+  },
+  {
+   "key": "Weib:woman_female",
+   "field": "game_eligible",
+   "verdict": "accept",
+   "new_value": "false",
+   "reason": "Pejorative word for a woman, unsuitable for a family-friendly puzzle"
+  },
+  {
+   "key": "Weihnachtsbaum:christmas_tree",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yılbaşı ağacı",
+   "alternatives": [
+    "Noel ağacı"
+   ],
+   "reason": "Noel is capitalized in Turkish (Noel ağacı)"
+  },
+  {
+   "key": "Weisheit:wisdom_quality",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bilgelik",
+   "alternatives": [],
+   "reason": "'akıllılık' means cleverness, not wisdom"
+  },
+  {
+   "key": "Weiterbildung:further_education",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Everyday work/course word (B1), not C1"
+  },
+  {
+   "key": "Wellenlänge:personal_rapport",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Meaning exists only in the idiom 'auf einer Wellenlänge sein'"
+  },
+  {
+   "key": "Weltmeisterschaft:world_championship",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Unsere Mannschaft hat die Weltmeisterschaft im Handball gewonnen.",
+   "form_used": "Weltmeisterschaft",
+   "reason": "Original states a false fact; new example is neutral"
+  },
+  {
+   "key": "West:west_direction",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Bare 'West' is not the normal noun for the direction; duplicate of Westen and the example uses Westen"
+  },
+  {
+   "key": "Werkzeug:tool_implement",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Not an A1 word; B1 fits"
+  },
+  {
+   "key": "Windschutzscheibe:car_windscreen",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "windshield",
+   "alternatives": [
+    "windscreen"
+   ],
+   "reason": "American English primary required"
+  },
+  {
+   "key": "Wiederholung:repetition_act",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tekrar",
+   "alternatives": [
+    "yineleme"
+   ],
+   "reason": "'yinelenme' is passive; 'yineleme' is the act"
+  },
+  {
+   "key": "Wirbel:commotion",
+   "field": "translation_tr",
+   "verdict": "amend",
+   "new_value": "kargaşa",
+   "alternatives": [
+    "curcuna",
+    "yaygara"
+   ],
+   "reason": "'kargaşa' is right as primary, but 'telaş' (haste/fluster) should not stay as an alternative; 'curcuna' fits the scene"
+  },
+  {
+   "key": "Wirklichkeit:reality_actuality",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Film zeigt die harte Wirklichkeit des Lebens auf der Straße.",
+   "form_used": "Wirklichkeit",
+   "reason": "Original is unidiomatic ('In der Wirklichkeit ... als geplant'); new example is natural"
+  },
+  {
+   "key": "Witz:humour_wit",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "wit",
+   "alternatives": [
+    "humor"
+   ],
+   "reason": "American spelling 'humor'"
+  },
+  {
+   "key": "Wochentag:day_of_week",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "weekday",
+   "alternatives": [
+    "day"
+   ],
+   "reason": "'day of week' is unnatural; 'weekday' is the dictionary equivalent, 'day' fits the example"
+  },
+  {
+   "key": "Wohnort:place_of_residence",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "ikamet yeri",
+   "alternatives": [
+    "ikametgâh",
+    "yaşadığı yer"
+   ],
+   "reason": "TDK spelling is 'ikametgâh'"
+  },
+  {
+   "key": "Wort:speech_utterance",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Am Ende der Feier sagte der Chef noch ein paar Worte.",
+   "form_used": "Worte",
+   "reason": "'ein paar Worte halten' is not a correct collocation; 'sagte ... ein paar Worte' is"
+  },
+  {
+   "key": "Wurf:litter_offspring",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "batın",
+   "alternatives": [
+    "yavrular"
+   ],
+   "reason": "'doğum' means birth, not the litter"
+  }
+ ]
+}

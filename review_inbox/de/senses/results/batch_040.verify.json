@@ -1,0 +1,13 @@
+{"decisions": [
+  {"key": "Zwilling:twin_sibling", "field": "definition", "verdict": "amend", "new_value": "ein Kind, das zusammen mit Bruder oder Schwester bei derselben Geburt zur Welt kam", "reason": "Original is awkward; proposed value still contains 'zwei' (root of 'Zwilling'). Amended to avoid it, 14 words."},
+  {"key": "Zähler:math_fraction_numerator", "field": "definition", "verdict": "accept", "new_value": "der Teil eines Bruchs, der über dem Strich steht", "reason": "'Zahl' is in the same family as 'Zähler'; new definition is correct and root-free."},
+  {"key": "ab:away_from", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Sense is only shown as the particle of 'abfahren' (TR is a verb); not a useful separate sense."},
+  {"key": "aber:though_however", "field": "example", "verdict": "accept", "new_value": "Ich wollte kommen, war aber leider krank.", "form_used": "aber", "reason": "Original used conjunction 'aber', duplicating sibling sense; new example shows the adverbial middle-field use."},
+  {"key": "abgebrannt:destroyed_by_fire", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "This is just the participle of 'abbrennen'; the adjective sense is 'broke'."},
+  {"key": "abgefahren:departed", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "This is just the participle of 'abfahren'; the adjective sense is the colloquial 'crazy/wild'."},
+  {"key": "abkühlen:make_cooler", "field": "example", "verdict": "accept", "new_value": "Das Gewitter hat die heiße Luft schnell abgekühlt.", "form_used": "abgekühlt", "reason": "Original example was intransitive while sense, definition and TR are transitive; new example is transitive and natural."},
+  {"key": "abschließen:lock_up", "field": "definition", "verdict": "accept", "new_value": "eine Tür oder ein Haus fest zumachen, damit niemand hineinkommt", "reason": "'verschließen' shares the root; new definition avoids it (and 'Schlüssel') and still conveys locking."},
+  {"key": "absolvieren:complete_course", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Formal word, A2 is clearly too low."},
+  {"key": "absprechen:deny_deprive", "field": "translation_tr", "verdict": "accept", "new_value": "tanımamak", "alternatives": ["inkâr etmek", "yok saymak"], "reason": "'yoksun bırakmak' means to deprive, not to deny someone a quality; new options fit the example."},
+  {"key": "abstellen:remedy_problem", "field": "example", "verdict": "accept", "new_value": "Die Firma muss diese Mängel in der Produktion schnell abstellen.", "form_used": "abstellen", "reason": "'Mängel abstellen' is the natural collocation; 'Fehler in der Rechnung abstellen' is unidiomatic."}
+]}
