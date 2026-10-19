@@ -363,7 +363,10 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Önbelleğe yazma 1,25 × giriş fiyatından hesaplanıyor (`pricing.cache_write`, `Usage.cache_write_tokens`).
       - Explicit mod, örtük modun her çağrıda yaptığı (ve hiç okunmayan) yazmaları da durduruyor.
     - **Kalan:** Sistem mesajları 1.024 token'ın altında kaldıkça indirim gelmez. Yeni dillerin prompt sürümlerinde sabit kısım ~1.150 token'ın üstüne çıkarılmalı (daha fazla çalışılmış örnekle), ardından küçük bir pilotla önbellek okuması doğrulanmalı. Beklenen kazanç: ~10 bin kelimelik bir çalıştırmada OpenAI giriş maliyeti ~$4 → ~$1.
-    - **İlk gerçek çalıştırmadan önce:** `smoke` (~$0,0003, onaylı) ile API'nin yeni alanları kabul ettiği doğrulanmalı.
+    - **Doğrulandı (2026-10-19, kullanıcı onayıyla):** `smoke` yerel önbellekten geldiği için API'ye hiç gitmedi. Bu yüzden ayrı bir test yapıldı: aynı uzun sistem mesajı (~1.920 token) ve farklı kullanıcı mesajıyla iki gerçek gpt-6-luna çağrısı, aralarında 60 sn.
+      - 1. çağrı: 1.923 token önbelleğe yazıldı, maliyet $0,000248.
+      - 2. çağrı: 1.923 token önbellekten okundu, maliyet $0,000027 (~9 kat ucuz).
+      - Toplam test maliyeti ~$0,0003. Strict json_schema ile birlikte çalışıyor.
 
 ## Uygulanan yorumlar
 
