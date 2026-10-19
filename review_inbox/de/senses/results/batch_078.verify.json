@@ -1,0 +1,177 @@
+{
+ "decisions": [
+  {
+   "key": "Übernahme:taking_over",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Erlangen der Leitung einer Firma oder das Antreten einer Aufgabe oder Stelle",
+   "reason": "'Annehmen' contains the root 'nehmen' of the headword; new definition is correct and root-free."
+  },
+  {
+   "key": "Überschrift:title_heading",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Überschrift des Artikels war sehr lustig.",
+   "form_used": "Überschrift",
+   "reason": "Standard genitive reads better than colloquial 'von dem'."
+  },
+  {
+   "key": "Überstunde:extra_working_hour",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wegen des großen Auftrags mache ich diese Woche Überstunden.",
+   "form_used": "Überstunden",
+   "reason": "Plural 'Überstunden machen' is the natural usage."
+  },
+  {
+   "key": "ängstlich:fearful_anxious",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kaygılı",
+   "alternatives": [
+    "endişeli",
+    "ürkek",
+    "korkmuş"
+   ],
+   "reason": "'korkulu' mostly means frightening; 'ürkek' fits easily frightened."
+  },
+  {
+   "key": "äußer:outer_external",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'äußer' is a stem, not a dictionary headword (lemma 'äußere')."
+  },
+  {
+   "key": "äußer:extreme_utmost",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Invalid headword 'äußer'; utmost meaning belongs to 'äußerst'."
+  },
+  {
+   "key": "öffnen:open_up",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas aufmachen, zum Beispiel eine Tür oder ein Fenster",
+   "reason": "Original definition is stilted and slightly off; new one is clear and root-free."
+  },
+  {
+   "key": "über:more_than",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "üzerinde",
+   "alternatives": [
+    "-den fazla",
+    "üzeri"
+   ],
+   "reason": "A bare suffix as primary hint is poor; 'üzerinde' is natural for 'über hundert'."
+  },
+  {
+   "key": "überfahren:cross_over",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "mit einem Fahrzeug eine Kreuzung, Linie oder Grenze passieren",
+   "reason": "Inseparable 'überfahren' collocates with Kreuzung/Linie/Signal; better definition."
+  },
+  {
+   "key": "überfahren:cross_over",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Fahrer hat die Kreuzung bei Rot überfahren.",
+   "form_used": "überfahren",
+   "reason": "'die Grenze überfahren' is unnatural; 'die Kreuzung bei Rot überfahren' is idiomatic."
+  },
+  {
+   "key": "überfluten:flood_inundate",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "sular altında bırakmak",
+   "alternatives": [
+    "su basmak"
+   ],
+   "reason": "'taşırmak' is wrong; 'sular altında bırakmak' fits the river as subject."
+  },
+  {
+   "key": "überfordern:demand_too_much",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die vielen neuen Aufgaben überfordern mich im Moment.",
+   "form_used": "überfordern",
+   "reason": "Original implies intent and sounds unnatural."
+  },
+  {
+   "key": "übergehen:change_into",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Am Abend ging der Regen langsam in Schnee über.",
+   "form_used": "ging",
+   "reason": "'Eis geht in Wasser über' is unnatural; rain turning into snow is idiomatic."
+  },
+  {
+   "key": "überholen:revise_update",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Revising a contract is 'überarbeiten'; not a real sense of 'überholen'."
+  },
+  {
+   "key": "überliefern:hand_down_tradition",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Wissen, Geschichten oder Bräuche an spätere Generationen weitergeben",
+   "reason": "Noun 'Wissen' must be capitalized."
+  },
+  {
+   "key": "übernehmen:take_over_responsibility",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ab jetzt für eine Aufgabe oder Verantwortung zuständig sein",
+   "reason": "'annehmen' shares the root 'nehmen'; new definition is root-free."
+  },
+  {
+   "key": "übernehmen:accept_receive",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of take_over_responsibility (same meaning, same 'to take on')."
+  },
+  {
+   "key": "übernehmen:adopt_idea_or_practice",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Gewohnheit oder Idee von anderen aufgreifen und selbst nutzen",
+   "reason": "'annehmen' shares the root 'nehmen'; 'aufgreifen' is fine."
+  },
+  {
+   "key": "überraschend:surprising",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das Ergebnis der Wahl war für alle sehr überraschend.",
+   "form_used": "überraschend",
+   "reason": "Original 'obwohl' clause is illogical."
+  },
+  {
+   "key": "übertreiben:exaggerate",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas größer oder schlimmer darstellen, als es wirklich ist",
+   "reason": "'als es wirklich sein kann' is semantically off."
+  },
+  {
+   "key": "übertreten:violate_rule",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wer das Gesetz übertritt, muss mit einer Strafe rechnen.",
+   "form_used": "übertritt",
+   "reason": "Speed limits are 'überschritten'; 'ein Gesetz übertreten' is idiomatic."
+  },
+  {
+   "key": "übertreten:cross_over",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Inseparable 'übertreten' meaning step over is rare; not learner material."
+  }
+ ]
+}

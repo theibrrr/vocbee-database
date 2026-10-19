@@ -1,0 +1,341 @@
+{
+ "decisions": [
+  {
+   "key": "voraussichtlich:expected_probable",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "probably",
+   "alternatives": [
+    "presumably",
+    "likely"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "voraussetzen:require_prerequisite",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Kurs setzt gute Englischkenntnisse voraus.",
+   "form_used": "setzt",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorbehalten:reserve_for_someone",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Dieser Parkplatz ist nur den Mitarbeitern vorbehalten.",
+   "form_used": "vorbehalten",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorbeigehen:pass_by",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "eine Person oder einen Ort zu Fuß passieren, ohne anzuhalten",
+   "reason": "Problem is real, but 'entlanggehen' contains 'gehen', the root of the headword."
+  },
+  {
+   "key": "vorder:front_position",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "am Anfang oder an der Spitze von etwas gelegen, nicht hinten",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorführen:bring_before_authority",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorgehen:be_ahead",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "früher als die anderen aufbrechen, die später nachkommen",
+   "reason": "Sense correction is right, but 'losgehen' contains 'gehen', the root of the headword."
+  },
+  {
+   "key": "vorgehen:be_ahead",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Geht ihr schon mal vor, ich muss noch bezahlen.",
+   "form_used": "Geht",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorgehen:be_ahead",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to go ahead",
+   "alternatives": [
+    "to go on ahead"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorgehen:be_ahead",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "önden gitmek",
+   "alternatives": [],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorgestern:day_before_yesterday",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "zwei Tage früher als heute",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorgestern:day_before_yesterday",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "evvelki gün",
+   "alternatives": [
+    "önceki gün"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorhalten:hold_in_front",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "die Hand oder etwas anderes schützend über Mund, Nase oder Gesicht legen",
+   "reason": "Proposed definition contains 'halten', the root of the headword; reworded to fit the new example."
+  },
+  {
+   "key": "vorhalten:hold_in_front",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Beim Husten sollte man sich die Hand vorhalten.",
+   "form_used": "vorhalten",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorhalten:hold_in_front",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to hold in front",
+   "alternatives": [
+    "to put in front"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorhalten:hold_in_front",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "önüne tutmak",
+   "alternatives": [],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorher:beforehand_earlier",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wir essen um acht, vorher gehen wir noch spazieren.",
+   "form_used": "vorher",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorlegen:put_before_place",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "jemandem Essen auf den Teller oder an den Platz geben",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorlegen:put_before_place",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to serve",
+   "alternatives": [
+    "to set before"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorlegen:advance_money",
+   "field": "translation",
+   "verdict": "reject",
+   "reason": "Only swaps primary and alternative; 'to pay upfront' (prepay) is not clearly better than 'to advance'."
+  },
+  {
+   "key": "vorlegen:advance_money",
+   "field": "translation_tr",
+   "verdict": "amend",
+   "new_value": "cebinden ödemek",
+   "alternatives": [
+    "önceden ödemek"
+   ],
+   "reason": "'avans vermek' is wrong for the example; 'cebinden ödemek' (pay out of one's own pocket) fits best, 'önceden ödemek' is only a secondary fit."
+  },
+  {
+   "key": "vormittags:in_the_morning",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "am Tag zwischen dem frühen Morgen und zwölf Uhr",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorschreiben:prescribe_rule",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "zorunlu kılmak",
+   "alternatives": [
+    "şart koşmak"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorstellen:present",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas einer Gruppe zeigen und dazu erklären",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vortragen:present_formally",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas offiziell einer Gruppe erklären oder präsentieren",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vortäuschen:feign_pretend",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "-mış gibi yapmak",
+   "alternatives": [
+    "numara yapmak"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorweisen:have_to_show",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Erfolge oder Ergebnisse haben, die man anderen zeigen kann",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorwiegen:predominate",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorziehen:prefer",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ich ziehe Tee dem Kaffee normalerweise vor.",
+   "form_used": "ziehe",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorüber:over_finished",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bitti",
+   "alternatives": [
+    "sona erdi",
+    "geçti"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "vorbei:passing_by",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yanından geçerek",
+   "alternatives": [
+    "önünden geçerek"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "völlig:complete_total",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem langen Tag war ich völlig erschöpft.",
+   "form_used": "völlig",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "wackeln:be_loose",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "wahr:real_genuine",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er ist ein wahrer Freund, der immer hilft.",
+   "form_used": "wahrer",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "walten:exercise_authority",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "was:something_relative",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "that",
+   "alternatives": [
+    "which",
+    "what"
+   ],
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "weben:weave_cloth",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Meine Großmutter kann noch wunderschöne Teppiche mit der Hand weben.",
+   "form_used": "weben",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "wechseln:change_switch",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem Sport wechsle ich immer meine Kleidung.",
+   "form_used": "wechsle",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "wegen:because_of",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Wegen des Regens bleiben wir heute zu Hause.",
+   "form_used": "Wegen",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "weggehen:go_out_socially",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Am Samstag wollen wir mit Freunden weggehen.",
+   "form_used": "weggehen",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  },
+  {
+   "key": "weggehen:disappear",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Fleck auf meinem Hemd geht einfach nicht weg.",
+   "form_used": "geht",
+   "reason": "Original has the stated problem; proposed value is correct and follows the rules."
+  }
+ ]
+}
