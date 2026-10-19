@@ -41,3 +41,24 @@ Bu not karar 67 ve 68'i kapsıyor. Komut: `--target de run --pilot --redo --nati
 - **Kalite henüz Claude ile incelenmedi.** Uyuşmanın artması doğruluğun arttığını tek başına göstermez.
 
 `es` ve `fr` satırlarındaki 3/3 değerleri eski pilottan kalan çevirilerden geliyor.
+
+## Kalite: kör Claude incelemesi (eski ve yeni prompt çıktısı)
+
+- **Kurulum:**
+  - Eski prompt'larla üretilmiş pilot çıktısı, DB'nin bir kopyasında yerel LLM önbelleğinden yeniden kuruldu: 1.347 çağrının tamamı önbellekten geldi, ağ kapalıydı, maliyet $0.
+  - İki çıktı A ve B olarak karıştırıldı; inceleyiciler hangisinin hangisi olduğunu bilmedi.
+  - Her partiye iki bağımsız inceleyici baktı, ilk inceleyicinin önerileri ayrıca doğrulayıcıdan geçti. Kurallar `tools/review/RULES_de.md`.
+  - Pilot listesinde küçük harfle yazılmış 3 çok kelimeli kelime (heute abend, in den ruhestand gehen, unter wasser) iki çıktıda da aynıydı; karşılaştırmadan çıkarıldı.
+
+| | Anlam | İnceleyici 1 / 2 | İkisinin de bulduğu | Birleşim | Hata |
+|---|---|---|---|---|---|
+| Eski prompt'lar | 132 | 8 / 13 | 7 | 14 (%10,6) | 7 (%5,3) |
+| Yeni prompt'lar (karar 68) | 123 | 18 / 14 | 12 | 20 (%16,3) | 7 (%5,7) |
+
+- **Hata oranı aynı** (7'ye 7).
+  - Eski çıktıdaki hatalar: örnek cümlede sıfatın zarf olarak kullanılması (beträchtlich, bewusst), tanımda aynı kökten kelime (rückwärts → Rücken, Änderung → anders), CEFR (Änderung A1).
+  - Yeni çıktıdaki hatalar: başka kelimeye ait iki anlam (Leben "biography", Verlängerung "telephone extension"), Gedächtnis A1, TDK yazımı (köpekbalığı → köpek balığı, yasadışı → yasa dışı), tanımda aynı kökten kelime (Änderung, Übergang).
+- **İyileştirme önerisi yenide daha fazla** (13'e 7): çoğu doğal olmayan örnek cümle (völlig müde, ein wirkliches Skelett) ve TR çeviri tercihleri.
+- **Örneklem küçük** (~125 anlam). Fark birkaç kayıttan ibaret, ama yeni prompt'ların lehine bir işaret yok.
+
+**Sonuç:** Yeni prompt'lar kaliteyi iyileştirmedi. Hata oranı aynı kaldı; daha fazla "cila" önerisi çıktı. Tasarruf ~%17 ve her anlam zaten Claude incelemesinden geçiyor. Karar kullanıcıya bırakıldı.

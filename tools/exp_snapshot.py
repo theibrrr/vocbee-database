@@ -21,10 +21,13 @@ ap.add_argument("config")
 ap.add_argument("target")
 ap.add_argument("out")
 ap.add_argument("--since", required=True)
-ap.add_argument("--native", default="en")
+ap.add_argument("--native", default="en", help="one or more native languages, comma-separated (en,tr)")
+ap.add_argument("--db", default=None, help="read this pipeline DB instead of the config's")
 a = ap.parse_args()
 cfg = load_config(a.config, target=a.target)
-c = sqlite3.connect(f"file:{cfg.path('pipeline_db').as_posix()}?mode=ro", uri=True)
+natives = [x for x in a.native.split(",") if x]
+dbp = Path(a.db) if a.db else cfg.path("pipeline_db")
+c = sqlite3.connect(f"file:{dbp.as_posix()}?mode=ro", uri=True)
 c.row_factory = sqlite3.Row
 pilot = [ln.split("#")[0].strip() for ln in (ROOT / cfg.raw["pilot"]["word_list"]).read_text(encoding="utf-8").splitlines()
          if ln.split("#")[0].strip()]
@@ -42,14 +45,20 @@ for lemma in sorted(words):
     for s in rows:
         d = c.execute("SELECT text FROM definitions WHERE sense_id=?", (s["sense_id"],)).fetchone()
         e = c.execute("SELECT text FROM examples WHERE sense_id=?", (s["sense_id"],)).fetchone()
-        tr = [x[0] for x in c.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? "
-                                      "ORDER BY is_primary DESC, rowid", (s["sense_id"], a.native))]
         k = f"{lemma}:{s['sense_key']}"
-        entries[k] = dict(lemma=lemma, sense_key=s["sense_key"], pos=s["pos"], cefr=s["cefr"],
-                          game=s["game_eligible"], gloss=s["gloss"], definition=d and d[0], example=e and e[0], tr=tr)
-        lines += [f"[{k}] {s['pos']} · {s['cefr']} · {'game' if s['game_eligible'] else 'no-game'}",
-                  f"  gloss: {s['gloss']}", f"  definition: {d and d[0]}", f"  example: {e and e[0]}",
-                  f"  {a.native}: {tr[0] if tr else '-'}" + (f"   | alternatives: {' / '.join(tr[1:])}" if len(tr) > 1 else "")]
+        gram = json.loads(s["grammar"]) if "grammar" in s.keys() and s["grammar"] else {}
+        entries[k] = dict(lemma=lemma, sense_key=s["sense_key"], pos=s["pos"], cefr=s["cefr"], gender=gram.get("gender", ""),
+                          game=s["game_eligible"], gloss=s["gloss"], definition=d and d[0], example=e and e[0])
+        lines += [f"[{k}] {s['pos']} · {s['cefr']} · {'game' if s['game_eligible'] else 'no-game'}"
+                  + (f" · gender {gram['gender']}" if gram.get("gender") else ""),
+                  f"  gloss: {s['gloss']}", f"  definition: {d and d[0]}", f"  example: {e and e[0]}"]
+        for nat in natives:
+            tr = [x[0] for x in c.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? "
+                                          "ORDER BY is_primary DESC, rowid", (s["sense_id"], nat))]
+            entries[k][nat] = tr
+            if nat == natives[0]:
+                entries[k]["tr"] = tr      # collect_review.py reads "tr" as the primary list
+            lines.append(f"  {nat}: {tr[0] if tr else '-'}" + (f"   | alternatives: {' / '.join(tr[1:])}" if len(tr) > 1 else ""))
     blocks.append("\n".join(lines))
 out = Path(a.out)
 (out / "batches").mkdir(parents=True, exist_ok=True)
