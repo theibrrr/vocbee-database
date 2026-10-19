@@ -394,6 +394,28 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **apply-fixes yeni alanlar:** `translation_<dil>` (ilk ana dil dışındaki çeviriler, ör. `translation_tr`) ve `gender` (sadece isim, m/f/n).
     - **Kalan:** DE kuyruğunun 120 kaydı; EN-DE ve TR-DE çevirileri. Çeviriler için kullanıcı seçici incelemeye yöneliyor: deterministik kontrol + modellerin anlaşamadığı ~%20'lik grubun tamamı + anlaşılan gruptan örneklem.
 
+70. **Her seviyede en az 150 bulmaca: B1–C1'de 9 harfli çark, gevşetilmiş kurallar** (2026-10-19, kullanıcı kararı: "Karma 9 harf").
+    - **Neden:** 7 harflik çark ve karar 7/10/14'ün kurallarıyla DE'de çok az bulmaca çıkıyordu: A1 69, A2 213, B1 254, B2 128, C1 12. Almanca kelimelerin yarısından fazlası 8 harf ve üstü (bileşik isimler), bu yüzden çarka sığmıyordu.
+    - **Kurallar** (`config.yaml → puzzle`, seviyeye göre `puzzle.levels`):
+      - Çark: A1–A2 en fazla 7 harf; B1, B2 ve C1 en fazla 9 harf. Izgara her seviyede en fazla 9 × 9; kuru provada 10 × 10 daha az bulmaca verdi.
+      - Bulmaca başına en az 4 kelime, her çark boyunda (önce 6 ve 7 harflik çarkta 5'ti). En fazla 8 kelime (uygulama sözleşmesi).
+      - Bir kelime aynı seviyede en fazla 5 bulmacada kullanılabilir (karar 7'de 3'tü).
+      - Komşu seviyeden ödünç alma en fazla %25 (karar 14'te %15'ti). C1'de alt seviyeden %50.
+      - C1 bulmacasında en az 1 C1 kelimesi (karar 10'da 2'ydi). C1 kelime havuzu küçük; geri kalanı B2'den gelir.
+    - **Uzun kelimeler API'siz açıldı:**
+      - `limits.word_max_len` 7'den 9'a çıktı, 9 harfe kadar kelimeler artık `play_form` alıyor.
+      - Aşama 2c'de bu kelimeler yalnızca uzun oldukları için `game_eligible = 0` yazılmıştı. Modellerin oyu (aile dostu mu, özel isim mi) `sense_candidates` içinde saklı.
+      - `tools/refresh_game_length.py --target <dil>` bu oyu geri yazar: anlaşma varsa iki modelin ortak oyu, hakem kararıysa hakemin oyu. Claude kuyruğundan geçmiş anlamlara dokunmaz.
+      - Ardından Claude düzeltmeleri yeniden uygulanır (`apply-fixes`).
+      - Uzun kelimelerin tanım, örnek, çeviri ve ipuçları zaten vardı ve Claude tarafından incelenmişti (DE: 3.224 anlam açıldı).
+    - **Tek dil yeniden üretimi:** `python -m vocbee puzzles --force --lang de`. EN ve TR'nin dondurulmuş bulmacaları ve ID'leri korunur.
+    - **Kuru prova (DE, incelenmiş veri, dosyaya yazılmadı):** A1 151, A2 437, B1 1.096, B2 703, C1 179; toplam 2.566.
+      - Çark boyu dağılımı: 5 harf 20, 6 harf 203, 7 harf 632, 8 harf 640, 9 harf 1.035.
+      - Ortalama kalite 0,67–0,73 (önce 0,73).
+      - Simülasyonda EN ve TR'de de her seviye 150'yi geçiyor (EN 3.890, TR 3.773). Ancak bunlar dondurulmuş dosyalar; yeniden üretilirse ID'ler değişir, ayrı karar gerekir.
+    - **Uygulama tarafı:** 8–9 harflik çark için `letter_wheel.dart` harf boyutu ayarlanmalı ve sözleşmede (`puzzle_data_contract.md`) çark ile kelime uzunluğu 3–9 olmalı. Not: `docs/findings/puzzles_len9_2026-10-19.md`.
+    - **Son DE üretimi:** kuyruk ve çeviri incelemesi bittikten sonra yapılır.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

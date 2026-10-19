@@ -105,7 +105,7 @@ def cmd_puzzles(args: argparse.Namespace) -> int:
     cfg = _cfg(args)
     if cfg.raw.get("export", {}).get("targets") and not cfg.raw.get("active_target"):
         from vocbee.puzzle.stage import run_puzzles_multi   # decision 65
-        return run_puzzles_multi(cfg, force=args.force)
+        return run_puzzles_multi(cfg, force=args.force, only_langs=args.lang or None)
     return run_puzzles(cfg, force=args.force)
 
 
@@ -161,6 +161,8 @@ def main(argv: list[str] | None = None) -> int:
 
     p = sub.add_parser("puzzles", help="bulmacaları üret (data/puzzles/<dil>.json, kalıcı) ve dist/content.db'ye yaz; API yok")
     p.add_argument("--force", action="store_true", help="dondurulmuş bulmacaları yeniden üret (ID'ler değişir)")
+    p.add_argument("--lang", action="append", help="sadece bu hedef dil(ler)i üret (ör. --force --lang de: EN/TR "
+                   "dondurulmuş kalır; karar 70)")
     p.set_defaults(func=cmd_puzzles)
 
     p = sub.add_parser("apply-fixes", help="incelenmiş düzeltmeleri (JSONL) pipeline veritabanına uygula")

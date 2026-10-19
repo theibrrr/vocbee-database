@@ -1,11 +1,11 @@
 """Puzzle stage: crossword puzzles built from content.db (no API, deterministic).
 
-Rules (docs/decisions.md 7, 10, 13, 14 and 59):
-  * wheel 5–7 letters; 4–8 grid words per puzzle; grid at most 9 × 9
-  * at least 2 target-level words and at most 1 upper-level word per puzzle
-  * a level may borrow at most 15 % × N distinct words from each neighbouring
-    level (N = the level's own words)
-  * a word is a grid word in at most 3 puzzles of the same level
+Rules (docs/decisions.md 7, 10, 13, 14, 59 and 70; config.yaml → puzzle, per-level overrides in puzzle.levels):
+  * wheel 5–7 letters (decision 70: B1–C1 up to 9); 4–8 grid words per puzzle; grid at most 9 × 9
+  * at least 2 target-level words (C1: 1) and at most 1 upper-level word per puzzle
+  * a level may borrow at most 25 % × N distinct words from each neighbouring
+    level (N = the level's own words; C1: 50 %)
+  * a word is a grid word in at most 5 puzzles of the same level
   * function words (pronoun, determiner, …) and blocklisted words never go on
     the grid
 The learning unit is the sense: every grid word carries the sense it teaches
@@ -61,7 +61,15 @@ class Rules:
         return dict(self.max_words)[size]
 
     @staticmethod
-    def from_config(puzzle_cfg: dict) -> "Rules":
+    def from_config(puzzle_cfg: dict, level: str | None = None) -> "Rules":
+        """level: apply config puzzle.levels.<level> on top of the common rules (decision 70)."""
+        if level:
+            over = (puzzle_cfg.get("levels") or {}).get(level) or {}
+            merged = {**puzzle_cfg, **over}
+            for k in ("per_puzzle", "borrow", "min_words", "max_words"):
+                if k in over:
+                    merged[k] = {**puzzle_cfg.get(k, {}), **over[k]}
+            puzzle_cfg = merged
         r = Rules()
         per = puzzle_cfg.get("per_puzzle", {})
         return Rules(
@@ -75,6 +83,17 @@ class Rules:
             max_uses_per_level=int(puzzle_cfg.get("max_uses_per_level", r.max_uses_per_level)),
             seed=int(puzzle_cfg.get("random_seed", r.seed)),
         )
+
+    def as_dict(self) -> dict:
+        return self.__dict__ | {"min_words": dict(self.min_words), "max_words": dict(self.max_words)}
+
+
+def rules_by_level(puzzle_cfg: dict, levels: list[str]) -> dict[str, Rules]:
+    return {lv: Rules.from_config(puzzle_cfg, lv) for lv in levels}
+
+
+def _for(rules: "Rules | dict[str, Rules]", level: str) -> Rules:
+    return rules[level] if isinstance(rules, dict) else rules
 
 
 # ---------------------------------------------------------------- word pool
@@ -410,18 +429,20 @@ def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules:
     return puzzles, stats
 
 
-def generate(con: sqlite3.Connection, lang: str, levels: list[str], rules: Rules,
+def generate(con: sqlite3.Connection, lang: str, levels: list[str], rules: "Rules | dict[str, Rules]",
              blocklist: set[str], log=print, natives: list[str] | None = None,
              only: list[str] | None = None) -> tuple[list[dict], dict]:
     """only: build just these levels (decision 65: English keeps its frozen A1–B2 set and gets C1);
-    `levels` still defines the neighbours a level may borrow from."""
+    `levels` still defines the neighbours a level may borrow from.
+    rules: one set for every level, or one per level (decision 70: rules_by_level)."""
     entries = load_entries(con, lang, blocklist, natives)
-    bonus_idx = load_bonus_index(con, lang, blocklist, rules.min_word_len)
+    bonus_idx = load_bonus_index(con, lang, blocklist, min(_for(rules, lv).min_word_len for lv in (only or levels)))
     all_puzzles, stats = [], {}
     for level in (only or levels):
-        puzzles, st = build_level(level, entries, levels, rules, lang, bonus_idx)
+        lr = _for(rules, level)
+        puzzles, st = build_level(level, entries, levels, lr, lang, bonus_idx)
         for p in puzzles:
-            problems = check_puzzle(p, rules)
+            problems = check_puzzle(p, lr)
             if problems:
                 raise ValueError(f"puzzle {p['puzzle_id']} breaks the contract: {problems}")
         all_puzzles.extend(puzzles)
@@ -503,10 +524,11 @@ def check_puzzle(p: dict, rules: Rules) -> list[str]:
 
 
 # ---------------------------------------------------------------- frozen file + content.db
-def save_frozen(path: Path, lang: str, puzzles: list[dict], stats: dict, rules: Rules, generated_at: str) -> None:
+def save_frozen(path: Path, lang: str, puzzles: list[dict], stats: dict, rules: "Rules | dict[str, Rules]",
+                generated_at: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    data = {"lang": lang, "generated_at": generated_at, "rules": rules.__dict__ | {"min_words": dict(rules.min_words),
-            "max_words": dict(rules.max_words)}, "stats": stats, "puzzles": puzzles}
+    rd = {lv: r.as_dict() for lv, r in rules.items()} if isinstance(rules, dict) else rules.as_dict()
+    data = {"lang": lang, "generated_at": generated_at, "rules": rd, "stats": stats, "puzzles": puzzles}
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 
 

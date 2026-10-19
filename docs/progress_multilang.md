@@ -123,4 +123,7 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - DE bulmacaları incelenmiş veriden yeniden üretildi: A1 69, A2 213, B1 254, B2 128, C1 12; toplam 676.
   - `data/puzzles/de.json` hâlâ geçici: kuyrukta bekleyen 113 anlam eklenince bir kez daha üretilecek.
   - **Kalan:** kuyruğun 120 kaydı; EN-DE ve TR-DE çevirilerinin incelemesi (buluttan gelen 4 parti doğrulama bekliyor).
-
+- **2026-10-19 (devam 16) — Bulmaca sayısı (karar 70).**
+  - Seviye bazlı kurallar eklendi: A1–A2 7 harf, B1–C1 9 harf. Uzun kelimelerin oyuna uygunluğu `refresh_game_length.py` ile geri yüklendi: 3.224 DE anlamı. Yeni seçenek: `puzzles --lang`.
+  - Kuru prova (DE): A1 151, A2 437, B1 1.096, B2 703, C1 179. `de.json` hâlâ eski ve geçici; son üretim incelemelerden sonra.
+  - Uygulamada 8–9 harflik çark gerekiyor.

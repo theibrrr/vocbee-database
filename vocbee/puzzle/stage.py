@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from vocbee.config import Config
-from vocbee.puzzle.generate import Rules, apply_puzzles, generate, load_frozen, save_frozen
+from vocbee.puzzle.generate import apply_puzzles, generate, load_frozen, rules_by_level, save_frozen
 
 
 def _now() -> str:
@@ -74,7 +74,7 @@ def run_puzzles(cfg: Config, force: bool = False) -> int:
         print(f"Dondurulmuş bulmacalar kullanılıyor: {path.relative_to(cfg.root)} "
               f"(yeniden üretmek için --force; ID'ler değişir, uygulamadaki ilerleme eşleşmez)")
     else:
-        rules = Rules.from_config(cfg.raw.get("puzzle", {}))
+        rules = rules_by_level(cfg.raw.get("puzzle", {}), levels)
         print(f"Bulmaca üretimi ({lang}, {', '.join(levels)}) — API yok, birkaç dakika sürebilir")
         src = sqlite3.connect(f"file:{content_db.as_posix()}?mode=ro", uri=True)
         try:
@@ -122,9 +122,11 @@ def apply_frozen_puzzles_multi(cfg: Config, content_db: Path, langs: list[str]) 
     return results
 
 
-def run_puzzles_multi(cfg: Config, force: bool = False) -> int:
+def run_puzzles_multi(cfg: Config, force: bool = False, only_langs: list[str] | None = None) -> int:
     """Every target of the multi-target content.db. A language with a frozen file keeps it and gets only the
-    levels it does not cover yet, appended with new ids (English: C1 after the frozen A1–B2)."""
+    levels it does not cover yet, appended with new ids (English: C1 after the frozen A1–B2).
+    only_langs (decision 70): build only these languages (`--force --lang de` rebuilds German and keeps the
+    frozen English/Turkish puzzles and their ids); every language's frozen file is still copied into content.db."""
     content_db = Path(cfg.path("content_db"))
     if not content_db.exists():
         print(f"{content_db} yok. Önce: python -m vocbee export")
@@ -133,13 +135,15 @@ def run_puzzles_multi(cfg: Config, force: bool = False) -> int:
     meta = dict(src.execute("SELECT key, value FROM meta").fetchall())
     langs = json.loads(meta.get("target_langs") or "[]")
     pairs = json.loads(meta.get("pairs") or "[]")
-    rules = Rules.from_config(cfg.raw.get("puzzle", {}))
     try:
         for lang in langs:
+            if only_langs and lang not in only_langs:
+                continue
             natives = sorted({p["native"] for p in pairs if p["target"] == lang})
             have = [r[0] for r in src.execute(
                 "SELECT DISTINCT s.cefr FROM senses s JOIN words w USING(word_id) WHERE w.lang=?", (lang,))]
             levels = [lv for lv in LEVEL_ORDER if lv in have]
+            rules = rules_by_level(cfg.raw.get("puzzle", {}), levels)
             path = frozen_path(cfg, lang)
             frozen = load_frozen(path) if path.exists() and not force else None
             covered = {p["cefr"] for p in frozen["puzzles"]} if frozen else set()
@@ -157,7 +161,7 @@ def run_puzzles_multi(cfg: Config, force: bool = False) -> int:
                     return 1
                 puzzles = frozen["puzzles"] + puzzles
                 stats = {**frozen.get("stats", {}), **stats}
-            save_frozen(path, lang, puzzles, stats, rules, _now())
+            save_frozen(path, lang, puzzles, stats, {lv: rules[lv] for lv in todo}, _now())
             print(f"  [{lang}] {len(puzzles)} bulmaca → {path.relative_to(cfg.root)}")
     finally:
         src.close()
