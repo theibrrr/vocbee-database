@@ -1,0 +1,7 @@
+{"batch": "batch_079", "reviewed": 11, "fixes": [
+  {"key": "überziehen:put_on_clothing", "field": "definition", "new_value": "ein weiteres Kleidungsstück über die Kleidung tragen, die man schon anhat", "severity": "error", "reason": "Definition used 'anziehen', which shares the root 'ziehen' with the headword."},
+  {"key": "übrig:left_over", "field": "example", "new_value": "Von der Party ist noch viel Kuchen übrig.", "form_used": "übrig", "severity": "improvement", "reason": "Example was two sentences; rules require one sentence."},
+  {"key": "übrigens:by_the_way", "field": "translation_tr", "new_value": "bu arada", "alternatives": [], "severity": "improvement", "reason": "'ayrıca' means 'moreover/also', not an equivalent of 'by the way'."},
+  {"key": "üppig:luxurious_lavish", "field": "definition", "new_value": "reichlich und von besonders guter Qualität, vor allem beim Essen", "severity": "improvement", "reason": "Old definition ('Luxus, schöne Details') did not fit the example of a plentiful festive meal."},
+  {"key": "üppig:luxurious_lavish", "field": "translation_tr", "new_value": "zengin", "alternatives": ["bol", "gösterişli"], "severity": "improvement", "reason": "'görkemli' sounds odd for a meal ('üppiges Menü'); 'zengin' is the natural Turkish equivalent."}
+]}
