@@ -1,0 +1,339 @@
+{
+ "decisions": [
+  {
+   "key": "ausgehen:turn_off_light",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Plötzlich ist im ganzen Haus das Licht ausgegangen.",
+   "form_used": "ausgegangen",
+   "reason": "Natural intransitive use of the sense; old sentence was stilted."
+  },
+  {
+   "key": "ausgehen:turn_off_light",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to go out",
+   "alternatives": [
+    "to go off"
+   ],
+   "reason": "'to turn off' is transitive; light going out is intransitive."
+  },
+  {
+   "key": "ausgesprochen:pronounced_distinct",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sehr deutlich erkennbar und stark ausgeprägt",
+   "reason": "Adjective sense 'marked, pronounced' per Duden; old text described the participle of aussprechen."
+  },
+  {
+   "key": "ausgesprochen:pronounced_distinct",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er hat eine ausgesprochene Vorliebe für scharfes Essen.",
+   "form_used": "ausgesprochene",
+   "reason": "New example shows the attributive adjective sense."
+  },
+  {
+   "key": "ausgesprochen:pronounced_distinct",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "pronounced",
+   "alternatives": [
+    "marked",
+    "distinct"
+   ],
+   "reason": "Old alternatives belonged to the verb aussprechen."
+  },
+  {
+   "key": "ausgesprochen:pronounced_distinct",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "belirgin",
+   "alternatives": [
+    "bariz",
+    "açık"
+   ],
+   "reason": "Fitting alternatives for 'marked'."
+  },
+  {
+   "key": "ausgezeichnet:honored_awarded",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Only the participle of auszeichnen, covered by auszeichnen:award_honor."
+  },
+  {
+   "key": "ausgleichen:settle_debt",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine offene Rechnung oder Schuld vollständig bezahlen",
+   "reason": "Removes the redundant 'durch Zahlung bezahlen'."
+  },
+  {
+   "key": "auslassen:release_let_out",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden marks 'herauslassen' as regional; example unidiomatic."
+  },
+  {
+   "key": "ausliefern:deliver_goods",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren zu einem Kunden oder an einen bestimmten Ort bringen",
+   "reason": "Noun Waren must be capitalized."
+  },
+  {
+   "key": "ausprägen:develop_characteristic",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sich deutlich entwickeln und sichtbar werden",
+   "reason": "The verb is used reflexively (sich ausprägen)."
+  },
+  {
+   "key": "ausprägen:develop_characteristic",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bei manchen Kindern prägt sich das Talent schon früh aus.",
+   "form_used": "prägt",
+   "reason": "Natural reflexive use; form_used correct."
+  },
+  {
+   "key": "ausprägen:develop_characteristic",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "belirginleşmek",
+   "alternatives": [
+    "gelişmek",
+    "oluşmak"
+   ],
+   "reason": "Intransitive Turkish verb fits the reflexive sense."
+  },
+  {
+   "key": "ausmachen:make_up_constitute",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Miete macht fast die Hälfte meines Gehalts aus.",
+   "form_used": "macht",
+   "reason": "Concrete, natural sentence instead of a vague one."
+  },
+  {
+   "key": "ausrufen:announce_publicly",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Regierung hat wegen des Hochwassers den Notstand ausgerufen.",
+   "form_used": "ausgerufen",
+   "reason": "Typical collocation (den Notstand ausrufen)."
+  },
+  {
+   "key": "ausrufen:announce_publicly",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to announce",
+   "alternatives": [
+    "to proclaim",
+    "to declare"
+   ],
+   "reason": "'to declare' fits the collocation."
+  },
+  {
+   "key": "ausscheiden:rule_out",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "als Möglichkeit nicht mehr infrage kommen",
+   "reason": "This sense is intransitive (etwas scheidet aus); transitive use is ausschließen."
+  },
+  {
+   "key": "ausscheiden:rule_out",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Diese Lösung scheidet aus, weil sie zu teuer ist.",
+   "form_used": "scheidet",
+   "reason": "Idiomatic intransitive use; form_used correct."
+  },
+  {
+   "key": "ausscheiden:rule_out",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to be ruled out",
+   "alternatives": [
+    "to be out of the question"
+   ],
+   "reason": "Matches the intransitive sense."
+  },
+  {
+   "key": "ausscheiden:rule_out",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "söz konusu olmamak",
+   "alternatives": [
+    "elenmek"
+   ],
+   "reason": "Matches the intransitive sense; elemek is transitive."
+  },
+  {
+   "key": "ausschöpfen:use_fully",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to exploit",
+   "alternatives": [
+    "to exhaust",
+    "to tap"
+   ],
+   "reason": "Adds common equivalents (exhaust possibilities)."
+  },
+  {
+   "key": "auswirken:have_effect",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to have an effect",
+   "alternatives": [
+    "to affect",
+    "to take effect"
+   ],
+   "reason": "Reflexive objectless use in the example; 'to have an effect' fits."
+  },
+  {
+   "key": "auswählen:choose_select",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Eisladen darfst du dir eine Sorte auswählen.",
+   "form_used": "auswählen",
+   "reason": "Example must be one sentence."
+  },
+  {
+   "key": "auswärtig:foreign_external",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Ministerin ist für die auswärtigen Beziehungen zuständig.",
+   "form_used": "auswärtigen",
+   "reason": "Old example ambiguous with the out-of-town sense; political collocation is typical."
+  },
+  {
+   "key": "auswärtig:foreign_external",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dış",
+   "alternatives": [
+    "yabancı"
+   ],
+   "reason": "'dış' fits dış ilişkiler."
+  },
+  {
+   "key": "auswärts:away_from_home",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Unsere Mannschaft spielt dieses Wochenende auswärts.",
+   "form_used": "auswärts",
+   "reason": "'auswärts spielen' is the standard phrase."
+  },
+  {
+   "key": "außen:outside",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "outside",
+   "alternatives": [
+    "on the outside"
+   ],
+   "reason": "'outdoors' is draußen, not außen."
+  },
+  {
+   "key": "außen:outside",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dışta",
+   "alternatives": [
+    "dış tarafta"
+   ],
+   "reason": "'dışarıda' corresponds to draußen; dışta / dış tarafta fit außen."
+  },
+  {
+   "key": "backen:bake_oven",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Brot, Kuchen oder andere Speisen im Ofen garen",
+   "reason": "Noun was lower-case; new wording correct."
+  },
+  {
+   "key": "baden:bathe_swim",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yüzmek",
+   "alternatives": [
+    "banyo yapmak",
+    "suya girmek"
+   ],
+   "reason": "Useful alternatives covering the sense."
+  },
+  {
+   "key": "bahnen:pave_the_way",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to pave",
+   "alternatives": [
+    "to clear",
+    "to open up"
+   ],
+   "reason": "'den Weg bahnen' = pave the way; 'facilitate' does not fit."
+  },
+  {
+   "key": "baldig:soon_imminent",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "early",
+   "alternatives": [
+    "speedy",
+    "prompt"
+   ],
+   "reason": "'baldige Antwort' = early/prompt reply, not 'forthcoming'."
+  },
+  {
+   "key": "baldig:soon_imminent",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "erken",
+   "alternatives": [
+    "yakın",
+    "çabuk"
+   ],
+   "reason": "'erken bir cevap' fits better than 'yakın'."
+  },
+  {
+   "key": "bannen:expel_banish",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Gefahr oder Bedrohung abwenden",
+   "reason": "Living sense per Duden is 'eine Gefahr bannen' (abwenden)."
+  },
+  {
+   "key": "bannen:expel_banish",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Feuerwehr konnte die Gefahr eines Großbrands schnell bannen.",
+   "form_used": "bannen",
+   "reason": "Old example unidiomatic; new one natural."
+  },
+  {
+   "key": "bannen:expel_banish",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to avert",
+   "alternatives": [
+    "to ward off",
+    "to banish"
+   ],
+   "reason": "Matches 'eine Gefahr bannen'."
+  },
+  {
+   "key": "bannen:expel_banish",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "savuşturmak",
+   "alternatives": [
+    "önlemek",
+    "bertaraf etmek"
+   ],
+   "reason": "Matches averting a danger."
+  }
+ ]
+}

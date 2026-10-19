@@ -1,0 +1,114 @@
+{
+ "decisions": [
+  {
+   "key": "benommen:dizzy_lightheaded",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: near-duplicate of 'dazed' sibling; 'dizzy' is rather 'schwindlig'."
+  },
+  {
+   "key": "bergab:deteriorating",
+   "field": "translation_tr",
+   "verdict": "reject",
+   "new_value": "kötüye",
+   "alternatives": [],
+   "reason": "Original 'kötüye gitmek' renders 'es geht bergab' idiomatically and fits the example; bare 'kötüye' is a fragment and dropping 'gerilemek' is not better."
+  },
+  {
+   "key": "bergen:contain_include",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Eine Reise in die Wüste birgt auch einige Gefahren.",
+   "form_used": "birgt",
+   "reason": "Agreed: 'birgt Gefahren' is the typical natural use; sentence is correct, 9 words."
+  },
+  {
+   "key": "beschaffen:have_quality",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: only the adjective in 'beschaffen sein', not a verb sense; useless hints."
+  },
+  {
+   "key": "bescheren:give_bring_as_gift",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Am Heiligabend bescheren wir die Kinder nach dem Essen.",
+   "form_used": "bescheren",
+   "reason": "Agreed: 'die Kinder bescheren' is the standard usage; original was redundant."
+  },
+  {
+   "key": "beschwören:swear_affirm",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Vor Gericht beschwor er, nichts von dem Plan gewusst zu haben.",
+   "form_used": "beschwor",
+   "reason": "Agreed: original meant 'implore'; new sentence uses the sworn-affirmation sense correctly."
+  },
+  {
+   "key": "beschäftigt:busy_occupied",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Agreed: everyday 'busy' is A2, two levels off."
+  },
+  {
+   "key": "besetzen:cast_actors",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Regisseur hat die Hauptrolle mit einer bekannten Schauspielerin besetzt.",
+   "form_used": "besetzt",
+   "reason": "Agreed: 'eine Rolle mit jemandem besetzen' is the correct construction."
+  },
+  {
+   "key": "bestehen:exist_consist",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "aus bestimmten Teilen zusammengesetzt sein",
+   "reason": "Agreed: definition now matches only the 'consist of' sense; no family words."
+  },
+  {
+   "key": "besteigen:climb_onto",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "auf einen Berg bis ganz nach oben gehen oder klettern",
+   "reason": "Agreed: 'in ein Fahrzeug hinaufgehen' was awkward; new definition matches translations and example."
+  },
+  {
+   "key": "bestellen:order_goods",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren oder Essen bei einem Anbieter anfordern",
+   "reason": "Agreed: noun 'Waren' must be capitalized."
+  },
+  {
+   "key": "bestimmen:specify",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: same meaning and Turkish as determine_decide."
+  },
+  {
+   "key": "bestimmt:certain_sure",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: example is adverbial, duplicating the adverb sense."
+  },
+  {
+   "key": "bestreben:strive_endeavor",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: no present-day verb 'bestreben'; example ungrammatical."
+  },
+  {
+   "key": "bestätigen:acknowledge_receipt",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Agreed: near-duplicate of confirm_affirm, same English."
+  }
+ ]
+}

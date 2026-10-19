@@ -1,0 +1,239 @@
+{
+ "decisions": [
+  {
+   "key": "aufeinander:on_each_other",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eins auf dem anderen oder eins zum anderen hin",
+   "reason": "'in dieselbe Richtung zeigen' is wrong; new wording fits on top of / toward each other"
+  },
+  {
+   "key": "aufgeben:assign_task",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "jemandem sagen, welche Arbeit er bis zu einem bestimmten Termin machen soll",
+   "reason": "'Hausaufgabe' is from the same family (Aufgabe); new definition is clean"
+  },
+  {
+   "key": "aufkommen:arise_emerge",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bald kamen Zweifel an seiner Geschichte auf.",
+   "form_used": "kamen",
+   "reason": "costs 'aufkommen' is unnatural and clashes with sibling sense; new example is natural"
+  },
+  {
+   "key": "aufkommen:arise_emerge",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "entstehen und sich bemerkbar machen, etwa Zweifel, Wind oder Gerüchte",
+   "reason": "matches new example and avoids overlap with the costs sense"
+  },
+  {
+   "key": "aufladen:load_cargo",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren oder schwere Dinge auf ein Fahrzeug oder ein Tier legen",
+   "reason": "noun Waren must be capitalized"
+  },
+  {
+   "key": "auflösen:dissolve_in_liquid",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "einen festen Stoff in einer Flüssigkeit ganz verschwinden lassen",
+   "reason": "dissolving is not just mixing; new definition is precise"
+  },
+  {
+   "key": "auflösen:dissolve_in_liquid",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Löse die Tablette in einem Glas Wasser auf.",
+   "form_used": "Löse",
+   "reason": "transitive example fits definition and 'eritmek'; one natural sentence"
+  },
+  {
+   "key": "aufmachen:open_up",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Kannst du bitte mal das Fenster aufmachen?",
+   "form_used": "aufmachen",
+   "reason": "example must be one sentence"
+  },
+  {
+   "key": "aufregen:get_excited",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Reg dich nicht so auf, es ist doch nur ein Spiel.",
+   "form_used": "Reg",
+   "reason": "sich aufregen means getting worked up; new example is natural"
+  },
+  {
+   "key": "aufregen:get_excited",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "sinirlenmek",
+   "alternatives": [
+    "kızmak",
+    "heyecanlanmak"
+   ],
+   "reason": "sinirlenmek fits 'sich aufregen' and the new example"
+  },
+  {
+   "key": "aufschlagen:hit_strike",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "beim Fallen hart auf den Boden oder eine Fläche treffen",
+   "reason": "'den Ball aufschlagen' means to serve; impact sense is the real meaning of hit"
+  },
+  {
+   "key": "aufschlagen:hit_strike",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Stein schlug mit einem lauten Knall auf dem Boden auf.",
+   "form_used": "schlug",
+   "reason": "natural example of the impact sense, word once"
+  },
+  {
+   "key": "aufschlagen:hit_strike",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "çarpmak",
+   "alternatives": [
+    "düşmek"
+   ],
+   "reason": "çarpmak fits hitting the ground"
+  },
+  {
+   "key": "aufschlagen:increase_price",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "eklemek",
+   "alternatives": [
+    "zam yapmak"
+   ],
+   "reason": "eklemek fits adding a markup in the example and matches en 'to add'"
+  },
+  {
+   "key": "aufschließen:unlock_open",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Kannst du mir bitte die Haustür aufschließen?",
+   "form_used": "aufschließen",
+   "reason": "example must be one sentence"
+  },
+  {
+   "key": "aufsetzen:put_on_head",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Auf der Baustelle musst du immer einen Helm aufsetzen.",
+   "form_used": "aufsetzen",
+   "reason": "helmets fit a building site, not a lab"
+  },
+  {
+   "key": "aufsetzen:place_on_top",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "example uses setzen auf, not aufsetzen; vague sense of little learning value"
+  },
+  {
+   "key": "aufstellen:create_record_or_plan",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "etwas Schriftliches wie einen Plan oder eine Liste machen und festlegen",
+   "reason": "'erstellen' shares the root stellen"
+  },
+  {
+   "key": "auftragen:serve_food",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Essen oder Getränke für jemanden auf den Tisch stellen",
+   "reason": "noun Essen must be capitalized"
+  },
+  {
+   "key": "aufweisen:have_feature",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Bericht weist leider mehrere Fehler auf.",
+   "form_used": "weist",
+   "reason": "plain present is more natural than 'kann ... aufweisen'"
+  },
+  {
+   "key": "aufwärts:improving_trend",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "upward",
+   "alternatives": [
+    "better"
+   ],
+   "reason": "adverb should not be translated as a verb"
+  },
+  {
+   "key": "aufzeichnen:record_capture",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Studentin zeichnet die Vorlesung mit dem Handy auf.",
+   "form_used": "zeichnet",
+   "reason": "students record lectures; more plausible"
+  },
+  {
+   "key": "aufzeichnen:record_capture",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kaydetmek",
+   "alternatives": [],
+   "reason": "'kayıt etmek' is a non-standard spelling of kaydetmek"
+  },
+  {
+   "key": "augenblicklich:immediate_instant",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "immediately",
+   "alternatives": [
+    "instantly",
+    "at once"
+   ],
+   "reason": "example is adverbial; 'immediately' fits it and the Turkish"
+  },
+  {
+   "key": "ausbrechen:escape_confinement",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "aus einem Gefängnis oder einem verschlossenen Ort fliehen",
+   "reason": "'verlassen' is too weak for breaking out"
+  },
+  {
+   "key": "ausdrücken:express_convey",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Gedanken oder Gefühle mit Worten oder Gesten zeigen",
+   "reason": "noun Gedanken must be capitalized"
+  },
+  {
+   "key": "ausdrücklich:explicit_clear",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "explicitly",
+   "alternatives": [
+    "expressly",
+    "clearly"
+   ],
+   "reason": "example is adverbial; 'explicitly' fits it and the Turkish"
+  },
+  {
+   "key": "ausfallen:be_cancelled",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to be canceled",
+   "alternatives": [],
+   "reason": "American spelling required"
+  },
+  {
+   "key": "ausführen:export_goods",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren in ein anderes Land verkaufen und dorthin schicken",
+   "reason": "noun Waren must be capitalized"
+  }
+ ]
+}

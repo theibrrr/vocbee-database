@@ -1,0 +1,192 @@
+{
+ "decisions": [
+  {
+   "key": "anhören:sound_like",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kulağa gelmek",
+   "alternatives": [],
+   "reason": "Bare 'gelmek'/'duyulmak' do not mean 'to sound'; 'kulağa (iyi) gelmek' fits the example."
+  },
+  {
+   "key": "anmessen:take_measurements",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Rare tailoring verb beyond C1; likely a lemmatization artifact of 'angemessen'."
+  },
+  {
+   "key": "anpassen:adapt_adjust",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "uyarlamak",
+   "alternatives": [
+    "uygun hale getirmek"
+   ],
+   "reason": "'uyum sağlamak' is intransitive and does not fit 'den Plan anpassen'; new alternative is correct."
+  },
+  {
+   "key": "anrichten:serve_food",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Speisen auf Teller legen, damit sie gegessen werden können",
+   "reason": "Noun 'Speisen' must be capitalized."
+  },
+  {
+   "key": "anrichten:cause_damage",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Schaden oder Unheil verursachen",
+   "reason": "Noun 'Schaden' must be capitalized; new definition is correct and simple."
+  },
+  {
+   "key": "anschlagen:have_effect",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das neue Medikament hat bei ihr sofort gut angeschlagen.",
+   "form_used": "angeschlagen",
+   "reason": "Duden sense is a treatment taking effect; old sentence was unidiomatic, new one is natural."
+  },
+  {
+   "key": "anschlagen:have_effect",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die gewünschte Wirkung zeigen, zum Beispiel ein Medikament",
+   "reason": "Definition now matches the 'take effect' sense."
+  },
+  {
+   "key": "anschlagen:have_effect",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to take effect",
+   "alternatives": [
+    "to work"
+   ],
+   "reason": "'to go down well' does not fit the take-effect sense."
+  },
+  {
+   "key": "anschlagen:have_effect",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "etki etmek",
+   "alternatives": [
+    "işe yaramak"
+   ],
+   "reason": "'etkilemek' does not fit a medicine taking effect; 'işe yaramak' does."
+  },
+  {
+   "key": "ansonsten:otherwise_else",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mein Fuß tut noch etwas weh, ansonsten geht es mir gut.",
+   "form_used": "ansonsten",
+   "reason": "Old example was semantically confusing; new one is natural and clear."
+  },
+  {
+   "key": "anstecken:pin_attach",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Sie hat sich eine kleine Brosche an die Jacke angesteckt.",
+   "form_used": "angesteckt",
+   "reason": "Old sentence used 'stecken' with 'ans', not 'anstecken'; new one uses the particle verb."
+  },
+  {
+   "key": "anstecken:pin_attach",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "takmak",
+   "alternatives": [
+    "iğneyle tutturmak",
+    "iliştirmek"
+   ],
+   "reason": "'takmak' is the natural verb for pinning on a brooch; 'iğnelemek' mainly means to prick or needle."
+  },
+  {
+   "key": "ansteckend:infectious_feeling",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Transparent figurative extension with identical EN and TR words; nothing separate to learn."
+  },
+  {
+   "key": "ansteigen:climb_up",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "nach oben führen, zum Beispiel ein Weg oder Gelände",
+   "reason": "Old definition described a person moving; the sense is a path or terrain rising."
+  },
+  {
+   "key": "antreten:line_up",
+   "field": "example",
+   "verdict": "amend",
+   "new_value": "Die Soldaten mussten jeden Morgen um sechs im Hof antreten.",
+   "form_used": "antreten",
+   "reason": "Old example wrongly reflexive; proposed 'Spieler auf dem Platz antreten' is ambiguous with the compete sense."
+  },
+  {
+   "key": "arg:bad_serious",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das war eine arge Enttäuschung für uns alle.",
+   "form_used": "arge",
+   "reason": "Attributive 'arge Enttäuschung' is natural; old predicative sentence was stilted."
+  },
+  {
+   "key": "argentinisch:from_argentina",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Arjantin",
+   "alternatives": [
+    "Arjantinli"
+   ],
+   "reason": "'Arjantin müziği' is the natural form; consistent with chinesisch 'Çin', ägyptisch 'Mısır'."
+  },
+  {
+   "key": "argumentieren:present_reasons",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Gründe für oder gegen eine Meinung nennen",
+   "reason": "Noun 'Gründe' must be capitalized."
+  },
+  {
+   "key": "asiatisch:asian_continent",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Asya",
+   "alternatives": [
+    "Asyalı"
+   ],
+   "reason": "'Asya restoranları' fits the example; 'Asyalı' kept as alternative."
+  },
+  {
+   "key": "auf:open",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das Fenster ist schon seit heute Morgen auf.",
+   "form_used": "auf",
+   "reason": "Old example used the particle of 'aufmachen', not adverb 'auf'; new one is correct."
+  },
+  {
+   "key": "aufbauen:build_construct",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Teile zu einem Ganzen zusammensetzen oder etwas an einem Ort errichten",
+   "reason": "Noun 'Teile' must be capitalized."
+  },
+  {
+   "key": "aufdecken:remove_covering",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Tuch oder eine Hülle von etwas wegnehmen",
+   "reason": "'den Tisch aufdecken' suggests setting the table; general uncover definition is better."
+  },
+  {
+   "key": "aufdecken:remove_covering",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Frühling deckt die Gärtnerin die Beete wieder auf.",
+   "form_used": "deckt",
+   "reason": "Old example was unnatural and ambiguous; uncovering garden beds in spring is natural; form_used correct for separable verb."
+  }
+ ]
+}
