@@ -19,6 +19,14 @@ prompts_multitarget: &prompts_multitarget
   translate: v4
   translate_check: v5
   translate_arbiter: v4
+# karar 68: DE = çok hedefli sürümler + çalışılmış örnekler (sabit sistem mesajı > 1.024 token, OpenAI önbelleği)
+prompts_de: &prompts_de
+  <<: *prompts_multitarget
+  senses_propose: v7
+  senses_vote: v7
+  content_generate: v5
+  content_audit: v5
+  translate: v5
 targets:
   en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr],
        # karar 65: EN→TR eski translate.v3'te kalır (önbellek + incelenmiş veri); yeni ana diller parametreli sürümleri kullanır
@@ -26,7 +34,7 @@ targets:
   tr: {pipeline_db: build/pipeline_tr.db, pilot_list: data/pilot/pilot_words_tr.txt, natives: [en, de, es, fr], fingerprint_langs: [en, de, es, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
   de: {pipeline_db: build/pipeline_de.db, pilot_list: data/pilot/pilot_words_de.txt, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],
-       prompts: *prompts_multitarget}
+       prompts: *prompts_de}
   es: {pipeline_db: build/pipeline_es.db, pilot_list: data/pilot/pilot_words_es.txt, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en],
        prompts: *prompts_multitarget}
   fr: {pipeline_db: build/pipeline_fr.db, pilot_list: data/pilot/pilot_words_fr.txt, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en],

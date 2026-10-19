@@ -111,9 +111,12 @@ class MultiTargetE2E(unittest.TestCase):
                                "GROUP BY 1").fetchall())
         self.assertEqual(st, {"done": 3}, st)
         versions = {r[0]: r[1] for r in conn.execute("SELECT DISTINCT prompt_name, prompt_version FROM llm_calls")}
-        self.assertEqual(versions["senses_propose"], "v6")
-        self.assertEqual(versions["content_generate"], "v4")
-        self.assertEqual(versions["translate"], "v4")
+        de = target == "de"   # decision 68: German uses the versions with worked examples
+        self.assertEqual(versions["senses_propose"], "v7" if de else "v6")
+        self.assertEqual(versions["senses_vote"], "v7" if de else "v6")
+        self.assertEqual(versions["content_generate"], "v5" if de else "v4")
+        self.assertEqual(versions["content_audit"], "v5" if de else "v4")
+        self.assertEqual(versions["translate"], "v5" if de else "v4")
         natives = {r[0] for r in conn.execute("SELECT DISTINCT lang FROM translations")}
         self.assertEqual(natives, set(cfg.native_langs))
         self.assertEqual(conn.execute("SELECT COUNT(*) FROM translations WHERE is_primary=1").fetchone()[0], 12)

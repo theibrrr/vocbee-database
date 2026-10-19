@@ -196,3 +196,11 @@ REPAIRS = {"translate_check": _repair_translate_check, "senses_vote": _repair_se
 def repair(name: str, out, variables: dict):
     fn = REPAIRS.get(name)
     return fn(out, variables) if fn else out
+
+
+# decision 68: worked examples only (same output shapes)
+SCHEMAS["senses_propose.v7"] = SCHEMAS["senses_propose.v6"]
+SCHEMAS["senses_vote.v7"] = SCHEMAS["senses_vote.v6"]
+SCHEMAS["content_generate.v5"] = SCHEMAS["content_generate.v4"]
+SCHEMAS["content_audit.v5"] = SCHEMAS["content_audit.v4"]
+SCHEMAS["translate.v5"] = SCHEMAS.get("translate.v4", SCHEMAS["translate"])

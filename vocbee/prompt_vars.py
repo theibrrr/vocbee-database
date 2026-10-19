@@ -46,6 +46,67 @@ def _bullets(lines: list[str]) -> str:
     return "\n".join(f"- {x}" for x in lines)
 
 
+# ---------------------------------------------------------------- decision 68: worked examples
+AUDIT_CHECKS = ["definition_matches_sense", "definition_avoids_lemma", "example_matches_sense", "example_level_ok",
+                "example_not_definition", "natural_and_grammatical", "no_sensitive_content", "gender_ok"]
+
+
+def _j(obj) -> str:
+    return json.dumps(obj, ensure_ascii=False)
+
+
+def worked_propose(items: list[dict], fp_langs: list[str]) -> str:
+    out = []
+    for i, it in enumerate(items, 1):
+        senses = [{"sense_key": s["sense_key"], "pos": s["pos"], "gloss": s["gloss"],
+                   "fingerprint": [{"lang": l, "word": s["fingerprint"][l]} for l in fp_langs if l in s["fingerprint"]]}
+                  for s in it.get("senses", [])]
+        res = {"unsuitable": bool(it.get("unsuitable_reason")), "unsuitable_reason": it.get("unsuitable_reason", ""),
+               "senses": senses}
+        out.append(f'{i}. Word "{it["word"]}" (parts of speech: {it["pos_list"]}) — {it["why"]}.\n   Output: {_j(res)}')
+    return "\n".join(out)
+
+
+def worked_vote(items: list[dict]) -> str:
+    out = []
+    for i, it in enumerate(items, 1):
+        out.append(f'{i}. Word "{it["word"]}" (parts of speech: {it["pos_list"]}); candidates: '
+                   f'{"; ".join(it["candidates"])}.\n   Output: {_j({"votes": it["votes"]})}')
+    return "\n".join(out)
+
+
+def worked_content(items: list[dict]) -> str:
+    out = []
+    for i, it in enumerate(items, 1):
+        others = ", ".join(it.get("other_senses") or []) or "none"
+        res = {"definition": it["definition"], "example": it["example"], "form_used": it["form_used"],
+               "gender": it.get("gender", "")}
+        out.append(f'{i}. Word "{it["word"]}" ({it["pos"]}), sense {it["sense_key"]}, {it["cefr"]}; other senses: '
+                   f'{others} — {it["why"]}.\n   Output: {_j(res)}')
+    return "\n".join(out)
+
+
+def worked_audit(items: list[dict]) -> str:
+    out = []
+    for i, it in enumerate(items, 1):
+        failed = set(it.get("failed") or [])
+        res = {"passed": not failed, "checks": {k: k not in failed for k in AUDIT_CHECKS}, "feedback": it["feedback"]}
+        out.append(f'{i}. Word "{it["word"]}" ({it["pos"]}), sense {it["sense_key"]}, {it["cefr"]}. '
+                   f'Definition: {it["definition"]} | Example: {it["example"]} | Gender: {it.get("gender") or "-"}'
+                   f'\n   Output: {_j(res)}')
+    return "\n".join(out)
+
+
+def worked_translate(items: list[dict], native: str) -> str:
+    out = []
+    for i, it in enumerate(it for it in items if native in (it.get("answers") or {})):
+        others = ", ".join(it.get("other_senses") or []) or "none"
+        out.append(f'{i + 1}. Word "{it["word"]}" ({it["pos"]}), sense {it["sense_key"]} — {it["gloss"]}; {it["cefr"]}; '
+                   f'example: {it["example"]}; other senses: {others} — {it["why"]}.\n'
+                   f'   Output: {_j(it["answers"][native])}')
+    return "\n".join(out)
+
+
 def target_vars(target: LanguageProfile, fp_langs: list[str]) -> dict:
     """Variables that depend on the TARGET language (the word being taught)."""
     p = target.prompt
@@ -56,7 +117,12 @@ def target_vars(target: LanguageProfile, fp_langs: list[str]) -> dict:
                "fingerprint": [{"lang": l, "word": s["fingerprint"][l]} for l in fp_langs if l in s["fingerprint"]]}
               for s in ex["senses"]]
     ce = p["content_example"]
+    we = p.get("worked_examples") or {}
     return {
+        "worked_examples_propose": worked_propose(we.get("senses_propose") or [], fp_langs),
+        "worked_examples_vote": worked_vote(we.get("senses_vote") or []),
+        "worked_examples_content": worked_content(we.get("content_generate") or []),
+        "worked_examples_audit": worked_audit(we.get("content_audit") or []),
         "lemma_note": p.get("lemma_note", ""),
         "fingerprint_langs_text": fingerprint_langs_text(fp_langs),
         "example_word": ex["word"],
@@ -91,5 +157,7 @@ def native_vars(target: LanguageProfile, native: LanguageProfile) -> dict:
             "example_sense_key": first["sense_key"],
             "translate_example": json.dumps({"translation": word, "alternatives": []}, ensure_ascii=False),
             "example_translation_json": json.dumps(word, ensure_ascii=False),
+            "worked_examples_translate": worked_translate((p.get("worked_examples") or {}).get("translate") or [],
+                                                          native.code),
         })
     return out

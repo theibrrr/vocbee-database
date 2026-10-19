@@ -368,6 +368,16 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - 2. çağrı: 1.923 token önbellekten okundu, maliyet $0,000027 (~9 kat ucuz).
       - Toplam test maliyeti ~$0,0003. Strict json_schema ile birlikte çalışıyor.
 
+68. **DE prompt sürümleri: çalışılmış örnekler** (2026-10-19, kullanıcı isteği: "DE için yeni prompt sürümlerini hazırla (sabit kısım 1.024 tokenın üstünde, daha fazla çalışılmış örnekle)").
+    - **Yeni sürümler:** `senses_propose.v7`, `senses_vote.v7`, `content_generate.v5`, `content_audit.v5`, `translate.v5`. Her biri önceki sürümle aynı, sadece sistem mesajının sonuna "Worked examples" bölümü eklendi. Çıktı şemaları değişmedi.
+    - **Örneklerin kaynağı:** `languages/de.yaml → prompt.worked_examples`, metne `vocbee/prompt_vars.py` (`worked_*`) çeviriyor.
+      - Kullanılan kelimeler: Schloss, Flasche, schnell, Hand, ging (uygunsuz), Blatt, Wohnung, aufräumen, Fahrer, Glück, Ausflug, Kühlschrank, gemütlich. Hiçbiri DE pilot listesinde yok (testli).
+      - Çeviri örneklerinde ana dile göre (en/tr/es/fr) cevap var.
+      - İçerik örnekleri deterministik kontrollerden geçiyor (testli).
+    - **Boyut ve önbellek:** DE için oluşturulan sistem mesajı ~4.200–5.500 karakter (~1.160–1.530 token), yani 1.024 token minimumunun üstünde (karar 67). Mesaj kelimeden bağımsız, birebir aynı kalıyor (testli).
+    - **Kapsam:** Sadece `targets.de` (`config.yaml → prompts_de`, `prompts_multitarget`'ten türetildi). TR/ES/FR eski sürümlerde kaldı, önbellekleri korunuyor. Örnekler diğer dillere de eklenirse aynı sürümler kullanılabilir.
+    - **Doğrulama:** DE pilotu `--redo --natives en,tr` ile tekrar çalıştırılacak (kullanıcı onayıyla). Bakılacaklar: OpenAI `cached_tokens` değerinin büyük kısmı, uyuşma oranının eski DE pilotuyla (%94,4) karşılaştırılması ve Claude incelemesi.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

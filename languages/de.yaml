@@ -60,6 +60,225 @@ prompt:
   gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (der), "f" (die) or "n" (das). Empty string for every other part of speech.'
   content_example: {word: Bank, sense_key: money_institution, cefr: A1, definition: "ein Unternehmen, bei dem man Geld aufbewahrt und leiht",
                     example: "Ich bringe mein Gehalt jeden Monat zur Bank.", form_used: Bank, gender: f}
+  # Decision 68 (2026-10-19): worked examples for senses_propose.v7, senses_vote.v7, content_generate.v5,
+  # content_audit.v5 and translate.v5. They make the static system message longer than 1,024 tokens, so the
+  # OpenAI prompt cache can read it (decision 67), and show the expected judgement. Words not in the DE pilot list.
+  worked_examples:
+    senses_propose:
+      - word: Schloss
+        pos_list: "noun (A2)"
+        why: "two clearly different meanings that other languages translate with different words → 2 senses"
+        senses:
+          - {sense_key: castle_building, pos: noun, gloss: "a large old building where kings or nobles lived",
+             fingerprint: {en: castle, tr: şato, es: castillo, fr: château}}
+          - {sense_key: door_lock, pos: noun, gloss: "a device that keeps a door or lid closed",
+             fingerprint: {en: lock, tr: kilit, es: cerradura, fr: serrure}}
+      - word: Flasche
+        pos_list: "noun (A1)"
+        why: "one everyday meaning → 1 sense; the slang use for a weak or useless person is informal-only and not listed"
+        senses:
+          - {sense_key: bottle_container, pos: noun, gloss: "a container with a narrow neck for liquids",
+             fingerprint: {en: bottle, tr: şişe, es: botella, fr: bouteille}}
+      - word: schnell
+        pos_list: "adjective (A1), adverb (A1)"
+        why: "the adverb use (er läuft schnell) is the same meaning in another part of speech → 1 sense"
+        senses:
+          - {sense_key: fast_quick, pos: adjective, gloss: "moving or happening at high speed",
+             fingerprint: {en: fast, tr: hızlı, es: rápido, fr: rapide}}
+      - word: Hand
+        pos_list: "noun (A1)"
+        why: 'fixed phrases such as "zur Hand" or "aus erster Hand" are not senses of the word → 1 sense'
+        senses:
+          - {sense_key: body_part_hand, pos: noun, gloss: "the part of the body at the end of the arm",
+             fingerprint: {en: hand, tr: el, es: mano, fr: main}}
+      - word: ging
+        pos_list: "verb (A1)"
+        why: "an inflected form, not a dictionary form → unsuitable"
+        unsuitable_reason: "Past tense of the verb gehen; the dictionary form is gehen."
+    senses_vote:
+      - word: Schloss
+        pos_list: "noun (A2)"
+        candidates: ["castle_building — a large old building where kings or nobles lived",
+                     "door_lock — a device that keeps a door or lid closed"]
+        votes:
+          - {sense_key: castle_building, keep: true, cefr: A2, game_eligible: true, commonness_rank: 1,
+             reason: "Common meaning, met in travel and history at the anchor level."}
+          - {sense_key: door_lock, keep: true, cefr: B1, game_eligible: true, commonness_rank: 2,
+             reason: "Clearly different everyday meaning with its own word in other languages."}
+      - word: Blatt
+        pos_list: "noun (A2)"
+        candidates: ["leaf_plant — a flat green part of a plant or tree",
+                     "sheet_paper — a single piece of paper",
+                     "newspaper_informal — a newspaper (informal)",
+                     "card_hand — the cards a player holds in a card game"]
+        votes:
+          - {sense_key: leaf_plant, keep: true, cefr: A2, game_eligible: true, commonness_rank: 1,
+             reason: "Core concrete meaning."}
+          - {sense_key: sheet_paper, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (school, office)."}
+          - {sense_key: newspaper_informal, keep: false, cefr: B2, game_eligible: true, commonness_rank: 3,
+             reason: "Informal use; learners say Zeitung."}
+          - {sense_key: card_hand, keep: false, cefr: C1, game_eligible: true, commonness_rank: 4,
+             reason: "Only in card games and the fixed phrase das Blatt wenden."}
+      - word: Wohnung
+        pos_list: "noun (A1)"
+        candidates: ["flat_apartment — a set of rooms for living in, in a larger building",
+                     "housing_living — living somewhere; housing in general"]
+        votes:
+          - {sense_key: flat_apartment, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1,
+             reason: "Core everyday meaning at the anchor level."}
+          - {sense_key: housing_living, keep: false, cefr: B2, game_eligible: true, commonness_rank: 2,
+             reason: "Near-duplicate of the main sense; the general idea belongs to Wohnen or Unterkunft."}
+    content_generate:
+      - {word: Flasche, pos: noun, sense_key: bottle_container, cefr: A1, other_senses: [],
+         definition: "ein Gefäß aus Glas oder Plastik mit engem Hals für Getränke",
+         example: "Kannst du mir bitte eine Flasche Wasser mitbringen?", form_used: Flasche, gender: f,
+         why: "simple words for A1; the example shows a real situation instead of repeating the definition"}
+      - {word: schnell, pos: adjective, sense_key: fast_quick, cefr: A1, other_senses: [],
+         definition: "mit hoher Geschwindigkeit oder in kurzer Zeit",
+         example: "Mein Bruder fährt immer zu schnell mit dem Auto.", form_used: schnell, gender: "",
+         why: "not a noun, so the gender is an empty string"}
+      - {word: aufräumen, pos: verb, sense_key: tidy_up, cefr: A2, other_senses: [],
+         definition: "Dinge wieder an ihren richtigen Platz legen",
+         example: "Ich muss heute Abend noch mein Zimmer aufräumen.", form_used: aufräumen, gender: "",
+         why: "a verb definition is an infinitive phrase; the separable verb stays in one piece in the example, so form_used is easy to find"}
+      - {word: Schloss, pos: noun, sense_key: door_lock, cefr: B1, other_senses: [castle_building],
+         definition: "eine Vorrichtung an Türen oder Koffern, die vor Dieben schützt",
+         example: "Das Schloss an meinem Fahrrad ist leider kaputt.", form_used: Schloss, gender: n,
+         why: "describes only this sense, not the castle; avoids Schlüssel and schließen, which share the root"}
+    content_audit:
+      - word: Flasche
+        pos: noun
+        sense_key: bottle_container
+        cefr: A1
+        definition: "ein Gefäß aus Glas oder Plastik mit engem Hals für Getränke"
+        example: "Kannst du mir bitte eine Flasche Wasser mitbringen?"
+        gender: f
+        failed: []
+        feedback: ""
+      - word: Fahrer
+        pos: noun
+        sense_key: driver_person
+        cefr: A2
+        definition: "eine Person, die ein Auto fährt"
+        example: "Der Fahrer des Busses war sehr freundlich zu uns."
+        gender: m
+        failed: [definition_avoids_lemma]
+        feedback: 'fährt is a form of fahren, the same word family as Fahrer. Describe it without it, e.g. "eine Person, die ein Auto oder einen Bus lenkt".'
+      - word: Schloss
+        pos: noun
+        sense_key: door_lock
+        cefr: B1
+        definition: "eine Vorrichtung an Türen oder Koffern, die vor Dieben schützt"
+        example: "Im Urlaub haben wir ein altes Schloss besichtigt."
+        gender: m
+        failed: [example_matches_sense, gender_ok]
+        feedback: "The example shows the castle sense, not the lock; write a sentence about a lock on a door, bike or suitcase. The gender of Schloss is n (das Schloss), not m."
+    translate:
+      - word: Schloss
+        pos: noun
+        sense_key: door_lock
+        gloss: "a device that keeps a door or lid closed"
+        cefr: B1
+        example: "Der Schlüssel steckt noch im Schloss der Haustür."
+        other_senses: [castle_building]
+        why: "the castle sense has a different word in every language, so the general equivalent of this sense is right"
+        answers:
+          en: {translation: lock, alternatives: []}
+          tr: {translation: kilit, alternatives: []}
+          es: {translation: cerradura, alternatives: []}
+          fr: {translation: serrure, alternatives: []}
+      - word: aufräumen
+        pos: verb
+        sense_key: tidy_up
+        gloss: "to put things back where they belong"
+        cefr: A2
+        example: "Ich muss heute Abend noch mein Zimmer aufräumen."
+        other_senses: []
+        why: "a general verb equivalent, not one narrowed to the room in the example"
+        answers:
+          en: {translation: to tidy up, alternatives: [to clean up]}
+          tr: {translation: toplamak, alternatives: [düzenlemek]}
+          es: {translation: ordenar, alternatives: [recoger]}
+          fr: {translation: ranger, alternatives: []}
+      - word: schnell
+        pos: adjective
+        sense_key: fast_quick
+        gloss: "moving or happening at high speed"
+        cefr: A1
+        example: "Mein Bruder fährt immer zu schnell mit dem Auto."
+        other_senses: []
+        why: "one equivalent that fits both the adjective and the adverb use in the example"
+        answers:
+          en: {translation: fast, alternatives: [quick]}
+          tr: {translation: hızlı, alternatives: [çabuk]}
+          es: {translation: rápido, alternatives: []}
+          fr: {translation: rapide, alternatives: [vite]}
+      - word: Flasche
+        pos: noun
+        sense_key: bottle_container
+        gloss: "a container with a narrow neck for liquids"
+        cefr: A1
+        example: "Kannst du mir bitte eine Flasche Wasser mitbringen?"
+        other_senses: []
+        why: "a noun without an article, in the native language's dictionary form"
+        answers:
+          en: {translation: bottle, alternatives: []}
+          tr: {translation: şişe, alternatives: []}
+          es: {translation: botella, alternatives: []}
+          fr: {translation: bouteille, alternatives: []}
+      - word: Glück
+        pos: noun
+        sense_key: luck_chance
+        gloss: "good things that happen by chance"
+        cefr: A2
+        example: "Viel Glück bei deiner Prüfung morgen!"
+        other_senses: [happiness_feeling]
+        why: "the other sense (happiness) has its own word in most languages, so give the word for this sense"
+        answers:
+          en: {translation: luck, alternatives: []}
+          tr: {translation: şans, alternatives: []}
+          es: {translation: suerte, alternatives: []}
+          fr: {translation: chance, alternatives: []}
+      - word: Ausflug
+        pos: noun
+        sense_key: day_trip
+        gloss: "a short journey for pleasure, usually for one day"
+        cefr: B1
+        example: "Am Sonntag machen wir einen Ausflug an den See."
+        other_senses: []
+        why: "an everyday word, not a description such as a short journey for fun"
+        answers:
+          en: {translation: trip, alternatives: [outing, excursion]}
+          tr: {translation: gezi, alternatives: [gezinti]}
+          es: {translation: excursión, alternatives: []}
+          fr: {translation: excursion, alternatives: [sortie]}
+      - word: Kühlschrank
+        pos: noun
+        sense_key: refrigerator
+        gloss: "an electric cupboard that keeps food cold"
+        cefr: A1
+        example: "Die Milch steht im Kühlschrank."
+        other_senses: []
+        why: "the everyday word first, the formal one as an alternative"
+        answers:
+          en: {translation: fridge, alternatives: [refrigerator]}
+          tr: {translation: buzdolabı, alternatives: []}
+          es: {translation: nevera, alternatives: [frigorífico]}
+          fr: {translation: frigo, alternatives: [réfrigérateur]}
+      - word: gemütlich
+        pos: adjective
+        sense_key: cosy_comfortable
+        gloss: "warm, comfortable and pleasant to be in"
+        cefr: B1
+        example: "Das kleine Café an der Ecke ist sehr gemütlich."
+        other_senses: []
+        why: "an adjective in its basic form; the alternatives are other natural equivalents of the same sense"
+        answers:
+          en: {translation: cozy, alternatives: [comfortable]}
+          tr: {translation: rahat, alternatives: [sıcacık]}
+          es: {translation: acogedor, alternatives: [cómodo]}
+          fr: {translation: douillet, alternatives: [confortable]}
 translation:
   form_note: "Nouns with a capital letter and without an article (Tisch, not der Tisch). Verbs in the infinitive."
   examples: 'washing in the sense of cleaning (example: washing dishes) → "waschen", not "Geschirr spülen" (narrowed to the example''s object); peeling fruit → "schälen", not "die Schale entfernen" (a description); a strap (example: around a wrist) → "Riemen", not "Uhrarmband" (only one use)'
