@@ -1,0 +1,28 @@
+{
+  "batch": "batch_001",
+  "reviewed": 126,
+  "fixes": [
+    {"key": "Gedächtnis:memory_ability", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "Gedächtnis is not an A1 word; B1 fits"},
+    {"key": "Verlängerung:telephone_extension", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "A telephone extension is Durchwahl or Nebenstelle, not Verlängerung"},
+    {"key": "Verlängerung:electrical_cord", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "Sense belongs to the derived word Verlängerungskabel; Verlängerung alone is only a colloquial ellipsis"},
+    {"key": "Leben:biography", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "Not a separate sense: the example is just 'life' (sense 1); biography belongs to Biografie or Lebensgeschichte"},
+    {"key": "heute abend:this_evening", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Headword is wrongly capitalized/separated; correct spelling is 'heute Abend' (a phrase, not a single dictionary word)"},
+    {"key": "unter wasser:underwater", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Wrongly capitalized headword; correct spelling is 'unter Wasser' (a phrase)"},
+    {"key": "in den ruhestand gehen:retire", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Wrongly capitalized multi-word idiom headword ('in den Ruhestand gehen'), not a dictionary headword"},
+    {"key": "hin:thither_away", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "Particle that exists mainly in fixed phrases and separable verbs (wohin, hingehen, hin und zurück); translation 'there'/'oraya' does not fit the 'Wo gehst du hin?' usage"},
+    {"key": "fränkisch:franconian_region", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "Narrow regional adjective, too rare/regional for a learner list (beyond C1)"},
+    {"key": "insofern:insofar_as", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "The conjunction use exists only in the fixed phrase 'insofern als' (otherwise 'sofern'); the example 'Insofern du Zeit hast' is not natural"},
+    {"key": "Beitrag:contribution_payment", "field": "translation", "new_value": "membership fee", "alternatives": ["fee", "contribution"], "severity": "improvement", "reason": "A regularly debited Beitrag is a membership fee/dues; 'contribution' alone does not fit the example"},
+    {"key": "Änderung:change_modification", "field": "definition", "new_value": "das Umarbeiten von Teilen, zum Beispiel an einem Text oder Plan", "severity": "error", "reason": "Definition used 'Andersmachen', which is built on 'anders', the root of Änderung/ändern"},
+    {"key": "einliefern:admit_to_institution", "field": "example", "new_value": "Nach dem Unfall wurde er sofort ins Krankenhaus eingeliefert.", "form_used": "eingeliefert", "severity": "improvement", "reason": "Police do not normally take accident victims to hospital; the passive sentence is the natural usage"},
+    {"key": "fallen lassen:drop_let_fall", "field": "example", "new_value": "Pass auf, sonst lässt du das Glas fallen.", "form_used": "lässt ... fallen", "severity": "error", "reason": "'sonst kannst du das Glas fallen lassen' sounds like permission, not an accident; the sentence is unnatural"},
+    {"key": "praktisch:almost", "field": "example", "new_value": "Die Hausaufgaben sind praktisch fertig, es fehlt nur noch eine Aufgabe.", "form_used": "praktisch", "severity": "improvement", "reason": "'praktisch völlig erschöpft' is redundant and awkward; 'praktisch fertig' shows the 'almost' sense clearly"},
+    {"key": "reich:abundant_in", "field": "translation", "new_value": "rich in", "alternatives": ["full of", "abundant in"], "severity": "improvement", "reason": "'reich an' is naturally 'rich in'; 'full of' is less natural as primary"},
+    {"key": "rückwärts:backwards_direction", "field": "example", "new_value": "Der Fahrer fuhr langsam rückwärts in die Einfahrt.", "form_used": "rückwärts", "severity": "improvement", "reason": "'setzte rückwärts' is not standard German; 'fuhr rückwärts' is natural"},
+    {"key": "vorenthalten:withhold_deny", "field": "translation_tr", "new_value": "alıkoymak", "alternatives": ["esirgemek", "vermemek"], "severity": "improvement", "reason": "'esirgemek' means to begrudge/spare and does not fit withholding wages; 'alıkoymak' fits the example better"},
+    {"key": "weben:weave_cloth", "field": "definition", "new_value": "Fäden kreuzweise verbinden, sodass daraus Stoff entsteht", "severity": "improvement", "reason": "Original 'über- und untereinanderführen' is garbled German"},
+    {"key": "weben:weave_cloth", "field": "example", "new_value": "Meine Großmutter kann noch wunderschöne Teppiche von Hand weben.", "form_used": "weben", "severity": "improvement", "reason": "Original used 'Webstuhl' from the same word family, which gives the answer away"},
+    {"key": "wirklich:real_actual", "field": "example", "new_value": "Der wirkliche Grund für seine Reise war ein anderer.", "form_used": "wirkliche", "severity": "improvement", "reason": "'ein wirkliches Skelett' is unnatural (would be 'echtes'); 'der wirkliche Grund' is a typical attributive use"},
+    {"key": "während:during_while", "field": "translation_tr", "new_value": "sırasında", "alternatives": ["boyunca"], "severity": "improvement", "reason": "'sırasında' is the most natural equivalent of 'während der Pause'; 'boyunca' means throughout"}
+  ]
+}

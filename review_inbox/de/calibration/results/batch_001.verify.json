@@ -1,0 +1,175 @@
+{
+ "decisions": [
+  {
+   "key": "Gedächtnis:memory_ability",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Gedächtnis is not A1; B1 fits"
+  },
+  {
+   "key": "Verlängerung:telephone_extension",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Telephone extension is Durchwahl/Nebenstelle, not Verlängerung"
+  },
+  {
+   "key": "Verlängerung:electrical_cord",
+   "field": "drop_sense",
+   "verdict": "reject",
+   "new_value": "",
+   "reason": "Colloquial but real everyday use (Verlängerung = extension cord); example is natural, so keep"
+  },
+  {
+   "key": "Leben:biography",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Example is just 'life'; biography belongs to Biografie, near-duplicate of sense 1"
+  },
+  {
+   "key": "heute abend:this_evening",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Wrongly separated/capitalized phrase, not a dictionary headword"
+  },
+  {
+   "key": "unter wasser:underwater",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Wrongly capitalized phrase headword (unter Wasser)"
+  },
+  {
+   "key": "in den ruhestand gehen:retire",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Wrongly capitalized multi-word idiom headword"
+  },
+  {
+   "key": "hin:thither_away",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Particle sense exists in fixed phrases/separable verbs; example is really wohin split"
+  },
+  {
+   "key": "fränkisch:franconian_region",
+   "field": "drop_sense",
+   "verdict": "reject",
+   "new_value": "",
+   "reason": "Valid standard adjective, not wrong or archaic; level C1 acceptable"
+  },
+  {
+   "key": "insofern:insofar_as",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Conjunctive use only in fixed 'insofern als/wie'; example unnatural"
+  },
+  {
+   "key": "Beitrag:contribution_payment",
+   "field": "translation",
+   "verdict": "reject",
+   "new_value": "",
+   "reason": "'contribution' fits dues, fund and insurance payments per the gloss; 'membership fee' is too narrow"
+  },
+  {
+   "key": "Änderung:change_modification",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Umarbeiten von Teilen, zum Beispiel an einem Text oder Plan",
+   "reason": "Old definition used 'Andersmachen' (root anders); new one is clean, under 15 words"
+  },
+  {
+   "key": "einliefern:admit_to_institution",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach dem Unfall wurde er sofort ins Krankenhaus eingeliefert.",
+   "form_used": "eingeliefert",
+   "reason": "Passive sentence is natural; police sentence was odd"
+  },
+  {
+   "key": "fallen lassen:drop_let_fall",
+   "field": "example",
+   "verdict": "amend",
+   "new_value": "Pass auf, dass du das Glas nicht fallen lässt.",
+   "form_used": "fallen lässt",
+   "reason": "Original is odd, but form_used 'lässt ... fallen' is not contiguous text; use a sentence with the contiguous form"
+  },
+  {
+   "key": "praktisch:almost",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Hausaufgaben sind praktisch fertig, es fehlt nur noch eine Aufgabe.",
+   "form_used": "praktisch",
+   "reason": "'praktisch fertig' shows the 'almost' sense; 11 words, natural"
+  },
+  {
+   "key": "reich:abundant_in",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "rich in",
+   "alternatives": [
+    "full of",
+    "abundant in"
+   ],
+   "reason": "'rich in' is the natural equivalent of 'reich an'"
+  },
+  {
+   "key": "rückwärts:backwards_direction",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Fahrer fuhr langsam rückwärts in die Einfahrt.",
+   "form_used": "rückwärts",
+   "reason": "'fuhr rückwärts' is standard; 'setzte rückwärts' is not"
+  },
+  {
+   "key": "vorenthalten:withhold_deny",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "alıkoymak",
+   "alternatives": [
+    "esirgemek",
+    "vermemek"
+   ],
+   "reason": "alıkoymak (keep back, not give) fits withheld wages better than esirgemek (spare/begrudge)"
+  },
+  {
+   "key": "weben:weave_cloth",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Fäden kreuzweise verbinden, sodass daraus Stoff entsteht",
+   "reason": "Original was garbled German; new one is clear, no family word"
+  },
+  {
+   "key": "weben:weave_cloth",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Meine Großmutter kann noch wunderschöne Teppiche von Hand weben.",
+   "form_used": "weben",
+   "reason": "Removes Webstuhl (same family, gives answer away); natural, 9 words"
+  },
+  {
+   "key": "wirklich:real_actual",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der wirkliche Grund für seine Reise war ein anderer.",
+   "form_used": "wirkliche",
+   "reason": "'der wirkliche Grund' is a natural attributive use"
+  },
+  {
+   "key": "während:during_while",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "sırasında",
+   "alternatives": [
+    "boyunca"
+   ],
+   "reason": "sırasında is the standard equivalent of 'during' and fits 'während der Pause'"
+  }
+ ]
+}
