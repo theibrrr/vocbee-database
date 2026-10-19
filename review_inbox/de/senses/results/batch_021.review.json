@@ -1,0 +1,21 @@
+{"batch": "batch_021", "reviewed": 149, "fixes": [
+ {"key": "Lesebuch:reader_textbook", "field": "definition", "new_value": "ein Band mit Geschichten und Gedichten für den Unterricht in der Schule", "severity": "error", "reason": "Definition contained 'Buch', part of the headword 'Lesebuch'."},
+ {"key": "Lesebuch:reader_textbook", "field": "example", "new_value": "In der zweiten Klasse hatten wir ein Lesebuch mit bunten Bildern.", "form_used": "Lesebuch", "severity": "improvement", "reason": "'Every day a new Lesebuch' is unnatural."},
+ {"key": "Lesestück:reading_passage", "field": "example", "new_value": "Im Deutschkurs besprechen wir heute ein Lesestück aus dem Lehrbuch.", "form_used": "Lesestück", "severity": "improvement", "reason": "Odd 'besprecht ihr' perspective; first person plural is natural."},
+ {"key": "Lexikon:dictionary", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Lexikon = Wörterbuch is marked veraltet in Duden; present-day meaning is encyclopedia (sibling sense)."},
+ {"key": "Licht:illumination", "field": "example", "new_value": "Durch das große Fenster kommt viel Licht ins Zimmer.", "form_used": "Licht", "severity": "improvement", "reason": "Old example (switching the light on) is the lamp sense and nearly identical to the sibling's example."},
+ {"key": "Liebhaber:romantic_partner", "field": "cefr", "new_value": "B2", "severity": "error", "reason": "Liebhaber (lover) is not an A2 word; B2 at the earliest."},
+ {"key": "Liebhaber:romantic_partner", "field": "example", "new_value": "In dem Roman hat die Gräfin einen heimlichen Liebhaber.", "form_used": "Liebhaber", "severity": "improvement", "reason": "Introducing a 'Liebhaber' to one's parents is unnatural; that would be 'Freund'."},
+ {"key": "Lied:song_music", "field": "definition", "new_value": "ein kurzes Musikstück mit Text, das man singt", "severity": "improvement", "reason": "'das man mit der Stimme macht' is clumsy German."},
+ {"key": "Lippe:body_part_lip", "field": "example", "new_value": "Er hat sich beim Essen auf die Lippe gebissen.", "form_used": "Lippe", "severity": "improvement", "reason": "'wischte sich die Lippe ab' is unnatural (one wipes the lips/mouth)."},
+ {"key": "Lizenz:official_permit", "field": "translation", "new_value": "license", "alternatives": ["permit"], "severity": "error", "reason": "British spelling 'licence'; rules require American spelling."},
+ {"key": "Lot:fate_destiny", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "'Fate' is the meaning of 'Los', not 'Lot' (plumb line, perpendicular)."},
+ {"key": "Luftwaffe:air_force", "field": "definition", "new_value": "Teil des Militärs eines Landes, der mit Flugzeugen kämpft", "severity": "error", "reason": "Noun 'Teil' must be capitalized; relative pronoun fixed."},
+ {"key": "Made:maggot_larva", "field": "example", "new_value": "In dem alten Apfel war eine kleine Made.", "form_used": "Made", "severity": "improvement", "reason": "Maggots do not 'sich bilden'; old example was unnatural."},
+ {"key": "Mahl:meal_occasion", "field": "definition", "new_value": "ein festliches Essen, oft mit vielen Gästen", "severity": "improvement", "reason": "Mahl is the meal itself, not the occasion."},
+ {"key": "Mahlzeit:meal", "field": "definition", "new_value": "das Essen, das man zum Beispiel mittags oder abends gemeinsam isst", "severity": "error", "reason": "Definition contained 'Zeit', part of the headword 'Mahlzeit'."},
+ {"key": "Mama:mother", "field": "definition", "new_value": "ein Wort, mit dem Kinder ihre Mutter nennen", "severity": "improvement", "reason": "Old definition (a woman who cares for her child) is vague and could be a nanny."},
+ {"key": "Mantel:book_cover", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Book cover is 'Schutzumschlag'/'Einband'; Mantel in this sense is not a common present-day meaning."},
+ {"key": "Manuskript:manuscript_for_publication", "field": "translation_tr", "new_value": "taslak", "alternatives": ["müsvedde"], "severity": "error", "reason": "'el yazması' means an old handwritten manuscript, not a text sent to a publisher."},
+ {"key": "Marine:marine_soldier", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "'der Marine' for a soldier is a rare anglicism (German: Marineinfanterist); not B2 learner vocabulary."}
+]}

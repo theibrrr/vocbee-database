@@ -1,0 +1,229 @@
+{
+ "decisions": [
+  {
+   "key": "Großteil:major_part",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "büyük kısım",
+   "alternatives": [
+    "büyük bölüm"
+   ],
+   "reason": "Citation form without possessive is correct"
+  },
+  {
+   "key": "Gruß:greeting",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A1",
+   "reason": "Gruß is on A1 lists (Viele Grüße)"
+  },
+  {
+   "key": "Gruß:greeting",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "freundliche Worte oder eine Geste, wenn man jemanden trifft oder ihm schreibt",
+   "reason": "'willkommen heißen' is welcoming, not greeting; new definition fits and follows the rules"
+  },
+  {
+   "key": "Gurke:pickled_gherkin",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Zum Abendessen gibt es Brot mit Käse und sauren Gurken.",
+   "form_used": "Gurken",
+   "reason": "'saure Gurken' clearly shows the pickled sense"
+  },
+  {
+   "key": "Gut:goods_commodity",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren, die transportiert oder gehandelt werden",
+   "reason": "Noun must be capitalized"
+  },
+  {
+   "key": "Gut:goods_commodity",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Zug transportiert wertvolle Güter bis zum Hafen.",
+   "form_used": "Güter",
+   "reason": "Plural Güter is the natural form for cargo"
+  },
+  {
+   "key": "Gymnasium:academic_high_school",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "high school",
+   "alternatives": [
+    "academic high school",
+    "grammar school"
+   ],
+   "reason": "'grammar school' misleads in American English; high school fits the example"
+  },
+  {
+   "key": "Haar:single_strand",
+   "field": "example",
+   "verdict": "amend",
+   "new_value": "Auf seinem Kinn wächst ein einzelnes graues Haar.",
+   "form_used": "Haar",
+   "reason": "Old example unnatural, but a cat hair is 'tüy' in Turkish, not 'kıl'; a single chin hair fits 'kıl'"
+  },
+  {
+   "key": "Hals:body_part_neck",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Winter trage ich einen warmen Schal um den Hals.",
+   "form_used": "Hals",
+   "reason": "Old example showed the throat sense; scarf around the neck fits"
+  },
+  {
+   "key": "Halsband:animal_collar",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Riemen um den Nacken eines Tiers, an dem man oft die Leine befestigt",
+   "reason": "Old definition contained 'Band' from the headword"
+  },
+  {
+   "key": "Handeln:action",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "action",
+   "alternatives": [
+    "conduct"
+   ],
+   "reason": "'acting' suggests theatre"
+  },
+  {
+   "key": "Handschelle:handcuff",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Polizist legte dem Verdächtigen Handschellen an.",
+   "form_used": "Handschellen",
+   "reason": "Handschellen anlegen (plural) is the natural phrase"
+  },
+  {
+   "key": "Hauch:slight_breath",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er spürte ihren warmen Hauch an seinem Ohr.",
+   "form_used": "Hauch",
+   "reason": "Old example unnatural; new one shows breath"
+  },
+  {
+   "key": "Haufen:group_crowd",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Vor dem Stadion sang ein lauter Haufen Fans.",
+   "form_used": "Haufen",
+   "reason": "Bare 'ein Haufen' for people was unnatural"
+  },
+  {
+   "key": "Hausarzt:family_doctor",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mediziner, zu dem man bei gesundheitlichen Problemen zuerst geht",
+   "reason": "Old definition contained 'Arzt' from the headword"
+  },
+  {
+   "key": "Hausaufgabe:school_homework",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Arbeit, die Schüler für den nächsten Unterricht selbstständig erledigen müssen",
+   "reason": "Noun must be capitalized"
+  },
+  {
+   "key": "Hausaufgabe:school_homework",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Ich mache meine Hausaufgaben immer direkt nach der Schule.",
+   "form_used": "Hausaufgaben",
+   "reason": "'Hausaufgaben machen' is the natural phrase"
+  },
+  {
+   "key": "Haushalt:budget_finances",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Plan, der festlegt, wie viel Geld ein Staat oder eine Organisation einnimmt und ausgibt",
+   "reason": "Noun must be capitalized"
+  },
+  {
+   "key": "Heilige:holy_person",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Saint is not A2 vocabulary"
+  },
+  {
+   "key": "Heiliger:holy_person_saint",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Saint is not A2 vocabulary"
+  },
+  {
+   "key": "Heiligtum:something_treasured",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gözbebeği",
+   "alternatives": [],
+   "reason": "TDK writes 'gözbebeği' as one word, including the figurative sense"
+  },
+  {
+   "key": "Heimatland:homeland_country",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "vatan",
+   "alternatives": [
+    "anavatan",
+    "memleket"
+   ],
+   "reason": "'vatan' is the natural equivalent for a country"
+  },
+  {
+   "key": "Heiterkeit:cheerfulness",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "neşe",
+   "alternatives": [
+    "neşelilik",
+    "keyif"
+   ],
+   "reason": "'şenlik' means festivity"
+  },
+  {
+   "key": "Heiterkeit:amusement_mirth",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "lautes Lachen und Belustigung bei mehreren Menschen",
+   "reason": "Matches Duden sense (laughter, amusement among people)"
+  },
+  {
+   "key": "Heiterkeit:amusement_mirth",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Seine Bemerkung löste im Saal große Heiterkeit aus.",
+   "form_used": "Heiterkeit",
+   "reason": "Natural Duden-style example for this sense"
+  },
+  {
+   "key": "Heiterkeit:amusement_mirth",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "amusement",
+   "alternatives": [
+    "laughter",
+    "mirth"
+   ],
+   "reason": "'humor' does not fit laughter among people"
+  },
+  {
+   "key": "Heiterkeit:amusement_mirth",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gülüşme",
+   "alternatives": [
+    "kahkaha",
+    "eğlenme"
+   ],
+   "reason": "Distinguishes from sibling sense; fits the example"
+  }
+ ]
+}

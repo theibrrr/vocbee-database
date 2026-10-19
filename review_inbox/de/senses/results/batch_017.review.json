@@ -1,0 +1,23 @@
+{"batch": "batch_017", "reviewed": 150, "fixes": [
+  {"key": "Innenraum:interior_space", "field": "definition", "new_value": "der umschlossene Bereich eines Gebäudes, Fahrzeugs oder Behälters", "severity": "error", "reason": "'innerhalb' belongs to the same root as 'innen' and gives the word away"},
+  {"key": "Inschrift:inscription", "field": "definition", "new_value": "ein Text, der in Stein oder Metall gemeißelt oder geritzt ist", "severity": "error", "reason": "'geschrieben' is from the same family as 'Schrift' and gives the word away"},
+  {"key": "Intelligenz:mental_ability", "field": "translation_tr", "new_value": "zekâ", "alternatives": [], "severity": "error", "reason": "TDK spelling is 'zekâ'"},
+  {"key": "Interpunktion:punctuation_marks", "field": "definition", "new_value": "der richtige Gebrauch von Kommas und anderen Satzzeichen in Texten", "severity": "error", "reason": "'Punkten' shares the root of 'Interpunktion'"},
+  {"key": "Isolation:state_of_being_isolated", "field": "translation_tr", "new_value": "soyutlanma", "alternatives": ["izolasyon", "yalnızlık"], "severity": "improvement", "reason": "'yalıtılmışlık' is an unusual primary; 'tecrit' means solitary confinement and does not fit the example"},
+  {"key": "Italiener:italian_person", "field": "definition", "new_value": "ein Mann aus dem südeuropäischen Land mit der Hauptstadt Rom", "severity": "improvement", "reason": "'ein Land in Südeuropa' is too vague (Spain, Greece, Portugal...)"},
+  {"key": "Jahrtausend:thousand_years", "field": "definition", "new_value": "ein sehr langer Zeitraum, zum Beispiel von 1001 bis 2000", "severity": "error", "reason": "'Jahrhunderten' contains 'Jahr', a part of the word"},
+  {"key": "Jahrzehnt:period_ten_years", "field": "definition", "new_value": "ein Zeitraum von 120 Monaten, zum Beispiel von 2010 bis 2019", "severity": "error", "reason": "'zehn' is a part of the word ('Jahrzehnt') and gives it away"},
+  {"key": "Jubiläum:anniversary_celebration", "field": "translation_tr", "new_value": "yıl dönümü", "alternatives": [], "severity": "error", "reason": "TDK spelling is 'yıl dönümü' (two words)"},
+  {"key": "Jude:jewish_person", "field": "definition", "new_value": "eine Person, die zur Gemeinschaft gehört, deren heilige Schrift die Tora ist", "severity": "improvement", "reason": "Current definition is too vague (fits Christians or Muslims too)"},
+  {"key": "Jude:jewish_person", "field": "example", "new_value": "Mein Kollege ist Jude und feiert im Frühling das Pessachfest.", "form_used": "Jude", "severity": "improvement", "reason": "'Der Jude aus unserer Nachbarschaft' labels a person by religion in an othering way; predicative use is natural"},
+  {"key": "Judentum:jewish_religion", "field": "definition", "new_value": "die Religion, deren wichtigste heilige Schrift die Tora ist", "severity": "improvement", "reason": "Current definition fits any religion"},
+  {"key": "Jüdin:jewish_woman", "field": "cefr", "new_value": "B1", "severity": "improvement", "reason": "Basic word, C1 is far too high (Jude is A2)"},
+  {"key": "Jünger:disciple_follower", "field": "translation_tr", "new_value": "havari", "alternatives": ["mürit"], "severity": "improvement", "reason": "'öğrenci' is weak for a disciple; example is about Jesus's disciples (havari)"},
+  {"key": "Jungtier:young_animal", "field": "definition", "new_value": "ein Lebewesen, das noch nicht ausgewachsen ist, zum Beispiel ein Kalb", "severity": "improvement", "reason": "'aus der Fauna' is stilted for a learner"},
+  {"key": "Kaffee:coffee_beverage", "field": "definition", "new_value": "ein heißes, dunkles Getränk aus gerösteten Bohnen", "severity": "improvement", "reason": "Current definition fits tea as well"},
+  {"key": "Kaiserin:female_emperor", "field": "cefr", "new_value": "B1", "severity": "improvement", "reason": "Same level as Kaiser (B1); C1 is too high"},
+  {"key": "Kampf:fight_struggle", "field": "cefr", "new_value": "B1", "severity": "improvement", "reason": "Not an A1 word; B1"},
+  {"key": "Kampf:sports_match", "field": "translation", "new_value": "fight", "alternatives": ["bout", "match"], "severity": "improvement", "reason": "For combat sports such as boxing (the example) 'fight' is the natural English word"},
+  {"key": "Kanzel:pulpit_church", "field": "translation_tr", "new_value": "kürsü", "alternatives": ["vaaz kürsüsü"], "severity": "improvement", "reason": "'minber' is the mosque pulpit; a church pulpit is 'kürsü'"},
+  {"key": "Kanzler:head_of_government", "field": "translation_tr", "new_value": "şansölye", "alternatives": ["başbakan"], "severity": "improvement", "reason": "The German/Austrian Kanzler is usually 'şansölye' in Turkish"}
+]}
