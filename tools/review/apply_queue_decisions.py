@@ -5,6 +5,9 @@
 Edits and drops go through apply-fixes (language-aware checks, form_used kept, drop_sense deletes the sense and its
 queue rows). The review CSV then closes the remaining queue rows: content/translation "accept" (after the fix the
 current text is the agent's text), sense "accept" (with cefr / game_eligible) or "reject".
+Translation edits go to field translation_<lang> (the item's language: German queues hold en, tr and de items);
+gender edits (German nouns) to field gender. A "reject" of a non-sense item is not a valid answer: it is reported and the
+queue row stays open.
 Order: apply-fixes first, then review --import.
 """
 import csv
@@ -25,6 +28,7 @@ for p in sorted((work / "results").glob("*.json")):
 missing = [rid for rid in items if rid not in decisions]
 
 fixes, rows, n = [], [], {"accept": 0, "edit": 0, "drop": 0, "reject": 0}
+invalid = []
 for rid, it in items.items():
     d = decisions.get(rid)
     if not d:
@@ -41,6 +45,9 @@ for rid, it in items.items():
             dec = "reject"
             row["decision"] = "reject"
         rows.append(row)
+    elif dec == "reject":
+        invalid.append(rid)
+        continue
     elif dec == "drop":
         fixes.append({"key": key, "field": "drop_sense", "new_value": "", **base})
     elif dec == "edit" and it["kind"] == "content":
@@ -52,8 +59,17 @@ for rid, it in items.items():
         row["decision"] = "accept"
         rows.append(row)
     elif dec == "edit" and it["kind"] == "translation":
-        fixes.append({"key": key, "field": "translation", "new_value": (d.get("translation") or "").strip(),
-                      "alternatives": d.get("alternatives") or [], **base})
+        lang = it.get("lang") or d.get("lang")
+        fixes.append({"key": key, "field": f"translation_{lang}" if lang else "translation",
+                      "new_value": (d.get("translation") or "").strip(), "alternatives": d.get("alternatives") or [], **base})
+        row["decision"] = "accept"
+        rows.append(row)
+    elif dec == "edit" and it["kind"] == "gender":
+        g = (d.get("gender") or "").strip().lower()
+        if g not in ("m", "f", "n"):
+            invalid.append(rid)
+            continue
+        fixes.append({"key": key, "field": "gender", "new_value": g, **base})
         row["decision"] = "accept"
         rows.append(row)
     else:
@@ -70,5 +86,7 @@ with open(csv_out, "w", encoding="utf-8-sig", newline="") as f:
     w.writeheader()
     w.writerows(rows)
 print(f"kararlar: {n}; düzeltme satırı {len(fixes)} -> {fixes_out}; kuyruk satırı {len(rows)} -> {csv_out}")
+if invalid:
+    print("geçersiz karar (kuyrukta açık kalır):", invalid)
 if missing:
     print("karar yok:", missing[:20], "…" if len(missing) > 20 else "")

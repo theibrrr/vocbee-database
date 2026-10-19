@@ -20,8 +20,12 @@ ap.add_argument("--lang", required=True)
 ap.add_argument("--natives", required=True, help="comma-separated, e.g. en,tr")
 ap.add_argument("--check", default=None, help="translation-only: the one native language to check")
 ap.add_argument("--size", type=int, default=150)
+ap.add_argument("--keys", default=None, help="only these senses: a file of lemma:sense_key lines (tab + reason allowed; "
+                "tools/review/select_translations.py, decision 71)")
 a = ap.parse_args()
 natives = [x for x in a.natives.split(",") if x]
+only = ({line.split("	")[0] for line in Path(a.keys).read_text(encoding="utf-8").splitlines() if line.strip()}
+        if a.keys else None)
 out = Path(a.out)
 (out / "batches").mkdir(parents=True, exist_ok=True)
 (out / "results").mkdir(exist_ok=True)
@@ -42,6 +46,8 @@ for lemma, play, sid, key, pos, cefr, game, gloss, grammar, d, ex in rows:
         e[n] = [t for (t,) in c.execute("SELECT text FROM translations WHERE sense_id=? AND native_lang=? ORDER BY rank",
                                         (sid, n))]
     if a.check and not e[a.check]:
+        continue
+    if only is not None and k not in only:
         continue
     entries[k] = e
     words.setdefault((lemma, play is None), []).append(k)

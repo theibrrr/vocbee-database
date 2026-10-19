@@ -62,6 +62,12 @@ def word_spans(example: str, lang: str, lemma: str, form_used: str | None = None
             if word and (word == fu or morph.is_form(lang, word, lemma)):
                 spans.append((a, b))
                 break
+    if not spans and fu:
+        # decision 71: de E-Mail, T-Shirt (the token pattern splits at the hyphen) and a split separable verb
+        # (stellte sich heraus): the recorded form_used, found as is in the sentence, is the span
+        m = re.search(r"(?<!\w)" + re.escape(form_used.strip()) + r"(?!\w)", example, re.IGNORECASE)
+        if m:
+            spans.append((m.start(), m.end()))
     return spans
 
 

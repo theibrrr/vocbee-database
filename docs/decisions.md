@@ -416,6 +416,30 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Uygulama tarafı:** 8–9 harflik çark için `letter_wheel.dart` harf boyutu ayarlanmalı ve sözleşmede (`puzzle_data_contract.md`) çark ile kelime uzunluğu 3–9 olmalı. Not: `docs/findings/puzzles_len9_2026-10-19.md`.
     - **Son DE üretimi:** kuyruk ve çeviri incelemesi bittikten sonra yapılır.
 
+71. **Almanca çevirilerin seçici incelemesi ve DE kuyruğu** (2026-10-19, kullanıcı onayı: "kuyruk + seçici çeviri incelemesine başla"). Yerel Claude, Opus ajanları.
+    - **Kapsam (EN-DE ve TR-DE):**
+      - modellerin anlaşamadığı (hakem ya da çapraz kontrol kararı) bütün Almanca birincil karşılıklar;
+      - otomatik kontrolün işaretledikleri: artikel, küçük harfli isim, mastar olmayan fiil, alfabe dışı karakter;
+      - anlaşılan gruptan hedef başına 750'lik bir örneklem (tohum 71).
+      - Toplam: EN-DE 3.424, TR-DE 3.332 karşılık; 300'lük partiler.
+      - Araçlar: `tools/review/select_translations.py` ve `build_cloud_batches.py --keys`.
+    - **Kuyruklar:**
+      - DE: 148 kayıt (28'i bulutta karara bağlanmıştı). EN ve TR kuyruklarındaki Almanca çeviriler: 13 + 34 kayıt.
+      - `apply_queue_decisions.py` artık çeviri düzeltmesini kaydın diline göre `translation_<dil>` alanına yazıyor, cinsiyet düzeltmesini de `gender` alanına.
+      - Noktalama içeren 8 öneri (`Pardon?`, `-de/-da`, `Nanu?` …) alfabe kontrolünden geçmedi; mevcut değerler kaldı.
+      - 2 içerik düzeltmesi yerelde kurala uygun hale getirildi.
+    - **İpucu:** Kelime cümlede bulunamazsa kayıtlı `form_used` aynen aranıyor (`hints.word_spans`). Örnek: E-Mail, T-Shirt, U-Bahn, "stellte sich heraus".
+    - **Uygulandı (bölüm 1):**
+      - DE kuyruğu: 54 düzeltme ve 113 kuyruk satırı kapandı; DE'ye 90 anlam girdi (11.592).
+      - EN kuyruğu: 8 Almanca çeviri.
+      - EN-DE: bulutun 4 partisi (doğrulandı, 30 düzeltme) ve seçici partiler 1, 2, 4 (54 düzeltme).
+      - Dosyalar: `reports/claude_fixes_de_queue*.jsonl`, `claude_fixes_en_queue_de.jsonl`, `claude_fixes_tr_queue_de.jsonl`, `claude_fixes_en_trans_de_part1.jsonl`.
+    - **Bulgu:** Seçici partilerde düzeltme önerisi oranı %5–13 (ortalama yaklaşık %8). Doğrulayıcı önerilerin %95'ini kabul etti.
+    - **Kalan:**
+      - EN-DE 3, 5 ve 6. partilerin doğrulaması; 7–12. partilerin incelemesi ve doğrulaması.
+      - TR-DE 1. partinin doğrulaması; 2–12. partilerin incelemesi ve doğrulaması.
+      - Çalışma klasörleri `review_work_en_de/` ve `review_work_tr_de/` yerelde duruyor, git'e girmiyor.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

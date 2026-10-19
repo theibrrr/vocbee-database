@@ -1,0 +1,3 @@
+{"key": "e:surprise_question", "field": "translation_de", "new_value": "Nanu?", "alternatives": ["Hä?", "Was?"], "severity": "error", "reason": "Hä? mainly asks for repetition and is slangy; Nanu? is the natural surprise interjection for the example", "source": "claude_review_queue"}
+{"key": "ha:either_or", "field": "translation_de", "new_value": "ob ... oder", "alternatives": ["sei es ... sei es", "entweder ... oder"], "severity": "error", "reason": "ha ... ha means whether X or Y (no difference), best rendered ob ... oder", "source": "claude_review_queue"}
+{"key": "imdat:cry_for_help", "field": "translation_de", "new_value": "Hilfe!", "alternatives": [], "severity": "error", "reason": "Zu Hilfe is archaic; removed", "source": "claude_review_queue"}

@@ -126,6 +126,11 @@ class ClozeAndHighlight(unittest.TestCase):
             ("Ich bringe mein Gehalt zur Bank.", "de", "Bank", "Bank", "Ich bringe mein Gehalt zur ____.", "Bank"),
             ("Cada mes llevo mi sueldo al banco.", "es", "banco", None, "Cada mes llevo mi sueldo al ____.", "banco"),
             ("She earned her master's in science.", "en", "master", None, "She earned her ____'s in science.", "master"),
+            # decision 71: hyphenated word and split separable verb, found through form_used
+            ("Ich schicke dir heute noch eine E-Mail.", "de", "E-Mail", "E-Mail", "Ich schicke dir heute noch eine ____.",
+             "E-Mail"),
+            ("Später stellte sich heraus, dass er recht hatte.", "de", "herausstellen", "stellte sich heraus",
+             "Später ____, dass er recht hatte.", "stellte sich heraus"),
         ]
         for ex, lang, lemma, fu, cz, hl in cases:
             if lang == "tr" and not HAVE_ZEYREK:

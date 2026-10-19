@@ -1,0 +1,2 @@
+{"key": "durchziehen:pull_through", "field": "example", "new_value": "Kannst du das Seil unter dem Zaun durchziehen?", "form_used": "durchziehen", "severity": "error", "reason": "queue fix rewritten locally: example repeated 'durch'; separable verb kept whole", "source": "claude_review_queue"}
+{"key": "gelingen:succeed", "field": "definition", "new_value": "nach Wunsch gut ausgehen oder klappen", "severity": "error", "reason": "queue fix rewritten locally: subject of gelingen is the thing, not the person; ends in an infinitive", "source": "claude_review_queue"}

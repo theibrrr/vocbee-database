@@ -127,3 +127,17 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - Seviye bazlı kurallar eklendi: A1–A2 7 harf, B1–C1 9 harf. Uzun kelimelerin oyuna uygunluğu `refresh_game_length.py` ile geri yüklendi: 3.224 DE anlamı. Yeni seçenek: `puzzles --lang`.
   - Kuru prova (DE): A1 151, A2 437, B1 1.096, B2 703, C1 179. `de.json` hâlâ eski ve geçici; son üretim incelemelerden sonra.
   - Uygulamada 8–9 harflik çark gerekiyor.
+- **2026-10-19 (devam 17) — Kuyruklar ve Almanca çevirilerin seçici incelemesi, bölüm 1 (karar 71).**
+  - Kuyruklar bitti ve uygulandı: DE 148, EN 13, TR 34 kayıt. DE'ye kuyruktan 90 anlam girdi (11.592).
+  - EN-DE düzeltmeleri uygulandı: bulutun 4 partisi ve seçici partiler 1, 2, 4.
+  - Yedekler: `build/pipeline_{de,tr,v2}.backup_before_queue_trans_2026-10-19.db`.
+  - **Sonraki pencerede kalan (17 inceleme + 21 doğrulama):**
+    - EN-DE: 3, 5, 6 doğrulama; 7–12 inceleme + doğrulama.
+    - TR-DE: 1 doğrulama; 2–12 inceleme + doğrulama.
+  - Ardından:
+    1. `merge_agent_results` → `collect_review` → `apply-fixes --target en|tr`;
+    2. `export`;
+    3. `puzzles --force --lang de`;
+    4. kullanıcı `publish_to_app` çalıştırır.
+  - **Açık karar:** A1–A2'de de çark 9 harfe kadar mı olsun? (DE A1 151 → 215, A2 437 → 696)
+
