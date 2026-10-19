@@ -1,0 +1,22 @@
+{"batch": "batch_013", "reviewed": 150, "fixes": [
+  {"key": "Garage:repair_shop", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "'Garage' as car repair shop is Swiss regional usage (Duden: schweiz.); standard German uses 'Werkstatt'."},
+  {"key": "Geburtstag:birthday", "field": "definition", "new_value": "das Datum im Jahr, an dem jemand auf die Welt kam", "severity": "error", "reason": "Definition contained 'Tag', a part of the compound headword."},
+  {"key": "Geburtstagsfeier:birthday_party", "field": "definition", "new_value": "eine Party zu Ehren von jemandem, der ein Jahr älter wird", "severity": "error", "reason": "Definition contained 'Tag' (part of the compound) and 'geboren' (same family as 'Geburt')."},
+  {"key": "Gedächtnis:memory_ability", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "Gedächtnis is not an A1 word; B1 is appropriate."},
+  {"key": "Gefangene:prisoner", "field": "translation_tr", "new_value": "mahkûm", "alternatives": ["tutsak", "esir"], "severity": "improvement", "reason": "A prisoner waiting for a lawyer is a 'mahkûm'; 'tutsak' suggests a captive of war."},
+  {"key": "Gegensatz:opposite_counterpart", "field": "drop_sense", "new_value": "", "severity": "improvement", "reason": "Near-duplicate of the contrast sense; its example ('einen Gegensatz bilden zu') is the same meaning, and 'the opposite' is 'Gegenteil'."},
+  {"key": "Gegenstand:physical_object", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "Gegenstand is a B1 word, not A1."},
+  {"key": "Gegenteil:opposite_contrary", "field": "example", "new_value": "Das Gegenteil von heiß ist kalt.", "form_used": "Gegenteil", "severity": "improvement", "reason": "Old example was an odd, unclear context ('denkt das Gegenteil und nimmt den Bus')."},
+  {"key": "Gegenteil:opposite_contrary", "field": "translation_tr", "new_value": "zıt", "alternatives": ["ters", "karşıt"], "severity": "improvement", "reason": "'tersi' is a possessive form, not a dictionary form."},
+  {"key": "Gegner:opponent_rival", "field": "definition", "new_value": "eine Person oder Gruppe, mit der man in einem Spiel oder Wettkampf kämpft", "severity": "error", "reason": "Definition contained 'gegen', the root of 'Gegner'."},
+  {"key": "Gegner:enemy_foe", "field": "example", "new_value": "Im Krieg griff der Gegner das Dorf in der Nacht an.", "form_used": "Gegner", "severity": "improvement", "reason": "Old example (people insulting him in an argument) shows opponents, not the enemy sense."},
+  {"key": "Geheimdienst:intelligence_agency", "field": "definition", "new_value": "eine staatliche Organisation, die verdeckt Informationen über andere Länder sammelt", "severity": "improvement", "reason": "'heimlich' shares the root of 'geheim' in the headword."},
+  {"key": "Gehirn:brain_organ", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "Gehirn is not an A1 word; B1 is appropriate."},
+  {"key": "Geldschein:banknote", "field": "translation_tr", "new_value": "kağıt para", "alternatives": ["banknot"], "severity": "improvement", "reason": "'kağıt para' is the common everyday Turkish word."},
+  {"key": "Gelee:fruit_jelly", "field": "example", "new_value": "Zum Frühstück esse ich gern Gelee auf meinem Brötchen.", "form_used": "Gelee", "severity": "error", "reason": "'nehmen ... auf meinem Brötchen' needs accusative; switched verb to keep a grammatical sentence."},
+  {"key": "Gemeinschaft:community_group", "field": "definition", "new_value": "eine Gruppe von Menschen mit ähnlichen Interessen oder demselben Wohnort", "severity": "error", "reason": "Definition contained 'gemeinsamen', same family as 'Gemeinschaft'."},
+  {"key": "Gemälde:painting_artwork", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "Gemälde is not an A1 word ('Bild' is); B1 is appropriate."},
+  {"key": "Geographie:study_of_earth", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "A common school subject; C1 is two levels too high."},
+  {"key": "Germanistik:german_studies", "field": "translation_tr", "new_value": "Alman filolojisi", "alternatives": [], "severity": "improvement", "reason": "Primary had 4 words; 'Alman filolojisi' is the standard Turkish name of the subject."},
+  {"key": "Geschirr:dishes_tableware", "field": "translation_tr", "new_value": "tabak çanak", "alternatives": ["bulaşık", "sofra takımı"], "severity": "improvement", "reason": "'bulaşık' means only dirty dishes; 'tabak çanak' covers tableware in general."}
+]}
