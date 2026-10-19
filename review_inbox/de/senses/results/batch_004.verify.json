@@ -1,0 +1,240 @@
+{
+ "decisions": [
+  {
+   "key": "Ausdruck:printout",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Blatt Papier mit Text oder Bildern aus dem Computer",
+   "reason": "'Drucker' shares the root of Ausdruck; new definition is correct."
+  },
+  {
+   "key": "Ausgang:starting_point",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Meaning lives in 'seinen Ausgang nehmen'; example unnatural, duplicates Ausgangspunkt."
+  },
+  {
+   "key": "Ausland:foreign_country",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "alle Staaten außer dem eigenen",
+   "reason": "'Land' is part of the headword; new definition is accurate."
+  },
+  {
+   "key": "Ausschlag:decisive_factor",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Only used in the fixed phrase 'den Ausschlag geben'."
+  },
+  {
+   "key": "Ausschnitt:cut_out_piece",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "clipping",
+   "alternatives": [
+    "cutout"
+   ],
+   "reason": "'clipping' is the American term and fits the newspaper example."
+  },
+  {
+   "key": "Aussehen:appearance_look",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Merkmale einer Person oder Sache, die man mit den Augen wahrnimmt",
+   "reason": "'sichtbar' belongs to the sehen family; new definition avoids it."
+  },
+  {
+   "key": "Aussicht:scenic_view",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Landschaft, die man von einem hohen Ort aus vor sich hat",
+   "reason": "'sehen' is the root of Aussicht; new definition is fine."
+  },
+  {
+   "key": "Ausverkauf:clearance_sale",
+   "field": "definition",
+   "verdict": "amend",
+   "new_value": "eine Aktion, bei der ein Geschäft alle Waren billig anbietet, um das Lager zu leeren",
+   "reason": "'verkauft' shares the root; proposed text had 16 words, trimmed to 15."
+  },
+  {
+   "key": "Auswahl:selection_choice",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Aussuchen von etwas aus mehreren Möglichkeiten",
+   "reason": "Distinguishes the act of choosing from the sibling assortment sense."
+  },
+  {
+   "key": "Auswahl:selection_choice",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bei der Auswahl des Geschenks hat mir meine Schwester geholfen.",
+   "form_used": "Auswahl",
+   "reason": "New example shows the act of choosing; natural, word once. (English alternative 'range' no longer fits.)"
+  },
+  {
+   "key": "Auswahl:selection_choice",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "seçim",
+   "alternatives": [
+    "seçme"
+   ],
+   "reason": "'seçim' fits the act of choosing; 'seçenek' means option."
+  },
+  {
+   "key": "Ausweis:identity_document",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A1",
+   "reason": "Basic everyday word on beginner lists; B1 too high."
+  },
+  {
+   "key": "Auszeichnung:award_prize",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Award/honour is not A2 vocabulary."
+  },
+  {
+   "key": "Auszeichnung:award_prize",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "award",
+   "alternatives": [
+    "prize",
+    "honor"
+   ],
+   "reason": "American spelling 'honor'."
+  },
+  {
+   "key": "Außenwelt:outside_world",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "alles, was nicht zum eigenen Leben oder zu einem geschlossenen Bereich gehört",
+   "reason": "'außerhalb' shares 'außen' with the headword."
+  },
+  {
+   "key": "Backofen:oven_appliance",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Küchengerät, in dem man Kuchen, Brot oder Fleisch heiß zubereitet",
+   "reason": "'Backen' is part of the compound."
+  },
+  {
+   "key": "Badewanne:bathtub",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein großes Gefäß, in das man Wasser füllt und sich zum Waschen setzt",
+   "reason": "'Badezimmer' contains 'Bad'."
+  },
+  {
+   "key": "Badewanne:bathtub",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Abends lege ich mich gern in die warme Badewanne.",
+   "form_used": "Badewanne",
+   "reason": "Old example gave the word away via 'ein Bad'."
+  },
+  {
+   "key": "Badezimmer:bathroom_room",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Raum in einer Wohnung mit Dusche oder Wanne und Toilette",
+   "reason": "'Badewanne' contains 'Bad'."
+  },
+  {
+   "key": "Band:book_volume",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Book-volume sense is not A2."
+  },
+  {
+   "key": "Bann:official_prohibition",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Historical/rare; modern German uses 'Verbot'."
+  },
+  {
+   "key": "Baron:noble_title",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Adliger mit einem Titel, der unter dem eines Grafen steht",
+   "reason": "Baron ranks below Graf; 'hohem Rang' was misleading."
+  },
+  {
+   "key": "Baseball:baseball_sport",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein amerikanisches Mannschaftsspiel, bei dem man mit einem Schläger schlägt und läuft",
+   "reason": "'Ball' is part of the compound."
+  },
+  {
+   "key": "Baseball:baseball_ball",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der kleine, harte Gegenstand, den man beim amerikanischen Schlagspiel wirft und schlägt",
+   "reason": "'Ball' is part of the compound."
+  },
+  {
+   "key": "Basketball:sport_game",
+   "field": "gender",
+   "verdict": "accept",
+   "new_value": "m",
+   "reason": "Duden: der Basketball."
+  },
+  {
+   "key": "Basketball:sport_game",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mannschaftssport, bei dem die Spieler versuchen, in einen hohen Korb zu werfen",
+   "reason": "'Ball' is part of the compound."
+  },
+  {
+   "key": "Basketball:ball_object",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein großes, rundes Spielgerät, das man in einen hohen Korb wirft",
+   "reason": "'Ball' is part of the compound."
+  },
+  {
+   "key": "Bau:building_structure",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Haus oder eine andere feste Anlage, die Menschen errichtet haben",
+   "reason": "'Gebäude' belongs to the bauen family."
+  },
+  {
+   "key": "Bauer:farmer",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Person, die auf dem Land Gemüse pflanzt und Tiere versorgt",
+   "reason": "'anbaut' belongs to the bauen family."
+  },
+  {
+   "key": "Bauernhof:farm",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Stück Land mit Häusern, wo man Tiere hält und Getreide oder Gemüse pflanzt",
+   "reason": "'angebaut' belongs to the bauen family."
+  },
+  {
+   "key": "Baumeister:architect_builder",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Fachmann, der Häuser plant oder ihre Errichtung leitet",
+   "reason": "'Gebäude' belongs to the bauen family."
+  },
+  {
+   "key": "Baumstamm:tree_trunk",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der dicke, feste Teil einer großen Pflanze zwischen Wurzeln und Ästen",
+   "reason": "'Baumes' is part of the compound."
+  }
+ ]
+}

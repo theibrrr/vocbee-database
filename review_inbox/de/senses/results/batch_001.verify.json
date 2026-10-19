@@ -1,0 +1,172 @@
+{
+ "decisions": [
+  {
+   "key": "Abbau:dismantling_demolition",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Zerlegen oder Niederreißen eines Gebäudes oder einer Maschine",
+   "reason": "'Bauwerk' shares the root of 'Abbau'; new definition is correct and root-free."
+  },
+  {
+   "key": "Abbruch:demolition_tearing_down",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Abbruch des alten Hauses beginnt nächste Woche.",
+   "form_used": "Abbruch",
+   "reason": "Old example was ambiguous; new one clearly shows demolition."
+  },
+  {
+   "key": "Abfahrt:departure",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A1",
+   "reason": "Abfahrt is on the Goethe A1 list; B1 is two levels too high."
+  },
+  {
+   "key": "Abfahrt:exit_slope",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Stelle, an der man die Autobahn verlässt",
+   "reason": "Motorway exit does not lead downwards; new definition matches en/tr and the example."
+  },
+  {
+   "key": "Abfahrt:exit_slope",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "çıkış",
+   "alternatives": [
+    "sapak"
+   ],
+   "reason": "'iniş' fits only ski descent, not the motorway exit."
+  },
+  {
+   "key": "Ableitung:mathematical_derivative",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Wert, der angibt, wie stark sich eine mathematische Funktion an einer Stelle ändert",
+   "reason": "Noun-initial definition must be capitalized."
+  },
+  {
+   "key": "Abneigung:dislike_aversion",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "hoşlanmama",
+   "alternatives": [
+    "antipati"
+   ],
+   "reason": "'nefret' (hatred) is too strong as an alternative."
+  },
+  {
+   "key": "Ablauf:expiry_end",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Vor Ablauf des Vertrags müssen wir ihn verlängern.",
+   "form_used": "Ablauf",
+   "reason": "Renewing after expiry was illogical; new sentence is natural."
+  },
+  {
+   "key": "Absatz:sales_volume",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Absatz von Elektroautos ist im letzten Jahr stark gestiegen.",
+   "form_used": "Absatz",
+   "reason": "'einen guten Absatz machen' is unidiomatic; new sentence is natural."
+  },
+  {
+   "key": "Abstieg:decline_deterioration",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der wirtschaftliche Abstieg der Region begann vor zwanzig Jahren.",
+   "form_used": "Abstieg",
+   "reason": "Old example showed sports relegation; new one fits general decline."
+  },
+  {
+   "key": "Abt:abbot_head_of_monastery",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Specialized religious word; B1 far too low."
+  },
+  {
+   "key": "Abteilungsleiter:department_head",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Common workplace word; C1 too high."
+  },
+  {
+   "key": "Adresse:postal_address",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Angaben dazu, wo jemand wohnt oder ein Ort ist",
+   "reason": "Noun-initial definition must be capitalized."
+  },
+  {
+   "key": "Advokat:lawyer",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden: veraltend/Swiss; standard is Rechtsanwalt."
+  },
+  {
+   "key": "Afrikaner:south_african_ethnic_group",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "German uses Afrikaander/Buren for this group; Afrikaner = African."
+  },
+  {
+   "key": "Aktion:special_offer",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Regional (AT/CH) usage, 'in Aktion' not standard in Germany."
+  },
+  {
+   "key": "Aktion:action_operation",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein geplantes Vorhaben, mit dem mehrere Menschen gemeinsam ein Ziel erreichen wollen",
+   "reason": "'Aktivität' is too close to the headword; new definition is fine."
+  },
+  {
+   "key": "Akku:rechargeable_battery",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Akku von meinem Handy ist schon wieder leer.",
+   "form_used": "Akku",
+   "reason": "Old sentence was odd; new one is natural and everyday."
+  },
+  {
+   "key": "Algebra:branch_of_mathematics",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Teil der Mathematik, in dem man mit Buchstaben und Zeichen unbekannte Zahlen berechnet",
+   "reason": "Noun-initial definition must be capitalized."
+  },
+  {
+   "key": "Alltagsleben:everyday_life",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das ganz normale Dasein der Menschen mit Arbeit, Familie und Freizeit",
+   "reason": "'täglich' shares the root Tag of the compound."
+  },
+  {
+   "key": "Alter:old_age",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "'old age' sense is B1, not A1."
+  },
+  {
+   "key": "Alptraum:bad_dream",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kâbus",
+   "alternatives": [
+    "karabasan"
+   ],
+   "reason": "TDK spelling is 'kâbus', consistent with Albtraum."
+  }
+ ]
+}

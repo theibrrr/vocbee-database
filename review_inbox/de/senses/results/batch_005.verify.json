@@ -1,0 +1,169 @@
+{
+ "decisions": [
+  {
+   "key": "Baustein:component_element",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yapı taşı",
+   "alternatives": [
+    "bileşen",
+    "unsur"
+   ],
+   "reason": "TDK writes 'yapı taşı' as two words; matches sibling sense"
+  },
+  {
+   "key": "Bayer:person_from_bavaria",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mann aus dem größten Bundesland im Süden Deutschlands",
+   "reason": "'a southern German state' is ambiguous; new hint points uniquely to Bavaria"
+  },
+  {
+   "key": "Beamte:civil_servant",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Inflected/weak form of Beamter; exact duplicate of Beamter:civil_servant"
+  },
+  {
+   "key": "Befriedigung:need_fulfilment",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "fulfillment",
+   "alternatives": [
+    "satisfaction"
+   ],
+   "reason": "American spelling 'fulfillment' required"
+  },
+  {
+   "key": "Begriff:concept_term",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Wort für eine bestimmte Sache oder Idee",
+   "reason": "Original definition is muddled; new one is clear and correct"
+  },
+  {
+   "key": "Behandlung:way_of_dealing",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Art und Weise, wie man mit jemandem oder etwas umgeht",
+   "reason": "'mit jemandem umgehen' describes this sense correctly; original did not"
+  },
+  {
+   "key": "Behinderung:disability",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "engellilik",
+   "alternatives": [],
+   "reason": "'özürlülük' is outdated and offensive; 'engellilik' alone is correct"
+  },
+  {
+   "key": "Beil:axe_tool",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "hatchet",
+   "alternatives": [
+    "ax"
+   ],
+   "reason": "Beil is a hatchet (Axt = axe); 'ax' is the American spelling"
+  },
+  {
+   "key": "Beileid:condolence",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Zum Tod deines Vaters möchte ich dir mein herzliches Beileid aussprechen.",
+   "form_used": "Beileid",
+   "reason": "Fixes pronoun mismatch; 'Beileid aussprechen' is the standard collocation"
+  },
+  {
+   "key": "Bekenntnis:declaration_of_belief",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Rede des Präsidenten war ein klares Bekenntnis zur Demokratie.",
+   "form_used": "Bekenntnis",
+   "reason": "Original 'vor Gericht' context is unnatural; new sentence is natural and fits the sense"
+  },
+  {
+   "key": "Belang:concern_interest",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Schule muss die Belange der Eltern ernst nehmen.",
+   "form_used": "Belange",
+   "reason": "Sense is used almost only in plural; new example natural"
+  },
+  {
+   "key": "Belieben:personal_choice",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Occurs essentially only in fixed phrases (nach Belieben, in jemandes Belieben stehen); TR primary even translates the phrase"
+  },
+  {
+   "key": "Benzin:fuel_gasoline",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Flüssigkeit, die man tankt, damit das Auto fahren kann",
+   "reason": "'Motoren fahren' is unidiomatic; new definition clear and family-free"
+  },
+  {
+   "key": "Berechnung:estimate_forecast",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Not a separate Duden sense; example still means calculation, duplicate of sibling"
+  },
+  {
+   "key": "Bergmann:miner_worker",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mein Großvater hat dreißig Jahre als Bergmann gearbeitet.",
+   "form_used": "Bergmann",
+   "reason": "Original example restates the definition; new one natural"
+  },
+  {
+   "key": "Berühmtheit:celebrity_person",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Auf der Party war eine echte Berühmtheit aus dem Fernsehen.",
+   "form_used": "Berühmtheit",
+   "reason": "'bekannte Berühmtheit' is a pleonasm"
+  },
+  {
+   "key": "Beschleunigung:increase_in_speed",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "der Vorgang, wenn ein Fahrzeug oder Gegenstand immer schneller wird",
+   "reason": "'das schneller Werden' misspelled; new wording correct and family-free (schnell is not the root of beschleunigen)"
+  },
+  {
+   "key": "Beschreibung:description_account",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Worte, die erklären, wie etwas oder jemand aussieht oder ist",
+   "reason": "'das Sagen, wie' is awkward; new definition natural"
+  },
+  {
+   "key": "Beschwerde:complaint_grievance",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "şikâyet",
+   "alternatives": [
+    "yakınma"
+   ],
+   "reason": "TDK spelling is 'şikâyet'"
+  },
+  {
+   "key": "Besetzung:occupation_job",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Vergeben einer freien Arbeitsstelle an eine passende Person",
+   "reason": "Definition now matches the gloss and the example (filling a vacancy)"
+  },
+  {
+   "key": "Besichtigung:guided_viewing_visit",
+   "field": "translation_tr",
+   "verdict": "reject",
+   "reason": "Example is an apartment viewing, where 'gezme' (ev gezme) fits; 'gezi' means a trip/excursion and fits worse"
+  }
+ ]
+}

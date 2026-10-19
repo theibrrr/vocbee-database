@@ -1,0 +1,22 @@
+{"batch": "batch_014", "reviewed": 150, "fixes": [
+  {"key": "Geschwindigkeit:speed_rate", "field": "definition", "new_value": "Maß dafür, wie schnell sich etwas bewegt oder passiert", "severity": "error", "reason": "Noun 'Maß' must be capitalized"},
+  {"key": "Geschäftsmann:businessman", "field": "translation_tr", "new_value": "iş adamı", "alternatives": ["iş insanı"], "severity": "improvement", "reason": "For a male businessman 'iş adamı' is the common Turkish equivalent"},
+  {"key": "Gesichtsausdruck:facial_expression", "field": "definition", "new_value": "die Art, wie man Gefühle an Augen und Mund eines Menschen sieht", "severity": "improvement", "reason": "'Antlitz' is archaic/poetic and unsuitable for a B2 hint"},
+  {"key": "Gestalt:form_shape", "field": "translation_tr", "new_value": "silüet", "alternatives": ["şekil", "biçim"], "severity": "improvement", "reason": "Example 'eine dunkle Gestalt' is a figure/silhouette, not 'şekil'"},
+  {"key": "Gestank:bad_smell", "field": "translation_tr", "new_value": "pis koku", "alternatives": ["kötü koku"], "severity": "error", "reason": "'koku' is neutral 'smell'; Gestank is specifically a bad smell"},
+  {"key": "Gewissheit:certainty", "field": "definition", "new_value": "der Zustand, in dem man ganz sicher ist, dass etwas stimmt", "severity": "error", "reason": "'weiß' (wissen) shares the root of gewiss/Gewissheit"},
+  {"key": "Gips:plaster_material", "field": "example", "new_value": "Der Maler füllt die Löcher in der Wand mit Gips.", "form_used": "Gips", "severity": "error", "reason": "Old example shows the cast sense (duplicating the sibling), not the material"},
+  {"key": "Glanz:shine_lustre", "field": "translation", "new_value": "shine", "alternatives": ["gloss", "luster"], "severity": "improvement", "reason": "American spelling 'luster'"},
+  {"key": "Glied:part_member", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Near-duplicate of chain_link: same primary 'link' and the example is again a chain link"},
+  {"key": "Glut:burning_embers", "field": "definition", "new_value": "kleine, heiße Stücke Holz oder Kohle, die im Feuer rot leuchten", "severity": "error", "reason": "Embers glow while a fire burns down, not after it is extinguished"},
+  {"key": "Glücksspiel:game_of_chance", "field": "definition", "new_value": "eine Wette um Geld, bei der der Zufall über Gewinn oder Verlust entscheidet", "severity": "error", "reason": "'Wettspiel' contains 'Spiel', part of the compound headword"},
+  {"key": "Gott:deity_god", "field": "translation", "new_value": "God", "alternatives": ["god"], "severity": "improvement", "reason": "Example 'zu Gott beten' refers to God as a proper noun"},
+  {"key": "Gott:deity_god", "field": "translation_tr", "new_value": "Tanrı", "alternatives": ["Allah", "tanrı"], "severity": "improvement", "reason": "Example refers to God (proper noun), capitalized 'Tanrı' in Turkish"},
+  {"key": "Grabmal:tomb_monument", "field": "translation", "new_value": "tomb", "alternatives": ["monument", "funerary monument"], "severity": "improvement", "reason": "'grave monument' is not natural English; 'tombstone' is Grabstein"},
+  {"key": "Gramm:unit_of_weight", "field": "cefr", "new_value": "A2", "severity": "improvement", "reason": "Basic shopping/recipe unit, learned at A1-A2, not B1"},
+  {"key": "Grausamkeit:cruel_act", "field": "example", "new_value": "Im Krieg wurden viele Grausamkeiten an Zivilisten begangen.", "form_used": "Grausamkeiten", "severity": "error", "reason": "Old example shows the quality sense, duplicating the sibling; the act sense is countable"},
+  {"key": "Grausamkeit:cruel_act", "field": "translation", "new_value": "atrocity", "alternatives": ["act of cruelty"], "severity": "error", "reason": "Same 'cruelty' as the sibling; a cruel act is an atrocity / act of cruelty"},
+  {"key": "Grieche:greek_person", "field": "translation_tr", "new_value": "Yunanlı", "severity": "error", "alternatives": [], "reason": "A Greek person is 'Yunanlı'; 'Yunan' is the adjective/nation"},
+  {"key": "Grille:insect_cricket", "field": "cefr", "new_value": "B2", "severity": "improvement", "reason": "Cricket (insect) is not basic A2 vocabulary"},
+  {"key": "Großmutter:grandmother", "field": "translation_tr", "new_value": "büyükanne", "alternatives": ["anneanne", "babaanne"], "severity": "improvement", "reason": "'babaanne' alone covers only the father's mother; add 'anneanne'"}
+]}
