@@ -108,4 +108,4 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - EN: 17 parti, 261 düzeltme + 4 kuyruk kaydı.
   - Export 2.0.0-dev: EN 13.567 anlam / 1.227 bulmaca, TR 12.263 anlam / 1.614 bulmaca; bütünlük temiz.
   - Sıradaki: kullanıcı `python tools/publish_to_app.py` ile uygulamaya kopyalar. Uygulama tarafında kontrol edilecekler: TR fiil kökleri ve çok kelimeli lemmalar, highlight alanı, `content_dev.db`'nin kaldırılması. Ardından DE/ES/FR.
-
+- **2026-10-19 (devam 13):** OpenAI explicit önbellek (karar 67) ve DE için çalışılmış örnekli prompt'lar (karar 68) eklendi. DE pilotu ($0,11): OpenAI önbellek oranı %88, uyuşma %95,1. Sıradaki adım: DE tam çalıştırması (~$11–13) ve EN/TR'ye DE çevirisi (~$5), kullanıcı onayıyla.

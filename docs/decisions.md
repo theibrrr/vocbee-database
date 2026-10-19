@@ -376,7 +376,11 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - İçerik örnekleri deterministik kontrollerden geçiyor (testli).
     - **Boyut ve önbellek:** DE için oluşturulan sistem mesajı ~4.200–5.500 karakter (~1.160–1.530 token), yani 1.024 token minimumunun üstünde (karar 67). Mesaj kelimeden bağımsız, birebir aynı kalıyor (testli).
     - **Kapsam:** Sadece `targets.de` (`config.yaml → prompts_de`, `prompts_multitarget`'ten türetildi). TR/ES/FR eski sürümlerde kaldı, önbellekleri korunuyor. Örnekler diğer dillere de eklenirse aynı sürümler kullanılabilir.
-    - **Doğrulama:** DE pilotu `--redo --natives en,tr` ile tekrar çalıştırılacak (kullanıcı onayıyla). Bakılacaklar: OpenAI `cached_tokens` değerinin büyük kısmı, uyuşma oranının eski DE pilotuyla (%94,4) karşılaştırılması ve Claude incelemesi.
+    - **Pilot sonucu (2026-10-19, $0,1112):**
+      - OpenAI girişinin %88'i önbellekten geldi (yeni prompt'larda %87–96).
+      - Genel uyuşma %94,4'ten %95,1'e, anlam listesi birebir eşleşmesi %38,9'dan %50'ye çıktı.
+      - Kelime başı maliyet ~%17 düştü.
+      - Ayrıntı: `docs/findings/de_pilot_worked_examples_2026-10-19.md`. Claude incelemesi henüz yapılmadı.
 
 ## Uygulanan yorumlar
 
