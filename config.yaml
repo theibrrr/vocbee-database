@@ -140,10 +140,11 @@ providers:
     model: gpt-6-luna
     api_key_env: OPENAI_API_KEY
     json_mode: json_schema            # strict structured output
+    prompt_cache: explicit            # 2026-10-19: system mesajından sonra önbellek noktası (karar 67); <1024 token önbelleğe girmez
     params:
       reasoning_effort: low           # reasoning modellerinde temperature desteklenmeyebilir
       max_completion_tokens: 4000
-    pricing: {input: 0.10, cached_input: 0.01, output: 0.50}
+    pricing: {input: 0.10, cached_input: 0.01, output: 0.50, cache_write: 1.25}
   arbiter:
     provider: openai                  # base_url / anahtar openai'den gelir
     # Pilot 1'de gpt-6-sol'du ($2/$10, maliyetin %61'i). Kullanıcı isteğiyle en ucuz GPT'ye
@@ -152,7 +153,7 @@ providers:
     params:
       reasoning_effort: high
       max_completion_tokens: 8000
-    pricing: {input: 0.10, cached_input: 0.01, output: 0.50}
+    pricing: {input: 0.10, cached_input: 0.01, output: 0.50, cache_write: 1.25}
 
 pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
 merge_role: openai                    # belirsiz sense birleştirmede tek çağrı

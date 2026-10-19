@@ -32,6 +32,7 @@ class Usage:
     cached_tokens: int = 0
     output_tokens: int = 0
     reasoning_tokens: int = 0
+    cache_write_tokens: int = 0   # OpenAI GPT-5.6+: written to the prompt cache, billed at cache_write × input
 
 
 @dataclass
@@ -42,6 +43,7 @@ class Pricing:
     offpeak_discount: float | None = None      # e.g. 0.5 => half price off-peak
     peak_utc: list[str] = field(default_factory=list)  # ["01:00-04:00", ...]
     peak_weekdays_only: bool = True
+    cache_write: float = 1.0    # multiplier of the input price for cache writes (OpenAI GPT-5.6+: 1.25)
 
     def is_peak(self, now: datetime) -> bool:
         if not self.peak_utc:
@@ -59,8 +61,9 @@ class Pricing:
         return False
 
     def cost(self, u: Usage, now: datetime | None = None) -> float:
-        fresh = max(u.input_tokens - u.cached_tokens, 0)
-        usd = (fresh * self.input + u.cached_tokens * self.cached_input + u.output_tokens * self.output) / 1e6
+        fresh = max(u.input_tokens - u.cached_tokens - u.cache_write_tokens, 0)
+        usd = (fresh * self.input + u.cache_write_tokens * self.input * self.cache_write
+               + u.cached_tokens * self.cached_input + u.output_tokens * self.output) / 1e6
         if self.offpeak_discount and not self.is_peak(now or datetime.now(timezone.utc)):
             usd *= self.offpeak_discount
         return usd
@@ -77,6 +80,7 @@ class ProviderSpec:
     params: dict[str, Any]
     pricing: Pricing
     timeout_s: float = 120.0
+    prompt_cache: str | None = None   # "explicit": cache breakpoint after the system message (OpenAI GPT-5.6+)
 
 
 def provider_spec(cfg: Config, role: str) -> ProviderSpec:
@@ -102,8 +106,10 @@ def provider_spec(cfg: Config, role: str) -> ProviderSpec:
             offpeak_discount=offpeak.get("discount"),
             peak_utc=list(offpeak.get("peak_utc") or []),
             peak_weekdays_only=bool(offpeak.get("weekdays_only", True)),
+            cache_write=float(pr.get("cache_write", 1.0)),
         ),
         timeout_s=float(merged.get("timeout_s", 120)),
+        prompt_cache=merged.get("prompt_cache"),
     )
 
 
@@ -119,6 +125,22 @@ def build_body(spec: ProviderSpec, messages: list[dict], schema: dict, schema_na
     return body
 
 
+def with_prompt_cache(body: dict, mode: str | None) -> dict:
+    """OpenAI GPT-5.6+ (2026-10-19): implicit caching puts its breakpoint at the end of the last user message, which
+    is different in every call of ours, so nothing was ever read back (TR run: 1,068 of 39.4M input tokens cached).
+    Explicit mode caches the system message (prompt text, rules, examples; identical for every call of a prompt).
+    A prefix shorter than 1,024 tokens is simply not cached. Applied at send time: the local LLM cache key
+    (gateway) is computed from the body without these fields, so earlier results stay valid."""
+    if mode != "explicit" or not body.get("messages"):
+        return body
+    msgs = [dict(m) for m in body["messages"]]
+    first = msgs[0]
+    if isinstance(first.get("content"), str):
+        first["content"] = [{"type": "text", "text": first["content"],
+                             "prompt_cache_breakpoint": {"mode": "explicit"}}]
+    return {**body, "messages": msgs, "prompt_cache_options": {"mode": "explicit"}}
+
+
 def parse_usage(data: dict) -> Usage:
     u = data.get("usage") or {}
     prompt_details = u.get("prompt_tokens_details") or {}
@@ -131,6 +153,8 @@ def parse_usage(data: dict) -> Usage:
         cached_tokens=int(cached or 0),
         output_tokens=int(u.get("completion_tokens") or 0),
         reasoning_tokens=int(completion_details.get("reasoning_tokens") or 0),
+        cache_write_tokens=int(prompt_details.get("cache_write_tokens")
+                               or (u.get("input_tokens_details") or {}).get("cache_write_tokens") or 0),
     )
 
 
@@ -147,7 +171,7 @@ class HttpChatProvider:
             raise ProviderError(f"{self.spec.api_key_env} is not set (.env)", retryable=False)
         req = urllib.request.Request(
             f"{self.spec.base_url}/chat/completions",
-            data=json.dumps(body).encode("utf-8"),
+            data=json.dumps(with_prompt_cache(body, self.spec.prompt_cache)).encode("utf-8"),
             headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}"},
             method="POST",
         )

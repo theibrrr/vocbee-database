@@ -353,6 +353,18 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - `run --redo` sonrasında bunlar da yeniden uygulanır (CLAUDE.md kural 7).
     - **Kontrol düzeltmeleri:** TR türemiş fiil biçimleri, büyük İ, form_used geri dönüşü, bağlaçlarda tekrar, zeyrek kilidi (ayrıntı bulgu dosyasında).
 
+67. **OpenAI istem önbelleği: açık (explicit) önbellek noktası** (2026-10-19, kullanıcı isteği: "openai önbelleği de çalışsın").
+    - **Bulgu:** TR çalıştırmasında OpenAI'nin 39,4M giriş token'ından yalnızca 1.068'i önbellekten geldi (DeepSeek'te bu oran %78).
+      - GPT-5.6 ve sonrasında örtük (implicit) önbellek noktası son kullanıcı mesajının sonuna konuyor. Bizim kullanıcı mesajımız her çağrıda farklı, bu yüzden yazılan önbellek hiç okunmuyor.
+      - Ayrıca önbelleğe alınacak önek en az 1.024 görünür token olmalı ([OpenAI prompt caching](https://developers.openai.com/api/docs/guides/prompt-caching)). Bizim sistem mesajlarımız tahminen ~250–900 token (karakter/3,6 ile sayıldı).
+    - **Uygulandı:** `providers.openai.prompt_cache: explicit` (hakem de devralıyor).
+      - İstekte `prompt_cache_options: {mode: explicit}` gönderiliyor ve sistem mesajının sonuna `prompt_cache_breakpoint` ekleniyor.
+      - Bu alanlar gönderim anında ekleniyor; yerel LLM önbellek anahtarı değişmiyor, eski sonuçlar geçerli kalıyor.
+      - Önbelleğe yazma 1,25 × giriş fiyatından hesaplanıyor (`pricing.cache_write`, `Usage.cache_write_tokens`).
+      - Explicit mod, örtük modun her çağrıda yaptığı (ve hiç okunmayan) yazmaları da durduruyor.
+    - **Kalan:** Sistem mesajları 1.024 token'ın altında kaldıkça indirim gelmez. Yeni dillerin prompt sürümlerinde sabit kısım ~1.150 token'ın üstüne çıkarılmalı (daha fazla çalışılmış örnekle), ardından küçük bir pilotla önbellek okuması doğrulanmalı. Beklenen kazanç: ~10 bin kelimelik bir çalıştırmada OpenAI giriş maliyeti ~$4 → ~$1.
+    - **İlk gerçek çalıştırmadan önce:** `smoke` (~$0,0003, onaylı) ile API'nin yeni alanları kabul ettiği doğrulanmalı.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

@@ -419,6 +419,22 @@ class PricingRules(unittest.TestCase):
         p = Pricing(input=1.0, cached_input=0.1, output=0.0)
         self.assertAlmostEqual(p.cost(Usage(input_tokens=1_000_000, cached_tokens=500_000)), 0.55)
 
+    def test_openai_prompt_cache(self):
+        from vocbee.llm.providers import Pricing, Usage, parse_usage, with_prompt_cache
+        body = {"model": "m", "messages": [{"role": "system", "content": "rules"}, {"role": "user", "content": "x"}]}
+        out = with_prompt_cache(body, "explicit")
+        self.assertEqual(out["prompt_cache_options"], {"mode": "explicit"})
+        self.assertEqual(out["messages"][0]["content"][0]["prompt_cache_breakpoint"], {"mode": "explicit"})
+        self.assertEqual(out["messages"][1]["content"], "x")
+        self.assertEqual(body["messages"][0]["content"], "rules")          # original body (cache key) untouched
+        self.assertIs(with_prompt_cache(body, None), body)
+        u = parse_usage({"usage": {"prompt_tokens": 2000, "completion_tokens": 10,
+                                   "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 1024}}})
+        self.assertEqual(u.cache_write_tokens, 1024)
+        p = Pricing(input=0.10, cached_input=0.01, output=0.50, cache_write=1.25)
+        # 976 fresh × 0.10 + 1024 written × 0.125 + 10 out × 0.50
+        self.assertAlmostEqual(p.cost(u), (976 * 0.10 + 1024 * 0.125 + 10 * 0.50) / 1e6)
+
 
 class ScriptedProvider:
     def __init__(self, spec, script):
