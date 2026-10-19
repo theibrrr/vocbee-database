@@ -1,0 +1,8 @@
+{"batch": "batch_003", "reviewed": 300, "fixes": [
+  {"key": "argue:quarrel", "field": "translation_de", "new_value": "streiten", "alternatives": ["sich zanken"], "severity": "improvement", "reason": "Alternative 'sich streiten' duplicates the primary 'streiten'; replaced with a real alternative"},
+  {"key": "audio:sound_related", "field": "translation_de", "new_value": "Audio-", "alternatives": ["Ton-", "akustisch"], "severity": "error", "reason": "Capitalized 'Audio' reads as a noun; the adjective sense is expressed in German by the compound element Audio- (Audioguide)"},
+  {"key": "await:wait_for", "field": "translation_de", "new_value": "erwarten", "alternatives": ["warten auf", "abwarten"], "severity": "improvement", "reason": "'abwarten' adds a wait-and-see nuance; the standard equivalent of 'await' is 'erwarten'"},
+  {"key": "awkward:difficult_to_handle", "field": "translation_de", "new_value": "umständlich", "alternatives": ["schwierig", "unhandlich"], "severity": "improvement", "reason": "'unhandlich' only fits bulky objects; the general sense 'difficult to deal with, inconvenient' is 'umständlich'"},
+  {"key": "back:rear_side", "field": "translation_de", "new_value": "hintere", "alternatives": ["Hinter-", "rückwärtig"], "severity": "error", "reason": "'hinter' is the preposition; the adjective's dictionary form is 'hintere' (Hintereingang)"},
+  {"key": "background:context_conditions", "field": "translation_de", "new_value": "Hintergrund", "alternatives": ["Umstände", "Rahmenbedingungen"], "severity": "improvement", "reason": "'against a background of' is 'vor dem Hintergrund'; Hintergrund is the natural equivalent of this sense"}
+]}

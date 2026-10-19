@@ -1,0 +1,8 @@
+{"batch": "batch_004", "reviewed": 299, "fixes": [
+  {"key": "base:found_on", "field": "translation_de", "new_value": "stützen auf", "alternatives": ["gründen auf", "aufbauen auf"], "severity": "error", "reason": "'basieren auf' is intransitive (X basiert auf Y) and cannot translate transitive 'base sth on sth'; removed"},
+  {"key": "bass:low_pitched", "field": "translation_de", "new_value": "tief", "alternatives": ["dunkel"], "severity": "error", "reason": "'bass' is not a German adjective (Bass is a noun; 'bass' only in archaic 'bass erstaunt'); replaced the alternative"},
+  {"key": "battlefield:conflict_arena", "field": "translation_de", "new_value": "Schlachtfeld", "alternatives": ["Kampfplatz"], "severity": "improvement", "reason": "'Kampffeld' is rare; German uses 'Schlachtfeld' figuratively as well (ein Schlachtfeld der Ideen)"},
+  {"key": "beg:plead_earnestly", "field": "translation_de", "new_value": "anflehen", "alternatives": ["flehen", "inständig bitten"], "severity": "improvement", "reason": "plain 'bitten' loses the urgency of 'beg'; 'anflehen' is the standard equivalent (Wir flehten den Lehrer an)"},
+  {"key": "benefit:financial_support", "field": "translation_de", "new_value": "Sozialleistung", "alternatives": ["Unterstützung", "Zuschuss"], "severity": "improvement", "reason": "'Beihilfe' is narrow (civil-servant health aid / one-off grant); regular state benefit is 'Sozialleistung'"},
+  {"key": "billion:large_amount", "field": "translation_de", "new_value": "Milliarden", "alternatives": ["Unmenge"], "severity": "improvement", "reason": "German uses 'Milliarden' in the same hyperbolic way (Milliarden von Sternen); 'Unmenge' as the primary hint hides the word"}
+]}

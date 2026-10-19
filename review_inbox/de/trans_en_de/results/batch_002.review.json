@@ -1,0 +1,96 @@
+{
+ "batch": "batch_002",
+ "reviewed": 300,
+ "fixes": [
+  {
+   "key": "aging:process_of_growing_old",
+   "field": "translation_de",
+   "new_value": "Altern",
+   "alternatives": [
+    "Alterung"
+   ],
+   "severity": "improvement",
+   "reason": "For people and animals 'das Altern' is the usual word; 'Alterung' is mainly technical/material ageing."
+  },
+  {
+   "key": "ahead:into_the_future",
+   "field": "translation_de",
+   "new_value": "künftig",
+   "alternatives": [
+    "in Zukunft",
+    "vor uns"
+   ],
+   "severity": "improvement",
+   "reason": "'künftig' alone does not fit 'a busy week ahead'; add alternatives covering the 'lying ahead' use."
+  },
+  {
+   "key": "alarm:fear",
+   "field": "translation_de",
+   "new_value": "Schreck",
+   "alternatives": [
+    "Angst",
+    "Beunruhigung"
+   ],
+   "severity": "improvement",
+   "reason": "'jumped up in alarm' is a sudden fright; 'Beunruhigung' is stiff and weaker than the common 'Schreck'."
+  },
+  {
+   "key": "almond:almond_flavored",
+   "field": "translation_de",
+   "new_value": "mit Mandelgeschmack",
+   "alternatives": [
+    "mit Mandeln"
+   ],
+   "severity": "error",
+   "reason": "'Mandel-' is a compound prefix, not a dictionary headword form."
+  },
+  {
+   "key": "alternate:every_other",
+   "field": "translation_de",
+   "new_value": "jeder zweite",
+   "alternatives": [],
+   "severity": "improvement",
+   "reason": "Alternative 'jeden zweiten' is only an inflected duplicate of the primary."
+  },
+  {
+   "key": "alternate:substitute",
+   "field": "translation_de",
+   "new_value": "alternativ",
+   "alternatives": [],
+   "severity": "improvement",
+   "reason": "'Ersatz' is a noun, not an adjective equivalent of this sense."
+  },
+  {
+   "key": "ambassador:organizational_representative",
+   "field": "translation_de",
+   "new_value": "Botschafter",
+   "alternatives": [
+    "Repräsentant",
+    "Fürsprecher"
+   ],
+   "severity": "improvement",
+   "reason": "'Botschafterin' is just the feminine form of the primary, not a separate alternative."
+  },
+  {
+   "key": "antiquity:ancient_times",
+   "field": "translation_de",
+   "new_value": "Antike",
+   "alternatives": [
+    "Altertum"
+   ],
+   "severity": "error",
+   "reason": "Alternative 'die Antike' duplicates the primary with an article."
+  },
+  {
+   "key": "antonym:opposite_word",
+   "field": "translation_de",
+   "new_value": "Antonym",
+   "alternatives": [
+    "Gegenwort",
+    "Gegenteil"
+   ],
+   "severity": "improvement",
+   "reason": "'Antonym' is the standard German term; 'Gegenwort' is rare."
+  }
+ ]
+}
