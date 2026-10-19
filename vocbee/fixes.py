@@ -23,7 +23,17 @@ from vocbee.config import Config
 from vocbee.lang import load_language
 from vocbee.stages.content import clean_alternatives, example_length_for
 
-FIELDS = ("definition", "example", "translation", "cefr", "game_eligible", "drop_sense")
+FIELDS = ("definition", "example", "translation", "cefr", "game_eligible", "drop_sense", "gender")
+
+
+def _known_field(field: str) -> bool:
+    """translation_<lang> (decision 69): a translation into one particular native language (translation_tr,
+    translation_de); plain "translation" is the target's first native language."""
+    return field in FIELDS or (field.startswith("translation_") and len(field) == len("translation_xx"))
+
+
+def _field_lang(field: str, default: str) -> str:
+    return field.split("_", 1)[1] if field.startswith("translation_") else default
 
 
 def _now() -> str:
@@ -83,6 +93,12 @@ def check_fix(fix: dict, sense, lemma: str, target, native, levels: list[str]) -
         return p
     if f == "translation":
         return checks.check_translation(v, max_words=4, lang=native)
+    if f.startswith("translation_"):
+        return checks.check_translation(v, max_words=4, lang=load_language(_field_lang(f, "")))
+    if f == "gender":
+        if sense["pos"] != "noun":
+            return ["gender is only for nouns"]
+        return [] if v in ("m", "f", "n") else ["gender must be m, f or n"]
     if f == "cefr":
         return [] if v in levels else [f"cefr must be one of {levels}"]
     if f == "game_eligible":
@@ -121,7 +137,7 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
                  fix.get("severity"), fix.get("reason"), status,
                  json.dumps(problems, ensure_ascii=False) if problems else None, _now()))
 
-        if field not in FIELDS:
+        if not _known_field(field):
             with conn:
                 log("rejected", problems=[f"unknown field {field!r}"])
             stats["rejected"] += 1
@@ -161,20 +177,29 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
                 conn.execute("INSERT INTO examples(sense_id, lang, text, form_used, decided_by) VALUES (?,?,?,?,?)",
                              (sid, cfg.target_lang, v, (fix.get("form_used") or "").strip() or None, source))
                 log("applied", old and {"text": old[0], "form_used": old[1]})
-            elif field == "translation":
+            elif field == "translation" or field.startswith("translation_"):
+                lang = _field_lang(field, native_code)
+                nat = native if lang == native_code else load_language(lang, cfg.path("languages_dir"))
                 old = [r[0] for r in conn.execute(
                     "SELECT text FROM translations WHERE sense_id=? AND lang=? ORDER BY is_primary DESC, rowid",
-                    (sid, native_code))]
-                alts = clean_alternatives(list(fix.get("alternatives") or []), v, native)
+                    (sid, lang))]
+                alts = clean_alternatives(list(fix.get("alternatives") or []), v, nat)
                 new = [v] + alts
                 if old == new:
                     stats["skipped"] += 1
                     continue
-                conn.execute("DELETE FROM translations WHERE sense_id=? AND lang=?", (sid, native_code))
+                conn.execute("DELETE FROM translations WHERE sense_id=? AND lang=?", (sid, lang))
                 for i, t in enumerate(new):
                     conn.execute("INSERT INTO translations(sense_id, lang, text, is_primary, decided_by) VALUES (?,?,?,?,?)",
-                                 (sid, native_code, t, int(i == 0), source))
+                                 (sid, lang, t, int(i == 0), source))
                 log("applied", old)
+            elif field == "gender":
+                cur = json.loads(sense["grammar"]) if sense["grammar"] else {}
+                if cur.get("gender") == v:
+                    stats["skipped"] += 1
+                    continue
+                conn.execute("UPDATE senses SET grammar=? WHERE sense_id=?", (json.dumps({**cur, "gender": v}), sid))
+                log("applied", cur.get("gender"))
             elif field == "cefr":
                 if sense["cefr"] == v:
                     stats["skipped"] += 1

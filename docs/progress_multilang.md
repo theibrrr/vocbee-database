@@ -117,4 +117,10 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - **Sıradaki:** Claude incelemesi bulutta, $100 kredi ile.
     - Kapsam: DE tam inceleme (11.692 + kuyruk 148) ve EN-DE/TR-DE çevirileri (~25.700, sadece çeviri kontrolü).
     - İlk iş: Sonnet kalibrasyonu, DE pilotunun Opus kör incelemesiyle karşılaştırılarak.
+- **2026-10-19 (devam 15) — DE anlam incelemesi uygulandı (karar 69).**
+  - Uygulama: 1.474 düzeltme işlendi, 61'i zaten aynıydı. Yedek: `build/pipeline_de.backup_before_review_2026-10-19.db`.
+  - Export: DE 8.886 kelime, 11.502 anlam.
+  - DE bulmacaları incelenmiş veriden yeniden üretildi: A1 69, A2 213, B1 254, B2 128, C1 12; toplam 676.
+  - `data/puzzles/de.json` hâlâ geçici: kuyrukta bekleyen 113 anlam eklenince bir kez daha üretilecek.
+  - **Kalan:** kuyruğun 120 kaydı; EN-DE ve TR-DE çevirilerinin incelemesi (buluttan gelen 4 parti doğrulama bekliyor).
 

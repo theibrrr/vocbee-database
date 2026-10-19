@@ -39,7 +39,7 @@ for r in results:
         e = entries.get(fix["key"])
         if e is None:
             fix["problems"] = ["key not in content.db"]; bad.append(fix); stats["det_fail"] += 1; continue
-        probs = check_fix(fix, {"pos": e["pos"]}, e["lemma"], target, native, levels)
+        probs = check_fix(fix, {"pos": e["pos"], "grammar": None}, e["lemma"], target, native, levels)
         if probs:
             fix["problems"] = probs; bad.append(fix); stats["det_fail"] += 1
         else:

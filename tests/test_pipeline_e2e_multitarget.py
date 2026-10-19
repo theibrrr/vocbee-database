@@ -159,6 +159,26 @@ class MultiTargetE2E(unittest.TestCase):
         self.assertEqual(len(rq), 1)
         p = json.loads(rq[0]["payload"])
         self.assertEqual((p["lemma"], p["model"], p["hint"]), ("Tisch", "f", "m"))
+        # decision 69: review fixes for the second native language and for the gender
+        from vocbee.fixes import apply_fixes
+        keys = {r[0]: r[1] for r in conn.execute("SELECT w.lemma, s.sense_key FROM senses s JOIN words w USING(word_id)")}
+        conn.close()
+        path = Path(cfg.path("pipeline_db")).parent / "fixes_de.jsonl"
+        fixes = [
+            {"key": f"Tisch:{keys['Tisch']}", "field": "gender", "new_value": "m", "severity": "error", "reason": "der Tisch"},
+            {"key": f"Lampe:{keys['Lampe']}", "field": "translation_tr", "new_value": "lamba",
+             "alternatives": ["abajur"], "severity": "improvement", "reason": "t"},
+            {"key": f"schlafen:{keys['schlafen']}", "field": "gender", "new_value": "n", "severity": "error", "reason": "x"},
+        ]
+        path.write_text("\n".join(json.dumps(f, ensure_ascii=False) for f in fixes) + "\n", encoding="utf-8")
+        st = apply_fixes(cfg, path)
+        self.assertEqual((st["applied"], st["rejected"]), (2, 1))        # gender on a verb is refused
+        conn = db.connect(cfg.path("pipeline_db"))
+        g = dict(conn.execute("SELECT w.lemma, s.grammar FROM senses s JOIN words w USING(word_id)").fetchall())
+        self.assertEqual(json.loads(g["Tisch"]), {"gender": "m"})
+        tr = [r[0] for r in conn.execute("SELECT t.text FROM translations t JOIN senses s USING(sense_id) JOIN words w "
+                                         "USING(word_id) WHERE w.lemma='Lampe' AND t.lang='tr' ORDER BY t.is_primary DESC, t.rowid")]
+        self.assertEqual(tr, ["lamba", "abajur"])
         conn.close()
 
 

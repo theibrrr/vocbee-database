@@ -382,6 +382,18 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Kelime başı maliyet ~%17 düştü.
       - Ayrıntı: `docs/findings/de_pilot_worked_examples_2026-10-19.md`. Claude incelemesi henüz yapılmadı.
 
+69. **DE Claude incelemesi bulutta, kullanıcının $100 bulut kredisiyle** (2026-10-19). Kullanıcının isteği: "kaliteden ödün vermek istemiyorum", "cloud opus limit bitene kadar yapsın", "buradaki limite ihtiyacım var".
+    - **Yöntem:** Repo GitHub'da private (`theibrrr/vocbee-database`). İnceleme partileri `review/de` dalında, `review_inbox/de/` altında; `tools/review/build_cloud_batches.py` ile üretildi.
+      - Bulut oturumu `tools/review/CLOUD_REVIEW.md` talimatını izledi: her partide Opus inceleyici ve Opus doğrulayıcı, ikisi de partinin tamamını okudu. Sonuçlar her 4 partide bir push edildi.
+      - Pipeline DB'leri bilgisayardan hiç çıkmadı. Uygulama yerelde yapıldı (`apply-fixes`).
+    - **Kalibrasyon:** Aynı partide Sonnet, tek bir Opus inceleyiciyle aşağı yukarı aynı seviyede çıktı (Opus'un 7 hatasından 4'ünü yakaladı ve 5 yeni bulgu ekledi). Kullanıcı kalite için Opus'u seçti.
+    - **Sonuç:** DE anlamlarının 79 partisinin tamamı incelendi (11.692 anlam).
+      - Doğrulayıcı kararları: 1.560 öneriden 1.475 kabul, 60 düzeltilerek kabul, 25 red.
+      - Deterministik kontrolden geçemeyen 35 düzeltme yerelde yeniden yazıldı: fiil tanımları mastarla bitmiyordu, örneklerde ayrılabilir fiil bölünmüştü. Toplam 1.535 düzeltme `reports/claude_fixes_de.jsonl` dosyasında.
+      - Kredi DE kuyruğunun 28/148 kaydına ve çevirilerin 4/87 partisine (doğrulamasız) yetti.
+    - **apply-fixes yeni alanlar:** `translation_<dil>` (ilk ana dil dışındaki çeviriler, ör. `translation_tr`) ve `gender` (sadece isim, m/f/n).
+    - **Kalan:** DE kuyruğunun 120 kaydı; EN-DE ve TR-DE çevirileri. Çeviriler için kullanıcı seçici incelemeye yöneliyor: deterministik kontrol + modellerin anlaşamadığı ~%20'lik grubun tamamı + anlaşılan gruptan örneklem.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
