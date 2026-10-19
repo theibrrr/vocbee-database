@@ -8,7 +8,8 @@ any paid API, do not touch `vocbee/` or `config.yaml`.
 ## Subagents
 
 Do the work with subagents (the Agent tool), never yourself:
-- **Model: pass `model: "sonnet"` on EVERY Agent call** (the user's choice, to save credit), unless the phase below says otherwise.
+- **Model: pass the model named in the session prompt on EVERY Agent call** (`model: "opus"` for the full DE run, the
+  user's choice for quality; the calibration used `"sonnet"`). If the prompt names none, use `"opus"`.
 - Run at most 8 subagents at the same time; start the next one when one finishes.
 - Give each subagent the exact text in the task tables below, with the placeholders filled in. All paths are relative
   to the repository root; tell the subagent the absolute root path you are in (`pwd`). The AGENT_*.md files name a
@@ -19,7 +20,8 @@ Do the work with subagents (the Agent tool), never yourself:
 
 ## Saving progress
 
-- After every 8 finished batches, and at the end: `git add review_inbox && git commit -m "review: <pack> progress" && git push origin HEAD`.
+- After every 4 finished batches, and at the end: `git add review_inbox && git commit -m "review: <pack> progress" && git push origin HEAD`.
+  The session runs until the user's cloud credit is used up, so push often: unpushed results are lost when it stops.
 - If a push is rejected, `git pull --rebase origin HEAD` and push again.
 - A batch whose result files already exist is done: skip it (the run can be resumed by a new session).
 
