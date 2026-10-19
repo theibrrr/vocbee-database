@@ -1,0 +1,15 @@
+{"decisions": [
+  {"key": "Delphin:dolphin_animal", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Variant spelling of Delfin; exact duplicate of Delfin:marine_mammal including the example"},
+  {"key": "Denken:thinking_cognition", "field": "example", "verdict": "accept", "new_value": "In einer Krise ist klares Denken besonders wichtig.", "form_used": "Denken", "reason": "Original sentence is odd; new one is natural and uses the noun sense"},
+  {"key": "Diabetes:diabetes_disease", "field": "example", "verdict": "accept", "new_value": "Wegen seines Diabetes muss er regelmäßig den Blutzucker messen.", "form_used": "Diabetes", "reason": "Original 'bei Diabetes' after 'seit seiner Diagnose' is awkward; new sentence is natural"},
+  {"key": "Dienst:service_work", "field": "definition", "verdict": "accept", "new_value": "Arbeit und Aufgaben, die man für einen Arbeitgeber oder eine Organisation erledigt", "reason": "Noun Arbeit must be capitalized"},
+  {"key": "Dienst:service_work", "field": "translation", "verdict": "accept", "new_value": "service", "alternatives": ["duty", "work"], "reason": "service/duty is the standard equivalent; work is too generic as primary"},
+  {"key": "Ding:object_thing", "field": "definition", "verdict": "accept", "new_value": "ein Gegenstand, oft einer, dessen Namen man nicht kennt oder nicht nennen will", "reason": "Original is awkward and wrongly restricts the sense; new one is correct, 13 words, no family word"},
+  {"key": "Dinosaurus:dinosaur_reptile", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Rare variant of Dinosaurier; duplicate sense"},
+  {"key": "Drachen:mythical_dragon", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Mythical creature is der Drache (own entry); headword Drachen is the kite; example even uses Drache"},
+  {"key": "Drache:mythical_creature", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Basic fairy-tale word; B2 is two levels too high, and the dropped duplicate was A2"},
+  {"key": "Drink:beverage", "field": "cefr", "verdict": "accept", "new_value": "B1", "reason": "Colloquial loanword for mixed/alcoholic drinks, not A1 core vocabulary (that is Getränk)"},
+  {"key": "Dreh:trick_knack", "field": "example", "verdict": "accept", "new_value": "Meine Oma kennt einen Dreh, wie man Flecken leicht entfernt.", "form_used": "Dreh", "reason": "Original jar-opening sentence reads as the literal rotation sense; new one clearly means knack"},
+  {"key": "Dschungel:dense_forest", "field": "translation_tr", "verdict": "accept", "new_value": "tropikal orman", "alternatives": ["cangıl", "orman"], "reason": "cangıl is little known; tropikal orman is clear and fits the example"},
+  {"key": "Dummkopf:foolish_person", "field": "example", "verdict": "accept", "new_value": "Ich Dummkopf habe meinen Schlüssel schon wieder vergessen.", "form_used": "Dummkopf", "reason": "Original is metalinguistic; new one is natural real usage"}
+]}
