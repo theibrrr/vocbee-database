@@ -1,0 +1,18 @@
+{"decisions": [
+  {"key": "Spur:railway_track", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Rails a train runs on are 'Gleis'; railway Spur means gauge (technical). Sense as given is wrong."},
+  {"key": "Stadium:sports_stadium", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "German 'Stadium' means stage/phase; sports stadium is 'Stadion', already a separate headword."},
+  {"key": "Stadtrat:council_member", "field": "translation", "verdict": "accept", "new_value": "council member", "alternatives": ["councilor", "councilman", "city councilor"], "reason": "American spelling required for alternatives."},
+  {"key": "Stadtzentrum:city_centre", "field": "translation", "verdict": "accept", "new_value": "city center", "alternatives": ["downtown"], "reason": "American spelling required."},
+  {"key": "Staffel:flight_of_stairs", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Stair meaning of Staffel is regional and rare; not a learner sense."},
+  {"key": "Stange:long_loaf", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Bread meaning only in 'eine Stange Weißbrot' or compounds; definition 'von runder Form' is misleading."},
+  {"key": "Station:transport_stop", "field": "example", "verdict": "accept", "new_value": "Wir müssen an der nächsten Station aussteigen.", "form_used": "Station", "reason": "Original 'Station vor dem Bahnhof' is odd; new sentence is natural, 7 words, word once."},
+  {"key": "Steak:meat_cut", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Basic everyday food word; B2 is two levels too high."},
+  {"key": "Steigung:increase_rise", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Increase in numbers is Anstieg/Steigerung; 'Steigung der Besucherzahlen' is unidiomatic."},
+  {"key": "Stein:game_piece", "field": "example", "verdict": "accept", "new_value": "Beim Damespiel habe ich meinen letzten Stein verloren.", "form_used": "Stein", "reason": "Chess pieces are Figuren; Stein fits draughts. New example natural and correct."},
+  {"key": "Stock:building_floor", "field": "translation", "verdict": "accept", "new_value": "floor", "alternatives": ["story"], "reason": "American spelling required."},
+  {"key": "Stockwerk:floor_level", "field": "translation", "verdict": "accept", "new_value": "floor", "alternatives": ["story"], "reason": "American spelling required."},
+  {"key": "Straftat:criminal_offence", "field": "translation", "verdict": "accept", "new_value": "crime", "alternatives": ["offense"], "reason": "American spelling required."},
+  {"key": "Strahl:jet_of_water", "field": "translation_tr", "verdict": "accept", "new_value": "fışkırma", "alternatives": ["su jeti"], "reason": "'akım' means current/flow, not a jet; new values fit the garden-hose example."},
+  {"key": "Streitkraft:armed_forces", "field": "example", "verdict": "accept", "new_value": "Die Streitkräfte des Landes nehmen an der Übung teil.", "form_used": "Streitkräfte", "reason": "Word is used almost only in the plural; plural matches 'armed forces' and is grammatical."},
+  {"key": "Stress:physical_pressure", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Mechanical stress is technical jargon (German uses Spannung/Beanspruchung); not a learner sense."}
+]}

@@ -1,0 +1,152 @@
+{
+ "decisions": [
+  {
+   "key": "Schild:shield_armor",
+   "field": "gender",
+   "verdict": "accept",
+   "new_value": "m",
+   "reason": "Shield sense is der Schild (masculine)."
+  },
+  {
+   "key": "Schild:shield_armor",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Ritter hob seinen Schild, als der Gegner angriff.",
+   "form_used": "Schild",
+   "reason": "Masculine accusative 'seinen Schild' is required; sentence otherwise good."
+  },
+  {
+   "key": "Schimpfwort:insulting_term",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein grober, beleidigender Ausdruck, mit dem man jemanden herabsetzt",
+   "reason": "Original contained 'Wort' from the compound; new definition avoids the word family."
+  },
+  {
+   "key": "Scheune:farm_barn",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "ambar",
+   "alternatives": [
+    "samanlık"
+   ],
+   "reason": "'ahır' is an animal stable; 'ambar'/'samanlık' fit a barn for hay and grain."
+  },
+  {
+   "key": "Schriftsteller:writer_author",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "A1 is clearly too low for Schriftsteller; B1 fits."
+  },
+  {
+   "key": "Schnurrbart:moustache_hair",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "mustache",
+   "alternatives": [
+    "moustache"
+   ],
+   "reason": "American spelling 'mustache' required for primary."
+  },
+  {
+   "key": "Schein:banknote",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kağıt para",
+   "alternatives": [
+    "banknot"
+   ],
+   "reason": "'kağıt para' is the everyday term; 'banknot' kept as alternative."
+  },
+  {
+   "key": "Schalter:light_switch",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "elektrik düğmesi",
+   "alternatives": [
+    "anahtar",
+    "şalter"
+   ],
+   "reason": "'anahtar' alone reads as 'key' (clashes with Schlüssel); 'elektrik düğmesi' is the everyday term."
+  },
+  {
+   "key": "Schauplatz:scene_location",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Polizei untersuchte den Schauplatz des Verbrechens genau.",
+   "form_used": "Schauplatz",
+   "reason": "Original sentence was vague; new one is natural with a typical collocation."
+  },
+  {
+   "key": "Schauspiel:spectacle_sight",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gösteri",
+   "alternatives": [
+    "manzara",
+    "şölen"
+   ],
+   "reason": "'gösteri'/'şölen' fit 'ein echtes Schauspiel' better than 'manzara' alone."
+  },
+  {
+   "key": "Schlagzeuger:drummer_musician",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "baterist",
+   "alternatives": [
+    "davulcu"
+   ],
+   "reason": "A band drummer is 'baterist'; 'davulcu' kept as alternative."
+  },
+  {
+   "key": "Schlucht:narrow_valley",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kanyon",
+   "alternatives": [
+    "boğaz",
+    "dar vadi"
+   ],
+   "reason": "'kanyon' is the clearer everyday word; 'boğaz' is ambiguous."
+  },
+  {
+   "key": "Schnelligkeit:speed_quickness",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Eigenschaft, sich sehr rasch zu bewegen oder etwas zu tun",
+   "reason": "Original did not express the quality of being fast; new one does and avoids 'schnell'."
+  },
+  {
+   "key": "Schimmel:white_horse",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "white horse",
+   "alternatives": [
+    "gray horse"
+   ],
+   "reason": "American spelling 'gray' for the alternative."
+  },
+  {
+   "key": "Schleife:loop_curve",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "halka",
+   "alternatives": [
+    "kıvrım",
+    "döngü"
+   ],
+   "reason": "'döngü' is mainly a process loop; 'halka' fits a path looping around a lake better."
+  },
+  {
+   "key": "Schnecke:spiral_pastry",
+   "field": "translation",
+   "verdict": "amend",
+   "new_value": "sweet roll",
+   "alternatives": [
+    "cinnamon roll"
+   ],
+   "reason": "'sweet roll' is a better primary, but 'pastry swirl' is not an established English term and should not stay as an alternative."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{"batch": "batch_034", "reviewed": 149, "fixes": [
+{"key": "Tempel:place_of_worship", "field": "cefr", "new_value": "B1", "severity": "error", "reason": "'Tempel' is not a basic A1 word; B1 fits"},
+{"key": "Terminus:end_point", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "In present-day German 'Terminus' means a technical term (Fachbegriff); the 'end of a transport line' sense is English/French usage, German says 'Endstation'"},
+{"key": "Testament:bible_section", "field": "translation_tr", "new_value": "ahit", "alternatives": [], "severity": "improvement", "reason": "Translation must be lower case (as in 'Eski Ahit' the noun itself is 'ahit')"},
+{"key": "Tierarzt:veterinarian", "field": "definition", "new_value": "eine Person, die kranke Hunde, Katzen, Pferde oder Kühe behandelt", "severity": "improvement", "reason": "'Vertreter der Fauna' is stilted and far above B1; simpler wording without the word family"},
+{"key": "Tonus:muscle_tone", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Medical/physiological jargon, not a word learners meet at A1-C1"},
+{"key": "Tor:large_gate", "field": "translation_tr", "new_value": "kapı", "alternatives": ["büyük kapı"], "severity": "improvement", "reason": "'geçit' means pass/passage, not a gate"},
+{"key": "Trinkwasser:drinking_water", "field": "definition", "new_value": "saubere Flüssigkeit aus der Leitung oder Quelle, die man ohne Gefahr zu sich nehmen kann", "severity": "improvement", "reason": "Current definition fits any safe liquid; adding tap/spring makes the hint identify this word"},
+{"key": "Tretroller:kick_scooter", "field": "translation_tr", "new_value": "scooter", "alternatives": ["trotinet"], "severity": "improvement", "reason": "'trotinet' is the common Turkish word for a kick scooter"}
+]}

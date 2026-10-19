@@ -1,0 +1,197 @@
+{
+ "decisions": [
+  {
+   "key": "Sinn:mind_consciousness",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Consciousness sense only lives in plural fixed phrases (bei/von Sinnen); overlaps sense_faculty."
+  },
+  {
+   "key": "Sirene:mythical_creature",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Fabelwesen aus alten Sagen, das Seeleute mit schönem Gesang ins Verderben lockt",
+   "reason": "Sirene in myth is the singing siren luring sailors, not a fish-tailed mermaid; new definition is correct and rule-compliant."
+  },
+  {
+   "key": "Sirene:mythical_creature",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "siren",
+   "alternatives": [],
+   "reason": "siren is the correct English equivalent; mermaid is Meerjungfrau."
+  },
+  {
+   "key": "Sirene:mythical_creature",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "siren",
+   "alternatives": [],
+   "reason": "Turkish mythological term is siren; denizkızı is Meerjungfrau."
+  },
+  {
+   "key": "Sitte:social_custom",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gelenek",
+   "alternatives": [
+    "örf",
+    "âdet"
+   ],
+   "reason": "'adet' means number; custom is 'âdet' (TDK)."
+  },
+  {
+   "key": "Sitzplatz:seat_place_to_sit",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im vollen Zug habe ich leider keinen Sitzplatz mehr bekommen.",
+   "form_used": "Sitzplatz",
+   "reason": "Original example is illogical; new sentence is natural."
+  },
+  {
+   "key": "Skelett:body_skeleton",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Naturkundemuseum sahen wir das Skelett eines Dinosauriers.",
+   "form_used": "Skelett",
+   "reason": "'das Skelett eines Dinosauriers' is the idiomatic phrasing."
+  },
+  {
+   "key": "Skifahren:skiing_sport",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Basic leisure word; B2 is two levels too high."
+  },
+  {
+   "key": "Snowboarden:snowboarding_sport",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Winter ist Snowboarden unser liebster Sport in den Bergen.",
+   "form_used": "Snowboarden",
+   "reason": "'Snowboarden lernen' reads as verb; new sentence uses the noun clearly."
+  },
+  {
+   "key": "Sonnenaufgang:sunrise",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "gün doğumu",
+   "alternatives": [
+    "güneşin doğuşu"
+   ],
+   "reason": "TDK spelling is 'gün doğumu'."
+  },
+  {
+   "key": "Spaltung:division_split",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bei der Spaltung von Atomkernen wird sehr viel Energie frei.",
+   "form_used": "Spaltung",
+   "reason": "'Spaltung der Zelle' is unidiomatic (Zellteilung); fission example is natural."
+  },
+  {
+   "key": "Spanier:spanish_person",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mann aus dem Land, dessen Hauptstadt Madrid ist",
+   "reason": "Original definition is factually wrong; new one is correct and avoids the word family."
+  },
+  {
+   "key": "Speck:bacon_fat",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "domuz pastırması",
+   "alternatives": [],
+   "reason": "pastırma is cured beef, not an equivalent of Speck."
+  },
+  {
+   "key": "Spieler:game_participant",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Person, die bei einem Sport oder Wettkampf mitmacht",
+   "reason": "'Wettspiel' contains the headword root Spiel."
+  },
+  {
+   "key": "Spielkarte:playing_card",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "iskambil kâğıdı",
+   "alternatives": [
+    "oyun kartı"
+   ],
+   "reason": "'iskambil kâğıdı' is the common term with TDK spelling."
+  },
+  {
+   "key": "Spielplatz:playground",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "çocuk parkı",
+   "alternatives": [
+    "oyun alanı"
+   ],
+   "reason": "'çocuk parkı' is the everyday Turkish word."
+  },
+  {
+   "key": "Spielzeit:playing_time",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Beim Fußball beträgt die Spielzeit zweimal fünfundvierzig Minuten.",
+   "form_used": "Spielzeit",
+   "reason": "Film duration is Laufzeit; match duration is a clear Spielzeit context."
+  },
+  {
+   "key": "Spielzeit:playing_time",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "playing time",
+   "alternatives": [
+    "duration"
+   ],
+   "reason": "'playing time' fits the new match example."
+  },
+  {
+   "key": "Spitze:point_tip",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "Tip of an object is not A1; B1 fits."
+  },
+  {
+   "key": "Spore:reproductive_cell",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Wind trägt die Sporen der Pilze weit durch den Wald.",
+   "form_used": "Sporen",
+   "reason": "Finding a single microscopic spore is implausible; new sentence is natural."
+  },
+  {
+   "key": "Spott:mockery",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "alay",
+   "alternatives": [
+    "dalga geçme"
+   ],
+   "reason": "'istihza' is archaic; 'dalga geçme' is a common equivalent."
+  },
+  {
+   "key": "Sprachkenntnis:language_proficiency",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dil yeterliliği",
+   "alternatives": [
+    "dil becerisi"
+   ],
+   "reason": "'dil bilgisi' means grammar; misleading alternative."
+  },
+  {
+   "key": "Springer:athlete_jumper",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "atlamacı",
+   "alternatives": [],
+   "reason": "TDK sports term is 'atlamacı'."
+  }
+ ]
+}

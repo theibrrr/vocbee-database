@@ -1,0 +1,110 @@
+{
+ "decisions": [
+  {
+   "key": "Reserve:substitute_player",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Ersatzspieler oder die zweite Mannschaft eines Sportvereins",
+   "reason": "Duden: in sport Reserve is the substitutes/reserve team collectively; new definition is correct and rule-compliant."
+  },
+  {
+   "key": "Reserve:substitute_player",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach seiner Verletzung spielt er zunächst in der Reserve.",
+   "form_used": "Reserve",
+   "reason": "Old example duplicates the general backup sense; new one clearly shows the reserve-team sense."
+  },
+  {
+   "key": "Reserve:substitute_player",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "reserves",
+   "alternatives": [
+    "reserve team",
+    "substitutes"
+   ],
+   "reason": "Matches the collective sports sense."
+  },
+  {
+   "key": "Reserve:substitute_player",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yedek takım",
+   "alternatives": [
+    "yedekler"
+   ],
+   "reason": "Fits the collective sense and the new example."
+  },
+  {
+   "key": "Revier:animal_territory",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bölge",
+   "alternatives": [
+    "alan"
+   ],
+   "reason": "'bölge' is the natural everyday word; 'egemenlik alanı' is technical."
+  },
+  {
+   "key": "Riegel:bar_of_chocolate",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein rechteckiges Stück Schokolade oder Ähnliches zum Essen",
+   "reason": "'oder Ähnliches' is nominalized and must be capitalized."
+  },
+  {
+   "key": "Riegel:bar_of_chocolate",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bar",
+   "alternatives": [
+    "çikolata barı"
+   ],
+   "reason": "'kalıp' and plain 'çikolata' are not equivalents; 'çikolata barı' is."
+  },
+  {
+   "key": "Riss:tear_crack",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yırtık",
+   "alternatives": [],
+   "reason": "'çatlak' belongs to the sibling crack sense, not a tear in fabric."
+  },
+  {
+   "key": "Romantik:romantic_feeling",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "romantiklik",
+   "alternatives": [
+    "romantizm"
+   ],
+   "reason": "'romantiklik' fits a romantic mood and separates it from the movement sense."
+  },
+  {
+   "key": "Rätsel:puzzle_game",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "bulmaca",
+   "alternatives": [
+    "bilmece"
+   ],
+   "reason": "'bulmaca' matches primary 'puzzle' and 'ein Rätsel lösen'; 'bilmece' kept as alternative."
+  },
+  {
+   "key": "Sammlung:collection_gathering",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B1",
+   "reason": "A1 is too low by two levels; B1 fits."
+  },
+  {
+   "key": "Satz:collection_set",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Zu dem neuen Regal gehört ein Satz passender Schrauben.",
+   "form_used": "Satz",
+   "reason": "Removes redundant 'gibt es ... dazu'; natural sentence, word once."
+  }
+ ]
+}
