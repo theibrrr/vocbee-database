@@ -1,0 +1,141 @@
+{
+ "decisions": [
+  {
+   "key": "Braten:frying_process",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'das Braten' is just the nominalized verb; the noun headword means roast"
+  },
+  {
+   "key": "Bruch:mathematical_fraction",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "In der Mathestunde haben wir heute Brüche addiert.",
+   "form_used": "Brüche",
+   "reason": "plural 'Brüche addiert' is the natural way to talk about fractions"
+  },
+  {
+   "key": "Bräutigam:groom_wedding",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Mann, der bald heiratet oder gerade geheiratet hat",
+   "reason": "original lower-cases the noun and lacks the article; new definition is correct"
+  },
+  {
+   "key": "Bube:boy_young_male",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Duden marks this sense as veraltend/landschaftlich; not learner vocabulary"
+  },
+  {
+   "key": "Bund:bunch_bundle",
+   "field": "gender",
+   "verdict": "accept",
+   "new_value": "n",
+   "reason": "in this sense the noun is neuter (das Bund Radieschen)"
+  },
+  {
+   "key": "Bund:bunch_bundle",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er legte ein Bund frischer Radieschen in den Korb.",
+   "form_used": "Bund",
+   "reason": "example must agree with neuter gender"
+  },
+  {
+   "key": "Busen:bosom_chest",
+   "field": "game_eligible",
+   "verdict": "reject",
+   "new_value": "false",
+   "reason": "standard, non-vulgar word; Brust female_breast stays game too, so not clearly unsuitable"
+  },
+  {
+   "key": "Busfahrer:bus_driver",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Person, die beruflich Passagiere auf festen Linien durch die Stadt bringt",
+   "reason": "original contains 'Bus'; new definition is clean and under 15 words"
+  },
+  {
+   "key": "Bushaltestelle:bus_stop",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Ort an der Straße, an dem man auf öffentliche Verkehrsmittel wartet",
+   "reason": "original contains 'Bus'; new definition avoids the root"
+  },
+  {
+   "key": "Campingplatz:campsite",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Sommer fahren wir mit dem Wohnwagen auf einen Campingplatz am See.",
+   "form_used": "Campingplatz",
+   "reason": "'auf einen Campingplatz' is the standard preposition"
+  },
+  {
+   "key": "Center:middle_point",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "German 'Center' never means middle point; that is Zentrum/Mitte"
+  },
+  {
+   "key": "Charme:personal_charm",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine besondere Ausstrahlung, durch die andere Menschen jemanden sympathisch finden",
+   "reason": "original relative clause is ungrammatical; new one is correct"
+  },
+  {
+   "key": "Chefin:female_boss",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "basic word like Chef (A2); B2 is two levels too high"
+  },
+  {
+   "key": "Chemikalie:chemical_substance",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein künstlich hergestellter Stoff, der in Industrie, Labor oder Haushalt verwendet wird",
+   "reason": "original fits any substance; new one matches Duden (industrially made chemical substance)"
+  },
+  {
+   "key": "Chinese:chinese_language",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'der Chinese' is a person; the language is Chinesisch"
+  },
+  {
+   "key": "Chor:part_of_song",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "German 'Chor' does not mean refrain; that is Refrain"
+  },
+  {
+   "key": "Christ:christ_jesus",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "'Christ' means a Christian; Jesus is 'Christus' (separate headword)"
+  },
+  {
+   "key": "Computerspiel:video_game",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein unterhaltsames Programm, bei dem man am Bildschirm Punkte sammelt oder Abenteuer erlebt",
+   "reason": "original uses 'spielt', same root as the headword"
+  },
+  {
+   "key": "Computerspiel:video_game",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mein Sohn verbringt abends oft Stunden mit einem Computerspiel.",
+   "form_used": "Computerspiel",
+   "reason": "'vor dem Computerspiel sitzen' is odd; new sentence is natural"
+  }
+ ]
+}

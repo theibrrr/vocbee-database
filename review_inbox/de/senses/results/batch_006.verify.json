@@ -1,0 +1,143 @@
+{
+ "decisions": [
+  {
+   "key": "Beste:the_best",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Nominalized superlative of 'gut', not a noun headword; gender depends on referent"
+  },
+  {
+   "key": "Bestimmung:destiny_fate",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "das Schicksal, das einem Menschen im Leben zugedacht ist",
+   "reason": "'vorhergesehen' means foreseen; 'zugedacht' expresses destined without the word family"
+  },
+  {
+   "key": "Bestimmung:purpose_function",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der alte Bahnhof hat heute eine ganz neue Bestimmung.",
+   "form_used": "Bestimmung",
+   "reason": "Old example duplicates the destiny sense; new one shows purpose of a thing"
+  },
+  {
+   "key": "Bestimmung:purpose_function",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "purpose",
+   "alternatives": [
+    "function"
+   ],
+   "reason": "'calling' fits destiny, not purpose/function; matches new example"
+  },
+  {
+   "key": "Betracht:consideration_regard",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Only used in fixed phrases (in Betracht ziehen/kommen)"
+  },
+  {
+   "key": "Beweggrund:motive_reason",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "neden",
+   "alternatives": [
+    "sebep",
+    "güdü"
+   ],
+   "reason": "'neden' is the natural Turkish for motive in this example; 'güdü' is psychological"
+  },
+  {
+   "key": "Bewegung:physical_motion",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Mit einer schnellen Bewegung fing er den Ball.",
+   "form_used": "Bewegung",
+   "reason": "Old example shows the exercise sense; new one shows a single motion"
+  },
+  {
+   "key": "Bewusstsein:awareness_of_something",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "farkındalık",
+   "alternatives": [
+    "bilinç"
+   ],
+   "reason": "'Bewusstsein für Gefahren' = farkındalık; bilinç is the sibling sense"
+  },
+  {
+   "key": "Bindung:tie_connection",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of emotional_attachment (same en/tr, same kind of example)"
+  },
+  {
+   "key": "Blatt:sheet_of_paper",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein einzelnes, dünnes Stück Papier zum Schreiben oder Zeichnen",
+   "reason": "Original omits the material; new definition is clear and rule-compliant"
+  },
+  {
+   "key": "Bock:male_goat",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine männliche Ziege",
+   "reason": "Original is stilted and odd ('Ziegenjunge zeugen'); simpler and correct"
+  },
+  {
+   "key": "Bodenschatz:mineral_resource",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Das Land ist reich an Bodenschätzen wie Kohle und Eisen.",
+   "form_used": "Bodenschätzen",
+   "reason": "Singular 'ihres Bodenschatzes' is unnatural; plural is the normal usage"
+  },
+  {
+   "key": "Bogen:sheet_of_paper",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Für das Plakat brauchen wir einen großen Bogen Papier.",
+   "form_used": "Bogen",
+   "reason": "Old example shows the form/questionnaire sense"
+  },
+  {
+   "key": "Bogen:sheet_of_paper",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "sheet",
+   "alternatives": [
+    "sheet of paper"
+   ],
+   "reason": "'form' is not an equivalent of a sheet of paper"
+  },
+  {
+   "key": "Bogen:sheet_of_paper",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "tabaka",
+   "alternatives": [
+    "kâğıt"
+   ],
+   "reason": "'form' does not match the sheet sense; 'tabaka' fits 'Bogen Papier'"
+  },
+  {
+   "key": "Bohrer:drill_tool",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein Werkzeug, mit dem man Löcher in Holz, Stein oder Metall macht",
+   "reason": "Original has a gender agreement error ('eine Maschine, mit dem')"
+  },
+  {
+   "key": "Bord:ship_side_or_deck",
+   "field": "gender",
+   "verdict": "accept",
+   "new_value": "m",
+   "reason": "Ship sense is der Bord; das Bord is a shelf"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{"decisions": [
+  {"key": "Arbeitsbedingung:working_condition", "field": "gender", "verdict": "accept", "new_value": "f", "reason": "die Arbeitsbedingung is feminine (-ung)."},
+  {"key": "Arbeitsgruppe:working_group", "field": "definition", "verdict": "accept", "new_value": "kleines Team, dessen Mitglieder gemeinsam eine bestimmte Aufgabe erledigen", "reason": "'bearbeiten' shares the root of Arbeit; new definition is clean and under 15 words."},
+  {"key": "Arbeitstag:working_day", "field": "definition", "verdict": "accept", "new_value": "ein Datum, an dem man im Beruf tätig ist und nicht frei hat", "reason": "Original contained both compound parts (Tag, arbeitet); new one avoids them and is understandable."},
+  {"key": "Argument:quarrel_dispute", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "German Argument has no 'quarrel' sense; English false friend, example is not valid German usage."},
+  {"key": "Astrologie:astrology_study", "field": "definition", "verdict": "accept", "new_value": "Lehre, die aus der Stellung von Himmelskörpern Aussagen über zukünftige Ereignisse ableitet", "reason": "Initial noun must be capitalized."},
+  {"key": "Aufbruch:new_beginning", "field": "definition", "verdict": "accept", "new_value": "Beginn einer neuen Phase, in der sich etwas deutlich verändert", "reason": "Initial noun must be capitalized."},
+  {"key": "Auffassung:understanding_comprehension", "field": "example", "verdict": "accept", "new_value": "Die Schauspielerin zeigte eine ganz neue Auffassung der Rolle.", "form_used": "Auffassung", "reason": "Original example showed the opinion sibling sense; new one shows interpretation, 9 words, word once."},
+  {"key": "Aufschrift:inscription_label", "field": "definition", "verdict": "accept", "new_value": "Wörter oder Zeichen, die auf einem Gegenstand gedruckt oder angebracht sind", "reason": "'geschrieben' shares the root of Schrift; new definition is clean."},
+  {"key": "Aufsicht:supervision_oversight", "field": "example", "verdict": "accept", "new_value": "Die Kinder spielen im Garten unter Aufsicht der Eltern.", "form_used": "Aufsicht", "reason": "Original used Aufsicht as the supervising person; new example matches the supervision sense."},
+  {"key": "Aufstellung:setting_up", "field": "translation", "verdict": "accept", "new_value": "setting up", "alternatives": ["putting up", "installation"], "reason": "'erection' is misleading/unsuitable for learners; new alternatives are correct equivalents."},
+  {"key": "Aufzeichnung:recording", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Aufzeichnung is not A2 vocabulary; B2 matches its sibling sense and usage."},
+  {"key": "Ausbeutung:resource_extraction", "field": "translation_tr", "verdict": "amend", "new_value": "çıkarma", "alternatives": [], "reason": "'çıkarılması' is inflected, but proposed 'işletme' mainly means business/enterprise and is misleading; keep no alternative."}
+]}
