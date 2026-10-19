@@ -1,0 +1,191 @@
+{
+ "decisions": [
+  {
+   "key": "pflücken:pick_flowers_fruit",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Blüten oder reife Früchte mit der Hand von einer Pflanze nehmen",
+   "reason": "Noun Blüten must be capitalized; fix is correct."
+  },
+  {
+   "key": "plagen:suffer_from",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Near-duplicate of bother_trouble (same English/Turkish); 'to suffer from' mismatches the example."
+  },
+  {
+   "key": "plötzlich:sudden_unexpected",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der plötzliche Regen hat unser Picknick im Park beendet.",
+   "form_used": "plötzliche",
+   "reason": "Adjective example fits the adjective sense and translation 'sudden'."
+  },
+  {
+   "key": "plötzlich:sudden_unexpected",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "ani",
+   "alternatives": [
+    "beklenmedik"
+   ],
+   "reason": "Adverbs removed; ani/beklenmedik are adjective equivalents."
+  },
+  {
+   "key": "plündern:loot_plunder",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren aus einem Ort gewaltsam wegnehmen, besonders bei Krieg oder Unruhen",
+   "reason": "Noun Waren must be capitalized."
+  },
+  {
+   "key": "polnisch:from_poland",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Urlaub haben wir polnische Spezialitäten probiert.",
+   "form_used": "polnische",
+   "reason": "Adjectival use is clearer and avoids the Polnisch capitalization issue."
+  },
+  {
+   "key": "polnisch:from_poland",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Polonya",
+   "alternatives": [
+    "Polonyalı",
+    "Lehçe"
+   ],
+   "reason": "Covers the whole sense, consistent with portugiesisch; fits new example."
+  },
+  {
+   "key": "praktizieren:put_into_practice",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to practice",
+   "alternatives": [
+    "to apply"
+   ],
+   "reason": "American spelling required."
+  },
+  {
+   "key": "pro:in_favor_of",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "in favor of",
+   "alternatives": [
+    "for"
+   ],
+   "reason": "American spelling required; redundant alternative removed."
+  },
+  {
+   "key": "protestantisch:protestant_religion",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Protestan",
+   "alternatives": [],
+   "reason": "TDK capitalizes denomination names (Protestan)."
+  },
+  {
+   "key": "präsent:present_here",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "mevcut",
+   "alternatives": [
+    "hazır bulunan"
+   ],
+   "reason": "'hazır' misleads as 'ready'; 'mevcut' is the natural equivalent."
+  },
+  {
+   "key": "präzis:exact_accurate",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kesin",
+   "alternatives": [
+    "hassas",
+    "net"
+   ],
+   "reason": "'kesin' is a closer primary for precise."
+  },
+  {
+   "key": "prügeln:beat_hit",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Früher wurden Kinder in der Schule oft geprügelt.",
+   "form_used": "geprügelt",
+   "reason": "Old example used einprügeln; new one uses prügeln, not graphic."
+  },
+  {
+   "key": "quer:contrary_awkward",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Meaning exists only in the verb sich querstellen."
+  },
+  {
+   "key": "ragen:tower_rise",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der alte Kirchturm ragt hoch in den Himmel.",
+   "form_used": "ragt",
+   "reason": "Old example used hinausragen; new one uses ragen alone."
+  },
+  {
+   "key": "ragen:project_extend",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "deutlich über den Rand von etwas hinausreichen",
+   "reason": "Fixes garbled 'über oder über'."
+  },
+  {
+   "key": "ran:toward_closer",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yakına",
+   "alternatives": [
+    "yanına"
+   ],
+   "reason": "'yaklaş' is an imperative, not an adverb equivalent."
+  },
+  {
+   "key": "rasiert:shaved",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Past participle of rasieren, not a separate headword."
+  },
+  {
+   "key": "raten:guess",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Rate mal, wen ich heute in der Stadt getroffen habe!",
+   "form_used": "Rate",
+   "reason": "'Ich rate, dass...' is unnatural; 'Rate mal' is idiomatic."
+  },
+  {
+   "key": "rauben:rob_steal",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Täter raubten der alten Frau die Handtasche.",
+   "form_used": "raubten",
+   "reason": "Old example used ausrauben; new one uses rauben."
+  },
+  {
+   "key": "rechtfertigen:justify",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Gründe für eine Handlung oder Entscheidung nennen, damit andere sie akzeptieren",
+   "reason": "Noun Gründe must be capitalized; new wording is clear and rule-compliant."
+  },
+  {
+   "key": "reden:speak_talk",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "konuşmak",
+   "alternatives": [
+    "sohbet etmek"
+   ],
+   "reason": "'söylemek' means to say; 'sohbet etmek' is a fit alternative."
+  }
+ ]
+}
