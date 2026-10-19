@@ -62,3 +62,23 @@ Bu not karar 67 ve 68'i kapsıyor. Komut: `--target de run --pilot --redo --nati
 - **Örneklem küçük** (~125 anlam). Fark birkaç kayıttan ibaret, ama yeni prompt'ların lehine bir işaret yok.
 
 **Sonuç:** Yeni prompt'lar kaliteyi iyileştirmedi. Hata oranı aynı kaldı; daha fazla "cila" önerisi çıktı. Tasarruf ~%17 ve her anlam zaten Claude incelemesinden geçiyor. Karar kullanıcıya bırakıldı.
+
+## DE tam çalıştırması (2026-10-19)
+
+- **Komut:** `--target de run --natives en,tr --yes`, 10:52 UTC (DeepSeek indirimli saatlerde).
+- **Kesinti:** 10:54'te ikinci bir aynı çalıştırma başladı (bu oturumdan değil) ve iki süreç aynı kelimeleri paralel işledi.
+  - Toplam maliyet $11,25 oldu; beklenti ~$11,6'ydı.
+  - Önbellek oranları: OpenAI %89, DeepSeek %83.
+  - Veri bütünlüğü sağlam: yinelenen anlam, tanım ya da çeviri yok; içeriği biten her anlamın EN ve TR çevirisi var.
+  - Yarışı kaybeden süreç, biten işlerin durumunu "failed" olarak yazdı. 8.874 kelimenin içerik ve 90 kelimenin anlam etiketi, içerikleri doğrulandıktan sonra `done` olarak düzeltildi (yedek: `build/pipeline_de.backup_before_status_fix_2026-10-19.db`).
+  - Önlem: `run` artık DB başına tek süreçle çalışıyor (`RunLock`).
+- **Sonuç:** 9.003 kelime, 11.808 anlam. Kelime başına ortalama 1,31 anlam; dağılım {1: 6.638, 2: 1.989, 3: 312, 4: 64}.
+  - Genel uyuşma %93,2.
+  - İnceleme kuyruğu: içerik 69, cinsiyet 31, çeviri 48.
+  - Aktif olmayan 9 eski çok kelimeli biçim (e mail, im grunde …) bekleyen durumda kaldı; bunlar export'a girmiyor.
+- **50 anlamlık elle kontrol:** 49/50 doğru.
+  - Tek hata: Vision → "eyesight". Almancada bu anlamda kullanılmıyor; İngilizce ile yalancı eş anlam.
+  - Küçük not: präsent → tr "hazır" yerine "mevcut" daha iyi olurdu.
+- **Çalışılmış örneklerin kopyalanması:**
+  - Hedef kelime örnek kelimelerden biri olduğunda (Flasche, Schloss, schnell, aufräumen) örnek cevap aynen kullanıldı. Cevaplar doğru olduğu için bu zararsız.
+  - Başka kelimelerde iki kopya var: stecken, Schloss örneğinin cümlesini aldı (cümle doğru); rasch, schnell'in tanımını aldı (iki eş anlamlı kelimeye aynı ipucu verilmiş oldu). İncelemede bakılacak.
