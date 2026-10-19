@@ -1,0 +1,7 @@
+{"decisions": [
+  {"key": "überziehen:put_on_clothing", "field": "definition", "verdict": "amend", "new_value": "ein zusätzliches Kleidungsstück auf bereits getragene Kleidung anlegen", "reason": "'anziehen' shares the root 'ziehen', so a fix is needed; but the proposal uses 'über' (part of the headword) and 'tragen' (wear, not put on). 'anlegen' keeps the put-on meaning without the root."},
+  {"key": "übrig:left_over", "field": "example", "verdict": "accept", "new_value": "Von der Party ist noch viel Kuchen übrig.", "form_used": "übrig", "reason": "Original was two sentences; new one is a single natural sentence using the word once."},
+  {"key": "übrigens:by_the_way", "field": "translation_tr", "verdict": "accept", "new_value": "bu arada", "alternatives": [], "reason": "'ayrıca' means 'also/moreover', not 'by the way'."},
+  {"key": "üppig:luxurious_lavish", "field": "definition", "verdict": "reject", "new_value": "reichlich und von besonders guter Qualität, vor allem beim Essen", "reason": "Original matches the gloss (lavish in food, furnishings, style) and fits 'üppiges Menü'; the proposal narrows the sense to food and overlaps the sibling 'abundant' sense via 'reichlich'."},
+  {"key": "üppig:luxurious_lavish", "field": "translation_tr", "verdict": "accept", "new_value": "zengin", "alternatives": ["bol", "gösterişli"], "reason": "'görkemli menü' is odd Turkish; 'zengin bir menü' is natural and fits the example."}
+]}

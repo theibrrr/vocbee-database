@@ -1,0 +1,283 @@
+{
+ "batch": "batch_076",
+ "reviewed": 150,
+ "fixes": [
+  {
+   "key": "womit:with_what_instrument",
+   "field": "definition",
+   "new_value": "fragt nach dem Werkzeug oder Mittel, das man für etwas benutzt",
+   "severity": "error",
+   "reason": "'frage' is ungrammatical here; the definition needs 'fragt'."
+  },
+  {
+   "key": "womit:about_what_topic",
+   "field": "drop_sense",
+   "new_value": "",
+   "severity": "error",
+   "reason": "'about what' comes only from the verb rection 'sich beschäftigen mit'; womit still means 'with what' (duplicate of sibling, misleading translation)."
+  },
+  {
+   "key": "wonach:relative_after_which",
+   "field": "definition",
+   "new_value": "leitet einen Nebensatz ein, der den Inhalt einer Meldung oder Regel nennt",
+   "severity": "error",
+   "reason": "Temporal 'after which' is archaic; the common relative use is 'according to which'."
+  },
+  {
+   "key": "wonach:relative_after_which",
+   "field": "example",
+   "new_value": "Es gibt eine Regel, wonach man hier nicht rauchen darf.",
+   "form_used": "wonach",
+   "severity": "error",
+   "reason": "Example with temporal 'after which' is archaic/unnatural; use the common 'according to which' meaning."
+  },
+  {
+   "key": "wonach:relative_after_which",
+   "field": "translation",
+   "new_value": "according to which",
+   "alternatives": [],
+   "severity": "error",
+   "reason": "Matches the present-day relative use of wonach."
+  },
+  {
+   "key": "wonach:relative_after_which",
+   "field": "translation_tr",
+   "new_value": "buna göre",
+   "alternatives": [],
+   "severity": "error",
+   "reason": "Matches the present-day relative use of wonach ('according to which')."
+  },
+  {
+   "key": "worum:about_what_thing",
+   "field": "definition",
+   "new_value": "fragt nach dem Inhalt oder Thema einer Sache",
+   "severity": "error",
+   "reason": "'frage' is ungrammatical here; the definition needs 'fragt'."
+  },
+  {
+   "key": "wovon:of_what",
+   "field": "translation_tr",
+   "new_value": "ne hakkında",
+   "alternatives": [
+    "neyden"
+   ],
+   "severity": "improvement",
+   "reason": "'neden' is easily read as 'why'; 'ne hakkında' fits 'Wovon sprichst du?' unambiguously."
+  },
+  {
+   "key": "wovor:what_of_which",
+   "field": "definition",
+   "new_value": "fragt nach dem Gegenstand, der hinter etwas steht oder liegt",
+   "severity": "error",
+   "reason": "'frage' is ungrammatical here; the definition needs 'fragt'."
+  },
+  {
+   "key": "wunderschön:very_beautiful",
+   "field": "definition",
+   "new_value": "so hübsch, dass man es gern lange ansieht",
+   "severity": "error",
+   "reason": "'bewundert' shares the root Wunder with the headword."
+  },
+  {
+   "key": "wägen:weigh_consider",
+   "field": "drop_sense",
+   "new_value": "",
+   "severity": "error",
+   "reason": "Simple 'wägen' in this sense is elevated/archaic (C2+); learners use 'abwägen'. The example is unnatural without the particle."
+  },
+  {
+   "key": "während:during_while",
+   "field": "translation_tr",
+   "new_value": "sırasında",
+   "alternatives": [
+    "boyunca",
+    "esnasında"
+   ],
+   "severity": "improvement",
+   "reason": "'Während der Pause' is 'teneffüs sırasında'; 'boyunca' (throughout) fits the example less well."
+  },
+  {
+   "key": "wärmen:make_warm",
+   "field": "example",
+   "new_value": "Am Feuer wärmen wir uns die kalten Hände.",
+   "form_used": "wärmen",
+   "severity": "improvement",
+   "reason": "Original word order is stilted; reheating soup is usually 'aufwärmen'."
+  },
+  {
+   "key": "würdig:deserving_worthy",
+   "field": "example",
+   "new_value": "Nach all der harten Arbeit ist sie des Preises wirklich würdig.",
+   "form_used": "würdig",
+   "severity": "error",
+   "reason": "'würdig zu gewinnen' is ungrammatical; würdig takes a genitive object."
+  },
+  {
+   "key": "wüten:rage",
+   "field": "translation_tr",
+   "new_value": "kasıp kavurmak",
+   "alternatives": [
+    "kudurmak"
+   ],
+   "severity": "improvement",
+   "reason": "For storms and fires (as in the example) Turkish says 'kasıp kavurmak'; 'kudurmak' fits people/animals."
+  },
+  {
+   "key": "zeichnen:sign_document",
+   "field": "drop_sense",
+   "new_value": "",
+   "severity": "error",
+   "reason": "'zeichnen' for signing is commercial jargon; the everyday word is 'unterschreiben/unterzeichnen'. Not A2."
+  },
+  {
+   "key": "zeitgenössisch:contemporary_of_same_era",
+   "field": "example",
+   "new_value": "Zeitgenössische Berichte beschreiben den großen Brand sehr genau.",
+   "form_used": "Zeitgenössische",
+   "severity": "improvement",
+   "reason": "Predicative 'waren zeitgenössisch' is unnatural; the word is used attributively."
+  },
+  {
+   "key": "zeitig:early_in_time",
+   "field": "definition",
+   "new_value": "früh, sodass man nicht zu spät kommt",
+   "severity": "improvement",
+   "reason": "zeitig means 'early, in good time', not 'earlier than expected'."
+  },
+  {
+   "key": "zerstören:destroy_ruin",
+   "field": "definition",
+   "new_value": "etwas so stark beschädigen, dass es nicht mehr funktioniert oder existiert",
+   "severity": "error",
+   "reason": "'so stark ... und kaputt machen' is an incomplete construction."
+  },
+  {
+   "key": "zinsen:accrue_interest",
+   "field": "drop_sense",
+   "new_value": "",
+   "severity": "error",
+   "reason": "The verb 'zinsen' is Swiss/rare; headword is a lower-cased form of the noun 'Zinsen'."
+  },
+  {
+   "key": "zueinander:to_each_other",
+   "field": "example",
+   "new_value": "Die beiden Schwestern sind immer sehr nett zueinander.",
+   "form_used": "zueinander",
+   "severity": "improvement",
+   "reason": "'liefen zueinander' is unnatural (German says 'aufeinander zu')."
+  },
+  {
+   "key": "zufolge:according_to",
+   "field": "example",
+   "new_value": "Dem Wetterbericht zufolge wird es morgen regnen.",
+   "form_used": "zufolge",
+   "severity": "error",
+   "reason": "'zufolge' is normally postposed with the dative; 'Zufolge der Zeitung' is wrong/marked."
+  },
+  {
+   "key": "zufolge:according_to",
+   "field": "cefr",
+   "new_value": "B2",
+   "severity": "error",
+   "reason": "Formal, written preposition; not A2."
+  },
+  {
+   "key": "zufällig:by_chance",
+   "field": "translation_tr",
+   "new_value": "tesadüfen",
+   "alternatives": [
+    "tesadüfi",
+    "rastgele"
+   ],
+   "severity": "improvement",
+   "reason": "Example uses the word adverbially ('traf ich zufällig'), matching 'by chance' = 'tesadüfen'."
+  },
+  {
+   "key": "zufügen:cause_harm",
+   "field": "example",
+   "new_value": "Mit seinen Worten hat er ihr großen Schmerz zugefügt.",
+   "form_used": "zugefügt",
+   "severity": "improvement",
+   "reason": "zufügen needs a person as agent; 'Der Sturz kann ihm Verletzungen zufügen' is unnatural."
+  },
+  {
+   "key": "zugegen:present_attending",
+   "field": "translation_tr",
+   "new_value": "mevcut",
+   "alternatives": [
+    "hazır bulunan"
+   ],
+   "severity": "error",
+   "reason": "'hazır' alone means 'ready'; 'present' is 'mevcut' / 'hazır bulunan'."
+  },
+  {
+   "key": "zugehen:approach_someone",
+   "field": "definition",
+   "new_value": "sich zu Fuß jemandem oder etwas nähern",
+   "severity": "error",
+   "reason": "'zu laufen' is misspelled (zulaufen) and repeats the particle of the headword."
+  },
+  {
+   "key": "zugehen:close_shut",
+   "field": "definition",
+   "new_value": "sich schließen, besonders von einer Tür oder einem Deckel",
+   "severity": "error",
+   "reason": "zugehen is intransitive (the door closes), not 'bringing a door into a closed position'."
+  },
+  {
+   "key": "zugehen:proceed_happen",
+   "field": "example",
+   "new_value": "Auf der Party ging es sehr lustig zu.",
+   "form_used": "ging",
+   "severity": "error",
+   "reason": "In this sense zugehen is impersonal ('es geht ... zu'); 'die Verhandlungen fair zugehen' is ungrammatical."
+  },
+  {
+   "key": "zugleich:also_equally",
+   "field": "example",
+   "new_value": "Sie ist meine Chefin und zugleich eine gute Freundin.",
+   "form_used": "zugleich",
+   "severity": "improvement",
+   "reason": "'Die Regel gilt zugleich für unsere Gäste' is unnatural."
+  },
+  {
+   "key": "zukünftig:future_upcoming",
+   "field": "example",
+   "new_value": "Wir sprechen heute über unsere zukünftigen Pläne.",
+   "form_used": "zukünftigen",
+   "severity": "error",
+   "reason": "Example used the adverb ('in future'), which does not fit the adjective translation 'future'."
+  },
+  {
+   "key": "zulassen:register_vehicle",
+   "field": "example",
+   "new_value": "Ich muss mein neues Auto noch bei der Behörde zulassen.",
+   "form_used": "zulassen",
+   "severity": "error",
+   "reason": "'Zulassungsstelle' contains the headword family, giving it away and using it twice."
+  },
+  {
+   "key": "zulegen:increase",
+   "field": "example",
+   "new_value": "Am Abend hat der Wind deutlich zugelegt.",
+   "form_used": "zugelegt",
+   "severity": "improvement",
+   "reason": "Wind increasing over a whole month is odd."
+  },
+  {
+   "key": "zunehmend:increasing",
+   "field": "example",
+   "new_value": "Die zunehmende Hitze macht vielen älteren Menschen Probleme.",
+   "form_used": "zunehmende",
+   "severity": "error",
+   "reason": "'Zunehmend mehr' is adverbial and redundant; it does not fit the adjective translation 'increasing'."
+  },
+  {
+   "key": "zunächst:at_first_initially",
+   "field": "cefr",
+   "new_value": "B1",
+   "severity": "improvement",
+   "reason": "zunächst is a B1 word (A1 learners use 'zuerst')."
+  }
+ ]
+}
