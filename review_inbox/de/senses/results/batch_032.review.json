@@ -1,0 +1,18 @@
+{"batch": "batch_032", "reviewed": 150, "fixes": [
+  {"key": "Spur:railway_track", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "The rails a train runs on are 'Gleis'; the railway meaning of Spur is 'Spurweite' (gauge), technical and not this sense."},
+  {"key": "Stadium:sports_stadium", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "German 'das Stadium' means 'stage/phase'; a sports stadium is 'Stadion' (separate headword). Wrong sense."},
+  {"key": "Stadtrat:council_member", "field": "translation", "new_value": "council member", "alternatives": ["councilor", "councilman", "city councilor"], "severity": "improvement", "reason": "Alternatives used British spelling 'councillor'; rules require American spelling."},
+  {"key": "Stadtzentrum:city_centre", "field": "translation", "new_value": "city center", "alternatives": ["downtown"], "severity": "improvement", "reason": "American spelling required: 'city center', not 'city centre'."},
+  {"key": "Staffel:flight_of_stairs", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Staffel as 'flight of stairs/step' is regional and rare; learners meet Treppe/Stufe instead."},
+  {"key": "Stange:long_loaf", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Bread meaning only occurs in the measure phrase 'eine Stange Weißbrot' (or as Baguette/Stangenbrot); definition 'von runder Form' is also misleading."},
+  {"key": "Station:transport_stop", "field": "example", "new_value": "Wir müssen an der nächsten Station aussteigen.", "form_used": "Station", "severity": "improvement", "reason": "'an der Station vor dem Bahnhof' is odd (a station in front of the station)."},
+  {"key": "Steak:meat_cut", "field": "cefr", "new_value": "A2", "severity": "improvement", "reason": "Basic everyday food word; B2 is too high."},
+  {"key": "Steigung:increase_rise", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "An increase in numbers is 'Anstieg/Steigerung'; 'Steigung der Besucherzahlen' is unidiomatic (Steigung = gradient/slope; math slope is technical)."},
+  {"key": "Stein:game_piece", "field": "example", "new_value": "Beim Damespiel habe ich meinen letzten Stein verloren.", "form_used": "Stein", "severity": "improvement", "reason": "Chess pieces are 'Figuren'; Stein is used for draughts, Go, Mühle."},
+  {"key": "Stock:building_floor", "field": "translation", "new_value": "floor", "alternatives": ["story"], "severity": "improvement", "reason": "American spelling required: 'story', not 'storey'."},
+  {"key": "Stockwerk:floor_level", "field": "translation", "new_value": "floor", "alternatives": ["story"], "severity": "improvement", "reason": "American spelling required: 'story', not 'storey'."},
+  {"key": "Straftat:criminal_offence", "field": "translation", "new_value": "crime", "alternatives": ["offense"], "severity": "improvement", "reason": "American spelling required: 'offense', not 'offence'."},
+  {"key": "Strahl:jet_of_water", "field": "translation_tr", "new_value": "fışkırma", "alternatives": ["su jeti"], "severity": "improvement", "reason": "'akım' means current/flow, not a narrow jet of water."},
+  {"key": "Streitkraft:armed_forces", "field": "example", "new_value": "Die Streitkräfte des Landes nehmen an der Übung teil.", "form_used": "Streitkräfte", "severity": "improvement", "reason": "The word is used almost only in the plural; singular 'Die Streitkraft des Landes' is unidiomatic and does not match 'armed forces'."},
+  {"key": "Stress:physical_pressure", "field": "drop_sense", "new_value": "", "severity": "error", "reason": "Mechanical stress is 'Spannung/Beanspruchung' in German; Stress in this sense is technical jargon, rare for learners."}
+]}

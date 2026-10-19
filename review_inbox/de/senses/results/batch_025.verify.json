@@ -1,0 +1,151 @@
+{
+ "decisions": [
+  {
+   "key": "Pedal:foot_pedal",
+   "field": "gender",
+   "verdict": "accept",
+   "new_value": "n",
+   "reason": "Correct: das Pedal is neuter."
+  },
+  {
+   "key": "Partie:group_side",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "A party to a dispute/contract is 'Partei'; this use of 'Partie' is not present-day German."
+  },
+  {
+   "key": "Partie:portion_part",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "'Partie' as 'section of a whole' is literary/upper-level, B1 is clearly too low."
+  },
+  {
+   "key": "Partie:portion_part",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die schönsten Partien des Parks liegen direkt am Fluss.",
+   "form_used": "Partien",
+   "reason": "New example is natural and uses the sense correctly; old one was stilted."
+  },
+  {
+   "key": "Pflanzenart:plant_species",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Gruppe von Gewächsen mit gleichen typischen Merkmalen",
+   "reason": "Old definition contained compound part 'Art'; new one avoids the word family and is correct."
+  },
+  {
+   "key": "Pfefferminzbonbon:peppermint_candy",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "ein kleines, frisch schmeckendes Stück Zucker zum Lutschen",
+   "reason": "Old definition contained 'Minze' (same root); new one is clean and accurate."
+  },
+  {
+   "key": "Pfefferminzbonbon:peppermint_candy",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "mint",
+   "alternatives": [
+    "peppermint candy",
+    "peppermint"
+   ],
+   "reason": "'mint' is the natural word for the candy; alternatives correct."
+  },
+  {
+   "key": "Pony:hair_fringe",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kâkül",
+   "alternatives": [
+    "perçem"
+   ],
+   "reason": "TDK spelling is 'kâkül'; 'kahkül' is a misspelling."
+  },
+  {
+   "key": "Pflug:plough_tool",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "plow",
+   "alternatives": [
+    "plough"
+   ],
+   "reason": "Rules require American spelling for the primary."
+  },
+  {
+   "key": "Pause:theatrical_interval",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "intermission",
+   "alternatives": [
+    "interval",
+    "break"
+   ],
+   "reason": "'intermission' is the American equivalent; alternatives valid."
+  },
+  {
+   "key": "Parkplatz:car_park",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "parking lot",
+   "alternatives": [
+    "car park"
+   ],
+   "reason": "American 'parking lot' as primary per rules."
+  },
+  {
+   "key": "Parkplatz:car_park",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Der Parkplatz am Supermarkt ist samstags immer voll.",
+   "form_used": "Parkplatz",
+   "reason": "Old example showed the parking-space sense; new one fits the car-park sense."
+  },
+  {
+   "key": "Patriotismus:love_of_country",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "vatanseverlik",
+   "alternatives": [
+    "yurtseverlik"
+   ],
+   "reason": "'milliyetçilik' means nationalism, not patriotism."
+  },
+  {
+   "key": "Petition:formal_request",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dilekçe",
+   "alternatives": [
+    "imza kampanyası",
+    "petisyon"
+   ],
+   "reason": "Added alternatives 'imza kampanyası' and TDK 'petisyon' cover the many-signatures sense."
+  },
+  {
+   "key": "Pfennig:small_coin",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "fenik",
+   "alternatives": [],
+   "reason": "'fenik' is the established Turkish (TDK) word for the pfennig."
+  },
+  {
+   "key": "Polizei:police_force",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine staatliche Organisation, die für Sicherheit und Ordnung sorgt",
+   "reason": "New definition is simpler, avoids the repeated 'sorgt', well under 15 words."
+  },
+  {
+   "key": "Pass:sports_pass",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Nach einem langen Pass schoss er das entscheidende Tor.",
+   "form_used": "Pass",
+   "reason": "Old example restated the definition; new one is natural and fits the sense."
+  }
+ ]
+}

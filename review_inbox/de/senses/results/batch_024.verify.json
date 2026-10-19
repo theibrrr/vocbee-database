@@ -1,0 +1,15 @@
+{"decisions": [
+  {"key": "Nomen:grammatical_noun", "field": "cefr", "verdict": "accept", "new_value": "A2", "reason": "Nomen is a standard term in beginner German courses; C1 is far too high."},
+  {"key": "Nordwesten:compass_direction", "field": "definition", "verdict": "accept", "new_value": "die Richtung schräg nach oben und links auf einer üblichen Karte", "reason": "Original contained 'Norden' (same root); new definition is root-free and parallels Nordosten."},
+  {"key": "Not:emergency_situation", "field": "example", "verdict": "accept", "new_value": "Bei dem Sturm geriet das kleine Boot in Not.", "form_used": "Not", "reason": "Avoids rare verb 'leckschlagen'; natural sentence in the emergency sense."},
+  {"key": "Note:banknote", "field": "drop_sense", "verdict": "reject", "new_value": "", "reason": "Duden lists Note as a short form of Banknote without regional label; used in Germany (Euronoten, Dollarnoten). In doubt, keep."},
+  {"key": "Nuss:hard_shelled_fruit", "field": "example", "verdict": "accept", "new_value": "Im Herbst sammeln die Kinder Nüsse unter dem Baum.", "form_used": "Nüsse", "reason": "Original 'eine Nuss im Müsli' is unnatural; new example is natural."},
+  {"key": "Ober:waiter", "field": "definition", "verdict": "accept", "new_value": "ein Mann, der Gästen in einem Restaurant Essen und Getränke bringt", "reason": "Fixes lower-case noun 'mann' and missing article."},
+  {"key": "Offizier:military_officer", "field": "cefr", "verdict": "accept", "new_value": "B2", "reason": "Military rank term is not A2 vocabulary."},
+  {"key": "Oma:grandmother", "field": "translation_tr", "verdict": "accept", "new_value": "büyükanne", "alternatives": ["anneanne", "babaanne"], "reason": "Oma covers both grandmothers; anneanne was missing."},
+  {"key": "Order:purchase_request", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Order = Bestellung is commercial jargon (Kaufmannssprache), not a B1 meaning; the lunch example is unidiomatic."},
+  {"key": "Ordnung:rules_regulations", "field": "translation_tr", "verdict": "accept", "new_value": "yönetmelik", "alternatives": ["kurallar", "düzen"], "reason": "A set of rules (Hausordnung, Prüfungsordnung) is yönetmelik; fits the example better than düzen."},
+  {"key": "Orkan:violent_storm", "field": "translation", "verdict": "accept", "new_value": "hurricane", "alternatives": ["windstorm", "storm"], "reason": "Orkan is a hurricane-force storm; gale is weaker (Sturm)."},
+  {"key": "Ost:east_direction", "field": "example", "verdict": "accept", "new_value": "Nach der Wende trafen sich Menschen aus Ost und West.", "form_used": "Ost", "reason": "Original used 'Osten', a different headword; new example uses Ost exactly once."},
+  {"key": "Papa:father_dad", "field": "definition", "verdict": "amend", "new_value": "ein Wort, mit dem Kinder ihren Vater ansprechen", "reason": "Original 'für es sorgt' is awkward; proposed 'ihren Vater nennen' lacks the second object, so use 'ansprechen'."}
+]}

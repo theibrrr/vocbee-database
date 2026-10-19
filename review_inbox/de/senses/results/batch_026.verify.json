@@ -1,0 +1,197 @@
+{
+ "decisions": [
+  {
+   "key": "Portion:share_part",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine ziemlich große Menge von etwas wie Mut, Glück oder Geduld",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Portion:share_part",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Für diesen Beruf braucht man eine große Portion Geduld.",
+   "form_used": "Portion",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Portion:share_part",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "amount",
+   "alternatives": [
+    "dose",
+    "measure"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Portion:share_part",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "miktar",
+   "alternatives": [
+    "doz"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Portugiesisch:portuguese_language",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Post:postal_service",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Post bringt die Pakete auch am Samstag.",
+   "form_used": "Post",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Posten:job_position",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Poster:printed_poster",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "A2",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Prager:of_prague",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "Prag",
+   "alternatives": [
+    "Praglı"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Primat:primate_animal",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "primat",
+   "alternatives": [],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Programm:plan_or_schedule",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "program",
+   "alternatives": [
+    "schedule",
+    "agenda"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Präsenz:being_present",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "varlık",
+   "alternatives": [
+    "mevcudiyet",
+    "hazır bulunma"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Psyche:human_mind",
+   "field": "translation_tr",
+   "verdict": "amend",
+   "new_value": "ruh",
+   "alternatives": [
+    "psikoloji",
+    "ruhsal yapı"
+   ],
+   "reason": "'ruh' is a good primary, but 'ruh hali' means mood, not psyche; replaced with 'ruhsal yapı'."
+  },
+  {
+   "key": "Publikum:general_public",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "kitle",
+   "alternatives": [
+    "halk"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Pulver:gunpowder",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Die Soldaten mussten ihr Pulver vor dem Regen schützen.",
+   "form_used": "Pulver",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Punkt:dot_mark",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "period",
+   "alternatives": [
+    "dot",
+    "full stop"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Quadrat:square_shape",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Form mit vier gleich langen Seiten und vier rechten Winkeln",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Quadratkilometer:square_kilometre",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Einheit für große Flächen, zum Beispiel für die Größe eines Landes",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Quadratkilometer:square_kilometre",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "square kilometer",
+   "alternatives": [
+    "square kilometre"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Quadratmeter:square_metre_unit",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "eine Einheit, mit der man die Größe von Wohnungen und Räumen angibt",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Quadratmeter:square_metre_unit",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "square meter",
+   "alternatives": [
+    "square metre"
+   ],
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  },
+  {
+   "key": "Queen:female_monarch",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "die Königin von Großbritannien",
+   "reason": "Real problem; proposed value is correct and fits the rules."
+  }
+ ]
+}
