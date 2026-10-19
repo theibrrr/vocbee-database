@@ -1,0 +1,144 @@
+{
+ "decisions": [
+  {
+   "key": "verdoppeln:double_increase",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Menge oder Zahl auf das Zweifache erhöhen oder auf das Zweifache wachsen",
+   "reason": "'doppelte' shares the root of the headword; new definition avoids it and is within rules."
+  },
+  {
+   "key": "vereinzeln:separate_individuals",
+   "field": "drop_sense",
+   "verdict": "accept",
+   "new_value": "",
+   "reason": "Verb is rare/technical; learners meet 'vereinzelt'. Drop is justified."
+  },
+  {
+   "key": "verfehlen:miss_target",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "B2",
+   "reason": "'verfehlen' is not A2 vocabulary; B2 is appropriate."
+  },
+  {
+   "key": "verflucht:cursed",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Im Märchen wohnt eine verfluchte Prinzessin in einem dunklen Turm.",
+   "form_used": "verfluchte",
+   "reason": "New example matches the primary 'cursed' / 'lanetli'; natural and within length."
+  },
+  {
+   "key": "vergeben:already_taken",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "dolu olmak",
+   "alternatives": [
+    "tutulmuş olmak"
+   ],
+   "reason": "Verb entry needs a -mak infinitive matching 'to be taken'."
+  },
+  {
+   "key": "vergessen:leave_behind",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to leave behind",
+   "alternatives": [
+    "to forget",
+    "to leave"
+   ],
+   "reason": "'to leave behind' distinguishes this sense and fits the example."
+  },
+  {
+   "key": "verhandeln:try_in_court",
+   "field": "translation_tr",
+   "verdict": "amend",
+   "new_value": "davayı görmek",
+   "alternatives": [
+    "yargılamak"
+   ],
+   "reason": "Bare 'görmek' is misleading, but 'yargılamak' fits a person more than a case; the natural collocation for a court hearing a case is 'davayı görmek'."
+  },
+  {
+   "key": "verkleiden:dress_up_costume",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "sich oder jemanden mit einem Kostüm anders aussehen lassen",
+   "reason": "'Kleidung' shares the root of the headword; new definition is correct."
+  },
+  {
+   "key": "verknüpfen:connect_link",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Du kannst dein Konto mit deiner E-Mail-Adresse verknüpfen.",
+   "form_used": "verknüpfen",
+   "reason": "Cable connection is 'verbinden'; linking an account is the natural use of 'verknüpfen'."
+  },
+  {
+   "key": "verlegen:publish",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "Publishing sense is specialized; B1 is two levels too low."
+  },
+  {
+   "key": "vermehren:reproduce_breed",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Junge bekommen und so die eigene Art erhalten",
+   "reason": "Noun 'Junge' must be capitalized; new definition is correct."
+  },
+  {
+   "key": "vermögen:be_able_to",
+   "field": "translation_tr",
+   "verdict": "accept",
+   "new_value": "yapabilmek",
+   "alternatives": [
+    "muktedir olmak",
+    "başarabilmek"
+   ],
+   "reason": "'-ebilmek' is a suffix, not a usable word."
+  },
+  {
+   "key": "vernehmen:hear_perceive",
+   "field": "cefr",
+   "verdict": "accept",
+   "new_value": "C1",
+   "reason": "'vernehmen' = hear is elevated/literary; C1 fits."
+  },
+  {
+   "key": "verpacken:wrap_package",
+   "field": "definition",
+   "verdict": "accept",
+   "new_value": "Waren in Papier oder Kartons legen, damit man sie verkaufen oder transportieren kann",
+   "reason": "Noun 'Waren' must be capitalized; new definition is fine."
+  },
+  {
+   "key": "verraten:betray_secret",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Er hat seine Freunde an die Polizei verraten.",
+   "form_used": "verraten",
+   "reason": "Old example belongs to the sibling 'reveal' sense; new example fits 'to betray' / 'ele vermek'."
+  },
+  {
+   "key": "verraten:betray_secret",
+   "field": "translation",
+   "verdict": "accept",
+   "new_value": "to betray",
+   "alternatives": [
+    "to inform on"
+   ],
+   "reason": "'to tell' belongs to the reveal sense; 'to inform on' fits the new example."
+  },
+  {
+   "key": "versagen:fail_fall_short",
+   "field": "example",
+   "verdict": "accept",
+   "new_value": "Bei der wichtigen Prüfung hat er leider völlig versagt.",
+   "form_used": "versagt",
+   "reason": "'an den Kosten versagen' is unidiomatic; new example is natural."
+  }
+ ]
+}
