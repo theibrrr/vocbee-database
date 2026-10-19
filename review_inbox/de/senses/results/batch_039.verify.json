@@ -1,0 +1,12 @@
+{"decisions": [
+{"key": "Zahnarzt:dentist", "field": "definition", "verdict": "accept", "new_value": "eine Person mit Medizinstudium, die Probleme im Mund und am Gebiss behandelt", "reason": "Original uses 'Zähnen' (same root); new definition is root-free, accurate and within 15 words"},
+{"key": "Zahnpasta:toothpaste", "field": "definition", "verdict": "accept", "new_value": "eine Creme, die man auf die Bürste gibt, um das Gebiss zu reinigen", "reason": "Original uses 'Zähne' (same root); new definition is root-free and accurate"},
+{"key": "Zeichentrickfilm:animated_cartoon_film", "field": "definition", "verdict": "accept", "new_value": "eine Geschichte im Kino oder Fernsehen mit gemalten, bewegten Figuren statt echter Schauspieler", "reason": "Original contains 'Film', part of the compound; new one avoids all parts and fits 13 words"},
+{"key": "Zusammentreffen:meeting_encounter", "field": "definition", "verdict": "accept", "new_value": "eine Gelegenheit, bei der sich mehrere Menschen an einem Ort begegnen", "reason": "'zusammenkommen' shares 'zusammen' with the headword; new definition is clean"},
+{"key": "Zusammentreffen:coincidence_simultaneous", "field": "example", "verdict": "accept", "new_value": "Das Zusammentreffen mehrerer Ursachen führte zu dem schweren Unfall.", "form_used": "Zusammentreffen", "reason": "Old example was ambiguous with the meeting sense; new one clearly shows concurrence of events"},
+{"key": "Zebra:pedestrian_crossing", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Not a standard Duden sense; the normal word is Zebrastreifen, and the example is unnatural"},
+{"key": "Zeitlang:period_of_time", "field": "drop_sense", "verdict": "accept", "new_value": "", "reason": "Only occurs in the fixed phrase 'eine Zeit lang/Zeitlang'; not a free noun, example ungrammatical"},
+{"key": "Zeitgenosse:contemporary_person", "field": "example", "verdict": "accept", "new_value": "Viele Zeitgenossen hielten seine Ideen damals für verrückt.", "form_used": "Zeitgenossen", "reason": "Old example unnatural; new one is idiomatic and shows the sense"},
+{"key": "Zeitgenosse:contemporary_person", "field": "translation_tr", "verdict": "accept", "new_value": "çağdaş", "alternatives": [], "reason": "'akran' means a same-age peer, not a contemporary"},
+{"key": "Zusammenarbeit:cooperation", "field": "translation_tr", "verdict": "accept", "new_value": "iş birliği", "alternatives": ["ortak çalışma"], "reason": "TDK spelling is 'iş birliği'; non-standard 'işbirliği' removed"}
+]}
