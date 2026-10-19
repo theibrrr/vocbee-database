@@ -1,0 +1,2185 @@
+## WORD: dizel
+[dizel:diesel_fuel] noun · B1
+  gloss: a type of fuel used in engines, heavier than petrol
+  definition: benzin yerine bazı araçların motorlarında kullanılan yakıt
+  example: Otobüsün deposuna dizel koymamız gerekiyor.
+  en: diesel
+  de: Diesel   | alternatives: Dieselkraftstoff  <- CHECK
+
+## WORD: dizgin
+[dizgin:horse_reins] noun · B2
+  gloss: the straps used to control a horse
+  definition: atı yönetmek için başına takılan kayışlar
+  example: Sürücü dizginleri çekerek atı durdurdu.
+  en: reins
+  de: Zügel  <- CHECK
+[dizgin:restraint_control] noun · B2
+  gloss: control or restraint over someone or something
+  definition: bir kişi ya da durum üzerinde kurulan sınırlayıcı ve yönlendirici güç
+  example: Takımın başına geçince dizginleri eline aldı.
+  en: control   | alternatives: reins / restraint
+  de: Zügel   | alternatives: Kontrolle  <- CHECK
+
+## WORD: dizginlemek
+[dizginlemek:restrain_control] verb · B2
+  gloss: to hold back or keep under control
+  definition: bir şeyi veya kimseyi kontrol altında tutup aşırıya gitmesini engellemek
+  example: Öfkesini dizginlemek için derin bir nefes aldı.
+  en: to restrain   | alternatives: to curb
+  de: zügeln   | alternatives: beherrschen / im Zaum halten  <- CHECK
+
+## WORD: dizi
+[dizi:tv_series] noun · A1
+  gloss: a television show with episodes
+  definition: televizyonda bölüm bölüm yayınlanan bir program türü
+  example: Akşamları ailemle yeni bir dizi izliyoruz.
+  en: series   | alternatives: TV series
+  de: Serie   | alternatives: Fernsehserie  <- CHECK
+[dizi:sequence] noun · B1
+  gloss: things arranged or occurring one after another
+  definition: birbiri ardına gelen veya yer alan şeylerin bütünü
+  example: Bu dizide her sayı bir öncekinin iki katı.
+  en: sequence   | alternatives: series
+  de: Reihe   | alternatives: Folge / Abfolge  <- CHECK
+
+## WORD: dizin
+[dizin:book_index] noun · B2
+  gloss: an alphabetical list of topics or names with page numbers in a book
+  definition: kitabın sonunda konuların sayfa numaralarıyla alfabetik sıralandığı liste
+  example: Kitabın arkasındaki dizinden istediğim konuyu buldum.
+  en: index
+  de: Index   | alternatives: Register / Stichwortverzeichnis  <- CHECK
+[dizin:computer_directory] noun · B2
+  gloss: a location on a computer used to organize files
+  definition: bilgisayarda dosyaları bir arada tutup düzenlemeye yarayan bölüm
+  example: Fotoğrafları yeni bir dizine taşıdım.
+  en: directory   | alternatives: folder
+  de: Verzeichnis   | alternatives: Ordner  <- CHECK
+
+## WORD: dizüstü
+[dizüstü:laptop_computer] noun · A2
+  gloss: a small portable computer that rests on your lap
+  definition: kolayca taşınabilen küçük bilgisayar
+  example: Dizüstümü çantama koyup kütüphaneye gittim.
+  en: laptop
+  de: Laptop   | alternatives: Notebook  <- CHECK
+
+## WORD: dizüstü bilgisayar
+[dizüstü bilgisayar:laptop_computer] noun · A2
+  gloss: a small portable computer that rests on your lap
+  definition: taşınabilir, klavyeli ve ekranlı kişisel hesaplama aygıtı
+  example: Dizüstü bilgisayarımı çantama koydum ve okula gittim.
+  en: laptop   | alternatives: laptop computer
+  de: Laptop   | alternatives: Notebook  <- CHECK
+
+## WORD: diğer
+[diğer:other] adjective · A1
+  gloss: different from the one mentioned, or the remaining one
+  definition: sözü edilen şeyden başka olan, geri kalan
+  example: Bu ayakkabı küçük, diğerini deneyebilir miyim?
+  en: other   | alternatives: another
+  de: andere  <- CHECK
+
+## WORD: diş
+[diş:tooth_in_mouth] noun · A1
+  gloss: a hard structure in the mouth used for biting and chewing
+  definition: ağızda yiyecekleri kesmeye ve ezmeye yarayan sert yapı
+  example: Dişimi fırçaladıktan sonra uyurum.
+  en: tooth
+  de: Zahn  <- CHECK
+
+## WORD: diş ağrısı
+[diş ağrısı:toothache] noun · A2
+  gloss: pain in a tooth
+  definition: ağızdaki sert çiğneme yapılarında duyulan şiddetli sızı
+  example: Dün gece çok kötü diş ağrısı çektim.
+  en: toothache
+  de: Zahnschmerzen  <- CHECK
+
+## WORD: diş fırçası
+[diş fırçası:toothbrush] noun · A2
+  gloss: a small brush used for cleaning the teeth
+  definition: ağız temizliği için kullanılan küçük kıllı araç
+  example: Yeni diş fırçamı banyoya koydum.
+  en: toothbrush
+  de: Zahnbürste  <- CHECK
+
+## WORD: diş hekimi
+[diş hekimi:dentist] noun · A2
+  gloss: a doctor who treats teeth and gums
+  definition: ağız ve çene sağlığıyla ilgilenen uzman doktor
+  example: Diş hekimi her yıl kontrole gelmemi istiyor.
+  en: dentist
+  de: Zahnarzt  <- CHECK
+
+## WORD: diş macunu
+[diş macunu:toothpaste] noun · A2
+  gloss: a paste used for cleaning teeth
+  definition: ağız temizliğinde fırçaya sürülen temizleyici madde
+  example: Her sabah fırçama biraz diş macunu sürüyorum.
+  en: toothpaste
+  de: Zahnpasta  <- CHECK
+
+## WORD: dişi
+[dişi:female] adjective · B1
+  gloss: of the sex that can produce eggs or give birth
+  definition: yumurta oluşturabilen ya da yavru doğurabilen canlıyı anlatan
+  example: Dişi kedi yavrularını bahçeye taşıdı.
+  en: female
+  de: weiblich  <- CHECK
+
+## WORD: dişil
+[dişil:grammatical_feminine] adjective · B2
+  gloss: belonging to the feminine gender in grammar
+  definition: bazı dillerde kadın cinsiyetini gösteren dil bilgisi grubuna ait
+  example: Bu dilde bazı isimler dişil kabul edilir.
+  en: feminine
+  de: feminin   | alternatives: weiblich  <- CHECK
+
+## WORD: dişli
+[dişli:having_teeth] adjective · B2
+  gloss: having teeth or fitted with gears
+  definition: üzerinde hareket aktaran çıkıntılar bulunan
+  example: Bu makinenin dişli çarkları düzenli olarak yağlanmalı.
+  en: toothed   | alternatives: geared
+  de: gezahnt   | alternatives: verzahnt  <- CHECK
+[dişli:gear_wheel] noun · B2
+  gloss: a toothed wheel that transfers motion in a machine
+  definition: makinede hareketi aktaran, çevresi çıkıntılı tekerlek
+  example: Saatçi bozulan dişliyi yenisiyle değiştirdi.
+  en: gear   | alternatives: cog
+  de: Zahnrad  <- CHECK
+[dişli:formidable] adjective · B2
+  gloss: strong or difficult to deal with, especially as an opponent
+  definition: karşısındakine üstünlük sağlayan, güçlü ve zorlu
+  example: Bu turnuvada çok dişli rakiplerle karşılaşacağız.
+  en: formidable   | alternatives: tough
+  de: stark   | alternatives: gefährlich / ernstzunehmend  <- CHECK
+
+## WORD: dişçi
+[dişçi:dentist] noun · A2
+  gloss: a person whose job is treating people's teeth
+  definition: ağız sağlığı sorunlarını inceleyip tedavi eden sağlık çalışanı
+  example: Yarın dişçiye gidip muayene olacağım.
+  en: dentist
+  de: Zahnarzt   | alternatives: Zahnärztin  <- CHECK
+
+## WORD: dobra
+[dobra:frank_outspoken] adjective · B2
+  gloss: speaking honestly and directly, without hiding anything
+  definition: düşüncelerini ve duygularını saklamadan, doğrudan söyleyen
+  example: Dobra yorumunu herkes dikkatle dinledi.
+  en: frank   | alternatives: outspoken
+  de: offen   | alternatives: direkt / geradeheraus  <- CHECK
+
+## WORD: doksan
+[doksan:number_ninety] numeral · A1
+  gloss: the number 90
+  definition: yüzden on eksik olan sayı
+  example: Bu kitabın fiyatı doksan lira.
+  en: ninety
+  de: neunzig  <- CHECK
+
+## WORD: doktor
+[doktor:medical_doctor] noun · A1
+  gloss: a person trained to treat sick people
+  definition: hasta insanlara yardım eden ve onları iyileştiren sağlık çalışanı
+  example: Doktor bugün annemi muayene etti.
+  en: doctor
+  de: Arzt  <- CHECK
+[doktor:academic_title] noun · B1
+  gloss: a person holding a doctorate; a university title
+  definition: en yüksek akademik dereceyi almış olan kişi
+  example: Kongrede konuşan doktor, araştırmasını anlattı.
+  en: doctor
+  de: Doktor  <- CHECK
+
+## WORD: doktora
+[doktora:doctorate_degree] noun · B1
+  gloss: the highest university degree, awarded after postgraduate research
+  definition: üniversitede en yüksek seviyede verilen akademik derece
+  example: Doktorasını bitirdikten sonra üniversitede ders vermeye başladı.
+  en: doctorate   | alternatives: PhD
+  de: Doktorgrad   | alternatives: Promotion  <- CHECK
+
+## WORD: doktrin
+[doktrin:set_of_beliefs] noun · C1
+  gloss: a set of principles or beliefs forming a system of ideas
+  definition: bir düşünce alanında benimsenen temel ilke ve inançların bütünü
+  example: Bu doktrin, ülkedeki eğitim tartışmalarını uzun süre etkiledi.
+  en: doctrine   | alternatives: ideology
+  de: Doktrin   | alternatives: Lehre  <- CHECK
+
+## WORD: doku
+[doku:texture] noun · B1
+  gloss: the way a surface or material feels or looks
+  definition: bir yüzeyin görünüşü veya ele verdiği his
+  example: Bu kumaşın yumuşak dokusu çok hoşuma gitti.
+  en: texture
+  de: Textur   | alternatives: Struktur  <- CHECK
+[doku:tissue_biology] noun · B2
+  gloss: a group of cells forming part of a living body
+  definition: canlı bir bedende aynı işi yapan hücrelerin oluşturduğu bölüm
+  example: Doktor, alınan örneğin sağlıklı doku olduğunu söyledi.
+  en: tissue
+  de: Gewebe  <- CHECK
+
+## WORD: dokuma
+[dokuma:woven_fabric] noun · B2
+  gloss: cloth made by interlacing threads on a loom
+  definition: tezgâhta iplerin birbirinin altından ve üstünden geçirilmesiyle yapılan kumaş
+  example: Bu köyde el yapımı dokuma çok meşhur.
+  en: woven fabric   | alternatives: textile
+  de: Gewebe   | alternatives: Webstoff / Stoff  <- CHECK
+[dokuma:woven] adjective · B2
+  gloss: made by weaving threads together
+  definition: ipliklerin birbirinin altından ve üstünden geçirilerek yapılmış
+  example: Salonda el yapımı dokuma bir halı var.
+  en: woven
+  de: gewebt  <- CHECK
+
+## WORD: dokunaklı
+[dokunaklı:emotionally_moving] adjective · B1
+  gloss: arousing strong feelings of sadness or sympathy; touching
+  definition: insanda üzüntü veya acıma duygusu uyandıran
+  example: Filmin sonundaki sahne çok dokunaklıydı.
+  en: moving   | alternatives: touching / poignant
+  de: bewegend   | alternatives: ergreifend / rührend  <- CHECK
+
+## WORD: dokunaç
+[dokunaç:animal_tentacle] noun · B2
+  gloss: a long flexible arm of an octopus, squid or similar animal
+  definition: ahtapot gibi deniz canlılarının uzun ve esnek kollarından her biri
+  example: Ahtapot, kayalıkların arasına uzun bir dokunaç uzattı.
+  en: tentacle
+  de: Tentakel  <- CHECK
+
+## WORD: dokunmak
+[dokunmak:touch_physically] verb · A1
+  gloss: to put your hand or body in contact with something
+  definition: elini veya bedenini bir şeye değdirmek
+  example: Sıcak sobaya sakın elinle dokunma.
+  en: to touch
+  de: berühren   | alternatives: anfassen  <- CHECK
+[dokunmak:affect_emotionally] verb · B1
+  gloss: to move someone emotionally; to affect someone's feelings
+  definition: bir sözle birinin içinde güçlü duygular oluşturmak
+  example: Annesinin sözleri ona çok dokundu.
+  en: to touch   | alternatives: to move / to affect
+  de: berühren   | alternatives: treffen / bewegen  <- CHECK
+[dokunmak:upset_or_harm] verb · B1
+  gloss: to affect someone unpleasantly or make them feel hurt
+  definition: birini söz veya davranışla incitmek
+  example: Şakamın ona bu kadar dokunacağını düşünmemiştim.
+  en: to hurt   | alternatives: to upset
+  de: verletzen   | alternatives: kränken  <- CHECK
+[dokunmak:be_relevant_to] verb · B2
+  gloss: to concern or relate to someone or something
+  definition: bir kişi veya konuyla bağlantılı olmak, onu kapsamak
+  example: Yeni düzenleme küçük işletmelere de dokunuyor.
+  en: to affect   | alternatives: to concern / to relate to
+  de: betreffen  <- CHECK
+
+## WORD: dokunmatik
+[dokunmatik:touch_sensitive] adjective · B2
+  gloss: responding to touch, as a screen or device
+  definition: parmakla temas ettiğinde çalışan, tepki veren
+  example: Yeni telefonumun dokunmatik ekranı çok hızlı tepki veriyor.
+  en: touch-sensitive
+  de: berührungsempfindlich  <- CHECK
+
+## WORD: dokunuş
+[dokunuş:physical_touch] noun · A2
+  gloss: the act or feeling of making physical contact
+  definition: bir şeye elle hafifçe değme veya değme hissi
+  example: Bebeğin yumuşak dokunuşu beni çok mutlu etti.
+  en: touch
+  de: Berührung   | alternatives: Kontakt  <- CHECK
+[dokunuş:distinctive_flourish] noun · B2
+  gloss: a distinctive addition that gives something a particular style
+  definition: bir şeye özel bir tarz katan küçük ve farklı ayrıntı
+  example: Perdelerdeki mavi çizgiler odaya hoş bir dokunuş kattı.
+  en: touch   | alternatives: flourish
+  de: Note   | alternatives: Akzent  <- CHECK
+
+## WORD: dokuz
+[dokuz:number_nine] numeral · A1
+  gloss: the number 9
+  definition: sekizden sonra ve ondan önce gelen sayı
+  example: Bugün saat dokuzda derse başlayacağız.
+  en: nine
+  de: neun  <- CHECK
+
+## WORD: dokuzuncu
+[dokuzuncu:ordinal_ninth] numeral · A2
+  gloss: coming after the eighth in a series; the number 9 in order
+  definition: sırada sekizinciden hemen sonra gelen
+  example: Sınıfta dokuzuncu sırada oturuyorum.
+  en: ninth
+  de: neunte  <- CHECK
+
+## WORD: doküman
+[doküman:document_file] noun · B1
+  gloss: a written or electronic file containing information
+  definition: bilgi içeren yazılı veya elektronik dosya
+  example: Bu dokümanı yazdırıp müdüre götürdüm.
+  en: document
+  de: Dokument   | alternatives: Datei  <- CHECK
+
+## WORD: dolamak
+[dolamak:wrap_around] verb · B2
+  gloss: to wind or wrap something around something else
+  definition: bir şeyi başka bir şeyin çevresine sarmak veya etrafına geçirmek
+  example: Boynuma kalın bir atkı doladım.
+  en: to wrap   | alternatives: to wind
+  de: wickeln  <- CHECK
+[dolamak:go_around] verb · B2
+  gloss: to go around or make a detour around something
+  definition: bir engelin çevresinden geçerek yoluna devam etmek
+  example: Gölü dolayarak karşıdaki köye ulaştık.
+  en: to go around   | alternatives: to detour around
+  de: umgehen  <- CHECK
+
+## WORD: dolandırıcı
+[dolandırıcı:swindler] noun · B2
+  gloss: a person who cheats others to get their money
+  definition: başkalarını kandırarak parasını alan kişi
+  example: Polis, mahallede insanları kandıran dolandırıcıyı yakaladı.
+  en: fraudster   | alternatives: swindler / con artist
+  de: Betrüger   | alternatives: Schwindler  <- CHECK
+
+## WORD: dolanmak
+[dolanmak:go_around] verb · B2
+  gloss: to move in a circle or by a roundabout route
+  definition: bir yerin çevresini izleyerek ilerlemek
+  example: Bisikletle meydanın çevresinde dolandık.
+  en: to go around   | alternatives: to circle
+  de: herumfahren   | alternatives: umfahren  <- CHECK
+[dolanmak:wander_around] verb · B2
+  gloss: to walk or move around without a fixed destination
+  definition: belirli bir yere gitmeden çevrede amaçsızca gezmek
+  example: Akşam yemeğinden sonra sahilde biraz dolandık.
+  en: to wander   | alternatives: to stroll
+  de: herumwandern   | alternatives: umherstreifen  <- CHECK
+[dolanmak:wrap_around] verb · B2
+  gloss: to wind or become tangled around something
+  definition: bir şeyin çevresine sarılmak veya ona karışıp düğümlenmek
+  example: İnce kablo ayağıma dolandı, düşüyordum.
+  en: to wrap around
+  de: sich schlingen   | alternatives: sich wickeln  <- CHECK
+
+## WORD: dolap
+[dolap:cupboard_cabinet] noun · A2
+  gloss: a piece of furniture with doors and shelves for storing things
+  definition: eşya koymak için kapakları ve rafları olan mobilya
+  example: Bardakları mutfaktaki dolaba yerleştirdim.
+  en: cupboard   | alternatives: cabinet
+  de: Schrank  <- CHECK
+[dolap:wardrobe_closet] noun · A2
+  gloss: a tall cupboard for hanging clothes in
+  definition: giysileri askıya asarak saklamak için kullanılan uzun eşya
+  example: Kışlık montları üst raftaki dolaba koydum.
+  en: wardrobe   | alternatives: closet
+  de: Kleiderschrank   | alternatives: Schrank  <- CHECK
+
+## WORD: dolar
+[dolar:currency_dollar] noun · A1
+  gloss: the unit of money used in the US and some other countries
+  definition: ABD'de ve bazı ülkelerde kullanılan para birimi
+  example: Bu kitap on dolara satılıyor.
+  en: dollar
+  de: Dollar  <- CHECK
+
+## WORD: dolay
+[dolay:surroundings] noun · B2
+  gloss: the area or environment around something
+  definition: bir yerin yakınında bulunan alan
+  example: Kaza, şehrin dolaylarında meydana geldi.
+  en: surroundings   | alternatives: vicinity
+  de: Umgebung   | alternatives: Umkreis  <- CHECK
+
+## WORD: dolayı
+[dolayı:because_of] preposition · A2
+  gloss: as a result of; due to (used with ablative)
+  definition: bir şeyin etkisiyle, onun sonucunda
+  example: Yoğun yağmurdan dolayı maç ertelendi.
+  en: because of   | alternatives: due to
+  de: wegen   | alternatives: aufgrund  <- CHECK
+
+## WORD: dolayısıyla
+[dolayısıyla:consequently] adverb · B1
+  gloss: as a result of that; for that reason
+  definition: bu nedenle, önceki bir durumun sonucu olarak
+  example: Otobüsü kaçırdım, dolayısıyla derse geç kaldım.
+  en: consequently   | alternatives: therefore / as a result
+  de: folglich   | alternatives: deshalb / daher  <- CHECK
+[dolayısıyla:because_of] adverb · B2
+  gloss: as a result of a particular event or circumstance
+  definition: bir olay veya özel gün nedeniyle, onun vesilesiyle
+  example: Bayram dolayısıyla okullar üç gün tatil.
+  en: because of   | alternatives: due to
+  de: wegen   | alternatives: aufgrund / infolge  <- CHECK
+
+## WORD: dolaşmak
+[dolaşmak:walk_around] verb · A2
+  gloss: to walk or travel around without a fixed destination
+  definition: belirli bir yere gitmeden bir süre yürümek
+  example: Akşam sahilde dolaşmayı seviyoruz.
+  en: to wander   | alternatives: to stroll / to walk around / to roam
+  de: herumgehen   | alternatives: umhergehen  <- CHECK
+[dolaşmak:circulate] verb · B1
+  gloss: to move around within an area or system
+  definition: bir alan ya da sistem içinde hareket edip durmak
+  example: Kan, damarlarımızda sürekli dolaşır.
+  en: to circulate   | alternatives: to move around
+  de: zirkulieren   | alternatives: kreisen  <- CHECK
+
+## WORD: dolaşım
+[dolaşım:blood_circulation] noun · B1
+  gloss: the movement of blood around the body
+  definition: kanın vücudun her yerine gidip geri gelmesi
+  example: Doktor dolaşımını kontrol etmek için tansiyonunu ölçtü.
+  en: circulation
+  de: Blutkreislauf   | alternatives: Kreislauf  <- CHECK
+
+## WORD: doldurmak
+[doldurmak:fill_container] verb · A2
+  gloss: to make something full, put something into a container
+  definition: bir kabın içine boş yer bırakmayacak kadar madde koymak
+  example: Sürahiyi taze suyla doldurdum.
+  en: to fill
+  de: füllen  <- CHECK
+[doldurmak:complete_form] verb · A2
+  gloss: to write the required information on a form or document
+  definition: bir belgeye istenen bilgileri yazmak
+  example: Başvuru formunu mavi kalemle doldurdum.
+  en: to fill in   | alternatives: to fill out
+  de: ausfüllen  <- CHECK
+[doldurmak:occupy_time_space] verb · B1
+  gloss: to occupy a period of time or a space
+  definition: bir yerde ya da belli bir süre boyunca yer almak
+  example: Toplantı bütün sabahımızı doldurdu.
+  en: to fill   | alternatives: to take up
+  de: ausfüllen   | alternatives: beanspruchen / füllen  <- CHECK
+
+## WORD: dolgu
+[dolgu:dental_filling] noun · B1
+  gloss: material put into a hole in a tooth by a dentist
+  definition: dişteki çürük nedeniyle açılan yeri kapatmak için kullanılan madde
+  example: Dişçim geçen hafta dolgu yaptı.
+  en: filling
+  de: Füllung  <- CHECK
+[dolgu:material_filling] noun · B2
+  gloss: material used to fill a hole, gap or cavity
+  definition: bir boşluğu veya çukuru kapatmaya yarayan madde
+  example: Duvarın çatlağına dolgu malzemesi sürdük.
+  en: filler   | alternatives: filling
+  de: Füllmaterial   | alternatives: Füllmasse  <- CHECK
+
+## WORD: dolgun
+[dolgun:full_plump] adjective · B2
+  gloss: round and full in shape, especially of a body or face
+  definition: yuvarlak ve etli görünen; özellikle yüz ya da beden için
+  example: Yeni beslenme düzeniyle yüzü daha dolgun görünüyor.
+  en: full   | alternatives: plump
+  de: rund   | alternatives: voll  <- CHECK
+[dolgun:well_paid] adjective · B2
+  gloss: of a job or salary: paying well, generous
+  definition: bir işin veya ücretin çok para getiren, yüksek gelirli olması
+  example: Bu şirkette dolgun bir maaşla çalışıyor.
+  en: well-paid   | alternatives: generous
+  de: gut bezahlt  <- CHECK
+[dolgun:rich_resonant] adjective · B2
+  gloss: having a deep, rich, resonant sound
+  definition: sesi derin, güçlü ve tok olan
+  example: Sunucunun dolgun sesi salonda herkes tarafından duyuldu.
+  en: rich   | alternatives: resonant / full
+  de: volltönend   | alternatives: sonor / klangvoll  <- CHECK
+
+## WORD: dolma
+[dolma:stuffed_dish] noun · B1
+  gloss: a dish of vegetables or leaves filled with rice or meat
+  definition: içine pirinç veya et konan sebze ya da yaprak yemeği
+  example: Akşam yemeğinde annem zeytinyağlı dolma yaptı.
+  en: stuffed vegetables   | alternatives: dolma
+  de: Dolma   | alternatives: gefülltes Gemüse  <- CHECK
+
+## WORD: dolmak
+[dolmak:become_full] verb · A1
+  gloss: to become full, to fill up with something
+  definition: içine bir şey girerek kapasitesinin tamamına ulaşmak
+  example: Yağmur yağınca kova suyla doldu.
+  en: to fill   | alternatives: to fill up / to become full
+  de: sich füllen   | alternatives: voll werden  <- CHECK
+[dolmak:time_elapse] verb · A2
+  gloss: of time, to be completed or reach a limit
+  definition: belirli bir süre sona ermek
+  example: Toplantı için ayrılan süre doldu.
+  en: to be up   | alternatives: to run out / to expire
+  de: ablaufen   | alternatives: verstreichen / enden  <- CHECK
+
+## WORD: dolu
+[dolu:full_not_empty] adjective · A1
+  gloss: containing as much as possible; not empty
+  definition: içinde boş yer kalmayacak kadar çok şey bulunan
+  example: Bardak ağzına kadar sütle dolu.
+  en: full
+  de: voll  <- CHECK
+[dolu:hail_weather] noun · A2
+  gloss: frozen rain that falls as small ice balls
+  definition: gökten küçük buz parçaları hâlinde yağan yağış
+  example: Dolu başlayınca arabayı garaja çektik.
+  en: hail
+  de: Hagel  <- CHECK
+
+## WORD: dolum
+[dolum:filling_up] noun · B2
+  gloss: the act or amount of filling a container or space
+  definition: bir kaba sıvı ya da başka bir maddenin tamamen konulması
+  example: Deponun dolum işlemi sabah erken saatlerde başladı.
+  en: filling
+  de: Befüllung   | alternatives: Füllung  <- CHECK
+
+## WORD: dolunay
+[dolunay:full_moon] noun · B1
+  gloss: the phase of the moon when its whole disc is lit
+  definition: gökyüzündeki uydumuzun tam yuvarlak ve parlak göründüğü evre
+  example: Bu gece dolunay çok parlak görünüyor.
+  en: full moon
+  de: Vollmond  <- CHECK
+
+## WORD: dolusu
+[dolusu:full_of] adjective · A1
+  gloss: a full amount of something, as in 'a glassful'
+  definition: bir kabın içine sığan miktarın tamamı
+  example: Bir bardak dolusu su içtim.
+  en: full
+  de: voll  <- CHECK
+
+## WORD: doluşmak
+[doluşmak:crowd_together] verb · B2
+  gloss: to gather or crowd together in large numbers in one place
+  definition: çok sayıda kişinin aynı yerde bir araya gelmek
+  example: Otobüs gelince herkes kapıya doluştu.
+  en: to crowd   | alternatives: to flock / to gather
+  de: sich drängen   | alternatives: sich scharen  <- CHECK
+
+## WORD: domates
+[domates:tomato_fruit] noun · A1
+  gloss: the red round fruit eaten in salads or cooked
+  definition: salatada çiğ yenen veya yemeklerde pişirilen kırmızı, yuvarlak sebze
+  example: Salataya iki domates doğradım.
+  en: tomato
+  de: Tomate  <- CHECK
+
+## WORD: domino
+[domino:domino_game] noun · B2
+  gloss: a game played with rectangular tiles marked with dots
+  definition: üzerindeki nokta sayıları farklı taşlarla oynanan bir masa oyunu
+  example: Akşam yemeğinden sonra ailece domino oynadık.
+  en: dominoes   | alternatives: domino
+  de: Domino  <- CHECK
+[domino:game_piece] noun · B2
+  gloss: a small flat tile marked with dots, used to play dominoes
+  definition: üzerinde noktalar bulunan ve taşlarla oynanan oyunda kullanılan küçük, yassı parça
+  example: Eksik domino yüzünden oyunu tamamlayamadık.
+  en: domino
+  de: Dominostein  <- CHECK
+
+## WORD: domuz
+[domuz:pig_animal] noun · A1
+  gloss: a farm animal with a snout, kept for its meat
+  definition: burnu uzun olan ve eti için çiftlikte beslenen bir hayvan
+  example: Çiftlikteki domuz çamurda oynuyor.
+  en: pig
+  de: Schwein  <- CHECK
+
+## WORD: domuz eti
+[domuz eti:pork_meat] noun · A2
+  gloss: the meat of a pig, eaten as food
+  definition: burnu yassı bir çiftlik hayvanından elde edilen yiyecek
+  example: Bazı ülkelerde domuz eti çok yaygın bir yiyecektir.
+  en: pork
+  de: Schweinefleisch  <- CHECK
+
+## WORD: don
+[don:frost] noun · A2
+  gloss: a thin layer of ice that forms on surfaces when it is very cold
+  definition: çok soğuk havada yüzeylerde oluşan ince buz tabakası
+  example: Sabah bahçedeki çiçeklerin üzerinde don vardı.
+  en: frost
+  de: Frost  <- CHECK
+[don:underwear] noun · A2
+  gloss: a piece of clothing worn under other clothes
+  definition: başka giysilerin altına giyilen iç giysi
+  example: Spor yaparken rahat bir don giyiyorum.
+  en: underwear
+  de: Unterhose   | alternatives: Unterwäsche  <- CHECK
+
+## WORD: donanım
+[donanım:computer_hardware] noun · B1
+  gloss: the physical parts and equipment of a computer
+  definition: bilgisayarı oluşturan ve dokunulabilen parçaların tümü
+  example: Yeni bilgisayarın donanımı oldukça güçlü.
+  en: hardware
+  de: Hardware  <- CHECK
+[donanım:equipment_gear] noun · B1
+  gloss: the equipment or gear needed for an activity
+  definition: bir etkinliği yapmak için gereken araç ve eşyaların tümü
+  example: Kamp için gerekli donanımı çantama yerleştirdim.
+  en: equipment   | alternatives: gear
+  de: Ausrüstung   | alternatives: Ausstattung  <- CHECK
+
+## WORD: donatmak
+[donatmak:equip_furnish] verb · B2
+  gloss: to supply with equipment, tools or necessary items
+  definition: gerekli araç gereç ve malzemeyi sağlamak
+  example: Okul yönetimi yeni sınıfı bilgisayarlarla donattı.
+  en: to equip   | alternatives: to furnish
+  de: ausstatten  <- CHECK
+[donatmak:decorate_adorn] verb · B2
+  gloss: to decorate or adorn something with ornaments
+  definition: bir yeri ya da nesneyi süs eşyalarıyla güzel hâle getirmek
+  example: Evi bayram için renkli ışıklarla donattılar.
+  en: to decorate   | alternatives: to adorn
+  de: schmücken   | alternatives: verzieren / dekorieren  <- CHECK
+
+## WORD: dondurma
+[dondurma:ice_cream] noun · A1
+  gloss: a sweet frozen dessert made from milk and sugar
+  definition: süt ve şekerle yapılan soğuk, tatlı yiyecek
+  example: Yazın parkta dondurma yemek çok güzeldi.
+  en: ice cream
+  de: Eis   | alternatives: Speiseeis  <- CHECK
+
+## WORD: dondurmak
+[dondurmak:freeze_make_solid] verb · A2
+  gloss: to make something freeze or turn into ice
+  definition: bir şeyi soğukta buz hâline getirmek
+  example: Sütü dondurmak için buzluğa koy.
+  en: to freeze
+  de: einfrieren  <- CHECK
+[dondurmak:suspend_temporarily] verb · B2
+  gloss: to temporarily stop an account, activity, or process
+  definition: bir işlemi veya etkinliği geçici olarak durdurmak
+  example: Şirket, şüpheli hesapları dondurmak zorunda kaldı.
+  en: to suspend   | alternatives: to freeze
+  de: sperren   | alternatives: einfrieren  <- CHECK
+
+## WORD: dondurulmuş
+[dondurulmuş:frozen] adjective · A2
+  gloss: kept or made solid by being cooled below freezing
+  definition: çok düşük sıcaklıkta katı hâle getirilmiş
+  example: Akşam yemeği için dondurulmuş sebze aldım.
+  en: frozen
+  de: tiefgekühlt   | alternatives: gefroren  <- CHECK
+
+## WORD: donmak
+[donmak:freeze_become_solid] verb · A2
+  gloss: to turn into ice or become hard and solid from cold
+  definition: soğuktan katı ve sert bir duruma gelmek
+  example: Kışın göldeki su tamamen donar.
+  en: to freeze
+  de: gefrieren  <- CHECK
+[donmak:feel_very_cold] verb · A2
+  gloss: to feel extremely cold, to be chilled
+  definition: soğuk nedeniyle çok üşümek
+  example: Bu ince montla dışarıda donuyorum.
+  en: to freeze   | alternatives: to be freezing
+  de: frieren  <- CHECK
+[donmak:become_immobile] verb · B2
+  gloss: to become unable to move or act, often from shock or fear
+  definition: korku veya şaşkınlık yüzünden hareket edemez duruma gelmek
+  example: Kapının arkasındaki sesi duyunca bir an dondu.
+  en: to freeze
+  de: erstarren  <- CHECK
+
+## WORD: donmuş
+[donmuş:frozen_solid] adjective · A2
+  gloss: turned into ice or hardened by cold
+  definition: soğuk nedeniyle katı hâle gelmiş, artık akmayan
+  example: Donmuş gölde çocuklar dikkatle yürüdü.
+  en: frozen
+  de: gefroren   | alternatives: zugefroren  <- CHECK
+[donmuş:stagnant_stuck] adjective · B2
+  gloss: not moving or progressing; halted in place
+  definition: ilerlemesi durmuş ve değişmeden kalmış
+  example: Proje, bütçe sorunu yüzünden aylardır donmuş durumda.
+  en: stalled   | alternatives: stagnant / frozen
+  de: festgefahren   | alternatives: stagnierend / blockiert  <- CHECK
+
+## WORD: donuk
+[donuk:frozen_stiff] adjective · B1
+  gloss: frozen, stiff with cold; not moving
+  definition: soğuk yüzünden sertleşmiş ve hareket edemez hâle gelmiş
+  example: Soğukta kalan ellerim donuk ve hissizdi.
+  en: frozen   | alternatives: stiff / numb
+  de: steif   | alternatives: gefroren / erstarrt  <- CHECK
+[donuk:dull_lifeless] adjective · B1
+  gloss: dull, lifeless, without expression or energy
+  definition: canlılık ve ifade taşımayan, hareketsiz görünen
+  example: Yorgun çocuğun donuk bakışları beni endişelendirdi.
+  en: dull   | alternatives: lifeless
+  de: ausdruckslos   | alternatives: leblos  <- CHECK
+
+## WORD: doping
+[doping:illegal_performance_drug] noun · B2
+  gloss: illegal substances used to improve athletic performance
+  definition: sporcuların yasak yollarla performansını artırmak için kullandığı madde
+  example: Sporcu, doping kullandığı için madalyalarını kaybetti.
+  en: doping
+  de: Doping   | alternatives: Dopingmittel  <- CHECK
+
+## WORD: doruk
+[doruk:summit_peak] noun · B1
+  gloss: the highest point of a mountain or hill
+  definition: bir dağın veya tepenin en yüksek noktası
+  example: Dağcılar sabaha karşı doruğa ulaştı.
+  en: summit   | alternatives: peak
+  de: Gipfel   | alternatives: Spitze  <- CHECK
+[doruk:highest_point] noun · B2
+  gloss: the highest level or peak of something abstract
+  definition: bir gelişmenin ya da başarının ulaşabileceği en yüksek düzey
+  example: Takım bu sezon başarısının doruğuna ulaştı.
+  en: peak   | alternatives: height / pinnacle
+  de: Höhepunkt   | alternatives: Gipfel  <- CHECK
+
+## WORD: dosdoğru
+[dosdoğru:straight_directly] adverb · B2
+  gloss: in a straight line or directly, without turning or detours
+  definition: hiç sapmadan, düz bir çizgi boyunca, dümdüz
+  example: Yolun sonuna kadar dosdoğru yürü, sonra sağa dön.
+  en: straight   | alternatives: straight ahead / directly
+  de: geradeaus   | alternatives: direkt  <- CHECK
+[dosdoğru:truthful_honest] adverb · B2
+  gloss: in a completely honest, truthful, or straightforward way
+  definition: hiçbir şeyi saklamadan veya değiştirmeden, dürüstçe
+  example: Sorunca dosdoğru cevap verdi.
+  en: honestly   | alternatives: truthfully / frankly
+  de: ehrlich   | alternatives: aufrichtig  <- CHECK
+
+## WORD: dost
+[dost:friend] noun · A1
+  gloss: a person you know well and like
+  definition: sevdiğin ve iyi tanıdığın kişi
+  example: En iyi dostumla her gün konuşuruz.
+  en: friend
+  de: Freund  <- CHECK
+[dost:friendly] adjective · B1
+  gloss: friendly, kind and pleasant toward others
+  definition: iyi ilişkiler içinde olan, düşman olmayan
+  example: Dost ülkelerle ticaretimiz her yıl artıyor.
+  en: friendly   | alternatives: allied
+  de: freundlich  <- CHECK
+
+## WORD: dostane
+[dostane:friendly_manner] adverb · B2
+  gloss: in a friendly, kind way
+  definition: karşısındaki kişiye sıcak ve iyi niyetli davranarak
+  example: Komşumuz bize her zaman dostane davranır.
+  en: amicably   | alternatives: cordially
+  de: freundlich  <- CHECK
+
+## WORD: dostluk
+[dostluk:friendship] noun · B1
+  gloss: the relationship between friends
+  definition: iki kişinin birbirine güvenip yakınlık duyduğu ilişki
+  example: Aramızdaki dostluk yıllar geçse de hiç bozulmadı.
+  en: friendship
+  de: Freundschaft  <- CHECK
+
+## WORD: dostça
+[dostça:friendly] adjective · A2
+  gloss: kind and pleasant towards others, like a friend
+  definition: başkalarına karşı iyi ve sıcak davranan
+  example: Toplantıda dostça bir hava vardı.
+  en: friendly
+  de: freundlich   | alternatives: freundschaftlich  <- CHECK
+[dostça:in_a_friendly_way] adverb · B1
+  gloss: in a kind and friendly manner
+  definition: kibar ve içten bir biçimde, arkadaş gibi davranarak
+  example: Komşumuz bizi her zaman dostça karşılar.
+  en: in a friendly way   | alternatives: warmly
+  de: freundlich  <- CHECK
+
+## WORD: dosya
+[dosya:folder_for_documents] noun · A1
+  gloss: a folder or container for keeping papers or documents together
+  definition: kağıtları bir arada tutmaya yarayan kap
+  example: Ödev kâğıtlarını mavi dosyaya koy.
+  en: folder
+  de: Mappe   | alternatives: Ordner  <- CHECK
+[dosya:computer_file] noun · A2
+  gloss: a named document or collection of data stored on a computer
+  definition: bilgisayarda saklanan bilgi veya belge
+  example: Ödevimi bilgisayarda yeni bir dosyaya kaydettim.
+  en: file
+  de: Datei  <- CHECK
+[dosya:case_record] noun · B2
+  gloss: a set of papers about a person or legal case
+  definition: bir kişi ya da dava hakkında toplanmış belgelerin bütünü
+  example: Avukat, müvekkilinin dosyasını mahkemeye sundu.
+  en: file   | alternatives: case file
+  de: Akte   | alternatives: Fallakte / Dossier  <- CHECK
+
+## WORD: dosyalamak
+[dosyalamak:file_documents] verb · C1
+  gloss: to put documents in order in a file or folder
+  definition: belgeleri düzenli bir biçimde klasöre yerleştirmek
+  example: Sınav kâğıtlarını alfabetik sırayla dosyaladık.
+  en: to file
+  de: abheften   | alternatives: ablegen  <- CHECK
+
+## WORD: doymak
+[doymak:be_full_satiated] verb · A2
+  gloss: to feel full after eating or drinking enough
+  definition: yemek veya içecekten sonra açlığı kalmamak
+  example: İki tabak çorba içtim, artık doydum.
+  en: to be full   | alternatives: to feel full
+  de: satt sein   | alternatives: satt werden / sich satt essen  <- CHECK
+[doymak:get_enough_of] verb · B1
+  gloss: to have had enough of something; be satisfied with an amount
+  definition: bir şeyden yeterince alıp daha fazlasına ihtiyaç duymamak
+  example: Bu kadar müzikle bugünlük doydum.
+  en: to have enough
+  de: genug haben  <- CHECK
+
+## WORD: doymaz
+[doymaz:insatiable] adjective · C1
+  gloss: never satisfied, unable to get enough of something
+  definition: aldığı ya da yaşadığı şeyleri hiçbir zaman yeterli bulmayan
+  example: Doymaz merakı yüzünden her konuyu araştırıyor.
+  en: insatiable
+  de: unersättlich  <- CHECK
+[doymaz:greedy] adjective · C1
+  gloss: greedy, always wanting more money or possessions
+  definition: elindekiyle yetinmeyip hep daha fazlasını isteyen
+  example: Doymaz bir tüccar, kazandıkça daha çok kazanmak istiyordu.
+  en: greedy
+  de: gierig   | alternatives: habgierig / unersättlich  <- CHECK
+
+## WORD: doyumsuz
+[doyumsuz:insatiable] adjective · C1
+  gloss: never satisfied, always wanting more
+  definition: istekleri bitmeyen ve sürekli daha fazlasını isteyen
+  example: Doyumsuz hırsı yüzünden hiçbir başarı ona yetmiyor.
+  en: insatiable   | alternatives: greedy
+  de: unersättlich  <- CHECK
+
+## WORD: doyurmak
+[doyurmak:satisfy_hunger] verb · B1
+  gloss: to make someone no longer hungry; to feed fully
+  definition: birinin açlığını giderip tok hale getirmek
+  example: Bu kadar yemek hepimizi doyurmaya yeter.
+  en: to feed   | alternatives: to satisfy / to fill
+  de: sättigen   | alternatives: satt machen  <- CHECK
+[doyurmak:satisfy_desire] verb · B2
+  gloss: to fulfill someone's desire or curiosity
+  definition: birinin merakını veya isteğini tam olarak karşılamak
+  example: Yılda bir kez memlekete gitmek onu doyurmuyordu.
+  en: to satisfy   | alternatives: to fulfill
+  de: befriedigen   | alternatives: erfüllen / stillen  <- CHECK
+
+## WORD: doz
+[doz:measured_amount] noun · B2
+  gloss: a measured amount of medicine or of something given at one time
+  definition: bir seferde verilen ölçülü miktar, özellikle ilaç için
+  example: Doktor günde iki kez bir doz almasını söyledi.
+  en: dose
+  de: Dosis  <- CHECK
+[doz:degree_intensity] noun · B2
+  gloss: the strength or amount of an effect, quality, or activity
+  definition: bir etkinin, özelliğin ya da etkinliğin ne kadar güçlü veya yoğun olduğu
+  example: Bu filmde mizahın dozu tam kararında.
+  en: level   | alternatives: dose / degree / amount
+  de: Maß   | alternatives: Grad / Dosis  <- CHECK
+
+## WORD: dozaj
+[dozaj:measured_amount] noun · C1
+  gloss: the measured amount of a medicine or substance to be taken
+  definition: bir ilacın ya da maddenin alınması gereken ölçülü miktarı
+  example: Doktor, ilacın dozajını yeniden ayarladı.
+  en: dose   | alternatives: dosage
+  de: Dosis   | alternatives: Dosierung  <- CHECK
+[dozaj:intensity_level] noun · C1
+  gloss: the degree or intensity of an effect, quality, or feature
+  definition: bir etkinin ya da özelliğin ne kadar güçlü olduğu
+  example: Bu romanda gerilimin dozajı oldukça iyi ayarlanmış.
+  en: level   | alternatives: degree
+  de: Dosierung   | alternatives: Maß  <- CHECK
+
+## WORD: doçent
+[doçent:associate_professor] noun · B2
+  gloss: academic rank below full professor at a university
+  definition: üniversitede profesörden önce gelen akademik unvana sahip kişi
+  example: Doçent, araştırma sonuçlarını bölüm toplantısında sundu.
+  en: associate professor
+  de: außerordentlicher Professor  <- CHECK
+
+## WORD: doğa
+[doğa:nature_environment] noun · A2
+  gloss: the natural world, plants, animals and landscape
+  definition: bitkileri, hayvanları, suları ve yer şekillerini kapsayan çevrenin bütünü
+  example: Hafta sonu doğada yürüyüş yapmayı çok severiz.
+  en: nature
+  de: Natur  <- CHECK
+[doğa:character_temperament] noun · B2
+  gloss: a person's innate character or temperament
+  definition: bir kişinin kendine özgü karakteri ve mizacı
+  example: Onun sakin doğası sayesinde herkes onu sever.
+  en: nature   | alternatives: temperament
+  de: Natur   | alternatives: Wesen / Charakter  <- CHECK
+
+## WORD: doğal
+[doğal:natural_not_artificial] adjective · A2
+  gloss: existing in nature, not made or caused by people
+  definition: insanlar tarafından yapılmamış veya ortaya çıkarılmamış
+  example: Bu gölde doğal bir ada var.
+  en: natural
+  de: natürlich   | alternatives: naturbelassen  <- CHECK
+
+## WORD: doğalgaz
+[doğalgaz:natural_gas] noun · A2
+  gloss: gas found underground, used as fuel for heating and cooking
+  definition: evleri ısıtmak ve yemek pişirmek için kullanılan yer altı yakıtı
+  example: Kışın doğalgaz faturamız çok yüksek geldi.
+  en: natural gas
+  de: Erdgas  <- CHECK
+
+## WORD: doğan
+[doğan:falcon_bird] noun · B1
+  gloss: a bird of prey, similar to a hawk, with long pointed wings
+  definition: uzun sivri kanatlı, atmaca benzeri yırtıcı bir kuş
+  example: Gökyüzünde süzülen doğanı uzun süre izledik.
+  en: falcon
+  de: Falke  <- CHECK
+
+## WORD: doğaçlama
+[doğaçlama:improvisation] noun · B1
+  gloss: the act of doing or performing something without preparation
+  definition: hazırlık yapmadan, o anda bir şey ortaya koyma
+  example: Tiyatro grubu sahnede doğaçlama yapmayı çok sever.
+  en: improvisation
+  de: Improvisation  <- CHECK
+[doğaçlama:impromptu] adverb · B1
+  gloss: done or said without preparation, on the spur of the moment
+  definition: önceden hazırlık yapmadan, o anda akla geldiği gibi
+  example: Konuşmasını doğaçlama yaptı ve herkesi şaşırttı.
+  en: impromptu   | alternatives: improvised
+  de: spontan   | alternatives: aus dem Stegreif / improvisiert  <- CHECK
+
+## WORD: doğaüstü
+[doğaüstü:supernatural] adjective · B2
+  gloss: beyond the laws of nature; not explainable by nature
+  definition: akla ve bilime sığmayan, olağan kurallarla açıklanamayan
+  example: Köylüler mağarada doğaüstü bir güç olduğuna inanıyor.
+  en: supernatural
+  de: übernatürlich  <- CHECK
+
+## WORD: doğmak
+[doğmak:be_born] verb · A2
+  gloss: to come into life, to be born
+  definition: dünyaya gelmek
+  example: Kardeşim geçen ay doğdu.
+  en: to be born
+  de: geboren werden   | alternatives: zur Welt kommen  <- CHECK
+[doğmak:rise_sun] verb · A2
+  gloss: of the sun or moon, to rise above the horizon
+  definition: ufuk çizgisinin üstünde görünür hâle gelmek
+  example: Yarın güneş saat altıda doğacak.
+  en: to rise
+  de: aufgehen  <- CHECK
+[doğmak:arise] verb · B2
+  gloss: for a situation, idea, or opportunity to come into existence
+  definition: yeni bir durum, düşünce veya fırsat olarak ortaya çıkmak
+  example: Bu konuşmadan yeni bir fikir doğdu.
+  en: to arise   | alternatives: to emerge
+  de: entstehen  <- CHECK
+
+## WORD: doğrama
+[doğrama:chopping_cutting] noun · B1
+  gloss: the act of chopping or cutting something into pieces
+  definition: bir şeyi bıçakla küçük parçalara ayırma işi
+  example: Soğan doğrama sırasında gözlerim yaşardı.
+  en: chopping   | alternatives: cutting
+  de: Hacken   | alternatives: Zerkleinern / Schneiden  <- CHECK
+
+## WORD: doğramak
+[doğramak:cut_into_pieces] verb · B1
+  gloss: to cut food or other material into small pieces
+  definition: bir yiyeceği veya başka bir şeyi küçük parçalara ayırmak
+  example: Salata hazırlarken domatesleri de doğradım.
+  en: to chop   | alternatives: to cut up
+  de: kleinschneiden   | alternatives: zerkleinern / hacken  <- CHECK
+
+## WORD: doğru
+[doğru:correct] adjective · A1
+  gloss: right, accurate, or free from error
+  definition: yanlışı olmayan, gerçeğe uygun olan
+  example: Bu sorunun doğru cevabını biliyorum.
+  en: correct   | alternatives: right
+  de: richtig   | alternatives: korrekt  <- CHECK
+[doğru:straight] adjective · A1
+  gloss: not bent or curved; extending in a straight line
+  definition: kıvrılmadan, bir yönde uzanan
+  example: Defterime uzun, doğru bir çizgi çizdim.
+  en: straight
+  de: gerade  <- CHECK
+[doğru:toward] preposition · A2
+  gloss: in the direction of a place, person, or thing
+  definition: bir yere veya kişiye yönelme anlamı veren söz
+  example: Otobüs şimdi okula doğru gidiyor.
+  en: toward
+  de: in Richtung   | alternatives: zu  <- CHECK
+[doğru:truth] noun · B1
+  gloss: what is true or correct
+  definition: gerçeklerle uyuşan bilgi veya durum
+  example: Mahkemede herkes doğruyu söylemek zorunda.
+  en: truth   | alternatives: the truth
+  de: Wahrheit  <- CHECK
+
+## WORD: doğruca
+[doğruca:straight_directly] adverb · A2
+  gloss: going straight to a place without stopping or turning aside
+  definition: hiçbir yere uğramadan ve sapmadan
+  example: Okuldan çıkınca doğruca eve gittim.
+  en: straight   | alternatives: directly
+  de: direkt   | alternatives: geradewegs  <- CHECK
+
+## WORD: doğrudan
+[doğrudan:direct_straight] adverb · A2
+  gloss: without stopping, detour, or intermediary; straight or direct
+  definition: arada durmadan veya başka bir yere uğramadan
+  example: İşten sonra doğrudan eve gittim.
+  en: straight   | alternatives: directly
+  de: direkt   | alternatives: geradewegs  <- CHECK
+[doğrudan:direct_not_indirect] adjective · B1
+  gloss: not involving an intermediary; immediate or straightforward
+  definition: araya başka bir kişi veya şey girmeden olan
+  example: Bu uçak İstanbul'dan Ankara'ya doğrudan bir sefer yapıyor.
+  en: direct
+  de: direkt   | alternatives: unmittelbar  <- CHECK
+
+## WORD: doğrulamak
+[doğrulamak:verify_confirm] verb · A2
+  gloss: to check or prove that something is true or correct
+  definition: bir bilginin gerçeğe uygun olduğunu inceleyip kesinleştirmek
+  example: Bilet alırken telefon numaramı doğrulamam gerekti.
+  en: to verify   | alternatives: to confirm
+  de: überprüfen   | alternatives: bestätigen / verifizieren  <- CHECK
+
+## WORD: doğrulmak
+[doğrulmak:become_upright] verb · B2
+  gloss: to straighten up or rise from a bent or lying position
+  definition: eğik ya da yatar durumdan dik hale gelmek
+  example: Yerden ağır ağır doğrulup etrafına baktı.
+  en: to get up   | alternatives: to straighten up / to rise
+  de: sich aufrichten   | alternatives: aufstehen / sich erheben  <- CHECK
+
+## WORD: doğrultu
+[doğrultu:direction_line] noun · B1
+  gloss: the line or course along which something points or moves
+  definition: bir şeyin ilerlediği ya da gösterdiği yön
+  example: Bu doğrultuda yürümeye devam edersek köye ulaşırız.
+  en: direction   | alternatives: course
+  de: Richtung   | alternatives: Kurs  <- CHECK
+[doğrultu:alignment_stance] noun · B2
+  gloss: a line of policy or viewpoint that someone follows
+  definition: bir kişinin izlediği düşünce veya karar çizgisi
+  example: Yeni yönetim bu doğrultuda kararlar aldı.
+  en: line   | alternatives: direction / stance / course
+  de: Linie   | alternatives: Richtung / Kurs  <- CHECK
+
+## WORD: doğu
+[doğu:east_direction] noun · A2
+  gloss: the direction where the sun rises; one of the four compass points
+  definition: güneşin sabahları ortaya çıktığı yön; dört ana yönden biri
+  example: Haritada doğu sağ tarafta gösteriliyor.
+  en: east
+  de: Osten  <- CHECK
+[doğu:eastern] adjective · A2
+  gloss: located in or coming from the east
+  definition: ülkenin sabah güneş ışığını ilk alan tarafında bulunan veya o taraftan gelen
+  example: Doğu bölgelerinde kar daha erken yağar.
+  en: eastern
+  de: östlich  <- CHECK
+
+## WORD: doğum
+[doğum:birth_childbirth] noun · A1
+  gloss: the act or moment of a baby being born
+  definition: bir bebeğin dünyaya geldiği an
+  example: Bebeğin doğumundan sonra herkes çok sevindi.
+  en: birth   | alternatives: childbirth
+  de: Geburt  <- CHECK
+
+## WORD: doğum günü
+[doğum günü:birthday] noun · A1
+  gloss: the day each year when someone was born, celebrated as an anniversary
+  definition: kişinin dünyaya geldiği tarihin her yıl kutlandığı özel zaman
+  example: Yarın doğum günüm, akşam pasta yiyeceğiz.
+  en: birthday
+  de: Geburtstag  <- CHECK
+
+## WORD: doğurmak
+[doğurmak:give_birth] verb · B1
+  gloss: to give birth to a baby or young
+  definition: bir bebeği veya yavruyu dünyaya getirmek
+  example: Annem beni bu küçük kasabada doğurmuş.
+  en: to give birth   | alternatives: to bear
+  de: gebären   | alternatives: zur Welt bringen  <- CHECK
+[doğurmak:cause_produce] verb · B2
+  gloss: to cause something to arise or come into being
+  definition: bir şeyin ortaya çıkmasına yol açmak
+  example: Bu sorunlar yeni tartışmalar doğurdu.
+  en: to give rise to   | alternatives: to generate / to produce
+  de: hervorrufen   | alternatives: hervorbringen  <- CHECK
+
+## WORD: doğuştan
+[doğuştan:innate_by_birth] adjective · B2
+  gloss: existing in a person from birth, not learned
+  definition: bir kişide dünyaya geldiği andan itibaren var olan
+  example: Kızında doğuştan gelen bir müzik yeteneği var.
+  en: innate   | alternatives: inborn / natural
+  de: angeboren   | alternatives: von Geburt an  <- CHECK
+
+## WORD: dram
+[dram:drama] noun · B1
+  gloss: a serious play, film, or story, often involving conflict
+  definition: ciddi konuları ve çatışmaları işleyen tiyatro, sinema veya edebiyat eseri
+  example: Bu akşam televizyonda eski bir dram izledik.
+  en: drama
+  de: Drama  <- CHECK
+
+## WORD: drama
+[drama:theatre_genre] noun · B1
+  gloss: a serious play or the genre of serious theatre
+  definition: ciddi konuları işleyen tiyatro türü veya böyle bir oyun
+  example: Bu akşam sahnede yeni bir drama izleyeceğiz.
+  en: drama   | alternatives: play
+  de: Drama   | alternatives: Schauspiel  <- CHECK
+
+## WORD: dramatik
+[dramatik:striking_intense] adjective · B1
+  gloss: sudden and striking, full of tension or emotion
+  definition: ani ve çarpıcı olan, gerginlik veya duygu dolu
+  example: Maçın son dakikaları gerçekten çok dramatik geçti.
+  en: dramatic
+  de: dramatisch   | alternatives: spannend / aufregend  <- CHECK
+
+## WORD: dramatize etmek
+[dramatize etmek:adapt_for_stage] verb · C1
+  gloss: to turn a story or event into a play, film, or dramatic performance
+  definition: bir öyküyü sahnede oynanacak bir esere dönüştürmek
+  example: Yönetmen, bu romanı tiyatro için dramatize etti.
+  en: to dramatize   | alternatives: to adapt
+  de: dramatisieren  <- CHECK
+[dramatize etmek:exaggerate] verb · B2
+  gloss: to make something seem more serious or exciting than it really is
+  definition: bir şeyi olduğundan daha önemli veya heyecanlı göstermek
+  example: Küçük bir sorunu hemen dramatize etmeyi bırak.
+  en: to dramatize   | alternatives: to exaggerate
+  de: dramatisieren   | alternatives: übertreiben  <- CHECK
+
+## WORD: drenaj
+[drenaj:water_drainage] noun · C1
+  gloss: the system or process of removing excess water from land or soil
+  definition: topraktaki fazla suyu bir yerden uzaklaştırma işi veya düzeni
+  example: Tarladaki drenaj sistemi sayesinde su birikmiyor.
+  en: drainage
+  de: Entwässerung   | alternatives: Drainage  <- CHECK
+
+## WORD: dua
+[dua:prayer] noun · B1
+  gloss: words spoken to God, especially a request or thanks
+  definition: kişinin Tanrı'ya yönelttiği istek veya teşekkür sözleri
+  example: Yemekten önce kısa bir dua okudu.
+  en: prayer
+  de: Gebet  <- CHECK
+
+## WORD: dua etmek
+[dua etmek:pray] verb · A1
+  gloss: to speak to God, to say a prayer
+  definition: dilek veya şükür için Tanrı'ya seslenmek
+  example: Her akşam yatmadan önce dua ediyorum.
+  en: to pray
+  de: beten  <- CHECK
+
+## WORD: dublaj
+[dublaj:film_dubbing] noun · B2
+  gloss: replacing a film or show’s original voices with translated recorded voices
+  definition: bir filmdeki konuşmaların başka dilde kaydedilmiş seslerle değiştirilmesi
+  example: Bu dizinin Türkçe dublajı çok başarılı olmuş.
+  en: dubbing   | alternatives: dub
+  de: Synchronisation  <- CHECK
+
+## WORD: duble
+[duble:double_portion] noun · B2
+  gloss: a serving of food or drink twice the normal size
+  definition: normal porsiyonun iki katı büyüklüğünde olan yiyecek veya içecek miktarı
+  example: Misafirler gelince rakıyı duble olarak istedi.
+  en: double   | alternatives: double portion
+  de: Doppelportion   | alternatives: doppelte Portion / Doppelter  <- CHECK
+
+## WORD: dublör
+[dublör:stunt_double] noun · B2
+  gloss: a person who replaces an actor in dangerous scenes
+  definition: tehlikeli sahnelerde oyuncunun yerine geçen kişi
+  example: Filmdeki tehlikeli sahneleri dublör çekti.
+  en: stunt double
+  de: Stuntdouble   | alternatives: Stuntman  <- CHECK
+
+## WORD: dudak
+[dudak:lip_body_part] noun · A2
+  gloss: either of the two soft edges of the mouth
+  definition: ağzın kenarındaki iki yumuşak et parçasından her biri
+  example: Soğukta dudakları hemen kuruyor.
+  en: lip
+  de: Lippe  <- CHECK
+
+## WORD: dul
+[dul:widowed_person] noun · B2
+  gloss: a person whose spouse has died and who has not remarried
+  definition: eşi ölmüş, yeniden evlenmemiş kişi
+  example: Savaştan sonra köyde birçok dul vardı.
+  en: widow   | alternatives: widower
+  de: Witwe  <- CHECK
+[dul:widowed] adjective · B2
+  gloss: having lost a spouse through death
+  definition: eşi ölmüş olan
+  example: Eşi öldükten sonra uzun süre dul yaşadı.
+  en: widowed
+  de: verwitwet  <- CHECK
+
+## WORD: duman
+[duman:smoke] noun · A1
+  gloss: grey gas produced when something burns
+  definition: bir şey yanınca havaya yayılan gri gaz
+  example: Mutfakta yemek yanınca duman çıktı.
+  en: smoke
+  de: Rauch  <- CHECK
+
+## WORD: duman çıkarmak
+[duman çıkarmak:emit_smoke] verb · A2
+  gloss: to produce and release smoke
+  definition: yanan bir şeyden havaya gri gaz salmak
+  example: Bu eski araba çok fazla duman çıkarıyor.
+  en: to emit smoke   | alternatives: to smoke
+  de: qualmen   | alternatives: rauchen / Rauch ausstoßen  <- CHECK
+
+## WORD: durak
+[durak:bus_stop] noun · A1
+  gloss: a place where public transport stops to pick up and drop off passengers
+  definition: otobüslerin yolcu almak ve bırakmak için beklediği yer
+  example: Otobüs gelene kadar durakta bekledim.
+  en: bus stop   | alternatives: stop
+  de: Haltestelle  <- CHECK
+
+## WORD: duraklamak
+[duraklamak:pause_stop] verb · B1
+  gloss: to stop for a short time before continuing
+  definition: devam etmeden önce kısa süreliğine ara vermek
+  example: Yürürken bir an durakladı ve sonra yoluna devam etti.
+  en: to pause
+  de: innehalten  <- CHECK
+
+## WORD: duraksamak
+[duraksamak:hesitate] verb · B1
+  gloss: to pause before acting because of doubt or uncertainty
+  definition: karar veremediği için bir işe başlamadan önce kısa süre beklemek
+  example: İmzayı atmadan önce biraz duraksadı.
+  en: to hesitate
+  de: zögern  <- CHECK
+[duraksamak:pause_briefly] verb · B1
+  gloss: to stop briefly before continuing
+  definition: bir işe devam etmeden önce kısa bir süre ara vermek
+  example: Toplantıda konuşurken duraksadı, sonra cümlesini tamamladı.
+  en: to pause
+  de: innehalten   | alternatives: kurz innehalten / stocken  <- CHECK
+
+## WORD: durağan
+[durağan:static_unchanging] adjective · B2
+  gloss: not changing or moving; staying the same
+  definition: değişmeyen veya hareket etmeyen, hep aynı kalan
+  example: Piyasa uzun süredir durağan bir dönemden geçiyor.
+  en: static   | alternatives: stagnant / unchanging
+  de: statisch   | alternatives: unverändert  <- CHECK
+
+## WORD: durdurmak
+[durdurmak:stop_halt] verb · A1
+  gloss: to cause a person, activity, or moving thing to stop
+  definition: bir kişinin, etkinliğin ya da hareket eden bir şeyin ilerlemesini engellemek
+  example: Polis arabayı yolun ortasında durdurdu.
+  en: to stop   | alternatives: to halt
+  de: anhalten   | alternatives: stoppen / zum Stehen bringen  <- CHECK
+[durdurmak:turn_off_device] verb · A2
+  gloss: to switch off a machine, engine, or device
+  definition: bir makinenin veya aletin çalışmasını sona erdirmek
+  example: Arabayı park edince motoru durdurdu.
+  en: to turn off   | alternatives: to switch off
+  de: abstellen   | alternatives: ausschalten  <- CHECK
+
+## WORD: durgun
+[durgun:calm_still] adjective · A2
+  gloss: quiet and not moving; still (water, air, a person)
+  definition: hareket etmeyen, sakin ve sessiz olan
+  example: Gölün suyu bugün çok durgun görünüyor.
+  en: still   | alternatives: calm / quiet
+  de: ruhig   | alternatives: still  <- CHECK
+[durgun:sluggish_inactive] adjective · B1
+  gloss: not busy or active; slow (business, market, traffic)
+  definition: alışverişin, işlerin veya trafiğin az ve yavaş olduğu
+  example: Kış aylarında pazardaki satışlar genellikle durgun olur.
+  en: slow   | alternatives: sluggish / quiet
+  de: schleppend   | alternatives: flau / träge  <- CHECK
+
+## WORD: durmak
+[durmak:stop_halt] verb · A1
+  gloss: to stop moving or stop doing something
+  definition: hareket etmeyi bırakmak veya bir işi yapmayı kesmek
+  example: Araba kırmızı ışıkta durdu.
+  en: to stop   | alternatives: to halt
+  de: anhalten   | alternatives: stoppen  <- CHECK
+[durmak:stand_be_located] verb · A1
+  gloss: to stand; to be in an upright position or located somewhere
+  definition: bir yerde dik konumda bulunmak
+  example: Yeni lamba köşede duruyor.
+  en: to stand
+  de: stehen  <- CHECK
+[durmak:wait_stay] verb · A2
+  gloss: to stay or wait in a place for a while
+  definition: bir yerde bir süre ayrılmadan beklemek
+  example: Otobüs gelene kadar burada duracağım.
+  en: to wait   | alternatives: to stay
+  de: warten   | alternatives: bleiben  <- CHECK
+[durmak:remain] verb · B1
+  gloss: to continue to be somewhere or in a particular state
+  definition: bir yerde ya da bir hâlde olmayı sürdürmek
+  example: Eski mektuplar hâlâ çekmecede duruyor.
+  en: to stay   | alternatives: to remain
+  de: bleiben  <- CHECK
+
+## WORD: duru
+[duru:clear_pure] adjective · B2
+  gloss: clear, pure, and unclouded, especially of liquid or language
+  definition: içinde kir veya tortu bulunmayan; anlatımı kolay anlaşılan
+  example: Pınarın suyu oldukça duru görünüyordu.
+  en: clear   | alternatives: pure
+  de: klar   | alternatives: rein / ungetrübt  <- CHECK
+
+## WORD: durulamak
+[durulamak:rinse] verb · A2
+  gloss: to wash something quickly with clean water to remove soap or dirt
+  definition: sabunu veya kiri temiz suyla çabucak gidermek
+  example: Bulaşıkları yıkadıktan sonra iyice durula.
+  en: to rinse
+  de: abspülen   | alternatives: spülen  <- CHECK
+
+## WORD: durum
+[durum:situation_state] noun · A2
+  gloss: the way things are at a particular time; circumstances
+  definition: bir şeyin belirli bir zamandaki hâli ve şartları
+  example: Hastanın durumu bugün daha iyi görünüyor.
+  en: situation   | alternatives: condition / state
+  de: Zustand   | alternatives: Lage / Situation  <- CHECK
+
+## WORD: duruşma
+[duruşma:court_hearing] noun · B2
+  gloss: a session in court where a case is examined
+  definition: bir davaya bakmak için mahkemede yapılan toplantı
+  example: Duruşma gelecek hafta salı günü başlayacak.
+  en: hearing   | alternatives: court hearing
+  de: Gerichtsverhandlung   | alternatives: Verhandlung  <- CHECK
+
+## WORD: dut
+[dut:mulberry_fruit] noun · B1
+  gloss: the small sweet fruit of the mulberry tree
+  definition: küçük, tatlı, beyaz ya da siyah renkli bir ağaç meyvesi
+  example: Bahçedeki ağaçtan taze dut topladık.
+  en: mulberry
+  de: Maulbeere  <- CHECK
+
+## WORD: duvar
+[duvar:wall_structure] noun · A1
+  gloss: a vertical structure forming a side of a room or building
+  definition: bir odayı ya da yapıyı çevreleyen dikey yapı
+  example: Odanın duvarına büyük bir resim astık.
+  en: wall
+  de: Wand  <- CHECK
+
+## WORD: duyarlı
+[duyarlı:sensitive_responsive] adjective · B1
+  gloss: quick to notice and respond to feelings or needs; sensitive
+  definition: başkalarının hislerini hemen fark edip önemseyen
+  example: Duyarlı bir arkadaş olduğu için onu çok severim.
+  en: sensitive   | alternatives: considerate
+  de: einfühlsam   | alternatives: sensibel  <- CHECK
+[duyarlı:susceptible_reactive] adjective · B1
+  gloss: easily affected or damaged by something; reactive
+  definition: dış etkilerden kolayca etkilenen veya zarar gören
+  example: Bu bitki soğuk havaya karşı çok duyarlıdır.
+  en: sensitive   | alternatives: susceptible / vulnerable
+  de: empfindlich   | alternatives: anfällig  <- CHECK
+[duyarlı:socially_aware] adjective · B2
+  gloss: showing concern for an issue or the people affected by it
+  definition: toplumsal sorunlara önem veren ve çözüm için çaba gösteren
+  example: Öğrenciler sokak hayvanları için duyarlı bir çalışma başlattı.
+  en: caring   | alternatives: concerned / socially conscious
+  de: engagiert  <- CHECK
+
+## WORD: duygu
+[duygu:emotion_feeling] noun · A1
+  gloss: a feeling such as love, anger or sadness
+  definition: sevgi, öfke ya da üzüntü gibi insanın içinde oluşan durum
+  example: Bazen duygularımı anlatmakta zorlanıyorum.
+  en: emotion   | alternatives: feeling
+  de: Gefühl   | alternatives: Emotion  <- CHECK
+
+## WORD: duygulanmak
+[duygulanmak:be_moved_emotionally] verb · B2
+  gloss: to feel strong emotion, be touched or moved
+  definition: bir olay veya söz karşısında içi dolup güçlü bir his yaşamak
+  example: Eski fotoğrafları görünce hepimiz çok duygulandık.
+  en: to be moved   | alternatives: to be touched
+  de: gerührt sein   | alternatives: bewegt sein  <- CHECK
+
+## WORD: duygun
+[duygun:emotional] adjective · C1
+  gloss: easily affected by emotions; sensitive
+  definition: sözlerden ve olaylardan kolayca etkilenip güçlü hisler yaşayan
+  example: Eski şarkıları dinleyince çok duygun oluyor.
+  en: emotional   | alternatives: sensitive
+  de: emotional   | alternatives: sensibel / empfindsam  <- CHECK
+
+## WORD: duymak
+[duymak:hear_perceive_sound] verb · A1
+  gloss: to perceive sounds with your ears
+  definition: kulakları kullanarak sesleri algılamak
+  example: Gece bahçeden bir ses duydum.
+  en: to hear
+  de: hören  <- CHECK
+[duymak:learn_hear_news] verb · A2
+  gloss: to learn or receive information, especially news
+  definition: bir olay veya haber hakkında bilgi almak
+  example: Sınav sonucunu yarın duyacağız.
+  en: to hear   | alternatives: to find out / to learn
+  de: erfahren   | alternatives: hören  <- CHECK
+[duymak:feel_emotion] verb · A2
+  gloss: to experience a feeling, need, or emotion
+  definition: bir hissi veya ihtiyacı içinde yaşamak
+  example: Sınavdan önce büyük bir heyecan duydum.
+  en: to feel
+  de: fühlen   | alternatives: verspüren / empfinden  <- CHECK
+
+## WORD: duyu
+[duyu:sensory_faculty] noun · A2
+  gloss: one of the body's abilities to perceive, such as sight or hearing
+  definition: ışık, ses, koku ve tat gibi şeyleri fark etme yeteneği
+  example: Görme, en önemli duyularımızdan biridir.
+  en: sense
+  de: Sinn  <- CHECK
+
+## WORD: duyum
+[duyum:piece_of_information] noun · B1
+  gloss: news or information heard from others, often unconfirmed
+  definition: başkalarından işitilen, doğruluğu kesin olmayan haber
+  example: Köyden gelen duyuma göre yollar kapanmış.
+  en: rumor   | alternatives: hearsay / report / word
+  de: Gerücht   | alternatives: Nachricht / Information  <- CHECK
+[duyum:sensory_perception] noun · B2
+  gloss: a perception received through the senses
+  definition: görme, işitme, koklama, tatma veya dokunmayla elde edilen izlenim
+  example: Bu kumaşın tenimde bıraktığı duyum hoşuma gitti.
+  en: sensation   | alternatives: feeling
+  de: Empfindung   | alternatives: Sinneseindruck  <- CHECK
+
+## WORD: duyurmak
+[duyurmak:announce] verb · B1
+  gloss: to make something known publicly; to announce
+  definition: bir bilgiyi birçok kişiye bildirmek
+  example: Okul, gezi tarihini yarın duyuracak.
+  en: to announce
+  de: bekannt geben   | alternatives: ankündigen  <- CHECK
+
+## WORD: duyuru
+[duyuru:announcement] noun · A2
+  gloss: a public or official notice giving information to people
+  definition: bir konuda herkesi bilgilendirmek için hazırlanan resmî yazı veya ilan
+  example: Okulun duyurusunu panoda gördüm.
+  en: announcement   | alternatives: notice
+  de: Bekanntmachung   | alternatives: Ankündigung / Mitteilung  <- CHECK
+
+## WORD: duş
+[duş:shower_bath] noun · A1
+  gloss: a device that sprays water for washing the body; a wash under it
+  definition: yıkanırken vücuda su püskürten araç
+  example: Duştan sonra temiz kıyafetlerimi giydim.
+  en: shower
+  de: Dusche  <- CHECK
+
+## WORD: duş almak
+[duş almak:take_shower] verb · A2
+  gloss: to wash your body under running water
+  definition: akan suyun altında vücudu temizlemek
+  example: Spor yaptıktan sonra hemen duş alıyorum.
+  en: to shower
+  de: duschen  <- CHECK
+
+## WORD: duş yapmak
+[duş yapmak:take_shower] verb · A2
+  gloss: to wash your body under a shower
+  definition: akan suyun altında yıkanmak
+  example: Spor yaptıktan sonra duş yaparım.
+  en: to shower
+  de: duschen  <- CHECK
+
+## WORD: dâhi
+[dâhi:genius_person] noun · B2
+  gloss: a person with exceptional natural ability or intelligence
+  definition: çok yüksek zekâsı ve doğuştan gelen yeteneği olan kişi
+  example: Bu dâhi, karmaşık sorunları kısa sürede çözüyor.
+  en: genius   | alternatives: prodigy
+  de: Genie  <- CHECK
+[dâhi:brilliant_very_intelligent] adjective · B2
+  gloss: extremely intelligent or talented
+  definition: çok üstün zekâsı ve yeteneği olan
+  example: Bu dâhi çocuk, matematiği herkesten hızlı çözüyor.
+  en: brilliant   | alternatives: genius
+  de: genial   | alternatives: hochbegabt  <- CHECK
+
+## WORD: dâhil
+[dâhil:included] adverb · B1
+  gloss: included in something, part of a group or total
+  definition: bir topluluğun veya sayının içinde olan, içine alınmış
+  example: Vergi dâhil, toplam iki bin lira ödedik.
+  en: included   | alternatives: including
+  de: inklusive   | alternatives: einschließlich  <- CHECK
+
+## WORD: dökmek
+[dökmek:pour_liquid] verb · A2
+  gloss: to make a liquid flow out of a container
+  definition: bir kaptaki sıvıyı dışarı akıtmak
+  example: Suyu bardağına yavaşça dök.
+  en: to pour
+  de: gießen   | alternatives: schütten  <- CHECK
+[dökmek:empty_out] verb · A2
+  gloss: to empty the contents out of something
+  definition: bir kabın içindeki şeyleri dışarı çıkararak onu boş hâle getirmek
+  example: Çantamdaki bütün kitapları masaya döktüm.
+  en: to empty out   | alternatives: to dump
+  de: ausleeren   | alternatives: ausschütten / entleeren  <- CHECK
+[dökmek:shed_tears] verb · B1
+  gloss: to let tears fall; to cry
+  definition: üzüntü veya acıyla gözyaşını akıtmak
+  example: Film bitince herkes gözyaşı döktü.
+  en: to shed   | alternatives: to shed tears
+  de: weinen   | alternatives: vergießen  <- CHECK
+[dökmek:spill] verb · A2
+  gloss: to accidentally let liquid or contents fall out of a container
+  definition: bir kabın içindekileri istemeden dışına akıtmak
+  example: Sütü masaya döktüm, hemen silelim.
+  en: to spill
+  de: verschütten  <- CHECK
+
+## WORD: dökülmek
+[dökülmek:spill_pour_out] verb · A2
+  gloss: to flow or fall out of a container; to be spilled
+  definition: bir kaptan dışarı akıp yere saçılmak
+  example: Süt bardaktan dökülünce masayı sildim.
+  en: to spill   | alternatives: to pour out
+  de: verschüttet werden   | alternatives: auslaufen  <- CHECK
+[dökülmek:fall_off_hair_leaves] verb · A2
+  gloss: to come off and fall, as hair, leaves or teeth
+  definition: saç, yaprak veya diş bulunduğu yerden ayrılıp düşmek
+  example: Sonbaharda ağaçların yaprakları dökülür.
+  en: to fall   | alternatives: to fall out / to fall off
+  de: abfallen   | alternatives: ausfallen  <- CHECK
+
+## WORD: döküm
+[döküm:inventory_list] noun · B2
+  gloss: a detailed list or inventory of items
+  definition: bir yerde bulunan eşyaların ayrıntılı listesi
+  example: Depodaki ürünlerin dökümünü yıl sonunda hazırladık.
+  en: inventory   | alternatives: list / itemized list
+  de: Bestandsliste   | alternatives: Aufstellung  <- CHECK
+[döküm:account_statement] noun · B2
+  gloss: a detailed record of transactions or other information
+  definition: hesap hareketlerinin ayrıntılı biçimde yazıldığı belge
+  example: Bankadan son üç aylık hesap dökümünü istedim.
+  en: statement   | alternatives: account statement
+  de: Aufstellung   | alternatives: Kontoauszug / Auszug  <- CHECK
+
+## WORD: döküntü
+[döküntü:skin_rash] noun · B1
+  gloss: spots or inflammation on the skin
+  definition: deride kızarıklık veya küçük lekeler oluşması
+  example: Alerji yüzünden kolunda kırmızı bir döküntü çıktı.
+  en: rash
+  de: Hautausschlag   | alternatives: Ausschlag  <- CHECK
+[döküntü:debris_remnants] noun · B1
+  gloss: scattered pieces or material left over
+  definition: bir yerden artakalan küçük parçalar ve atık maddeler
+  example: Fırtınadan sonra bahçede bir sürü döküntü vardı.
+  en: debris
+  de: Überreste   | alternatives: Trümmer / Abfälle  <- CHECK
+[döküntü:shabby_dilapidated] adjective · B1
+  gloss: old, worn, and in poor condition
+  definition: eski ve yıpranmış, bakımsız durumda olan
+  example: Bu döküntü binada kimse oturmak istemiyor.
+  en: dilapidated   | alternatives: run-down / shabby
+  de: heruntergekommen   | alternatives: baufällig  <- CHECK
+
+## WORD: döl
+[döl:offspring_progeny] noun · C1
+  gloss: the young produced by a person or animal; offspring
+  definition: bir insanın ya da hayvanın dünyaya getirdiği yavru veya çocuklar
+  example: Bu atın dölleri yarışlarda başarılı oldu.
+  en: offspring   | alternatives: progeny
+  de: Nachkommen   | alternatives: Nachwuchs  <- CHECK
+
+## WORD: döllemek
+[döllemek:fertilize_egg] verb · B2
+  gloss: to fertilize an egg or female animal so it can develop
+  definition: bir yumurtayı erkek hücresiyle birleştirerek gelişmesini sağlamak
+  example: Bazı balıklar yumurtalarını suya bırakıp döller.
+  en: to fertilize
+  de: befruchten  <- CHECK
+
+## WORD: döndürmek
+[döndürmek:rotate] verb · A1
+  gloss: to make something turn or spin around an axis
+  definition: bir şeyi kendi çevresinde çevirmek
+  example: Oyuncak arabayı elimde döndürmek istiyorum.
+  en: to turn   | alternatives: to spin / to rotate
+  de: drehen  <- CHECK
+[döndürmek:send_back_return] verb · A2
+  gloss: to cause someone or something to return to a place
+  definition: birinin ya da bir şeyin geri gelmesini sağlamak
+  example: Kapıdaki görevli bizi girişten geri döndürdü.
+  en: to send back   | alternatives: to return
+  de: zurückschicken   | alternatives: zurückweisen  <- CHECK
+[döndürmek:convert_change] verb · B1
+  gloss: to change something into another form or state
+  definition: bir şeyi başka bir biçime ya da duruma getirmek
+  example: Çocuklar oyun oynarken odayı savaş alanına döndürdü.
+  en: to turn   | alternatives: to turn into / to convert
+  de: verwandeln   | alternatives: umwandeln  <- CHECK
+
+## WORD: dönek
+[dönek:turncoat] adjective · B2
+  gloss: a person who changes sides or loyalties; renegade
+  definition: düşüncesini ya da tarafını sık sık değiştiren kişi
+  example: Herkes onu dönek olarak tanıyordu.
+  en: turncoat
+  de: abtrünnig  <- CHECK
+
+## WORD: dönem
+[dönem:period_of_time] noun · A1
+  gloss: a stretch of time marked by particular events or conditions
+  definition: belirli olayların yaşandığı veya şartların geçerli olduğu zaman aralığı
+  example: Bu dönem herkes için çok yoğun geçti.
+  en: period   | alternatives: time
+  de: Zeit   | alternatives: Zeitraum / Phase / Periode  <- CHECK
+[dönem:school_term] noun · A2
+  gloss: a division of the school or academic year
+  definition: okul yılının ayrıldığı bölümlerden her biri
+  example: Bu dönem matematik dersinde çok çalıştım.
+  en: term   | alternatives: semester
+  de: Halbjahr   | alternatives: Schulhalbjahr / Semester  <- CHECK
+[dönem:era_epoch] noun · B1
+  gloss: a long historical age or era
+  definition: tarihte, kendine özgü olayları ve özellikleri olan uzun zaman
+  example: Bu köprü Osmanlı döneminde yapılmış.
+  en: era   | alternatives: age
+  de: Ära   | alternatives: Epoche / Zeitalter  <- CHECK
+
+## WORD: döner
+[döner:doner_kebab] noun · A2
+  gloss: seasoned meat cooked on a vertical spit, often served in bread
+  definition: dikey bir çubuğa takılıp pişirilen, genelde ekmek arasında yenen et
+  example: Öğle yemeğinde bir porsiyon döner yedik.
+  en: doner kebab   | alternatives: doner
+  de: Döner  <- CHECK
+[döner:rotating] adjective · A2
+  gloss: turning around an axis or point
+  definition: kendi ekseni veya bir nokta çevresinde hareket eden
+  example: Döner sandalyede oturup kitap okudum.
+  en: rotating
+  de: drehbar  <- CHECK
+
+## WORD: döner kavşak
+[döner kavşak:roundabout] noun · A2
+  gloss: a circular junction where roads meet and traffic goes around
+  definition: yolların birleştiği, trafiğin bir daire etrafında aktığı yer
+  example: Araba döner kavşağa girince yavaşladı.
+  en: roundabout
+  de: Kreisverkehr  <- CHECK
+
+## WORD: döngü
+[döngü:cycle_repeating_sequence] noun · B1
+  gloss: a series of events that repeats in the same order
+  definition: aynı olayların aynı sırayla tekrar etmesi
+  example: Bu döngü her yıl yeniden başlıyor.
+  en: cycle   | alternatives: loop
+  de: Zyklus   | alternatives: Kreislauf  <- CHECK
+
+## WORD: dönmek
+[dönmek:return_come_back] verb · A1
+  gloss: to go or come back to a place
+  definition: daha önce bulunduğu yere yeniden gitmek veya gelmek
+  example: Akşam işten eve dönüyorum.
+  en: to return   | alternatives: to come back
+  de: zurückkommen   | alternatives: zurückkehren  <- CHECK
+[dönmek:turn_rotate] verb · A1
+  gloss: to turn around, change direction, or rotate
+  definition: başka bir yöne bakacak biçimde hareket etmek veya kendi çevresinde hareket etmek
+  example: Lütfen kavşakta sağa dön.
+  en: to turn
+  de: abbiegen   | alternatives: sich drehen / wenden  <- CHECK
+[dönmek:become_change_into] verb · B1
+  gloss: to turn into or become something different
+  definition: zamanla başka bir şey olmak veya başka bir duruma geçmek
+  example: Yaz gelince tarlalar yemyeşil bir renge döndü.
+  en: to turn into   | alternatives: to turn / to become
+  de: werden   | alternatives: sich verwandeln  <- CHECK
+
+## WORD: dönük
+[dönük:facing_towards] adjective · B1
+  gloss: turned or directed toward a person, direction, or subject
+  definition: bir kişiye, yöne ya da konuya doğru çevrilmiş
+  example: Bu bölüm çocuklara dönük etkinlikler içeriyor.
+  en: aimed at   | alternatives: directed at / oriented toward
+  de: gerichtet   | alternatives: ausgerichtet  <- CHECK
+
+## WORD: dönüm
+[dönüm:land_area_unit] noun · B2
+  gloss: a unit of land area, about 1000 square metres
+  definition: yaklaşık bin metrekareye eşit olan arazi ölçü birimi
+  example: Köydeki tarlamızın büyüklüğü iki dönüm kadardı.
+  en: decare
+  de: Dekar   | alternatives: Dönüm  <- CHECK
+
+## WORD: dönüşmek
+[dönüşmek:become_transform] verb · A2
+  gloss: to change into something different; to turn into
+  definition: zamanla başka bir şey hâline gelmek
+  example: Eski fabrika zamanla müzeye dönüştü.
+  en: to turn into   | alternatives: to become
+  de: sich verwandeln   | alternatives: werden / sich umwandeln  <- CHECK
+
+## WORD: dönüşüm
+[dönüşüm:transformation] noun · B1
+  gloss: a complete change into a different form or state
+  definition: bir şeyin tamamen başka bir biçime veya duruma geçmesi
+  example: Şirket son yıllarda büyük bir dönüşüm geçirdi.
+  en: transformation   | alternatives: change
+  de: Transformation   | alternatives: Verwandlung / Wandel  <- CHECK
+[dönüşüm:conversion] noun · B2
+  gloss: changing something into another use, form or system
+  definition: bir şeyi başka bir biçime veya sisteme çevirme işi
+  example: Fabrikanın enerji dönüşümü için yeni bir plan hazırlandı.
+  en: conversion   | alternatives: changeover
+  de: Umstellung   | alternatives: Umwandlung  <- CHECK
+
+## WORD: dörder
+[dörder:four_each] numeral · B1
+  gloss: four of something to each person or thing
+  definition: her birine eşit olarak üçten bir fazla düşecek biçimde
+  example: Öğretmen öğrencilere dörder kalem dağıttı.
+  en: four each
+  de: je vier   | alternatives: vier pro Person  <- CHECK
+
+## WORD: dördüncü
+[dördüncü:ordinal_fourth] numeral · A2
+  gloss: the one in position number four in a sequence
+  definition: sırada üçüncüden sonra gelen
+  example: Yarışmada dördüncü olmayı başardı.
+  en: fourth
+  de: vierte  <- CHECK
+
+## WORD: dört
+[dört:number_four] numeral · A1
+  gloss: the number 4
+  definition: üçten sonra gelen sayı
+  example: Masada dört kitap var.
+  en: four
+  de: vier  <- CHECK
+
+## WORD: dörtgen
+[dörtgen:quadrilateral] noun · B2
+  gloss: a flat shape with four straight sides
+  definition: kenar sayısı üçten fazla, beşten az olan kapalı düz şekil
+  example: Bu dörtgenin alanını hesaplamak için ölçülerini kullan.
+  en: quadrilateral
+  de: Viereck  <- CHECK
+
+## WORD: döviz
+[döviz:foreign_currency] noun · B1
+  gloss: money in a foreign currency, such as dollars or euros
+  definition: başka ülkelerin para birimi, örneğin dolar veya avro
+  example: Tatil için biraz döviz almam gerekiyor.
+  en: foreign currency
+  de: Fremdwährung   | alternatives: Devisen  <- CHECK
+
+## WORD: dövmek
+[dövmek:beat_hit] verb · B1
+  gloss: to hit someone or something repeatedly
+  definition: birine veya bir şeye art arda vurmak
+  example: Sinirlenince masayı yumruğuyla dövmeye başladı.
+  en: to beat   | alternatives: to hit / to pound
+  de: schlagen   | alternatives: prügeln  <- CHECK
+[dövmek:pound_crush] verb · B1
+  gloss: to pound or crush something into pieces, as in a mortar
+  definition: bir şeyi havanda ezerek küçük parçalara ayırmak
+  example: Sarımsağı havanda iyice döv.
+  en: to pound   | alternatives: to crush
+  de: zerstoßen  <- CHECK
+[dövmek:forge_metal] verb · B2
+  gloss: to shape metal by hammering it
+  definition: metale çekiçle vurarak ona istediği biçimi vermek
+  example: Demirci, kızgın demiri örsün üstünde saatlerce dövdü.
+  en: to forge   | alternatives: to hammer
+  de: schmieden  <- CHECK
+
+## WORD: dövüş
+[dövüş:fight_combat] noun · A1
+  gloss: a physical fight or combat between people
+  definition: iki veya daha çok kişinin birbirine vurduğu kavga
+  example: İki çocuk arasındaki dövüş uzun sürdü.
+  en: fight   | alternatives: combat
+  de: Kampf   | alternatives: Prügelei  <- CHECK
+
+## WORD: dövüşmek
+[dövüşmek:fight_combat] verb · A1
+  gloss: to use physical force against someone in a fight
+  definition: birine yumruk veya tekme atarak karşılıklı güç kullanmak
+  example: İki sporcu ringde üç dakika dövüştü.
+  en: to fight
+  de: kämpfen  <- CHECK
+
+## WORD: döşek
+[döşek:bed_mattress] noun · B1
+  gloss: a thick soft pad to sleep on, a mattress
+  definition: üzerinde uyumak için yatağa serilen kalın yumuşak şey
+  example: Eski döşeği atıp yerine yenisini aldık.
+  en: mattress
+  de: Matratze  <- CHECK
+
+## WORD: döşeli
+[döşeli:furnished] adjective · B2
+  gloss: having furniture or covering laid out; furnished, upholstered
+  definition: içinde gerekli eşyalar bulunan veya yüzeyi bir malzemeyle kaplanmış
+  example: Döşeli daireyi gelecek hafta kiralayacağız.
+  en: furnished
+  de: möbliert  <- CHECK
+[döşeli:paved] adjective · B2
+  gloss: covered with stones or paving, as a road or floor
+  definition: üzeri taş veya benzeri sert malzemeyle kaplanmış olan
+  example: Köyün yolu artık taşla döşeli.
+  en: paved
+  de: gepflastert  <- CHECK
+
+## WORD: döşeme
+[döşeme:floor] noun · B1
+  gloss: the flat surface you walk on inside a building
+  definition: bir binanın içinde insanların üzerinde yürüdüğü düz yüzey
+  example: Salondaki döşeme yağmurdan sonra ıslandı.
+  en: floor
+  de: Boden   | alternatives: Fußboden  <- CHECK
+[döşeme:flooring] noun · B1
+  gloss: boards or material laid to make a floor
+  definition: bir yere yayılıp üzerine basılan tahta ya da benzeri kaplama
+  example: Ustalar salonun döşemesini dün akşam bitirdi.
+  en: flooring
+  de: Bodenbelag   | alternatives: Fußboden  <- CHECK
+[döşeme:upholstery] noun · B2
+  gloss: the padded covering of furniture or vehicle seats
+  definition: koltuk ve araç koltuklarının üzerine kaplanan yumuşak kaplama
+  example: Eski koltuğun döşemesi yıprandığı için yenilettik.
+  en: upholstery
+  de: Polsterung   | alternatives: Bezug  <- CHECK
+
+## WORD: döşemek
+[döşemek:furnish_equip] verb · B1
+  gloss: to furnish a room or house with furniture
+  definition: bir odayı veya evi mobilyayla hazır hale getirmek
+  example: Yeni evimizi geçen hafta döşedik.
+  en: to furnish   | alternatives: to equip
+  de: einrichten  <- CHECK
+[döşemek:lay_cover_surface] verb · B1
+  gloss: to lay or spread something flat over a surface
+  definition: bir şeyi bir yüzeye düz biçimde sermek veya yerleştirmek
+  example: Salona yeni halı döşedik.
+  en: to lay   | alternatives: to cover
+  de: verlegen   | alternatives: auslegen  <- CHECK
+
+## WORD: düdük
+[düdük:whistle_device] noun · B1
+  gloss: a small device that makes a loud sound when blown
+  definition: ağza alınıp üflenince yüksek ses çıkaran küçük araç
+  example: Hakem maçın sonunda düdüğünü çaldı.
+  en: whistle
+  de: Pfeife   | alternatives: Trillerpfeife  <- CHECK
+
+## WORD: düello
+[düello:formal_duel] noun · B2
+  gloss: a prearranged fight between two people to settle a dispute or defend honor
+  definition: iki kişinin bir anlaşmazlığı çözmek için önceden kararlaştırdığı silahlı karşılaşma
+  example: Eski filmlerde kahramanlar onur için düello yapardı.
+  en: duel
+  de: Duell  <- CHECK
+
+## WORD: düet
+[düet:musical_duet] noun · B1
+  gloss: a piece of music performed by two singers or players
+  definition: iki kişinin birlikte çaldığı veya söylediği müzik parçası
+  example: Konserin sonunda iki sanatçı güzel bir düet söyledi.
+  en: duet
+  de: Duett  <- CHECK
+
+## WORD: dük
+[dük:duke_noble] noun · B2
+  gloss: a nobleman of the highest rank below a prince
+  definition: prensten sonra gelen en yüksek soyluluk unvanına sahip erkek
+  example: Bu eski şatoda yüzyıllar önce bir dük yaşamış.
+  en: duke
+  de: Herzog  <- CHECK
+
+## WORD: dükkan
+[dükkan:shop_store] noun · A1
+  gloss: a place where goods are sold to customers
+  definition: insanların para vererek ürün aldığı yer
+  example: Bu dükkan akşam saat sekizde kapanıyor.
+  en: shop   | alternatives: store
+  de: Geschäft   | alternatives: Laden  <- CHECK
+
+## WORD: dükkân
+[dükkân:shop_store] noun · A1
+  gloss: a small place where goods are sold to customers
+  definition: insanların para vererek yiyecek veya eşya aldığı küçük yer
+  example: Her sabah dükkânı saat dokuzda açıyorum.
+  en: shop   | alternatives: store
+  de: Laden   | alternatives: Geschäft  <- CHECK
+
+## WORD: dümdüz
+[dümdüz:completely_flat] adjective · B1
+  gloss: perfectly flat, level, or smooth, with no bumps
+  definition: hiç çukuru ya da tümseği olmayan, bütünüyle pürüzsüz
+  example: Yeni halının üstü dümdüz, üzerinde rahatça yürüyoruz.
+  en: flat   | alternatives: perfectly flat / level
+  de: eben   | alternatives: völlig flach / glatt  <- CHECK
+[dümdüz:completely_straight] adjective · B1
+  gloss: perfectly straight, without bends or turns
+  definition: hiç eğriliği veya kıvrımı olmayan
+  example: Yol buradan sonra dümdüz devam ediyor.
+  en: straight   | alternatives: perfectly straight
+  de: gerade   | alternatives: kerzengerade  <- CHECK
+
+## WORD: dümen
+[dümen:steering_wheel] noun · B2
+  gloss: the device used to steer a boat or ship
+  definition: gemiyi veya tekneyi yönlendirmeye yarayan araç
+  example: Kaptan dümeni sağa çevirip limana yaklaştı.
+  en: helm   | alternatives: steering wheel
+  de: Steuerrad   | alternatives: Ruder  <- CHECK
+
+## WORD: dün
+[dün:previous_day] adverb · A1
+  gloss: on the day before today
+  definition: bugünden bir önceki gün
+  example: Dün akşam arkadaşlarımla sinemaya gittim.
+  en: yesterday
+  de: gestern  <- CHECK
+[dün:the_past] noun · B2
+  gloss: the past, time gone by
+  definition: geçip bitmiş, artık yaşanmayan zaman
+  example: Dünü değiştiremeyiz ama ondan ders alabiliriz.
+  en: the past   | alternatives: yesterday
+  de: Vergangenheit  <- CHECK
+
+## WORD: dünya
+[dünya:planet_earth] noun · A1
+  gloss: the planet Earth and everything on it
+  definition: üzerinde yaşadığımız gezegen ve onun üstündeki her şey
+  example: Dünyada birçok farklı ülke ve kültür var.
+  en: world
+  de: Welt   | alternatives: Erde  <- CHECK
+
+## WORD: dünya çapında
+[dünya çapında:worldwide] adjective · A2
+  gloss: known or existing all over the world
+  definition: bütün ülkelerde bilinen veya bulunan
+  example: Bu şarkıcı dünya çapında çok seviliyor.
+  en: worldwide
+  de: weltweit  <- CHECK
+
+## WORD: dünyanın her yerinde
+[dünyanın her yerinde:everywhere_worldwide] adverb · A2
+  gloss: in all places around the world
+  definition: bütün ülkelerde ve bölgelerde
+  example: Bu şarkı dünyanın her yerinde çok seviliyor.
+  en: all over the world   | alternatives: everywhere
+  de: weltweit  <- CHECK
+
+## WORD: dünyevi
+[dünyevi:worldly_material] adjective · B2
+  gloss: relating to ordinary material life rather than spiritual matters
+  definition: ruhsal konularla değil, günlük maddi yaşamla ilgili
+  example: Dünyevi kaygılar bazen insanı yoruyor.
+  en: worldly   | alternatives: earthly / material
+  de: weltlich   | alternatives: irdisch / materiell  <- CHECK
+
+## WORD: düpedüz
+[düpedüz:plainly_completely] adverb · B2
+  gloss: in a plain, outright or complete way; simply, downright
+  definition: hiç gizlemeden, tam anlamıyla ve açık biçimde
+  example: Bu davranış düpedüz saygısızlık, kimse böyle konuşmamalı.
+  en: downright   | alternatives: simply / outright
+  de: schlichtweg   | alternatives: geradezu / einfach  <- CHECK
+
+## WORD: dürbün
+[dürbün:optical_instrument] noun · B1
+  gloss: a device with lenses for seeing distant things, like binoculars
+  definition: uzaktaki nesneleri daha büyük ve yakın göstermeye yarayan araç
+  example: Dağdaki kuşları görmek için dürbününü yanına aldı.
+  en: binoculars
+  de: Fernglas  <- CHECK
+
+## WORD: dürmek
+[dürmek:roll_up] verb · B1
+  gloss: to roll something up into a cylinder shape
+  definition: bir şeyi silindir biçimi alacak şekilde yuvarlayıp katlamak
+  example: Piknikten sonra örtüyü dikkatlice dürdük.
+  en: to roll up
+  de: zusammenrollen   | alternatives: aufrollen  <- CHECK
+
+## WORD: dürtmek
+[dürtmek:poke_physically] verb · B2
+  gloss: to push someone or something briefly with a finger or object
+  definition: birine ya da bir şeye parmakla ya da sivri bir şeyle kısa süreli baskı yapmak
+  example: Yanımdaki arkadaşımı dirseğimle hafifçe dürttüm.
+  en: to poke   | alternatives: to prod
+  de: anstupsen   | alternatives: stupsen  <- CHECK
+[dürtmek:urge_to_act] verb · B2
+  gloss: to urge or prompt someone to do something
+  definition: birini bir şey yapmaya teşvik etmek veya cesaretlendirmek
+  example: Arkadaşım beni yeni bir iş başvurusu yapmaya dürttü.
+  en: to prompt   | alternatives: to nudge
+  de: anstupsen   | alternatives: motivieren / anspornen / antreiben  <- CHECK
+
+## WORD: dürtü
+[dürtü:impulse_urge] noun · B1
+  gloss: a strong inner urge or desire to do something
+  definition: bir şeyi yapmak için içten gelen güçlü istek
+  example: Aniden tatlı yeme dürtüsüne engel olamadım.
+  en: urge   | alternatives: impulse
+  de: Drang   | alternatives: Impuls / Verlangen  <- CHECK
+
+## WORD: dürüm
+[dürüm:wrap_roll] noun · A2
+  gloss: a thin flatbread rolled around a filling such as meat and vegetables
+  definition: ince yufkanın içine et veya sebze konarak hazırlanan yiyecek
+  example: Öğle arasında tavuklu dürüm aldım.
+  en: wrap
+  de: Wrap  <- CHECK
+
+## WORD: dürüst
+[dürüst:honest] adjective · B1
+  gloss: telling the truth and not cheating or lying
+  definition: yalan söylemeyen ve kimseyi kandırmayan
+  example: Dürüst satıcı, ürünün kusurunu müşteriye söyledi.
+  en: honest
+  de: ehrlich  <- CHECK
+
+## WORD: dürüst olmayan
+[dürüst olmayan:dishonest] adjective · A2
+  gloss: not truthful; tending to lie or cheat
+  definition: doğruyu söylemeyen veya başkalarını kandıran
+  example: Dürüst olmayan kişilerle iş yapmam.
+  en: dishonest   | alternatives: untruthful / deceitful
+  de: unehrlich   | alternatives: unaufrichtig  <- CHECK
+
+## WORD: düz
+[düz:flat_even] adjective · A2
+  gloss: having a level surface, without bumps or slopes
+  definition: üzerinde çıkıntı veya eğim bulunmayan
+  example: Bu masa düz, tabak sallanmıyor.
+  en: flat   | alternatives: level
+  de: eben   | alternatives: flach  <- CHECK
+[düz:straight_not_curved] adjective · A2
+  gloss: not curved or bent; going in a direct line
+  definition: sağa sola dönmeden ilerleyen
+  example: Bu yoldan düz git, sonra sağa dön.
+  en: straight
+  de: gerade  <- CHECK
+[düz:plain_simple] adjective · B1
+  gloss: simple, without decoration or extras
+  definition: süs veya gereksiz ayrıntı taşımayan, sade
+  example: Toplantıya düz bir gömlekle geldi.
+  en: plain   | alternatives: simple
+  de: schlicht   | alternatives: einfach  <- CHECK
+
+## WORD: düzelmek
+[düzelmek:become_better] verb · A1
+  gloss: to improve, to get better after being bad
+  definition: kötü bir durumdan daha iyi bir duruma geçmek
+  example: Hastanın durumu her gün biraz daha düzeliyor.
+  en: to improve   | alternatives: to get better
+  de: sich bessern   | alternatives: sich verbessern  <- CHECK
+[düzelmek:be_repaired] verb · A2
+  gloss: to become repaired or corrected
+  definition: bozuk olan bir şey artık çalışır duruma gelmek
+  example: Bozulan saatim tamirci sayesinde düzeldi.
+  en: to be fixed   | alternatives: to be repaired / to get fixed
+  de: repariert werden   | alternatives: in Ordnung kommen / behoben werden  <- CHECK
+
+## WORD: düzeltmek
+[düzeltmek:correct_fix] verb · A2
+  gloss: to make something right or free of mistakes
+  definition: yanlış bir şeyi doğru duruma getirmek
+  example: Öğretmen defterimdeki hataları düzeltmiş.
+  en: to correct   | alternatives: to fix
+  de: korrigieren   | alternatives: berichtigen / verbessern  <- CHECK
+[düzeltmek:tidy_arrange] verb · B1
+  gloss: to put things in order or make a place neat
+  definition: dağınık şeyleri yerli yerine koyup düzenli duruma getirmek
+  example: Misafirler gelmeden önce odaları düzeltmek istiyorum.
+  en: to tidy   | alternatives: to straighten up
+  de: aufräumen   | alternatives: in Ordnung bringen / ordnen  <- CHECK
+
+## WORD: düzeltmen
+[düzeltmen:proofreader_editor] noun · C1
+  gloss: a person who checks and corrects texts before publication
+  definition: yayımdan önce metinleri denetleyip hatalarını gideren kişi
+  example: Düzeltmen, makaledeki yazım yanlışlarını tek tek işaretledi.
+  en: proofreader   | alternatives: copy editor
+  de: Korrektor   | alternatives: Lektor  <- CHECK
+
+## WORD: düzen
+[düzen:order_arrangement] noun · A1
+  gloss: the state of things being arranged in an orderly way
+  definition: eşyaların yerli yerinde olduğu durum
+  example: Odasındaki düzen herkesi şaşırttı.
+  en: order   | alternatives: neatness / tidiness
+  de: Ordnung  <- CHECK
+[düzen:system_setup] noun · B1
+  gloss: an organized system or established arrangement
+  definition: işlerin belirli bir plana göre yürümesini sağlayan sistem
+  example: Yeni bir çalışma düzeni kurmak istiyorum.
+  en: system   | alternatives: arrangement / setup
+  de: Ordnung   | alternatives: System  <- CHECK
+
+## WORD: düzenbaz
+[düzenbaz:deceitful_person] adjective · C1
+  gloss: a person who cheats or deceives others; tricky, dishonest
+  definition: başkalarını aldatarak kendi çıkarını sağlayan, hileci kimse
+  example: O düzenbaz adama bir daha asla güvenmem.
+  en: deceitful   | alternatives: dishonest / crooked
+  de: betrügerisch   | alternatives: hinterlistig / unehrlich  <- CHECK
+
+## WORD: düzenek
+[düzenek:apparatus_or_mechanism] noun · B2
+  gloss: an arrangement of parts or equipment designed to perform a function
+  definition: belirli bir işi yapmak için bir araya getirilen araç ve parçalar
+  example: Deney için hazırladığımız düzenek sonunda çalıştı.
+  en: apparatus   | alternatives: setup / mechanism
+  de: Vorrichtung   | alternatives: Mechanismus  <- CHECK

@@ -1,0 +1,1092 @@
+[1] TRANSLATION (tr)  zu (preposition, A1)  towards_direction: in the direction of; toward a place or person
+  definition: in die Richtung von jemandem oder etwas
+  example: Sie geht zu ihrem Freund nach Hause.
+  en: to / towards
+  tr: -e/-a / doğru
+  automatic check problems: none
+  translator A: -e   translator B: -e/-a
+  arbiter: {"primary": "-e/-a", "alternatives": ["doğru"], "confident": true, "reason": "The dative suffix -e/-a is the usual Turkish equivalent for movement toward a person or place; the form varies by vowel harmony."}
+
+[2] GENDER  Angeklagte (noun, B2)  defendant_person: a person accused of a crime in a court case
+  definition: eine Person, der vor Gericht eine Straftat vorgeworfen wird
+  example: Die Angeklagte schwieg während der Verhandlung.
+  en: defendant
+  tr: sanık
+  gender: f
+  automatic check problems: none
+  model gender: f   dictionary/article-count hint: m
+  arbiter: null
+
+[3] CONTENT  Analysis (noun, C1)  detailed_examination: a careful examination of something to understand or explain it
+  definition: sorgfältige Untersuchung von etwas, um es zu verstehen oder zu erklären
+  example: Eine gründliche Analyse des Problems brachte neue Erkenntnisse.
+  en: analysis / examination
+  tr: analiz / inceleme / çözümleme
+  gender: f
+  automatic check problems: example must contain the word 'Analysis' (an inflected form is fine)
+  arbiter: {"accept": false, "definition": "sorgfältige Untersuchung von etwas, um es zu verstehen oder zu erklären", "example": "Eine gründliche Analyse des Problems brachte neue Erkenntnisse.", "form_used": "Analyse", "gender": "f", "confident": false, "reason": "Der angegebene deutsche Begriff „Analysis“ bezeichnet üblicherweise den mathematischen Bereich; für die verlangte Bedeutung lautet das idiomatische Wort „Analyse“. Bitte prüfen, ob das Zielwort geändert werden soll."}
+
+[4] GENDER  Arbeitsbedingung (noun, B2)  working_condition: the circumstances in which someone works, usually plural
+  definition: äußere Umstände, unter denen jemand beruflich tätig ist
+  example: Viele Beschäftigte wünschen sich bessere Arbeitsbedingungen.
+  en: working condition / work condition
+  tr: çalışma koşulları / çalışma koşulu
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: f
+  arbiter: null
+
+[5] GENDER  Band (noun, A2)  book_volume: a single book, especially part of a series
+  definition: ein einzelnes Buch, oft Teil einer Reihe
+  example: Der dritte Band der Geschichte erscheint nächsten Monat.
+  en: volume / book
+  tr: cilt
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[6] GENDER  Basketball (noun, A2)  sport_game: a team sport where players score by throwing a ball through a hoop
+  definition: ein Mannschaftssport, bei dem Spieler einen Ball durch einen hohen Ring werfen
+  example: Nach der Schule spielen wir Basketball auf dem Sportplatz.
+  en: basketball
+  tr: basketbol
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[7] CONTENT  Autofahrer (noun, A2)  car_driver: a person who drives a car
+  definition: eine Person, die ein Auto steuert
+  example: Der Autofahrer wartet geduldig an der roten Ampel.
+  en: driver / motorist / car driver
+  tr: sürücü / araba sürücüsü / otomobil sürücüsü
+  gender: m
+  automatic check problems: definition must not use words from the same word family as 'Autofahrer' (found: auto); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "eine Person, die ein Auto steuert", "example": "Der Autofahrer wartet geduldig an der roten Ampel.", "form_used": "Autofahrer", "gender": "m", "confident": true, "reason": "Die Definition grenzt die Bedeutung auf ein Auto ein und vermeidet „lenkt“; das Beispiel ist natürlich und verwendet das Wort genau einmal."}
+
+[8] GENDER  Band (noun, A1)  music_group: a group of musicians who play together
+  definition: eine Gruppe von Musikern, die zusammen spielt
+  example: Die Band spielt heute Abend in unserem Dorf.
+  en: band
+  tr: müzik grubu / grup
+  gender: f
+  automatic check problems: none
+  model gender: f   dictionary/article-count hint: n
+  arbiter: null
+
+[9] CONTENT  Bauchschmerz (noun, A2)  stomach_pain: pain in the belly or stomach area
+  definition: Schmerz im Bereich von Magen und Darm
+  example: Nach dem vielen Essen hatte ich starke Bauchschmerzen.
+  en: stomachache
+  tr: karın ağrısı
+  gender: m
+  automatic check problems: definition must not use words from the same word family as 'Bauchschmerz' (found: schmerz); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "Schmerz im Bereich von Magen und Darm", "example": "Nach dem vielen Essen hatte ich starke Bauchschmerzen.", "form_used": "Bauchschmerzen", "gender": "m", "confident": true, "reason": "Die Definition grenzt den Ort genauer ein, ohne das Wort oder seine Wortfamilie zu verwenden."}
+
+[10] CONTENT  Balance (noun, B1)  financial_balance: the amount of money remaining in an account
+  definition: der Geldbetrag, der nach Buchungen auf einem Konto verbleibt
+  example: Die App zeigt die Balance nach jeder Buchung sofort an.
+  en: balance
+  tr: bakiye
+  gender: f
+  automatic check problems: none
+  arbiter: {"accept": false, "definition": "der Geldbetrag, der nach Buchungen auf einem Konto verbleibt", "example": "Die App zeigt die Balance nach jeder Buchung sofort an.", "form_used": "Balance", "gender": "f", "confident": false, "reason": "Die Definition und das Beispiel bewahren die angegebene Bedeutung, aber Balance ist dafür im Deutschen unüblich. Die idiomatische Ersetzung durch Kontostand oder Saldo würde das geforderte Stichwort im Beispielsatz entfernen; eine redaktionelle Entscheidung ist nötig."}
+
+[11] GENDER  Braten (noun, B2)  frying_process: the process of cooking food in a pan with heat
+  definition: das Garen von Lebensmitteln in einer Pfanne mit heißem Fett
+  example: Beim Braten sollte die Pfanne nicht zu voll sein.
+  en: frying
+  tr: kızartma
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[12] TRANSLATION (en)  Café (noun, A2)  coffee_house: a place where you can buy coffee and light meals
+  definition: ein Ort, an dem man Kaffee und kleine Speisen kaufen kann
+  example: Wir treffen uns nach der Arbeit im Café.
+  en: café / coffee shop / cafe
+  tr: kafe
+  gender: n
+  automatic check problems: none
+  translator A: café   translator B: café
+  arbiter: {"primary": "café", "alternatives": ["coffee shop"], "confident": true, "reason": "“Café” is a natural English equivalent for a place serving coffee and light meals."}
+
+[13] GENDER  Chili (noun, B2)  chili_dish: a spicy stew made with beans, meat and chili peppers
+  definition: ein scharfes Gericht mit Bohnen, Fleisch und kleinen roten Schoten
+  example: Zum Abendessen kocht mein Vater heute ein scharfes Chili.
+  en: chili / chili con carne
+  tr: acılı fasulye yemeği
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[14] GENDER  Chinese (noun, B1)  chinese_language: the language spoken in China
+  definition: eine Sprache Ostasiens mit zahlreichen regionalen Varianten
+  example: Meine Kollegin lernt seit einem Jahr Chinese.
+  en: Chinese
+  tr: Çince
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[15] CONTENT  Date (noun, A2)  calendar_day: a particular day shown on a calendar
+  definition: ein bestimmter Tag, der im Kalender angegeben ist
+  example: Das Datum unseres Ausflugs steht schon im Kalender.
+  en: date
+  tr: tarih
+  gender: n
+  automatic check problems: example must contain the word 'Date' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein bestimmter Tag, der im Kalender angegeben ist", "example": "Das Datum unseres Ausflugs steht schon im Kalender.", "form_used": "Datum", "gender": "n", "confident": true, "reason": "„Datum“ bezeichnet den gewünschten Kalendertag; die Bedeutung bleibt unverändert."}
+
+[16] CONTENT  E-Mail (noun, B1)  electronic_message: a message sent electronically over the internet
+  definition: eine Nachricht, die man über das Internet an jemanden schickt
+  example: Ich schicke dir heute noch eine E-Mail.
+  en: email / e-mail
+  tr: e-posta
+  gender: f
+  automatic check problems: example must contain the word 'E-Mail' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "eine Nachricht, die man über das Internet an jemanden schickt", "example": "Ich schicke dir heute noch eine E-Mail.", "form_used": "E-Mail", "gender": "f", "confident": true, "reason": "Die Definition passt zum Sinn; das Beispiel enthält „E-Mail“ genau einmal."}
+
+[17] CONTENT  Durchgang (noun, B1)  act_of_passing_through: the act of going through or past something
+  definition: das Passieren eines Ortes oder das Vorbeigehen an etwas
+  example: Der Durchgang durch den Wald dauert etwa zehn Minuten.
+  en: passage
+  tr: geçiş / geçme
+  gender: m
+  automatic check problems: example must not contain other words built from 'Durchgang' (found: durch); the sentence is shown with 'Durchgang' blanked out
+  arbiter: {"accept": true, "definition": "das Passieren eines Ortes oder das Vorbeigehen an etwas", "example": "Der Durchgang durch den Wald dauert etwa zehn Minuten.", "form_used": "Durchgang", "gender": "m", "confident": true, "reason": "Die Definition vermeidet die Wortfamilie von „Durchgang“; das Beispiel zeigt die gemeinte Bedeutung in einem natürlichen Kontext."}
+
+[18] GENDER  Chinese (noun, B1)  chinese_food: food from China, especially in a restaurant
+  definition: Gerichte aus dem Reich der Mitte
+  example: Für heute Abend bestellen wir etwas Chinesisches.
+  en: Chinese food / Chinese
+  tr: Çin yemeği
+  gender: n
+  automatic check problems: example must contain the word 'Chinese' (an inflected form is fine)
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[19] CONTENT  Chinese (noun, B1)  chinese_food: food from China, especially in a restaurant
+  definition: Gerichte aus dem Reich der Mitte
+  example: Für heute Abend bestellen wir etwas Chinesisches.
+  en: Chinese food / Chinese
+  tr: Çin yemeği
+  gender: n
+  automatic check problems: example must contain the word 'Chinese' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "Gerichte aus dem Reich der Mitte", "example": "Für heute Abend bestellen wir etwas Chinesisches.", "form_used": "Chinesisches", "gender": "n", "confident": true, "reason": "Die gemeinte Speisebezeichnung ist das substantivierte „Chinesisch“ (Neutrum), nicht der männliche Personenname „Chinese“."}
+
+[20] CONTENT  Eltern (noun, A1)  parents: the mother and father of a person
+  definition: die Mutter und der Vater von einem Kind
+  example: Meine Eltern wohnen in einem kleinen Dorf.
+  en: parents
+  tr: anne baba / ebeveyn
+  automatic check problems: none
+  arbiter: {"accept": true, "definition": "die Mutter und der Vater von einem Kind", "example": "Meine Eltern wohnen in einem kleinen Dorf.", "form_used": "Eltern", "gender": "", "confident": true, "reason": "Die Definition und das Beispiel passen; „Eltern“ ist plural und hat kein grammatisches Geschlecht."}
+
+[21] GENDER  Finne (noun, B2)  fish_fin: the flat part on the body of a fish used for swimming
+  definition: flacher Körperteil eines Fisches, der ihm beim Schwimmen hilft
+  example: Die Forelle bewegte ihre Finne langsam im Wasser.
+  en: fin
+  tr: yüzgeç
+  gender: f
+  automatic check problems: none
+  model gender: f   dictionary/article-count hint: m
+  arbiter: null
+
+[22] CONTENT  Fan (noun, A2)  cooling_device: a device with blades that moves air to cool a room
+  definition: ein Gerät mit drehenden Flügeln, das Luft bewegt, um einen Raum zu kühlen
+  example: Im Sommer schalte ich nachts den Ventilator im Schlafzimmer ein.
+  en: fan
+  tr: vantilatör
+  gender: m
+  automatic check problems: example must contain the word 'Fan' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein Gerät mit drehenden Flügeln, das Luft bewegt, um einen Raum zu kühlen", "example": "Im Sommer schalte ich nachts den Ventilator im Schlafzimmer ein.", "form_used": "Ventilator", "gender": "m", "confident": true, "reason": "Fan bezeichnet im Deutschen normalerweise einen Anhänger oder Bewunderer. Für den beschriebenen Kühlapparat ist Ventilator die passende Bezeichnung."}
+
+[23] CONTENT  Football (noun, A1)  soccer_ball_game: the game in which two teams kick a ball to score goals
+  definition: ein Spiel, bei dem zwei Mannschaften versuchen, den Ball ins gegnerische Tor zu schießen
+  example: Wir spielen Fußball und schießen den Ball ins Tor.
+  en: football / soccer
+  tr: futbol
+  gender: m
+  automatic check problems: example must contain the word 'Football' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein Spiel, bei dem zwei Mannschaften versuchen, den Ball ins gegnerische Tor zu schießen", "example": "Wir spielen Fußball und schießen den Ball ins Tor.", "form_used": "Fußball", "gender": "m", "confident": true, "reason": "Die Definition beschreibt eindeutig den deutschen Begriff für das Spiel; das Beispiel verwendet „Fußball“ natürlich und nur einmal."}
+
+[24] GENDER  Graph (noun, C1)  chart_diagram: a diagram showing data or how numbers and values relate
+  definition: eine Zeichnung, die Zahlen oder Werte in ihrer Beziehung zueinander zeigt
+  example: Der Graph zeigt, wie die Preise im letzten Jahr gestiegen sind.
+  en: graph / chart
+  tr: grafik
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[25] GENDER  Golf (noun, A2)  golf_sport: a sport in which players hit a small ball into holes with clubs
+  definition: ein Sport, bei dem man einen kleinen Ball mit Schlägern in Löcher schlägt
+  example: Mein Vater spielt am Wochenende oft Golf mit seinen Freunden.
+  en: golf
+  tr: golf
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[26] TRANSLATION (tr)  Großelternteil (noun, B2)  grandparent: the father or mother of one's mother or father
+  definition: Mutter oder Vater der Mutter oder des Vaters einer Person
+  example: Mein Großelternteil erzählt oft von seiner Kindheit.
+  en: grandparent
+  tr: büyükanne/büyükbaba
+  gender: m
+  automatic check problems: none
+  translator A: büyükanne   translator B: büyükanne/büyükbaba
+  arbiter: {"primary": "büyükanne/büyükbaba", "alternatives": [], "confident": true, "reason": "Türkçede bu anlam için doğal, genel bir tek sözcüklü karşılık yoktur; bu biçim hem kadın hem erkek büyükanneyi/büyükbabayı kapsar."}
+
+[27] CONTENT  Großeltern (noun, A1)  grandparents: the parents of one's mother or father
+  definition: die Mutter und der Vater von deiner Mutter oder deinem Vater
+  example: Am Sonntag besuchen wir meine Großeltern in ihrem Haus.
+  en: grandparents
+  tr: büyükanne ve büyükbaba
+  automatic check problems: none
+  arbiter: {"accept": true, "definition": "die Mutter und der Vater von deiner Mutter oder deinem Vater", "example": "Am Sonntag besuchen wir meine Großeltern in ihrem Haus.", "form_used": "Großeltern", "gender": "", "confident": true, "reason": "Die Definition und das Beispiel passen; als Pluralwort hat „Großeltern“ kein grammatisches Geschlecht im Singular."}
+
+[28] CONTENT  Haartrockner (noun, A2)  hair_dryer: an electrical device that blows hot air to dry hair
+  definition: ein elektrisches Gerät, das warme Luft bläst, damit die Haare nicht mehr nass sind
+  example: Nach dem Duschen benutze ich kurz den Haartrockner.
+  en: hairdryer / blow dryer
+  tr: saç kurutma makinesi
+  gender: m
+  automatic check problems: definition must not use words from the same word family as 'Haartrockner' (found: haare); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "ein elektrisches Gerät, das warme Luft bläst, damit die Haare nicht mehr nass sind", "example": "Nach dem Duschen benutze ich kurz den Haartrockner.", "form_used": "Haartrockner", "gender": "m", "confident": true, "reason": "Die Definition vermeidet die Wortfamilie von „Haartrockner“ und beschreibt weiterhin die gemeinte Funktion."}
+
+[29] GENDER  Hektar (noun, B2)  unit_of_area: a unit of land area equal to 10,000 square metres
+  definition: ein Maß für Landflächen von 10.000 Quadratmetern
+  example: Der Bauernhof besitzt zwölf Hektar Land und mehrere Scheunen.
+  en: hectare
+  tr: hektar
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[30] GENDER  Hundert (noun, A1)  number_hundred: the number 100; a group of one hundred things
+  definition: die Zahl, die man als 100 schreibt
+  example: Das Hundert kommt in dieser Rechnung zweimal vor.
+  en: hundred
+  tr: yüz
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: f
+  arbiter: null
+
+[31] TRANSLATION (en)  Klischee (noun, B2)  stereotype_cliche: an overused, fixed idea or image that is not original
+  definition: eine oft wiederholte Vorstellung, die wenig neu oder originell ist
+  example: Der Film spielt mit bekannten Klischees und überrascht trotzdem.
+  en: cliché / stereotype
+  tr: klişe / basmakalıp
+  gender: n
+  automatic check problems: none
+  translator A: cliché   translator B: cliché
+  arbiter: {"primary": "cliché", "alternatives": [], "confident": true, "reason": "“Cliché” is the standard, natural equivalent for an overused, unoriginal idea or image."}
+
+[32] CONTENT  Knoten (noun, B1)  traffic_jam: a place where traffic is blocked and moves slowly
+  definition: eine Situation, in der Fahrzeuge nur langsam oder gar nicht weiterkommen
+  example: Wegen des Unfalls stand der Verkehr eine Stunde im Stau.
+  en: traffic jam / jam
+  tr: trafik sıkışıklığı
+  gender: m
+  automatic check problems: example must contain the word 'Knoten' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "eine Situation, in der Fahrzeuge nur langsam oder gar nicht weiterkommen", "example": "Wegen des Unfalls stand der Verkehr eine Stunde im Stau.", "form_used": "Stau", "gender": "m", "confident": true, "reason": "Für diese Bedeutung ist Stau das übliche Lemma; Knoten bezeichnet sie im Standarddeutschen nicht."}
+
+[33] GENDER  Kunde (noun, A2)  customer_client: a person who buys goods or services from a business
+  definition: eine Person, die in einem Geschäft etwas kauft oder eine Dienstleistung nutzt
+  example: Der Kunde wartet noch auf seine Rechnung.
+  en: customer / client
+  tr: müşteri
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: f
+  arbiter: null
+
+[34] GENDER  Kricket (noun, B2)  insect_cricket: a small jumping insect that makes a chirping sound
+  definition: kleines springendes Insekt, das nachts oft zirpt
+  example: Abends hörten wir eine Grille im Garten zirpen.
+  en: cricket
+  tr: cırcır böceği
+  gender: f
+  automatic check problems: example must contain the word 'Kricket' (an inflected form is fine)
+  model gender: f   dictionary/article-count hint: n
+  arbiter: null
+
+[35] CONTENT  Kricket (noun, B2)  insect_cricket: a small jumping insect that makes a chirping sound
+  definition: kleines springendes Insekt, das nachts oft zirpt
+  example: Abends hörten wir eine Grille im Garten zirpen.
+  en: cricket
+  tr: cırcır böceği
+  gender: f
+  automatic check problems: example must contain the word 'Kricket' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "kleines springendes Insekt, das nachts oft zirpt", "example": "Abends hörten wir eine Grille im Garten zirpen.", "form_used": "Grille", "gender": "f", "confident": true, "reason": "„Grille“ bezeichnet das Insekt auf Deutsch; „Kricket“ bezeichnet den Sport."}
+
+[36] GENDER  Latte (noun, A2)  coffee_latte: a coffee drink made with espresso and hot milk
+  definition: ein warmes Getränk aus Kaffee und viel heißer Milch
+  example: Ich bestelle mir jeden Morgen einen Latte im Café.
+  en: latte
+  tr: latte / sütlü kahve
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: f
+  arbiter: null
+
+[37] GENDER  Mensch (noun, A2)  human_being: a person, a human being
+  definition: eine Person, also ein Lebewesen mit Verstand und Sprache
+  example: Jeder Mensch braucht Freunde und ein gutes Zuhause.
+  en: person / human being
+  tr: insan
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[38] CONTENT  Match (noun, A2)  fire_stick: a small stick used to make a flame by striking it
+  definition: ein kleines Stäbchen, das durch Reiben an einer rauen Fläche eine Flamme erzeugt
+  example: Mit einem Streichholz zündete sie die Kerze an.
+  en: match
+  tr: kibrit
+  gender: n
+  automatic check problems: example must contain the word 'Match' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein kleines Stäbchen, das durch Reiben an einer rauen Fläche eine Flamme erzeugt", "example": "Mit einem Streichholz zündete sie die Kerze an.", "form_used": "Streichholz", "gender": "n", "confident": true, "reason": "Die Bedeutung ist erhalten; Lemma, Beispiel und Genus sind auf „Streichholz“ korrigiert."}
+
+[39] GENDER  Messgerät (noun, B2)  measuring_device: a device or instrument used to measure something
+  definition: ein technisches Hilfsmittel, mit dem man Größen wie Länge oder Temperatur bestimmt
+  example: Der Techniker prüft die Spannung mit einem kleinen Messgerät.
+  en: measuring device / measuring instrument
+  tr: ölçü aleti / ölçüm cihazı
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[40] GENDER  Marine (noun, B2)  marine_soldier: a soldier serving in a country's naval infantry
+  definition: ein Soldat einer Infanterieeinheit, die für Einsätze von See aus ausgebildet ist
+  example: Der Marine ging mit seiner Einheit an Land.
+  en: marine
+  tr: deniz piyadesi
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: f
+  arbiter: null
+
+[41] GENDER  Mittag (noun, A2)  lunch_meal: the meal eaten around the middle of the day
+  definition: die Mahlzeit zwischen Frühstück und Abendessen
+  example: Zum Mittag gibt es heute Kartoffeln und Gemüse.
+  en: lunch
+  tr: öğle yemeği
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: m
+  arbiter: null
+
+[42] TRANSLATION (en)  Mus (noun, B1)  fruit_puree: cooked fruit mashed into a soft thick mixture
+  definition: gekochtes Obst, das zu einer weichen, dicken Masse zerdrückt wurde
+  example: Zum Frühstück esse ich oft Brot mit selbst gemachtem Mus.
+  en: fruit purée
+  tr: meyve püresi / marmelat / püre
+  gender: n
+  automatic check problems: none
+  translator A: jam   translator B: fruit purée
+  arbiter: {"primary": "fruit purée", "alternatives": ["fruit puree"], "confident": true, "reason": "“Fruit purée” naturally names cooked fruit mashed into a soft, thick mixture; “jam” usually refers to a different kind of fruit preserve."}
+
+[43] CONTENT  Mittel (noun, A2)  middle_part: the central part or point between two ends
+  definition: der zentrale Teil zwischen zwei Enden
+  example: Das Mittel der Strecke ist auf der Zeichnung rot markiert.
+  en: middle
+  tr: orta
+  gender: n
+  automatic check problems: none
+  arbiter: {"accept": true, "definition": "der zentrale Teil zwischen zwei Enden", "example": "Das Mittel der Strecke ist auf der Zeichnung rot markiert.", "form_used": "Mittel", "gender": "n", "confident": false, "reason": "Das Beispiel enthält „Mittel“ genau einmal; die Verwendung von „Mittel“ im Sinn von „Mitte“ sollte jedoch geprüft werden."}
+
+[44] GENDER  Montage (noun, A1)  day_of_week: the day after Sunday and before Tuesday
+  definition: der Tag nach Sonntag und vor Dienstag
+  example: Am Montag beginnt für mich die Arbeit wieder.
+  en: Monday
+  tr: pazartesi
+  gender: m
+  automatic check problems: example must contain the word 'Montage' (an inflected form is fine)
+  model gender: m   dictionary/article-count hint: f
+  arbiter: null
+
+[45] CONTENT  Montage (noun, A1)  day_of_week: the day after Sunday and before Tuesday
+  definition: der Tag nach Sonntag und vor Dienstag
+  example: Am Montag beginnt für mich die Arbeit wieder.
+  en: Monday
+  tr: pazartesi
+  gender: m
+  automatic check problems: example must contain the word 'Montage' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "der Tag nach Sonntag und vor Dienstag", "example": "Am Montag beginnt für mich die Arbeit wieder.", "form_used": "Montag", "gender": "m", "confident": true, "reason": "Die Definition beschreibt den Wochentag eindeutig; Beispiel und Form verwenden die korrekte Form „Montag“."}
+
+[46] GENDER  Organ (noun, B1)  musical_instrument: a large keyboard instrument that produces sound through pipes
+  definition: großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen
+  example: Am Sonntag spielt der Musiker in der Kirche auf der Orgel.
+  en: organ
+  tr: org
+  gender: f
+  automatic check problems: example must contain the word 'Organ' (an inflected form is fine)
+  model gender: f   dictionary/article-count hint: n
+  arbiter: null
+
+[47] CONTENT  Organ (noun, B1)  musical_instrument: a large keyboard instrument that produces sound through pipes
+  definition: großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen
+  example: Am Sonntag spielt der Musiker in der Kirche auf der Orgel.
+  en: organ
+  tr: org
+  gender: f
+  automatic check problems: example must contain the word 'Organ' (an inflected form is fine)
+  arbiter: {"accept": false, "definition": "großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen", "example": "Am Sonntag spielt der Musiker in der Kirche auf der Orgel.", "form_used": "Orgel", "gender": "f", "confident": false, "reason": "Die angegebene Bedeutung heißt im Standarddeutschen „Orgel“, nicht „Organ“. Die vorgeschlagenen Texte passen zur Bedeutung, aber nicht zum Lemma „Organ“; ein Mensch muss entscheiden, ob das Lemma geändert werden soll."}
+
+[48] GENDER  Pedal (noun, B2)  foot_pedal: a lever operated by the foot to control a bicycle, vehicle, or machine
+  definition: Hebel, den man mit dem Fuß drückt, um Fahrrad oder Maschine zu steuern
+  example: Beim Bergauffahren trete ich kräftig in die Pedale.
+  en: pedal
+  tr: pedal
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[49] CONTENT  Party (noun, B1)  political_party: an organized political group with shared goals
+  definition: eine organisierte Gruppe mit gemeinsamen politischen Zielen
+  example: Bei der Wahl hat die grüne Partei viele Stimmen bekommen.
+  en: party / political party
+  tr: parti
+  gender: f
+  automatic check problems: example must contain the word 'Party' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "eine organisierte Gruppe mit gemeinsamen politischen Zielen", "example": "Bei der Wahl hat die grüne Partei viele Stimmen bekommen.", "form_used": "Partei", "gender": "f", "confident": true, "reason": "„Partei“ ist die übliche Bezeichnung für eine politische Gruppe; „Party“ bedeutet im Standarddeutschen meist eine Feier."}
+
+[50] TRANSLATION (en)  Pastete (noun, B2)  meat_spread: a soft spreadable paste of seasoned minced meat
+  definition: eine weiche Masse aus fein gehacktem, gewürztem Fleisch zum Bestreichen
+  example: Zum Frühstück esse ich gern Brot mit einer würzigen Pastete.
+  en: pâté / meat spread
+  tr: et ezmesi / ezme
+  gender: f
+  automatic check problems: none
+  translator A: pâté   translator B: pâté
+  arbiter: {"primary": "pâté", "alternatives": ["meat spread"], "confident": true, "reason": "“Pâté” is the natural, standard English equivalent for a seasoned minced-meat spread; “meat spread” is also acceptable but more general."}
+
+[51] GENDER  Relief (noun, B2)  easing_of_pain: the easing or removal of pain, worry, or difficulty
+  definition: das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten
+  example: Als die Untersuchung vorbei war, empfand sie große Erleichterung.
+  en: relief
+  tr: rahatlama
+  gender: f
+  automatic check problems: example must contain the word 'Relief' (an inflected form is fine)
+  model gender: f   dictionary/article-count hint: n
+  arbiter: null
+
+[52] CONTENT  Relief (noun, B2)  easing_of_pain: the easing or removal of pain, worry, or difficulty
+  definition: das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten
+  example: Als die Untersuchung vorbei war, empfand sie große Erleichterung.
+  en: relief
+  tr: rahatlama
+  gender: f
+  automatic check problems: example must contain the word 'Relief' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten", "example": "Als die Untersuchung vorbei war, empfand sie große Erleichterung.", "form_used": "Erleichterung", "gender": "f", "confident": true, "reason": "Für diesen Sinn ist „Erleichterung“ das passende deutsche Lemma; „Relief“ bezeichnet meist ein Bildwerk."}
+
+[53] CONTENT  Register (noun, B1)  cash_register: a machine used in shops to record sales and hold money
+  definition: ein Gerät im Geschäft, das Verkäufe erfasst und Bargeld verwahrt
+  example: Beim Bezahlen zeigte das Register den Gesamtbetrag an.
+  en: cash register / till
+  tr: yazar kasa / kasa
+  gender: n
+  automatic check problems: none
+  arbiter: {"accept": false, "definition": "ein Gerät im Geschäft, das Verkäufe erfasst und Bargeld verwahrt", "example": "Beim Bezahlen zeigte das Register den Gesamtbetrag an.", "form_used": "Register", "gender": "n", "confident": false, "reason": "Die Umschreibung erklärt den gemeinten Sinn, aber „Register“ ist dafür im Deutschen unüblich. Ein natürlicheres Beispiel würde den vorgegebenen Begriff durch „Kasse“ oder „Registrierkasse“ ersetzen; bitte die Zuordnung des Lemmas menschlich prüfen."}
+
+[54] TRANSLATION (en)  Sami (noun, B2)  sami_person: a member of the Indigenous people of northern Scandinavia
+  definition: Angehöriger eines indigenen Volkes im Norden Skandinaviens
+  example: Mein Nachbar ist Sami und lebt seit seiner Kindheit in Norwegen.
+  en: Sámi
+  tr: Sami
+  gender: m
+  automatic check problems: none
+  translator A: Sami   translator B: Sámi
+  arbiter: {"primary": "Sámi", "alternatives": [], "confident": true, "reason": "Sámi is a natural present-day English noun for a member of the Indigenous people and is often preferred; Sami is also used, but is only a spelling variant."}
+
+[55] CONTENT  Schauspieler (noun, A1)  actor_performer: a person who performs in plays, films or on TV
+  definition: eine Person, die im Theater, in Filmen oder im Fernsehen auftritt
+  example: Mein Lieblingsschauspieler spielt in dem neuen Film mit.
+  en: actor
+  tr: oyuncu / aktör
+  gender: m
+  automatic check problems: example must contain the word 'Schauspieler' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "eine Person, die im Theater, in Filmen oder im Fernsehen auftritt", "example": "Mein Lieblingsschauspieler spielt in dem neuen Film mit.", "form_used": "Lieblingsschauspieler", "gender": "m", "confident": true, "reason": "Das Kompositum ist zusammengeschrieben; Definition und Beispiel passen zum Sinn."}
+
+[56] GENDER  Service (noun, B1)  customer_service: help given to customers in a restaurant, hotel or shop
+  definition: Hilfe für Gäste oder Käufer in einem Restaurant, Hotel oder Geschäft
+  example: Der Service im Hotel war freundlich und schnell.
+  en: service
+  tr: hizmet / servis
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[57] GENDER  Service (noun, B1)  tennis_serve: the act of hitting the ball to start a game
+  definition: der erste Schlag, mit dem ein Tennisspiel beginnt
+  example: Sein Service war heute sehr stark und schwer zu treffen.
+  en: serve / service
+  tr: servis
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[58] GENDER  Silvester (noun, A2)  new_years_eve: the last day of the year, December 31st
+  definition: der letzte Tag im Jahr, der 31. Dezember
+  example: An Silvester feiern wir mit Freunden und sehen das Feuerwerk.
+  en: New Year's Eve
+  tr: yılbaşı gecesi
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[59] CONTENT  Sonnenlicht (noun, A2)  sunlight: the light that comes from the sun
+  definition: helles Licht, das tagsüber auf die Erde fällt
+  example: Am Morgen kommt viel Sonnenlicht durch mein Fenster.
+  en: sunlight
+  tr: güneş ışığı
+  gender: n
+  automatic check problems: definition must not use words from the same word family as 'Sonnenlicht' (found: licht); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "helles Licht, das tagsüber auf die Erde fällt", "example": "Am Morgen kommt viel Sonnenlicht durch mein Fenster.", "form_used": "Sonnenlicht", "gender": "n", "confident": true, "reason": "Die Definition beschreibt das Licht, das auf die Erde fällt, ohne Wärme oder den Himmel als Quelle zu nennen."}
+
+[60] CONTENT  T-Shirt (noun, A1)  t_shirt_garment: a casual shirt with short sleeves and no collar
+  definition: ein leichtes Oberteil mit kurzen Ärmeln und ohne Kragen
+  example: Im Sommer trage ich gern ein T-Shirt und kurze Hosen.
+  en: T-shirt
+  tr: tişört
+  gender: n
+  automatic check problems: example must contain the word 'T-Shirt' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein leichtes Oberteil mit kurzen Ärmeln und ohne Kragen", "example": "Im Sommer trage ich gern ein T-Shirt und kurze Hosen.", "form_used": "T-Shirt", "gender": "n", "confident": true, "reason": "Das Beispiel enthält „T-Shirt“ genau einmal und die Definition passt zur angegebenen Bedeutung."}
+
+[61] CONTENT  Tablett (noun, B1)  tablet_computer: a small portable computer with a touchscreen
+  definition: ein kleiner tragbarer Computer mit einem berührungsempfindlichen Bildschirm
+  example: Sie liest die Nachrichten jeden Morgen auf ihrem Tablet.
+  en: tablet
+  tr: tablet
+  gender: n
+  automatic check problems: example must contain the word 'Tablett' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein kleiner tragbarer Computer mit einem berührungsempfindlichen Bildschirm", "example": "Sie liest die Nachrichten jeden Morgen auf ihrem Tablet.", "form_used": "Tablet", "gender": "n", "confident": true, "reason": "„Tablet“ bezeichnet den tragbaren Computer; „Tablett“ bezeichnet eine Servierplatte."}
+
+[62] GENDER  Tausend (noun, A1)  number_thousand: the number 1000; a group of a thousand things
+  definition: die Zahl nach 999 und vor 1001; eine Menge von genau zehn Hunderten
+  example: Das Tausend auf dem Schild war gut zu erkennen.
+  en: thousand
+  tr: bin
+  gender: n
+  automatic check problems: none
+  model gender: n   dictionary/article-count hint: f
+  arbiter: null
+
+[63] CONTENT  U-Bahn (noun, A2)  subway_metro: an underground railway system in a city
+  definition: ein Schienennetz in der Stadt, dessen Züge meist unter der Erde fahren
+  example: Die U-Bahn fährt heute alle zehn Minuten.
+  en: subway / underground / metro
+  tr: metro
+  gender: f
+  automatic check problems: example must contain the word 'U-Bahn' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein Schienennetz in der Stadt, dessen Züge meist unter der Erde fahren", "example": "Die U-Bahn fährt heute alle zehn Minuten.", "form_used": "U-Bahn", "gender": "f", "confident": true, "reason": "Die Definition beschreibt das städtische U-Bahn-System genauer, und das Beispiel enthält das Wort genau einmal."}
+
+[64] CONTENT  Type (noun, A2)  kind_type: a category or sort of person or thing
+  definition: eine Kategorie von Dingen oder Menschen mit ähnlichen Merkmalen
+  example: Diese Art von Musik höre ich besonders gern.
+  en: kind / type / sort
+  tr: tür / çeşit
+  gender: f
+  automatic check problems: example must contain the word 'Type' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "eine Kategorie von Dingen oder Menschen mit ähnlichen Merkmalen", "example": "Diese Art von Musik höre ich besonders gern.", "form_used": "Art", "gender": "f", "confident": true, "reason": "„Art“ bezeichnet hier eine Kategorie oder Sorte und passt mit femininem Genus."}
+
+[65] CONTENT  Vision (noun, B2)  ability_to_see: the ability to see; eyesight
+  definition: Fähigkeit, mit den Augen die Umgebung wahrzunehmen
+  example: Der Augenarzt dokumentierte die Vision des Patienten als eingeschränkt.
+  en: eyesight / vision / sight
+  tr: görme / görme yetisi / görüş
+  gender: f
+  automatic check problems: none
+  arbiter: {"accept": true, "definition": "Fähigkeit, mit den Augen die Umgebung wahrzunehmen", "example": "Der Augenarzt dokumentierte die Vision des Patienten als eingeschränkt.", "form_used": "Vision", "gender": "f", "confident": false, "reason": "Die Bedeutung „Sehfähigkeit“ ist selten; der ophthalmologische Kontext macht sie deutlich, die Wortverwendung sollte aber redaktionell geprüft werden."}
+
+[66] GENDER  Wehr (noun, C1)  defense_resistance: armed defense or resistance against an attack
+  definition: bewaffneter Widerstand gegen einen Angriff
+  example: Die Wehr der Stadt hielt den Angriff bis zum Morgen auf.
+  en: defense / resistance
+  tr: savunma / direniş
+  gender: f
+  automatic check problems: none
+  model gender: f   dictionary/article-count hint: n
+  arbiter: null
+
+[67] GENDER  Yard (noun, B2)  length_unit: a unit of length equal to 0.9144 metres
+  definition: eine Maßeinheit für Länge, die 0,9144 Meter entspricht
+  example: Der Stoff wird in Yards verkauft.
+  en: yard
+  tr: yard / yarda
+  gender: m
+  automatic check problems: none
+  model gender: m   dictionary/article-count hint: n
+  arbiter: null
+
+[68] TRANSLATION (tr)  an (preposition, A1)  at_on: indicating position at or against something, or movement toward it
+  definition: bei etwas oder mit Kontakt zu einer Fläche; zu ihr hin
+  example: Das Bild hängt an der Wand.
+  en: on / at
+  tr: -de/-e / -de
+  automatic check problems: none
+  translator A: -de   translator B: -de/-e
+  arbiter: {"primary": "-de/-e", "alternatives": ["-de"], "confident": true, "reason": "-de marks position, as in duvarda; -e also covers movement toward something. Together they represent the full range of the sense."}
+
+[69] TRANSLATION (tr)  anhand (preposition, B1)  by_means_of: using something as a basis or with the help of something
+  definition: mit etwas als Grundlage oder mit Hilfe von etwas
+  example: Anhand der Fotos konnte sie den Täter genau beschreiben.
+  en: using
+  tr: …e dayanarak
+  automatic check problems: none
+  translator A: aracılığıyla   translator B: …e dayanarak
+  arbiter: {"primary": "…e dayanarak", "alternatives": ["…ın yardımıyla", "…den hareketle"], "confident": true, "reason": "The sense is primarily “on the basis of,” so “…e dayanarak” is the most natural general equivalent. The alternatives also express using something as a basis or aid."}
+
+[70] CONTENT  annehmen (verb, A2)  accept_receive: to agree to take something that is offered
+  definition: etwas akzeptieren, das einem angeboten wird
+  example: Sie hat das Geschenk gern angenommen.
+  en: to accept
+  tr: kabul etmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "etwas akzeptieren, das einem angeboten wird", "example": "Sie hat das Geschenk gern angenommen.", "form_used": "angenommen", "gender": "", "confident": true, "reason": "Die Definition vermeidet die Wortfamilie von „annehmen“ und beschreibt weiterhin das Annehmen eines Angebots."}
+
+[71] CONTENT  auflegen (verb, B2)  play_music: to play recorded music, especially as a DJ
+  definition: Musik für andere auswählen und abspielen, besonders als DJ
+  example: Der DJ legt heute Abend im Club auf.
+  en: to play music / to DJ / to play
+  tr: çalmak / müzik çalmak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "Musik für andere auswählen und abspielen, besonders als DJ", "example": "Der DJ legt heute Abend im Club auf.", "form_used": "legt ... auf", "gender": "", "confident": true, "reason": "Die Definition erklärt die gemeinte Bedeutung ohne eine Form von „auflegen“."}
+
+[72] TRANSLATION (tr)  aus (preposition, A1)  from_origin: indicating where someone or something comes from
+  definition: zeigt den Ort an, wo jemand geboren wurde oder herkommt
+  example: Meine Eltern kommen aus einem kleinen Dorf in Bayern.
+  en: from
+  tr: -den/-dan/-ten/-tan
+  automatic check problems: none
+  translator A: -den   translator B: -den/-dan
+  arbiter: {"primary": "-den/-dan/-ten/-tan", "alternatives": [], "confident": true, "reason": "Turkish uses the ablative suffix to mark origin; its form varies with vowel harmony and consonant harmony."}
+
+[73] TRANSLATION (en)  bitte (interjection, A1)  pardon_repeat: said to ask someone to repeat what they said
+  definition: ein kurzer Ausruf, wenn man etwas noch einmal hören möchte
+  example: Wie bitte? Ich habe deinen Namen nicht gehört.
+  en: Pardon? / sorry
+  tr: efendim
+  automatic check problems: none
+  translator A: pardon   translator B: pardon?
+  arbiter: {"primary": "Pardon?", "alternatives": ["Sorry?"], "confident": true, "reason": "“Pardon?” is a natural, concise way to ask someone to repeat what they said and fits the example."}
+
+[74] CONTENT  blühend (adjective, B1)  flowering_blooming: having flowers open; in bloom
+  definition: mit geöffneten Blumen
+  example: Im Frühling blühen die Bäume im Garten wunderschön.
+  en: blooming / flowering / in bloom
+  tr: çiçek açmış / çiçekli
+  automatic check problems: example must contain the word 'blühend' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "mit geöffneten Blumen", "example": "Im Frühling blühen die Bäume im Garten wunderschön.", "form_used": "blühen", "gender": "", "confident": true, "reason": "Die Definition vermeidet die Wortfamilie des Stichworts; „Blüten“ wäre damit unvereinbar. Das Beispiel ist natürlich und verwendet das Wort genau einmal in diesem Sinn."}
+
+[75] CONTENT  diesbezüglich (adjective, B2)  concerning_this: relating to this matter; on this subject
+  definition: diese Angelegenheit betreffend
+  example: Diesbezüglich kann ich Ihnen leider keine Auskunft geben.
+  en: in this regard / on this matter
+  tr: bu konuda
+  automatic check problems: definition must not use words from the same word family as 'diesbezüglich' (found: diese); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "diese Angelegenheit betreffend", "example": "Diesbezüglich kann ich Ihnen leider keine Auskunft geben.", "form_used": "Diesbezüglich", "gender": "", "confident": true, "reason": "Die Definition vermeidet das Wort und seine Wortfamilie; das Beispiel ist natürlich und verwendet die Form genau einmal."}
+
+[76] CONTENT  da (conjunction, B2)  when: introducing a time when something happens
+  definition: leitet einen Nebensatz ein, der sagt, zu welchem Zeitpunkt etwas anderes passiert
+  example: Da ich gerade nach Hause kam, klingelte das Telefon.
+  en: when
+  tr: -dığında / -ınca
+  automatic check problems: example must contain the word 'da' only once (found 2 times); the sentence is shown with every form of it blanked out
+  arbiter: {"accept": true, "definition": "leitet einen Nebensatz ein, der sagt, zu welchem Zeitpunkt etwas anderes passiert", "example": "Da ich gerade nach Hause kam, klingelte das Telefon.", "form_used": "Da", "gender": "", "confident": true, "reason": "Die Definition beschreibt die zeitliche Bedeutung; der Beispielsatz verwendet „da“ ebenfalls zeitlich."}
+
+[77] CONTENT  durchziehen (verb, B2)  pull_through: to pull something through an opening or space
+  definition: etwas von einer Seite einer Öffnung zur anderen bewegen
+  example: Wir müssen das Kabel durch die Öffnung durchziehen.
+  en: to pull through
+  tr: içinden geçirmek / çekip geçirmek
+  automatic check problems: example must not contain other words built from 'durchziehen' (found: durch); the sentence is shown with 'durchziehen' blanked out
+  arbiter: {"accept": true, "definition": "etwas von einer Seite einer Öffnung zur anderen bewegen", "example": "Wir müssen das Kabel durch die Öffnung durchziehen.", "form_used": "durchziehen", "gender": "", "confident": true, "reason": "Die Definition beschreibt die Bewegung ohne ein Wort aus derselben Wortfamilie; das Beispiel enthält das Verb einmal in der passenden Bedeutung."}
+
+[78] CONTENT  einschlafen (verb, A2)  fall_asleep: to go from being awake into sleep
+  definition: in einen Zustand übergehen, in dem man nicht mehr wach ist
+  example: Gestern bin ich vor dem Fernseher sehr früh eingeschlafen.
+  en: to fall asleep
+  tr: uykuya dalmak / uyumak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "in einen Zustand übergehen, in dem man nicht mehr wach ist", "example": "Gestern bin ich vor dem Fernseher sehr früh eingeschlafen.", "form_used": "eingeschlafen", "gender": "", "confident": true, "reason": "Die Definition wurde so geändert, dass sie weder das Wort noch einen Begriff aus derselben Wortfamilie enthält. Das Beispiel passt weiterhin."}
+
+[79] CONTENT  entsenden (verb, C1)  send_dispatch: to send someone somewhere officially or formally
+  definition: jemanden offiziell an einen bestimmten Ort schicken
+  example: Die Regierung entsandte eine kleine Gruppe von Fachleuten in die Region.
+  en: to send / to dispatch
+  tr: göndermek / yollamak
+  automatic check problems: example must contain the word 'entsenden' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "jemanden offiziell an einen bestimmten Ort schicken", "example": "Die Regierung entsandte eine kleine Gruppe von Fachleuten in die Region.", "form_used": "entsandte", "gender": "", "confident": true, "reason": "Der Beispielsatz enthält die korrekte gebeugte Form „entsandte“."}
+
+[80] TRANSLATION (tr)  entweder (conjunction, B1)  either_or_choice: introduces a choice between two alternatives, usually with “or”
+  definition: verbindet zwei Möglichkeiten, von denen man eine wählen kann
+  example: Du kannst entweder heute oder morgen bei mir anrufen.
+  en: either
+  tr: ya ... ya da
+  automatic check problems: none
+  translator A: ya   translator B: ya ... ya da
+  arbiter: {"primary": "ya ... ya da", "alternatives": ["ister ... ister"], "confident": true, "reason": "“Ya ... ya da” is the natural Turkish pairing for “entweder ... oder” and fits the example. “Ya” alone does not express the complete choice."}
+
+[81] CONTENT  erlöschen (verb, B1)  fire_light_go_out: for a fire or light to stop burning or shining
+  definition: aufhören zu brennen oder zu leuchten
+  example: Die Kerze erlosch, bevor wir nach Hause gingen.
+  en: to go out / to die out
+  tr: sönmek
+  automatic check problems: example must contain the word 'erlöschen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "aufhören zu brennen oder zu leuchten", "example": "Die Kerze erlosch, bevor wir nach Hause gingen.", "form_used": "erlosch", "gender": "", "confident": true, "reason": "Die Definition passt zur Bedeutung; das Beispiel enthält eine passende gebeugte Form des Verbs."}
+
+[82] TRANSLATION (tr)  es (pronoun, A1)  there_expletive: used as a placeholder subject before sein and verbs
+  definition: ein Platzhalter am Satzanfang, wenn kein echtes Subjekt da ist
+  example: Es gibt heute Suppe zum Mittagessen.
+  en: there
+  tr: —
+  automatic check problems: none
+  translator A: var   translator B: —
+  arbiter: {"primary": "—", "alternatives": [], "confident": true, "reason": "Bu işlevdeki es’in Türkçede genel bir karşılığı yoktur; çoğunlukla çevrilmez. “Var” yalnızca es gibt yapısının karşılığıdır."}
+
+[83] CONTENT  freuen (verb, A2)  look_forward_to: to feel happy in anticipation of something
+  definition: sich glücklich fühlen, weil ein schönes Ereignis bald stattfindet
+  example: Ich freue mich schon auf die Ferien im Sommer.
+  en: to look forward to
+  tr: sabırsızlıkla beklemek / dört gözle beklemek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "sich glücklich fühlen, weil ein schönes Ereignis bald stattfindet", "example": "Ich freue mich schon auf die Ferien im Sommer.", "form_used": "freue", "gender": "", "confident": true, "reason": "Die Definition beschreibt die Vorfreude ohne mentales Vorbereiten; das Beispiel verwendet das Verb natürlich."}
+
+[84] CONTENT  gelingen (verb, A2)  succeed: to achieve the desired result; to be successful
+  definition: ein gewünschtes Ergebnis erzielen
+  example: Der Kuchen ist mir heute besonders gut gelungen.
+  en: to succeed
+  tr: başarmak / başarılı olmak
+  automatic check problems: example must contain the word 'gelingen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "ein gewünschtes Ergebnis erzielen", "example": "Der Kuchen ist mir heute besonders gut gelungen.", "form_used": "gelungen", "gender": "", "confident": true, "reason": "Die Definition ist als Infinitivphrase formuliert; das Beispiel enthält die passende gebeugte Form."}
+
+[85] TRANSLATION (tr)  gegenüber (preposition, B2)  comparison: when compared with something
+  definition: im Vergleich zu etwas anderem betrachtet
+  example: Gegenüber dem letzten Jahr sind die Preise deutlich gestiegen.
+  en: compared with / compared to
+  tr: …e kıyasla
+  automatic check problems: none
+  translator A: kıyasla   translator B: …e kıyasla
+  arbiter: {"primary": "…e kıyasla", "alternatives": ["…e göre", "…e nazaran"], "confident": true, "reason": "“...e kıyasla” is the natural, standard equivalent for comparison and fits the example without narrowing the sense."}
+
+[86] CONTENT  heranziehen (verb, B2)  raise_grow: to cultivate or raise plants or animals
+  definition: Pflanzen oder Tiere pflegen, bis sie groß und kräftig genug sind
+  example: Wir möchten auf dem Hof Hühner heranziehen.
+  en: to raise
+  tr: yetiştirmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "Pflanzen oder Tiere pflegen, bis sie groß und kräftig genug sind", "example": "Wir möchten auf dem Hof Hühner heranziehen.", "form_used": "heranziehen", "gender": "", "confident": true, "reason": "Die Definition beschreibt den gemeinten Sinn; das Beispiel enthält die Grundform genau einmal."}
+
+[87] CONTENT  herausstellen (verb, B1)  turn_out_to_be: to become clear or prove to be a certain way
+  definition: sich am Ende als etwas Bestimmtes zeigen
+  example: Später stellte sich heraus, dass er recht hatte.
+  en: to turn out
+  tr: ortaya çıkmak / anlaşılmak / belli olmak
+  automatic check problems: example must contain the word 'herausstellen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "sich am Ende als etwas Bestimmtes zeigen", "example": "Später stellte sich heraus, dass er recht hatte.", "form_used": "stellte sich heraus", "gender": "", "confident": true, "reason": "Die Definition passt zum gemeinten Sinn; das Beispiel verwendet die reflexive Bedeutung „sich als etwas Bestimmtes erweisen“."}
+
+[88] TRANSLATION (tr)  gönnen (verb, B2)  treat_oneself: to allow oneself a treat or pleasure
+  definition: sich selbst eine Freude erlauben
+  example: Nach der Prüfung gönne ich mir ein großes Eis.
+  en: to treat oneself
+  tr: kendine ... ısmarlamak / kendini şımartmak
+  automatic check problems: none
+  translator A: kendine vermek   translator B: kendine ... ısmarlamak
+  arbiter: {"primary": "kendine ... ısmarlamak", "alternatives": ["kendini şımartmak"], "confident": true, "reason": "“Kendine ... ısmarlamak” is a natural, general equivalent for treating oneself to something; it also fits the ice-cream example without limiting the sense to food."}
+
+[89] CONTENT  hinstellen (verb, A2)  put_down_place: to place something somewhere, often in an upright position
+  definition: etwas an einen Ort bringen, sodass es aufrecht steht
+  example: Kannst du die Flaschen bitte auf den Tisch hinstellen?
+  en: to put / to put down / to set down
+  tr: koymak / yerleştirmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "etwas an einen Ort bringen, sodass es aufrecht steht", "example": "Kannst du die Flaschen bitte auf den Tisch hinstellen?", "form_used": "hinstellen", "gender": "", "confident": true, "reason": "Die Definition beschreibt das Platzieren in aufrechter Position; das Beispiel verwendet „hinstellen“ vollständig."}
+
+[90] CONTENT  hinreichen (verb, B2)  be_sufficient: to be enough for a purpose
+  definition: genügen, damit eine Aufgabe fertig wird oder ein Ziel gelingt
+  example: Für diese kleine Aufgabe dürfte ein Mitarbeiter hinreichen.
+  en: to be enough / to suffice
+  tr: yetmek / yeterli olmak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "genügen, damit eine Aufgabe fertig wird oder ein Ziel gelingt", "example": "Für diese kleine Aufgabe dürfte ein Mitarbeiter hinreichen.", "form_used": "hinreichen", "gender": "", "confident": true, "reason": "Die Definition vermeidet die Wortfamilie von „hinreichen“ und erklärt weiterhin die Bedeutung „ausreichen“."}
+
+[91] TRANSLATION (en)  hundertprozentig (adjective, B1)  percent_100: being exactly one hundred percent
+  definition: genau die volle Menge von etwas, ohne Abzug
+  example: Der Saft ist hundertprozentig natürlich und ohne Zucker.
+  en: 100 percent / one hundred percent
+  tr: yüzde yüz
+  automatic check problems: none
+  translator A: one hundred percent   translator B: 100 percent
+  arbiter: {"primary": "100 percent", "alternatives": ["one hundred percent"], "confident": true, "reason": "“100 percent” is the concise, natural equivalent for being exactly one hundred percent and fits “100 percent natural.”"}
+
+[92] TRANSLATION (tr)  indem (conjunction, B1)  by_doing: introduces the means or method by which something is done
+  definition: leitet die Art und Weise ein, wie man etwas erreicht
+  example: Du lernst eine Sprache, indem du jeden Tag übst.
+  en: by
+  tr: -erek/-arak
+  automatic check problems: none
+  translator A: -erek   translator B: -erek/-arak
+  arbiter: {"primary": "-erek/-arak", "alternatives": [], "confident": true, "reason": "The suffix -erek/-arak naturally expresses the means or method, and covers both forms required by Turkish vowel harmony."}
+
+[93] TRANSLATION (tr)  ins (preposition, A1)  into_inside: moving to the inside of something; shortened form of 'in das'
+  definition: zeigt eine Bewegung von außen zu einem Platz, der umschlossen ist
+  example: Wir gehen nach dem Essen ins Kino.
+  en: into
+  tr: -e/-a / içine
+  automatic check problems: none
+  translator A: -e   translator B: -e/-a
+  arbiter: {"primary": "-e/-a", "alternatives": ["içine"], "confident": true, "reason": "The directional suffix -e/-a is the natural, general equivalent in many destination phrases, including “ins Kino” → “sinemaya.” “İçine” is also suitable when the focus is explicitly on entering the interior."}
+
+[94] CONTENT  hinzu (adverb, B1)  towards_added: towards, in addition; used with verbs meaning to add or come closer
+  definition: drückt aus, dass etwas zusätzlich zu etwas anderem kommt
+  example: Wenn man noch Zucker hinzugibt, schmeckt der Kuchen besser.
+  en: in addition / towards
+  tr: eklemek / ek olarak
+  automatic check problems: example must contain the word 'hinzu' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "drückt aus, dass etwas zusätzlich zu etwas anderem kommt", "example": "Wenn man noch Zucker hinzugibt, schmeckt der Kuchen besser.", "form_used": "hinzugibt", "gender": "", "confident": true, "reason": "Die Verbform steht im Nebensatz korrekt zusammengeschrieben."}
+
+[95] CONTENT  kitzeln (verb, A2)  tickle_touch: to touch someone lightly so that they laugh or twitch
+  definition: jemanden leicht berühren und dadurch zum Lachen oder Zucken bringen
+  example: Meine kleine Schwester lacht immer, wenn ich sie am Bauch kitzle.
+  en: to tickle
+  tr: gıdıklamak
+  automatic check problems: example must contain the word 'kitzeln' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "jemanden leicht berühren und dadurch zum Lachen oder Zucken bringen", "example": "Meine kleine Schwester lacht immer, wenn ich sie am Bauch kitzle.", "form_used": "kitzle", "gender": "", "confident": true, "reason": "Die Definition endet mit einem Infinitiv und erklärt den gemeinten Sinn; das Beispiel enthält eine passende gebeugte Form."}
+
+[96] TRANSLATION (tr)  keineswegs (adverb, B1)  not_at_all: emphatically not; in no way
+  definition: ganz und gar nicht
+  example: Das ist keineswegs so einfach, wie du denkst.
+  en: not at all / by no means / in no way
+  tr: kesinlikle ... değil / hiç de değil / hiçbir şekilde / asla
+  automatic check problems: none
+  translator A: hiçbir şekilde   translator B: kesinlikle ... değil
+  arbiter: {"primary": "kesinlikle ... değil", "alternatives": ["hiç de değil", "hiçbir şekilde"], "confident": true, "reason": "Doğal ve yaygın bir karşılıktır; cümledeki vurgulu olumsuzluğu da karşılar."}
+
+[97] TRANSLATION (tr)  landen (verb, B1)  end_up: to end up in a particular place or situation
+  definition: am Ende an einem bestimmten Ort oder in einer Lage sein
+  example: Nach der langen Suche landete das Buch endlich im Regal.
+  en: to end up
+  tr: sonunda ... olmak / düşmek
+  automatic check problems: none
+  translator A: sonunda bulmak   translator B: düşmek
+  arbiter: {"primary": "sonunda ... olmak", "alternatives": ["...e düşmek", "...de kalmak"], "confident": true, "reason": "“Sonunda ... olmak” is a broad, neutral equivalent for ending up in a place or situation. “Düşmek” can express this too, but may suggest physically falling in the example; “sonunda bulmak” means finally find something."}
+
+[98] CONTENT  lehnen (verb, B1)  reject_decline: to refuse or reject something formally
+  definition: etwas offiziell nicht annehmen oder nicht zustimmen
+  example: Der Ausschuss lehnt den Antrag heute ab.
+  en: to reject / to refuse / to decline
+  tr: reddetmek
+  automatic check problems: none
+  arbiter: {"accept": false, "definition": "etwas offiziell nicht annehmen oder nicht zustimmen", "example": "Der Ausschuss lehnt den Antrag heute ab.", "form_used": "lehnt", "gender": "", "confident": false, "reason": "Für die angegebene Bedeutung lautet das Verb „ablehnen“; „lehnen“ allein bedeutet das nicht. Eine passende natürliche Beispielsentence ist daher unmöglich, ohne das Lemma oder die Bedeutung zu ändern."}
+
+[99] CONTENT  mitspielen (verb, B1)  join_in_play: to take part in a game or activity with others
+  definition: an einem Spiel oder einer gemeinsamen Aktivität teilnehmen
+  example: Die Kinder fragen, ob ich beim Fußball mitspielen darf.
+  en: to join in / to play along / to take part
+  tr: oynamak / katılmak
+  automatic check problems: definition must not contain the word 'mitspielen' or any form of it
+  arbiter: {"accept": true, "definition": "an einem Spiel oder einer gemeinsamen Aktivität teilnehmen", "example": "Die Kinder fragen, ob ich beim Fußball mitspielen darf.", "form_used": "mitspielen", "gender": "", "confident": true, "reason": "Die Definition vermeidet das Wort und erklärt die Teilnahme an einem Spiel oder einer gemeinsamen Aktivität."}
+
+[100] TRANSLATION (tr)  min (noun, A2)  abbreviation_minute: short written form of Minute, a unit of time
+  definition: kurzes Zeichen für eine Zeitspanne von sechzig Sekunden
+  example: Der Zug kommt in 5 min an.
+  en: min / minute
+  tr: dk.
+  gender: f
+  automatic check problems: none
+  translator A: dk   translator B: dk.
+  arbiter: {"primary": "dk.", "alternatives": [], "confident": true, "reason": "Türkçede dakika biriminin standart kısaltması “dk.” şeklindedir."}
+
+[101] TRANSLATION (en)  möglichst (adverb, A2)  as_much_as_possible: as much or as well as one can; if possible
+  definition: so viel oder so gut, wie man kann
+  example: Bitte kommen Sie möglichst früh zum Termin.
+  en: as ... as possible / if possible
+  tr: mümkün olduğunca / olabildiğince
+  automatic check problems: none
+  translator A: as ... as possible   translator B: if possible
+  arbiter: {"primary": "as ... as possible", "alternatives": ["if possible"], "confident": true, "reason": "For degree expressions such as “möglichst früh,” the natural equivalent is “as ... as possible.” “If possible” is also used when möglichst means “if feasible,” but it does not fit this example."}
+
+[102] TRANSLATION (tr)  nach (preposition, A1)  towards_after: in the direction of a place; to
+  definition: in die Richtung von einem Ort
+  example: Wir fahren nach Berlin und bleiben dort drei Tage.
+  en: to / towards
+  tr: -e/-a
+  automatic check problems: none
+  translator A: -e   translator B: -e/-a
+  arbiter: {"primary": "-e/-a", "alternatives": [], "confident": true, "reason": "The dative suffix -e/-a is the natural general equivalent for destinations: Berlin’e, Ankara’ya. The other senses use different equivalents."}
+
+[103] TRANSLATION (tr)  nachdem (conjunction, B1)  after_conjunction: introduces an event that happens after another event
+  definition: leitet einen Nebensatz ein, der ein späteres Ereignis beschreibt
+  example: Nachdem wir gegessen hatten, gingen wir noch spazieren.
+  en: after
+  tr: …-dikten sonra
+  automatic check problems: none
+  translator A: -den sonra   translator B: …-dikten sonra
+  arbiter: {"primary": "…-dikten sonra", "alternatives": [], "confident": true, "reason": "Bu, bir olayın ardından başka bir olayın gerçekleştiğini bildiren “nachdem” bağlacının doğal ve standart Türkçe karşılığıdır. “-den sonra” genellikle isimlerle kullanılır."}
+
+[104] TRANSLATION (en)  ne (interjection, B1)  surprise_interjection: an exclamation expressing surprise or mild disbelief
+  definition: Ausruf, mit dem man Überraschung oder leichten Zweifel zeigt
+  example: Ne, das hast du wirklich selbst gemacht?
+  en: Really? / no way
+  tr: ne
+  automatic check problems: none
+  translator A: really   translator B: really?
+  arbiter: {"primary": "Really?", "alternatives": ["Seriously?"], "confident": true, "reason": "“Really?” naturally expresses surprise or mild disbelief and fits the example."}
+
+[105] TRANSLATION (tr)  nicht (adverb, A1)  negation_not: used to make a statement, word or phrase negative
+  definition: macht eine Aussage oder einen Satz negativ
+  example: Ich kann heute leider nicht zum Fußball kommen.
+  en: not
+  tr: -me/-ma / değil
+  automatic check problems: none
+  translator A: değil   translator B: -me/-ma
+  arbiter: {"primary": "-me/-ma", "alternatives": ["değil"], "confident": true, "reason": "With a verb, Turkish normally marks negation with -me/-ma, as in the example. Değil is also a natural equivalent for negating nominal or adjectival predicates, but does not fit this verbal construction."}
+
+[106] TRANSLATION (tr)  obgleich (conjunction, B1)  although: used to introduce a fact that contrasts with the main clause
+  definition: leitet einen Gegensatz ein, der überraschend ist
+  example: Obgleich es regnete, gingen wir spazieren.
+  en: although / though / even though
+  tr: her ne kadar ... -se de / gerçi / -mesine rağmen
+  automatic check problems: none
+  translator A: gerçi   translator B: her ne kadar ... -se de
+  arbiter: {"primary": "her ne kadar ... -se de", "alternatives": ["gerçi", "-mesine rağmen"], "confident": true, "reason": "“Her ne kadar ... -se de” naturally expresses “although” and fits the example. “Gerçi” is also a valid concessive equivalent, while “-mesine rağmen” is a natural alternative with a different grammatical construction."}
+
+[107] CONTENT  raus (adverb, A2)  out_of_here: out of or away from an enclosed place
+  definition: aus einem geschlossenen Raum ins Freie
+  example: Es ist so warm hier drinnen, lass uns rausgehen.
+  en: out / outside
+  tr: dışarı
+  automatic check problems: example must contain the word 'raus' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "aus einem geschlossenen Raum ins Freie", "example": "Es ist so warm hier drinnen, lass uns rausgehen.", "form_used": "rausgehen", "gender": "", "confident": true, "reason": "Die Definition erklärt die gemeinte Richtung, und die Verbform steht wie gefordert zusammengeschrieben."}
+
+[108] CONTENT  scheinen (verb, A2)  seem_appear: to appear to be a certain way
+  definition: einen bestimmten Eindruck machen
+  example: Du scheinst heute sehr müde zu sein.
+  en: to seem / to appear
+  tr: görünmek / gibi görünmek
+  automatic check problems: definition must not use words from the same word family as 'scheinen' (found: einen); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "einen bestimmten Eindruck machen", "example": "Du scheinst heute sehr müde zu sein.", "form_used": "scheinst", "gender": "", "confident": true, "reason": "Die Definition endet mit dem Infinitiv „machen“ und beschreibt den gemeinten Eindruck."}
+
+[109] CONTENT  schießen (verb, A2)  fire_weapon: to fire a gun or other weapon
+  definition: eine Waffe benutzen, sodass ein Projektil aus ihr herausfliegt
+  example: Der Polizist durfte nicht auf den Mann schießen.
+  en: to shoot / to fire
+  tr: ateş etmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "eine Waffe benutzen, sodass ein Projektil aus ihr herausfliegt", "example": "Der Polizist durfte nicht auf den Mann schießen.", "form_used": "schießen", "gender": "", "confident": true, "reason": "Die Definition vermeidet Wörter aus derselben Wortfamilie und beschreibt weiterhin das Abfeuern einer Waffe."}
+
+[110] TRANSLATION (tr)  sechziger (adjective, B1)  sixties_decade: relating to the years from 1960 to 1969
+  definition: die Zeit von 1960 bis 1969 betreffend
+  example: Meine Mutter hört gern Musik aus den sechziger Jahren.
+  en: sixties
+  tr: 1960'lı / altmışlı
+  automatic check problems: none
+  translator A: altmışlı   translator B: 1960'lı
+  arbiter: {"primary": "1960'lı", "alternatives": ["altmışlı"], "confident": true, "reason": "“1960'lı” clearly and naturally refers to the decade; “altmışlı” is also used, especially with yıllar."}
+
+[111] TRANSLATION (tr)  seitdem (conjunction, A2)  since_conjunction: from the time that; because now that
+  definition: verbindet zwei Sätze und zeigt, wann etwas begonnen hat
+  example: Seitdem mein Fahrrad kaputt ist, nehme ich den Bus.
+  en: since
+  tr: (-DIğI)nden beri
+  automatic check problems: none
+  translator A: -den beri   translator B: (-DIğI)nden beri
+  arbiter: {"primary": "(-DIğI)nden beri", "alternatives": ["(-DIğI)nden bu yana", "madem"], "confident": true, "reason": "The temporal conjunction is most naturally rendered with a nominalized clause plus “-den beri,” as in “Bisikletim bozulduğundan beri…”. “Madem” can fit the causal “now that” use."}
+
+[112] TRANSLATION (tr)  sobald (conjunction, B1)  as_soon_as: at the moment when something happens
+  definition: in dem Augenblick, in dem etwas anderes geschieht
+  example: Sobald du fertig bist, ruf mich bitte an.
+  en: as soon as
+  tr: -ir ... -mez / olur olmaz
+  automatic check problems: none
+  translator A: -ir -mez   translator B: -ir ... -mez
+  arbiter: {"primary": "-ir ... -mez", "alternatives": ["olur olmaz"], "confident": true, "reason": "“-ir ... -mez” is the general Turkish construction for “as soon as” and fits the example; “olur olmaz” is also a natural equivalent."}
+
+[113] TRANSLATION (tr)  solange (conjunction, A2)  as_long_as: during the time that; while
+  definition: während der Zeit, in der etwas anderes gilt oder dauert
+  example: Solange es regnet, bleiben wir lieber im Haus.
+  en: as long as / while
+  tr: …dığı sürece / olduğu sürece
+  automatic check problems: none
+  translator A: olduğu sürece   translator B: …dığı sürece
+  arbiter: {"primary": "…dığı sürece", "alternatives": ["olduğu sürece"], "confident": true, "reason": "“...dığı sürece” is the natural, general equivalent for the conjunction “as long as”; “olduğu sürece” is also correct but more restricted in form."}
+
+[114] TRANSLATION (tr)  sondern (conjunction, A1)  but_rather: introduces a contrasting correction or alternative, usually after a negation
+  definition: leitet nach einer Verneinung eine andere, richtige Möglichkeit ein
+  example: Ich trinke keinen Kaffee, sondern lieber Tee.
+  en: but / but rather
+  tr: değil, ... / aksine
+  automatic check problems: none
+  translator A: bilakis   translator B: değil, ...
+  arbiter: {"primary": "değil, ...", "alternatives": ["değil de", "aksine"], "confident": true, "reason": "After a negation, Turkish most naturally introduces the correction with “değil, ...” (e.g. “Kahve değil, çay içiyorum”). “Değil de” is also natural; “aksine” is a broader, less direct alternative."}
+
+[115] TRANSLATION (tr)  sich (pronoun, B1)  each_other: used for mutual actions, one another
+  definition: verwendet man, wenn zwei Personen dasselbe gegenseitig tun
+  example: Die beiden Brüder helfen sich immer bei den Hausaufgaben.
+  en: each other / one another
+  tr: birbir(i)
+  automatic check problems: none
+  translator A: birbirini   translator B: birbir(i)
+  arbiter: {"primary": "birbir(i)", "alternatives": [], "confident": true, "reason": "Karşılıklı eylemlerde genel sözlük karşılığıdır; örnekte datif biçimiyle kullanılır: birbirlerine yardım ederler. “Birbirini” yalnızca belirtme durumundaki kullanımı karşılar."}
+
+[116] TRANSLATION (tr)  soviel (conjunction, B1)  as_far_as: introduces a qualification, meaning “as far as” or “to the extent that”
+  definition: leitet eine Einschränkung ein und bedeutet so viel wie „soweit“
+  example: Soviel ich weiß, hat der Laden heute geschlossen.
+  en: as far as
+  tr: …dığı kadarıyla / kadarıyla
+  automatic check problems: none
+  translator A: kadarıyla   translator B: … kadarıyla
+  arbiter: {"primary": "…dığı kadarıyla", "alternatives": ["…dığı ölçüde"], "confident": true, "reason": "“Bildiğim kadarıyla” is the natural, common equivalent in the example; the suffix pattern also gives a general equivalent for this qualifying conjunction."}
+
+[117] TRANSLATION (en)  sowohl (conjunction, A1)  both_as_well_as: used with 'als auch' to mean both one thing and another
+  definition: verbindet zwei Dinge und bedeutet: das eine und das andere
+  example: Ich trinke sowohl Tee als auch Kaffee.
+  en: both ... and
+  tr: hem ... hem de
+  automatic check problems: none
+  translator A: both   translator B: both ... and
+  arbiter: {"primary": "both ... and", "alternatives": [], "confident": true, "reason": "With als auch, sowohl forms the paired construction “both ... and,” as in “both tea and coffee.”"}
+
+[118] TRANSLATION (tr)  sowohl (conjunction, A1)  both_as_well_as: used with 'als auch' to mean both one thing and another
+  definition: verbindet zwei Dinge und bedeutet: das eine und das andere
+  example: Ich trinke sowohl Tee als auch Kaffee.
+  en: both ... and
+  tr: hem ... hem de
+  automatic check problems: none
+  translator A: hem   translator B: hem ... hem de
+  arbiter: {"primary": "hem ... hem de", "alternatives": ["hem ... hem"], "confident": true, "reason": "“Sowohl ... als auch” is naturally rendered in Turkish with the paired construction “hem ... hem de”; “hem” alone does not express both parts."}
+
+[119] CONTENT  sollen (verb, A2)  ought_to_should: used to say what is expected, instructed, or advisable to do
+  definition: etwas tun, weil es erwartet oder empfohlen wird
+  example: Du sollst deine Hausaufgaben machen, bevor du spielst.
+  en: should / ought to
+  tr: -malı/-meli
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "etwas tun, weil es erwartet oder empfohlen wird", "example": "Du sollst deine Hausaufgaben machen, bevor du spielst.", "form_used": "sollst", "gender": "", "confident": true, "reason": "Die Definition ist eine natürliche Infinitivphrase; das Beispiel passt zur Bedeutung und enthält das Wort genau einmal."}
+
+[120] TRANSLATION (tr)  sollen (verb, A2)  ought_to_should: used to say what is expected, instructed, or advisable to do
+  definition: etwas tun, weil es erwartet oder empfohlen wird
+  example: Du sollst deine Hausaufgaben machen, bevor du spielst.
+  en: should / ought to
+  tr: -malı/-meli
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  translator A: -meli   translator B: -meli/-malı
+  arbiter: {"primary": "-malı/-meli", "alternatives": ["gerek", "lazım"], "confident": true, "reason": "-malı/-meli is the standard Turkish suffix for obligation or advice and fits the example. -meli alone does not show the back-vowel variant."}

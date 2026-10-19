@@ -1,0 +1,234 @@
+[121] CONTENT  steuern (verb, B1)  pay_taxes: to pay taxes to the state
+  definition: einen Teil des Einkommens als Abgabe an den Staat zahlen
+  example: Jeder Bürger muss einen Teil seines Einkommens versteuern.
+  en: to pay taxes / to pay tax
+  tr: vergi ödemek / vergi vermek
+  automatic check problems: example must contain the word 'steuern' (an inflected form is fine)
+  arbiter: {"accept": false, "definition": "einen Teil des Einkommens als Abgabe an den Staat zahlen", "example": "Jeder Bürger muss einen Teil seines Einkommens versteuern.", "form_used": "versteuern", "gender": "", "confident": false, "reason": "Für diesen Sinn ist „versteuern“ idiomatisch, aber es ist nicht die angegebene Verbform „steuern“. „Steuern zahlen“ wäre ebenfalls idiomatisch, verwendet „Steuern“ jedoch als Substantiv. Der Eintrag braucht eine Prüfung der passenden Lemmaform."}
+
+[122] CONTENT  teilen (verb, A1)  share_with_others: to give part of something to others or use it together
+  definition: etwas gemeinsam mit anderen nutzen oder anderen einen Teil davon geben
+  example: Ich teile meinen Kuchen gern mit meiner Schwester.
+  en: to share
+  tr: paylaşmak
+  automatic check problems: definition must not contain the word 'teilen' or any form of it
+  arbiter: {"accept": true, "definition": "etwas gemeinsam mit anderen nutzen oder anderen einen Teil davon geben", "example": "Ich teile meinen Kuchen gern mit meiner Schwester.", "form_used": "teile", "gender": "", "confident": true, "reason": "Die Definition endet jetzt mit einem Infinitiv und umfasst beide Aspekte der Bedeutung."}
+
+[123] CONTENT  trügen (verb, C1)  deceive_mislead: to make someone believe something that is not true
+  definition: jemanden zu einer falschen Annahme verleiten
+  example: Der Zeuge hat das Gericht absichtlich getrogen.
+  en: to deceive / to mislead
+  tr: aldatmak / kandırmak / yanıltmak
+  automatic check problems: example must contain the word 'trügen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "jemanden zu einer falschen Annahme verleiten", "example": "Der Zeuge hat das Gericht absichtlich getrogen.", "form_used": "getrogen", "gender": "", "confident": true, "reason": "Die Definition endet mit einem Infinitiv und beschreibt den gemeinten Sinn. Das Beispiel enthält die passende gebeugte Form genau einmal."}
+
+[124] CONTENT  unterscheiden (verb, B1)  differ: to be different from something else
+  definition: in einigen Merkmalen anders beschaffen sein als etwas anderes
+  example: Die beiden Brüder unterscheiden sich kaum voneinander.
+  en: to differ / to be different
+  tr: farklı olmak / ayrılmak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "in einigen Merkmalen anders beschaffen sein als etwas anderes", "example": "Die beiden Brüder unterscheiden sich kaum voneinander.", "form_used": "unterscheiden", "gender": "", "confident": true, "reason": "Die Definition ist eine Infinitivphrase und endet mit „sein“."}
+
+[125] CONTENT  unterordnen (verb, C1)  subordinate_rank: to place someone or something in a lower rank or position
+  definition: jemanden oder etwas auf eine niedrigere Stufe setzen
+  example: Nach der Umstrukturierung hat der Chef den Stellvertreter dem neuen Leiter untergeordnet.
+  en: to subordinate
+  tr: ast konumuna getirmek / tabi kılmak
+  automatic check problems: example must contain the word 'unterordnen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "jemanden oder etwas auf eine niedrigere Stufe setzen", "example": "Nach der Umstrukturierung hat der Chef den Stellvertreter dem neuen Leiter untergeordnet.", "form_used": "untergeordnet", "gender": "", "confident": true, "reason": "Die Definition bleibt unverändert; das Beispiel zeigt nun, wie jemand aktiv eine andere Person hierarchisch unterordnet."}
+
+[126] CONTENT  verborgen (verb, B2)  hidden_concealed: kept out of sight or not known to others
+  definition: etwas so unterbringen, dass andere es nicht sehen oder davon erfahren
+  example: Er will den Schlüssel unter dem Teppich verbergen.
+  en: to hide / to conceal
+  tr: gizlemek / saklamak
+  automatic check problems: example must contain the word 'verborgen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "etwas so unterbringen, dass andere es nicht sehen oder davon erfahren", "example": "Er will den Schlüssel unter dem Teppich verbergen.", "form_used": "verbergen", "gender": "", "confident": true, "reason": "Die Definition beschreibt das Verbergen, und das Beispiel verwendet das Verb klar im Infinitiv."}
+
+[127] CONTENT  verständigen (verb, B1)  communicate: to communicate and make oneself understood, often mutually
+  definition: Informationen austauschen und einander mitteilen, was man meint
+  example: Wir konnten uns im Urlaub nur mit Händen verständigen.
+  en: to communicate
+  tr: iletişim kurmak / anlaşmak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "Informationen austauschen und einander mitteilen, was man meint", "example": "Wir konnten uns im Urlaub nur mit Händen verständigen.", "form_used": "verständigen", "gender": "", "confident": true, "reason": "Die Definition ist jetzt idiomatisch und vermeidet Wörter aus derselben Wortfamilie."}
+
+[128] CONTENT  verwandeln (verb, B1)  transform_change: to change something into something completely different
+  definition: etwas so ändern, dass daraus etwas völlig anderes wird
+  example: Der Umbau verwandelt die alte Fabrik in moderne Wohnungen.
+  en: to transform
+  tr: dönüştürmek / değiştirmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "etwas so ändern, dass daraus etwas völlig anderes wird", "example": "Der Umbau verwandelt die alte Fabrik in moderne Wohnungen.", "form_used": "verwandelt", "gender": "", "confident": true, "reason": "Die Definition ist idiomatisch und erklärt die Bedeutung als Infinitivphrase; das Beispiel passt zum Sinn."}
+
+[129] CONTENT  vorgehen (verb, B1)  happen_occur: to happen or go on, especially something bad
+  definition: geschehen, besonders bei einem schlimmen oder unerwarteten Vorfall
+  example: Niemand weiß, was in dieser Nacht vorgegangen ist.
+  en: to happen / to go on
+  tr: olup bitmek / olmak / geçmek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "geschehen, besonders bei einem schlimmen oder unerwarteten Vorfall", "example": "Niemand weiß, was in dieser Nacht vorgegangen ist.", "form_used": "vorgegangen", "gender": "", "confident": true, "reason": "Die Definition erklärt die Bedeutung knapp als Infinitivphrase. Das Beispiel verwendet „vorgegangen“ in einer natürlichen Konstruktion."}
+
+[130] TRANSLATION (en)  weder (conjunction, A1)  neither_nor: used with 'noch' to negate two alternatives: neither ... nor
+  definition: verbindet zwei Möglichkeiten, die beide nicht zutreffen
+  example: Ich trinke weder Kaffee noch Tee am Abend.
+  en: neither ... nor
+  tr: ne ... ne de
+  automatic check problems: none
+  translator A: neither   translator B: neither ... nor
+  arbiter: {"primary": "neither ... nor", "alternatives": [], "confident": true, "reason": "As a conjunction paired with “noch,” “weder” is naturally translated as “neither ... nor”; “neither” alone is incomplete."}
+
+[131] TRANSLATION (tr)  weder (conjunction, A1)  neither_nor: used with 'noch' to negate two alternatives: neither ... nor
+  definition: verbindet zwei Möglichkeiten, die beide nicht zutreffen
+  example: Ich trinke weder Kaffee noch Tee am Abend.
+  en: neither ... nor
+  tr: ne ... ne de
+  automatic check problems: none
+  translator A: ne   translator B: ne ... ne de
+  arbiter: {"primary": "ne ... ne de", "alternatives": ["ne ... ne"], "confident": true, "reason": "“Ne ... ne de” is the natural Turkish correlative conjunction for “weder ... noch.”"}
+
+[132] TRANSLATION (tr)  wenngleich (conjunction, B2)  although: used to introduce a fact that contrasts with the main statement
+  definition: obwohl etwas anders ist als die Aussage im Hauptsatz
+  example: Wenngleich es regnete, gingen wir zu Fuß nach Hause.
+  en: although / though / even though
+  tr: her ne kadar ... -se de / gerçi
+  automatic check problems: none
+  translator A: gerçi   translator B: her ne kadar ... -se de
+  arbiter: {"primary": "her ne kadar ... -se de", "alternatives": ["gerçi"], "confident": true, "reason": "Bu kalıp, ana cümleyle çelişen bir durumu tanıtan “although” anlamını doğal ve doğrudan verir. “Gerçi” de kullanılabilir, ancak çoğu bağlamda ardından gelen karşıtlığı ayrıca belirginleştirmek gerekir."}
+
+[133] TRANSLATION (tr)  wenn (conjunction, A1)  if_condition: introduces a condition; in case that
+  definition: zeigt, dass etwas nur unter einer bestimmten Bedingung passiert
+  example: Wenn es regnet, bleiben wir heute zu Hause.
+  en: if
+  tr: -se/-sa / eğer
+  automatic check problems: none
+  translator A: eğer   translator B: -se/-sa
+  arbiter: {"primary": "-se/-sa", "alternatives": ["eğer"], "confident": true, "reason": "The conditional suffix is a natural, general way to express “if” in Turkish; “eğer” is also correct but often optional."}
+
+[134] CONTENT  werden (verb, A2)  future_auxiliary: auxiliary used to form the future tense
+  definition: mit einem anderen Verb ausdrücken, dass etwas später passiert
+  example: Morgen werden wir zusammen im Park Fußball spielen.
+  en: will
+  tr: -ecek/-acak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "mit einem anderen Verb ausdrücken, dass etwas später passiert", "example": "Morgen werden wir zusammen im Park Fußball spielen.", "form_used": "werden", "gender": "", "confident": true, "reason": "Die Definition ist eine Infinitivphrase und erklärt die Funktion ohne zirkuläre Formulierung."}
+
+[135] TRANSLATION (tr)  werden (verb, A2)  future_auxiliary: auxiliary used to form the future tense
+  definition: mit einem anderen Verb ausdrücken, dass etwas später passiert
+  example: Morgen werden wir zusammen im Park Fußball spielen.
+  en: will
+  tr: -ecek/-acak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  translator A: -ecek   translator B: -ecek/-acak
+  arbiter: {"primary": "-ecek/-acak", "alternatives": [], "confident": true, "reason": "Türkçede gelecek zaman, ünlü uyumuna göre -ecek veya -acak ekiyle kurulur; örnekteki karşılığı oynayacağız olur."}
+
+[136] TRANSLATION (en)  wobei (adverb, A2)  interrogative_what_about: asks or refers to the activity, matter, or respect involved
+  definition: fragt nach der Sache oder Tätigkeit, um die es geht
+  example: Wobei kann ich dir helfen? Du siehst traurig aus.
+  en: what ... with / with what
+  tr: ne konuda / neyde / hangi konuda
+  automatic check problems: none
+  translator A: what   translator B: with what
+  arbiter: {"primary": "what ... with", "alternatives": ["with what"], "confident": true, "reason": "In natural English, the preposition often moves to the end: “What can I help you with?” “With what” is also correct, though less conversational. “What” alone omits the prepositional sense."}
+
+[137] CONTENT  zahlen (verb, A2)  pay_money: to give money for something you buy or owe
+  definition: Geld für etwas geben, das man kauft oder schuldet
+  example: Ich muss heute noch die Rechnung für das Essen zahlen.
+  en: to pay
+  tr: ödemek / para vermek
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "Geld für etwas geben, das man kauft oder schuldet", "example": "Ich muss heute noch die Rechnung für das Essen zahlen.", "form_used": "zahlen", "gender": "", "confident": true, "reason": "Die Definition endet mit dem Infinitiv „geben“ und erklärt die gemeinte Bedeutung."}
+
+[138] TRANSLATION (en)  worauf (adverb, A2)  on_what_question: interrogative: on what surface or object
+  definition: fragt nach der Fläche oder dem Gegenstand, auf dem etwas ist
+  example: Worauf steht die Vase gerade?
+  en: what ... on / on what
+  tr: neyin üstünde / neyin üzerinde
+  automatic check problems: none
+  translator A: on what   translator B: what ... on
+  arbiter: {"primary": "what ... on", "alternatives": ["on what"], "confident": true, "reason": "“What ... on” is the natural everyday question pattern and fits the example; “on what” is also correct but more formal."}
+
+[139] TRANSLATION (en)  woran (adverb, B1)  what_on_about: interrogative pronoun: on what, about what, of what
+  definition: fragt nach der Sache oder dem Thema, mit dem etwas zu tun hat
+  example: Woran arbeitest du gerade in der Werkstatt?
+  en: what ... on
+  tr: ne üzerinde / neye
+  automatic check problems: none
+  translator A: what   translator B: what ... on
+  arbiter: {"primary": "what ... on", "alternatives": ["what ... about", "what ... of"], "confident": true, "reason": "The English preposition depends on the verb; “what ... on” is a natural general equivalent and fits “What are you working on?”"}
+
+[140] TRANSLATION (en)  wonach (adverb, B1)  after_what_thing: asks which thing follows, is sought, or is associated with nach
+  definition: fragt, welches Ding als Nächstes kommt oder gesucht wird
+  example: Wonach suchst du denn die ganze Zeit im Regal?
+  en: what ... for / what
+  tr: ne / neye
+  automatic check problems: none
+  translator A: what   translator B: what ... for
+  arbiter: {"primary": "what ... for", "alternatives": [], "confident": true, "reason": "This captures the nach-relation in common questions such as “What are you looking for?”; “what” alone omits that relation."}
+
+[141] TRANSLATION (tr)  werden (verb, B1)  passive_auxiliary: auxiliary used to form the passive voice
+  definition: ein Hilfsverb verwenden, um eine Handlung im Passiv auszudrücken
+  example: Das neue Krankenhaus wird nächsten Monat eröffnet.
+  en: to be
+  tr: -(I)l-/-(I)n- / -il
+  automatic check problems: none
+  translator A: -il   translator B: -(I)l-/-(I)n-
+  arbiter: {"primary": "-(I)l-/-(I)n-", "alternatives": ["-il"], "confident": true, "reason": "The passive is marked by the Turkish suffixes -(I)l- and -(I)n-. The full notation is the most general equivalent; -il is a valid but narrower form."}
+
+[142] TRANSLATION (tr)  zum (preposition, A1)  to_the: contraction of 'zu dem': to or at the (masculine or neuter noun)
+  definition: eine kurze Form von „zu dem“ vor einem männlichen oder sächlichen Nomen
+  example: Ich gehe jetzt zum Arzt, weil ich krank bin.
+  en: to the / at the
+  tr: -e/-a
+  automatic check problems: none
+  translator A: -e   translator B: -e/-a
+  arbiter: {"primary": "-e/-a", "alternatives": [], "confident": true, "reason": "Türkçedeki yönelme hâli eki, “zum Arzt” örneğinde olduğu gibi ünlü uyumuna göre -e veya -a olur."}
+
+[143] CONTENT  zurücklegen (verb, B2)  put_back: to put something back where it was
+  definition: etwas wieder an den Ort bringen, an dem es vorher war
+  example: Kannst du die Akte bitte an ihren Platz zurücklegen?
+  en: to put back
+  tr: yerine koymak / geri koymak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "etwas wieder an den Ort bringen, an dem es vorher war", "example": "Kannst du die Akte bitte an ihren Platz zurücklegen?", "form_used": "zurücklegen", "gender": "", "confident": true, "reason": "The example uses the verb as one word, without a separate form from its word family."}
+
+[144] CONTENT  überlegen (verb, A2)  think_consider: to think carefully about something before deciding
+  definition: vor einer Entscheidung gründlich über etwas nachdenken
+  example: Ich muss noch überlegen, ob ich am Samstag mitkomme.
+  en: to consider / to think about
+  tr: düşünmek
+  automatic check problems: definition must not use words from the same word family as 'überlegen' (found: über); it is shown as a hint before the word is found
+  arbiter: {"accept": true, "definition": "vor einer Entscheidung gründlich über etwas nachdenken", "example": "Ich muss noch überlegen, ob ich am Samstag mitkomme.", "form_used": "überlegen", "gender": "", "confident": true, "reason": "Die Definition endet jetzt mit einem Infinitiv und beschreibt das sorgfältige Nachdenken vor einer Entscheidung."}
+
+[145] CONTENT  übergehen (verb, B1)  skip_omit: to leave something out or fail to consider it properly
+  definition: etwas nicht beachten oder absichtlich weglassen
+  example: Bei der Planung hat er wichtige Details einfach übergangen.
+  en: to overlook / to omit / to skip
+  tr: atlamak / göz ardı etmek
+  automatic check problems: example must contain the word 'übergehen' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "etwas nicht beachten oder absichtlich weglassen", "example": "Bei der Planung hat er wichtige Details einfach übergangen.", "form_used": "übergangen", "gender": "", "confident": true, "reason": "Die Definition beschreibt den angegebenen Sinn. „Übergangen“ ist eine zulässige gebeugte Form von „übergehen“ und kommt im Beispielsatz genau einmal vor."}
+
+[146] CONTENT  überkommen (verb, B2)  overcome_feeling: to come over someone, as a feeling or emotion
+  definition: plötzlich jemanden erfassen, meist in Form eines starken Gefühls
+  example: Vor Prüfungen kann mich große Angst überkommen.
+  en: to overcome / to come over
+  tr: kaplamak
+  automatic check problems: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  arbiter: {"accept": true, "definition": "plötzlich jemanden erfassen, meist in Form eines starken Gefühls", "example": "Vor Prüfungen kann mich große Angst überkommen.", "form_used": "überkommen", "gender": "", "confident": true, "reason": "Die Definition beschreibt das plötzliche Erfasstwerden durch ein Gefühl; das Beispiel enthält die verlangte Verbform."}
+
+[147] CONTENT  übriggeblieben (adjective, B2)  left_over: remaining after the rest has gone or been used
+  definition: noch vorhanden, nachdem alles andere weg ist oder verbraucht wurde
+  example: Zum Abendessen gab es nur noch die übrig gebliebenen Nudeln von gestern.
+  en: leftover / remaining
+  tr: kalan / artan
+  automatic check problems: example must contain the word 'übriggeblieben' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "noch vorhanden, nachdem alles andere weg ist oder verbraucht wurde", "example": "Zum Abendessen gab es nur noch die übrig gebliebenen Nudeln von gestern.", "form_used": "übrig gebliebenen", "gender": "", "confident": true, "reason": "Die Definition vermeidet das Lemma; im Beispiel steht die Adjektivform wie gefordert in zwei Wörtern."}
+
+[148] CONTENT  übertreten (verb, C1)  change_membership: to join another religion, party or group
+  definition: sich einer anderen Glaubensgemeinschaft, Partei oder Gruppe anschließen
+  example: Nach langen internen Konflikten ist sie zur Opposition übergetreten.
+  en: to join / to defect / to switch sides
+  tr: katılmak / geçmek
+  automatic check problems: example must contain the word 'übertreten' (an inflected form is fine)
+  arbiter: {"accept": true, "definition": "sich einer anderen Glaubensgemeinschaft, Partei oder Gruppe anschließen", "example": "Nach langen internen Konflikten ist sie zur Opposition übergetreten.", "form_used": "übergetreten", "gender": "", "confident": true, "reason": "Die Definition beschreibt weiterhin den Wechsel zu einer anderen Gemeinschaft; das Beispiel enthält die gebeugte Verbform einmal."}

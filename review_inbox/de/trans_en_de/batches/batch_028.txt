@@ -1,0 +1,2143 @@
+## WORD: okay
+[okay:acceptable] adjective · A1
+  gloss: acceptable or good enough; not bad
+  definition: good enough but not very good
+  example: The food was okay, but I liked the dessert more.
+  tr: fena değil   | alternatives: idare eder / kabul edilebilir
+  de: in Ordnung   | alternatives: okay  <- CHECK
+[okay:agreeing] adverb · A1
+  gloss: used to agree or give permission
+  definition: used to agree with someone or let them do something
+  example: “Can I open the window?” “Okay, it’s warm in here.”
+  tr: tamam
+  de: okay   | alternatives: in Ordnung / einverstanden  <- CHECK
+[okay:all_right] adjective · A1
+  gloss: safe and well; not hurt or upset
+  definition: safe and well, not hurt or upset
+  example: Are you okay after the fall?
+  tr: iyi
+  de: in Ordnung   | alternatives: okay / wohlauf  <- CHECK
+
+## WORD: old
+[old:not_young] adjective · A1
+  gloss: having lived or existed for a long time
+  definition: having lived or existed for many years
+  example: My grandfather is very old and walks slowly.
+  tr: yaşlı   | alternatives: ihtiyar
+  de: alt  <- CHECK
+[old:former] adjective · A2
+  gloss: belonging to an earlier time; previous
+  definition: from an earlier time, before the present one
+  example: She showed me photos from her old office.
+  tr: eski
+  de: ehemalig   | alternatives: früher  <- CHECK
+
+## WORD: olive
+[olive:fruit] noun · A2
+  gloss: a small green or black fruit used for food and oil
+  definition: a small green or black fruit used for food and oil
+  example: She put a few olives on top of the pizza.
+  tr: zeytin
+  de: Olive  <- CHECK
+[olive:greenish_color] adjective · C1
+  gloss: having a dull yellowish-green colour
+  definition: having a dull yellowish-green color
+  example: She painted the kitchen walls a soft olive green.
+  tr: zeytin yeşili
+  de: olivgrün  <- CHECK
+
+## WORD: omelet
+[omelet:egg_dish] noun · A2
+  gloss: a dish of beaten eggs cooked in a flat pan
+  definition: a dish made from eggs mixed together and cooked in a pan
+  example: For breakfast, I made an omelet with cheese and tomatoes.
+  tr: omlet
+  de: Omelett  <- CHECK
+
+## WORD: omit
+[omit:leave_out] verb · C1
+  gloss: to not include someone or something
+  definition: to not include someone or something
+  example: The editor decided to omit the final chapter from the book.
+  tr: çıkarmak   | alternatives: dahil etmemek / atlamak / hariç tutmak
+  de: weglassen   | alternatives: auslassen  <- CHECK
+
+## WORD: on
+[on:touching_surface] preposition · A1
+  gloss: touching or supported by a surface
+  definition: touching or supported by a surface
+  example: Your keys are on the kitchen table.
+  tr: üzerinde   | alternatives: üstünde
+  de: auf  <- CHECK
+[on:about_topic] preposition · A2
+  gloss: about a particular subject
+  definition: about a particular subject
+  example: We watched a short film on ocean life.
+  tr: hakkında   | alternatives: üzerine
+  de: über   | alternatives: zu  <- CHECK
+[on:specific_day] preposition · A1
+  gloss: used to show a particular day or date
+  definition: used before a day or date when something happens
+  example: My birthday is on Friday this year.
+  tr: -de   | alternatives: -da
+  de: an  <- CHECK
+[on:operating_state] adverb · A2
+  gloss: working or operating, as of a machine
+  definition: working and ready to be used
+  example: The radio is on, so we can hear the news.
+  tr: açık   | alternatives: çalışır durumda
+  de: an   | alternatives: eingeschaltet  <- CHECK
+
+## WORD: once
+[once:one_time] adverb · A1
+  gloss: one time, on a single occasion
+  definition: on a single occasion, not more than one time
+  example: I have only visited Paris once in my life.
+  tr: bir kez   | alternatives: bir kere
+  de: einmal  <- CHECK
+[once:in_the_past] adverb · B1
+  gloss: at some time in the past, formerly
+  definition: at some time before now, but not anymore
+  example: This café was once a small bookshop.
+  tr: eskiden   | alternatives: bir zamanlar / önceden
+  de: früher   | alternatives: einst  <- CHECK
+[once:as_soon_as] conjunction · B2
+  gloss: as soon as, when
+  definition: immediately after something happens or a particular time is reached
+  example: Once you finish dinner, please put your dishes away.
+  tr: -ince   | alternatives: olur olmaz
+  de: sobald   | alternatives: wenn  <- CHECK
+
+## WORD: one
+[one:number_one] numeral · A1
+  gloss: the number 1
+  definition: the number that comes before two
+  example: I have one sister and two brothers.
+  tr: bir
+  de: eins  <- CHECK
+[one:unspecified_person] pronoun · B1
+  gloss: people in general; any person
+  definition: any person in general, not a particular person
+  example: One should always be polite to strangers.
+  tr: insan   | alternatives: kişi
+  de: man  <- CHECK
+
+## WORD: oneself
+[oneself:reflexive_person] pronoun · B1
+  gloss: used to refer back to the person speaking or being spoken about
+  definition: the same person who is doing or experiencing something
+  example: After a difficult day, one should be kind to oneself.
+  tr: kendi   | alternatives: kendisi
+  de: sich   | alternatives: sich selbst  <- CHECK
+
+## WORD: ongoing
+[ongoing:still_happening] adjective · B2
+  gloss: continuing at the present time; not yet finished
+  definition: still happening now and not yet finished
+  example: The investigation into the accident is still ongoing.
+  tr: devam eden   | alternatives: süren
+  de: laufend   | alternatives: andauernd  <- CHECK
+
+## WORD: onion
+[onion:vegetable_bulb] noun · A2
+  gloss: a round vegetable with a strong taste and smell
+  definition: a round vegetable with layers and a sharp taste
+  example: Chop the onion and add it to the soup.
+  tr: soğan
+  de: Zwiebel  <- CHECK
+
+## WORD: online
+[online:connected_to_internet] adjective · A2
+  gloss: connected to or available on the internet
+  definition: connected to or available through the internet
+  example: She takes an online English class every evening.
+  tr: çevrimiçi
+  de: online   | alternatives: im Internet  <- CHECK
+
+## WORD: only
+[only:sole_single] adjective · A1
+  gloss: the single one, with no others
+  definition: one and no others
+  example: She was the only person at the bus stop.
+  tr: tek
+  de: einzige  <- CHECK
+[only:merely] adverb · A1
+  gloss: just; no more than this, or no one or nothing else
+  definition: just this, and nothing more or nobody else
+  example: I only have two dollars left for lunch.
+  tr: sadece   | alternatives: yalnızca
+  de: nur  <- CHECK
+
+## WORD: onset
+[onset:beginning] noun · C1
+  gloss: the start of something, especially something unpleasant
+  definition: the point when an unpleasant event or condition starts
+  example: She rested at the onset of a severe headache.
+  tr: başlangıç
+  de: Beginn   | alternatives: Einsetzen  <- CHECK
+
+## WORD: onstage
+[onstage:performing_on_stage] adjective · B1
+  gloss: present on the stage, in front of an audience
+  definition: present in front of an audience during a performance
+  example: The onstage performers bowed as the audience clapped.
+  tr: sahnede
+  de: auf der Bühne  <- CHECK
+
+## WORD: onto
+[onto:moving_to_surface] preposition · B1
+  gloss: moving to a position on the surface of something
+  definition: moving to a position on the surface of something
+  example: The cat jumped onto the kitchen table.
+  tr: üzerine   | alternatives: üstüne
+  de: auf  <- CHECK
+
+## WORD: open
+[open:not_closed] adjective · A1
+  gloss: not closed, so you can go in or through
+  definition: not shut, so people or things can go in or out
+  example: The shop is open until nine tonight.
+  tr: açık
+  de: offen   | alternatives: geöffnet  <- CHECK
+[open:unlock_or_uncover] verb · A1
+  gloss: to move something so it is no longer closed
+  definition: to move a door, lid, or window so it is not shut
+  example: Please open the window; the room is very hot.
+  tr: açmak
+  de: öffnen   | alternatives: aufmachen  <- CHECK
+[open:begin_business] verb · A2
+  gloss: to start operating or begin an event
+  definition: to begin serving customers or start an event
+  example: The new café will open next week.
+  tr: açılmak   | alternatives: başlamak
+  de: eröffnen   | alternatives: öffnen / aufmachen  <- CHECK
+
+## WORD: opening
+[opening:beginning] noun · B1
+  gloss: the start or first part of an event, story, or period
+  definition: the first part or start of something such as a story or event
+  example: The opening of the film was very exciting.
+  tr: başlangıç   | alternatives: açılış
+  de: Anfang   | alternatives: Beginn  <- CHECK
+[opening:hole_or_gap] noun · B1
+  gloss: a hole or empty space that something can pass through
+  definition: a gap in a surface that lets things pass through
+  example: Smoke came through the opening under the door.
+  tr: açıklık   | alternatives: delik / boşluk
+  de: Öffnung   | alternatives: Spalt  <- CHECK
+[opening:opportunity] noun · B1
+  gloss: a chance to do something or a job that is available
+  definition: a chance to get a job or do something
+  example: There is an opening on the team for a designer.
+  tr: fırsat   | alternatives: açık pozisyon / imkân / olanak
+  de: Stelle   | alternatives: Gelegenheit  <- CHECK
+[opening:ceremony] noun · B2
+  gloss: a formal ceremony to mark the start of something
+  definition: a formal event that marks the start of something new
+  example: Many guests attended the opening of the new library.
+  tr: açılış   | alternatives: açılış töreni
+  de: Eröffnung   | alternatives: Einweihung  <- CHECK
+
+## WORD: openly
+[openly:without_hiding] adverb · B2
+  gloss: in a way that does not hide feelings or facts
+  definition: in an honest and clear way, without keeping thoughts or information secret
+  example: She spoke openly about her worries with her manager.
+  tr: açıkça   | alternatives: açık yüreklilikle
+  de: offen   | alternatives: freimütig  <- CHECK
+[openly:publicly] adverb · B2
+  gloss: in public, so that everyone can see
+  definition: where many people can see or hear what is happening
+  example: She openly criticized the plan during the televised debate.
+  tr: açıkça   | alternatives: alenen
+  de: öffentlich  <- CHECK
+
+## WORD: opera
+[opera:musical_drama] noun · A2
+  gloss: a play in which the words are sung to music
+  definition: a play in which all the words are sung
+  example: We watched an opera at the theater last night.
+  tr: opera
+  de: Oper  <- CHECK
+
+## WORD: operate
+[operate:operate_machine] verb · A2
+  gloss: to make or control a machine or device
+  definition: to make a machine work or control how it works
+  example: She learned to operate the new coffee machine at work.
+  tr: kullanmak   | alternatives: çalıştırmak
+  de: bedienen   | alternatives: steuern  <- CHECK
+[operate:function_work] verb · B1
+  gloss: to work or function, especially as a machine or system
+  definition: to work or function, especially as a machine or system
+  example: The elevator does not operate when the power is out.
+  tr: çalışmak   | alternatives: işlemek / faaliyet göstermek
+  de: funktionieren   | alternatives: arbeiten  <- CHECK
+[operate:run_business] verb · B2
+  gloss: to manage or run a business or organization
+  definition: to manage or control the daily activities of a company
+  example: They operate a small hotel near the beach.
+  tr: işletmek   | alternatives: yönetmek
+  de: betreiben   | alternatives: führen / leiten  <- CHECK
+[operate:perform_surgery] verb · B1
+  gloss: to perform a medical operation on someone
+  definition: to cut into someone's body to treat a health problem
+  example: The doctors will operate on her tomorrow morning.
+  tr: ameliyat etmek
+  de: operieren  <- CHECK
+
+## WORD: operation
+[operation:medical_surgery] noun · A2
+  gloss: medical treatment in which a doctor cuts into the body
+  definition: medical treatment where a doctor cuts into someone's body
+  example: She stayed in the hospital after her operation.
+  tr: ameliyat
+  de: Operation   | alternatives: Eingriff  <- CHECK
+[operation:organized_activity] noun · B1
+  gloss: an organized activity or set of actions with a purpose
+  definition: a planned series of actions designed to achieve a particular goal
+  example: The rescue operation began just before sunrise.
+  tr: operasyon   | alternatives: faaliyet
+  de: Aktion   | alternatives: Operation / Einsatz / Unternehmen  <- CHECK
+[operation:business_company] noun · B2
+  gloss: a business or company, especially a large one
+  definition: a company or business, especially a big one
+  example: She runs a large farming operation in the north.
+  tr: işletme   | alternatives: şirket
+  de: Betrieb   | alternatives: Unternehmen  <- CHECK
+[operation:functioning_state] noun · B2
+  gloss: the state of working or being active
+  definition: the state of working or being active
+  example: The new factory is now in full operation.
+  tr: çalışma   | alternatives: işleyiş
+  de: Betrieb  <- CHECK
+
+## WORD: operational
+[operational:functioning] adjective · B2
+  gloss: working correctly and ready to be used
+  definition: working properly and ready for people to use
+  example: The backup generator is operational after yesterday's repairs.
+  tr: çalışır durumda   | alternatives: işler durumda / faal
+  de: betriebsbereit   | alternatives: funktionsfähig / einsatzbereit  <- CHECK
+[operational:relating_to_operations] adjective · C1
+  gloss: relating to the practical running of a business or system
+  definition: connected with the practical management of a business or system
+  example: The team reviewed operational costs before approving the new plan.
+  tr: operasyonel
+  de: betrieblich   | alternatives: operativ  <- CHECK
+
+## WORD: operator
+[operator:machine_operator] noun · B2
+  gloss: a person who controls or works a machine or equipment
+  definition: a person whose job is to control a machine or piece of equipment
+  example: The crane operator lifted the heavy beams onto the roof.
+  tr: operatör   | alternatives: makine operatörü / makinist
+  de: Maschinenführer   | alternatives: Bediener  <- CHECK
+[operator:tour_operator] noun · B2
+  gloss: a company that organizes tours or travel services
+  definition: a company that arranges trips and travel services for customers
+  example: We booked our holiday through a local tour operator.
+  tr: tur operatörü   | alternatives: seyahat acentesi
+  de: Reiseveranstalter   | alternatives: Reiseunternehmen  <- CHECK
+[operator:mathematical_operator] noun · B2
+  gloss: a symbol showing a mathematical or logical operation
+  definition: a symbol in mathematics or logic that indicates an action or comparison
+  example: In this equation, the operator is printed in bold.
+  tr: işlem işareti   | alternatives: operatör
+  de: Operator  <- CHECK
+[operator:telephone_operator] noun · B2
+  gloss: a person who connects telephone calls, especially through a switchboard
+  definition: a person who connects callers to the people they want to speak to
+  example: The operator put me through to the hotel reception.
+  tr: santral görevlisi   | alternatives: santral memuru
+  de: Telefonist   | alternatives: Telefonistin  <- CHECK
+
+## WORD: opinion
+[opinion:personal_view] noun · A2
+  gloss: what someone thinks or believes about something
+  definition: what one person thinks about something
+  example: In my opinion, this café is too noisy.
+  tr: görüş   | alternatives: fikir / düşünce
+  de: Meinung   | alternatives: Ansicht / Auffassung  <- CHECK
+[opinion:public_judgment] noun · B2
+  gloss: the general view that people have of someone or something
+  definition: the general view that people have of someone or something
+  example: Public opinion has turned against the new law.
+  tr: kamuoyu
+  de: öffentliche Meinung   | alternatives: Meinung  <- CHECK
+
+## WORD: opponent
+[opponent:rival_competitor] noun · B2
+  gloss: a person who competes against you in a contest
+  definition: a person who competes against you in a game or contest
+  example: She shook hands with her opponent before the tennis match began.
+  tr: rakip
+  de: Gegner   | alternatives: Konkurrent  <- CHECK
+[opponent:person_against_idea] noun · B2
+  gloss: a person who disagrees with or fights against something
+  definition: someone who argues against a plan, belief, or proposed change
+  example: Opponents of the new law held a protest downtown.
+  tr: muhalif   | alternatives: karşıt / karşı çıkan
+  de: Gegner   | alternatives: Kritiker  <- CHECK
+
+## WORD: opportunity
+[opportunity:chance_to_do] noun · A2
+  gloss: a situation that makes it possible to do something
+  definition: a time when you can do something you want or need to do
+  example: I had an opportunity to speak with the manager.
+  tr: fırsat   | alternatives: olanak
+  de: Gelegenheit   | alternatives: Möglichkeit / Chance  <- CHECK
+
+## WORD: oppose
+[oppose:disagree_with] verb · A2
+  gloss: to disagree with or fight against a plan or idea
+  definition: to say that you do not support an idea or plan
+  example: Several parents oppose the new school rules.
+  tr: karşı çıkmak   | alternatives: itiraz etmek
+  de: ablehnen   | alternatives: sein gegen  <- CHECK
+
+## WORD: opposite
+[opposite:facing_other_side] adjective · A2
+  gloss: facing or on the other side; completely different
+  definition: on the other side of something, facing it
+  example: Our school is on the opposite side of the road.
+  tr: karşı   | alternatives: karşıdaki
+  de: gegenüberliegend   | alternatives: entgegengesetzt  <- CHECK
+[opposite:across_from] preposition · A2
+  gloss: in a position facing something across from it
+  definition: on the other side of a space, facing something
+  example: The bus stop is opposite the library.
+  tr: karşısında
+  de: gegenüber  <- CHECK
+[opposite:contrary_thing] adjective · B1
+  gloss: a person or thing that is completely different
+  definition: completely different from something else in every way
+  example: My brother and I have opposite views on almost everything.
+  tr: zıt   | alternatives: karşıt
+  de: gegenteilig   | alternatives: entgegengesetzt  <- CHECK
+
+## WORD: opposition
+[opposition:disagreement] noun · B1
+  gloss: strong disagreement with or resistance to something
+  definition: strong disagreement with or resistance to a plan or idea
+  example: There was strong opposition to the new road plan.
+  tr: karşı çıkma   | alternatives: muhalefet / karşıtlık
+  de: Widerstand   | alternatives: Ablehnung  <- CHECK
+[opposition:contrast] noun · B2
+  gloss: a clear difference between two things that are compared
+  definition: a clear difference between two things that are compared
+  example: The bright colors stood in sharp opposition to the dark walls.
+  tr: karşıtlık   | alternatives: zıtlık / tezat
+  de: Gegensatz   | alternatives: Kontrast  <- CHECK
+
+## WORD: oppress
+[oppress:govern_harshly] verb · B1
+  gloss: to treat people cruelly and unfairly, denying them freedom
+  definition: to rule people in a cruel and unfair way
+  example: The king oppressed his people for many years.
+  tr: baskı altına almak   | alternatives: ezmek / zulmetmek
+  de: unterdrücken   | alternatives: tyrannisieren  <- CHECK
+
+## WORD: oppression
+[oppression:cruel_rule] noun · B1
+  gloss: cruel and unfair treatment by people in power
+  definition: unfair control and harsh treatment by people with power
+  example: Many families left the country to escape oppression.
+  tr: zulüm   | alternatives: baskı
+  de: Unterdrückung  <- CHECK
+
+## WORD: opt
+[opt:choose] verb · C1
+  gloss: to choose one thing instead of another
+  definition: to decide to have or do one thing instead of another
+  example: She opted for the earlier train to avoid the crowds.
+  tr: tercih etmek   | alternatives: seçmek
+  de: sich entscheiden   | alternatives: wählen  <- CHECK
+
+## WORD: optical
+[optical:relating_to_vision] adjective · C1
+  gloss: relating to the eyes or to seeing
+  definition: relating to the eyes or the ability to see
+  example: The black and white lines create an optical illusion.
+  tr: görsel
+  de: optisch   | alternatives: visuell  <- CHECK
+[optical:relating_to_light] adjective · C1
+  gloss: relating to light or to lenses and mirrors
+  definition: relating to light and how lenses or mirrors change its path
+  example: The camera's optical system bends light through several lenses.
+  tr: optik
+  de: optisch  <- CHECK
+
+## WORD: optimal
+[optimal:optimal] adjective · C1
+  gloss: best or most suitable under particular circumstances
+  definition: most effective or suitable in a particular situation
+  example: We adjusted the schedule to get optimal results.
+  tr: en uygun   | alternatives: en iyi
+  de: optimal   | alternatives: bestmöglich  <- CHECK
+
+## WORD: optimism
+[optimism:hopeful_attitude] noun · B2
+  gloss: the feeling that good things will happen
+  definition: the belief that things are likely to turn out well
+  example: Her optimism helped the team keep working after the setback.
+  tr: iyimserlik
+  de: Optimismus   | alternatives: Zuversicht  <- CHECK
+
+## WORD: optimist
+[optimist:hopeful_person] noun · B2
+  gloss: a person who expects good things to happen
+  definition: a person who believes that the future will be good
+  example: Despite the rain, the optimist packed a picnic blanket.
+  tr: iyimser
+  de: Optimist  <- CHECK
+
+## WORD: optimistic
+[optimistic:hopeful_about_future] adjective · B2
+  gloss: expecting good things to happen or believing a situation will improve
+  definition: believing that good things will happen in the future
+  example: She stays optimistic even when her plans go wrong.
+  tr: iyimser   | alternatives: umutlu
+  de: optimistisch   | alternatives: zuversichtlich  <- CHECK
+
+## WORD: option
+[option:choice_alternative] noun · B1
+  gloss: one of the choices available to someone
+  definition: one thing that someone can choose from several possibilities
+  example: Taking the train is a good option for our trip.
+  tr: seçenek   | alternatives: alternatif
+  de: Möglichkeit   | alternatives: Option / Alternative  <- CHECK
+[option:right_to_choose] noun · B1
+  gloss: the freedom or right to choose something
+  definition: the freedom to decide what you want to do or have
+  example: You have the option to work from home on Fridays.
+  tr: seçme hakkı   | alternatives: seçme özgürlüğü / tercih hakkı
+  de: Möglichkeit  <- CHECK
+
+## WORD: optional
+[optional:not_required] adjective · B2
+  gloss: not necessary; you can choose whether to do it
+  definition: not needed, though you may choose to do it
+  example: The final workshop is optional, but I plan to attend.
+  tr: isteğe bağlı   | alternatives: zorunlu olmayan
+  de: optional   | alternatives: freiwillig / fakultativ  <- CHECK
+
+## WORD: opus
+[opus:musical_work] noun · C1
+  gloss: a piece of music, especially a numbered classical composition
+  definition: a piece of music, especially a numbered classical composition
+  example: The orchestra performed his final opus to great applause.
+  tr: eser   | alternatives: yapıt
+  de: Opus   | alternatives: Komposition / Werk  <- CHECK
+
+## WORD: or
+[or:alternative] conjunction · A1
+  gloss: used to connect different possibilities or choices
+  definition: used between two things to show that you can choose one
+  example: Would you like tea or coffee with breakfast?
+  tr: veya   | alternatives: ya da
+  de: oder  <- CHECK
+[or:otherwise] conjunction · A2
+  gloss: used to say what happens if something is not done
+  definition: used to say what will happen if something is not done
+  example: Hurry up, or we will miss the bus.
+  tr: yoksa
+  de: sonst   | alternatives: andernfalls  <- CHECK
+
+## WORD: oral
+[oral:spoken_not_written] adjective · B2
+  gloss: spoken rather than written
+  definition: given or done by speaking, not by writing
+  example: The final exam includes an oral presentation on climate policy.
+  tr: sözlü
+  de: mündlich  <- CHECK
+[oral:mouth_related] adjective · B2
+  gloss: relating to the mouth
+  definition: relating to the part of the face used for eating and speaking
+  example: The dentist checked her oral health during the visit.
+  tr: ağız   | alternatives: ağızdan
+  de: oral   | alternatives: den Mund betreffend  <- CHECK
+
+## WORD: orange
+[orange:fruit] noun · A1
+  gloss: a round citrus fruit with a thick skin and juicy inside
+  definition: a round fruit with thick skin and sweet, juicy parts inside
+  example: Would you like an orange with your lunch?
+  tr: portakal
+  de: Orange  <- CHECK
+[orange:colour] adjective · A1
+  gloss: having the colour between red and yellow
+  definition: having a color like a ripe carrot
+  example: She wore an orange hat to the park.
+  tr: turuncu
+  de: orange  <- CHECK
+
+## WORD: orator
+[orator:public_speaker] noun · B2
+  gloss: a person who makes formal speeches in public
+  definition: someone who gives formal speeches to an audience
+  example: The orator held the audience's attention throughout the ceremony.
+  tr: hatip   | alternatives: konuşmacı
+  de: Redner  <- CHECK
+
+## WORD: orbit
+[orbit:path_around_body] noun · B1
+  gloss: the curved path of an object around a planet or star
+  definition: the curved path one object takes around a planet or star
+  example: The moon travels in an orbit around the Earth.
+  tr: yörünge
+  de: Umlaufbahn   | alternatives: Orbit  <- CHECK
+[orbit:sphere_influence] noun · B2
+  gloss: the area of influence or activity of a person or organization
+  definition: the area of influence or activity of a person or organization
+  example: The small country moved into the orbit of its powerful neighbor.
+  tr: etki alanı   | alternatives: nüfuz alanı
+  de: Einflussbereich  <- CHECK
+
+## WORD: orchard
+[orchard:fruit_tree_area] noun · B1
+  gloss: an area of land where fruit trees are grown
+  definition: a piece of land where trees that produce fruit are grown
+  example: We picked apples in the orchard behind the farm.
+  tr: meyve bahçesi
+  de: Obstgarten  <- CHECK
+
+## WORD: orchestra
+[orchestra:music_group] noun · B1
+  gloss: a large group of musicians playing instruments together
+  definition: a large group of people who play music together on instruments
+  example: The orchestra played beautifully at the concert last night.
+  tr: orkestra
+  de: Orchester  <- CHECK
+
+## WORD: orchestral
+[orchestral:relating_to_orchestra] adjective · B2
+  gloss: relating to or written for an orchestra
+  definition: connected with music played by a large group of musicians
+  example: The orchestral piece filled the concert hall with sound.
+  tr: orkestral
+  de: orchestral  <- CHECK
+
+## WORD: orchid
+[orchid:flowering_plant] noun · B2
+  gloss: a plant with colourful, unusually shaped flowers
+  definition: a plant with bright flowers that often have unusual shapes
+  example: She placed the orchid beside the sunny kitchen window.
+  tr: orkide
+  de: Orchidee  <- CHECK
+
+## WORD: order
+[order:arrangement] noun · A1
+  gloss: the way things are organized or arranged
+  definition: the way things are arranged or organized
+  example: Her desk was always in perfect order.
+  tr: düzen   | alternatives: sıra
+  de: Ordnung   | alternatives: Anordnung  <- CHECK
+[order:sequence] noun · A2
+  gloss: the order in which things happen or are arranged
+  definition: the position of events or things from first to last
+  example: The teacher changed the order of the songs.
+  tr: sıra
+  de: Reihenfolge   | alternatives: Abfolge  <- CHECK
+[order:command] noun · B1
+  gloss: an instruction that someone must obey
+  definition: an instruction that a person is required to follow
+  example: The officer gave an order to leave the building.
+  tr: emir   | alternatives: talimat
+  de: Befehl   | alternatives: Anweisung  <- CHECK
+[order:request_goods] noun · A2
+  gloss: a request for goods or food
+  definition: a request for food or goods from a shop or restaurant
+  example: The waiter brought our order to the table.
+  tr: sipariş
+  de: Bestellung  <- CHECK
+
+## WORD: ordering
+[ordering:act_of_requesting] noun · B1
+  gloss: the act of asking for goods or services to be supplied
+  definition: the act of asking for food or goods to be brought
+  example: The ordering of our drinks took longer than expected.
+  tr: sipariş verme   | alternatives: sipariş
+  de: Bestellung  <- CHECK
+[ordering:arrangement] noun · B2
+  gloss: the way things are arranged in a particular sequence or pattern
+  definition: the sequence in which items are placed or presented
+  example: The ordering of the photos changed the whole display.
+  tr: sıralama   | alternatives: diziliş
+  de: Anordnung   | alternatives: Reihenfolge  <- CHECK
+
+## WORD: orderly
+[orderly:well_arranged] adjective · B1
+  gloss: well organized and arranged in a neat way
+  definition: arranged in a neat, tidy and well organized way
+  example: Her desk was so orderly that everything had its place.
+  tr: düzenli
+  de: ordentlich   | alternatives: geordnet / aufgeräumt  <- CHECK
+[orderly:well_behaved] adjective · B2
+  gloss: behaving calmly and following rules
+  definition: calm and following rules, without causing trouble
+  example: The students remained orderly during the fire drill.
+  tr: uslu
+  de: diszipliniert   | alternatives: brav  <- CHECK
+
+## WORD: ordinary
+[ordinary:not_special] adjective · B1
+  gloss: normal or usual, not special or different
+  definition: usual and not different from what happens most of the time
+  example: It was an ordinary Tuesday, so we stayed home and read.
+  tr: sıradan   | alternatives: olağan / normal
+  de: gewöhnlich   | alternatives: normal / alltäglich  <- CHECK
+
+## WORD: ore
+[ore:ore] noun · C1
+  gloss: rock containing a metal or mineral that can be extracted
+  definition: rock from the ground that contains metal or another valuable substance
+  example: The miners dug deep to reach the rich ore.
+  tr: cevher   | alternatives: maden cevheri
+  de: Erz  <- CHECK
+
+## WORD: organ
+[organ:body_part] noun · B1
+  gloss: a part of the body with a particular function
+  definition: a part inside the body that does a special job
+  example: The doctor checked each organ to make sure it was working properly.
+  tr: organ
+  de: Organ  <- CHECK
+[organ:musical_instrument] noun · B1
+  gloss: a large musical instrument with pipes and a keyboard
+  definition: a large musical instrument with pipes and a keyboard
+  example: She plays the organ every Sunday at our church.
+  tr: org
+  de: Orgel  <- CHECK
+
+## WORD: organic
+[organic:organic_food_production] adjective · B1
+  gloss: produced without most synthetic chemicals, especially food or farming methods
+  definition: grown or made without using most artificial chemicals
+  example: This farm only sells organic vegetables to local shops.
+  tr: organik
+  de: bio   | alternatives: biologisch / ökologisch  <- CHECK
+[organic:relating_to_living_things] adjective · B2
+  gloss: relating to living things or the organs of a body
+  definition: concerning living things or parts of the body
+  example: The doctor found no organic cause for her constant pain.
+  tr: organik   | alternatives: bedensel
+  de: organisch  <- CHECK
+[organic:natural_development] adjective · B2
+  gloss: developing naturally, without being planned or forced
+  definition: happening or growing naturally, rather than being arranged in advance
+  example: Their discussions led to an organic change in the team.
+  tr: doğal   | alternatives: kendiliğinden
+  de: organisch   | alternatives: natürlich  <- CHECK
+
+## WORD: organism
+[organism:living_thing] noun · B1
+  gloss: a living thing, such as an animal, plant, or bacterium
+  definition: a living thing such as an animal, plant, or bacterium
+  example: Every organism in the pond depends on clean water.
+  tr: canlı   | alternatives: organizma
+  de: Lebewesen   | alternatives: Organismus  <- CHECK
+
+## WORD: organization
+[organization:organized_group] noun · B1
+  gloss: a group formed to achieve a particular purpose
+  definition: a group of people who work together for a shared purpose
+  example: The organization provides free meals to families in need.
+  tr: kuruluş   | alternatives: örgüt
+  de: Organisation   | alternatives: Einrichtung  <- CHECK
+[organization:act_of_arranging] noun · B1
+  gloss: the act of arranging or planning something
+  definition: the process of planning and preparing something so it works well
+  example: Good organization helped us finish the school event on time.
+  tr: düzenleme   | alternatives: organizasyon / planlama
+  de: Organisation   | alternatives: Planung  <- CHECK
+[organization:arrangement] noun · B2
+  gloss: the way people or things are arranged or structured
+  definition: the way parts are put together within a whole
+  example: The organization of the shelves changed after the renovation.
+  tr: düzen   | alternatives: düzenleme / yapı
+  de: Anordnung   | alternatives: Aufbau / Struktur  <- CHECK
+
+## WORD: organizational
+[organizational:relating_to_structure] adjective · C1
+  gloss: relating to how a group or organization is structured or managed
+  definition: connected with the way a group is arranged and run
+  example: The report identified several organizational problems in the department.
+  tr: örgütsel
+  de: organisatorisch  <- CHECK
+
+## WORD: organize
+[organize:arrange_event] verb · A2
+  gloss: to plan and arrange an event or activity
+  definition: to make plans and prepare for an event or activity
+  example: We organized a picnic for everyone after the game.
+  tr: düzenlemek   | alternatives: organize etmek
+  de: organisieren   | alternatives: veranstalten  <- CHECK
+[organize:put_in_order] verb · A2
+  gloss: to put things into a neat or logical order
+  definition: to put things where they belong in a neat way
+  example: I organize my desk before starting work.
+  tr: düzenlemek
+  de: ordnen   | alternatives: sortieren / aufräumen  <- CHECK
+
+## WORD: organized
+[organized:well_arranged] adjective · A2
+  gloss: arranged or planned in a careful, orderly way
+  definition: kept in a clear order and planned carefully
+  example: She keeps her notes organized for every class.
+  tr: düzenli   | alternatives: tertipli
+  de: organisiert   | alternatives: geordnet  <- CHECK
+
+## WORD: organizer
+[organizer:event_planner] noun · B2
+  gloss: a person who plans and arranges events or activities
+  definition: a person who plans gatherings and makes sure they happen smoothly
+  example: The organizer sent everyone the new meeting time.
+  tr: organizatör   | alternatives: düzenleyici
+  de: Organisator   | alternatives: Veranstalter  <- CHECK
+[organizer:storage_container] noun · B2
+  gloss: a container or device used to arrange and store things
+  definition: a container with sections for keeping items neat and easy to find
+  example: I keep my screws in a small desk organizer.
+  tr: düzenleyici
+  de: Organizer   | alternatives: Aufbewahrungsbox / Aufbewahrungssystem  <- CHECK
+
+## WORD: orientation
+[orientation:direction_position] noun · C1
+  gloss: the direction something faces or the position it is in
+  definition: the direction something faces or the way it is positioned
+  example: The orientation of the solar panels affects how much energy they produce.
+  tr: yön   | alternatives: yönelim / konum
+  de: Ausrichtung   | alternatives: Orientierung  <- CHECK
+[orientation:introduction_training] noun · B2
+  gloss: training or information introducing someone to a new place, job, or situation
+  definition: training that helps someone get used to a new job or place
+  example: New staff attend a two-day orientation before they start work.
+  tr: oryantasyon   | alternatives: tanıtım eğitimi
+  de: Einführung   | alternatives: Einarbeitung / Orientierung  <- CHECK
+
+## WORD: origin
+[origin:starting_point] noun · B1
+  gloss: the point or place where something begins
+  definition: the place or time where something first begins
+  example: We traced the river's origin on an old map.
+  tr: kaynak
+  de: Ursprung   | alternatives: Quelle  <- CHECK
+[origin:ancestry] noun · B1
+  gloss: a person's family background or nationality
+  definition: the country or family a person comes from
+  example: People of many origins live in this neighborhood.
+  tr: köken   | alternatives: soy
+  de: Herkunft   | alternatives: Abstammung  <- CHECK
+
+## WORD: original
+[original:first_original] adjective · A2
+  gloss: existing first, rather than copied or based on something else
+  definition: existing first, not copied or made from another thing
+  example: The museum returned the original painting to its owner.
+  tr: orijinal   | alternatives: özgün / asıl
+  de: original   | alternatives: ursprünglich  <- CHECK
+[original:creative_inventive] adjective · B1
+  gloss: new and different from anything created before
+  definition: new and showing fresh ideas, not copied from anything before
+  example: The students created an original game for the school fair.
+  tr: özgün   | alternatives: yaratıcı
+  de: originell   | alternatives: einfallsreich / kreativ  <- CHECK
+[original:original_document] noun · B2
+  gloss: the first version of a document, not a copy
+  definition: the first document made, before any copies were produced
+  example: Please keep the original in the office safe.
+  tr: asıl   | alternatives: asıl nüsha / orijinal
+  de: Original  <- CHECK
+
+## WORD: originality
+[originality:creative_newness] noun · B2
+  gloss: the quality of being new, inventive, and not copied from others
+  definition: the quality of having fresh ideas that are not copied from others
+  example: The judges praised her originality in the design competition.
+  tr: özgünlük   | alternatives: orijinallik
+  de: Originalität   | alternatives: Eigenständigkeit / Einfallsreichtum  <- CHECK
+
+## WORD: originally
+[originally:at_first] adverb · B2
+  gloss: at the beginning, before any changes happened
+  definition: at the start, before anything changed
+  example: The building was originally a factory, but now it is a hotel.
+  tr: başlangıçta
+  de: ursprünglich   | alternatives: anfangs / zunächst  <- CHECK
+[originally:in_origin] adverb · B1
+  gloss: in the way something first came from its source
+  definition: from the place or person where something first began or was made
+  example: This recipe came originally from my grandmother in Italy.
+  tr: aslen   | alternatives: köken olarak
+  de: ursprünglich  <- CHECK
+
+## WORD: originate
+[originate:come_from] verb · B2
+  gloss: to start or come from a particular place or source
+  definition: to have a particular place or source as your starting point
+  example: The custom originated in the coastal villages centuries ago.
+  tr: kaynaklanmak   | alternatives: köken almak / çıkmak
+  de: stammen   | alternatives: entspringen / herrühren  <- CHECK
+[originate:create_start] verb · B2
+  gloss: to create or start something new
+  definition: to bring a new idea, plan, or activity into existence
+  example: The team originated a new plan for the festival.
+  tr: oluşturmak   | alternatives: başlatmak / ortaya koymak
+  de: entwickeln   | alternatives: ins Leben rufen  <- CHECK
+
+## WORD: ornament
+[ornament:decorative_object] noun · B2
+  gloss: a small object used to decorate a place
+  definition: a small item placed somewhere to make it look more attractive
+  example: She placed an ornament beside the books on the shelf.
+  tr: süs eşyası   | alternatives: süs
+  de: Dekoartikel   | alternatives: Ziergegenstand  <- CHECK
+
+## WORD: orphan
+[orphan:child_without_parents] noun · A2
+  gloss: a child whose parents have died
+  definition: a child whose mother and father have died
+  example: The kind woman took the orphan into her home.
+  tr: yetim   | alternatives: öksüz
+  de: Waise  <- CHECK
+
+## WORD: orphanage
+[orphanage:children_home] noun · B1
+  gloss: a home where children without parents are cared for
+  definition: a place where children without parents or other caregivers are looked after
+  example: The children at the orphanage share a big garden.
+  tr: yetimhane   | alternatives: çocuk yuvası
+  de: Waisenhaus   | alternatives: Kinderheim  <- CHECK
+
+## WORD: other
+[other:additional_one] determiner · A1
+  gloss: an additional person or thing besides the one mentioned
+  definition: one more person or thing besides the one already mentioned
+  example: Do you have any other questions?
+  tr: başka   | alternatives: diğer
+  de: weitere   | alternatives: andere  <- CHECK
+[other:different_kind] determiner · A1
+  gloss: different from the one already mentioned
+  definition: not the same as the one mentioned before
+  example: I tried the other route when traffic stopped.
+  tr: diğer   | alternatives: başka / öbür
+  de: andere  <- CHECK
+[other:remaining_ones] pronoun · A2
+  gloss: the remaining people or things in a group
+  definition: the people or things left after some have been taken or used
+  example: Two of the cakes are gone, but the others are still here.
+  tr: diğerleri   | alternatives: kalanlar
+  de: die anderen   | alternatives: die Übrigen  <- CHECK
+
+## WORD: otherwise
+[otherwise:if_not] adverb · B1
+  gloss: used to say what will happen if something is not done
+  definition: if you do not do this, something else will happen
+  example: Wear a coat; otherwise, you might get cold.
+  tr: yoksa   | alternatives: aksi takdirde
+  de: sonst   | alternatives: andernfalls  <- CHECK
+[otherwise:in_other_ways] adverb · B1
+  gloss: in a different way or under different conditions
+  definition: in a different way, or if things were different
+  example: We could not have done it otherwise, given the time.
+  tr: başka türlü   | alternatives: farklı şekilde
+  de: anders  <- CHECK
+[otherwise:apart_from_that] adverb · B2
+  gloss: except for the fact just mentioned; in other respects
+  definition: apart from the fact just mentioned, in all remaining respects
+  example: The hotel room was small but otherwise very comfortable.
+  tr: bunun dışında   | alternatives: onun dışında
+  de: ansonsten   | alternatives: sonst  <- CHECK
+
+## WORD: ought
+[ought:moral_duty] verb · B1
+  gloss: used to say what is right, advisable, or required
+  definition: to say someone should do something because it is right
+  example: You ought to check the locks before leaving the house.
+  tr: -meli   | alternatives: gerekmek
+  de: sollen   | alternatives: sollte  <- CHECK
+[ought:probability] verb · B2
+  gloss: used to say something is expected or likely to happen
+  definition: to be likely to happen or be true
+  example: With clear skies, the game ought to start on time.
+  tr: muhtemelen   | alternatives: beklenmek
+  de: dürfte   | alternatives: sollte  <- CHECK
+
+## WORD: ounce
+[ounce:unit_of_weight] noun · B2
+  gloss: a unit of weight equal to about 28 grams
+  definition: a measure of weight equal to about 28 grams
+  example: The recipe needs six ounces of flour.
+  tr: ons
+  de: Unze  <- CHECK
+[ounce:small_amount] noun · B2
+  gloss: a very small amount of something
+  definition: a very small quantity of something
+  example: I haven't got an ounce of patience left today.
+  tr: zerre   | alternatives: damla
+  de: bisschen   | alternatives: Spur / Quäntchen  <- CHECK
+[ounce:volume_unit] noun · B2
+  gloss: a unit for measuring liquid volume, used especially in recipes
+  definition: a unit for measuring liquid amounts, often used in cooking
+  example: Add two ounces of milk to the mixture and stir well.
+  tr: ons   | alternatives: sıvı onsu
+  de: Flüssigunze   | alternatives: Unze  <- CHECK
+
+## WORD: our
+[our:belonging_to_us] determiner · A1
+  gloss: belonging to or relating to the speaker and others
+  definition: belonging to the person speaking and other people with them
+  example: This is our house, and we live here together.
+  tr: bizim
+  de: unser  <- CHECK
+
+## WORD: ours
+[ours:belonging_to_us] pronoun · A1
+  gloss: the thing or things that belong to us
+  definition: the thing or things that belong to us
+  example: That house is ours, not theirs.
+  tr: bizim   | alternatives: bizimki
+  de: unser  <- CHECK
+
+## WORD: ourselves
+[ourselves:reflexive_we] pronoun · A2
+  gloss: the reflexive form of 'we'; used when we do something to us
+  definition: the reflexive form of 'we', used when we do something to us
+  example: We taught ourselves how to play the song.
+  tr: kendimize
+  de: uns  <- CHECK
+[ourselves:emphatic_we] pronoun · A2
+  gloss: used to emphasize that we personally do something
+  definition: used to show that we, not other people, do something
+  example: We painted the kitchen ourselves last weekend.
+  tr: kendimiz
+  de: selbst  <- CHECK
+
+## WORD: out
+[out:outside] adverb · A1
+  gloss: to or in a place outside a building or enclosed space
+  definition: away from inside a building or room, in the open air
+  example: The children are playing out in the garden.
+  tr: dışarıda   | alternatives: dışarı
+  de: draußen   | alternatives: hinaus  <- CHECK
+[out:away_from_usual_place] adverb · A2
+  gloss: away from home, work, or another usual place
+  definition: not at your home, workplace, or another place where you usually are
+  example: Dad is out, but he will be back soon.
+  tr: dışarıda
+  de: weg   | alternatives: nicht da / außer Haus  <- CHECK
+[out:no_longer_burning] adverb · A2
+  gloss: no longer lit or burning
+  definition: not burning or shining any more
+  example: The candles were already out when we came back.
+  tr: sönmüş
+  de: aus  <- CHECK
+
+## WORD: outback
+[outback:remote_interior] noun · B2
+  gloss: the remote, sparsely populated inland of a country, especially Australia
+  definition: a faraway, mostly empty area in the middle of a country
+  example: They drove for hours through the outback before reaching the next town.
+  tr: ücra iç kesimler
+  de: Outback   | alternatives: Hinterland  <- CHECK
+
+## WORD: outbreak
+[outbreak:disease_epidemic] noun · B2
+  gloss: a sudden start of a disease affecting many people
+  definition: a sudden start of a disease that affects many people
+  example: The outbreak of flu forced the school to close for a week.
+  tr: salgın
+  de: Ausbruch  <- CHECK
+[outbreak:sudden_start] noun · B2
+  gloss: a sudden beginning of war, violence, or trouble
+  definition: a sudden start of war, fighting, or serious trouble
+  example: The outbreak of violence forced many families to leave the city.
+  tr: patlak verme   | alternatives: çıkma / başlangıç
+  de: Ausbruch  <- CHECK
+
+## WORD: outcome
+[outcome:result] noun · B2
+  gloss: the result or effect of an action or event
+  definition: the final result of a process or event
+  example: The outcome of the meeting surprised everyone in the room.
+  tr: sonuç   | alternatives: netice
+  de: Ergebnis   | alternatives: Ausgang  <- CHECK
+
+## WORD: outdistance
+[outdistance:leave_behind_in_race] verb · B2
+  gloss: to go faster than someone and leave them behind
+  definition: to move farther ahead of someone during a race
+  example: She outdistanced the other runners in the final lap.
+  tr: geride bırakmak   | alternatives: geçmek
+  de: hinter sich lassen   | alternatives: abhängen  <- CHECK
+[outdistance:surpass_in_achievement] verb · B2
+  gloss: to become more successful than someone else
+  definition: to achieve more or become more successful than someone else
+  example: Her latest research helped her outdistance other young scientists.
+  tr: geride bırakmak   | alternatives: geçmek / öne geçmek
+  de: übertreffen   | alternatives: überflügeln / hinter sich lassen  <- CHECK
+
+## WORD: outdo
+[outdo:be_better_than] verb · B2
+  gloss: to do something better than someone else
+  definition: to achieve a better result than another person
+  example: She trained hard to outdo her sister in the race.
+  tr: geride bırakmak   | alternatives: geçmek / üstün gelmek
+  de: übertreffen  <- CHECK
+
+## WORD: outdoor
+[outdoor:outdoors] adjective · B1
+  gloss: happening, used, or located outside rather than inside a building
+  definition: happening or used in the open air, not inside a building
+  example: We bought a new table for outdoor meals in the garden.
+  tr: açık hava
+  de: im Freien   | alternatives: draußen  <- CHECK
+
+## WORD: outdoors
+[outdoors:outside_open_air] adverb · B1
+  gloss: not inside a building; in the open air
+  definition: in the open air, not inside any building
+  example: The children played outdoors until it got dark.
+  tr: dışarıda   | alternatives: açık havada
+  de: draußen   | alternatives: im Freien  <- CHECK
+
+## WORD: outer
+[outer:on_the_outside] adjective · B1
+  gloss: on or relating to the outside of something
+  definition: on or relating to the part farthest from the center
+  example: The outer layer of the cake was covered in chocolate.
+  tr: dış   | alternatives: dıştaki
+  de: äußere   | alternatives: außen liegend  <- CHECK
+
+## WORD: outfit
+[outfit:clothes_set] noun · B1
+  gloss: a set of clothes worn together for a particular occasion
+  definition: a set of clothes worn together for a special occasion
+  example: She bought a new outfit for her sister's wedding.
+  tr: kıyafet   | alternatives: giysi
+  de: Outfit   | alternatives: Kleidung  <- CHECK
+[outfit:organization] noun · B2
+  gloss: a group or organization, especially one involved in business
+  definition: a group of people working together, often as a business
+  example: She joined a small publishing outfit after university.
+  tr: şirket   | alternatives: kuruluş / işletme
+  de: Unternehmen   | alternatives: Firma / Betrieb  <- CHECK
+
+## WORD: outgrow
+[outgrow:become_too_big] verb · B2
+  gloss: to become too big for clothes, a place, or a situation
+  definition: to become too large for something you used to fit in
+  example: She outgrew her winter coat before the cold weather ended.
+  tr: küçük gelmek   | alternatives: küçük gelmeye başlamak
+  de: herauswachsen  <- CHECK
+[outgrow:grow_out_of_habit] verb · B2
+  gloss: to stop having an interest or habit as you get older
+  definition: to stop liking or doing something as you get older
+  example: She used to collect dolls but outgrew that hobby years ago.
+  tr: vazgeçmek   | alternatives: geride bırakmak
+  de: entwachsen  <- CHECK
+
+## WORD: outing
+[outing:short_trip] noun · B2
+  gloss: a short trip taken for pleasure or a purpose
+  definition: a short trip away from home for fun or a purpose
+  example: Our class went on an outing to the science museum.
+  tr: gezi   | alternatives: gezinti
+  de: Ausflug  <- CHECK
+
+## WORD: outlaw
+[outlaw:criminal_fugitive] noun · B1
+  gloss: a person who has broken the law and is hiding
+  definition: a person who has broken the law and is hiding
+  example: The outlaw hid in the hills for many months.
+  tr: kanun kaçağı   | alternatives: firari / kaçak
+  de: Flüchtiger   | alternatives: Gesetzloser  <- CHECK
+
+## WORD: outlet
+[outlet:retail_shop] noun · B2
+  gloss: a shop selling goods of a particular brand or type, often at reduced prices
+  definition: a shop that sells goods from one company or category, often cheaply
+  example: We found last season’s jackets at the outlet.
+  tr: outlet   | alternatives: outlet mağazası
+  de: Outlet   | alternatives: Werksverkauf  <- CHECK
+[outlet:electrical_socket] noun · B1
+  gloss: a place in a wall where electrical equipment can be connected
+  definition: a small opening in a wall that supplies power to electrical devices
+  example: Please unplug the lamp from the outlet before moving it.
+  tr: priz
+  de: Steckdose  <- CHECK
+[outlet:means_of_expression] noun · B2
+  gloss: a way to express or release feelings, energy, or creativity
+  definition: a way to express or release strong feelings or creative energy
+  example: Painting became a healthy outlet for all her stress.
+  tr: ifade yolu   | alternatives: çıkış yolu / ifade alanı
+  de: Ventil  <- CHECK
+
+## WORD: outline
+[outline:summary] noun · B2
+  gloss: a short description of the main points of something
+  definition: a short description of the main ideas of something
+  example: The teacher gave us a brief outline of the course.
+  tr: özet   | alternatives: ana hatlar
+  de: Überblick   | alternatives: Zusammenfassung  <- CHECK
+[outline:describe_main_points] verb · B1
+  gloss: to give the main points or facts without details
+  definition: to give the most important ideas or facts without explaining them fully
+  example: Please outline your plan at the start of the meeting.
+  tr: ana hatlarıyla anlatmak   | alternatives: özetlemek
+  de: skizzieren   | alternatives: umreißen / darlegen  <- CHECK
+[outline:outer_shape] noun · B2
+  gloss: the line or shape around the edge of something
+  definition: the line or shape around the edge of something
+  example: The outline of the mountain was clear against the sky.
+  tr: dış hat   | alternatives: siluet / kontur
+  de: Umriss   | alternatives: Kontur  <- CHECK
+
+## WORD: outlive
+[outlive:live_longer_than] verb · B2
+  gloss: to live longer than another person or thing
+  definition: to remain alive after another person has died
+  example: She outlived her husband by almost twenty years.
+  tr: daha uzun yaşamak
+  de: überleben   | alternatives: länger leben als  <- CHECK
+[outlive:last_beyond] verb · B2
+  gloss: to continue to exist after something else has ended
+  definition: to continue to exist after something else has ended
+  example: The old bridge will outlive the new road by many years.
+  tr: daha uzun dayanmak
+  de: überdauern   | alternatives: überleben  <- CHECK
+
+## WORD: outlook
+[outlook:future_prospect] noun · B2
+  gloss: the likely future situation or chances of success
+  definition: the way things are likely to develop, especially someone's chances of success
+  example: After the strong sales, the company's outlook improved.
+  tr: görünüm   | alternatives: gelecek beklentisi / beklenti
+  de: Aussichten   | alternatives: Aussicht  <- CHECK
+[outlook:attitude_view] noun · B2
+  gloss: a person's general attitude or way of thinking
+  definition: a person's general attitude or way of thinking about life
+  example: Her positive outlook helps her deal with difficult situations.
+  tr: bakış açısı   | alternatives: tutum
+  de: Einstellung   | alternatives: Haltung / Denkweise  <- CHECK
+[outlook:weather_forecast] noun · B2
+  gloss: a forecast of future weather conditions
+  definition: a report saying what the weather will probably be like
+  example: The outlook for the weekend is sunny and warm.
+  tr: hava tahmini   | alternatives: tahmin
+  de: Wettervorhersage   | alternatives: Vorhersage  <- CHECK
+
+## WORD: outpatient
+[outpatient:outpatient] noun · B2
+  gloss: a patient treated at a hospital without staying overnight
+  definition: someone who receives hospital care but goes home the same day
+  example: The outpatient returned to work after her morning appointment.
+  tr: poliklinik hastası
+  de: ambulanter Patient   | alternatives: Ambulanzpatient  <- CHECK
+
+## WORD: output
+[output:amount_produced] noun · B2
+  gloss: the amount or result produced by a person, machine, or process
+  definition: the amount of something produced by a person, machine, or process
+  example: The factory increased its output by ten percent this year.
+  tr: üretim   | alternatives: çıktı / verim
+  de: Produktion   | alternatives: Ausstoß  <- CHECK
+[output:computer_result] noun · B2
+  gloss: information or data sent from a computer to a screen or device
+  definition: information a computer sends to a screen or another device
+  example: The printer produced a clear output for the report.
+  tr: çıktı
+  de: Ausgabe   | alternatives: Ausgabedaten  <- CHECK
+
+## WORD: outrage
+[outrage:anger] noun · B2
+  gloss: a strong feeling of anger and shock
+  definition: a powerful feeling of shock and deep displeasure
+  example: The decision caused public outrage across the city.
+  tr: öfke   | alternatives: infial
+  de: Empörung   | alternatives: Entrüstung  <- CHECK
+[outrage:shocking_act] noun · B2
+  gloss: a very cruel or shocking act that causes anger
+  definition: a cruel or deeply shocking action that makes many people angry
+  example: The report called the decision an outrage, and people protested.
+  tr: skandal   | alternatives: rezalet
+  de: Ungeheuerlichkeit   | alternatives: Skandal  <- CHECK
+
+## WORD: outrageous
+[outrageous:shocking_offensive] adjective · B2
+  gloss: shocking or unacceptable because extremely bad, unfair, or offensive
+  definition: extremely bad, unfair, or offensive in a shocking way
+  example: The judge's decision seemed outrageous to everyone in the room.
+  tr: kabul edilemez   | alternatives: rezalet / skandal
+  de: empörend   | alternatives: skandalös  <- CHECK
+[outrageous:excessive] adjective · B2
+  gloss: far beyond what is usual or reasonable in degree, amount, or price
+  definition: much more than is fair or reasonable in amount or price
+  example: The hotel charged an outrageous price for a tiny room.
+  tr: aşırı   | alternatives: fahiş
+  de: übertrieben   | alternatives: exorbitant / übermäßig / maßlos  <- CHECK
+
+## WORD: outshine
+[outshine:surpass] verb · B2
+  gloss: to be more successful, impressive, or talented than someone else
+  definition: to seem more impressive or successful than someone else
+  example: Her clear presentation outshone the others at the meeting.
+  tr: gölgede bırakmak   | alternatives: geride bırakmak / üstün gelmek
+  de: übertreffen  <- CHECK
+[outshine:shine_brighter] verb · B2
+  gloss: to shine more brightly than something else
+  definition: to give off more light than another object
+  example: The full moon can outshine the stars on clear nights.
+  tr: daha parlak olmak   | alternatives: daha çok parlamak
+  de: heller leuchten   | alternatives: überstrahlen  <- CHECK
+
+## WORD: outside
+[outside:not_inside] adverb · A1
+  gloss: not inside a building or room; in the open air
+  definition: in the open air, not in a building or room
+  example: The children are playing outside after school.
+  tr: dışarıda
+  de: draußen  <- CHECK
+[outside:beyond_limits] preposition · A2
+  gloss: beyond the limits or boundaries of something
+  definition: not within the limits or range of something
+  example: The team finished the project outside the usual working hours.
+  tr: dışında
+  de: außerhalb  <- CHECK
+[outside:external_surface] noun · B2
+  gloss: the outer surface or part of something
+  definition: the outer surface or part of something
+  example: The outside of the house needs a fresh coat of paint.
+  tr: dış   | alternatives: dış yüzey / dış taraf
+  de: Außenseite   | alternatives: Außenfläche  <- CHECK
+[outside:external_origin] adjective · B2
+  gloss: coming from or belonging to another place or group
+  definition: coming from a different place or group, not from within
+  example: The company hired an outside consultant to review its plans.
+  tr: dışarıdan   | alternatives: harici
+  de: extern  <- CHECK
+
+## WORD: outsider
+[outsider:not_belonging] noun · B2
+  gloss: a person who is not accepted as part of a group
+  definition: a person who is not accepted as part of a group
+  example: She felt like an outsider at her new school.
+  tr: yabancı   | alternatives: dışlanmış kişi
+  de: Außenseiter  <- CHECK
+[outsider:unfavored_candidate] noun · B2
+  gloss: a person unlikely to win a competition or election
+  definition: a person expected to lose a contest or vote
+  example: Nobody expected the outsider to win the election.
+  tr: şansı düşük aday
+  de: Außenseiter   | alternatives: Außenseiterkandidat  <- CHECK
+
+## WORD: outskirts
+[outskirts:outer_areas_of_town] noun · B2
+  gloss: the areas at the edge of a town or city
+  definition: the areas at the edge of a town or city
+  example: They bought a quiet house on the outskirts of the city.
+  tr: dış kesimler   | alternatives: kenar semtler / çevre
+  de: Stadtrand  <- CHECK
+
+## WORD: outstanding
+[outstanding:excellent] adjective · B1
+  gloss: extremely good; much better than others
+  definition: extremely good, much better than most others
+  example: Her performance in the school play was outstanding.
+  tr: olağanüstü   | alternatives: mükemmel / harika
+  de: hervorragend   | alternatives: ausgezeichnet  <- CHECK
+[outstanding:unpaid_or_pending] adjective · B2
+  gloss: not yet paid, completed, or dealt with
+  definition: not yet paid, completed, or dealt with
+  example: She has several outstanding bills to pay this month.
+  tr: ödenmemiş
+  de: offen   | alternatives: ausstehend  <- CHECK
+
+## WORD: outward
+[outward:toward_outside] adjective · B1
+  gloss: directed or moving away from the centre or towards the outside
+  definition: moving or pointing away from the middle
+  example: The branches spread in an outward direction from the trunk.
+  tr: dışa doğru
+  de: nach außen   | alternatives: nach außen gerichtet  <- CHECK
+[outward:visible_appearance] adjective · B1
+  gloss: relating to the outside appearance rather than thoughts or feelings
+  definition: relating to how something looks on the outside
+  example: Her outward calm hid how nervous she really felt.
+  tr: görünüşteki   | alternatives: görünürdeki / dıştan görünen
+  de: äußerlich  <- CHECK
+
+## WORD: outwardly
+[outwardly:on_the_surface] adverb · B2
+  gloss: as appears on the surface, though possibly not in reality
+  definition: in a way that seems true from what people see
+  example: Outwardly she seemed calm, but inside she was worried.
+  tr: görünüşte
+  de: äußerlich   | alternatives: nach außen hin  <- CHECK
+
+## WORD: outweigh
+[outweigh:be_more_important] verb · B1
+  gloss: to be more important or valuable than something else
+  definition: to matter more than something else when making a choice
+  example: The benefits outweigh the costs for many families.
+  tr: ağır basmak
+  de: überwiegen   | alternatives: wichtiger sein als  <- CHECK
+
+## WORD: oval
+[oval:egg_shaped] adjective · B2
+  gloss: shaped like an egg, with rounded ends
+  definition: having a smooth, rounded shape, longer in one direction than the other
+  example: She arranged the fruit on an oval plate.
+  tr: oval
+  de: oval  <- CHECK
+
+## WORD: oven
+[oven:cooking_appliance] noun · A2
+  gloss: closed box that is heated for cooking food
+  definition: a closed box that gets hot and is used for cooking food
+  example: She put the cake in the oven for thirty minutes.
+  tr: fırın
+  de: Ofen   | alternatives: Backofen  <- CHECK
+
+## WORD: over
+[over:above_across] preposition · A1
+  gloss: above or across something, from one side to the other
+  definition: above or across something, from one side to the other
+  example: The cat jumped over the garden wall.
+  tr: üzerinden
+  de: über  <- CHECK
+[over:more_than] preposition · A1
+  gloss: more than a particular number or amount
+  definition: more than a certain number or amount
+  example: She is over thirty years old.
+  tr: üzerinde   | alternatives: fazla / üzeri
+  de: über   | alternatives: mehr als  <- CHECK
+[over:finished] adverb · A2
+  gloss: finished or no longer happening
+  definition: finished or no longer happening
+  example: The game is over, so we can go home now.
+  tr: bitmiş   | alternatives: sona ermiş
+  de: vorbei   | alternatives: zu Ende  <- CHECK
+
+## WORD: overall
+[overall:in_general] adjective · B2
+  gloss: considering everything; in general
+  definition: when considering all the different parts or facts together
+  example: Overall, the team played well despite the early mistake.
+  tr: genel olarak
+  de: insgesamt   | alternatives: alles in allem  <- CHECK
+[overall:total_combined] adjective · B2
+  gloss: including everything; total
+  definition: including everything, not just one part
+  example: The overall cost of the trip was higher than we expected.
+  tr: toplam   | alternatives: genel
+  de: gesamt  <- CHECK
+
+## WORD: overboard
+[overboard:off_ship] adverb · B2
+  gloss: over the side of a boat into the water
+  definition: off a boat and into the water
+  example: The sailor lost his balance and fell overboard.
+  tr: denize
+  de: über Bord  <- CHECK
+
+## WORD: overbook
+[overbook:reserve_too_many] verb · B2
+  gloss: to take more reservations than there are places available
+  definition: to accept more reservations than there are available places
+  example: The airline may overbook flights during the holiday season.
+  tr: fazla rezervasyon yapmak
+  de: überbuchen  <- CHECK
+
+## WORD: overcoat
+[overcoat:warm_outer_garment] noun · B2
+  gloss: a long warm coat worn over other clothes
+  definition: a long, warm garment worn on top of other clothes
+  example: He buttoned his heavy overcoat before stepping into the snow.
+  tr: palto
+  de: Mantel   | alternatives: Wintermantel  <- CHECK
+
+## WORD: overcome
+[overcome:deal_with_problem] verb · B1
+  gloss: to successfully deal with a problem or difficulty
+  definition: to succeed in dealing with a problem or difficult situation
+  example: She worked hard to overcome her fear of speaking in public.
+  tr: üstesinden gelmek   | alternatives: aşmak / yenmek
+  de: überwinden   | alternatives: bewältigen  <- CHECK
+[overcome:defeat_opponent] verb · B1
+  gloss: to defeat or beat an opponent
+  definition: to win against someone in a game or competition
+  example: Our team overcame its rivals in the final match.
+  tr: yenmek   | alternatives: alt etmek / mağlup etmek
+  de: besiegen   | alternatives: schlagen  <- CHECK
+[overcome:overwhelm_emotion] verb · B2
+  gloss: to affect someone so strongly they cannot control their feelings
+  definition: to affect someone so strongly that they lose control of their feelings
+  example: She was overcome with sadness when she heard the news.
+  tr: kapılmak   | alternatives: bunalmak / yenik düşmek / boğulmak
+  de: überwältigen   | alternatives: übermannen  <- CHECK
+
+## WORD: overdose
+[overdose:drug_overdose] noun · C1
+  gloss: a dangerous amount of a drug or medicine taken at one time
+  definition: a harmful amount of a substance taken at once that can cause serious health problems
+  example: The doctor asked whether the patient had taken an overdose.
+  tr: aşırı doz
+  de: Überdosis  <- CHECK
+[overdose:take_too_much_drug] verb · C1
+  gloss: to take too much of a drug
+  definition: to take more of a medicine or drug than is safe
+  example: He overdosed on painkillers and had to go to the hospital.
+  tr: aşırı doz almak
+  de: überdosieren  <- CHECK
+
+## WORD: overemphasize
+[overemphasize:give_too_much_importance] verb · B2
+  gloss: to give more importance to something than is needed
+  definition: to treat something as more important than it really is
+  example: Teachers often overemphasize grades instead of real understanding.
+  tr: fazla önem vermek   | alternatives: aşırı vurgulamak / abartmak
+  de: überbetonen   | alternatives: überbewerten  <- CHECK
+
+## WORD: overestimate
+[overestimate:judge_too_high] verb · B2
+  gloss: to think something is greater or better than it really is
+  definition: to think something is bigger or better than it truly is
+  example: We often overestimate how much we can do in one day.
+  tr: fazla tahmin etmek   | alternatives: abartmak
+  de: überschätzen  <- CHECK
+
+## WORD: overflow
+[overflow:spill_over] verb · B1
+  gloss: to flow over the edge of a container because it is too full
+  definition: to flow beyond the edge of a container because it is too full
+  example: Turn off the tap before the water starts to overflow.
+  tr: taşmak
+  de: überlaufen   | alternatives: überfließen  <- CHECK
+[overflow:excess_amount] noun · B2
+  gloss: an amount that is too much and spills over
+  definition: an amount that is too large and spills past its limits
+  example: The overflow from the river flooded the nearby fields.
+  tr: taşkın   | alternatives: taşma
+  de: Überschuss   | alternatives: Übermaß  <- CHECK
+
+## WORD: overhead
+[overhead:above_head] adverb · A2
+  gloss: above your head or located directly above you or something else
+  definition: in the space directly above you or something
+  example: A plane flew overhead during our picnic.
+  tr: yukarıda   | alternatives: tepede
+  de: über uns   | alternatives: über uns hinweg  <- CHECK
+[overhead:business_costs] noun · B2
+  gloss: regular costs of running a business or organization
+  definition: regular expenses needed to keep a business or organization running
+  example: We need to reduce overhead before opening another office.
+  tr: genel gider   | alternatives: genel giderler
+  de: Gemeinkosten   | alternatives: Betriebskosten  <- CHECK
+[overhead:situated_above] adjective · B2
+  gloss: placed or hanging above your head
+  definition: fixed high up above you, often hanging from a ceiling
+  example: The overhead lights in the kitchen need new bulbs.
+  tr: yukarıdaki   | alternatives: tepedeki / tavan
+  de: darüberliegend   | alternatives: Decken-  <- CHECK
+
+## WORD: overhear
+[overhear:hear_by_chance] verb · B2
+  gloss: to hear something without intending to, especially a private conversation
+  definition: to become aware of words or sounds by chance, without trying to listen
+  example: I happened to overhear their plans while waiting for the bus.
+  tr: kulak misafiri olmak
+  de: mithören   | alternatives: mitbekommen / zufällig hören  <- CHECK
+
+## WORD: overjoyed
+[overjoyed:extremely_happy] adjective · B1
+  gloss: feeling extremely happy about something
+  definition: feeling extremely happy about something good that happened
+  example: She was overjoyed when her brother came home for the holidays.
+  tr: çok mutlu   | alternatives: çok sevinçli
+  de: überglücklich  <- CHECK
+
+## WORD: overlap
+[overlap:shared_area] noun · B2
+  gloss: an area, part, or period shared by two things
+  definition: an area or period that is common to two things
+  example: The two maps show an overlap near the river.
+  tr: örtüşme
+  de: Überschneidung   | alternatives: Überlappung  <- CHECK
+
+## WORD: overlook
+[overlook:fail_to_notice] verb · B2
+  gloss: to fail to notice or consider something
+  definition: to not see or think about something important
+  example: The manager overlooked a small mistake in the report.
+  tr: gözden kaçırmak   | alternatives: atlamak / fark etmemek
+  de: übersehen   | alternatives: nicht bemerken  <- CHECK
+[overlook:have_view_over] verb · B2
+  gloss: to have a view of something from above
+  definition: to be able to see something from a higher position
+  example: Our hotel room overlooks the quiet garden below.
+  tr: bakmak   | alternatives: manzarasına bakmak / görmek
+  de: überblicken  <- CHECK
+[overlook:forgive_ignore] verb · B2
+  gloss: to forgive or choose not to punish a fault
+  definition: to decide not to punish someone for a mistake
+  example: The coach overlooked his late arrival and let him play.
+  tr: göz yummak   | alternatives: hoş görmek / bağışlamak
+  de: übersehen   | alternatives: verzeihen / nachsehen  <- CHECK
+
+## WORD: overly
+[overly:too_much] adverb · B2
+  gloss: more than is necessary, wanted, or desirable
+  definition: more than is needed or wanted
+  example: She was overly careful and checked the door three times.
+  tr: aşırı   | alternatives: gereğinden fazla
+  de: übermäßig   | alternatives: allzu / zu sehr  <- CHECK
+
+## WORD: overnight
+[overnight:during_the_night] adverb · B1
+  gloss: during the night or for the whole night
+  definition: during the time between evening and morning
+  example: We left our bags at the hotel overnight.
+  tr: gece boyunca   | alternatives: geceleyin
+  de: über Nacht  <- CHECK
+[overnight:lasting_all_night] adjective · B1
+  gloss: lasting or happening for the whole night
+  definition: continuing from evening until morning
+  example: We packed our bags for the overnight journey.
+  tr: gece boyu   | alternatives: gecelik
+  de: nächtlich   | alternatives: über Nacht  <- CHECK
+[overnight:very_quickly] adverb · B1
+  gloss: in a very short time, often with sudden success or change
+  definition: in a very short time, with sudden success or change
+  example: The little shop became famous overnight after a video appeared online.
+  tr: bir anda   | alternatives: bir gecede / aniden
+  de: über Nacht  <- CHECK
+[overnight:sudden_quick] adjective · B2
+  gloss: happening suddenly or very quickly
+  definition: happening very quickly or suddenly
+  example: The company saw an overnight rise in sales.
+  tr: ani
+  de: plötzlich   | alternatives: schlagartig  <- CHECK
+
+## WORD: overseas
+[overseas:abroad] adverb · A2
+  gloss: in or to a foreign country across the sea
+  definition: in or to a country across the sea
+  example: My brother works overseas and comes home twice a year.
+  tr: yurt dışında   | alternatives: denizaşırı
+  de: im Ausland  <- CHECK
+[overseas:foreign] adjective · B2
+  gloss: coming from or happening in a foreign country
+  definition: from or connected with a different country
+  example: The store sells overseas newspapers alongside local ones.
+  tr: yabancı
+  de: ausländisch  <- CHECK
+
+## WORD: oversee
+[oversee:supervise] verb · C1
+  gloss: to watch over and be in charge of work or people
+  definition: to be in charge of work or people and make sure things go well
+  example: She was hired to oversee the entire project from start to finish.
+  tr: denetlemek   | alternatives: yönetmek / gözetmek
+  de: beaufsichtigen   | alternatives: überwachen / leiten  <- CHECK
+
+## WORD: overshadow
+[overshadow:make_less_important] verb · B2
+  gloss: to make something seem less important or impressive
+  definition: to make something seem less important than something else
+  example: Her amazing performance overshadowed everyone else in the show.
+  tr: gölgede bırakmak
+  de: in den Schatten stellen   | alternatives: überschatten  <- CHECK
+[overshadow:cast_shadow_over] verb · B2
+  gloss: to cast a shadow over something; to make it dark
+  definition: to block light from reaching an area, making it darker
+  example: Tall trees overshadow the picnic area in the afternoon.
+  tr: gölge düşürmek   | alternatives: gölgelemek
+  de: beschatten   | alternatives: überschatten  <- CHECK
+
+## WORD: oversize
+[oversize:oversized] adjective · B2
+  gloss: larger than the usual or intended size
+  definition: larger than usual or bigger than a particular item should be
+  example: The oversize shirt reached almost to his knees.
+  tr: normalden büyük   | alternatives: büyük / bol
+  de: übergroß  <- CHECK
+
+## WORD: overstep
+[overstep:exceed_limit] verb · B2
+  gloss: to go beyond what is allowed or acceptable
+  definition: to go further than rules or accepted behavior allow
+  example: The manager warned him not to overstep his authority.
+  tr: sınırı aşmak   | alternatives: aşmak / haddini aşmak
+  de: überschreiten   | alternatives: übertreten  <- CHECK
+
+## WORD: overtake
+[overtake:pass_vehicle] verb · B2
+  gloss: to move past a person or vehicle going in the same direction
+  definition: to go ahead of someone or a vehicle moving in the same direction
+  example: The cyclist overtook the bus on the open road.
+  tr: geçmek   | alternatives: sollamak
+  de: überholen  <- CHECK
+[overtake:surpass] verb · B2
+  gloss: to become greater, faster, or more successful than someone or something
+  definition: to become better, faster, or more successful than someone or something
+  example: The smaller company may overtake its larger rivals this year.
+  tr: geçmek   | alternatives: geride bırakmak
+  de: übertreffen   | alternatives: überholen / überflügeln  <- CHECK
+
+## WORD: overthrow
+[overthrow:remove_from_power] verb · B2
+  gloss: to remove a leader or government from power by force
+  definition: to use force to make a ruler or government stop ruling
+  example: The rebels planned to overthrow the government before dawn.
+  tr: devirmek
+  de: stürzen   | alternatives: entmachten  <- CHECK
+
+## WORD: overtime
+[overtime:extra_working_hours] noun · B2
+  gloss: time worked beyond normal working hours
+  definition: hours spent at your job after your normal schedule
+  example: We had to do overtime to finish the order.
+  tr: fazla mesai
+  de: Überstunden  <- CHECK
+[overtime:beyond_normal_working_hours] adverb · B2
+  gloss: beyond the usual or expected working hours
+  definition: for longer than the usual working hours
+  example: She worked overtime to meet the deadline.
+  tr: fazla mesai   | alternatives: mesai saatleri dışında
+  de: Überstunden  <- CHECK
+[overtime:sports_overtime] noun · B2
+  gloss: extra playing time to decide a tied sports game
+  definition: extra time played when a sports game is tied at the end
+  example: The teams scored twice during overtime, but the game stayed tied.
+  tr: uzatma
+  de: Verlängerung  <- CHECK
+[overtime:extra_pay] noun · B2
+  gloss: money paid for working extra hours
+  definition: extra money you get for working more than your usual hours
+  example: The company pays overtime at double the normal rate.
+  tr: fazla mesai ücreti   | alternatives: fazla çalışma ücreti
+  de: Überstundenlohn   | alternatives: Überstundenvergütung / Überstundenzuschlag  <- CHECK
+
+## WORD: overturn
+[overturn:reverse_decision] verb · B2
+  gloss: to officially cancel or change a decision, ruling, or law
+  definition: to officially change a previous judgment or rule
+  example: The court may overturn the ruling after hearing new evidence.
+  tr: bozmak   | alternatives: iptal etmek
+  de: aufheben  <- CHECK
+[overturn:tip_over] verb · B2
+  gloss: to turn something upside down or make it fall down
+  definition: to make something fall onto its side or upside down
+  example: The strong wind overturned the small boat near shore.
+  tr: devirmek
+  de: umkippen   | alternatives: umwerfen  <- CHECK
+
+## WORD: overweight
+[overweight:too_heavy] adjective · A2
+  gloss: weighing more than is healthy or allowed
+  definition: weighing more than is healthy for your body
+  example: The doctor said I am overweight and should exercise more.
+  tr: kilolu   | alternatives: fazla kilolu
+  de: übergewichtig   | alternatives: zu schwer  <- CHECK
+
+## WORD: overwhelm
+[overwhelm:too_much_to_handle] verb · B1
+  gloss: to affect someone so strongly they cannot cope
+  definition: to make someone feel unable to cope with too many things
+  example: The number of emails began to overwhelm me at work.
+  tr: bunaltmak
+  de: überfordern   | alternatives: überwältigen  <- CHECK
+[overwhelm:defeat_completely] verb · B2
+  gloss: to defeat someone completely with greater force
+  definition: to beat an opponent totally using much greater strength
+  example: The larger army overwhelmed the small town's defenders.
+  tr: ezmek   | alternatives: yenmek / bozguna uğratmak / alt etmek
+  de: überwältigen   | alternatives: überrennen  <- CHECK
+
+## WORD: overwhelming
+[overwhelming:very_great] adjective · B1
+  gloss: very great in amount or effect
+  definition: so great in amount or strength that it is hard to deal with
+  example: The support from my friends was overwhelming.
+  tr: çok büyük   | alternatives: ezici / muazzam
+  de: überwältigend   | alternatives: gewaltig  <- CHECK
+
+## WORD: overwork
+[overwork:excessive_work] noun · B1
+  gloss: working too much or too hard
+  definition: doing too many hours of a job or too many tasks
+  example: After months of overwork, she took a week off.
+  tr: aşırı çalışma   | alternatives: fazla çalışma
+  de: Überarbeitung   | alternatives: Überlastung  <- CHECK
+
+## WORD: owe
+[owe:be_in_debt] verb · B1
+  gloss: to have to pay money back to someone
+  definition: to need to pay someone money that you borrowed or have not paid
+  example: I still owe the shop twenty dollars for the repair.
+  tr: borçlu olmak
+  de: schulden  <- CHECK
+[owe:feel_grateful] verb · B1
+  gloss: to feel grateful to someone for something
+  definition: to feel thankful to someone for something they did
+  example: You helped me move, so I owe you dinner.
+  tr: borçlu olmak   | alternatives: minnettar olmak
+  de: dankbar sein   | alternatives: schulden / schuldig sein  <- CHECK
+[owe:cause_attribution] verb · B2
+  gloss: to have something because of, or as a result of, something else
+  definition: to have something as a result of a particular cause
+  example: She owes her success to years of careful planning.
+  tr: borçlu olmak   | alternatives: sayesinde olmak
+  de: verdanken  <- CHECK
+
+## WORD: owing
+[owing:unpaid_debt] adjective · B1
+  gloss: still to be paid; money that is owed
+  definition: not yet paid to someone
+  example: There is still $20 owing on the bill.
+  tr: ödenmemiş   | alternatives: ödenecek
+  de: offen   | alternatives: ausstehend  <- CHECK
+
+## WORD: owl
+[owl:bird] noun · B1
+  gloss: a bird with large eyes that hunts at night
+  definition: a bird with big eyes that hunts at night
+  example: We heard an owl hooting in the trees last night.
+  tr: baykuş
+  de: Eule  <- CHECK
+
+## WORD: own
+[own:belonging_to_self] adjective · A1
+  gloss: belonging to a particular person and not to anyone else
+  definition: belonging to a particular person and not to anyone else
+  example: She has her own room and does not share it.
+  tr: kendi
+  de: eigen  <- CHECK
+[own:possess] verb · B1
+  gloss: to have something as your property
+  definition: to have something as your property
+  example: They own a small house near the train station.
+  tr: sahip olmak
+  de: besitzen   | alternatives: haben  <- CHECK
+
+## WORD: owner
+[owner:possessor] noun · A1
+  gloss: a person who owns something
+  definition: a person with the legal right to keep or use something
+  example: The owner of the shop works there every day.
+  tr: sahip
+  de: Besitzer   | alternatives: Eigentümer  <- CHECK
+
+## WORD: ownership
+[ownership:legal_possession] noun · C1
+  gloss: the fact of legally owning something
+  definition: the legal right to possess something as property
+  example: The court confirmed her ownership of the small farm.
+  tr: mülkiyet   | alternatives: sahiplik
+  de: Eigentum   | alternatives: Besitz  <- CHECK
+
+## WORD: ox
+[ox:ox_working_cattle] noun · B2
+  gloss: a castrated male bovine used for pulling carts or ploughing
+  definition: a strong male farm animal used to pull heavy loads
+  example: The farmer used an ox to pull the heavy wooden cart.
+  tr: öküz
+  de: Ochse  <- CHECK
+
+## WORD: oxide
+[oxide:chemical_compound] noun · C1
+  gloss: a chemical compound that contains oxygen and another element
+  definition: a compound made of oxygen and one other element
+  example: Rust forms when iron reacts with oxygen to produce an oxide.
+  tr: oksit
+  de: Oxid  <- CHECK
+
+## WORD: oxygen
+[oxygen:gas_element] noun · B1
+  gloss: the gas in the air that people and animals need to live
+  definition: a gas in the air that people need to breathe and stay alive
+  example: Plants release oxygen into the air during the day.
+  tr: oksijen
+  de: Sauerstoff  <- CHECK
+
+## WORD: oyster
+[oyster:edible_shellfish] noun · B1
+  gloss: a sea animal with a rough shell that is eaten as food
+  definition: a sea animal with two rough shells that people eat
+  example: We ordered oysters with lemon at the seafood restaurant.
+  tr: istiridye
+  de: Auster  <- CHECK
+
+## WORD: ozone
+[ozone:atmospheric_ozone] noun · B2
+  gloss: a gas in the atmosphere that absorbs harmful ultraviolet sunlight
+  definition: a gas high in the sky that blocks harmful rays from the sun
+  example: Scientists measure ozone levels to check the health of the atmosphere.
+  tr: ozon
+  de: Ozon  <- CHECK
+
+## WORD: pace
+[pace:speed_of_movement] noun · B1
+  gloss: the speed at which someone or something moves
+  definition: the speed at which someone or something moves
+  example: He ran at a steady pace for the whole race.
+  tr: hız   | alternatives: tempo
+  de: Tempo   | alternatives: Geschwindigkeit  <- CHECK
+[pace:single_step] noun · B2
+  gloss: a single step taken when walking or running
+  definition: one movement of a foot forward while walking or running
+  example: He took a pace forward and then stopped.
+  tr: adım
+  de: Schritt  <- CHECK
+
+## WORD: pack
+[pack:pack_items_into_container] verb · A2
+  gloss: to put things into a bag, box, or other container
+  definition: to put things into a bag or box before taking them somewhere
+  example: Please pack your books in the box before moving.
+  tr: paketlemek   | alternatives: yerleştirmek
+  de: packen   | alternatives: einpacken  <- CHECK
+[pack:group_of_items] noun · A2
+  gloss: a set of similar items sold or kept together
+  definition: a set of similar things sold or kept together
+  example: She bought a pack of pencils for school.
+  tr: paket
+  de: Packung  <- CHECK
+[pack:group_of_animals] noun · B1
+  gloss: a group of animals that live or hunt together
+  definition: a group of animals that live or hunt together
+  example: A pack of wolves was hunting in the forest.
+  tr: sürü   | alternatives: grup
+  de: Rudel   | alternatives: Meute  <- CHECK
+[pack:fill_tightly] verb · B1
+  gloss: to fill a space tightly with people or things
+  definition: to fill a place so closely that little room is left
+  example: Fans packed the stadium for the final match.
+  tr: doldurmak
+  de: füllen   | alternatives: vollstopfen  <- CHECK
+
+## WORD: package
+[package:parcel] noun · B1
+  gloss: a wrapped or boxed item, or a group of items treated as one unit
+  definition: something wrapped or boxed, sent or given as one unit
+  example: A package arrived for you this morning.
+  tr: paket   | alternatives: koli
+  de: Paket   | alternatives: Päckchen  <- CHECK
+
+## WORD: packaging
+[packaging:wrapping_material] noun · B1
+  gloss: materials or containers used to wrap and protect products
+  definition: paper, plastic, or containers that cover and protect goods
+  example: The packaging kept the glass jars safe during delivery.
+  tr: ambalaj
+  de: Verpackung   | alternatives: Verpackungsmaterial  <- CHECK
+
+## WORD: packed
+[packed:full_of_people] adjective · B2
+  gloss: completely full of people or things
+  definition: so full of people or things that there is no space left
+  example: The train was packed, so we waited for another one.
+  tr: tıklım tıklım   | alternatives: tıklım tıklım dolu
+  de: voll   | alternatives: überfüllt  <- CHECK
+[packed:put_in_container] adjective · B2
+  gloss: put into a container or bag for carrying
+  definition: put into a bag or case for taking somewhere
+  example: Her clothes were already packed for the trip.
+  tr: toplanmış   | alternatives: yerleştirilmiş / paketlenmiş
+  de: gepackt   | alternatives: eingepackt  <- CHECK
+
+## WORD: packet
+[packet:small_container] noun · A2
+  gloss: a small wrapped or sealed container holding something
+  definition: a small paper or plastic container holding food or other things
+  example: Could you open the packet of biscuits for me?
+  tr: paket
+  de: Packung   | alternatives: Päckchen  <- CHECK
+
+## WORD: packing
+[packing:act_of_packing] noun · B1
+  gloss: the act of putting things into bags or boxes
+  definition: the act of putting things into bags or boxes
+  example: We finished the packing before the movers arrived.
+  tr: paketleme
+  de: Packen   | alternatives: Einpacken  <- CHECK
+[packing:protective_material] noun · B2
+  gloss: material used to protect goods inside a container
+  definition: soft material placed around goods to prevent damage during transport
+  example: The vase arrived safely, surrounded by packing in the box.
+  tr: ambalaj   | alternatives: ambalaj malzemesi / dolgu malzemesi
+  de: Verpackungsmaterial   | alternatives: Füllmaterial  <- CHECK
+
+## WORD: pad
+[pad:soft_cushion] noun · B2
+  gloss: a soft piece of material used for cushioning or protection
+  definition: a soft piece of material that protects or cushions something
+  example: She placed a soft pad under the hot dish.
+  tr: altlık   | alternatives: ped
+  de: Unterlage   | alternatives: Polster / Kissen  <- CHECK
+[pad:sheets_of_paper] noun · B2
+  gloss: sheets of paper joined together for writing
+  definition: sheets of paper joined together for writing
+  example: She wrote her phone number on a pad by the phone.
+  tr: bloknot   | alternatives: not defteri
+  de: Notizblock   | alternatives: Block / Schreibblock  <- CHECK
+
+## WORD: paddle
+[paddle:tool_for_boat] noun · B1
+  gloss: a short pole with a flat blade used to move a small boat
+  definition: a short pole with a flat end for moving a small boat
+  example: He used a wooden paddle to move the canoe across the lake.
+  tr: kürek
+  de: Paddel  <- CHECK
+[paddle:light_bat] noun · B1
+  gloss: a short flat bat used to hit a ball in table tennis
+  definition: a short, flat object used to hit a small ball in a game
+  example: She picked up her paddle and served the ball.
+  tr: raket   | alternatives: masa tenisi raketi
+  de: Schläger  <- CHECK
+
+## WORD: pagan
+[pagan:non_christian_adj] adjective · C1
+  gloss: relating to a religion other than Christianity, especially an ancient one
+  definition: relating to a religion other than Christianity, especially an ancient one
+  example: The museum displays pagan objects from ancient northern Europe.
+  tr: pagan   | alternatives: putperest
+  de: heidnisch  <- CHECK
+
+## WORD: page
+[page:book_sheet] noun · A1
+  gloss: one side of a sheet of paper in a book or document
+  definition: one side of a sheet of paper in a book
+  example: She turned the page and kept reading the story.
+  tr: sayfa
+  de: Seite  <- CHECK
+
+## WORD: paid
+[paid:given_money] adjective · B1
+  gloss: for which money has been given or received
+  definition: for which money has been given or received
+  example: Keep all the paid bills in this folder.
+  tr: ödenmiş   | alternatives: ödenen
+  de: bezahlt   | alternatives: beglichen  <- CHECK
+[paid:job_with_salary] adjective · B1
+  gloss: working for money, not as a volunteer
+  definition: receiving money for the work you do
+  example: She left her paid job to study full-time.
+  tr: ücretli
+  de: bezahlt  <- CHECK
+[paid:costs_money] adjective · B1
+  gloss: requiring payment rather than being free
+  definition: available only for a price
+  example: I chose the paid version because it has more features.
+  tr: ücretli   | alternatives: paralı
+  de: kostenpflichtig  <- CHECK
+
+## WORD: pain
+[pain:pain_suffering] noun · B1
+  gloss: physical or emotional suffering caused by injury, illness, or distress
+  definition: a bad feeling in your body or mind when something hurts
+  example: She felt a sharp pain in her back after lifting the box.
+  tr: ağrı   | alternatives: acı
+  de: Schmerz   | alternatives: Leid  <- CHECK
+
+## WORD: painful
+[painful:causing_physical_pain] adjective · B1
+  gloss: causing physical pain or hurting the body
+  definition: causing hurt or soreness in your body
+  example: The injection was painful, but it was over quickly.
+  tr: acı veren   | alternatives: acı verici / ağrılı
+  de: schmerzhaft  <- CHECK
+[painful:emotionally_upsetting] adjective · B1
+  gloss: causing sadness or emotional suffering
+  definition: causing someone to feel very sad or distressed
+  example: It was painful to hear that she had moved away.
+  tr: üzücü   | alternatives: acı verici
+  de: schmerzlich   | alternatives: schmerzhaft  <- CHECK
+
+## WORD: paint
+[paint:colored_liquid] noun · A1
+  gloss: a colored liquid put on surfaces to decorate or protect them
+  definition: a colored liquid you put on walls or wood
+  example: We bought white paint for the kitchen walls.
+  tr: boya
+  de: Farbe  <- CHECK
+[paint:apply_paint] verb · A1
+  gloss: to put paint or color on a surface
+  definition: to put color on a wall or other surface
+  example: We will paint the kitchen walls yellow.
+  tr: boyamak
+  de: streichen   | alternatives: anstreichen  <- CHECK
+[paint:make_picture] verb · A1
+  gloss: to make a picture using paint
+  definition: to make a picture with a brush and colors
+  example: She likes to paint flowers in her free time.
+  tr: resim yapmak
+  de: malen  <- CHECK
+
+## WORD: paintbrush
+[paintbrush:tool_for_painting] noun · A2
+  gloss: a brush with a handle used to put paint on surfaces
+  definition: a handled tool with soft hairs for putting color onto walls or paper
+  example: She used a paintbrush to add blue waves to the sign.
+  tr: boya fırçası   | alternatives: fırça
+  de: Pinsel  <- CHECK
+
+## WORD: painter
+[painter:artist] noun · A2
+  gloss: a person who paints pictures as art or a job
+  definition: a person who makes pictures with colors and a brush
+  example: The painter showed us his beautiful picture of the sea.
+  tr: ressam
+  de: Maler   | alternatives: Künstler  <- CHECK
+[painter:house_decorator] noun · A2
+  gloss: a person whose job is painting walls and buildings
+  definition: a person whose job is putting new color on walls and buildings
+  example: The painter made our kitchen walls bright yellow.
+  tr: boyacı
+  de: Maler   | alternatives: Anstreicher  <- CHECK
+
+## WORD: painting
+[painting:painted_artwork] noun · A1
+  gloss: a picture made with paint
+  definition: a picture created by applying color to a surface
+  example: There is a beautiful painting of flowers on the wall.
+  tr: tablo   | alternatives: resim
+  de: Gemälde   | alternatives: Bild  <- CHECK
+[painting:activity_of_painting] noun · A1
+  gloss: the activity or process of making pictures or applying paint
+  definition: making pictures or adding color to walls with a brush
+  example: Painting is her favorite hobby after school.
+  tr: resim yapmak   | alternatives: boyama
+  de: Malen  <- CHECK
+
+## WORD: pair
+[pair:matching_pair] noun · A1
+  gloss: two things that belong together or are considered a unit
+  definition: two things of the same kind that go together
+  example: I bought a new pair of shoes yesterday.
+  tr: çift
+  de: Paar  <- CHECK
+[pair:people_together] noun · A2
+  gloss: two people who are together or doing something together
+  definition: two people who are together or do something as a team
+  example: The pair walked home after the evening class.
+  tr: ikili   | alternatives: çift
+  de: Paar  <- CHECK
+
+## WORD: pajamas
+[pajamas:sleepwear] noun · A2
+  gloss: loose clothes worn for sleeping or in bed
+  definition: clothes that people wear in bed or while sleeping
+  example: I packed my pajamas before leaving for the trip.
+  tr: pijama
+  de: Schlafanzug   | alternatives: Pyjama  <- CHECK
+
+## WORD: pal
+[pal:friend] noun · A2
+  gloss: a close friend
+  definition: a close friend you like and spend time with
+  example: He is my best pal from school.
+  tr: arkadaş   | alternatives: dost / kanka
+  de: Freund   | alternatives: Kumpel  <- CHECK

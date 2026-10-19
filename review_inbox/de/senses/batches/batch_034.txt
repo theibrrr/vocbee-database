@@ -1,0 +1,1133 @@
+## WORD: Teil
+[Teil:portion_piece] noun · A2 · game · gender m
+  gloss: a piece or portion of a whole
+  definition: ein Stück von etwas Ganzem
+  example: Dieser Teil des Kuchens ist für dich.
+  en: part   | alternatives: piece
+  tr: parça   | alternatives: bölüm
+[Teil:share_portion] noun · B1 · game · gender m
+  gloss: a share of something divided among people
+  definition: eine Menge von etwas, die jemand aus einer gemeinsamen Summe bekommt
+  example: Nach der Rechnung zahlt jeder seinen Teil selbst.
+  en: share
+  tr: pay   | alternatives: hisse
+
+## WORD: Teilchen   (too long/short for the puzzle wheel)
+[Teilchen:physics_particle] noun · B2 · no-game · gender n
+  gloss: a tiny unit of matter studied in physics
+  definition: ein sehr kleines Objekt aus Materie, das in der Physik untersucht wird
+  example: Die Physiker untersuchen ein Teilchen mit einem großen Gerät.
+  en: particle
+  tr: parçacık   | alternatives: tanecik
+
+## WORD: Teilnahme   (too long/short for the puzzle wheel)
+[Teilnahme:participation] noun · B2 · no-game · gender f
+  gloss: the act of taking part in an event or activity
+  definition: das Mitmachen bei einer Veranstaltung oder Aktivität
+  example: Für die Teilnahme am Workshop müssen Sie sich vorher anmelden.
+  en: participation
+  tr: katılım
+
+## WORD: Teilnehmer   (too long/short for the puzzle wheel)
+[Teilnehmer:participant] noun · B1 · no-game · gender m
+  gloss: a person who takes part in an activity or event
+  definition: eine Person, die bei einer Veranstaltung oder einem Kurs dabei ist
+  example: Alle Teilnehmer des Kurses bekommen am Ende ein Zertifikat.
+  en: participant   | alternatives: attendee
+  tr: katılımcı   | alternatives: iştirakçi
+
+## WORD: Teilung
+[Teilung:division_splitting] noun · B2 · game · gender f
+  gloss: the act of dividing something into parts
+  definition: das Zerlegen von etwas in mehrere kleinere Stücke oder Gruppen
+  example: Die Teilung des Grundstücks wurde lange diskutiert.
+  en: division   | alternatives: splitting / partition
+  tr: bölme   | alternatives: bölünme
+
+## WORD: Telefon
+[Telefon:phone_device] noun · A1 · game · gender n
+  gloss: a device used to talk to someone over a distance
+  definition: ein Gerät, mit dem man mit anderen Menschen sprechen kann, die weit weg sind
+  example: Mein Telefon klingelt, kannst du bitte rangehen?
+  en: phone   | alternatives: telephone
+  tr: telefon
+
+## WORD: Telefonat   (too long/short for the puzzle wheel)
+[Telefonat:phone_call] noun · A2 · no-game · gender n
+  gloss: a conversation held over the telephone
+  definition: ein Gespräch über ein Gerät zwischen Menschen an verschiedenen Orten
+  example: Unser Telefonat gestern Abend war wirklich sehr hilfreich.
+  en: phone call
+  tr: telefon görüşmesi   | alternatives: telefon konuşması
+
+## WORD: Telefonnummer   (too long/short for the puzzle wheel)
+[Telefonnummer:phone_number] noun · A2 · no-game · gender f
+  gloss: the number used to call a person or organization
+  definition: eine Zahlenfolge, mit der man jemanden anrufen kann
+  example: Kannst du mir deine Telefonnummer auf einen Zettel schreiben?
+  en: phone number   | alternatives: telephone number
+  tr: telefon numarası
+
+## WORD: Telegramm   (too long/short for the puzzle wheel)
+[Telegramm:telegram_message] noun · B2 · no-game · gender n
+  gloss: a written message sent by telegraph
+  definition: eine kurze schriftliche Nachricht, die mit einem besonderen Gerät über große Entfernungen gesendet wird
+  example: Das Telegramm erreichte die Familie erst am nächsten Morgen.
+  en: telegram
+  tr: telgraf
+
+## WORD: Teleskop   (too long/short for the puzzle wheel)
+[Teleskop:telescope] noun · B2 · no-game · gender n
+  gloss: an instrument for viewing distant objects, especially astronomical ones
+  definition: optisches Gerät, mit dem man weit entfernte Dinge, besonders Sterne, genauer sehen kann
+  example: Im Urlaub zeigte uns die Lehrerin den Saturn durchs Teleskop.
+  en: telescope
+  tr: teleskop
+
+## WORD: Teller
+[Teller:plate_dish] noun · A2 · game · gender m
+  gloss: a flat dish used for serving or eating food
+  definition: ein flaches, rundes Geschirr, auf das man Essen legt
+  example: Stell die Teller bitte schon auf den Tisch.
+  en: plate
+  tr: tabak
+
+## WORD: Tempel
+[Tempel:place_of_worship] noun · A1 · game · gender m
+  gloss: a building used for worship, especially in non-Christian religions
+  definition: ein Gebäude, in dem Menschen zu einem Gott beten
+  example: In der Stadt steht ein alter Tempel aus Stein.
+  en: temple
+  tr: tapınak
+
+## WORD: Temperament   (too long/short for the puzzle wheel)
+[Temperament:natural_disposition] noun · B2 · no-game · gender n
+  gloss: a person's characteristic emotional nature and way of reacting
+  definition: die angeborene Art, wie jemand fühlt und auf Dinge reagiert
+  example: Ihr lebhaftes Temperament macht sie bei allen sehr beliebt.
+  en: temperament   | alternatives: nature
+  tr: mizaç   | alternatives: huy
+
+## WORD: Temperatur   (too long/short for the puzzle wheel)
+[Temperatur:degree_of_heat] noun · A2 · no-game · gender f
+  gloss: how hot or cold something is, measured in degrees
+  definition: ein Wert, der zeigt, wie warm oder kalt etwas ist
+  example: Heute ist die Temperatur draußen nur drei Grad.
+  en: temperature
+  tr: sıcaklık
+
+## WORD: Tempo
+[Tempo:speed_pace] noun · B1 · game · gender n
+  gloss: the speed at which something happens or is done
+  definition: die Geschwindigkeit, mit der etwas abläuft oder gemacht wird
+  example: Bei diesem Tempo schaffen wir die Arbeit nie bis morgen.
+  en: pace   | alternatives: speed
+  tr: hız   | alternatives: tempo
+[Tempo:music_tempo] noun · B1 · game · gender n
+  gloss: the speed at which a piece of music is played
+  definition: die Geschwindigkeit, in der ein Musikstück gespielt wird
+  example: Der Dirigent hat das Tempo des Stücks plötzlich geändert.
+  en: tempo   | alternatives: pace
+  tr: tempo   | alternatives: hız
+
+## WORD: Tendenz
+[Tendenz:trend_tendency] noun · B1 · game · gender f
+  gloss: a general direction in which something is developing or changing
+  definition: eine allgemeine Richtung, in die sich etwas entwickelt
+  example: Die Tendenz zeigt, dass immer mehr Menschen Fahrrad fahren.
+  en: trend   | alternatives: tendency
+  tr: eğilim   | alternatives: trend / yönelim
+
+## WORD: Tennis
+[Tennis:tennis_sport] noun · A1 · game · gender n
+  gloss: a sport where players hit a ball over a net with rackets
+  definition: ein Sport, bei dem zwei Personen einen Ball mit Schlägern über ein Netz schlagen
+  example: Im Sommer spielen wir jeden Samstag Tennis.
+  en: tennis
+  tr: tenis
+
+## WORD: Teppich
+[Teppich:rug_carpet] noun · A2 · game · gender m
+  gloss: a thick woven floor covering
+  definition: ein dickes gewebtes Stück Stoff, das auf dem Boden liegt
+  example: Im Wohnzimmer liegt ein weicher Teppich vor dem Sofa.
+  en: carpet   | alternatives: rug
+  tr: halı
+
+## WORD: Termin
+[Termin:appointment_scheduled] noun · A2 · game · gender m
+  gloss: an arranged time to meet someone or have something done
+  definition: eine Zeit, die man vorher mit jemandem vereinbart hat
+  example: Ich habe morgen um zehn Uhr einen Termin beim Arzt.
+  en: appointment
+  tr: randevu
+[Termin:deadline_date] noun · B1 · game · gender m
+  gloss: a fixed date by which something must be done
+  definition: ein festgelegter Zeitpunkt, bis zu dem etwas fertig sein muss
+  example: Bitte reichen Sie den Bericht bis zu diesem Termin ein.
+  en: deadline   | alternatives: due date
+  tr: son tarih
+
+## WORD: Terminus   (too long/short for the puzzle wheel)
+[Terminus:end_point] noun · C1 · no-game · gender m
+  gloss: the end or final point of something, especially a transport line
+  definition: letzte Stelle einer Strecke, an der eine Linie endet
+  example: Der Bus wartet zehn Minuten am Terminus.
+  en: terminal   | alternatives: terminus
+  tr: son durak   | alternatives: terminal
+
+## WORD: Terrasse   (too long/short for the puzzle wheel)
+[Terrasse:outdoor_patio] noun · B1 · no-game · gender f
+  gloss: a flat outdoor area next to a house or café
+  definition: eine ebene Fläche im Freien neben einem Haus oder Café
+  example: Bei schönem Wetter trinken wir unseren Kaffee auf der Terrasse.
+  en: terrace   | alternatives: patio
+  tr: teras
+
+## WORD: Territorium   (too long/short for the puzzle wheel)
+[Territorium:territory] noun · B1 · no-game · gender n
+  gloss: an area of land under particular political or administrative control
+  definition: ein Gebiet, das zu einem Staat oder einer Verwaltung gehört
+  example: Dieses Gebiet ist seit vielen Jahren ein Territorium des Nachbarstaates.
+  en: territory
+  tr: toprak   | alternatives: bölge
+
+## WORD: Terror
+[Terror:political_violence] noun · B2 · game · gender m
+  gloss: violence and fear used for political aims
+  definition: Gewalt und Angst, die Menschen für politische Ziele einsetzen
+  example: Der Terror traf vor allem die Zivilbevölkerung.
+  en: terrorism   | alternatives: terror
+  tr: terör
+
+## WORD: Terrorismus   (too long/short for the puzzle wheel)
+[Terrorismus:terrorism] noun · B2 · no-game · gender m
+  gloss: the use of violence for political aims
+  definition: der Einsatz von Gewalt, um politische Ziele zu erreichen
+  example: Im Unterricht sprechen wir heute über Terrorismus.
+  en: terrorism
+  tr: terörizm   | alternatives: terör
+
+## WORD: Terrorist   (too long/short for the puzzle wheel)
+[Terrorist:terrorist_person] noun · B1 · no-game · gender m
+  gloss: a person who uses violence for political aims
+  definition: eine Person, die mit Gewalt politische Ziele erreichen will
+  example: Die Polizei nahm den Terroristen nach langer Suche fest.
+  en: terrorist
+  tr: terörist
+
+## WORD: Test
+[Test:exam_quiz] noun · A1 · game · gender m
+  gloss: a set of questions or tasks to check knowledge or ability
+  definition: eine Reihe von Fragen oder Aufgaben, mit denen man Wissen prüft
+  example: Vor dem Test lerne ich heute Abend noch zwei Stunden.
+  en: test   | alternatives: exam / quiz
+  tr: sınav   | alternatives: test
+[Test:trial_check] noun · B1 · game · gender m
+  gloss: an attempt or trial to find out if something works
+  definition: ein Versuch, mit dem man prüft, ob etwas funktioniert
+  example: Vor dem Kauf machte ich einen Test mit dem neuen Gerät.
+  en: test   | alternatives: trial
+  tr: deneme   | alternatives: test
+
+## WORD: Testament   (too long/short for the puzzle wheel)
+[Testament:last_will] noun · B2 · no-game · gender n
+  gloss: a legal document stating what happens to your property after death
+  definition: eine schriftliche Erklärung, wer nach dem Tod das Vermögen bekommt
+  example: Der Anwalt hat das Testament vor der ganzen Familie vorgelesen.
+  en: will
+  tr: vasiyetname   | alternatives: vasiyet
+[Testament:bible_section] noun · B2 · no-game · gender n
+  gloss: one of the two main parts of the Christian Bible
+  definition: einer der beiden großen Teile der christlichen Bibel
+  example: Im Gottesdienst wurde heute aus dem Alten Testament vorgelesen.
+  en: testament
+  tr: Ahit
+
+## WORD: Teufel
+[Teufel:evil_spirit] noun · B1 · game · gender m
+  gloss: an evil supernatural being, especially the devil in religion
+  definition: ein böser Geist, der in einigen Religionen gegen Gott kämpft
+  example: Im alten Buch erscheint der Teufel als Gegner der Menschen.
+  en: devil   | alternatives: demon
+  tr: şeytan
+
+## WORD: Text
+[Text:written_text] noun · A2 · game · gender m
+  gloss: a piece of writing or written content
+  definition: mehrere Sätze, die jemand aufschreibt oder liest
+  example: Lies bitte den Text auf Seite zwölf laut vor.
+  en: text
+  tr: metin
+
+## WORD: Thailänder   (too long/short for the puzzle wheel)
+[Thailänder:person_from_thailand] noun · B2 · no-game · gender m
+  gloss: a person from Thailand
+  definition: ein Mann aus Thailand
+  example: Der Thailänder arbeitet seit zwei Jahren in Berlin.
+  en: Thai
+  tr: Taylandlı
+
+## WORD: Theater
+[Theater:building_venue] noun · A1 · game · gender n
+  gloss: a building where plays and performances are shown
+  definition: ein Gebäude, in dem Menschen auf einer Bühne Stücke zeigen
+  example: Am Samstag gehen wir mit Freunden ins Theater.
+  en: theater
+  tr: tiyatro
+
+## WORD: Theaterstück   (too long/short for the puzzle wheel)
+[Theaterstück:theatrical_play] noun · A2 · no-game · gender n
+  gloss: a written work performed by actors on stage
+  definition: ein Text mit Dialogen, den Menschen auf einer Bühne spielen
+  example: Wir sehen heute Abend ein lustiges Theaterstück im Stadttheater.
+  en: play
+  tr: tiyatro oyunu   | alternatives: oyun
+
+## WORD: Theke
+[Theke:bar_counter] noun · B2 · game · gender f
+  gloss: a long counter in a bar or café where drinks are served
+  definition: ein langer, erhöhter Bereich in einer Bar oder einem Café, an dem Getränke ausgegeben werden
+  example: Nach der Arbeit trafen wir uns an der Theke.
+  en: bar
+  tr: tezgâh   | alternatives: bar
+[Theke:shop_counter] noun · B2 · game · gender f
+  gloss: a counter in a shop where customers are served or buy goods
+  definition: eine erhöhte Fläche in einem Geschäft, an der Kunden bedient werden
+  example: An der Theke fragte ich nach einer anderen Größe.
+  en: counter
+  tr: tezgah
+
+## WORD: Thema
+[Thema:subject_topic] noun · A1 · game · gender n
+  gloss: a matter or subject that is talked or written about
+  definition: eine Sache, über die man spricht oder schreibt
+  example: Das Thema heute in der Schule ist sehr interessant.
+  en: topic   | alternatives: subject
+  tr: konu
+
+## WORD: Theologe   (too long/short for the puzzle wheel)
+[Theologe:theologian] noun · B2 · no-game · gender m
+  gloss: a person who studies religion and religious belief
+  definition: eine Person, die religiöse Ideen und Texte wissenschaftlich untersucht
+  example: Der Theologe sprach gestern mit unserer Klasse über alte Texte.
+  en: theologian
+  tr: ilahiyatçı   | alternatives: teolog
+
+## WORD: Theologie   (too long/short for the puzzle wheel)
+[Theologie:study_of_religion] noun · B1 · no-game · gender f
+  gloss: the academic study of religion and religious belief
+  definition: wissenschaftliche Beschäftigung mit Religionen und dem Glauben
+  example: Im Seminar zur Theologie diskutieren wir heute über alte Texte.
+  en: theology
+  tr: ilahiyat   | alternatives: teoloji
+
+## WORD: Theorie
+[Theorie:system_of_ideas] noun · A2 · game · gender f
+  gloss: a system of ideas explaining facts or how something happens
+  definition: eine Reihe von Ideen, die erklärt, wie etwas funktioniert
+  example: Im Unterricht sprechen wir heute über eine neue Theorie.
+  en: theory
+  tr: teori   | alternatives: kuram
+[Theorie:hypothesis] noun · B2 · game · gender f
+  gloss: an idea or guess not yet proven
+  definition: eine Vermutung, die noch nicht bewiesen ist
+  example: Seine Theorie über den Unfall muss erst noch geprüft werden.
+  en: hypothesis   | alternatives: theory / conjecture
+  tr: varsayım   | alternatives: hipotez
+
+## WORD: Therapeut   (too long/short for the puzzle wheel)
+[Therapeut:therapist] noun · B2 · no-game · gender m
+  gloss: a person trained to treat illness or mental problems
+  definition: eine Person mit Ausbildung, die kranke oder belastete Menschen behandelt
+  example: Mein Therapeut hilft mir seit einem Jahr bei meinen Ängsten.
+  en: therapist
+  tr: terapist
+
+## WORD: Therapie   (too long/short for the puzzle wheel)
+[Therapie:medical_treatment] noun · B2 · no-game · gender f
+  gloss: medical treatment of an illness or injury
+  definition: medizinische Behandlung, die eine Krankheit oder Verletzung lindern oder heilen soll
+  example: Nach der Operation beginnt sie nächste Woche mit der Therapie.
+  en: treatment   | alternatives: therapy
+  tr: tedavi
+[Therapie:psychotherapy] noun · B2 · no-game · gender f
+  gloss: treatment of mental or psychological problems by talking
+  definition: Behandlung von seelischen Problemen durch Gespräche mit einem Fachmann
+  example: Nach dem Verlust ihres Jobs begann sie eine Therapie bei einer Psychologin.
+  en: therapy   | alternatives: psychotherapy
+  tr: terapi   | alternatives: psikoterapi
+
+## WORD: Thermometer   (too long/short for the puzzle wheel)
+[Thermometer:temperature_instrument] noun · A2 · no-game · gender n
+  gloss: a device for measuring temperature
+  definition: ein Gerät, das zeigt, wie warm oder kalt etwas ist
+  example: Das Thermometer zeigt heute fünf Grad unter null.
+  en: thermometer
+  tr: termometre
+
+## WORD: These
+[These:statement_thesis] noun · B2 · game · gender f
+  gloss: a statement or proposition put forward as a claim or thesis
+  definition: eine Aussage, die jemand als Behauptung aufstellt und begründet
+  example: Seine These stützt sich auf mehrere aktuelle Studien.
+  en: thesis   | alternatives: proposition / claim
+  tr: tez   | alternatives: sav
+
+## WORD: Thron
+[Thron:royal_seat] noun · B1 · game · gender m
+  gloss: the ceremonial chair of a king or queen
+  definition: ein besonderer Stuhl für einen König oder eine Königin
+  example: Der König saß bei der Feier auf seinem Thron.
+  en: throne
+  tr: taht
+
+## WORD: Ticket
+[Ticket:travel_ticket] noun · A2 · game · gender n
+  gloss: a printed piece of paper allowing travel or entry
+  definition: ein gedruckter Beleg, mit dem man reisen oder eine Veranstaltung besuchen darf
+  example: Ich kaufe mein Ticket für den Zug online.
+  en: ticket
+  tr: bilet
+
+## WORD: Tier
+[Tier:animal_creature] noun · A1 · game · gender n
+  gloss: a living creature that is not a human or plant
+  definition: ein Lebewesen, das kein Mensch und keine Pflanze ist
+  example: Im Zoo sehen wir heute viele wilde Tiere.
+  en: animal
+  tr: hayvan
+
+## WORD: Tierart
+[Tierart:animal_species] noun · C1 · game · gender f
+  gloss: a kind or species of animal
+  definition: eine Gruppe ähnlicher Lebewesen, die keine Pflanzen sind und sich miteinander fortpflanzen können
+  example: In diesem Park leben mehrere seltene Tierarten.
+  en: species   | alternatives: animal species
+  tr: hayvan türü
+
+## WORD: Tierarzt   (too long/short for the puzzle wheel)
+[Tierarzt:veterinarian] noun · B1 · no-game · gender m
+  gloss: a doctor who treats sick or injured animals
+  definition: ein Mediziner, der Krankheiten und Verletzungen bei Vertretern der Fauna behandelt
+  example: Unser Hund hat Fieber, deshalb gehen wir morgen zum Tierarzt.
+  en: vet   | alternatives: veterinarian
+  tr: veteriner
+
+## WORD: Tiergarten   (too long/short for the puzzle wheel)
+[Tiergarten:zoo] noun · B1 · no-game · gender m
+  gloss: a park where wild animals are kept for people to see
+  definition: ein großer Park, in dem wilde Lebewesen für Besucher leben
+  example: Am Sonntag besuchen wir den Tiergarten mit den Kindern.
+  en: zoo
+  tr: hayvanat bahçesi
+
+## WORD: Tiger
+[Tiger:big_cat_tiger] noun · A2 · game · gender m
+  gloss: a large wild cat with orange fur and black stripes
+  definition: eine große wilde Katze mit orangefarbenem Fell und schwarzen Streifen
+  example: Im Zoo haben wir einen großen Tiger gesehen.
+  en: tiger
+  tr: kaplan
+
+## WORD: Tinte
+[Tinte:ink_for_writing] noun · B1 · game · gender f
+  gloss: coloured liquid used for writing or printing
+  definition: eine farbige Flüssigkeit, mit der man schreibt oder druckt
+  example: Mein Füller ist leer, ich brauche neue Tinte.
+  en: ink
+  tr: mürekkep
+
+## WORD: Tipp
+[Tipp:piece_of_advice] noun · B1 · game · gender m
+  gloss: a useful suggestion about what to do
+  definition: ein hilfreicher Vorschlag, was man tun sollte
+  example: Danke für den Tipp, das probiere ich morgen aus.
+  en: tip   | alternatives: suggestion
+  tr: tavsiye   | alternatives: öneri / ipucu
+[Tipp:bet_prediction] noun · B1 · game · gender m
+  gloss: a prediction of the likely winner in a race or game
+  definition: eine Einschätzung, wer ein Rennen oder Spiel wahrscheinlich gewinnt
+  example: Vor dem Rennen gab jeder seinen Tipp für den Sieger ab.
+  en: tip   | alternatives: bet / prediction / pick
+  tr: tahmin
+
+## WORD: Tisch
+[Tisch:furniture_table] noun · A1 · game · gender m
+  gloss: a piece of furniture with a flat top and legs
+  definition: ein Möbelstück mit einer ebenen Fläche und vier Beinen
+  example: Wir essen heute zusammen am großen Tisch.
+  en: table
+  tr: masa
+
+## WORD: Tischdecke   (too long/short for the puzzle wheel)
+[Tischdecke:tablecloth] noun · A2 · no-game · gender f
+  gloss: a cloth used to cover a table
+  definition: ein großes Stück Stoff, das man über eine Essfläche legt
+  example: Zum Geburtstag lege ich eine schöne Tischdecke auf.
+  en: tablecloth
+  tr: masa örtüsü
+
+## WORD: Tischler   (too long/short for the puzzle wheel)
+[Tischler:woodworker] noun · A2 · no-game · gender m
+  gloss: a person who makes or repairs furniture and other things from wood
+  definition: eine Person, die Möbel und andere Dinge aus Holz baut
+  example: Der Tischler hat unseren neuen Schrank gebaut.
+  en: carpenter
+  tr: marangoz
+
+## WORD: Titan
+[Titan:mythological_giant] noun · C1 · game · gender m
+  gloss: a giant god of Greek mythology
+  definition: ein Angehöriger eines alten griechischen Göttergeschlechts, das vor den olympischen Göttern herrschte
+  example: In der Sage kämpfte der Titan gegen die olympischen Götter.
+  en: Titan
+  tr: Titan   | alternatives: dev
+[Titan:outstanding_person] noun · C1 · game · gender m
+  gloss: a person of exceptional strength, importance or ability
+  definition: eine Person mit außergewöhnlichen Fähigkeiten oder großer Bedeutung
+  example: Auf dem Gebiet der Physik war sie ein echter Titan.
+  en: giant   | alternatives: titan
+  tr: dev
+
+## WORD: Titel
+[Titel:name_of_work] noun · A2 · game · gender m
+  gloss: the name given to a book, film, song, or other work
+  definition: der Name von einem Buch, Film oder Lied
+  example: Wie lautet der Titel von dem neuen Film?
+  en: title
+  tr: başlık   | alternatives: ad
+
+## WORD: Toast
+[Toast:toasted_bread] noun · A1 · game · gender m
+  gloss: bread browned and crisped by heating
+  definition: eine Scheibe Brot, die durch Hitze braun und knusprig geworden ist
+  example: Zum Frühstück esse ich ein Ei mit Toast.
+  en: toast
+  tr: kızarmış ekmek   | alternatives: tost
+[Toast:celebratory_speech] noun · B2 · game · gender m
+  gloss: a short speech honoring someone or something at a gathering
+  definition: eine kurze Rede, die jemand bei einem Fest zu Ehren einer Person hält
+  example: Der Chef hielt einen kurzen Toast auf die neue Kollegin.
+  en: toast
+  tr: kadeh kaldırma   | alternatives: kadeh kaldırma konuşması / şerefe konuşması
+
+## WORD: Tochter
+[Tochter:female_child] noun · A1 · game · gender f
+  gloss: a person's female child
+  definition: das weibliche Kind von Eltern
+  example: Meine Tochter geht seit diesem Jahr in die Schule.
+  en: daughter
+  tr: kız   | alternatives: kız evlat
+
+## WORD: Tod
+[Tod:death_end_of_life] noun · A2 · game · gender m
+  gloss: the end of a person's or animal's life
+  definition: das endgültige Ende, wenn ein Mensch oder ein Tier nicht mehr lebt
+  example: Nach langer Krankheit sprach die Familie über den Tod.
+  en: death
+  tr: ölüm
+
+## WORD: Todesfall   (too long/short for the puzzle wheel)
+[Todesfall:death_occurrence] noun · B2 · no-game · gender m
+  gloss: the death of a person, especially as an event or practical case
+  definition: das Sterben eines Menschen, oft als trauriges Ereignis
+  example: Nach dem Todesfall in der Familie brauchte sie eine Pause.
+  en: death
+  tr: ölüm   | alternatives: ölüm vakası
+
+## WORD: Todesstrafe   (too long/short for the puzzle wheel)
+[Todesstrafe:death_penalty] noun · B2 · no-game · gender f
+  gloss: the legal punishment of killing someone for a crime
+  definition: eine gesetzliche Maßnahme, bei der ein verurteilter Mensch getötet wird
+  example: In vielen Ländern wird die Todesstrafe nicht mehr angewendet.
+  en: death penalty   | alternatives: capital punishment
+  tr: idam cezası   | alternatives: ölüm cezası
+
+## WORD: Todestag   (too long/short for the puzzle wheel)
+[Todestag:anniversary_of_death] noun · B2 · no-game · gender m
+  gloss: the date on which someone died, remembered each year
+  definition: der Tag im Jahr, an dem jemand gestorben ist und an den man sich erinnert
+  example: Am Todestag ihres Vaters besucht sie immer das Grab.
+  en: death anniversary   | alternatives: anniversary of death
+  tr: ölüm yıl dönümü
+
+## WORD: Todesursache   (too long/short for the puzzle wheel)
+[Todesursache:cause_of_death] noun · C1 · no-game · gender f
+  gloss: the reason or medical condition that caused someone's death
+  definition: der Grund oder die Krankheit, durch die ein Mensch gestorben ist
+  example: Die Ärzte konnten die genaue Todesursache nicht sofort feststellen.
+  en: cause of death
+  tr: ölüm nedeni   | alternatives: ölüm sebebi
+
+## WORD: Toilette   (too long/short for the puzzle wheel)
+[Toilette:toilet_room] noun · A2 · no-game · gender f
+  gloss: a room with a toilet, especially in a public place
+  definition: ein Raum mit einem WC, den Gäste in einem Restaurant benutzen können
+  example: Wo ist hier bitte die Toilette?
+  en: toilet   | alternatives: restroom / bathroom
+  tr: tuvalet
+[Toilette:toilet_fixture] noun · A2 · no-game · gender f
+  gloss: a plumbing fixture used for urination and defecation
+  definition: ein Becken im Bad, auf das man sich setzt, um seine Notdurft zu verrichten
+  example: Die Toilette im Erdgeschoss ist leider schon wieder verstopft.
+  en: toilet
+  tr: tuvalet   | alternatives: klozet
+
+## WORD: Toleranz   (too long/short for the puzzle wheel)
+[Toleranz:acceptance_of_others] noun · B2 · no-game · gender f
+  gloss: Willingness to accept beliefs, behavior, or opinions different from your own
+  definition: die Bereitschaft, andere Meinungen und Lebensweisen zu akzeptieren
+  example: In einer guten Gemeinschaft braucht man Toleranz gegenüber anderen Kulturen.
+  en: tolerance
+  tr: hoşgörü   | alternatives: tolerans
+
+## WORD: Tomate
+[Tomate:tomato_fruit] noun · A2 · game · gender f
+  gloss: a soft red fruit eaten in salads or cooked
+  definition: eine weiche, rote Frucht, die man roh oder gekocht isst
+  example: Für den Salat schneide ich eine Tomate in kleine Stücke.
+  en: tomato
+  tr: domates
+
+## WORD: Ton
+[Ton:sound_tone] noun · A2 · game · gender m
+  gloss: a sound, especially its pitch or quality
+  definition: ein hörbares Geräusch mit einer bestimmten Höhe oder Qualität
+  example: Der Ton aus dem Radio war plötzlich sehr leise.
+  en: sound   | alternatives: tone
+  tr: ses   | alternatives: ton
+[Ton:clay_material] noun · B1 · game · gender m
+  gloss: a type of earth used for making pottery and bricks
+  definition: feine, klebrige Erde, aus der man Gefäße und Ziegel herstellt
+  example: Die Töpferin formte aus Ton eine große Schale.
+  en: clay
+  tr: kil
+
+## WORD: Tonfall
+[Tonfall:voice_tone] noun · B2 · game · gender m
+  gloss: the quality or manner of someone's voice while speaking, often conveying attitude
+  definition: die Art, wie jemand spricht und dabei seine Gefühle oder Haltung zeigt
+  example: An ihrem Tonfall merkte ich, dass sie genervt war.
+  en: tone   | alternatives: tone of voice
+  tr: ses tonu
+
+## WORD: Tonne
+[Tonne:container_bin] noun · B1 · game · gender f
+  gloss: a large container, especially for rubbish
+  definition: ein großer Behälter, meist für Müll
+  example: Wir werfen den alten Karton in die Tonne hinter dem Haus.
+  en: bin   | alternatives: trash can
+  tr: çöp konteyneri
+[Tonne:metric_ton] noun · B2 · game · gender f
+  gloss: a unit of weight equal to 1000 kilograms
+  definition: eine Maßeinheit für das Gewicht, die tausend Kilogramm entspricht
+  example: Der Lastwagen kann bis zu zehn Tonnen laden.
+  en: tonne   | alternatives: metric ton
+  tr: ton
+
+## WORD: Tonus
+[Tonus:muscle_tone] noun · B2 · game · gender m
+  gloss: the normal tension or firmness of a muscle or body tissue
+  definition: die natürliche Spannung von Muskeln oder Gewebe im Körper
+  example: Nach der langen Krankheit fehlte ihren Muskeln der nötige Tonus.
+  en: tone   | alternatives: muscle tone
+  tr: kas tonusu   | alternatives: tonus
+
+## WORD: Topf
+[Topf:cooking_pot] noun · A2 · game · gender m
+  gloss: a deep round container used for cooking food
+  definition: ein tiefes rundes Gefäß, in dem man Essen auf dem Herd kocht
+  example: Der Topf steht schon auf dem Herd.
+  en: pot
+  tr: tencere
+[Topf:flowerpot] noun · B1 · game · gender m
+  gloss: a container in which plants are grown
+  definition: ein rundes Gefäß, in dem eine Pflanze wächst
+  example: Stell den Kaktus auf die Fensterbank, er braucht einen größeren Topf.
+  en: pot   | alternatives: flowerpot
+  tr: saksı
+
+## WORD: Tor
+[Tor:sports_score] noun · A1 · game · gender n
+  gloss: a point scored in football or a similar game
+  definition: ein Punkt, den eine Mannschaft bekommt, wenn sie den Ball ins Ziel bringt
+  example: Unser Team hat kurz vor dem Ende noch ein Tor geschossen.
+  en: goal
+  tr: gol
+[Tor:goal_structure] noun · A1 · game · gender n
+  gloss: a structure players try to send a ball into to score
+  definition: eine große Öffnung mit Netz, in die Spieler den Ball schießen, um zu punkten
+  example: Der Torwart steht vor dem Tor und wartet auf den Ball.
+  en: goal
+  tr: kale
+[Tor:large_gate] noun · A2 · game · gender n
+  gloss: a large entrance in a wall, fence, or building
+  definition: ein großer Eingang in einer Mauer oder einem Zaun
+  example: Das alte Tor zum Schloss bleibt nachts geschlossen.
+  en: gate
+  tr: kapı   | alternatives: geçit
+
+## WORD: Torte
+[Torte:torte_cake] noun · A2 · game · gender f
+  gloss: a rich, often layered cake served as dessert
+  definition: ein süßes, oft reich belegtes Gebäck, das man als Nachtisch isst
+  example: Zum Geburtstag bringt Oma eine große Torte mit.
+  en: cake   | alternatives: torte
+  tr: pasta
+
+## WORD: Toter
+[Toter:dead_person] noun · A2 · game · gender m
+  gloss: a person who is no longer alive
+  definition: eine Person, die nicht mehr lebt
+  example: Die Polizei fand den Toten am Morgen im Park.
+  en: dead person
+  tr: ölü
+
+## WORD: Tour
+[Tour:tour_journey_route] noun · A2 · game · gender f
+  gloss: an organized journey along a route, often visiting several places
+  definition: eine geplante Reise, bei der man mehrere Orte besucht
+  example: Am Wochenende machen wir eine Tour durch die Berge.
+  en: tour   | alternatives: trip
+  tr: gezi   | alternatives: tur
+
+## WORD: Tourismus   (too long/short for the puzzle wheel)
+[Tourismus:tourism_industry] noun · B1 · no-game · gender m
+  gloss: the business of providing services for people travelling on holiday
+  definition: die Branche, die Urlaubern Unterkünfte, Reisen und Freizeitangebote verkauft
+  example: In dieser Region ist der Tourismus die wichtigste Einnahmequelle.
+  en: tourism
+  tr: turizm
+
+## WORD: Tourist
+[Tourist:tourist] noun · A2 · game · gender m
+  gloss: a person who travels to visit places for pleasure
+  definition: eine Person, die zum Vergnügen andere Orte besucht
+  example: Der Tourist macht heute viele Fotos in der Altstadt.
+  en: tourist   | alternatives: sightseer
+  tr: turist
+
+## WORD: Tracht
+[Tracht:traditional_costume] noun · B2 · game · gender f
+  gloss: traditional clothing typical of a region or group
+  definition: typische Kleidung, die für eine bestimmte Region oder Gruppe charakteristisch ist
+  example: Beim Volksfest tragen viele Einheimische ihre bunte Tracht.
+  en: traditional costume   | alternatives: folk costume
+  tr: yöresel kıyafet
+
+## WORD: Tradition   (too long/short for the puzzle wheel)
+[Tradition:custom_practice] noun · A2 · no-game · gender f
+  gloss: a custom or belief passed down through generations
+  definition: ein Brauch oder eine Idee, die Familien über viele Jahre weitergeben
+  example: Bei uns gehört ein großes Essen an Weihnachten zur Tradition.
+  en: tradition   | alternatives: custom
+  tr: gelenek
+
+## WORD: Tragödie   (too long/short for the puzzle wheel)
+[Tragödie:disaster_event] noun · B1 · no-game · gender f
+  gloss: a very sad event causing great suffering or loss
+  definition: ein sehr trauriges Ereignis mit großem Leid oder Verlust
+  example: Der Unfall war eine schreckliche Tragödie für die ganze Familie.
+  en: tragedy   | alternatives: disaster
+  tr: trajedi   | alternatives: felaket
+
+## WORD: Trainer
+[Trainer:sports_coach] noun · A2 · game · gender m
+  gloss: a person who trains a sports team or athletes
+  definition: eine Person, die eine Sportmannschaft vorbereitet und Übungen mit ihr macht
+  example: Unser Trainer zeigt uns vor dem Spiel neue Übungen.
+  en: coach   | alternatives: trainer
+  tr: antrenör   | alternatives: çalıştırıcı
+[Trainer:job_trainer_instructor] noun · B1 · game · gender m
+  gloss: a person who teaches skills for a job or activity
+  definition: eine Person, die anderen berufliche Fähigkeiten oder Techniken beibringt
+  example: Der Trainer zeigt den neuen Mitarbeitern, wie die Maschine funktioniert.
+  en: trainer   | alternatives: instructor
+  tr: eğitmen
+
+## WORD: Training   (too long/short for the puzzle wheel)
+[Training:practice_exercise] noun · A2 · no-game · gender n
+  gloss: regular practice or exercise to improve fitness or a skill
+  definition: regelmäßige Übungen, um fitter zu werden oder etwas besser zu können
+  example: Nach der Arbeit gehe ich dreimal pro Woche zum Training.
+  en: training   | alternatives: workout
+  tr: antrenman   | alternatives: idman
+[Training:professional_education] noun · B1 · no-game · gender n
+  gloss: organized instruction for a job or profession
+  definition: geplante Kurse, in denen man Wissen und Fähigkeiten für einen Beruf lernt
+  example: Für meinen neuen Beruf beginne ich nächste Woche ein Training.
+  en: training
+  tr: mesleki eğitim   | alternatives: eğitim
+
+## WORD: Traktor
+[Traktor:farm_tractor] noun · A2 · game · gender m
+  gloss: a powerful vehicle used to pull farm equipment
+  definition: ein starkes Fahrzeug, das auf dem Bauernhof Geräte zieht
+  example: Der Traktor zieht den Pflug über das Feld.
+  en: tractor
+  tr: traktör
+
+## WORD: Transparenz   (too long/short for the puzzle wheel)
+[Transparenz:transparency_openness] noun · C1 · no-game · gender f
+  gloss: openness and clarity about information, decisions, or processes
+  definition: die offene und klare Art, über Entscheidungen und Vorgänge zu informieren
+  example: Die Firma verspricht mehr Transparenz bei ihren Entscheidungen.
+  en: transparency   | alternatives: openness
+  tr: şeffaflık   | alternatives: açıklık
+
+## WORD: Transport   (too long/short for the puzzle wheel)
+[Transport:transportation_of_goods] noun · B1 · no-game · gender m
+  gloss: the moving of goods or people from one place to another
+  definition: das Bringen von Waren oder Menschen an einen anderen Ort
+  example: Der Transport der Möbel dauert bis zum Nachmittag.
+  en: transport   | alternatives: transportation
+  tr: taşıma   | alternatives: nakliye
+
+## WORD: Transporter   (too long/short for the puzzle wheel)
+[Transporter:van_transport_vehicle] noun · B2 · no-game · gender m
+  gloss: a small van or truck for carrying goods
+  definition: ein kleines Fahrzeug, mit dem man Waren von einem Ort zum anderen bringt
+  example: Mit dem Transporter bringen wir die Möbel in die neue Wohnung.
+  en: van   | alternatives: truck
+  tr: kamyonet
+
+## WORD: Traube
+[Traube:grape_fruit] noun · A2 · game · gender f
+  gloss: a small round fruit that grows in bunches on a vine
+  definition: eine kleine, runde Frucht, die an einer Pflanze in Gruppen wächst
+  example: Kannst du mir bitte noch eine Traube geben?
+  en: grape
+  tr: üzüm
+
+## WORD: Trauer
+[Trauer:grief_sorrow] noun · B1 · game · gender f
+  gloss: deep sadness, especially after someone has died
+  definition: ein sehr starkes Gefühl des Schmerzes und der Niedergeschlagenheit, oft nach dem Tod eines Menschen
+  example: Nach dem Tod ihres Hundes war ihre Trauer sehr groß.
+  en: grief   | alternatives: sorrow
+  tr: yas   | alternatives: keder / üzüntü
+
+## WORD: Traum
+[Traum:dream_while_sleeping] noun · A1 · game · gender m
+  gloss: images and events experienced during sleep
+  definition: Bilder und Geschichten, die man im Schlaf erlebt
+  example: Ich hatte letzte Nacht einen schönen Traum von der See.
+  en: dream
+  tr: rüya   | alternatives: düş
+
+## WORD: Traurigkeit   (too long/short for the puzzle wheel)
+[Traurigkeit:sadness_emotion] noun · B2 · no-game · gender f
+  gloss: the feeling of being unhappy or sorrowful
+  definition: ein Gefühl, das entsteht, wenn man unglücklich ist oder etwas vermisst
+  example: Nach dem Abschied war die Traurigkeit noch lange zu spüren.
+  en: sadness   | alternatives: sorrow
+  tr: üzüntü   | alternatives: keder
+
+## WORD: Trauung
+[Trauung:wedding_ceremony] noun · B1 · game · gender f
+  gloss: the formal ceremony in which two people get married
+  definition: eine feierliche Zeremonie, bei der zwei Menschen ein Paar werden
+  example: Die Trauung findet am Samstag im kleinen Kreis statt.
+  en: wedding ceremony   | alternatives: marriage ceremony
+  tr: nikâh   | alternatives: nikâh töreni
+
+## WORD: Treffer
+[Treffer:successful_hit] noun · B1 · game · gender m
+  gloss: a shot or strike that reaches its target or scores
+  definition: ein Schuss oder Schlag, der sein Ziel erreicht oder Punkte bringt
+  example: Der Torwart konnte den Treffer trotz eines Sprungs nicht verhindern.
+  en: hit   | alternatives: goal
+  tr: isabet   | alternatives: gol
+[Treffer:search_result] noun · B1 · game · gender m
+  gloss: a result found by searching, especially online
+  definition: ein Ergebnis, das man bei einer Suche im Internet findet
+  example: Bei der Suche nach dem Zugticket war der erste Treffer hilfreich.
+  en: result   | alternatives: search result / hit
+  tr: sonuç   | alternatives: arama sonucu
+
+## WORD: Treffpunkt   (too long/short for the puzzle wheel)
+[Treffpunkt:meeting_place] noun · A2 · no-game · gender m
+  gloss: a place where people agree to meet
+  definition: ein Ort, an dem Menschen zusammenkommen, nachdem sie es vereinbart haben
+  example: Wir warten um sechs am Treffpunkt vor dem Kino.
+  en: meeting place   | alternatives: meeting point / rendezvous
+  tr: buluşma yeri   | alternatives: buluşma noktası
+
+## WORD: Treibstoff   (too long/short for the puzzle wheel)
+[Treibstoff:fuel] noun · B1 · no-game · gender m
+  gloss: a substance burned to produce power, e.g. for engines
+  definition: eine Flüssigkeit oder ein Gas, das in einem Motor verbrannt wird und Energie liefert
+  example: Das Flugzeug braucht vor dem Start noch mehr Treibstoff.
+  en: fuel
+  tr: yakıt
+
+## WORD: Trend
+[Trend:general_tendency] noun · B1 · game · gender m
+  gloss: a general direction in which something is developing or changing
+  definition: eine allgemeine Richtung, in die sich etwas entwickelt
+  example: Der Trend geht zu kleineren Autos in der Stadt.
+  en: trend   | alternatives: tendency
+  tr: eğilim
+
+## WORD: Trennung   (too long/short for the puzzle wheel)
+[Trennung:separation] noun · B1 · no-game · gender f
+  gloss: the act or state of keeping people or things apart
+  definition: der Zustand, wenn Menschen oder Dinge an verschiedenen Orten sind und nicht zusammenkommen
+  example: Die Trennung der beiden Hunde verhindert Streit.
+  en: separation   | alternatives: keeping apart
+  tr: ayırma   | alternatives: ayrılma
+[Trennung:relationship_breakup] noun · B1 · no-game · gender f
+  gloss: the ending of a romantic relationship or marriage
+  definition: das Ende einer Liebesbeziehung oder Ehe
+  example: Nach der Trennung von seiner Freundin zog er in eine neue Wohnung.
+  en: breakup   | alternatives: split
+  tr: ayrılık
+[Trennung:division_split] noun · B2 · no-game · gender f
+  gloss: a division into separate parts or groups
+  definition: die Aufteilung eines Ganzen in einzelne Teile oder Gruppen
+  example: Die Trennung der Abfälle erleichtert das spätere Recycling.
+  en: separation   | alternatives: division
+  tr: ayrıştırma   | alternatives: ayırma
+
+## WORD: Treppe
+[Treppe:staircase] noun · A2 · game · gender f
+  gloss: a set of steps inside or outside a building for going up or down
+  definition: eine Reihe von Stufen, die nach oben oder unten führen
+  example: Sie wohnt im dritten Stock, wir müssen die Treppe nehmen.
+  en: stairs   | alternatives: staircase
+  tr: merdiven
+
+## WORD: Treppenhaus   (too long/short for the puzzle wheel)
+[Treppenhaus:stairwell] noun · B2 · no-game · gender n
+  gloss: the part of a building containing the stairs
+  definition: der Teil eines Gebäudes, in dem die Stufen zu den Stockwerken führen
+  example: Im Treppenhaus ist es dunkel, bitte mach das Licht an.
+  en: stairwell   | alternatives: staircase
+  tr: merdiven boşluğu
+
+## WORD: Tretroller   (too long/short for the puzzle wheel)
+[Tretroller:kick_scooter] noun · A2 · no-game · gender m
+  gloss: a small board with wheels and a handlebar pushed with one foot
+  definition: kleines Fahrzeug mit Rädern und Lenkstange, das man mit einem Fuß anschiebt
+  example: Mein Sohn fährt jeden Morgen mit dem Tretroller zur Schule.
+  en: kick scooter   | alternatives: scooter
+  tr: scooter
+
+## WORD: Treue
+[Treue:loyalty_faithfulness] noun · B1 · game · gender f
+  gloss: being loyal and faithful to a person or cause
+  definition: die feste Unterstützung für eine Person oder eine Sache
+  example: Seine Treue zeigte sich, als er trotz vieler Probleme blieb.
+  en: loyalty   | alternatives: faithfulness
+  tr: sadakat   | alternatives: bağlılık
+
+## WORD: Trick
+[Trick:trick_ruse] noun · A2 · game · gender m
+  gloss: a deceptive action intended to mislead or fool someone
+  definition: eine listige Handlung, mit der man jemanden täuschen will
+  example: Der Betrüger hat einen Trick benutzt, um an mein Geld zu kommen.
+  en: trick   | alternatives: ruse / ploy
+  tr: hile
+[Trick:clever_technique] noun · A2 · game · gender m
+  gloss: a clever way of doing something more easily or effectively
+  definition: eine kluge Methode, mit der etwas leichter oder besser klappt
+  example: Meine Oma kennt einen guten Trick beim Kuchenbacken.
+  en: trick   | alternatives: technique
+  tr: püf noktası   | alternatives: yöntem / hile
+
+## WORD: Trinkgeld   (too long/short for the puzzle wheel)
+[Trinkgeld:tip_gratuity] noun · A2 · no-game · gender n
+  gloss: extra money given to a waiter or service worker
+  definition: ein kleiner zusätzlicher Betrag, den man einer Bedienung als Dank gibt
+  example: Im Café gebe ich der Bedienung meistens etwas Trinkgeld.
+  en: tip   | alternatives: gratuity
+  tr: bahşiş
+
+## WORD: Trinkwasser   (too long/short for the puzzle wheel)
+[Trinkwasser:drinking_water] noun · B2 · no-game · gender n
+  gloss: water that is safe to drink
+  definition: Flüssigkeit, die man ohne Gefahr zu sich nehmen kann
+  example: In vielen Ländern ist sauberes Trinkwasser nicht selbstverständlich.
+  en: drinking water
+  tr: içme suyu
+
+## WORD: Tritt
+[Tritt:kick] noun · B2 · game · gender m
+  gloss: a blow made with the foot
+  definition: ein kräftiger Stoß mit dem Fuß gegen jemanden oder etwas
+  example: Der Tritt gegen die Tür machte einen lauten Knall.
+  en: kick
+  tr: tekme
+
+## WORD: Triumph
+[Triumph:victory_success] noun · B1 · game · gender m
+  gloss: a great victory or success, especially over an opponent
+  definition: ein großer Erfolg, besonders gegen einen Gegner
+  example: Der Triumph im Finale machte das ganze Team stolz.
+  en: triumph   | alternatives: victory
+  tr: zafer   | alternatives: başarı
+
+## WORD: Troll
+[Troll:mythical_creature] noun · B2 · game · gender m
+  gloss: an ugly giant or dwarf creature in old stories
+  definition: eine hässliche Gestalt aus alten Erzählungen, oft sehr groß oder klein
+  example: Im Märchen versteckt sich ein Troll unter der alten Brücke.
+  en: troll
+  tr: trol
+
+## WORD: Trommel
+[Trommel:drum_instrument] noun · B1 · game · gender f
+  gloss: a round musical instrument that you hit with sticks or hands
+  definition: ein rundes Musikinstrument, das man mit Stöcken oder Händen schlägt
+  example: Beim Konzert hat mein kleiner Bruder laut auf der Trommel gespielt.
+  en: drum
+  tr: davul
+
+## WORD: Trompete   (too long/short for the puzzle wheel)
+[Trompete:brass_instrument] noun · B1 · no-game · gender f
+  gloss: a brass musical instrument played by blowing into it
+  definition: ein Metallinstrument, in das man bläst, um hohe und laute Töne zu erzeugen
+  example: Im Orchester spielt sie heute ein kurzes Solo auf der Trompete.
+  en: trumpet
+  tr: trompet
+
+## WORD: Tropfen
+[Tropfen:small_amount_liquid] noun · A2 · game · gender m
+  gloss: a small round amount of liquid falling or hanging
+  definition: eine kleine, runde Menge Flüssigkeit, die an etwas hängt oder herunterfällt
+  example: Ein Tropfen Wasser hängt noch am Wasserhahn.
+  en: drop
+  tr: damla
+[Tropfen:medicinal_drops] noun · B1 · game · gender m
+  gloss: liquid medicine taken or applied in very small measured amounts
+  definition: flüssiges Medikament, das man genau dosiert einnimmt oder aufträgt
+  example: Die Tropfen nehme ich morgens vor dem Frühstück.
+  en: drops
+  tr: damla   | alternatives: damla ilaç
+
+## WORD: Trost
+[Trost:comfort_consolation] noun · B1 · game · gender m
+  gloss: words or kindness that help someone feel better after a loss
+  definition: Worte oder Zuwendung, die jemandem nach einem Verlust helfen
+  example: Nach dem Tod ihres Hundes fand sie Trost bei ihren Freunden.
+  en: comfort   | alternatives: consolation
+  tr: teselli   | alternatives: avuntu
+
+## WORD: Trottel
+[Trottel:fool_idiot] noun · B2 · no-game · gender m
+  gloss: a stupid or foolish person
+  definition: Person, die sich oft unklug verhält oder dumme Fehler macht
+  example: Ich war ein Trottel und habe den Zugfahrplan nicht geprüft.
+  en: fool   | alternatives: idiot
+  tr: aptal   | alternatives: budala
+
+## WORD: Truppe
+[Truppe:military_unit] noun · B1 · game · gender f
+  gloss: a group of soldiers, especially a unit of an army
+  definition: eine Gruppe von Soldaten, die zusammen dienen
+  example: Die Truppe kehrte nach dem Manöver in die Kaserne zurück.
+  en: unit   | alternatives: troop / force
+  tr: birlik   | alternatives: askerî birlik
+[Truppe:group_of_performers] noun · B2 · game · gender f
+  gloss: a group of people working or performing together
+  definition: Gruppe von Menschen, die gemeinsam auf einer Bühne auftreten oder an einer Aufführung arbeiten
+  example: Die Truppe probt seit Wochen für das neue Stück.
+  en: troupe   | alternatives: company
+  tr: topluluk   | alternatives: grup
+
+## WORD: Truthahn   (too long/short for the puzzle wheel)
+[Truthahn:turkey_bird] noun · B2 · no-game · gender m
+  gloss: a large bird kept for its meat, eaten at holidays
+  definition: ein großer Vogel, dessen Fleisch oft zu besonderen Festen gegessen wird
+  example: Zu Weihnachten bereitet meine Familie oft einen Truthahn zu.
+  en: turkey
+  tr: hindi
+
+## WORD: Träger
+[Träger:carrier_bearer] noun · A2 · game · gender m
+  gloss: a person or thing that carries or supports something
+  definition: eine Person oder Sache, die etwas hält oder von einem Ort zum anderen bringt
+  example: Zwei Träger bringen das schwere Sofa in die Wohnung.
+  en: carrier   | alternatives: bearer
+  tr: taşıyıcı
+[Träger:strap_band] noun · A2 · game · gender m
+  gloss: a strap worn to support clothing or a bag
+  definition: ein schmaler Streifen aus Stoff oder Leder, der Kleidung oder eine Tasche hält
+  example: Der Träger meines Rucksacks ist zu lang.
+  en: strap   | alternatives: shoulder strap
+  tr: askı   | alternatives: kayış
+[Träger:operator_organization] noun · B2 · game · gender m
+  gloss: an organization responsible for running a school, service, or institution
+  definition: eine Organisation, die für den Betrieb einer Schule oder Einrichtung verantwortlich ist
+  example: Der Träger der Schule plant ein neues Gebäude.
+  en: operator   | alternatives: provider
+  tr: kurum   | alternatives: kuruluş / işletmeci kuruluş
+
+## WORD: Trägheit   (too long/short for the puzzle wheel)
+[Trägheit:laziness_inactivity] noun · C1 · no-game · gender f
+  gloss: lack of energy or willingness to act; slowness to move
+  definition: Zustand, in dem man wenig Energie hat und kaum etwas tun möchte
+  example: Nach dem langen Urlaub fiel es ihr schwer, ihre Trägheit abzulegen.
+  en: laziness   | alternatives: lethargy / sluggishness
+  tr: tembellik   | alternatives: atalet
+[Trägheit:physical_inertia] noun · C1 · no-game · gender f
+  gloss: in physics, the tendency of matter to resist change in motion
+  definition: Eigenschaft eines Körpers, seinen Bewegungszustand ohne äußere Einwirkung beizubehalten
+  example: Im Experiment lässt sich die Trägheit des Wagens gut beobachten.
+  en: inertia
+  tr: eylemsizlik   | alternatives: atalet
+
+## WORD: Träne
+[Träne:tear_drop] noun · A2 · game · gender f
+  gloss: a drop of liquid that comes from the eye when crying
+  definition: ein Tropfen Wasser, der beim Weinen aus dem Auge kommt
+  example: Als sie die traurige Nachricht hörte, lief eine Träne über ihr Gesicht.
+  en: tear
+  tr: gözyaşı
+
+## WORD: Tuberkulose   (too long/short for the puzzle wheel)
+[Tuberkulose:tuberculosis_disease] noun · B2 · no-game · gender f
+  gloss: a serious infectious disease that mainly affects the lungs
+  definition: eine schwere ansteckende Krankheit, die vor allem die Lunge betrifft
+  example: Die Ärztin untersucht den Patienten auf Tuberkulose.
+  en: tuberculosis   | alternatives: TB
+  tr: verem   | alternatives: tüberküloz
+
+## WORD: Tuch
+[Tuch:cloth_fabric] noun · A2 · game · gender n
+  gloss: a piece of fabric used for cleaning, covering or wrapping
+  definition: ein Stück Stoff, mit dem man etwas abwischt, abdeckt oder einwickelt
+  example: Wisch bitte den Tisch mit diesem Tuch ab.
+  en: cloth   | alternatives: rag
+  tr: bez
+[Tuch:scarf_neckerchief] noun · A2 · game · gender n
+  gloss: a piece of cloth worn around the neck or head
+  definition: ein Stück Stoff, das man um den Hals oder Kopf trägt
+  example: Bei Wind trägt sie ein warmes Tuch um den Hals.
+  en: scarf   | alternatives: neckerchief
+  tr: atkı   | alternatives: eşarp / fular
+
+## WORD: Tugend
+[Tugend:moral_virtue] noun · B1 · game · gender f
+  gloss: a good moral quality or habit of character
+  definition: eine gute Eigenschaft eines Menschen, die als moralisch richtig gilt
+  example: Geduld ist eine Tugend, die man im Alltag oft braucht.
+  en: virtue
+  tr: erdem   | alternatives: fazilet
+
+## WORD: Tumor
+[Tumor:tumor_growth] noun · B2 · game · gender m
+  gloss: an abnormal growth of cells or tissue in the body, benign or cancerous
+  definition: eine krankhafte Wucherung von Zellen im Körper
+  example: Die Ärztin entdeckte einen kleinen Tumor in seiner Lunge.
+  en: tumor   | alternatives: growth
+  tr: tümör
+
+## WORD: Tunnel
+[Tunnel:underground_passage] noun · A2 · game · gender m
+  gloss: a passage dug through ground or rock for traffic
+  definition: ein langer Weg unter der Erde oder durch einen Berg
+  example: Der Zug fährt durch einen langen Tunnel.
+  en: tunnel
+  tr: tünel

@@ -1,0 +1,2201 @@
+## WORD: triangle
+[triangle:geometric_shape] noun · A2
+  gloss: a flat shape with three straight sides and three angles
+  definition: a flat shape with three straight sides and three corners
+  example: The child drew a triangle on the paper with a red pen.
+  tr: üçgen
+  de: Dreieck  <- CHECK
+
+## WORD: tribal
+[tribal:of_a_tribe] adjective · C1
+  gloss: relating to a tribe or its people and customs
+  definition: connected with a traditional community and its culture
+  example: The report describes tribal ceremonies held each spring.
+  tr: kabile   | alternatives: kabileye ait
+  de: Stammes-  <- CHECK
+[tribal:group_loyalty] adjective · C1
+  gloss: showing strong loyalty to one group only
+  definition: showing strong support for one group while rejecting others
+  example: Online debates can become tribal when people ignore opposing views.
+  tr: grupçu   | alternatives: tarafgir
+  de: tribalistisch   | alternatives: gruppenloyal  <- CHECK
+
+## WORD: tribe
+[tribe:ethnic_group] noun · B2
+  gloss: a group of people sharing ancestry, culture, or leadership
+  definition: a group of people with the same ancestors and customs
+  example: The tribe has lived in these mountains for many centuries.
+  tr: kabile   | alternatives: boy
+  de: Volksgruppe   | alternatives: Volksstamm / Stamm  <- CHECK
+[tribe:large_group] noun · B2
+  gloss: a large group of people with something in common
+  definition: a large group of people who share the same interest or way of life
+  example: A whole tribe of fans waited outside the concert hall.
+  tr: kalabalık   | alternatives: grup / topluluk
+  de: Schar   | alternatives: Horde  <- CHECK
+
+## WORD: tributary
+[tributary:river_branch] noun · C1
+  gloss: a river or stream that flows into a larger river
+  definition: a smaller stream that joins a larger one
+  example: We followed the tributary upstream during our hike.
+  tr: kol   | alternatives: yan kol / ırmak kolu
+  de: Nebenfluss   | alternatives: Zufluss  <- CHECK
+
+## WORD: tribute
+[tribute:praise_respect] noun · B2
+  gloss: something said or done to show admiration and respect
+  definition: something said or done to show admiration and respect for someone
+  example: The concert was a tribute to the band's late singer.
+  tr: saygı gösterisi   | alternatives: saygı ifadesi
+  de: Hommage   | alternatives: Ehrung / Tribut  <- CHECK
+
+## WORD: trick
+[trick:deception] noun · A2
+  gloss: something done to deceive or cheat someone
+  definition: something you do to make someone believe what is not true
+  example: He used a clever trick to get my money.
+  tr: hile
+  de: Trick   | alternatives: Täuschung / Betrug  <- CHECK
+[trick:clever_method] noun · B1
+  gloss: a clever way of doing something
+  definition: a clever way to do something more easily or successfully
+  example: She showed me a trick for remembering new words.
+  tr: püf noktası   | alternatives: yöntem / numara
+  de: Trick   | alternatives: Kniff / Methode  <- CHECK
+[trick:deceive] verb · B2
+  gloss: to deceive someone in order to get something
+  definition: to make someone believe something false so you can get what you want
+  example: He tricked the shop owner into giving him a discount.
+  tr: kandırmak   | alternatives: aldatmak
+  de: betrügen   | alternatives: täuschen  <- CHECK
+[trick:practical_joke] noun · B1
+  gloss: a joke played on someone to surprise or embarrass them
+  definition: a playful act meant to surprise someone and make them laugh
+  example: They played a harmless trick on their teacher after class.
+  tr: şaka   | alternatives: oyun
+  de: Streich   | alternatives: Scherz  <- CHECK
+
+## WORD: tricky
+[tricky:difficult] adjective · B2
+  gloss: difficult to do or deal with
+  definition: difficult to do or deal with
+  example: The last question on the exam was really tricky.
+  tr: zor   | alternatives: çetin / karmaşık
+  de: schwierig   | alternatives: knifflig  <- CHECK
+[tricky:deceptive] adjective · B2
+  gloss: clever at tricking or deceiving people
+  definition: clever at making people believe something that is not true
+  example: The tricky salesman convinced us to buy the old car.
+  tr: hilekâr   | alternatives: kurnaz
+  de: gerissen  <- CHECK
+
+## WORD: trigger
+[trigger:gun_trigger] noun · B1
+  gloss: the part of a gun or mechanism pressed to make it work
+  definition: the small part of a gun that you press to fire it
+  example: He put his finger on the trigger but did not shoot.
+  tr: tetik
+  de: Abzug  <- CHECK
+[trigger:cause_of_reaction] noun · B2
+  gloss: something that causes a reaction or starts an event or process
+  definition: something that makes a person react or causes an event to begin
+  example: The alarm was the trigger for everyone to leave.
+  tr: tetikleyici   | alternatives: neden
+  de: Auslöser   | alternatives: Anlass  <- CHECK
+
+## WORD: trim
+[trim:small_cut] noun · B1
+  gloss: an act of cutting a small amount off something
+  definition: a small cut made to make something look neater
+  example: The barber gave my hair a quick trim.
+  tr: kırpma   | alternatives: kesim / düzeltme
+  de: Schnitt   | alternatives: Kürzen  <- CHECK
+[trim:decorative_edging] noun · B2
+  gloss: a decorative strip or material along an edge
+  definition: a narrow decorative border added along the edge of something
+  example: The curtains have gold trim around the edges.
+  tr: süs şeridi   | alternatives: kenar süsü / biye
+  de: Borte   | alternatives: Besatz  <- CHECK
+
+## WORD: trio
+[trio:group_of_three] noun · B2
+  gloss: a group of three people or things
+  definition: a group of three people or things
+  example: The trio performed together at the town festival.
+  tr: üçlü   | alternatives: üç kişilik grup
+  de: Trio   | alternatives: Dreiergruppe  <- CHECK
+
+## WORD: trip
+[trip:journey] noun · A1
+  gloss: a journey to a place, especially a fairly short one
+  definition: a journey to somewhere, often lasting a short time
+  example: We took a trip to the beach last weekend.
+  tr: gezi   | alternatives: yolculuk
+  de: Ausflug   | alternatives: Reise  <- CHECK
+[trip:stumble] verb · B2
+  gloss: to catch your foot on something and fall or nearly fall
+  definition: to catch your foot on something and almost fall
+  example: She tripped over a loose stone on the path.
+  tr: tökezlemek
+  de: stolpern  <- CHECK
+
+## WORD: triple
+[triple:threefold_amount] adjective · B2
+  gloss: three times as much or as many
+  definition: being three times as much or as many
+  example: The company's profits were triple what they were last year.
+  tr: üç katı   | alternatives: üç misli
+  de: dreifach   | alternatives: dreimal so hoch  <- CHECK
+[triple:multiply_by_three] verb · B2
+  gloss: to become or make three times as much or as many
+  definition: to make an amount or number three times larger, or to grow that much
+  example: The company expects sales to triple by next year.
+  tr: üç katına çıkmak
+  de: verdreifachen  <- CHECK
+
+## WORD: triumph
+[triumph:great_victory] noun · B1
+  gloss: a great victory or important success
+  definition: a very important win or achievement
+  example: Winning the final match was a triumph for the team.
+  tr: zafer   | alternatives: başarı
+  de: Triumph   | alternatives: Sieg / Erfolg  <- CHECK
+[triumph:joy_at_success] noun · B2
+  gloss: a feeling of great happiness and pride after success
+  definition: a strong feeling of happiness and pride after achieving something difficult
+  example: She raised the trophy with quiet triumph after the final match.
+  tr: zafer sevinci
+  de: Triumph   | alternatives: Genugtuung  <- CHECK
+
+## WORD: trivial
+[trivial:unimportant] adjective · B2
+  gloss: of little importance or value; not worth much attention
+  definition: not important and not worth much attention
+  example: Do not waste time arguing about such trivial details.
+  tr: önemsiz   | alternatives: ufak tefek
+  de: unbedeutend   | alternatives: unwichtig / belanglos  <- CHECK
+[trivial:easy_simple] adjective · B2
+  gloss: easy or simple; not difficult or complicated
+  definition: not needing much effort or skill to do
+  example: The puzzle looked trivial, but it took me an hour.
+  tr: basit   | alternatives: kolay
+  de: einfach   | alternatives: leicht  <- CHECK
+
+## WORD: troll
+[troll:troll_creature_or_online_provocateur] noun · B2
+  gloss: a folklore creature or a person who deliberately provokes others online
+  definition: an imaginary creature in old stories, or someone who upsets people online on purpose
+  example: Ignore the troll and do not reply to his rude comments.
+  tr: trol
+  de: Troll  <- CHECK
+[troll:provoke_online] verb · C1
+  gloss: to deliberately provoke or upset people online
+  definition: to post rude things online just to make people angry
+  example: He spent the evening trolling strangers in the comments section.
+  tr: trollemek   | alternatives: kışkırtmak
+  de: trollen   | alternatives: provozieren  <- CHECK
+
+## WORD: trolley
+[trolley:shopping_cart] noun · A2
+  gloss: a small wheeled basket used for carrying shopping in a store
+  definition: a small basket on wheels for carrying things around a shop
+  example: Please put the milk and bread in the trolley.
+  tr: alışveriş arabası
+  de: Einkaufswagen  <- CHECK
+[trolley:tram_vehicle] noun · B1
+  gloss: an electric vehicle that runs on rails along streets
+  definition: an electric vehicle on rails that carries people along city streets
+  example: We took the trolley downtown to visit the museum.
+  tr: tramvay
+  de: Straßenbahn  <- CHECK
+[trolley:serving_cart] noun · B2
+  gloss: a small table on wheels used for serving food or drinks
+  definition: a small table on wheels for carrying food or drinks
+  example: The waiter brought our drinks over on a trolley.
+  tr: servis arabası
+  de: Servierwagen  <- CHECK
+
+## WORD: troop
+[troop:group_of_soldiers] noun · B2
+  gloss: a group of soldiers, especially one organized for military service
+  definition: a unit of soldiers serving together in an army
+  example: The troop guarded the bridge throughout the night.
+  tr: birlik   | alternatives: müfreze
+  de: Truppe  <- CHECK
+[troop:large_group_people_or_animals] noun · B2
+  gloss: a large group of people or animals moving together
+  definition: a large group of people or animals moving together
+  example: A troop of monkeys crossed the road near our camp.
+  tr: sürü   | alternatives: grup
+  de: Schar   | alternatives: Horde  <- CHECK
+
+## WORD: trophy
+[trophy:competition_prize] noun · B2
+  gloss: a prize, often a cup, given for winning a competition
+  definition: a prize, often shaped like a cup, given to the winner
+  example: She lifted the trophy above her head after the final match.
+  tr: kupa   | alternatives: ödül
+  de: Pokal   | alternatives: Trophäe  <- CHECK
+
+## WORD: tropical
+[tropical:hot_climate] adjective · B1
+  gloss: relating to the hot regions near the equator
+  definition: connected with hot parts of the world near the equator
+  example: They spent a week exploring the tropical forest.
+  tr: tropikal   | alternatives: tropik
+  de: tropisch  <- CHECK
+
+## WORD: trouble
+[trouble:difficulty_problem] noun · A2
+  gloss: a problem or difficult situation
+  definition: a problem or a difficult situation
+  example: I had trouble finding a parking space this morning.
+  tr: sorun   | alternatives: sıkıntı / güçlük
+  de: Schwierigkeit   | alternatives: Schwierigkeiten / Problem  <- CHECK
+[trouble:cause_difficulty] verb · B1
+  gloss: to cause problems, worry, or inconvenience for someone
+  definition: to make things difficult or worrying for someone
+  example: I hate to trouble you, but could you help me?
+  tr: rahatsız etmek   | alternatives: zahmet vermek / sıkıntı vermek
+  de: belästigen   | alternatives: stören  <- CHECK
+
+## WORD: troublesome
+[troublesome:causing_difficulty] adjective · B2
+  gloss: causing problems, difficulty, or worry
+  definition: causing problems that are hard to deal with
+  example: The paperwork became troublesome after the rules changed.
+  tr: sorunlu   | alternatives: zahmetli / sıkıntılı
+  de: problematisch   | alternatives: schwierig / lästig  <- CHECK
+
+## WORD: trouser
+[trouser:trousers] noun · A1
+  gloss: a garment covering the legs, usually worn as a pair
+  definition: a piece of clothing that covers your legs, with a part for each leg
+  example: He put on his trousers and looked in the mirror.
+  tr: pantolon
+  de: Hose  <- CHECK
+
+## WORD: trousers
+[trousers:clothing_garment] noun · A1
+  gloss: a piece of clothing covering the legs from waist down
+  definition: clothing that covers your legs from the waist down
+  example: These trousers are too long for me.
+  tr: pantolon
+  de: Hose  <- CHECK
+
+## WORD: trout
+[trout:fish] noun · B1
+  gloss: a common freshwater fish that people eat
+  definition: a common river fish that people cook and eat
+  example: We caught two trout in the river this morning.
+  tr: alabalık
+  de: Forelle  <- CHECK
+
+## WORD: truck
+[truck:large_vehicle] noun · A1
+  gloss: a large road vehicle for carrying goods
+  definition: a big vehicle that carries heavy things on roads
+  example: The truck brought food to the shop this morning.
+  tr: kamyon
+  de: Lastwagen   | alternatives: Lkw  <- CHECK
+
+## WORD: true
+[true:correct] adjective · A1
+  gloss: agreeing with the facts; not false
+  definition: agreeing with the facts and not false
+  example: Is it true that you are moving to Rome?
+  tr: doğru   | alternatives: gerçek
+  de: wahr   | alternatives: richtig  <- CHECK
+[true:genuine] adjective · A2
+  gloss: real; being actually what it appears to be
+  definition: real, and having all the qualities that it should have
+  example: Only a true friend would help you move at midnight.
+  tr: gerçek   | alternatives: hakiki / sahici
+  de: echt   | alternatives: wahr / wirklich  <- CHECK
+
+## WORD: truly
+[truly:really_genuinely] adverb · A2
+  gloss: in a real or genuine way; really
+  definition: in a real and honest way, not falsely
+  example: She truly loves her little dog.
+  tr: gerçekten   | alternatives: hakikaten
+  de: wirklich  <- CHECK
+[truly:emphasizing_very] adverb · B1
+  gloss: used to emphasize a statement or quality; very
+  definition: to a very great degree; extremely
+  example: That was a truly wonderful meal.
+  tr: gerçekten
+  de: wirklich  <- CHECK
+
+## WORD: trumpet
+[trumpet:brass_instrument] noun · B1
+  gloss: a brass musical instrument you blow into
+  definition: a shiny wind instrument with a narrow tube and a flared end
+  example: She plays the trumpet in the school band.
+  tr: trompet
+  de: Trompete  <- CHECK
+
+## WORD: trunk
+[trunk:tree_trunk] noun · B1
+  gloss: the thick main stem of a tree
+  definition: the thick central part of a tree that supports its branches
+  example: The children carved their names into the tree trunk.
+  tr: ağaç gövdesi   | alternatives: gövde
+  de: Baumstamm   | alternatives: Stamm  <- CHECK
+[trunk:elephant_trunk] noun · A2
+  gloss: an elephant’s long, flexible nose
+  definition: a very long nose that hangs from an elephant's face
+  example: The elephant used its trunk to pick up the peanut.
+  tr: hortum
+  de: Rüssel  <- CHECK
+[trunk:car_trunk] noun · B1
+  gloss: the enclosed storage space at the back of a car
+  definition: the closed space at the back of a car for carrying bags
+  example: We put our suitcases in the trunk before leaving.
+  tr: bagaj   | alternatives: bagaj bölmesi
+  de: Kofferraum  <- CHECK
+[trunk:storage_box] noun · B2
+  gloss: a large box for storing or transporting things
+  definition: a large, strong box used to hold or carry belongings
+  example: We packed the old photographs into a trunk before moving.
+  tr: sandık   | alternatives: bavul
+  de: Truhe   | alternatives: Kiste  <- CHECK
+
+## WORD: trust
+[trust:believe_reliable] verb · A2
+  gloss: to believe someone is honest, reliable, or will do what is expected
+  definition: to believe someone will do what they have promised
+  example: I trust my sister to feed the cat while I'm away.
+  tr: güvenmek   | alternatives: inanmak
+  de: vertrauen   | alternatives: sich verlassen auf  <- CHECK
+[trust:confidence_faith] noun · B2
+  gloss: a feeling that you can rely on someone or something
+  definition: a feeling that you can depend on someone or something
+  example: It took years to build trust between the two teams.
+  tr: güven   | alternatives: itimat / inanç
+  de: Vertrauen  <- CHECK
+
+## WORD: trustworthy
+[trustworthy:reliable_person] adjective · B1
+  gloss: able to be trusted to be honest and do what is right
+  definition: honest and dependable, so people feel safe relying on you
+  example: She is trustworthy, so I let her look after my dog.
+  tr: güvenilir
+  de: vertrauenswürdig   | alternatives: zuverlässig  <- CHECK
+
+## WORD: trusty
+[trusty:reliable] adjective · B2
+  gloss: able to be relied on; faithful and dependable
+  definition: able to be depended on and always working well
+  example: My trusty old bike has never let me down.
+  tr: güvenilir   | alternatives: sadık / sağlam
+  de: zuverlässig   | alternatives: verlässlich / treu  <- CHECK
+
+## WORD: truth
+[truth:fact_reality] noun · A2
+  gloss: the real facts about something, not what is imagined
+  definition: the real facts about something, not what is imagined
+  example: Please tell me the truth about what happened last night.
+  tr: gerçek   | alternatives: doğru
+  de: Wahrheit   | alternatives: Tatsache  <- CHECK
+
+## WORD: truthful
+[truthful:honest] adjective · B2
+  gloss: saying what is true; not lying
+  definition: saying only what is accurate and not lying
+  example: She was truthful about her mistake and apologized.
+  tr: dürüst   | alternatives: doğru sözlü
+  de: ehrlich   | alternatives: wahrheitsgemäß  <- CHECK
+[truthful:accurate] adjective · B2
+  gloss: giving a correct account of facts; accurate
+  definition: giving a correct account of the facts
+  example: Her truthful report of the accident helped the police.
+  tr: doğru   | alternatives: gerçeğe uygun
+  de: wahrheitsgetreu   | alternatives: wahrheitsgemäß / zutreffend  <- CHECK
+
+## WORD: truthfulness
+[truthfulness:honesty] noun · B2
+  gloss: the quality of being honest and not lying
+  definition: the quality of being honest and never telling lies
+  example: Her truthfulness made everyone trust her completely.
+  tr: dürüstlük
+  de: Ehrlichkeit   | alternatives: Aufrichtigkeit  <- CHECK
+[truthfulness:accuracy] noun · B2
+  gloss: the quality of being true or accurate
+  definition: the quality of being accurate and agreeing with facts
+  example: The truthfulness of her report was confirmed by other witnesses.
+  tr: doğruluk
+  de: Richtigkeit   | alternatives: Wahrheitsgehalt  <- CHECK
+
+## WORD: try
+[try:attempt] verb · A2
+  gloss: to make an effort to do or achieve something
+  definition: to make an effort to do something, even if it may not work
+  example: I will try to finish my homework before dinner.
+  tr: denemek   | alternatives: çalışmak
+  de: versuchen   | alternatives: sich bemühen / probieren  <- CHECK
+[try:test_out] verb · A2
+  gloss: to use, taste, or test something to see what it is like
+  definition: to use or taste something to find out about it
+  example: Try this soup and tell me if it needs salt.
+  tr: denemek   | alternatives: tatmak
+  de: probieren   | alternatives: ausprobieren / testen  <- CHECK
+[try:attempt_noun] noun · A1
+  gloss: an effort to do or achieve something
+  definition: an effort to do something or reach a goal
+  example: Give the new game a try after dinner.
+  tr: deneme   | alternatives: girişim / teşebbüs
+  de: Versuch   | alternatives: Anlauf  <- CHECK
+
+## WORD: tub
+[tub:container] noun · B2
+  gloss: a large open container for water or other things
+  definition: a large open container used to hold water or other materials
+  example: The workers carried sand in a tub across the yard.
+  tr: leğen   | alternatives: kap
+  de: Wanne   | alternatives: Kübel  <- CHECK
+[tub:bathtub] noun · A2
+  gloss: a large container you sit in to wash yourself
+  definition: a large bathroom container that you fill with water to wash in
+  example: She filled the tub with warm water after work.
+  tr: küvet
+  de: Badewanne  <- CHECK
+[tub:small_package] noun · B1
+  gloss: a round container in which food is sold
+  definition: a round, usually plastic holder that food is sold in
+  example: She bought a tub of yogurt for breakfast.
+  tr: kap   | alternatives: kutu
+  de: Becher  <- CHECK
+
+## WORD: tube
+[tube:hollow_cylinder] noun · A1
+  gloss: a long hollow cylinder for carrying liquids or air
+  definition: a long, hollow object that carries water or air from one place to another
+  example: The plumber replaced the tube under our kitchen sink.
+  tr: boru   | alternatives: tüp
+  de: Rohr   | alternatives: Schlauch  <- CHECK
+[tube:underground_railway] noun · B1
+  gloss: the underground railway system in London
+  definition: a railway system that runs under the ground in London
+  example: She takes the tube to work every morning.
+  tr: metro
+  de: U-Bahn  <- CHECK
+
+## WORD: tuberculosis
+[tuberculosis:infectious_disease] noun · B2
+  gloss: a serious infectious disease that mainly affects the lungs
+  definition: a serious illness that can pass between people and often affects breathing organs
+  example: The clinic offers free tests for tuberculosis every Friday.
+  tr: tüberküloz   | alternatives: verem
+  de: Tuberkulose  <- CHECK
+
+## WORD: tuck
+[tuck:push_into_place] verb · B1
+  gloss: to push something into a small space or under something
+  definition: to push something neatly into a narrow space or beneath something
+  example: She tucked the blanket around the sides of the mattress.
+  tr: sıkıştırmak
+  de: stecken   | alternatives: hineinschieben  <- CHECK
+
+## WORD: tug
+[tug:pull_hard] noun · B2
+  gloss: a strong sudden pull
+  definition: a strong, sudden pull on something
+  example: She felt a tug on her sleeve and turned around.
+  tr: çekiş   | alternatives: çekiştirme / çekme / asılma
+  de: Ruck   | alternatives: Zug / Zerren  <- CHECK
+
+## WORD: tuition
+[tuition:teaching_fees] noun · B2
+  gloss: money paid for teaching at a school, college, or university
+  definition: money paid to attend a school, college, or university
+  example: She applied for a loan to cover her tuition.
+  tr: öğrenim ücreti   | alternatives: okul ücreti / eğitim ücreti
+  de: Studiengebühren   | alternatives: Unterrichtsgebühren  <- CHECK
+[tuition:teaching_instruction] noun · B2
+  gloss: the act of teaching or the lessons given to students
+  definition: the teaching or lessons given to students, especially in small groups
+  example: She receives extra tuition in math twice a week.
+  tr: özel ders   | alternatives: eğitim
+  de: Unterricht  <- CHECK
+
+## WORD: tulip
+[tulip:tulip_plant] noun · B1
+  gloss: a spring flower with a cup-shaped bloom on a tall stem
+  definition: a spring flower with a cup-shaped bloom on a tall stem
+  example: She planted tulips along the garden path last autumn.
+  tr: lale
+  de: Tulpe  <- CHECK
+
+## WORD: tumble
+[tumble:fall_over] verb · B1
+  gloss: to fall suddenly and roll over
+  definition: to fall suddenly and roll over on the ground
+  example: She lost her balance and tumbled down the stairs.
+  tr: yuvarlanmak   | alternatives: düşmek
+  de: stürzen   | alternatives: fallen / purzeln  <- CHECK
+[tumble:decrease_rapidly] verb · B2
+  gloss: to fall quickly in value or amount
+  definition: to become much lower in value or amount in a short time
+  example: House prices tumbled after the new tax was announced.
+  tr: hızla düşmek   | alternatives: düşmek / çakılmak
+  de: fallen   | alternatives: stürzen  <- CHECK
+
+## WORD: tumor
+[tumor:abnormal_growth] noun · B2
+  gloss: an abnormal mass of tissue growing in the body
+  definition: an unusual mass of body tissue that grows without normal control
+  example: The scan showed a small tumor near her kidney.
+  tr: tümör   | alternatives: ur
+  de: Tumor   | alternatives: Geschwulst  <- CHECK
+
+## WORD: tuna
+[tuna:fish] noun · B1
+  gloss: a large sea fish often eaten as food
+  definition: a large sea fish that people often eat
+  example: She made a sandwich with tuna and fresh salad.
+  tr: ton balığı
+  de: Thunfisch  <- CHECK
+
+## WORD: tune
+[tune:melody] noun · A2
+  gloss: a series of musical notes that is pleasant to hear
+  definition: a series of musical notes that sounds pleasant
+  example: She hummed a happy tune while washing the dishes.
+  tr: melodi   | alternatives: ezgi / nağme
+  de: Melodie   | alternatives: Lied  <- CHECK
+
+## WORD: tunnel
+[tunnel:underground_passage] noun · B2
+  gloss: an underground passage through a hill, under a road or river
+  definition: a long passage dug under the ground for people or vehicles
+  example: The train went through a dark tunnel under the mountain.
+  tr: tünel
+  de: Tunnel   | alternatives: Unterführung  <- CHECK
+
+## WORD: turbine
+[turbine:rotating_engine] noun · C1
+  gloss: a machine with a wheel turned by water, steam or gas to make power
+  definition: a machine whose wheel is spun by water, steam or gas to produce power
+  example: The power plant uses a huge turbine driven by steam.
+  tr: türbin
+  de: Turbine  <- CHECK
+
+## WORD: turbulence
+[turbulence:rough_air_or_water] noun · B1
+  gloss: irregular, violent movement of air or water
+  definition: strong, uneven movement of air or water
+  example: The plane shook because of turbulence during the flight.
+  tr: türbülans
+  de: Turbulenzen  <- CHECK
+[turbulence:unstable_conflict] noun · B2
+  gloss: a state of confusion, disorder or violent change
+  definition: a state of great confusion, disorder or sudden violent change
+  example: The country went through years of political turbulence after the war.
+  tr: çalkantı   | alternatives: kargaşa
+  de: Wirren   | alternatives: Turbulenzen / Unruhen  <- CHECK
+
+## WORD: turbulent
+[turbulent:stormy_air_water] adjective · B2
+  gloss: moving violently and unevenly, of air or water
+  definition: moving in a wild, uneven way, like stormy air or water
+  example: The small boat struggled through the turbulent sea.
+  tr: çalkantılı   | alternatives: dalgalı / fırtınalı
+  de: turbulent   | alternatives: stürmisch / aufgewühlt  <- CHECK
+
+## WORD: turkey
+[turkey:bird] noun · A1
+  gloss: a large bird kept for its meat
+  definition: a large farm bird that people eat
+  example: The turkey walked around the farm all morning.
+  tr: hindi
+  de: Truthahn   | alternatives: Pute  <- CHECK
+[turkey:country] noun · A1
+  gloss: the country officially called the Republic of Türkiye
+  definition: a country between Europe and Asia
+  example: We visited Turkey during our summer holiday.
+  tr: Türkiye
+  de: Türkei  <- CHECK
+
+## WORD: turn
+[turn:rotate] verb · A1
+  gloss: to move around a centre point, or make something do this
+  definition: to move around a point, or make something do this
+  example: Please turn the key to open the door.
+  tr: çevirmek   | alternatives: döndürmek
+  de: drehen  <- CHECK
+[turn:opportunity] noun · A1
+  gloss: the time when you can or must do something
+  definition: the time when it is your chance to do something
+  example: It is your turn to choose a game.
+  tr: sıra
+  de: Reihe   | alternatives: Zug  <- CHECK
+[turn:become] verb · A2
+  gloss: to change and become something different
+  definition: to change into a different state or condition
+  example: The sky turned dark before the rain started.
+  tr: olmak   | alternatives: dönmek / dönüşmek / haline gelmek
+  de: werden  <- CHECK
+[turn:change_direction] verb · A2
+  gloss: to change direction or go to one side
+  definition: to move in a different direction or toward one side
+  example: Turn left at the next street to reach the park.
+  tr: dönmek   | alternatives: sapmak
+  de: abbiegen  <- CHECK
+
+## WORD: turning
+[turning:road_junction] noun · B1
+  gloss: a place where a road branches off or changes direction
+  definition: a place where one road leaves another or changes direction
+  example: Slow down and take the next turning on your left.
+  tr: sapak   | alternatives: dönemeç / kavşak
+  de: Abzweigung   | alternatives: Abzweig  <- CHECK
+[turning:rotation] noun · B1
+  gloss: the act of moving around an axis or changing direction
+  definition: the act of moving around a central point or changing direction
+  example: The slow turning of the wheel made me feel dizzy.
+  tr: dönme   | alternatives: dönüş / döndürme
+  de: Drehung  <- CHECK
+
+## WORD: turtle
+[turtle:reptile] noun · A2
+  gloss: a slow animal with a hard shell on its back
+  definition: a slow animal with a hard shell on its back
+  example: The turtle walked slowly across the warm sand.
+  tr: kaplumbağa
+  de: Schildkröte  <- CHECK
+
+## WORD: tutor
+[tutor:private_teacher] noun · B2
+  gloss: a person who teaches one student or a small group
+  definition: a person who gives extra lessons to one learner or a small group
+  example: I meet my tutor online every Wednesday evening.
+  tr: özel öğretmen
+  de: Nachhilfelehrer   | alternatives: Tutor  <- CHECK
+
+## WORD: twelve
+[twelve:number_12] numeral · A1
+  gloss: the number 12
+  definition: the number that comes after eleven
+  example: There are twelve months in a year.
+  tr: on iki
+  de: zwölf  <- CHECK
+
+## WORD: twentieth
+[twentieth:ordinal_number] adjective · A2
+  gloss: coming after the nineteenth in a series
+  definition: coming after number nineteen in a series
+  example: Her birthday is on the twentieth day of May.
+  tr: yirminci
+  de: zwanzigste  <- CHECK
+
+## WORD: twenty
+[twenty:number_20] numeral · A1
+  gloss: the number 20
+  definition: the number made by adding ten to ten
+  example: There are twenty students in our class today.
+  tr: yirmi
+  de: zwanzig  <- CHECK
+
+## WORD: twice
+[twice:two_times] adverb · A2
+  gloss: two times; on two occasions
+  definition: two times, or on two separate occasions
+  example: I have visited that museum twice this year.
+  tr: iki kez   | alternatives: iki defa
+  de: zweimal  <- CHECK
+[twice:double_amount] adverb · A2
+  gloss: by two times as much; doubled in amount
+  definition: in an amount that is double the original amount
+  example: This recipe makes twice as much soup as before.
+  tr: iki kat
+  de: doppelt so viel   | alternatives: zweimal so viel  <- CHECK
+
+## WORD: twin
+[twin:sibling] noun · B1
+  gloss: one of two children born to the same mother at the same time
+  definition: one of two children born to the same mother at the same time
+  example: My twin and I look exactly the same.
+  tr: ikiz
+  de: Zwilling  <- CHECK
+[twin:matching_pair] noun · B2
+  gloss: one of two things that are the same or very similar
+  definition: one of two things that are exactly the same or very similar
+  example: This vase is the twin of the one in the museum.
+  tr: eş
+  de: Zwilling   | alternatives: Gegenstück / Pendant  <- CHECK
+
+## WORD: twinkle
+[twinkle:shining_light] noun · B2
+  gloss: a light that shines with small quick flashes
+  definition: a light that shines with small, quick flashes
+  example: We could see the twinkle of lights across the bay.
+  tr: parıltı   | alternatives: pırıltı
+  de: Funkeln  <- CHECK
+
+## WORD: twist
+[twist:turn_around] verb · B1
+  gloss: to turn something around itself or bend it out of shape
+  definition: to turn something around itself or bend it into a different shape
+  example: Twist the lid firmly until the jar opens.
+  tr: çevirmek   | alternatives: bükmek / döndürmek
+  de: drehen   | alternatives: verdrehen  <- CHECK
+[twist:sudden_turn] noun · B1
+  gloss: an unexpected change in direction or in a story or situation
+  definition: a surprising change in what happens or where something goes
+  example: The story has a strange twist at the very end.
+  tr: beklenmedik gelişme
+  de: Wendung   | alternatives: Drehung  <- CHECK
+[twist:twisting_movement] noun · B1
+  gloss: a turning or bending movement of the body
+  definition: a movement in which the body turns or bends
+  example: She added a quick twist to her dance routine.
+  tr: dönüş   | alternatives: kıvrılma / bükülme
+  de: Drehung  <- CHECK
+
+## WORD: twisted
+[twisted:bent_out_of_shape] adjective · B2
+  gloss: bent or turned out of its normal shape
+  definition: bent away from its usual shape
+  example: The metal handle was twisted after the heavy door fell.
+  tr: eğrilmiş   | alternatives: bükülmüş / eğilmiş / çarpılmış
+  de: verbogen   | alternatives: verdreht  <- CHECK
+[twisted:strange_mind] adjective · B2
+  gloss: strange or unpleasantly unusual in a person's mind
+  definition: having thoughts that are cruel or disturbingly unusual
+  example: His twisted sense of humor made the dinner awkward.
+  tr: çarpık   | alternatives: bozuk
+  de: verdreht   | alternatives: krank / abartig / pervers  <- CHECK
+
+## WORD: two
+[two:number_2] numeral · A1
+  gloss: the number equal to one plus one
+  definition: the number that comes after one
+  example: I have two brothers and one sister.
+  tr: iki
+  de: zwei  <- CHECK
+
+## WORD: type
+[type:kind_sort] noun · A1
+  gloss: a group or class of people or things with shared features
+  definition: a group of people or things that share the same features
+  example: This type of plant grows well in dry soil.
+  tr: tür   | alternatives: çeşit / tip
+  de: Art   | alternatives: Sorte / Typ  <- CHECK
+[type:write_with_keyboard] verb · A2
+  gloss: to write words using a keyboard or keypad
+  definition: to write words using keys on a computer or phone
+  example: Please type your email address before you continue.
+  tr: yazmak   | alternatives: klavyeyle yazmak / tuşlamak
+  de: tippen   | alternatives: eingeben  <- CHECK
+
+## WORD: typhoid
+[typhoid:disease] noun · B2
+  gloss: a serious infectious disease spread by dirty food or water
+  definition: a serious illness that can spread through unsafe food or drinking water
+  example: The clinic tested travelers for typhoid before their trip.
+  tr: tifo
+  de: Typhus  <- CHECK
+
+## WORD: typhoon
+[typhoon:tropical_cyclone] noun · B1
+  gloss: a powerful tropical storm that forms in the western Pacific Ocean
+  definition: a very strong storm with heavy rain that forms over the western Pacific
+  example: The typhoon destroyed many houses along the coast last night.
+  tr: tayfun
+  de: Taifun  <- CHECK
+
+## WORD: typical
+[typical:usual_representative] adjective · B1
+  gloss: having the usual features of a person or thing
+  definition: showing features that are common for a particular kind of person or thing
+  example: Rainy mornings are typical here in November.
+  tr: tipik   | alternatives: alışılmış
+  de: typisch  <- CHECK
+
+## WORD: typically
+[typically:usually] adverb · B1
+  gloss: in most cases; usually
+  definition: in most situations or on most occasions
+  example: The shop typically closes early on Sundays.
+  tr: genellikle   | alternatives: çoğunlukla
+  de: normalerweise   | alternatives: gewöhnlich  <- CHECK
+[typically:characteristically] adverb · B1
+  gloss: in a way that is typical of someone or something
+  definition: in a way that shows the qualities people expect from someone or something
+  example: He responded typically, with a joke and a shrug.
+  tr: tipik olarak   | alternatives: karakteristik olarak
+  de: typischerweise  <- CHECK
+
+## WORD: tyranny
+[tyranny:cruel_rule] noun · B2
+  gloss: cruel and unjust use of power by a ruler or government
+  definition: the cruel, unfair control of people by a leader
+  example: The people protested against tyranny for many years.
+  tr: zorbalık   | alternatives: tiranlık
+  de: Tyrannei   | alternatives: Willkürherrschaft  <- CHECK
+
+## WORD: tyrant
+[tyrant:cruel_ruler] noun · B2
+  gloss: a ruler who uses power in a cruel and unfair way
+  definition: a ruler who treats people harshly and denies them fair rights
+  example: The tyrant banned peaceful protests and silenced the newspapers.
+  tr: tiran   | alternatives: zorba / zalim hükümdar
+  de: Tyrann   | alternatives: Despot  <- CHECK
+[tyrant:controlling_person] noun · B2
+  gloss: a person who controls others in a cruel or unfair way
+  definition: a person who controls others in a cruel or unfair way
+  example: The new manager acted like a tyrant, ignoring everyone's ideas.
+  tr: zorba   | alternatives: zalim / despot
+  de: Tyrann   | alternatives: Despot  <- CHECK
+
+## WORD: ugly
+[ugly:unattractive] adjective · A1
+  gloss: unpleasant to look at; not beautiful
+  definition: not nice to look at
+  example: That old chair looks ugly beside the new sofa.
+  tr: çirkin
+  de: hässlich  <- CHECK
+
+## WORD: ultimate
+[ultimate:final] adjective · B2
+  gloss: happening at the end; final or last
+  definition: coming at the very end, after everything else
+  example: The ultimate decision will be made after all the interviews.
+  tr: nihai   | alternatives: son
+  de: endgültig   | alternatives: abschließend  <- CHECK
+[ultimate:greatest] adjective · B2
+  gloss: the best or greatest of its kind
+  definition: the best or most important among things of the same type
+  example: For our team, winning the cup was the ultimate reward.
+  tr: en büyük
+  de: größte   | alternatives: höchste / beste / ultimativ  <- CHECK
+
+## WORD: ultimately
+[ultimately:in_the_end] adverb · B2
+  gloss: finally, after everything else has happened
+  definition: finally, after everything else has happened
+  example: After many delays, the train ultimately arrived two hours late.
+  tr: sonunda
+  de: letztlich   | alternatives: schließlich / am Ende  <- CHECK
+[ultimately:fundamentally] adverb · B2
+  gloss: in the most basic or important way
+  definition: in the most basic or important way
+  example: The plan is ultimately about helping people live better.
+  tr: temelde   | alternatives: özünde
+  de: im Grunde   | alternatives: letztlich  <- CHECK
+
+## WORD: umbrella
+[umbrella:rain_cover] noun · A1
+  gloss: a folding cover you hold over you in the rain
+  definition: a thing you hold over your head when it rains
+  example: Take an umbrella; it is raining outside.
+  tr: şemsiye
+  de: Regenschirm   | alternatives: Schirm  <- CHECK
+[umbrella:covering_group] noun · B2
+  gloss: a single group or system covering many things
+  definition: a single system or group that includes many different things
+  example: The agency works under one umbrella with several local offices.
+  tr: çatı   | alternatives: şemsiye
+  de: Dach   | alternatives: Schirm  <- CHECK
+
+## WORD: unable
+[unable:not_able] adjective · B1
+  gloss: not able to do something
+  definition: not having the skill or chance to do something
+  example: She was unable to attend the meeting yesterday.
+  tr: yapamayan   | alternatives: gücü yetmeyen
+  de: nicht in der Lage   | alternatives: unfähig  <- CHECK
+
+## WORD: unacceptable
+[unacceptable:not_acceptable] adjective · B2
+  gloss: too bad to be allowed or tolerated
+  definition: too bad to be allowed or tolerated
+  example: The teacher said that kind of behavior is completely unacceptable.
+  tr: kabul edilemez   | alternatives: hoş görülemez
+  de: inakzeptabel   | alternatives: unakzeptabel / untragbar  <- CHECK
+
+## WORD: unafraid
+[unafraid:not_frightened] adjective · B1
+  gloss: not feeling fear; not scared of something
+  definition: not feeling fear or worry about something
+  example: She walked home alone at night, completely unafraid.
+  tr: korkusuz
+  de: furchtlos   | alternatives: unerschrocken  <- CHECK
+
+## WORD: unashamedly
+[unashamedly:without_shame] adverb · B2
+  gloss: in a way that shows no shame or embarrassment
+  definition: in a way that shows no embarrassment about something
+  example: She unashamedly told everyone about her mistake.
+  tr: utanmadan   | alternatives: çekinmeden
+  de: schamlos   | alternatives: ohne Scham  <- CHECK
+
+## WORD: unattractive
+[unattractive:not_good_looking] adjective · B2
+  gloss: Not pleasant to look at; lacking beauty.
+  definition: not pleasant to look at because of how it looks
+  example: The building looked unattractive beside the newly painted houses.
+  tr: çirkin
+  de: unattraktiv   | alternatives: hässlich  <- CHECK
+[unattractive:not_appealing] adjective · B2
+  gloss: Not interesting or desirable as an idea, offer, or choice.
+  definition: not interesting or desirable as an idea or choice
+  example: The job offer seemed unattractive because the pay was low.
+  tr: cazip olmayan   | alternatives: çekici olmayan
+  de: wenig verlockend   | alternatives: unattraktiv  <- CHECK
+
+## WORD: unauthorized
+[unauthorized:not_permitted] adjective · B2
+  gloss: not having official permission or approval
+  definition: not allowed by the people in charge
+  example: The guard stopped unauthorized visitors at the staff entrance.
+  tr: izinsiz   | alternatives: yetkisiz
+  de: unbefugt  <- CHECK
+
+## WORD: unavailable
+[unavailable:not_accessible] adjective · B2
+  gloss: not able to be used, obtained, or reached
+  definition: not possible to use, obtain, or reach
+  example: This item is currently unavailable in our online store.
+  tr: mevcut değil   | alternatives: erişilemez / ulaşılamaz / temin edilemez
+  de: nicht verfügbar   | alternatives: nicht erhältlich / nicht zugänglich  <- CHECK
+[unavailable:not_free_to_meet] adjective · B2
+  gloss: not free to see someone or do something
+  definition: not able to meet someone or take part at a particular time
+  example: I'm unavailable this afternoon, but I can meet tomorrow.
+  tr: müsait değil
+  de: verhindert   | alternatives: nicht verfügbar  <- CHECK
+
+## WORD: unaware
+[unaware:not_knowing] adjective · B2
+  gloss: not knowing about something; not realizing a fact
+  definition: not having information about something or a fact
+  example: She was unaware that the meeting had moved online.
+  tr: habersiz   | alternatives: farkında olmayan
+  de: sich nicht bewusst   | alternatives: ahnungslos / unwissend  <- CHECK
+
+## WORD: unbearable
+[unbearable:unbearable] adjective · B2
+  gloss: too unpleasant, painful, or difficult to endure
+  definition: so bad or painful that you cannot continue to accept it
+  example: The heat in the small room became unbearable by midday.
+  tr: dayanılmaz   | alternatives: çekilmez
+  de: unerträglich  <- CHECK
+
+## WORD: unbeatable
+[unbeatable:cannot_be_defeated] adjective · B2
+  gloss: impossible to defeat or beat in a contest
+  definition: so strong that no one can win against it in a contest
+  example: Their team looked unbeatable after winning every match this season.
+  tr: yenilmez   | alternatives: mağlup edilemez
+  de: unschlagbar   | alternatives: unbesiegbar  <- CHECK
+[unbeatable:extremely_good] adjective · B2
+  gloss: extremely good; impossible to improve on
+  definition: so good that nothing could be better
+  example: The hotel offered unbeatable service during our stay.
+  tr: eşsiz   | alternatives: kusursuz
+  de: unschlagbar   | alternatives: unübertroffen  <- CHECK
+
+## WORD: unbelievable
+[unbelievable:hard_to_believe] adjective · B1
+  gloss: too strange or surprising to be believed
+  definition: so surprising that it seems impossible to be true
+  example: He said he had won the lottery twice, which was unbelievable.
+  tr: inanılmaz
+  de: unglaublich  <- CHECK
+[unbelievable:amazing] adjective · B1
+  gloss: extremely good or impressive
+  definition: extremely good or impressive
+  example: Our team played an unbelievable game and won easily.
+  tr: inanılmaz
+  de: unglaublich   | alternatives: fantastisch  <- CHECK
+
+## WORD: uncertain
+[uncertain:not_sure] adjective · A2
+  gloss: not sure or not knowing what will happen
+  definition: not sure about something or what will happen
+  example: I am uncertain about the test results.
+  tr: emin olmayan   | alternatives: kararsız
+  de: unsicher   | alternatives: ungewiss  <- CHECK
+[uncertain:not_definite] adjective · B1
+  gloss: not decided or not fixed; likely to change
+  definition: not fixed and may still change
+  example: The date is uncertain, so we may need to change our plans.
+  tr: belirsiz   | alternatives: kesin olmayan
+  de: ungewiss   | alternatives: unsicher  <- CHECK
+
+## WORD: uncertainty
+[uncertainty:lack_of_certainty] noun · B1
+  gloss: the state of not knowing or not being sure
+  definition: a feeling of not knowing what will happen
+  example: There is some uncertainty about the meeting time.
+  tr: belirsizlik   | alternatives: kararsızlık
+  de: Unsicherheit   | alternatives: Ungewissheit  <- CHECK
+
+## WORD: unchanged
+[unchanged:not_altered] adjective · B2
+  gloss: staying the same; not changed or different
+  definition: remaining as it was before
+  example: The schedule remained unchanged after the meeting.
+  tr: değişmemiş
+  de: unverändert  <- CHECK
+
+## WORD: uncharacteristic
+[uncharacteristic:not_typical] adjective · B2
+  gloss: not typical of a person's usual behaviour or character
+  definition: not usual for someone and unlike how they normally behave
+  example: His uncharacteristic outburst surprised everyone at the staff meeting.
+  tr: alışılmadık
+  de: untypisch   | alternatives: ungewöhnlich  <- CHECK
+
+## WORD: uncle
+[uncle:parent_uncle] noun · A1
+  gloss: the brother of your parent or the husband of your parent's sister
+  definition: your mother's or father's brother, or the man married to their sister
+  example: My uncle is visiting us this weekend.
+  tr: amca/dayı/enişte
+  de: Onkel  <- CHECK
+
+## WORD: unclear
+[unclear:not_understandable] adjective · B1
+  gloss: not easy to understand or be sure about
+  definition: hard to understand or not easy to be sure about
+  example: His instructions were unclear, so I asked him again.
+  tr: anlaşılmaz   | alternatives: belirsiz / net olmayan
+  de: unklar   | alternatives: unverständlich  <- CHECK
+[unclear:not_certain] adjective · B1
+  gloss: not certain or not known for sure
+  definition: not known for sure or not yet decided
+  example: The weather forecast is unclear, so we may stay home.
+  tr: belirsiz   | alternatives: net olmayan
+  de: unklar   | alternatives: unsicher / ungewiss  <- CHECK
+
+## WORD: unclearly
+[unclearly:not_clearly] adverb · B2
+  gloss: in a way that is not clear or easy to understand
+  definition: in a way that is difficult to see, hear, or understand
+  example: The radio signal came through unclearly during the storm.
+  tr: belirsizce   | alternatives: net olmayan biçimde / anlaşılmaz biçimde
+  de: undeutlich   | alternatives: unklar  <- CHECK
+
+## WORD: uncomfortable
+[uncomfortable:feeling_uneasy] adjective · A2
+  gloss: feeling anxious, embarrassed or uneasy
+  definition: feeling worried, shy or slightly embarrassed about something
+  example: She felt uncomfortable when everyone looked at her.
+  tr: rahatsız   | alternatives: huzursuz
+  de: unwohl   | alternatives: verlegen  <- CHECK
+[uncomfortable:not_comfortable] adjective · A2
+  gloss: causing physical discomfort or not pleasant to sit, wear, or use
+  definition: causing pain or making it hard to sit, wear, or use
+  example: These shoes feel uncomfortable after a long walk.
+  tr: rahatsız   | alternatives: konforsuz
+  de: unbequem  <- CHECK
+
+## WORD: uncomfortably
+[uncomfortably:physically_uneasy] adverb · B2
+  gloss: in a way that feels physically uneasy or awkward
+  definition: in a way that causes pain, pressure, or strain in the body
+  example: The tight shoes pressed uncomfortably against my feet during the long walk.
+  tr: rahatsız bir şekilde   | alternatives: rahatsız edici biçimde
+  de: unangenehm   | alternatives: unbequem  <- CHECK
+[uncomfortably:emotionally_awkward] adverb · B2
+  gloss: in a way that shows embarrassment or unease
+  definition: in a way that shows embarrassment or nervousness
+  example: She laughed uncomfortably when everyone asked about her mistake.
+  tr: huzursuzca   | alternatives: mahcup bir şekilde / gergin bir şekilde / tedirgin bir şekilde
+  de: verlegen   | alternatives: peinlich berührt  <- CHECK
+
+## WORD: uncommon
+[uncommon:not_frequent] adjective · B2
+  gloss: not often found, seen, or happening
+  definition: not often seen or happening; unusual
+  example: Snow in this city is uncommon, even in winter.
+  tr: nadir   | alternatives: seyrek / ender
+  de: selten   | alternatives: ungewöhnlich  <- CHECK
+
+## WORD: unconcerned
+[unconcerned:not_worried] adjective · B2
+  gloss: not worried or anxious about something
+  definition: not worried or anxious about a situation
+  example: She seemed unconcerned about the exam results.
+  tr: kaygısız   | alternatives: endişesiz
+  de: unbesorgt   | alternatives: unbekümmert  <- CHECK
+[unconcerned:not_interested] adjective · B2
+  gloss: not interested in or paying attention to something
+  definition: not paying attention to something or not interested in it
+  example: The students were unconcerned with the speaker and kept chatting.
+  tr: ilgisiz
+  de: uninteressiert   | alternatives: gleichgültig / desinteressiert  <- CHECK
+
+## WORD: unconscious
+[unconscious:not_awake] adjective · B2
+  gloss: not awake or able to respond, especially because of injury or illness
+  definition: not awake and unable to react, often after being hurt or sick
+  example: The patient was unconscious for several minutes after the fall.
+  tr: baygın   | alternatives: bilinci kapalı / kendinde olmayan
+  de: bewusstlos   | alternatives: ohnmächtig  <- CHECK
+[unconscious:not_aware] adjective · B2
+  gloss: not realizing or noticing something
+  definition: not realizing that something is happening or is true
+  example: He was unconscious of how much his words had hurt her.
+  tr: farkında olmayan   | alternatives: habersiz
+  de: sich nicht bewusst   | alternatives: ahnungslos  <- CHECK
+[unconscious:hidden_feelings] adjective · B2
+  gloss: felt or existing without conscious awareness
+  definition: existing in the mind without a person knowing or choosing it
+  example: Her unconscious fear of failure affected every decision.
+  tr: bilinçdışı   | alternatives: bilinçaltı
+  de: unbewusst   | alternatives: unterbewusst  <- CHECK
+
+## WORD: uncontrollable
+[uncontrollable:cannot_be_controlled] adjective · B1
+  gloss: impossible or very difficult to control or manage
+  definition: impossible or very hard to control or manage
+  example: The fire spread quickly and became uncontrollable within minutes.
+  tr: kontrol edilemez
+  de: unkontrollierbar   | alternatives: außer Kontrolle  <- CHECK
+
+## WORD: uncover
+[uncover:reveal_hidden_information] verb · B1
+  gloss: to discover or make known something hidden
+  definition: to find out or tell people about something that was secret
+  example: The police uncovered new facts about the old case.
+  tr: ortaya çıkarmak   | alternatives: açığa çıkarmak
+  de: aufdecken   | alternatives: enthüllen  <- CHECK
+[uncover:remove_covering] verb · B1
+  gloss: to remove a covering from something
+  definition: to take off what is over something
+  example: She uncovered the pot to check the soup.
+  tr: örtüsünü kaldırmak   | alternatives: örtüsünü açmak / açmak / üzerini açmak
+  de: aufdecken   | alternatives: abdecken / freilegen  <- CHECK
+
+## WORD: under
+[under:below] preposition · A1
+  gloss: in a lower position than something, or covered by it
+  definition: in a lower position than something, or covered by it
+  example: The cat is sleeping under the table.
+  tr: altında
+  de: unter  <- CHECK
+[under:less_than] preposition · A2
+  gloss: less than a particular number, age or amount
+  definition: less than a certain number, age or amount
+  example: Children under five can enter the museum for free.
+  tr: altında
+  de: unter  <- CHECK
+
+## WORD: underage
+[underage:too_young_legally] adjective · B1
+  gloss: younger than the legal age for something
+  definition: not old enough by law to do a particular thing
+  example: Underage workers cannot work late in this state.
+  tr: reşit olmayan   | alternatives: yaşı tutmayan
+  de: minderjährig  <- CHECK
+
+## WORD: underestimate
+[underestimate:guess_too_low] verb · B2
+  gloss: to think something is smaller or less than it really is
+  definition: to think something is smaller or less than it really is
+  example: We underestimated the time needed to finish the project.
+  tr: eksik tahmin etmek   | alternatives: azımsamak / küçümsemek
+  de: unterschätzen  <- CHECK
+[underestimate:not_appreciate] verb · B2
+  gloss: to not recognize how good or capable someone is
+  definition: to not see how good or able someone really is
+  example: Her teachers underestimated her until she won the science prize.
+  tr: küçümsemek   | alternatives: hafife almak
+  de: unterschätzen  <- CHECK
+
+## WORD: undergo
+[undergo:experience_change] verb · B1
+  gloss: to experience something, especially a change or treatment
+  definition: to have a process or treatment happen to you
+  example: The old bridge will undergo repairs next month.
+  tr: geçirmek   | alternatives: maruz kalmak
+  de: durchlaufen   | alternatives: erfahren  <- CHECK
+
+## WORD: undergraduate
+[undergraduate:university_student] noun · B2
+  gloss: a student at a university who has not yet got a degree
+  definition: a university student who has not yet received a degree
+  example: She is an undergraduate studying history at a large university.
+  tr: lisans öğrencisi   | alternatives: üniversite öğrencisi
+  de: Student  <- CHECK
+
+## WORD: underground
+[underground:below_ground] adjective · B2
+  gloss: located or happening beneath the ground or surface
+  definition: located or happening below the surface of the earth
+  example: The city has an underground train system that is very fast.
+  tr: yeraltı
+  de: unterirdisch  <- CHECK
+[underground:secret_resistance] adjective · B2
+  gloss: secret, especially because illegal or opposed to authority
+  definition: secret and against those in power, so kept hidden
+  example: The group ran an underground newspaper during the war.
+  tr: gizli   | alternatives: yeraltı
+  de: geheim   | alternatives: illegal / konspirativ  <- CHECK
+[underground:beneath_surface] adverb · B2
+  gloss: under the ground or under the surface
+  definition: in a space covered by soil, rock, or another material
+  example: The old pipes run underground beneath the busy street.
+  tr: yer altında
+  de: unterirdisch   | alternatives: unter der Erde  <- CHECK
+[underground:alternative_culture] adjective · B2
+  gloss: outside the mainstream, especially in music or art
+  definition: relating to music or art that is not widely popular or accepted
+  example: We found an underground band playing in a tiny café.
+  tr: alternatif   | alternatives: yeraltı
+  de: alternativ  <- CHECK
+
+## WORD: underlie
+[underlie:be_the_basis] verb · C1
+  gloss: to be the real cause or basis of something
+  definition: to be the hidden reason or main idea behind something
+  example: Trust and respect underlie the team's success.
+  tr: temelini oluşturmak
+  de: zugrunde liegen   | alternatives: die Grundlage bilden  <- CHECK
+
+## WORD: underline
+[underline:draw_line_under] verb · B1
+  gloss: to draw a line beneath something or emphasize it
+  definition: to make a straight mark beneath a word or phrase
+  example: Please underline the correct answer on your test paper.
+  tr: altını çizmek
+  de: unterstreichen  <- CHECK
+[underline:emphasize] verb · B2
+  gloss: to show that something is important
+  definition: to show that something is especially important
+  example: The report underlines the need for more teachers.
+  tr: vurgulamak   | alternatives: altını çizmek
+  de: unterstreichen   | alternatives: betonen / hervorheben  <- CHECK
+[underline:line_mark] noun · B1
+  gloss: a line drawn under written words
+  definition: a mark made below written words to draw attention to them
+  example: Please add a red underline beneath the title.
+  tr: alt çizgi
+  de: Unterstreichung  <- CHECK
+
+## WORD: undermine
+[undermine:weaken_gradually] verb · C1
+  gloss: to gradually make something or someone weaker
+  definition: to slowly reduce the strength or effectiveness of someone or something
+  example: Constant criticism can undermine a team's confidence over time.
+  tr: zayıflatmak   | alternatives: aşındırmak
+  de: untergraben   | alternatives: schwächen  <- CHECK
+
+## WORD: underneath
+[underneath:below] preposition · B1
+  gloss: in or to a position directly below something
+  definition: in or to a position directly below something
+  example: The cat is hiding underneath the kitchen table.
+  tr: altında
+  de: unter   | alternatives: unterhalb  <- CHECK
+
+## WORD: underpants
+[underpants:underwear_garment] noun · A2
+  gloss: a piece of underwear worn below the waist
+  definition: a garment worn next to the skin around the lower body
+  example: He packed clean socks and a pair of underpants for the trip.
+  tr: külot   | alternatives: don
+  de: Unterhose  <- CHECK
+
+## WORD: undersea
+[undersea:below_sea_surface] adjective · B2
+  gloss: located or happening below the surface of the sea
+  definition: located or happening below the surface of the ocean
+  example: Scientists discovered an undersea mountain taller than any on land.
+  tr: denizaltı
+  de: unterseeisch   | alternatives: Unterwasser-  <- CHECK
+
+## WORD: understand
+[understand:comprehend] verb · A2
+  gloss: to know the meaning of something or how it works
+  definition: to know what something means or how it works
+  example: I understand the game better after playing it twice.
+  tr: anlamak   | alternatives: kavramak
+  de: verstehen  <- CHECK
+[understand:believe] verb · B1
+  gloss: to believe or think something is true from information
+  definition: to believe something is true based on what you have heard or learned
+  example: We understand the meeting has been moved to Friday.
+  tr: anlamak   | alternatives: sanmak / düşünmek
+  de: annehmen   | alternatives: davon ausgehen  <- CHECK
+[understand:interpret] verb · B2
+  gloss: to believe someone or something has a particular meaning
+  definition: to think that words or actions mean a particular thing
+  example: I understood her silence as a sign of anger.
+  tr: anlamak   | alternatives: yorumlamak
+  de: auffassen   | alternatives: deuten / interpretieren  <- CHECK
+
+## WORD: understandable
+[understandable:easy_to_comprehend] adjective · B2
+  gloss: clear enough to be understood
+  definition: clear and easy to follow or make sense of
+  example: Her explanation was understandable, even to the new students.
+  tr: anlaşılır   | alternatives: anlaşılabilir / açık
+  de: verständlich   | alternatives: begreiflich / nachvollziehbar  <- CHECK
+
+## WORD: understanding
+[understanding:comprehension] noun · B2
+  gloss: the ability to understand something or know what it means
+  definition: the ability to grasp the meaning or workings of something
+  example: Her understanding of the problem helped the whole team.
+  tr: anlayış   | alternatives: kavrayış
+  de: Verständnis  <- CHECK
+[understanding:sympathetic] adjective · B2
+  gloss: kind and patient because you understand others' feelings
+  definition: kind and patient toward people because you know how they feel
+  example: Her manager was understanding when she needed time off.
+  tr: anlayışlı   | alternatives: hoşgörülü
+  de: verständnisvoll   | alternatives: einfühlsam / nachsichtig  <- CHECK
+
+## WORD: undertake
+[undertake:agree_to_do] verb · B2
+  gloss: to agree to do a task or job
+  definition: to agree to do a particular task or piece of work
+  example: The team will undertake the repairs during the summer break.
+  tr: üstlenmek
+  de: übernehmen   | alternatives: ausführen  <- CHECK
+[undertake:promise_formally] verb · B2
+  gloss: to promise formally that you will do something
+  definition: to make a formal promise that you will do something
+  example: In the contract, we undertake to protect your information.
+  tr: taahhüt etmek
+  de: sich verpflichten  <- CHECK
+
+## WORD: underwater
+[underwater:below_water_surface] adjective · A2
+  gloss: situated or happening below the surface of water
+  definition: situated or happening beneath the surface of a lake or sea
+  example: We took underwater photos of the colorful fish.
+  tr: sualtı   | alternatives: su altı
+  de: Unterwasser-  <- CHECK
+[underwater:beneath_the_water] adverb · B2
+  gloss: beneath the surface of the water
+  definition: below the surface of a body of water
+  example: The divers swam underwater for nearly an hour.
+  tr: suyun altında   | alternatives: sualtında
+  de: unter Wasser  <- CHECK
+
+## WORD: underway
+[underway:in_progress] adjective · B2
+  gloss: already started and happening now
+  definition: already started and continuing now
+  example: With the repairs underway, we stayed at a hotel.
+  tr: devam eden   | alternatives: sürmekte
+  de: im Gange  <- CHECK
+
+## WORD: underwear
+[underwear:clothing_worn_under] noun · A2
+  gloss: clothes worn under other clothes, next to the skin
+  definition: clothes that you wear next to your skin, below other clothes
+  example: He packed clean underwear for the trip.
+  tr: iç çamaşırı
+  de: Unterwäsche  <- CHECK
+
+## WORD: undo
+[undo:reverse_action] verb · B1
+  gloss: to cancel the effect of something done earlier
+  definition: to make something return to how it was before
+  example: I deleted the file, then undid the change.
+  tr: geri almak   | alternatives: iptal etmek
+  de: rückgängig machen   | alternatives: aufheben  <- CHECK
+[undo:unfasten] verb · A2
+  gloss: to open or untie something that is fastened
+  definition: to open something that is tied or fastened
+  example: Please undo the top button of your shirt.
+  tr: çözmek   | alternatives: açmak
+  de: aufmachen   | alternatives: öffnen  <- CHECK
+
+## WORD: undoubtedly
+[undoubtedly:certainly] adverb · B2
+  gloss: without any doubt; certainly
+  definition: used to show that you are completely sure something is true
+  example: She is undoubtedly the best player on our team.
+  tr: kuşkusuz   | alternatives: şüphesiz
+  de: zweifellos   | alternatives: ohne Zweifel / unzweifelhaft  <- CHECK
+
+## WORD: undreamed
+[undreamed:not_imagined] adjective · B2
+  gloss: not previously imagined or expected; beyond what was thought possible
+  definition: greater or more surprising than anyone had thought possible
+  example: Their small company achieved success undreamed of ten years ago.
+  tr: umulmadık   | alternatives: beklenmedik / hayal edilmemiş
+  de: ungeahnt   | alternatives: unvorstellbar  <- CHECK
+
+## WORD: undress
+[undress:take_off_clothes] verb · B1
+  gloss: to take off your clothes
+  definition: to take off all your clothes
+  example: She went upstairs to undress before her shower.
+  tr: soyunmak
+  de: sich ausziehen   | alternatives: ausziehen  <- CHECK
+
+## WORD: undressed
+[undressed:not_wearing_clothes] adjective · B2
+  gloss: not wearing any clothes; naked
+  definition: not wearing any clothes at all
+  example: The child ran through the house completely undressed after his bath.
+  tr: çıplak
+  de: nackt   | alternatives: unbekleidet  <- CHECK
+
+## WORD: unease
+[unease:anxiety_worry] noun · B2
+  gloss: a feeling of worry or slight anxiety
+  definition: a feeling of worry or slight anxiety
+  example: She felt a growing unease as the meeting went on.
+  tr: huzursuzluk   | alternatives: endişe / kaygı
+  de: Unbehagen  <- CHECK
+
+## WORD: uneasily
+[uneasily:uneasily] adverb · B2
+  gloss: in a worried, nervous, or uncomfortable way
+  definition: in a worried or nervous way
+  example: She shifted uneasily in her chair during the interview.
+  tr: huzursuzca   | alternatives: endişeyle / tedirginlikle
+  de: unruhig   | alternatives: unbehaglich / nervös  <- CHECK
+
+## WORD: uneasy
+[uneasy:anxious] adjective · B2
+  gloss: worried or slightly anxious about something
+  definition: feeling worried or a little nervous about something
+  example: She felt uneasy about walking home alone in the dark.
+  tr: endişeli   | alternatives: huzursuz / kaygılı
+  de: unwohl   | alternatives: unbehaglich / besorgt  <- CHECK
+
+## WORD: unemployed
+[unemployed:unemployed] adjective · B1
+  gloss: not having a paid job and wanting and able to work
+  definition: not having a paid job but ready and hoping to find one
+  example: After the factory closed, he was unemployed for six months.
+  tr: işsiz
+  de: arbeitslos  <- CHECK
+
+## WORD: unemployment
+[unemployment:joblessness] noun · B1
+  gloss: the state of having no job and wanting work
+  definition: the state of having no paid work while wanting a job
+  example: Unemployment rose sharply after the factory closed.
+  tr: işsizlik
+  de: Arbeitslosigkeit  <- CHECK
+
+## WORD: unenthusiastic
+[unenthusiastic:not_excited] adjective · B2
+  gloss: not interested in or excited about something
+  definition: not interested in or excited about something
+  example: The students seemed unenthusiastic about the extra homework.
+  tr: isteksiz   | alternatives: hevesli olmayan
+  de: wenig begeistert   | alternatives: lustlos  <- CHECK
+
+## WORD: uneven
+[uneven:not_flat_or_level] adjective · B2
+  gloss: not flat, level, smooth, or regular in shape or surface
+  definition: not flat, smooth, or level on the surface
+  example: The old stone floor was uneven and hard to walk on.
+  tr: engebeli   | alternatives: pürüzlü
+  de: uneben   | alternatives: unregelmäßig / holprig  <- CHECK
+[uneven:not_equal] adjective · B2
+  gloss: not equal or balanced in amount, size, quality, or distribution
+  definition: not the same in size, amount, or quality for everyone
+  example: The teams were uneven, so the game was not exciting.
+  tr: eşitsiz   | alternatives: dengesiz
+  de: ungleich  <- CHECK
+
+## WORD: unexpected
+[unexpected:not_anticipated] adjective · B1
+  gloss: surprising because it was not thought likely to happen
+  definition: surprising because you did not think it would happen
+  example: Her visit was unexpected, so we had no food ready.
+  tr: beklenmedik   | alternatives: umulmadık
+  de: unerwartet   | alternatives: überraschend  <- CHECK
+
+## WORD: unexpectedly
+[unexpectedly:in_surprising_way] adverb · B1
+  gloss: in a way that is surprising and not expected
+  definition: in a way that causes surprise
+  example: She arrived unexpectedly at the party last night.
+  tr: beklenmedik şekilde   | alternatives: beklenmedik bir şekilde / beklenmedik biçimde
+  de: unerwartet   | alternatives: überraschend  <- CHECK
+
+## WORD: unfair
+[unfair:not_just] adjective · A2
+  gloss: not treating people equally or not according to the rules
+  definition: not treating people in the same way or by the rules
+  example: It is unfair that she gets more money than me.
+  tr: adaletsiz   | alternatives: haksız
+  de: ungerecht   | alternatives: unfair  <- CHECK
+
+## WORD: unfairly
+[unfairly:not_justly] adverb · B1
+  gloss: in a way that is not fair or just
+  definition: in a way that gives people less than they deserve
+  example: She was treated unfairly and received no payment for her work.
+  tr: haksızca   | alternatives: adaletsizce
+  de: ungerecht   | alternatives: unfair  <- CHECK
+
+## WORD: unfamiliar
+[unfamiliar:not_known] adjective · B2
+  gloss: not known or recognized; strange to someone
+  definition: not known or seen before by you
+  example: The streets were unfamiliar, so we asked for directions.
+  tr: tanıdık olmayan   | alternatives: yabancı / bilinmeyen
+  de: unbekannt   | alternatives: fremd  <- CHECK
+[unfamiliar:not_experienced] adjective · B2
+  gloss: not having experience or knowledge of something
+  definition: not having done or seen something before, so it feels new
+  example: She was unfamiliar with the new software at first.
+  tr: alışık olmayan   | alternatives: yabancı
+  de: unvertraut   | alternatives: ungewohnt / nicht vertraut  <- CHECK
+
+## WORD: unfashionable
+[unfashionable:not_stylish] adjective · B2
+  gloss: not popular or stylish at a particular time
+  definition: not popular or stylish at a particular time
+  example: Those wide trousers look unfashionable now, so I never wear them.
+  tr: modası geçmiş   | alternatives: demode
+  de: unmodern   | alternatives: unmodisch / altmodisch / aus der Mode  <- CHECK
+
+## WORD: unfinished
+[unfinished:not_completed] adjective · B1
+  gloss: not finished or completed
+  definition: not yet ready because some parts still need work
+  example: We left the painting unfinished and went home.
+  tr: bitmemiş   | alternatives: tamamlanmamış
+  de: unfertig   | alternatives: unvollendet / nicht fertig  <- CHECK
+
+## WORD: unfit
+[unfit:physical_unfitness] adjective · B1
+  gloss: not healthy or strong enough for physical activity
+  definition: not healthy or strong enough to do exercise or demanding physical work
+  example: After months without exercise, he felt unfit during the hike.
+  tr: formdan düşmüş   | alternatives: formda olmayan / kondisyonsuz
+  de: unfit   | alternatives: untrainiert / nicht in Form  <- CHECK
+[unfit:unsuitable] adjective · B1
+  gloss: not suitable or qualified for a particular purpose
+  definition: not right or good enough for a particular job or use
+  example: The old room was unfit for storing food.
+  tr: uygun olmayan   | alternatives: elverişsiz
+  de: ungeeignet   | alternatives: untauglich / nicht geeignet  <- CHECK
+
+## WORD: unfold
+[unfold:open_out] verb · B1
+  gloss: to open something folded so that it lies flat, or become open
+  definition: to make something folded lie flat, or become flat in this way
+  example: She unfolded the map on the kitchen table.
+  tr: açmak   | alternatives: sermek
+  de: entfalten   | alternatives: auseinanderfalten / aufklappen  <- CHECK
+[unfold:develop_happen] verb · B2
+  gloss: to happen or develop gradually over time
+  definition: to happen in stages over a period of time
+  example: The story unfolds slowly as new evidence comes to light.
+  tr: gelişmek   | alternatives: şekillenmek
+  de: sich entwickeln   | alternatives: sich entfalten / sich abspielen  <- CHECK
+
+## WORD: unforeseen
+[unforeseen:not_expected] adjective · B2
+  gloss: not known or expected before it happens
+  definition: not known or expected before it happens
+  example: The storm caused unforeseen problems for the whole team.
+  tr: beklenmedik   | alternatives: öngörülmeyen
+  de: unerwartet   | alternatives: unvorhergesehen  <- CHECK
+
+## WORD: unforgettable
+[unforgettable:unforgettable] adjective · A2
+  gloss: so good or special that you cannot forget it
+  definition: so special that you remember it forever
+  example: Our trip to the mountains was unforgettable.
+  tr: unutulmaz   | alternatives: akılda kalıcı
+  de: unvergesslich  <- CHECK
+
+## WORD: unfortunate
+[unfortunate:unlucky] adjective · B1
+  gloss: having bad luck or happening because of bad luck
+  definition: having bad luck or happening because of bad luck
+  example: She was unfortunate to miss the only bus of the day.
+  tr: şanssız   | alternatives: talihsiz
+  de: unglücklich   | alternatives: vom Pech verfolgt  <- CHECK
+[unfortunate:regrettable] adjective · B1
+  gloss: causing regret or disapproval; a pity
+  definition: making you feel sorry or disappointed that something happened
+  example: It is unfortunate that the game was canceled.
+  tr: üzücü   | alternatives: talihsiz
+  de: bedauerlich   | alternatives: unglücklich  <- CHECK
+
+## WORD: unfortunately
+[unfortunately:sadly_regrettably] adverb · A2
+  gloss: used to say that something is sad or unlucky
+  definition: used to say that something is sad or unlucky
+  example: Unfortunately, the bus left just before we arrived.
+  tr: maalesef   | alternatives: ne yazık ki
+  de: leider   | alternatives: bedauerlicherweise  <- CHECK
+
+## WORD: unfriendly
+[unfriendly:not_kind] adjective · B1
+  gloss: not kind or pleasant towards other people
+  definition: not kind or pleasant towards other people
+  example: Our new neighbor is unfriendly and never says hello.
+  tr: soğuk   | alternatives: mesafeli / kaba
+  de: unfreundlich   | alternatives: abweisend  <- CHECK
+[unfriendly:hostile_place] adjective · B2
+  gloss: not welcoming or favourable to something
+  definition: not welcoming or favorable to something
+  example: The city has an unfriendly attitude toward small businesses.
+  tr: olumsuz   | alternatives: elverişsiz
+  de: ablehnend   | alternatives: unfreundlich / feindlich  <- CHECK
+
+## WORD: ungodly
+[ungodly:unreasonably_extreme] adjective · B2
+  gloss: extremely unreasonable or annoying in amount or degree
+  definition: much greater or worse than is reasonable, often causing annoyance
+  example: The hotel charged an ungodly amount for breakfast.
+  tr: aşırı   | alternatives: fahiş / akıl almaz
+  de: unverschämt   | alternatives: horrend / maßlos  <- CHECK
+
+## WORD: unhappiness
+[unhappiness:unhappiness] noun · B2
+  gloss: the state of feeling sad or not satisfied
+  definition: the state of feeling sad or not satisfied
+  example: Her unhappiness grew after months of working alone.
+  tr: mutsuzluk   | alternatives: üzüntü
+  de: Unzufriedenheit   | alternatives: Traurigkeit / Unglück  <- CHECK
+
+## WORD: unhappy
+[unhappy:sad] adjective · A2
+  gloss: feeling sad or not pleased about something
+  definition: feeling sad or upset about something
+  example: She felt unhappy when her friend moved away.
+  tr: mutsuz   | alternatives: üzgün
+  de: traurig   | alternatives: unglücklich  <- CHECK
+[unhappy:not_satisfied] adjective · B1
+  gloss: not satisfied with something and wanting it changed
+  definition: not pleased with something and wishing it were different
+  example: The team was unhappy with the new work schedule.
+  tr: memnuniyetsiz   | alternatives: hoşnutsuz / rahatsız
+  de: unzufrieden  <- CHECK
+
+## WORD: unhealthy
+[unhealthy:harmful_to_health] adjective · A2
+  gloss: likely to cause illness or bad health
+  definition: likely to make your body sick
+  example: My doctor said these snacks are unhealthy.
+  tr: sağlıksız   | alternatives: zararlı
+  de: ungesund   | alternatives: gesundheitsschädlich  <- CHECK
+
+## WORD: unheard
+[unheard:not_heard] adjective · B1
+  gloss: not heard or listened to by anyone
+  definition: not noticed as a sound by anyone
+  example: The tiny beep went unheard amid the traffic noise.
+  tr: duyulmamış   | alternatives: işitilmemiş
+  de: ungehört   | alternatives: nicht gehört / überhört  <- CHECK
+[unheard:ignored] adjective · B2
+  gloss: not listened to or given attention; ignored
+  definition: not listened to or given attention by other people
+  example: Her warnings about the danger went unheard by the busy crowd.
+  tr: dikkate alınmayan   | alternatives: kulak ardı edilen / göz ardı edilen
+  de: unbeachtet   | alternatives: ungehört / ignoriert  <- CHECK
+
+## WORD: unhelpful
+[unhelpful:not_useful] adjective · B2
+  gloss: not making things easier or better; not useful
+  definition: not making a situation easier or producing a good result
+  example: The map was unhelpful, so we asked a local resident.
+  tr: yararsız   | alternatives: işe yaramaz / faydasız
+  de: nicht hilfreich   | alternatives: unhilfreich  <- CHECK
+
+## WORD: uniform
+[uniform:school_clothing] noun · A2
+  gloss: special clothes worn by members of a school or group
+  definition: special clothes that everyone in a school or group wears
+  example: All the students wear a blue uniform at my school.
+  tr: üniforma
+  de: Uniform  <- CHECK
+[uniform:consistent] adjective · B1
+  gloss: the same in all parts; not varying
+  definition: staying the same in every part or situation
+  example: The bricks were all a uniform color and size.
+  tr: tek tip   | alternatives: tekdüze / aynı
+  de: einheitlich   | alternatives: gleichmäßig  <- CHECK
+
+## WORD: unify
+[unify:make_one] verb · B1
+  gloss: to join separate things or people into one whole
+  definition: to join separate things or people together into one whole
+  example: The new leader promised to unify the two rival groups.
+  tr: birleştirmek   | alternatives: bir araya getirmek
+  de: vereinen   | alternatives: vereinigen / zusammenführen  <- CHECK
+[unify:become_one] verb · B1
+  gloss: to come together and form a single group or whole
+  definition: to come together as a single group or complete thing
+  example: The two clubs unified after years of working together.
+  tr: birleşmek   | alternatives: bütünleşmek
+  de: sich vereinigen   | alternatives: sich zusammenschließen  <- CHECK
+
+## WORD: unimaginable
+[unimaginable:impossible_to_imagine] adjective · B2
+  gloss: impossible to imagine or think of
+  definition: too strange or great for the mind to form a clear picture of
+  example: The team faced unimaginable pressure during the final minutes of the match.
+  tr: hayal edilemez   | alternatives: düşünülemez / akıl almaz
+  de: unvorstellbar  <- CHECK
+
+## WORD: unimaginably
+[unimaginably:beyond_imagination] adverb · B2
+  gloss: to an extremely great degree, beyond what can be imagined
+  definition: in a way that is far beyond what anyone can picture
+  example: The universe is unimaginably large compared to our small planet.
+  tr: akıl almaz derecede   | alternatives: hayal edilemeyecek kadar
+  de: unvorstellbar  <- CHECK
+
+## WORD: unimportant
+[unimportant:not_important] adjective · A2
+  gloss: not important or having little value or effect
+  definition: having little value or effect
+  example: The small mistake was unimportant, so we forgot it.
+  tr: önemsiz
+  de: unwichtig  <- CHECK
+
+## WORD: uninterested
+[uninterested:not_curious] adjective · B1
+  gloss: not wanting to know or learn about something
+  definition: not wanting to find out more about something
+  example: She looked uninterested during the science talk.
+  tr: ilgisiz   | alternatives: meraksız
+  de: desinteressiert  <- CHECK
+
+## WORD: uninteresting
+[uninteresting:not_arousing_interest] adjective · B1
+  gloss: not holding your attention; boring
+  definition: not holding your attention because there is nothing exciting about it
+  example: The film was so uninteresting that I fell asleep.
+  tr: sıkıcı
+  de: uninteressant   | alternatives: langweilig / öde  <- CHECK
+
+## WORD: union
+[union:workers_organization] noun · B1
+  gloss: an organization of workers that protects their rights
+  definition: a group of workers who join together to protect their rights
+  example: The union asked the company for higher pay and safer working conditions.
+  tr: sendika
+  de: Gewerkschaft  <- CHECK
+[union:joining_together] noun · B1
+  gloss: the act of joining two or more things together
+  definition: the act of bringing two or more things together
+  example: The union of these two teams made the project stronger.
+  tr: birleşme   | alternatives: bir araya gelme
+  de: Vereinigung   | alternatives: Zusammenschluss / Verbindung  <- CHECK
+
+## WORD: unique
+[unique:only_one_of_kind] adjective · B1
+  gloss: being the only one of its kind; unlike anything else
+  definition: being the only one of its kind, with nothing else quite like it
+  example: Each artist added a unique design to the shared project.
+  tr: benzersiz   | alternatives: eşsiz / tek
+  de: einzigartig   | alternatives: einmalig  <- CHECK
+
+## WORD: unit
+[unit:single_thing] noun · A2
+  gloss: a single thing or group regarded as one whole
+  definition: one object or group considered as a complete whole
+  example: The family is the basic unit of society.
+  tr: birim   | alternatives: ünite
+  de: Einheit   | alternatives: Ganzes  <- CHECK
+[unit:part_of_course] noun · A2
+  gloss: one section of a textbook or course
+  definition: one part of a book or course that you study
+  example: We finished unit four and started the next one today.
+  tr: ünite   | alternatives: bölüm
+  de: Lektion   | alternatives: Einheit / Kapitel  <- CHECK
+
+## WORD: unite
+[unite:join_together] verb · B1
+  gloss: to join together to form one group or whole
+  definition: to come together and form one group or whole
+  example: The two teams united to fight for better pay.
+  tr: birleşmek   | alternatives: bir araya gelmek
+  de: sich vereinen   | alternatives: vereinigen  <- CHECK
+
+## WORD: united
+[united:joined_together] adjective · B2
+  gloss: joined together as one group or whole
+  definition: joined together to form a single group or whole
+  example: The two companies remained united after the difficult merger.
+  tr: birleşmiş
+  de: vereint   | alternatives: zusammengeschlossen  <- CHECK
+[united:in_agreement] adjective · B2
+  gloss: in agreement and acting together
+  definition: in agreement and working together as one group
+  example: The two parties remained united despite their different opinions.
+  tr: birlik içinde   | alternatives: kenetlenmiş / birleşmiş
+  de: einig   | alternatives: geschlossen / vereint  <- CHECK
+
+## WORD: unity
+[unity:togetherness] noun · B2
+  gloss: the state of being joined together as one, in agreement
+  definition: a state in which people cooperate and share common aims
+  example: The team showed unity during the difficult negotiations.
+  tr: birlik
+  de: Einigkeit   | alternatives: Zusammenhalt  <- CHECK
+
+## WORD: universal
+[universal:applying_to_all] adjective · B2
+  gloss: true or valid for everyone or everything
+  definition: true for every person or thing in a group
+  example: The right to vote is not universal in every country.
+  tr: evrensel   | alternatives: genel
+  de: allgemeingültig   | alternatives: allgemein / universell  <- CHECK
+[universal:found_everywhere] adjective · B2
+  gloss: existing or happening in all places or situations
+  definition: existing or happening in every place or situation
+  example: The need for clean water is universal across the world.
+  tr: evrensel
+  de: allgegenwärtig   | alternatives: überall verbreitet / allgemein  <- CHECK
+
+## WORD: universally
+[universally:by_everyone] adverb · C1
+  gloss: by everyone, in all places or cases
+  definition: by everyone, or in all places or cases
+  example: The new safety rules were universally accepted.
+  tr: herkesçe
+  de: allgemein   | alternatives: von allen  <- CHECK
+
+## WORD: universe
+[universe:all_space_and_existence] noun · B1
+  gloss: all space, time, matter, and energy; everything that exists
+  definition: everything that exists, including all space, time, and matter
+  example: Scientists use powerful telescopes to study the universe.
+  tr: evren   | alternatives: kâinat
+  de: Universum   | alternatives: Weltall  <- CHECK
+[universe:particular_world_or_field] noun · B2
+  gloss: the people, things, or ideas belonging to a particular person, group, or subject
+  definition: the people, things, or ideas that belong to one person or group
+  example: Her novels explore the universe of small-town family life.
+  tr: dünya   | alternatives: evren
+  de: Welt   | alternatives: Kosmos  <- CHECK
+
+## WORD: university
+[university:higher_education_institution] noun · A2
+  gloss: a place where students study for degrees after school
+  definition: a place where people study after school to get a degree
+  example: My sister studies medicine at a university in London.
+  tr: üniversite
+  de: Universität   | alternatives: Hochschule  <- CHECK
+
+## WORD: unjustly
+[unjustly:unfairly] adverb · B2
+  gloss: in a way that is not fair or deserved
+  definition: in a way that treats someone badly without a good reason
+  example: She felt unjustly blamed for the mistake.
+  tr: haksız yere   | alternatives: adaletsizce
+  de: zu Unrecht   | alternatives: ungerechterweise  <- CHECK
+
+## WORD: unkind
+[unkind:unkind] adjective · B2
+  gloss: not considerate or caring; likely to hurt or distress others
+  definition: not caring about other people's feelings and likely to hurt them
+  example: His unkind words about her cooking made her cry.
+  tr: kaba   | alternatives: incitici
+  de: unfreundlich   | alternatives: gemein / lieblos  <- CHECK
+
+## WORD: unknown
+[unknown:not_known] adjective · A2
+  gloss: not known or not familiar to someone
+  definition: not heard of or familiar to a person
+  example: The street was unknown to us, so we used a map.
+  tr: bilinmeyen
+  de: unbekannt  <- CHECK
+
+## WORD: unless
+[unless:except_if] conjunction · B1
+  gloss: except if something happens or is true
+  definition: except if a particular thing happens or is true
+  example: We will play outside unless it rains this afternoon.
+  tr: olmadıkça
+  de: wenn nicht   | alternatives: es sei denn  <- CHECK
+
+## WORD: unlike
+[unlike:different_from] preposition · B1
+  gloss: different from; not similar to
+  definition: different from someone or something else
+  example: Unlike his brother, he enjoys reading books.
+  tr: -den farklı olarak   | alternatives: farklı olarak
+  de: anders als   | alternatives: im Gegensatz zu  <- CHECK
+[unlike:not_typical] adjective · B2
+  gloss: not typical of someone or something
+  definition: not normal for a particular person or thing
+  example: It is unlike her to arrive so late.
+  tr: -e uymayan   | alternatives: -e özgü olmayan
+  de: untypisch   | alternatives: ungewöhnlich  <- CHECK
+
+## WORD: unlikely
+[unlikely:not_probable] adjective · B1
+  gloss: not probable; not expected to happen
+  definition: not expected to happen or be true
+  example: Rain is unlikely, so we can keep our picnic plans.
+  tr: olası değil   | alternatives: olası olmayan / ihtimal dışı
+  de: unwahrscheinlich  <- CHECK
+[unlikely:hard_to_believe] adjective · B2
+  gloss: difficult to believe; not convincing
+  definition: hard to believe or accept as true
+  example: His unlikely excuse for being late made everyone laugh.
+  tr: inandırıcı olmayan   | alternatives: akla yatmayan
+  de: unglaubwürdig  <- CHECK
+
+## WORD: unlimited
+[unlimited:no_restrictions] adjective · B2
+  gloss: without any limit or restriction
+  definition: having no boundaries or restrictions at all
+  example: Members enjoy unlimited access to the gym and pool.
+  tr: sınırsız   | alternatives: limitsiz
+  de: unbegrenzt   | alternatives: uneingeschränkt  <- CHECK
+
+## WORD: unload
+[unload:remove_cargo] verb · B2
+  gloss: to remove goods or cargo from a vehicle or ship
+  definition: to take goods off a ship, truck, or plane
+  example: The workers began to unload the boxes from the truck.
+  tr: boşaltmak   | alternatives: indirmek
+  de: entladen   | alternatives: ausladen  <- CHECK
+[unload:express_feelings] verb · B2
+  gloss: to tell someone about your worries or feelings
+  definition: to tell someone about your worries or feelings
+  example: After a difficult week, she unloaded her worries on a close friend.
+  tr: içini dökmek
+  de: sich aussprechen   | alternatives: abladen  <- CHECK
+
+## WORD: unlock
+[unlock:open_with_key] verb · B2
+  gloss: to open a lock using a key or code
+  definition: to open a door or box with the correct key or number code
+  example: I forgot the code, so I couldn't unlock my phone.
+  tr: kilidini açmak   | alternatives: açmak
+  de: aufschließen  <- CHECK
+[unlock:make_available] verb · B2
+  gloss: to make something available or accessible
+  definition: to make something available or open to everyone
+  example: The new policy will unlock funding for small businesses.
+  tr: önünü açmak   | alternatives: erişime açmak
+  de: verfügbar machen   | alternatives: zugänglich machen / freisetzen  <- CHECK
+
+## WORD: unlucky
+[unlucky:having_bad_luck] adjective · B1
+  gloss: having bad luck or bad things happening by chance
+  definition: having things go wrong by chance
+  example: We were unlucky and missed the last bus.
+  tr: şanssız   | alternatives: talihsiz
+  de: unglücklich   | alternatives: vom Pech verfolgt  <- CHECK
+[unlucky:bringing_bad_luck] adjective · B2
+  gloss: believed to cause bad luck for people
+  definition: believed to cause bad things to happen to people
+  example: Some people think black cats are unlucky.
+  tr: uğursuz
+  de: unglückbringend   | alternatives: verhext  <- CHECK
+
+## WORD: unmistakable
+[unmistakable:clearly_recognizable] adjective · B2
+  gloss: impossible to mistake or fail to recognize
+  definition: so clear that nobody could confuse it with something else
+  example: Her unmistakable voice came through the noisy phone line.
+  tr: kolayca tanınan   | alternatives: ayırt edici
+  de: unverkennbar   | alternatives: unverwechselbar  <- CHECK
+
+## WORD: unmistakably
+[unmistakably:clearly_unmistakably] adverb · B2
+  gloss: in a way that is clear and impossible to mistake or doubt
+  definition: in a way that is so clear that no one can doubt or confuse it
+  example: Her voice sounded unmistakably like her mother's.
+  tr: açıkça   | alternatives: apaçık
+  de: unverkennbar   | alternatives: eindeutig  <- CHECK
+
+## WORD: unnatural
+[unnatural:not_natural] adjective · B2
+  gloss: not normal or natural; strange and artificial
+  definition: strange and unlike what is usual, often seeming forced or artificial
+  example: His unnatural grin made everyone fall silent.
+  tr: yapmacık   | alternatives: doğal olmayan / yapay
+  de: unnatürlich   | alternatives: gekünstelt  <- CHECK
+[unnatural:made_by_people] adjective · B2
+  gloss: made or caused by people rather than occurring naturally
+  definition: made by people rather than occurring on its own
+  example: Mining left an unnatural lake beside the village.
+  tr: yapay   | alternatives: insan yapımı
+  de: künstlich   | alternatives: menschengemacht  <- CHECK
+
+## WORD: unnecessary
+[unnecessary:not_needed] adjective · A2
+  gloss: not needed; more than is necessary
+  definition: not needed, or more than you need
+  example: Don't buy extra bread; it is unnecessary for the trip.
+  tr: gereksiz   | alternatives: lüzumsuz
+  de: unnötig   | alternatives: überflüssig  <- CHECK
+
+## WORD: unofficial
+[unofficial:not_official] adjective · B2
+  gloss: not formally approved, recognized, or issued by an authority
+  definition: not approved or recognized by the people in charge
+  example: The results are unofficial until the committee confirms them.
+  tr: resmî olmayan   | alternatives: gayriresmî
+  de: inoffiziell  <- CHECK
+
+## WORD: unpack
+[unpack:remove_from_bag] verb · B1
+  gloss: take things out of a suitcase or bag
+  definition: to take things out of a suitcase or bag
+  example: We unpacked our bags after arriving at the hotel.
+  tr: boşaltmak
+  de: auspacken  <- CHECK
+[unpack:analyze_ideas] verb · B2
+  gloss: to explain or examine the different parts of an idea or issue
+  definition: to examine an idea carefully by looking at its different parts
+  example: The report unpacks the causes of rising housing costs.
+  tr: çözümlemek   | alternatives: analiz etmek / incelemek
+  de: erläutern   | alternatives: auseinandernehmen / analysieren  <- CHECK
+
+## WORD: unpleasant
+[unpleasant:not_enjoyable] adjective · A2
+  gloss: not enjoyable or nice; causing a bad feeling
+  definition: not nice or enjoyable, and making you feel bad
+  example: The smell in the old kitchen was very unpleasant.
+  tr: nahoş   | alternatives: hoş olmayan / rahatsız edici
+  de: unangenehm  <- CHECK
+
+## WORD: unpopular
+[unpopular:not_liked] adjective · B2
+  gloss: not liked or approved of by most people
+  definition: not enjoyed or accepted by most people
+  example: The new rule proved unpopular with many employees.
+  tr: sevilmeyen   | alternatives: sevilmez / tutulmayan
+  de: unbeliebt   | alternatives: nicht beliebt  <- CHECK
+
+## WORD: unprecedented
+[unprecedented:never_before] adjective · C1
+  gloss: never having happened or existed before
+  definition: never having happened or existed at any earlier time
+  example: The storm caused unprecedented damage across the whole region.
+  tr: eşi görülmemiş   | alternatives: eşi benzeri görülmemiş / benzeri görülmemiş
+  de: beispiellos  <- CHECK
+
+## WORD: unpredictable
+[unpredictable:not_able_to_foretell] adjective · B1
+  gloss: changing so much that you cannot know what will happen
+  definition: changing often, so you cannot know what will happen next
+  example: The weather is unpredictable, so bring a light jacket.
+  tr: öngörülemez   | alternatives: tahmin edilemez / değişken
+  de: unvorhersehbar   | alternatives: unberechenbar  <- CHECK
+
+## WORD: unrealistic
+[unrealistic:not_realistic] adjective · B2
+  gloss: not showing things as they really are; not practical or possible
+  definition: not practical or possible in a particular situation
+  example: Expecting to finish the whole project in one day is unrealistic.
+  tr: gerçekçi olmayan
+  de: unrealistisch   | alternatives: realitätsfern  <- CHECK
+
+## WORD: unreasonable
+[unreasonable:not_sensible] adjective · B2
+  gloss: not sensible or based on good judgment; unfair
+  definition: not based on clear thinking or a fair decision
+  example: It seems unreasonable to cancel the meeting at the last minute.
+  tr: mantıksız   | alternatives: haksız
+  de: unvernünftig   | alternatives: unangemessen / ungerechtfertigt  <- CHECK
+[unreasonable:excessive] adjective · B2
+  gloss: more than is fair, acceptable, or necessary
+  definition: much more than is fair or necessary
+  example: They charge unreasonable prices for a simple cup of coffee.
+  tr: aşırı   | alternatives: fahiş
+  de: übermäßig   | alternatives: übertrieben / unverschämt / überhöht  <- CHECK
+
+## WORD: unrelated
+[unrelated:not_connected] adjective · B1
+  gloss: not connected with or relevant to something
+  definition: not connected with the subject being discussed
+  example: His question was unrelated to the topic of the lesson.
+  tr: ilgisiz   | alternatives: bağlantısız
+  de: nicht relevant   | alternatives: ohne Bezug  <- CHECK
+[unrelated:not_family] adjective · B2
+  gloss: not belonging to the same family
+  definition: not having the same parents or ancestors as another person
+  example: Although they share a surname, they are unrelated.
+  tr: akraba olmayan
+  de: nicht verwandt  <- CHECK
+
+## WORD: unreliable
+[unreliable:not_dependable] adjective · B2
+  gloss: not able to be trusted or depended on
+  definition: not able to be trusted or depended on
+  example: The old car is unreliable and often breaks down.
+  tr: güvenilmez
+  de: unzuverlässig  <- CHECK
+
+## WORD: unrest
+[unrest:public_unrest] noun · B2
+  gloss: public disagreement, protest, or disorder, often against a government
+  definition: angry public protests or disorder, often against a government
+  example: The new law caused widespread unrest across the country.
+  tr: huzursuzluk   | alternatives: kargaşa
+  de: Unruhen   | alternatives: Aufruhr  <- CHECK
+
+## WORD: unsafe
+[unsafe:dangerous] adjective · B2
+  gloss: likely to cause harm or injury
+  definition: likely to cause someone harm or physical injury
+  example: The driver said the road was unsafe after the storm.
+  tr: tehlikeli   | alternatives: güvensiz
+  de: gefährlich   | alternatives: unsicher / riskant  <- CHECK
+[unsafe:at_risk] adjective · B2
+  gloss: in danger of being harmed or damaged
+  definition: in a situation where harm or damage may happen to you
+  example: I feel unsafe walking home alone at night.
+  tr: güvensiz   | alternatives: güvenli olmayan / tehlikede
+  de: unsicher   | alternatives: gefährdet / in Gefahr  <- CHECK
+
+## WORD: unsatisfactory
+[unsatisfactory:not_good_enough] adjective · B2
+  gloss: not good enough or not acceptable
+  definition: not good enough to meet what is needed or expected
+  example: The committee called the proposal unsatisfactory and asked for changes.
+  tr: yetersiz   | alternatives: tatmin edici olmayan
+  de: unbefriedigend   | alternatives: unzureichend / nicht zufriedenstellend  <- CHECK
+
+## WORD: unselfish
+[unselfish:caring_for_others] adjective · B2
+  gloss: willing to put other people's needs before your own
+  definition: thinking about what other people need, even when it means less for you
+  example: Her unselfish choice gave her friend the last seat.
+  tr: özverili   | alternatives: fedakâr
+  de: selbstlos   | alternatives: uneigennützig  <- CHECK
+
+## WORD: unstable
+[unstable:not_stable] adjective · B2
+  gloss: not steady, secure, or likely to remain unchanged
+  definition: likely to change suddenly and not stay the same
+  example: The old ladder felt unstable, so I did not climb it.
+  tr: dengesiz
+  de: instabil   | alternatives: wackelig / unsicher  <- CHECK
+
+## WORD: unstoppable
+[unstoppable:cannot_be_stopped] adjective · B2
+  gloss: impossible to stop or prevent from continuing
+  definition: impossible to prevent from continuing
+  example: After three wins, our team seemed unstoppable.
+  tr: durdurulamaz   | alternatives: önlenemez
+  de: unaufhaltsam   | alternatives: nicht aufzuhalten  <- CHECK
+
+## WORD: unsuccessful
+[unsuccessful:not_achieving_goal] adjective · B2
+  gloss: not achieving the desired result or becoming successful
+  definition: not reaching the result that was wanted
+  example: Her first attempt was unsuccessful, but she tried again.
+  tr: başarısız
+  de: erfolglos  <- CHECK
+
+## WORD: unsuitable
+[unsuitable:not_appropriate] adjective · B2
+  gloss: not right or appropriate for a purpose or situation
+  definition: not right or acceptable for a particular purpose or situation
+  example: This film is unsuitable for young children.
+  tr: uygun olmayan   | alternatives: uygunsuz
+  de: ungeeignet   | alternatives: unpassend  <- CHECK

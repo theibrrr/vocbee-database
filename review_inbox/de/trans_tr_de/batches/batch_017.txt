@@ -1,0 +1,2235 @@
+## WORD: isabet
+[isabet:hitting_target] noun · B1
+  gloss: the act of hitting a target or mark
+  definition: atılan bir şeyin amaçlanan yere değmesi
+  example: Okçunun son atışı tam isabet oldu.
+  en: hit   | alternatives: bullseye
+  de: Treffer  <- CHECK
+[isabet:being_correct] noun · B1
+  gloss: the quality of being right or accurate
+  definition: bir sözün ya da düşüncenin doğru olma durumu
+  example: Tahmininde tam isabet vardı, herkes şaşırdı.
+  en: accuracy   | alternatives: correctness / precision
+  de: Treffsicherheit   | alternatives: Richtigkeit / Genauigkeit  <- CHECK
+[isabet:well_done] interjection · B1
+  gloss: exclamation praising someone for being right or doing well
+  definition: bir şeyin tam yerinde ve uygun olduğunu bildiren söz
+  example: İsabet oldu, ben de tam seni arayacaktım.
+  en: good thing   | alternatives: just as well
+  de: Wie passend!  <- CHECK
+
+## WORD: ishal
+[ishal:diarrhea] noun · B2
+  gloss: a condition of frequent loose bowel movements
+  definition: sık ve sulu dışkılama durumu
+  example: Yediği bozuk yemekten sonra ishal oldu.
+  en: diarrhea
+  de: Durchfall  <- CHECK
+
+## WORD: isim
+[isim:name] noun · A1
+  gloss: a word used to identify a person, place, or thing
+  definition: bir kişiyi, yeri veya şeyi tanıtan söz
+  example: Yeni doğan bebeğe güzel bir isim seçtiler.
+  en: name
+  de: Name  <- CHECK
+[isim:grammatical_noun] noun · B1
+  gloss: a word class naming a person, place, thing, or idea
+  definition: kişiyi, yeri, varlığı veya düşünceyi bildiren sözcük türü
+  example: Bu cümledeki isim, çoğul eki almış.
+  en: noun
+  de: Substantiv   | alternatives: Nomen  <- CHECK
+
+## WORD: isim vermek
+[isim vermek:give_name] verb · A2
+  gloss: to give a name to someone or something
+  definition: bir kişiye ya da şeye kullanılacak adı seçmek
+  example: Yeni kedimize güzel bir isim verdik.
+  en: to name
+  de: benennen   | alternatives: einen Namen geben / nennen  <- CHECK
+[isim vermek:mention_by_name] verb · B1
+  gloss: to mention or cite someone by name
+  definition: bir kişiden söz ederken onun adını söylemek
+  example: Toplantıda sorun çıkaran kişinin ismini vermedi.
+  en: to name   | alternatives: to mention
+  de: namentlich nennen   | alternatives: beim Namen nennen  <- CHECK
+
+## WORD: iskambil
+[iskambil:playing_cards] noun · A2
+  gloss: a set of cards used for playing games
+  definition: oyun oynamak için kullanılan kartların tümü
+  example: Akşamları ailece iskambil oynarız.
+  en: playing cards   | alternatives: deck of cards
+  de: Spielkarten  <- CHECK
+
+## WORD: iskele
+[iskele:dock_pier] noun · B2
+  gloss: a structure where boats stop to load and unload
+  definition: gemilerin yanaşıp yolcu ve yük aldığı yapı
+  example: Tekne iskeleye yaklaşınca herkes ayağa kalktı.
+  en: pier   | alternatives: dock / jetty
+  de: Anleger   | alternatives: Anlegestelle / Kai / Steg  <- CHECK
+[iskele:scaffolding] noun · B2
+  gloss: temporary structure used by workers on a building
+  definition: inşaat işçilerinin yüksek yerlerde çalışmak için kurduğu geçici yapı
+  example: İşçiler dış cepheyi boyamak için iskele kurdu.
+  en: scaffolding   | alternatives: scaffold
+  de: Gerüst  <- CHECK
+
+## WORD: iskelet
+[iskelet:bones_of_body] noun · B1
+  gloss: the framework of bones inside a human or animal body
+  definition: insan veya hayvan bedeninin içinde bulunan kemiklerin bütünü
+  example: Doktor, filin iskeletini müzede gösterdi.
+  en: skeleton
+  de: Skelett  <- CHECK
+[iskelet:basic_framework] noun · B2
+  gloss: the basic supporting structure of a building or object
+  definition: bir yapının veya nesnenin taşıyıcı temel yapısı
+  example: Depremden sonra binanın iskeleti hâlâ ayakta duruyordu.
+  en: frame   | alternatives: framework / skeleton / structure
+  de: Gerüst   | alternatives: Skelett  <- CHECK
+
+## WORD: iskemle
+[iskemle:stool] noun · B1
+  gloss: a simple seat, usually without a back
+  definition: genellikle sırtı olmayan, üzerine oturulan basit eşya
+  example: Mutfakta onun için bir iskemle buldum.
+  en: stool
+  de: Hocker  <- CHECK
+
+## WORD: ismen
+[ismen:by_name] adverb · B2
+  gloss: by name; using someone's name rather than in person
+  definition: bir kişiyi yüz yüze değil, adını söyleyerek belirtme biçiminde
+  example: Toplantıya katılanları ismen tek tek saydı.
+  en: by name
+  de: namentlich   | alternatives: mit Namen  <- CHECK
+[ismen:nominally] adverb · B2
+  gloss: in name only, not in reality
+  definition: gerçekte öyle olmadığı hâlde, yalnızca adı bakımından
+  example: Şirketin ismen yöneticisiydi ama kararları başkası veriyordu.
+  en: nominally   | alternatives: in name only
+  de: nominell   | alternatives: dem Namen nach  <- CHECK
+
+## WORD: ispat etmek
+[ispat etmek:prove] verb · B1
+  gloss: to show that something is true with evidence
+  definition: bir şeyin doğru olduğunu kanıtlarla göstermek
+  example: Polis, suçsuz olduğunu ispat etmek için delil topladı.
+  en: to prove
+  de: beweisen   | alternatives: nachweisen  <- CHECK
+
+## WORD: ispatlamak
+[ispatlamak:prove_demonstrate] verb · B1
+  gloss: to show that something is true with evidence
+  definition: bir şeyin doğru olduğunu kanıtlarla göstermek
+  example: Polis, suçsuz olduğunu ispatlamak için delil topladı.
+  en: to prove   | alternatives: to demonstrate
+  de: beweisen   | alternatives: nachweisen  <- CHECK
+
+## WORD: ispiyon etmek
+[ispiyon etmek:inform_on_someone] verb · C1
+  gloss: to tell someone in authority about another person's wrongdoing
+  definition: birinin yaptığı yanlışı yetkili bir kişiye haber vermek
+  example: Kimsenin küçük hatasını müdüre ispiyon etme.
+  en: to snitch on   | alternatives: to tell on / to inform on / to report
+  de: verpetzen  <- CHECK
+
+## WORD: ispiyonlamak
+[ispiyonlamak:inform_on_someone] verb · C1
+  gloss: to tell someone in authority that a person has done something wrong
+  definition: birinin yaptığı yanlışı yetkili bir kişiye bildirmek
+  example: Arkadaşını öğretmene ispiyonlama, önce onunla konuş.
+  en: to tell on   | alternatives: to inform on / to snitch on
+  de: verpetzen   | alternatives: verraten  <- CHECK
+
+## WORD: israf
+[israf:waste_squandering] noun · B1
+  gloss: using more of something than necessary; wasteful use of resources
+  definition: bir şeyi gerekenden fazla kullanma durumu
+  example: Su israfını önlemek için musluğu kapat.
+  en: waste
+  de: Verschwendung   | alternatives: Vergeudung  <- CHECK
+
+## WORD: istasyon
+[istasyon:railway_station] noun · A1
+  gloss: a place where trains stop for passengers
+  definition: trenlerin durduğu ve yolcuların bindiği yer
+  example: Tren istasyona gelince hemen bindik.
+  en: station   | alternatives: train station / railway station
+  de: Bahnhof  <- CHECK
+
+## WORD: istatistik
+[istatistik:science_of_data] noun · B2
+  gloss: the science of collecting and analysing numerical data
+  definition: sayısal bilgileri toplama ve inceleme bilimi
+  example: Üniversitede istatistik dersini severek alıyorum.
+  en: statistics
+  de: Statistik  <- CHECK
+[istatistik:numerical_data] noun · B2
+  gloss: numerical data or figures collected and presented about a subject
+  definition: bir konuyla ilgili toplanıp sayılarla gösterilen bilgiler
+  example: Bu istatistikler şehirdeki trafik kazalarını gösteriyor.
+  en: statistics   | alternatives: figures / data
+  de: Statistik   | alternatives: Zahlen  <- CHECK
+
+## WORD: istek
+[istek:desire_wish] noun · A1
+  gloss: a feeling of wanting something to happen
+  definition: bir şeyin olmasını arzu etme duygusu
+  example: Bu akşam sinemaya gitme isteğim var.
+  en: desire   | alternatives: wish
+  de: Wunsch   | alternatives: Verlangen / Lust  <- CHECK
+[istek:request] noun · A2
+  gloss: an act of asking for something politely
+  definition: bir şeyin yapılması için kibarca rica etme
+  example: Öğretmene bir istekte bulundum.
+  en: request   | alternatives: ask
+  de: Bitte   | alternatives: Anfrage  <- CHECK
+
+## WORD: istekli
+[istekli:willing_eager] adjective · B1
+  gloss: ready and eager to do something; willing
+  definition: bir şeyi yapmaya hazır ve hevesli
+  example: Yeni projede çalışmaya çok istekli.
+  en: eager   | alternatives: willing / keen
+  de: motiviert   | alternatives: bereit / bereitwillig / willig  <- CHECK
+
+## WORD: istem
+[istem:request_demand] noun · B2
+  gloss: a request or demand for something
+  definition: bir şeyin yapılması ya da verilmesi için iletilen söz veya yazı
+  example: Mahkeme, tarafların istemlerini dikkatle değerlendirdi.
+  en: request   | alternatives: demand / claim
+  de: Antrag   | alternatives: Forderung / Gesuch  <- CHECK
+
+## WORD: istemek
+[istemek:want_desire] verb · A1
+  gloss: to want or desire something
+  definition: bir şeyin olmasını veya kendisine verilmesini arzu etmek
+  example: Doğum günümde yeni bir bisiklet istiyorum.
+  en: to want   | alternatives: to desire
+  de: wollen   | alternatives: möchten  <- CHECK
+[istemek:request_ask] verb · A1
+  gloss: to ask for something, to request
+  definition: birinden bir şey yapmasını sözlü olarak talep etmek
+  example: Öğretmen bizden sessiz olmamızı istedi.
+  en: to ask   | alternatives: to request
+  de: bitten   | alternatives: verlangen / fordern  <- CHECK
+
+## WORD: ister
+[ister:either_or] conjunction · B1
+  gloss: introduces alternatives, often in the construction “whether … or”
+  definition: iki seçenekten birinin geçerli olduğunu anlatan söz
+  example: İster bugün gel, ister yarın ara.
+  en: either   | alternatives: whether
+  de: entweder … oder  <- CHECK
+
+## WORD: isterik
+[isterik:hysterical_person] adjective · C1
+  gloss: suffering from hysteria; emotionally out of control
+  definition: duygularını kontrol edemeyen, aşırı tepkiler veren
+  example: Tartışma sırasında isterik bir şekilde bağırdı.
+  en: hysterical
+  de: hysterisch  <- CHECK
+
+## WORD: istif
+[istif:stack_pile] noun · B2
+  gloss: a neat pile of things stacked on top of each other
+  definition: düzenli biçimde üst üste konmuş eşya grubu
+  example: Kutuları depoda düzgün bir istif hâline getirdik.
+  en: stack   | alternatives: pile
+  de: Stapel  <- CHECK
+
+## WORD: istifa
+[istifa:resignation_from_job] noun · B1
+  gloss: the act of officially leaving a job or position
+  definition: bir işteki görevini resmî olarak bırakma
+  example: Müdür, istifasını dün yönetim kuruluna sundu.
+  en: resignation
+  de: Kündigung   | alternatives: Rücktritt  <- CHECK
+
+## WORD: istifa etmek
+[istifa etmek:resign_from_job] verb · A2
+  gloss: to formally leave a job or position
+  definition: kendi isteğiyle işinden resmî olarak ayrılmak
+  example: Dün istifa ettim, artık dinlenmek istiyorum.
+  en: to resign   | alternatives: to quit
+  de: kündigen   | alternatives: zurücktreten  <- CHECK
+
+## WORD: istifade etmek
+[istifade etmek:benefit_from] verb · B2
+  gloss: to make use of something for one's advantage
+  definition: bir şeyden yarar sağlamak, ondan faydalanmak
+  example: Kütüphanedeki kaynaklardan bol bol istifade ettik.
+  en: to benefit from
+  de: nutzen  <- CHECK
+
+## WORD: istiflemek
+[istiflemek:stack] verb · B2
+  gloss: to arrange objects in a neat pile, one on top of another
+  definition: eşyaları düzenli biçimde üst üste koymak
+  example: Kutuları depoda duvar boyunca istifledik.
+  en: to stack   | alternatives: to pile
+  de: stapeln  <- CHECK
+
+## WORD: istifra etmek
+[istifra etmek:vomit] verb · B2
+  gloss: to throw up food from the stomach through the mouth
+  definition: midedeki yiyecekleri ağızdan dışarı çıkarmak
+  example: Yolculuk sırasında kendini kötü hissedip istifra etti.
+  en: to vomit   | alternatives: to throw up
+  de: sich übergeben   | alternatives: erbrechen  <- CHECK
+
+## WORD: istihbarat
+[istihbarat:intelligence_information] noun · B2
+  gloss: secret information gathered about an enemy or situation
+  definition: gizli yollarla toplanan önemli bilgi
+  example: Ordu, düşmanın hareketleri hakkında yeni istihbarat aldı.
+  en: intelligence
+  de: Geheimdienstinformationen  <- CHECK
+[istihbarat:intelligence_service] noun · B2
+  gloss: an organization that gathers secret information for a government
+  definition: devlet için gizli bilgiler toplayan kurum
+  example: Toplantıda istihbarat birimi yeni bilgileri paylaştı.
+  en: intelligence agency   | alternatives: intelligence service
+  de: Geheimdienst   | alternatives: Nachrichtendienst  <- CHECK
+
+## WORD: istihdam
+[istihdam:employment_jobs] noun · B1
+  gloss: the state of having paid work; providing jobs for people
+  definition: ücret karşılığı çalışma durumu ya da insanlara iş olanağı sunma
+  example: Yeni fabrika, kasabada birçok kişiye istihdam sağladı.
+  en: employment   | alternatives: jobs
+  de: Beschäftigung   | alternatives: Arbeitsplätze  <- CHECK
+
+## WORD: istikamet
+[istikamet:direction] noun · B1
+  gloss: the way or course in which someone or something is heading
+  definition: bir yere giderken izlenen taraf
+  example: Otobüsümüz kuzey istikametinde ilerliyor.
+  en: direction   | alternatives: course
+  de: Richtung   | alternatives: Kurs  <- CHECK
+
+## WORD: istikbal
+[istikbal:future_time] noun · C1
+  gloss: the time that is still to come
+  definition: henüz yaşanmamış, ileride gelecek olan zaman
+  example: Gençler ülkenin istikbalini şekillendirecek.
+  en: future
+  de: Zukunft  <- CHECK
+[istikbal:prospects_outlook] noun · C1
+  gloss: the chances of future success or progress
+  definition: bir kişinin ya da işin ileride başarılı olma şansı
+  example: Genç sporcunun istikbali parlak görünüyor.
+  en: prospects   | alternatives: future
+  de: Zukunftsaussichten   | alternatives: Zukunft / Aussichten  <- CHECK
+
+## WORD: istikrar
+[istikrar:stability_steadiness] noun · B1
+  gloss: the state of being steady and not changing
+  definition: bir durumun uzun süre aynı ve düzenli kalması
+  example: Takım, bu sezon da istikrarını koruyor.
+  en: stability   | alternatives: steadiness
+  de: Stabilität   | alternatives: Konstanz / Beständigkeit  <- CHECK
+
+## WORD: istikrarsızlık
+[istikrarsızlık:instability] noun · B2
+  gloss: the state of being unstable, uncertain, or not firmly established
+  definition: sık sık değişen ve güven vermeyen bir durumda olma
+  example: Piyasadaki istikrarsızlık yatırımcıları endişelendirdi.
+  en: instability
+  de: Instabilität   | alternatives: Unsicherheit / Unbeständigkeit  <- CHECK
+
+## WORD: istirahat
+[istirahat:rest_relaxation] noun · B2
+  gloss: a period of rest or relaxation, especially to recover from illness or tiredness
+  definition: yorgunluğu azaltmak veya iyileşmek için yapılan dinlenme
+  example: Doktor, hastalık geçene kadar istirahat etmemi söyledi.
+  en: rest   | alternatives: relaxation
+  de: Ruhe   | alternatives: Erholung  <- CHECK
+
+## WORD: istiridye
+[istiridye:oyster_mollusc] noun · B2
+  gloss: a large sea mollusc with a rough shell, often eaten as food
+  definition: denizde yaşayan, pürüzlü kabuğu olan ve eti yenebilen bir canlı
+  example: Deniz ürünleri restoranında taze istiridye sipariş ettik.
+  en: oyster
+  de: Auster  <- CHECK
+
+## WORD: istismar
+[istismar:exploitation] noun · B2
+  gloss: taking unfair advantage of someone or something for gain
+  definition: birinin zayıflığından veya bir durumdan haksız kazanç sağlama
+  example: Patron, çalışanların emeğini istismar etmekle suçlandı.
+  en: exploitation
+  de: Ausbeutung   | alternatives: Ausnutzung  <- CHECK
+
+## WORD: istisna
+[istisna:exception] noun · B2
+  gloss: a case that does not follow the general rule
+  definition: genel kurala uymayan kişi, durum ya da şey
+  example: Bu kuralın tek istisnası yeni öğrencilerdir.
+  en: exception
+  de: Ausnahme  <- CHECK
+[istisna:exemption] noun · B2
+  gloss: freedom from a rule, duty, or payment that normally applies
+  definition: normalde geçerli olan bir kuralı, görevi ya da ödemeyi yerine getirmeme hakkı
+  example: Bu belgeyle bazı vergilerden istisna tutuluyoruz.
+  en: exemption
+  de: Befreiung   | alternatives: Freistellung  <- CHECK
+
+## WORD: isviçreli
+[isviçreli:swiss_nationality] noun · A2
+  gloss: a person from Switzerland
+  definition: Alpler çevresindeki bir Avrupa ülkesinin vatandaşı olan kişi
+  example: Bugün yeni komşumuzun İsviçreli olduğunu öğrendim.
+  en: Swiss   | alternatives: Swiss person
+  de: Schweizer  <- CHECK
+
+## WORD: isyan
+[isyan:rebellion_uprising] noun · B1
+  gloss: an organized violent action against a government or authority
+  definition: insanların bir yönetime karşı birlikte silahlı biçimde harekete geçmesi
+  example: Tarihte bu isyan kısa sürede ülkenin birçok yerine yayıldı.
+  en: rebellion   | alternatives: uprising / revolt
+  de: Aufstand   | alternatives: Rebellion  <- CHECK
+
+## WORD: itaat
+[itaat:obedience] noun · B1
+  gloss: the act of obeying someone or something
+  definition: birinin emirlerine veya kurallara göre davranma
+  example: Çocuklardan öğretmenlerine itaat etmeleri bekleniyor.
+  en: obedience
+  de: Gehorsam  <- CHECK
+
+## WORD: itaatkâr
+[itaatkâr:obedient] adjective · B2
+  gloss: willing to obey rules or people in authority
+  definition: kurallara ve yetkili kişilerin sözlerine uymaya istekli
+  example: Küçük kardeşim evde oldukça itaatkâr davranır.
+  en: obedient   | alternatives: compliant
+  de: gehorsam   | alternatives: folgsam  <- CHECK
+
+## WORD: italik
+[italik:italic_type] noun · B2
+  gloss: slanted printed letters used to emphasize text or distinguish titles
+  definition: öne doğru eğik biçimde basılan, metinde vurgu veya eser adlarını belirtmek için kullanılan harf biçimi
+  example: Başlıkları italik yazınca sayfa daha düzenli göründü.
+  en: italics
+  de: Kursivschrift  <- CHECK
+
+## WORD: itelemek
+[itelemek:push_repeatedly] verb · B1
+  gloss: to push or shove someone repeatedly
+  definition: bir kişiyi art arda sertçe ileri doğru hareket ettirmek
+  example: Otobüse binerken insanlar birbirini iteliyordu.
+  en: to jostle   | alternatives: to shove / to push
+  de: schubsen   | alternatives: stoßen  <- CHECK
+
+## WORD: itfaiye
+[itfaiye:fire_brigade] noun · B1
+  gloss: the organization that puts out fires and responds to emergencies
+  definition: yangınları söndüren ve acil durumlara yardım eden kurum
+  example: Yangını görünce hemen itfaiyeyi aradık.
+  en: fire department   | alternatives: fire brigade
+  de: Feuerwehr  <- CHECK
+[itfaiye:fire_station] noun · B1
+  gloss: the building where firefighters and their vehicles are based
+  definition: yangın söndürme araçlarının ve görevlilerinin bulunduğu bina
+  example: Evimizin karşısında bir itfaiye var, sirenleri sık duyuyoruz.
+  en: fire station   | alternatives: firehouse
+  de: Feuerwache  <- CHECK
+
+## WORD: ithaf
+[ithaf:dedication] noun · B2
+  gloss: a note dedicating a book or work to someone
+  definition: bir kitabın başında birine sunulan kısa yazı
+  example: Yazar, kitabın ilk sayfasına annesine bir ithaf yazmış.
+  en: dedication
+  de: Widmung  <- CHECK
+
+## WORD: ithal
+[ithal:imported_goods] noun · B1
+  gloss: goods or products brought in from another country
+  definition: başka bir ülkeden mal getirme işi
+  example: Hükümet, lüks araçların ithalini sınırladı.
+  en: import   | alternatives: importation
+  de: Import   | alternatives: Importware  <- CHECK
+
+## WORD: ithalat
+[ithalat:imports] noun · B2
+  gloss: goods brought into a country from abroad
+  definition: bir ülkeye başka ülkelerden getirilen mallar
+  example: Ülkenin ithalatı bu yıl önemli ölçüde arttı.
+  en: imports
+  de: Importe   | alternatives: Einfuhr  <- CHECK
+
+## WORD: itham
+[itham:accusation_imputation] noun · B2
+  gloss: the act of imputing blame or a fault to someone
+  definition: bir kişiyi yaptığı düşünülen bir yanlışın sorumlusu sayma
+  example: Bu itham karşısında sessiz kalmayı tercih etti.
+  en: accusation   | alternatives: charge
+  de: Beschuldigung   | alternatives: Vorwurf / Anschuldigung  <- CHECK
+
+## WORD: itibar
+[itibar:reputation] noun · B1
+  gloss: the opinion others have of someone's character or standing
+  definition: başkalarının bir kişi hakkındaki iyi veya kötü düşüncesi
+  example: Dürüst davranışları sayesinde mahallede itibarı çok yüksekti.
+  en: reputation   | alternatives: standing
+  de: Ansehen   | alternatives: Ruf  <- CHECK
+[itibar:prestige] noun · B2
+  gloss: respect and importance given to someone or something
+  definition: toplum içinde saygın ve önemli görülme durumu
+  example: Bu ödül, kurumun uluslararası itibarını artırdı.
+  en: prestige   | alternatives: standing
+  de: Ansehen   | alternatives: Prestige  <- CHECK
+
+## WORD: itibaren
+[itibaren:starting_from] preposition · A2
+  gloss: starting from a point in time or place; used with ablative
+  definition: bir zaman veya yerden başlayarak, o noktadan sonra
+  example: Yarın sabahtan itibaren yeni bir işe başlıyorum.
+  en: from   | alternatives: starting from
+  de: ab  <- CHECK
+
+## WORD: itidal
+[itidal:moderation] noun · C1
+  gloss: avoiding extremes; self-control in behaviour
+  definition: davranışlarda ölçüyü koruma ve uç noktalardan uzak durma
+  example: Tartışma sırasında itidalini korumayı başardı.
+  en: moderation   | alternatives: restraint
+  de: Mäßigung   | alternatives: Selbstbeherrschung / Zurückhaltung  <- CHECK
+
+## WORD: itimat
+[itimat:trust_reliance] noun · B2
+  gloss: the feeling that you can rely on someone or something
+  definition: birine veya bir şeye güvenme duygusu
+  example: Ona duyduğum itimat sayesinde her sırrımı paylaşırım.
+  en: trust   | alternatives: confidence / reliance
+  de: Vertrauen   | alternatives: Zutrauen  <- CHECK
+
+## WORD: itina
+[itina:care_attention] noun · C1
+  gloss: careful attention and effort given to doing something well
+  definition: bir işi en iyi biçimde yapmak için gösterilen özen
+  example: Masayı büyük bir itina ile temizledi.
+  en: care   | alternatives: attention
+  de: Sorgfalt  <- CHECK
+
+## WORD: itiraf
+[itiraf:confession_admission] noun · B1
+  gloss: the act of admitting something you did or feel
+  definition: bir şeyi yaptığını veya hissettiğini açıkça kabul etme
+  example: Sonunda hatasını annesine itiraf etti.
+  en: confession   | alternatives: admission
+  de: Geständnis   | alternatives: Eingeständnis  <- CHECK
+
+## WORD: itiraf etmek
+[itiraf etmek:admit_confess] verb · B1
+  gloss: to admit that you did something wrong or that something is true
+  definition: yanlış bir şey yaptığını veya bir gerçeği açıkça kabul etmek
+  example: Bunu ailesine itiraf etmek onun için zordu.
+  en: to admit   | alternatives: to confess
+  de: gestehen   | alternatives: zugeben  <- CHECK
+
+## WORD: itiraz
+[itiraz:objection_disagreement] noun · B1
+  gloss: a statement or feeling of disagreement with something
+  definition: bir şeyi doğru bulmayıp karşı çıkma
+  example: Toplantıda karara hemen itiraz ettim.
+  en: objection
+  de: Einwand   | alternatives: Widerspruch / Protest  <- CHECK
+[itiraz:legal_appeal] noun · B2
+  gloss: a formal challenge to a court decision or ruling
+  definition: bir mahkeme kararının yeniden incelenmesi için yapılan resmî başvuru
+  example: Avukatı, karar için itiraz dilekçesi hazırladı.
+  en: appeal   | alternatives: objection
+  de: Einspruch   | alternatives: Berufung / Beschwerde / Rechtsmittel  <- CHECK
+
+## WORD: itiraz etmek
+[itiraz etmek:express_disagreement] verb · A2
+  gloss: to say that you disagree with something
+  definition: bir şeyi doğru bulmadığını söylemek
+  example: Karara hep birlikte itiraz ettik.
+  en: to object   | alternatives: to disagree
+  de: widersprechen   | alternatives: protestieren  <- CHECK
+[itiraz etmek:formal_complaint] verb · B1
+  gloss: to formally complain or protest against a decision
+  definition: bir karara resmî olarak karşı çıkmak
+  example: Avukat, mahkemenin kararına itiraz etti.
+  en: to appeal   | alternatives: to object
+  de: Einspruch einlegen   | alternatives: Einspruch erheben / Widerspruch einlegen  <- CHECK
+
+## WORD: itmek
+[itmek:push] verb · A1
+  gloss: to move something away from you with force
+  definition: bir şeyi kendinden uzağa doğru güç kullanarak hareket ettirmek
+  example: Kapıyı ittim ama açılmadı.
+  en: to push
+  de: schieben   | alternatives: drücken / stoßen  <- CHECK
+
+## WORD: ittifak
+[ittifak:alliance] noun · B2
+  gloss: an agreement between groups or countries to work together
+  definition: grupların veya ülkelerin birlikte çalışmak için yaptığı anlaşma
+  example: İki ülke arasında güçlü bir ittifak kuruldu.
+  en: alliance   | alternatives: pact
+  de: Bündnis   | alternatives: Allianz  <- CHECK
+[ittifak:agreement_consensus] noun · B2
+  gloss: state of agreeing or being united on something
+  definition: bir konuda aynı düşüncede olma durumu
+  example: Kurul üyeleri bu öneri üzerinde ittifak sağladı.
+  en: agreement   | alternatives: consensus / accord
+  de: Einigkeit   | alternatives: Übereinstimmung  <- CHECK
+
+## WORD: iyi
+[iyi:good_quality] adjective · A1
+  gloss: of high quality or a pleasing standard
+  definition: kalitesi yüksek ve beğenilen
+  example: Bu lokantanın yemekleri gerçekten iyi.
+  en: good
+  de: gut  <- CHECK
+[iyi:well_adequately] adverb · A1
+  gloss: in a good or satisfactory way
+  definition: bir işi istenen veya beklenen biçimde yaparak
+  example: Ödevini iyi yaptı ve öğretmeni onu beğendi.
+  en: well
+  de: gut  <- CHECK
+
+## WORD: iyileştirmek
+[iyileştirmek:improve] verb · A2
+  gloss: to make something better in quality, condition, or effectiveness
+  definition: bir şeyin kalitesini, durumunu veya işleyişini daha elverişli hâle getirmek
+  example: Bu küçük değişiklik çalışma koşullarını iyileştirmek için yapıldı.
+  en: to improve
+  de: verbessern   | alternatives: bessern / optimieren  <- CHECK
+[iyileştirmek:heal] verb · A2
+  gloss: to make a sick or injured person recover
+  definition: hasta veya yaralı birinin yeniden sağlıklı duruma gelmesini sağlamak
+  example: Bu ilaç hastayı iyileştirmek için kullanıldı.
+  en: to cure   | alternatives: to heal
+  de: heilen   | alternatives: kurieren  <- CHECK
+
+## WORD: iyilik
+[iyilik:kindness] noun · A2
+  gloss: the quality of being kind; a kind act or favour
+  definition: başkalarına karşı düşünceli ve yardımsever olma durumu
+  example: Onun iyiliği ve dürüstlüğü herkesi etkiliyor.
+  en: kindness
+  de: Freundlichkeit   | alternatives: Güte  <- CHECK
+[iyilik:favor] noun · A2
+  gloss: a helpful or kind act done for someone
+  definition: birine yardım etmek için yapılan güzel davranış
+  example: Bana yaptığın iyilik için çok teşekkür ederim.
+  en: favor   | alternatives: kindness
+  de: Gefallen   | alternatives: Freundlichkeit  <- CHECK
+
+## WORD: iyimser
+[iyimser:optimistic] adjective · B1
+  gloss: expecting good things to happen; hopeful about the future
+  definition: gelecekte olumlu gelişmeler bekleyen, umudunu koruyan
+  example: Gelecek yıl için iyimserim.
+  en: optimistic   | alternatives: hopeful
+  de: optimistisch  <- CHECK
+
+## WORD: iyon
+[iyon:charged_atom] noun · B1
+  gloss: an atom or molecule with an electric charge
+  definition: elektrik yükü taşıyan atom veya molekül
+  example: Bu çözeltideki iyonlar elektrik akımını taşır.
+  en: ion
+  de: Ion  <- CHECK
+
+## WORD: iyot
+[iyot:iodine] noun · B2
+  gloss: a chemical element needed in small amounts by the body
+  definition: vücudun az miktarda ihtiyaç duyduğu kimyasal bir element
+  example: Doktor, tuzda bulunan iyot miktarının önemli olduğunu söyledi.
+  en: iodine
+  de: Jod  <- CHECK
+
+## WORD: iz
+[iz:trace_mark] noun · A2
+  gloss: a mark or small amount left by something that was there
+  definition: bir şeyin bulunduğu yerde bıraktığı küçük belirti
+  example: Masada ıslak bardağın izi kaldı.
+  en: mark   | alternatives: trace / stain
+  de: Spur   | alternatives: Abdruck  <- CHECK
+[iz:track_footprint] noun · B1
+  gloss: a footprint or track left by a person or animal
+  definition: bir canlının yürürken yerde bıraktığı ayak şekli
+  example: Avcı, karların üzerindeki izleri dikkatle takip etti.
+  en: track   | alternatives: footprint
+  de: Spur   | alternatives: Fußspur  <- CHECK
+
+## WORD: izafiyet
+[izafiyet:relativity] noun · B2
+  gloss: the state of being relative; dependence on something else
+  definition: değerin veya niteliğin başka bir ölçüte bağlı olma durumu
+  example: Güzellik kavramında büyük bir izafiyet vardır.
+  en: relativity
+  de: Relativität  <- CHECK
+
+## WORD: izah
+[izah:explanation] noun · B2
+  gloss: the act of making something clear or explaining it
+  definition: bir konuyu anlaşılır hâle getirme işi
+  example: Bu konuda kısa bir izah yapabilir misiniz?
+  en: explanation   | alternatives: clarification
+  de: Erklärung   | alternatives: Erläuterung  <- CHECK
+
+## WORD: izci
+[izci:scout_member] noun · B1
+  gloss: a member of the scouting youth organization
+  definition: gençlere doğada yaşamayı ve birlikte çalışmayı öğreten topluluğun üyesi
+  example: Okuldan sonra izci grubuyla kampa gittik.
+  en: scout
+  de: Pfadfinder  <- CHECK
+
+## WORD: izdiham
+[izdiham:crowd_crush] noun · C1
+  gloss: a dense, pressing crowd of people
+  definition: çok sayıda kişinin sıkışarak birbirine baskı yaptığı kalabalık
+  example: Kapılar açılınca izdiham yaşandı.
+  en: crush   | alternatives: crowd crush / stampede
+  de: Gedränge  <- CHECK
+
+## WORD: izin
+[izin:permission] noun · A1
+  gloss: approval or authorization to do something
+  definition: bir şeyi yapmaya yetki veren onay
+  example: Annemden sinemaya gitmek için izin aldım.
+  en: permission   | alternatives: consent
+  de: Erlaubnis   | alternatives: Genehmigung  <- CHECK
+[izin:leave_absence] noun · A2
+  gloss: authorized time away from work or duty
+  definition: işten veya görevden uzak kalmak için verilen süre
+  example: Yarın izin alıp doktora gideceğim.
+  en: leave   | alternatives: time off
+  de: Urlaub   | alternatives: Freistellung  <- CHECK
+
+## WORD: izin vermek
+[izin vermek:give_permission] verb · A1
+  gloss: to allow someone to do something
+  definition: birinin bir şeyi yapmasını kabul etmek
+  example: Babam bugün arkadaşımda kalmama izin verdi.
+  en: to allow   | alternatives: to let / to permit
+  de: erlauben   | alternatives: gestatten  <- CHECK
+[izin vermek:grant_leave] verb · B1
+  gloss: to give someone official time off from work
+  definition: birine işinden resmi olarak belirli bir süre ayrılma hakkı tanımak
+  example: Müdür, hastalanan işçiye iki gün izin verdi.
+  en: to give time off   | alternatives: to grant leave
+  de: freistellen   | alternatives: freigeben / beurlauben / Urlaub gewähren  <- CHECK
+
+## WORD: izinli
+[izinli:on_leave] adjective · A2
+  gloss: having official permission to be away from work or duty
+  definition: işinden geçici olarak ayrı kalmasına resmî onay verilmiş olan
+  example: Bu hafta izinli olduğu için ofise gelmedi.
+  en: on leave
+  de: im Urlaub   | alternatives: beurlaubt  <- CHECK
+[izinli:permitted] adjective · B1
+  gloss: allowed or having permission to do something
+  definition: bir şeyi yapmasına engel olunmayan, serbest bırakılmış
+  example: Öğrenciler bugün okuldan izinli.
+  en: allowed   | alternatives: permitted
+  de: erlaubt   | alternatives: berechtigt / beurlaubt  <- CHECK
+
+## WORD: izinli olmak
+[izinli olmak:on_leave] adjective · A2
+  gloss: having official permission to be away from work or duty
+  definition: işe ya da göreve gitmemek için onay almış olmak
+  example: Bugün izinli olduğum için evde kalacağım.
+  en: on leave
+  de: beurlaubt   | alternatives: Urlaub haben / dienstfrei  <- CHECK
+[izinli olmak:permitted] adjective · A2
+  gloss: having permission to do something
+  definition: bir şeyi yapmak için onay almış olmak
+  example: Bugün erken çıkmak için izinli olduğunu söyledi.
+  en: allowed   | alternatives: permitted
+  de: erlaubt   | alternatives: berechtigt  <- CHECK
+
+## WORD: izlemek
+[izlemek:watch_view] verb · A1
+  gloss: to watch or look at something happening
+  definition: bir olay olurken ona dikkatle bakmak
+  example: Akşam televizyonda maç izliyoruz.
+  en: to watch   | alternatives: to view
+  de: anschauen   | alternatives: ansehen  <- CHECK
+[izlemek:follow_track] verb · B1
+  gloss: to follow a course, path or development
+  definition: bir şeyin gidişatını adım adım takip etmek
+  example: Doktor hastalığın gelişimini her hafta izliyor.
+  en: to follow   | alternatives: to track / to monitor
+  de: verfolgen   | alternatives: beobachten  <- CHECK
+
+## WORD: izlenim
+[izlenim:impression] noun · B1
+  gloss: an idea or feeling you get about someone or something
+  definition: bir kişi ya da şey hakkında oluşan düşünce veya duygu
+  example: Yeni öğretmenim bende iyi bir izlenim bıraktı.
+  en: impression
+  de: Eindruck  <- CHECK
+
+## WORD: izleyici
+[izleyici:spectator_viewer] noun · A2
+  gloss: a person who watches a show, film or event
+  definition: bir gösteriyi, filmi veya olayı seyreden kişi
+  example: Maçta binlerce izleyici tribünleri doldurdu.
+  en: spectator   | alternatives: viewer
+  de: Zuschauer  <- CHECK
+
+## WORD: izmarit
+[izmarit:cigarette_butt] noun · B1
+  gloss: the small remaining end of a smoked cigarette
+  definition: içilip atılmış sigaranın kalan küçük ucu
+  example: Kaldırımda bir sürü izmarit vardı.
+  en: cigarette butt
+  de: Zigarettenstummel   | alternatives: Kippe  <- CHECK
+
+## WORD: izole
+[izole:isolated_separated] adjective · B1
+  gloss: kept apart from others; separated from surroundings
+  definition: başka kişilerden veya çevresinden ayrı tutulan
+  example: Doktor, hastayı bir süre izole tuttu.
+  en: isolated   | alternatives: separated
+  de: isoliert   | alternatives: abgesondert  <- CHECK
+[izole:insulated] adjective · B2
+  gloss: protected from heat, sound, or electricity by a material barrier
+  definition: ısı, ses veya elektriğin geçmesini önleyen bir katmanla korunmuş
+  example: Bu kablo, dış yüzeyinden iyi izole edilmiş.
+  en: insulated
+  de: isoliert   | alternatives: gedämmt  <- CHECK
+
+## WORD: izotop
+[izotop:isotope] noun · C1
+  gloss: a form of a chemical element with a different number of neutrons
+  definition: aynı elementin nötron sayısı farklı olan biçimi
+  example: Bazı izotoplar tıpta tedavi amacıyla kullanılır.
+  en: isotope
+  de: Isotop  <- CHECK
+
+## WORD: iç
+[iç:interior_inside] noun · A2
+  gloss: the inner part or inside of something
+  definition: bir şeyin dışarıdan görünmeyen bölümü
+  example: Kutunun içine eski fotoğrafları koydum.
+  en: inside   | alternatives: interior
+  de: Inneres  <- CHECK
+[iç:inner_interior_adj] adjective · A2
+  gloss: located on or relating to the inside
+  definition: dış yüzeyde değil, bir şeyin orta bölümünde bulunan
+  example: Evin iç duvarlarını açık renge boyadık.
+  en: interior   | alternatives: inner / inside
+  de: inner  <- CHECK
+
+## WORD: iç çamaşırı
+[iç çamaşırı:underwear] noun · A2
+  gloss: clothing worn next to the skin under other clothes
+  definition: başka giysilerin altında, tene doğrudan değecek şekilde giyilen giysi
+  example: Seyahate çıkarken temiz iç çamaşırı koydum.
+  en: underwear   | alternatives: underclothes
+  de: Unterwäsche  <- CHECK
+
+## WORD: içecek
+[içecek:beverage_drink] noun · A1
+  gloss: a liquid that you drink, such as water, tea or juice
+  definition: su, çay veya meyve suyu gibi tüketilen sıvı
+  example: Sıcak havada soğuk bir içecek iyi gelir.
+  en: drink   | alternatives: beverage
+  de: Getränk  <- CHECK
+
+## WORD: içeri
+[içeri:inside_direction] adverb · A2
+  gloss: towards the inside of a place; in
+  definition: bir yerin dışından o yerin kapalı bölümüne doğru
+  example: Kapı açıktı, biz de hemen içeri girdik.
+  en: inside   | alternatives: in
+  de: hinein   | alternatives: herein  <- CHECK
+[içeri:interior_place] noun · A2
+  gloss: the inside part of something
+  definition: bir nesnenin dış yüzeyinin ardında kalan bölüm
+  example: Çekmecenin içerisi çok tozlanmış.
+  en: inside   | alternatives: interior
+  de: Innere   | alternatives: Innenraum  <- CHECK
+
+## WORD: içeri almak
+[içeri almak:let_inside] verb · A2
+  gloss: to bring or allow someone or something to enter an interior space
+  definition: kapalı bir yere girmesine izin vermek ya da onu oraya götürmek
+  example: Yağmur başlayınca kediyi içeri aldık.
+  en: to let in   | alternatives: to bring in
+  de: hereinlassen   | alternatives: hineinlassen  <- CHECK
+[içeri almak:take_into_custody] verb · B2
+  gloss: to take someone into custody or prison
+  definition: bir kişiyi güvenlik güçlerinin gözetimi altına alarak götürmek
+  example: Polis, hırsızı gece yarısı içeri aldı.
+  en: to arrest   | alternatives: to detain / to lock up
+  de: festnehmen   | alternatives: inhaftieren / einsperren  <- CHECK
+
+## WORD: içeride
+[içeride:inside_place] adverb · A2
+  gloss: in or into a building or room, not outside
+  definition: bir binanın ya da odanın dış kısmında değil, içinde
+  example: Yağmur başladı, hemen içeride bekleyelim.
+  en: inside
+  de: drinnen  <- CHECK
+[içeride:in_prison] adverb · B1
+  gloss: in prison, serving a sentence
+  definition: ceza aldığı için hapishanede bulunuyor olma durumunda
+  example: Kardeşi üç yıldır içeride, ailesi onu bekliyor.
+  en: in prison   | alternatives: inside / behind bars
+  de: im Gefängnis  <- CHECK
+
+## WORD: içerik
+[içerik:content_substance_or_subject_matter] noun · B1
+  gloss: the information, ideas, material, or subject matter contained in something
+  definition: bir kitapta, filmde veya yazıda verilen bilgi ve düşünceler
+  example: Bu kitabın içeriği çok ilgimi çekti.
+  en: content
+  de: Inhalt  <- CHECK
+
+## WORD: içerisinde
+[içerisinde:inside_of] preposition · A2
+  gloss: in, inside, within something
+  definition: bir şeyin dış tarafında değil, kapalı bölümünde
+  example: Anahtarlar çantanın içerisinde duruyor.
+  en: inside   | alternatives: in / within
+  de: in   | alternatives: innerhalb  <- CHECK
+[içerisinde:among_within_group] preposition · B1
+  gloss: among, within a group or period
+  definition: bir topluluğun ya da sürenin parçası olarak
+  example: Bu dönem içerisinde birçok yeni arkadaş edindim.
+  en: within   | alternatives: among / during
+  de: innerhalb   | alternatives: unter  <- CHECK
+
+## WORD: içerlemek
+[içerlemek:feel_resentment] verb · B2
+  gloss: to feel hurt or resentful about something
+  definition: bir davranış yüzünden üzüntü ve öfke duymak
+  example: Arkadaşının sözlerine hâlâ içerliyor.
+  en: to resent
+  de: übelnehmen   | alternatives: grollen / nachtragen  <- CHECK
+
+## WORD: içermek
+[içermek:contain_include] verb · A2
+  gloss: to have something inside or as a part
+  definition: içinde bir şey bulundurmak veya onu bir parça olarak taşıyor olmak
+  example: Bu kitap birçok güzel öykü içeriyor.
+  en: to contain   | alternatives: to include
+  de: enthalten   | alternatives: beinhalten  <- CHECK
+[içermek:involve_entail] verb · B2
+  gloss: to involve or require something as a necessary part
+  definition: bir şeyin gerçekleşmesi için gerekli bir özellik veya durumu gerektirmek
+  example: Bu görev, dikkatli olmayı içeriyor.
+  en: to involve   | alternatives: to entail / to require
+  de: beinhalten  <- CHECK
+
+## WORD: içgüdü
+[içgüdü:instinct] noun · B2
+  gloss: natural inborn tendency to behave in a certain way
+  definition: doğuştan gelen, öğrenilmemiş doğal davranış eğilimi
+  example: Anne kuş, içgüdüsüyle yavrularını korur.
+  en: instinct
+  de: Instinkt  <- CHECK
+
+## WORD: için
+[için:for_purpose_or_benefit] preposition · A1
+  gloss: intended for someone or something, or meant to achieve a purpose
+  definition: birine yarar sağlamak ya da bir amaca ulaşmak üzere
+  example: Bu hediye kardeşim için.
+  en: for
+  de: für  <- CHECK
+[için:because_of] preposition · A2
+  gloss: giving the reason or cause for something
+  definition: bir olayın neden gerçekleştiğini anlatan söz
+  example: Yağmur yağdığı için maç iptal oldu.
+  en: because   | alternatives: because of / since
+  de: wegen   | alternatives: aufgrund  <- CHECK
+
+## WORD: içinde
+[içinde:inside_within] adverb · A1
+  gloss: in or within something; inside a place or thing
+  definition: bir yerin veya eşyanın çevrelediği bölümde
+  example: Telefonum çantanın içinde kaldı.
+  en: inside   | alternatives: in
+  de: darin   | alternatives: drin / innen  <- CHECK
+[içinde:during_within_period] adverb · A2
+  gloss: within a period of time; during
+  definition: bir zaman aralığı sona ermeden; o süre boyunca
+  example: Bu işi üç gün içinde bitirmemiz gerekiyor.
+  en: within   | alternatives: in
+  de: innerhalb   | alternatives: binnen  <- CHECK
+
+## WORD: içindekiler
+[içindekiler:table_of_contents] noun · B1
+  gloss: list of chapters at the start of a book
+  definition: kitabın başında bölümlerin sırasını gösteren liste
+  example: Kitabın başındaki içindekiler bölümüne göz attım.
+  en: table of contents   | alternatives: contents
+  de: Inhaltsverzeichnis  <- CHECK
+[içindekiler:ingredients] noun · A2
+  gloss: the substances used to make a food or product
+  definition: bir yiyeceği veya ürünü hazırlarken kullanılan maddeler
+  example: Satın almadan önce paketteki içindekiler listesini okudum.
+  en: ingredients   | alternatives: contents
+  de: Zutaten   | alternatives: Inhaltsstoffe  <- CHECK
+
+## WORD: içinden
+[içinden:from_inside] adverb · A1
+  gloss: from within something, out of the inside of it
+  definition: bir şeyin kapalı bölümünden dışarı doğru
+  example: Anahtar kutunun içinden çıktı.
+  en: from inside
+  de: heraus   | alternatives: von innen / aus dem Inneren  <- CHECK
+[içinden:among_them] adverb · A2
+  gloss: from among a group of people or things
+  definition: bir topluluktaki kişilerden ya da nesnelerden biri olarak
+  example: Kutudaki kalemlerin içinden birini seç.
+  en: from among
+  de: darunter   | alternatives: aus  <- CHECK
+
+## WORD: içine
+[içine:into_inside] adverb · A1
+  gloss: into the inside of something; to the interior
+  definition: bir şeyin kapalı bölümüne doğru
+  example: Sütü bardağın içine boşalttım.
+  en: into   | alternatives: inside
+  de: hinein  <- CHECK
+
+## WORD: içirmek
+[içirmek:make_drink] verb · B2
+  gloss: to make someone drink something; to give a drink to
+  definition: bir kişinin bir sıvıyı tüketmesini sağlamak
+  example: Doktor, hastaya ilacı suyla içirmemizi söyledi.
+  en: to make drink
+  de: zu trinken geben   | alternatives: trinken lassen  <- CHECK
+
+## WORD: içki
+[içki:alcoholic_drink] noun · A2
+  gloss: a drink containing alcohol, such as beer, wine or spirits
+  definition: bira, şarap veya rakı gibi sarhoş edebilen sıvı
+  example: Kutlamada bazı yetişkinler içki içti.
+  en: alcohol   | alternatives: alcoholic drink / drink
+  de: Alkohol   | alternatives: alkoholisches Getränk  <- CHECK
+
+## WORD: içkin
+[içkin:inherent_immanent] adjective · C1
+  gloss: existing as a natural, essential part of something
+  definition: bir şeyin doğal ve temel parçası olarak var olan
+  example: Bu yöntemde belirsizlik ölçüm sürecine içkindir.
+  en: inherent   | alternatives: intrinsic
+  de: inhärent   | alternatives: innewohnend / immanent  <- CHECK
+
+## WORD: içmek
+[içmek:drink_liquid] verb · A1
+  gloss: to take a liquid into the mouth and swallow it
+  definition: bir sıvıyı ağza alıp yutmak
+  example: Her sabah kahvaltıda süt içmek isterim.
+  en: to drink
+  de: trinken  <- CHECK
+
+## WORD: içtenlikle
+[içtenlikle:sincerely] adverb · B1
+  gloss: in a sincere, honest and genuine way
+  definition: duygu ve düşüncelerini saklamadan, gerçekten
+  example: Sana içtenlikle teşekkür etmek istiyorum.
+  en: sincerely   | alternatives: genuinely / honestly
+  de: aufrichtig   | alternatives: ehrlich / von Herzen  <- CHECK
+
+## WORD: iğne
+[iğne:sewing_needle] noun · A2
+  gloss: a thin pointed tool used for sewing with thread
+  definition: dikiş dikmek için kullanılan ince, sivri uçlu araç
+  example: Düğmeyi dikmek için iğneye kalın bir ip geçirdim.
+  en: needle
+  de: Nadel  <- CHECK
+[iğne:medical_injection] noun · A2
+  gloss: a hollow needle used to inject medicine or draw blood
+  definition: ilaç vermek veya kan almak için kullanılan ince, içi boş araç
+  example: Hemşire aşı için yeni bir iğne aldı.
+  en: needle
+  de: Injektionsnadel   | alternatives: Kanüle / Nadel  <- CHECK
+
+## WORD: iğnelemek
+[iğnelemek:prick_with_needle] verb · B2
+  gloss: to prick or pierce with a needle or sharp point
+  definition: bir şeyi sivri uçlu ince bir araçla delmek
+  example: Çocuk balonu iğneleyip patlattı.
+  en: to prick   | alternatives: to pierce
+  de: stechen   | alternatives: anstechen / durchstechen  <- CHECK
+[iğnelemek:make_fun_of] verb · B2
+  gloss: to tease or mock someone with cutting remarks
+  definition: birine dokunaklı ve kırıcı sözler söylemek
+  example: Toplantıda sürekli arkadaşını iğneleyip durdu.
+  en: to needle   | alternatives: to tease
+  de: sticheln  <- CHECK
+
+## WORD: iğrenmek
+[iğrenmek:feel_disgust] verb · B2
+  gloss: to feel strong dislike or revulsion for something
+  definition: bir şeyden dolayı çok rahatsız olup uzaklaşmak istemek
+  example: O yemek kokusundan hemen iğrendim.
+  en: to be disgusted
+  de: sich ekeln   | alternatives: Abscheu empfinden  <- CHECK
+
+## WORD: iğrenç
+[iğrenç:disgusting] adjective · B1
+  gloss: extremely unpleasant, revolting to the senses
+  definition: çok kötü kokan veya görünen, insanda tiksinme uyandıran
+  example: Çöpler günlerdir toplanmadı, koku gerçekten iğrenç.
+  en: disgusting   | alternatives: revolting
+  de: ekelhaft   | alternatives: widerlich / abscheulich  <- CHECK
+[iğrenç:despicable] adjective · B1
+  gloss: morally vile, deserving contempt
+  definition: ahlak kurallarına aykırı davranışları yüzünden saygıyı hak etmeyen
+  example: İnsanları kandırmak gerçekten iğrenç bir davranış.
+  en: despicable   | alternatives: disgraceful / vile
+  de: widerwärtig   | alternatives: verachtenswert / abscheulich  <- CHECK
+
+## WORD: iş
+[iş:work_job] noun · A1
+  gloss: employment or work done to earn a living
+  definition: para kazanmak için yapılan düzenli çalışma
+  example: Babam her sabah işe erken gider.
+  en: work   | alternatives: job / employment
+  de: Arbeit   | alternatives: Job  <- CHECK
+[iş:matter_affair] noun · A2
+  gloss: a matter, task, or affair needing attention
+  definition: ilgilenilmesi gereken konu, görev ya da mesele
+  example: Bugün halletmem gereken önemli bir iş var.
+  en: matter   | alternatives: affair / task
+  de: Angelegenheit   | alternatives: Sache / Aufgabe  <- CHECK
+
+## WORD: iş adamı
+[iş adamı:businessman] noun · A2
+  gloss: a man who works in business, especially a company owner or manager
+  definition: şirket sahibi olan ya da bir şirketi yöneten erkek
+  example: Babam yeni bir iş adamıyla tanıştı.
+  en: businessman
+  de: Geschäftsmann   | alternatives: Unternehmer  <- CHECK
+
+## WORD: iş görüşmesi
+[iş görüşmesi:job_interview] noun · A2
+  gloss: a meeting where someone is asked questions for a job
+  definition: bir göreve alınmak isteyen kişinin sorulara cevap verdiği toplantı
+  example: Yarın iş görüşmesi için erken kalkacağım.
+  en: job interview
+  de: Vorstellungsgespräch   | alternatives: Bewerbungsgespräch  <- CHECK
+
+## WORD: işaret
+[işaret:sign_signal] noun · A1
+  gloss: a gesture, sound, or object conveying information or an instruction
+  definition: bir bilgi ya da yönerge veren hareket, ses veya nesne
+  example: Öğretmen sessiz olmamız için bir işaret verdi.
+  en: signal   | alternatives: sign / gesture
+  de: Zeichen   | alternatives: Signal  <- CHECK
+
+## WORD: işaret etmek
+[işaret etmek:point_at] verb · A2
+  gloss: to show something by pointing a finger at it
+  definition: parmağını uzatarak bir şeyi göstermek
+  example: Haritadaki yolu parmağıyla işaret etti.
+  en: to point at   | alternatives: to point to
+  de: auf etwas zeigen   | alternatives: auf etwas deuten / zeigen  <- CHECK
+[işaret etmek:indicate_signal] verb · B1
+  gloss: to be a sign of something; to indicate
+  definition: bir şeyin varlığını veya durumunu belli etmek
+  example: Bu bulgular sorunun büyüdüğüne işaret ediyor.
+  en: to indicate   | alternatives: to signal / to suggest
+  de: hindeuten  <- CHECK
+
+## WORD: işaret koymak
+[işaret koymak:mark_mark] verb · A2
+  gloss: to put a mark or sign on something
+  definition: bir şeyin üzerine onu tanıtan küçük bir çizgi veya simge çizmek
+  example: Öğretmen, sınav kâğıdındaki doğru cevapların yanına işaret koydu.
+  en: to mark
+  de: markieren   | alternatives: kennzeichnen  <- CHECK
+
+## WORD: işaretlemek
+[işaretlemek:mark_with_sign] verb · A2
+  gloss: to put a mark or sign on something
+  definition: bir şeyin üzerine belirgin bir simge koymak
+  example: Öğretmen doğru cevapları kırmızı kalemle işaretledi.
+  en: to mark   | alternatives: to tick / to check
+  de: markieren   | alternatives: kennzeichnen  <- CHECK
+
+## WORD: işbirlikçi
+[işbirlikçi:collaborator_helper] noun · B2
+  gloss: a person who works together with others on a task
+  definition: bir görevi başkalarıyla beraber yürüten kimse
+  example: Projede işbirlikçi olarak görev almak istiyorum.
+  en: collaborator   | alternatives: partner / team member
+  de: Mitarbeiter   | alternatives: Kooperationspartner  <- CHECK
+[işbirlikçi:traitor_enemy_helper] noun · C1
+  gloss: a person who helps an enemy or occupier against their own country
+  definition: düşmanla anlaşıp kendi ülkesine zarar veren kimse
+  example: Halk, savaş yıllarında düşmanla çalışan işbirlikçileri hiç affetmedi.
+  en: collaborator
+  de: Kollaborateur  <- CHECK
+
+## WORD: işbirliği
+[işbirliği:cooperation] noun · B1
+  gloss: working together with others toward a shared aim
+  definition: ortak bir amaç için başkalarıyla beraber çalışma
+  example: Bu projede okul ve aile işbirliği yaptı.
+  en: cooperation   | alternatives: collaboration
+  de: Zusammenarbeit   | alternatives: Kooperation  <- CHECK
+
+## WORD: işe yarar
+[işe yarar:useful] adjective · A2
+  gloss: helpful or effective for a purpose; of practical use
+  definition: bir amaca hizmet eden, gereken sonucu veren
+  example: Bu küçük çanta seyahatlerde çok işe yarar.
+  en: useful   | alternatives: helpful / handy
+  de: nützlich   | alternatives: brauchbar  <- CHECK
+
+## WORD: işemek
+[işemek:urinate] verb · A2
+  gloss: to pass urine from the body
+  definition: tuvalette vücuttaki atık sıvıyı dışarı vermek
+  example: Çocuk tuvalete gidip işedi.
+  en: to pee   | alternatives: to urinate
+  de: pinkeln   | alternatives: urinieren  <- CHECK
+
+## WORD: işgal
+[işgal:occupation_military] noun · B1
+  gloss: the military takeover and control of a place or country
+  definition: bir ülkenin asker gücüyle ele geçirilip yönetilmesi
+  example: Bu müzede işgal döneminden kalan eşyalar var.
+  en: occupation
+  de: Besatzung   | alternatives: Okkupation  <- CHECK
+
+## WORD: işgücü
+[işgücü:workforce] noun · B2
+  gloss: people available for work in a country or organization
+  definition: bir ülkede veya kurumda çalışabilecek insanların tamamı
+  example: Şirket, işgücünü genç çalışanlarla güçlendirmek istiyor.
+  en: workforce
+  de: Arbeitskräfte   | alternatives: Erwerbsbevölkerung  <- CHECK
+
+## WORD: işitmek
+[işitmek:hear] verb · A1
+  gloss: to perceive sound with the ears
+  definition: kulaklarla sesleri duymak
+  example: Dün gece dışarıdan bir ses işittim.
+  en: to hear
+  de: hören  <- CHECK
+
+## WORD: işitsel
+[işitsel:related_to_hearing] adjective · B2
+  gloss: relating to hearing or the sense of hearing
+  definition: duyma duyusuyla ilgili olan
+  example: Bu ders işitsel materyallerle destekleniyor.
+  en: auditory   | alternatives: aural
+  de: auditiv   | alternatives: akustisch  <- CHECK
+
+## WORD: işkadını
+[işkadını:businesswoman] noun · A2
+  gloss: a woman who works in business or management
+  definition: ticaretle uğraşan veya bir şirketi yöneten hanım
+  example: Bu işkadını toplantıda yeni projeyi anlattı.
+  en: businesswoman
+  de: Geschäftsfrau  <- CHECK
+
+## WORD: işkence
+[işkence:torture] noun · B1
+  gloss: the act of causing severe pain to punish or force someone
+  definition: birine ceza vermek veya onu bir şey yapmaya zorlamak için ağır acı çektirme
+  example: Savaşta sivillere işkence yapılması yasaktır.
+  en: torture
+  de: Folter  <- CHECK
+[işkence:ordeal] noun · B2
+  gloss: an extremely difficult or unpleasant experience
+  definition: çok zor ve dayanılması güç bir durum ya da yaşantı
+  example: Bu sınav benim için tam bir işkenceydi.
+  en: ordeal   | alternatives: torment / nightmare
+  de: Qual  <- CHECK
+
+## WORD: işkolik
+[işkolik:workaholic_person] adjective · B2
+  gloss: a person who works too much and cannot stop
+  definition: çok fazla çalışan ve dinlenmeyi bilmeyen kimse
+  example: Babam tam bir işkolik, tatilde bile telefonunu bırakmıyor.
+  en: workaholic
+  de: Workaholic   | alternatives: arbeitssüchtig  <- CHECK
+
+## WORD: işlek
+[işlek:busy_or_well_used] adjective · B1
+  gloss: busy or frequently used, especially of a road or place
+  definition: çok kişinin geçtiği veya sık kullandığı
+  example: Bu işlek caddede dükkânlar geç saate kadar açık.
+  en: busy   | alternatives: bustling / well-used
+  de: belebt  <- CHECK
+
+## WORD: işlem
+[işlem:transaction] noun · B1
+  gloss: a business or formal deal, often involving money or documents
+  definition: para veya belge alışverişini içeren resmî bir anlaşma
+  example: Bankada işlem yapmak için sıra numarası aldım.
+  en: transaction   | alternatives: deal
+  de: Transaktion   | alternatives: Geschäft / Vorgang  <- CHECK
+[işlem:procedure] noun · B1
+  gloss: a process or series of steps carried out to achieve a result
+  definition: bir sonuca varmak için izlenen adımlar bütünü
+  example: Başvurunuz için gerekli işlemleri bugün tamamlayın.
+  en: procedure   | alternatives: process / step
+  de: Verfahren   | alternatives: Vorgang / Prozess  <- CHECK
+
+## WORD: işlemci
+[işlemci:computer_processor] noun · B1
+  gloss: the chip in a computer that performs calculations and runs programs
+  definition: bilgisayarda hesapları yapan ve programları çalıştıran küçük elektronik parça
+  example: Yeni işlemci sayesinde bilgisayarım çok daha hızlı çalışıyor.
+  en: processor
+  de: Prozessor  <- CHECK
+
+## WORD: işlemek
+[işlemek:commit_crime] verb · B1
+  gloss: to carry out a crime or wrong act
+  definition: kötü veya yasa dışı bir şey yapmak
+  example: Polis, suç işleyen kişiyi hemen yakaladı.
+  en: to commit   | alternatives: to perpetrate
+  de: begehen   | alternatives: verüben  <- CHECK
+[işlemek:process_work_on] verb · B1
+  gloss: to work on or process a material into something
+  definition: bir maddeyi değiştirip kullanılır hale getirmek
+  example: Köylüler fabrikada pamuğu işlemeyi öğrendi.
+  en: to process   | alternatives: to work
+  de: verarbeiten   | alternatives: bearbeiten  <- CHECK
+[işlemek:function_operate] verb · B1
+  gloss: to function or operate, of a machine or system
+  definition: makine veya sistem olarak çalışmak
+  example: Bu eski telefon hâlâ sorunsuz işliyor.
+  en: to work   | alternatives: to operate / to function
+  de: funktionieren   | alternatives: laufen  <- CHECK
+
+## WORD: işletme
+[işletme:business_company] noun · A2
+  gloss: a company or firm that does commercial activity
+  definition: ürün satan veya hizmet veren ticari kuruluş
+  example: Bu işletme yeni çalışanlar arıyor.
+  en: business   | alternatives: company / firm
+  de: Unternehmen   | alternatives: Betrieb / Firma  <- CHECK
+[işletme:operation_management] noun · B2
+  gloss: the act of running or managing an organization
+  definition: bir kuruluşun faaliyetlerini düzenli biçimde sürdürme
+  example: Otelin işletmesini artık yeni bir şirket üstlendi.
+  en: management   | alternatives: operation / running
+  de: Betrieb   | alternatives: Führung  <- CHECK
+
+## WORD: işlev
+[işlev:function_role] noun · B1
+  gloss: the purpose or role that something is designed to do
+  definition: bir şeyin yerine getirmesi için tasarlandığı görev veya amaç
+  example: Bu cihazın en önemli işlevi havayı temizlemektir.
+  en: function   | alternatives: purpose / role
+  de: Funktion   | alternatives: Aufgabe / Zweck  <- CHECK
+
+## WORD: işsizlik
+[işsizlik:unemployment] noun · B1
+  gloss: the state of having no job
+  definition: bir kişinin gelir getiren bir görevde çalışmama durumu
+  example: Ülkede işsizlik son aylarda arttı.
+  en: unemployment
+  de: Arbeitslosigkeit  <- CHECK
+
+## WORD: iştah
+[iştah:appetite_for_food] noun · B1
+  gloss: the desire to eat food
+  definition: yemek yeme isteği
+  example: Hasta olduğum için bugün hiç iştahım yok.
+  en: appetite
+  de: Appetit  <- CHECK
+[iştah:desire_for_something] noun · B2
+  gloss: a strong desire or enthusiasm for something
+  definition: bir şeyi yapma ya da elde etme yönündeki güçlü istek
+  example: Yeni projelere olan iştahı hiç azalmıyor.
+  en: appetite   | alternatives: eagerness / desire / enthusiasm
+  de: Lust   | alternatives: Begeisterung / Verlangen  <- CHECK
+
+## WORD: iştirak
+[iştirak:participation] noun · B2
+  gloss: the act of taking part in something
+  definition: bir etkinlikte veya çalışmada yer alma durumu
+  example: Toplantıya herkesin iştiraki bekleniyor.
+  en: participation
+  de: Teilnahme   | alternatives: Beteiligung / Mitwirkung  <- CHECK
+[iştirak:business_partnership] noun · C1
+  gloss: a company or partnership one has a share in
+  definition: başka bir şirketin ortak olduğu işletme veya şirket
+  example: Banka, iştirakteki payını geçen yıl artırdı.
+  en: affiliate
+  de: Beteiligung  <- CHECK
+
+## WORD: işveren
+[işveren:employer] noun · B2
+  gloss: a person or company that pays people to work for them
+  definition: çalışan kişilere para ödeyip onları çalıştıran kişi veya kurum
+  example: Yeni işveren çalışanlarına iyi davranıyor.
+  en: employer
+  de: Arbeitgeber  <- CHECK
+
+## WORD: işyeri
+[işyeri:workplace] noun · B1
+  gloss: the place where someone works, an office or business
+  definition: kişilerin çalıştığı ofis, fabrika veya dükkân
+  example: Yeni işyerimde herkes öğle yemeğini birlikte yiyor.
+  en: workplace
+  de: Arbeitsplatz  <- CHECK
+
+## WORD: işçi
+[işçi:worker_employee] noun · A1
+  gloss: a person who works, especially in a manual or industrial job
+  definition: bir yerde çalışıp para kazanan kişi
+  example: Babam fabrikada işçi olarak çalışıyor.
+  en: worker   | alternatives: employee
+  de: Arbeiter   | alternatives: Arbeitnehmer / Beschäftigter  <- CHECK
+
+## WORD: jaluzi
+[jaluzi:window_blinds] noun · B2
+  gloss: window covering with horizontal slats that can be tilted
+  definition: pencerelere takılan, yatay ince çıtaları olan bir perde türü
+  example: Sabah güneşi girsin diye jaluziyi biraz araladı.
+  en: blinds   | alternatives: Venetian blind
+  de: Jalousie  <- CHECK
+
+## WORD: jambon
+[jambon:ham_meat] noun · A2
+  gloss: salted or smoked meat from a pig's leg or back
+  definition: domuzun tuzlanarak ya da tütsülenerek hazırlanan eti
+  example: Kahvaltıda jambonlu sandviç hazırladım.
+  en: ham
+  de: Schinken  <- CHECK
+
+## WORD: jandarma
+[jandarma:military_police_force] noun · B2
+  gloss: the gendarmerie, a military force policing rural areas
+  definition: özellikle şehir dışındaki yerlerde güvenliği sağlayan askerî kolluk gücü
+  example: Jandarma köy yolunda düzenli olarak devriye geziyor.
+  en: gendarmerie
+  de: Gendarmerie  <- CHECK
+
+## WORD: jant
+[jant:wheel_rim] noun · B2
+  gloss: the metal part of a wheel that the tyre is fitted onto
+  definition: lastiğin takıldığı tekerleğin metal dış bölümü
+  example: Çukura girince arabanın jantı eğildi.
+  en: rim
+  de: Felge  <- CHECK
+
+## WORD: jargon
+[jargon:specialized_language] noun · C1
+  gloss: special words used by a particular group or profession
+  definition: belirli bir topluluğun ya da meslek grubunun kullandığı özel sözcükler
+  example: Doktorların kendi aralarında kullandığı jargonu hastalar anlamıyor.
+  en: jargon
+  de: Fachsprache   | alternatives: Jargon / Fachjargon  <- CHECK
+
+## WORD: jartiyer
+[jartiyer:garter] noun · C1
+  gloss: a band or belt worn to hold up stockings
+  definition: uzun çorapları yukarıda tutmak için bacağa takılan bant
+  example: Kostüm provasından önce jartiyerini çantasına koydu.
+  en: garter
+  de: Strumpfhalter   | alternatives: Strapse / Strumpfband  <- CHECK
+
+## WORD: jel
+[jel:gel_substance] noun · B1
+  gloss: a thick soft substance used for hair or wounds
+  definition: saça veya yaraya sürülen koyu kıvamlı madde
+  example: Saçına biraz jel sürüp dışarı çıktı.
+  en: gel
+  de: Gel  <- CHECK
+
+## WORD: jenerasyon
+[jenerasyon:generation_group] noun · B2
+  gloss: all the people born around the same time
+  definition: yakın yıllarda doğmuş, benzer yaşlardaki insanların tümü
+  example: Yeni jenerasyon teknolojiyi çok hızlı öğreniyor.
+  en: generation   | alternatives: age group
+  de: Generation  <- CHECK
+
+## WORD: jeneratör
+[jeneratör:power_generator] noun · B2
+  gloss: a machine that produces electricity
+  definition: elektrik üreten makine
+  example: Elektrik kesilince binanın jeneratörü hemen devreye girdi.
+  en: generator
+  de: Generator   | alternatives: Stromgenerator  <- CHECK
+
+## WORD: jenerik
+[jenerik:film_credits] noun · B2
+  gloss: the names and titles shown at the beginning or end of a film
+  definition: bir filmin başında veya sonunda görev alan kişilerin adlarının ve işlerinin verildiği bölüm
+  example: Filmin jeneriği bitene kadar salonda kaldık.
+  en: credits
+  de: Filmcredits   | alternatives: Abspann / Vorspann  <- CHECK
+
+## WORD: jeofizik
+[jeofizik:geophysics_science] noun · C1
+  gloss: the science of the physical properties of the earth
+  definition: yerin yapısını ve fiziksel özelliklerini inceleyen bilim dalı
+  example: Üniversitede jeofizik okuyup depremleri araştırmak istiyor.
+  en: geophysics
+  de: Geophysik  <- CHECK
+
+## WORD: jeolog
+[jeolog:geologist] noun · B2
+  gloss: a scientist who studies rocks and the earth's structure
+  definition: yerin yapısını ve taşları bilimsel yollarla inceleyen kişi
+  example: Jeolog, dağdaki kaya örneklerini laboratuvara götürdü.
+  en: geologist
+  de: Geologe  <- CHECK
+
+## WORD: jeoloji
+[jeoloji:study_of_earth] noun · B1
+  gloss: the scientific study of Earth’s structure, history, rocks, and materials
+  definition: yerin yapısını, taşlarını ve geçmişini inceleyen bilim dalı
+  example: Üniversitede jeoloji okuyup dağları araştırmak istiyor.
+  en: geology
+  de: Geologie  <- CHECK
+
+## WORD: jeolojik
+[jeolojik:geological] adjective · B2
+  gloss: relating to the study of the earth's structure and rocks
+  definition: yerin yapısını ve kayaçları araştıran bilimle ilgili
+  example: Jeolojik araştırmalar bu bölgenin geçmişini anlamamıza yardım ediyor.
+  en: geological
+  de: geologisch  <- CHECK
+
+## WORD: jeopolitik
+[jeopolitik:geopolitics] noun · B2
+  gloss: the study of geography and politics and their influence on states
+  definition: coğrafyanın devletlerin siyaseti üzerindeki etkisini inceleyen bilim dalı
+  example: Üniversitede jeopolitik dersini çok ilginç buldum.
+  en: geopolitics
+  de: Geopolitik  <- CHECK
+
+## WORD: jeotermal
+[jeotermal:geothermal_energy] adjective · C1
+  gloss: relating to heat from inside the earth, used for energy
+  definition: yerin derinliklerindeki sıcaklıkla ilgili olan
+  example: Bu bölgede jeotermal enerjiyle seralar ısıtılıyor.
+  en: geothermal
+  de: geothermisch   | alternatives: geothermal  <- CHECK
+
+## WORD: jest
+[jest:gesture] noun · B1
+  gloss: a movement or action used to express meaning
+  definition: bir duyguyu veya düşünceyi anlatmak için yapılan el hareketi
+  example: Konuşurken elleriyle sürekli jest yapıyordu.
+  en: gesture
+  de: Geste  <- CHECK
+
+## WORD: jet
+[jet:aircraft] noun · B1
+  gloss: a fast aircraft powered by jet engines
+  definition: motoru sıcak gaz püskürterek çalışan çok hızlı uçak
+  example: Jet, pistten havalandıktan sonra hızla yükseldi.
+  en: jet
+  de: Jet   | alternatives: Düsenflugzeug  <- CHECK
+
+## WORD: jeton
+[jeton:coin_token] noun · B2
+  gloss: a small coin-like piece used in machines or for games
+  definition: makine çalıştırmak veya oyun oynamak için kullanılan küçük, yuvarlak parça
+  example: Oyunda kullanmak için kasadan iki jeton aldım.
+  en: token
+  de: Spielmarke  <- CHECK
+
+## WORD: jilet
+[jilet:razor_blade] noun · A2
+  gloss: a thin, sharp blade used for shaving
+  definition: sakal veya kıl kesmek için kullanılan ince, keskin metal parça
+  example: Yeni bir jilet alıp yüzümü tıraş ettim.
+  en: razor blade
+  de: Rasierklinge  <- CHECK
+
+## WORD: jimnastik
+[jimnastik:gymnastics_sport] noun · B1
+  gloss: the sport of physical exercises and acrobatic movements
+  definition: bedeni esnetip güçlendiren, akrobatik hareketler içeren spor dalı
+  example: Kızım haftada iki gün jimnastik dersine gidiyor.
+  en: gymnastics
+  de: Turnen   | alternatives: Gymnastik  <- CHECK
+
+## WORD: jinekolog
+[jinekolog:gynecologist] noun · B2
+  gloss: a doctor who treats women's reproductive health
+  definition: kadınların üreme organlarıyla ilgili sağlık sorunlarını inceleyen ve tedavi eden doktor
+  example: Kontrol için jinekologdan randevu aldı.
+  en: gynecologist
+  de: Gynäkologe   | alternatives: Frauenarzt  <- CHECK
+
+## WORD: jogging
+[jogging:exercise_running] noun · B1
+  gloss: running slowly at a steady pace for exercise
+  definition: sağlık amacıyla yavaş ve düzenli tempoda koşma
+  example: Her sabah parkta yarım saat jogging yapıyorum.
+  en: jogging   | alternatives: running
+  de: Joggen   | alternatives: Laufen  <- CHECK
+
+## WORD: joker
+[joker:wild_card] noun · B2
+  gloss: a playing card that can represent any other card
+  definition: oyunda, başka herhangi bir kartın yerine kullanılabilen özel kart
+  example: Bu elde jokeri istediğim kart yerine kullanabilirim.
+  en: joker   | alternatives: wild card
+  de: Joker  <- CHECK
+
+## WORD: jokey
+[jokey:jockey] noun · B2
+  gloss: a person who rides horses in races
+  definition: at yarışlarında atı süren kişi
+  example: Jokey yarışı birinci bitirdi ve büyük ödülü aldı.
+  en: jockey
+  de: Jockey   | alternatives: Rennreiter  <- CHECK
+
+## WORD: judo
+[judo:martial_art] noun · B2
+  gloss: a Japanese martial art and combat sport using throws and holds
+  definition: rakibi yere düşürme ve tutma hareketlerine dayanan Japon dövüş sporu
+  example: Kardeşim üniversitede judo öğrenmeye başladı.
+  en: judo
+  de: Judo  <- CHECK
+
+## WORD: jöle
+[jöle:hair_styling_gel] noun · B1
+  gloss: a thick product used to style and hold hair
+  definition: saçı şekillendirip sabitlemek için kullanılan koyu kıvamlı ürün
+  example: Saçına biraz jöle sürüp dışarı çıktı.
+  en: gel   | alternatives: hair gel
+  de: Haargel  <- CHECK
+[jöle:sweet_jelly_dessert] noun · B1
+  gloss: a soft sweet food made from fruit juice or gelatin
+  definition: meyve suyu veya jelatinle hazırlanan soğuk, tatlı yiyecek
+  example: Çocuklar yemekten sonra jöle istedi.
+  en: jelly   | alternatives: gelatin dessert
+  de: Gelee   | alternatives: Götterspeise  <- CHECK
+
+## WORD: jübile
+[jübile:anniversary_celebration] noun · C1
+  gloss: a special celebration marking a long period of service or an anniversary
+  definition: uzun bir hizmet süresini veya bir yıl dönümünü kutlayan özel tören
+  example: Tiyatro sanatçısı için sahnede görkemli bir jübile düzenlendi.
+  en: jubilee   | alternatives: anniversary celebration
+  de: Jubiläumsfeier   | alternatives: Jubiläum  <- CHECK
+[jübile:farewell_match] noun · C1
+  gloss: a special match honoring a retiring or long-serving sportsperson
+  definition: uzun süre oynayan veya sahalardan ayrılan bir kişi için yapılan özel maç
+  example: Kulüp, kaptanı için görkemli bir jübile düzenledi.
+  en: testimonial   | alternatives: testimonial match / farewell match
+  de: Abschiedsspiel  <- CHECK
+
+## WORD: jüri
+[jüri:judging_panel] noun · B1
+  gloss: A group that evaluates contestants or works and selects winners
+  definition: yarışmada kazananı seçen görevli kişiler topluluğu
+  example: Jüri üyeleri sonuçları bugün açıklayacak.
+  en: jury
+  de: Jury  <- CHECK
+
+## WORD: kaba
+[kaba:rude_impolite] adjective · A1
+  gloss: not polite; showing bad manners
+  definition: başkalarına saygısızca davranan, terbiyesiz
+  example: O adam çok kaba, kimseye selam vermiyor.
+  en: rude   | alternatives: impolite
+  de: unhöflich   | alternatives: grob  <- CHECK
+[kaba:coarse_rough] adjective · B1
+  gloss: rough to the touch; not smooth or fine
+  definition: yüzeyi pürüzlü olan, ele yumuşak gelmeyen
+  example: Bu kumaş çok kaba, cildimi rahatsız ediyor.
+  en: rough   | alternatives: coarse
+  de: rau   | alternatives: grob  <- CHECK
+[kaba:crude_unrefined] adjective · B2
+  gloss: simple and unrefined in style or quality
+  definition: yapımı özensiz ve basit olan, incelik taşımayan
+  example: Duvardaki kaba sıva işçiliği hemen göze çarpıyordu.
+  en: crude   | alternatives: rough / unrefined
+  de: grob   | alternatives: schlicht  <- CHECK
+
+## WORD: kabaca
+[kabaca:roughly_approximately] adverb · B1
+  gloss: approximately, without exact details
+  definition: tam olarak değil, yaklaşık bir biçimde
+  example: Toplantıya kabaca yirmi kişi katıldı.
+  en: roughly   | alternatives: approximately / about
+  de: ungefähr   | alternatives: etwa / circa  <- CHECK
+[kabaca:rudely] adverb · B2
+  gloss: in a rude, impolite manner
+  definition: saygısız ve kırıcı bir biçimde
+  example: Misafirlere kabaca davranınca herkes çok şaşırdı.
+  en: rudely   | alternatives: impolitely
+  de: unhöflich   | alternatives: grob  <- CHECK
+
+## WORD: kabadayı
+[kabadayı:tough_guy] noun · B2
+  gloss: a swaggering, intimidating man who uses force to dominate others
+  definition: gücünü kullanarak başkalarını korkutan ve onlara hükmetmeye çalışan erkek
+  example: Kabadayı mahalledeki esnaftan para istedi.
+  en: bully   | alternatives: tough guy / thug
+  de: Schläger  <- CHECK
+[kabadayı:swaggering] adjective · B2
+  gloss: behaving in a boastful, rough, or intimidating manner
+  definition: kendini güçlü gösterip başkalarına sert ve korkutucu davranan
+  example: Kabadayı tavırlarıyla herkesi rahatsız etti.
+  en: swaggering   | alternatives: bullying / thuggish
+  de: großspurig   | alternatives: rüpelhaft  <- CHECK
+
+## WORD: kabahat
+[kabahat:fault_blame] noun · B2
+  gloss: responsibility for a mistake or wrongdoing; blame
+  definition: bir yanlışın sorumluluğu, suçun kime ait olduğu
+  example: Bu olayda kabahat tamamen bende değil.
+  en: fault   | alternatives: blame
+  de: Schuld   | alternatives: Verantwortung  <- CHECK
+[kabahat:offense_misdeed] noun · B2
+  gloss: a wrong or minor offence; misdeed
+  definition: yanlış veya kural dışı bir davranış
+  example: Bu küçük kabahat yüzünden kimseyi suçlamayalım.
+  en: offense   | alternatives: misdeed / wrongdoing
+  de: Vergehen   | alternatives: Missetat  <- CHECK
+
+## WORD: kabak
+[kabak:pumpkin_squash] noun · A2
+  gloss: a large round orange vegetable (pumpkin) or similar gourd
+  definition: yemeği yapılan, yeşil ya da turuncu renkli, etli bir sebze
+  example: Annem fırında kabak pişirdi, kokusu çok güzeldi.
+  en: squash   | alternatives: zucchini / pumpkin
+  de: Kürbis  <- CHECK
+[kabak:bald] adjective · A2
+  gloss: having no hair on the head
+  definition: başında hiç saçı bulunmayan
+  example: Dedemin kabak başı güneşte parlıyordu.
+  en: bald
+  de: kahl  <- CHECK
+
+## WORD: kabakulak
+[kabakulak:mumps_disease] noun · C1
+  gloss: a viral illness causing swelling of the glands in the neck
+  definition: boyun çevresindeki bezleri şişiren, virüslerin yol açtığı bulaşıcı hastalık
+  example: Doktor, kabakulak geçiren çocuğun dinlenmesini önerdi.
+  en: mumps
+  de: Mumps  <- CHECK
+
+## WORD: kaban
+[kaban:coat_overcoat] noun · A2
+  gloss: a warm outer garment worn over other clothes
+  definition: soğuk havalarda başka giysilerin üzerine giyilen kalın giysi
+  example: Kabanımı giyip markete kadar yürüdüm.
+  en: coat   | alternatives: overcoat
+  de: Mantel   | alternatives: Wintermantel  <- CHECK
+
+## WORD: kabarcık
+[kabarcık:blister_skin] noun · B1
+  gloss: a small bubble on the skin filled with liquid
+  definition: deride içi sıvı dolu küçük şişlik
+  example: Sıcak tavaya dokununca parmağımda kabarcık oluştu.
+  en: blister
+  de: Blase  <- CHECK
+[kabarcık:bubble_air] noun · B1
+  gloss: a small ball of air or gas in a liquid
+  definition: sıvının içinde oluşan küçük hava ya da gaz topu
+  example: Çorba kaynayınca yüzeyinde kabarcıklar oluştu.
+  en: bubble
+  de: Blase   | alternatives: Luftblase  <- CHECK
+
+## WORD: kabarmak
+[kabarmak:swell_rise] verb · B1
+  gloss: to become larger, fuller or higher in volume
+  definition: hacmi artmak, daha büyük ve dolgun duruma gelmek
+  example: Şiddetli yağmurdan sonra dere hızla kabardı.
+  en: to swell   | alternatives: to rise
+  de: anschwellen   | alternatives: schwellen  <- CHECK
+[kabarmak:rise_increase] verb · B1
+  gloss: to increase or rise in amount or level
+  definition: miktarı veya düzeyi artmak, yükselmek
+  example: Son zamdan sonra market fiyatları iyice kabardı.
+  en: to rise   | alternatives: to go up / to increase
+  de: steigen   | alternatives: ansteigen / zunehmen  <- CHECK
+[kabarmak:dough_rise] verb · B1
+  gloss: of dough, to rise and expand before baking
+  definition: mayalanarak hacimce büyümek
+  example: Hamur sıcak yerde bir saat bekleyince iyice kabardı.
+  en: to rise   | alternatives: to swell
+  de: aufgehen   | alternatives: gehen  <- CHECK
+
+## WORD: kabarık
+[kabarık:swollen_puffy] adjective · B2
+  gloss: swollen, puffed up, raised above the surface
+  definition: normal boyutundan büyük ve dışa doğru çıkmış
+  example: Dün düşen çocuğun dizi bugün hâlâ kabarık.
+  en: swollen   | alternatives: puffy
+  de: geschwollen   | alternatives: angeschwollen  <- CHECK
+[kabarık:fluffy_voluminous] adjective · B2
+  gloss: full and soft in volume, like fluffy hair or a thick pillow
+  definition: dolgun ve yumuşak görünen, hacimli
+  example: Yastık o kadar kabarık ki başım içine gömülüyor.
+  en: fluffy   | alternatives: plump / puffy
+  de: bauschig   | alternatives: flauschig / voluminös  <- CHECK
+
+## WORD: kabile
+[kabile:tribe] noun · B1
+  gloss: a group of people sharing a common culture and ancestry
+  definition: ortak gelenekleri ve geçmişi olan insan topluluğu
+  example: Bu kabile, her yıl aynı yerde buluşur.
+  en: tribe
+  de: Stamm  <- CHECK
+
+## WORD: kabiliyet
+[kabiliyet:ability_capacity] noun · A2
+  gloss: natural or learned ability to do something
+  definition: bir işi yapmaya yarayan doğuştan gelen veya öğrenilen özellik
+  example: Yeni görevinde kabiliyetini kısa sürede gösterdi.
+  en: ability   | alternatives: skill / talent
+  de: Fähigkeit   | alternatives: Begabung  <- CHECK
+
+## WORD: kabin
+[kabin:aircraft_cabin] noun · B1
+  gloss: the passenger area inside an aircraft
+  definition: uçakta yolcuların oturduğu kapalı bölüm
+  example: Uçağın kabininde sessizlik vardı, herkes uyuyordu.
+  en: cabin
+  de: Flugzeugkabine   | alternatives: Kabine / Passagierkabine  <- CHECK
+[kabin:small_room_booth] noun · B1
+  gloss: a small enclosed room, e.g. for changing clothes or a shower
+  definition: üstü ve yanları kapalı, tek kişinin kullanabildiği küçük oda
+  example: Denizden sonra duş kabinine girdim.
+  en: cubicle   | alternatives: booth
+  de: Kabine  <- CHECK
+
+## WORD: kabine
+[kabine:government_cabinet] noun · B2
+  gloss: the group of senior ministers of a government
+  definition: ülkeyi yönetmek için birlikte çalışan bakanların oluşturduğu grup
+  example: Kabine, yeni bütçe taslağını bugün görüştü.
+  en: cabinet
+  de: Kabinett   | alternatives: Regierung  <- CHECK
+
+## WORD: kabir
+[kabir:grave_tomb] noun · B2
+  gloss: the place in the ground where a dead person is buried
+  definition: ölü bir insanın gömüldüğü toprak altındaki yer
+  example: Dedemin kabrini her bayram ziyaret ederiz.
+  en: grave   | alternatives: tomb / burial place
+  de: Grab  <- CHECK
+
+## WORD: kablo
+[kablo:wire_cable] noun · A2
+  gloss: a flexible wire or bundle of wires carrying electricity or signals
+  definition: elektrik veya sinyal taşıyan esnek metal tel
+  example: Televizyonun kablosu masanın arkasında kaldı.
+  en: cable   | alternatives: wire
+  de: Kabel  <- CHECK
+
+## WORD: kabristan
+[kabristan:cemetery] noun · C1
+  gloss: a place where dead people are buried
+  definition: ölülerin gömüldüğü, mezarların bulunduğu yer
+  example: Her bayram ailece kabristanı ziyaret ederiz.
+  en: cemetery   | alternatives: graveyard
+  de: Friedhof  <- CHECK
+
+## WORD: kabuk
+[kabuk:outer_covering] noun · A2
+  gloss: the hard or protective outer layer of something
+  definition: bir şeyi dış etkilere karşı koruyan sert dış tabaka
+  example: Kaplumbağanın kabuğu onu korur.
+  en: shell
+  de: Schale   | alternatives: Panzer / Hülle  <- CHECK
+[kabuk:crust_layer] noun · A2
+  gloss: a hard outer layer formed on a surface, such as bread or earth
+  definition: ekmek veya toprağın üstünde oluşan sert tabaka
+  example: Fırından çıkan ekmeğin kabuğu çok çıtırdı.
+  en: crust
+  de: Kruste  <- CHECK
+[kabuk:skin_peel] noun · A2
+  gloss: a piece or layer of skin that comes off
+  definition: meyve ya da sebzenin dışını örten ince tabaka
+  example: Elmanın kabuğunu soymadan yemeyi severim.
+  en: peel   | alternatives: skin / rind
+  de: Schale   | alternatives: Haut  <- CHECK
+
+## WORD: kabul
+[kabul:acceptance] noun · A2
+  gloss: the act of agreeing to or accepting something
+  definition: bir öneriye veya isteğe evet deme
+  example: Başvurum kabul edildi, çok sevindim.
+  en: acceptance
+  de: Annahme  <- CHECK
+[kabul:admission] noun · B1
+  gloss: allowing someone to enter a place or join a group
+  definition: birinin bir yere girmesine veya bir gruba katılmasına izin verme
+  example: Üniversiteye kabul mektubu bugün postadan geldi.
+  en: admission
+  de: Aufnahme   | alternatives: Zulassung  <- CHECK
+
+## WORD: kabul edilebilir
+[kabul edilebilir:acceptable] adjective · B1
+  gloss: good enough to be agreed to or allowed
+  definition: izin verilmesi ya da onaylanması için yeterince uygun
+  example: Bu ücret benim için kabul edilebilir.
+  en: acceptable   | alternatives: satisfactory
+  de: akzeptabel   | alternatives: annehmbar  <- CHECK
+
+## WORD: kabul etmek
+[kabul etmek:accept_agree] verb · A2
+  gloss: to agree to or say yes to something offered
+  definition: sunulan bir şeyi almayı ya da yapmayı uygun bulmak
+  example: Arkadaşımın piknik davetini kabul ettim.
+  en: to accept   | alternatives: to agree to
+  de: annehmen  <- CHECK
+[kabul etmek:admit_confess] verb · B1
+  gloss: to admit that something is true
+  definition: bir şeyin doğru olduğunu söylemek
+  example: Sonunda hatasını kabul etti ve özür diledi.
+  en: to admit   | alternatives: to acknowledge
+  de: zugeben   | alternatives: einräumen  <- CHECK
+[kabul etmek:receive_guest] verb · B1
+  gloss: to receive or welcome a guest
+  definition: bir konuğu evde veya bir yerde ağırlamak, onu hoş karşılamak
+  example: Bayramda misafirlerimizi evimizde kabul ettik.
+  en: to welcome   | alternatives: to receive
+  de: empfangen  <- CHECK
+
+## WORD: kabullenmek
+[kabullenmek:accept_agree] verb · B1
+  gloss: to accept or agree to something, often reluctantly
+  definition: bir şeyi istemese de doğru bulup onaylamak
+  example: Sonunda ailesinin kararını kabullendi.
+  en: to accept   | alternatives: to agree to
+  de: akzeptieren   | alternatives: hinnehmen  <- CHECK
+
+## WORD: kaburga
+[kaburga:rib_bone] noun · B2
+  gloss: one of the curved bones in the chest
+  definition: göğsü oluşturan ve iç organları koruyan eğri kemiklerden biri
+  example: Doktor, düşme sonrası kaburgasında çatlak olabileceğini söyledi.
+  en: rib
+  de: Rippe  <- CHECK
+[kaburga:ribbed_meat_cut] noun · B2
+  gloss: a cut of meat from the ribs of an animal
+  definition: hayvanın göğüs kafesinden çıkarılan etli bölüm
+  example: Fırında kaburga pişirip akşam yemeğinde ikram etti.
+  en: ribs
+  de: Rippchen   | alternatives: Rippenfleisch  <- CHECK
+
+## WORD: kadar
+[kadar:degree_comparison] preposition · A1
+  gloss: to the same degree or extent as someone or something
+  definition: bir şeyle aynı ölçüde, aynı derecede
+  example: Bu çocuk babası kadar uzun boylu.
+  en: as ... as
+  de: so ... wie  <- CHECK
+[kadar:amount_quantity] preposition · A1
+  gloss: an amount or number equal to a stated quantity
+  definition: belirtilen miktar ya da sayı ile eşit ölçüde olan
+  example: Bana senin kadar kalem verdi.
+  en: as many as   | alternatives: as much as
+  de: so viele wie  <- CHECK
+[kadar:limit_endpoint] preposition · A1
+  gloss: up to a point in time, distance, amount, or extent
+  definition: bir işin veya durumun bittiği zaman ya da yer
+  example: Bu akşam saat sekize kadar çalışacağım.
+  en: until   | alternatives: up to
+  de: bis  <- CHECK
+
+## WORD: kadeh
+[kadeh:drinking_glass] noun · B1
+  gloss: a small glass with a stem, used for alcoholic drinks
+  definition: içki içmek için kullanılan, ince saplı küçük bardak
+  example: Misafirlere şarap kadehlerini uzattı.
+  en: wineglass   | alternatives: goblet
+  de: Stielglas   | alternatives: Weinglas / Glas / Kelchglas  <- CHECK
+
+## WORD: kademe
+[kademe:level_stage] noun · B1
+  gloss: a level or stage in a scale, process or ranking
+  definition: bir süreçte veya sıralamada ulaşılan aşama
+  example: Projede son kademeye geldik ve artık bitmek üzere.
+  en: level   | alternatives: stage / step
+  de: Stufe  <- CHECK
+[kademe:rank_grade] noun · B2
+  gloss: a rank or grade in a job or hierarchy
+  definition: bir iş yerinde görev ve yetki bakımından belirlenen derece
+  example: Yeni görevinde bir kademe yükseldi.
+  en: rank   | alternatives: grade
+  de: Rang   | alternatives: Stufe  <- CHECK
+
+## WORD: kademeli olarak
+[kademeli olarak:gradually] adverb · A2
+  gloss: in stages, step by step, little by little
+  definition: azar azar, aşama aşama gerçekleşen bir biçimde
+  example: Hava kademeli olarak soğuyor, kalın giyinmelisin.
+  en: gradually   | alternatives: step by step / little by little
+  de: allmählich   | alternatives: schrittweise / nach und nach  <- CHECK
+
+## WORD: kader
+[kader:fate_destiny] noun · B1
+  gloss: the power that decides what happens to a person; destiny
+  definition: bir insanın hayatında olacakları belirlediğine inanılan güç
+  example: Kimse kaderinden kaçamaz, derdi dedem.
+  en: fate   | alternatives: destiny
+  de: Schicksal   | alternatives: Bestimmung  <- CHECK
+
+## WORD: kadife
+[kadife:velvet_fabric] noun · B2
+  gloss: a soft, thick fabric with a short pile
+  definition: yumuşak ve tüylü yüzeyi olan kalın bir kumaş türü
+  example: Kadife elbisesi ona çok yakışmıştı.
+  en: velvet
+  de: Samt  <- CHECK
+[kadife:velvet_like] adjective · B2
+  gloss: having the soft, smooth texture or appearance of velvet
+  definition: kısa ve sık tüyleriyle yumuşak, düzgün bir dokuya sahip olan
+  example: Bu koltuğun kadife yüzeyi çok rahat.
+  en: velvety
+  de: samtig  <- CHECK
+
+## WORD: kadim
+[kadim:ancient_old] adjective · B2
+  gloss: very old, existing since ancient times
+  definition: çok eski çağlardan beri var olan, tarihi çok gerilere giden
+  example: Bu kadim şehirde yüzyıllardır aynı gelenekler yaşanıyor.
+  en: ancient   | alternatives: age-old / old
+  de: uralt  <- CHECK
+
+## WORD: kadran
+[kadran:clock_face] noun · B2
+  gloss: the marked face of a clock or watch showing the time
+  definition: saatin üzerinde sayıların ve ibrelerin bulunduğu ön yüz
+  example: Saat kulesinin kadranı geceleyin ışıkla aydınlanıyor.
+  en: dial   | alternatives: clock face
+  de: Zifferblatt  <- CHECK
+[kadran:measuring_gauge] noun · B2
+  gloss: a graduated dial on an instrument showing a measurement
+  definition: bir ölçüm aracında değeri gösteren işaretli yüzey
+  example: Basınç kadranı tehlikeli seviyeyi gösteriyor.
+  en: dial   | alternatives: gauge
+  de: Skala   | alternatives: Anzeige  <- CHECK
+
+## WORD: kadro
+[kadro:staff_team] noun · B1
+  gloss: the employees or members making up an organization or team
+  definition: bir kurumda veya takımda birlikte çalışan kişilerin tümü
+  example: Şirketin kadrosu bu yıl on kişi arttı.
+  en: staff   | alternatives: personnel / team
+  de: Belegschaft   | alternatives: Personal / Team  <- CHECK
+[kadro:position_post] noun · B1
+  gloss: an officially established job or position in an organization
+  definition: bir kurumda resmî olarak ayrılmış görev yeri
+  example: Bu yıl okulumuza üç yeni öğretmen kadrosu açıldı.
+  en: position   | alternatives: post
+  de: Stelle   | alternatives: Planstelle  <- CHECK
+[kadro:squad_lineup] noun · B1
+  gloss: the selected group of players on a sports team
+  definition: bir takımda maç için seçilen oyuncuların oluşturduğu grup
+  example: Sakat oyuncular nedeniyle kadro son anda değişti.
+  en: squad   | alternatives: team
+  de: Mannschaft   | alternatives: Kader / Aufgebot  <- CHECK
+
+## WORD: kadı
+[kadı:islamic_judge] noun · C1
+  gloss: a judge applying Islamic law, especially in the Ottoman Empire
+  definition: din kurallarına göre anlaşmazlıkları çözen görevli
+  example: Osmanlı döneminde kadı, mahkemede önemli kararlar verirdi.
+  en: qadi   | alternatives: judge / Islamic judge
+  de: Kadi  <- CHECK
+
+## WORD: kadın
+[kadın:female_person] noun · A1
+  gloss: an adult female human being
+  definition: yetişkin ve dişi olan insan
+  example: Kadın bugün işe erken geldi.
+  en: woman
+  de: Frau  <- CHECK
+[kadın:female_attributive] adjective · A1
+  gloss: female, used before nouns to mean for or of women
+  definition: hanımlara ait ya da hanımlar için olan
+  example: Bu mağazada yalnızca kadın giysileri satılıyor.
+  en: women's   | alternatives: female
+  de: Damen   | alternatives: Frauen  <- CHECK
+
+## WORD: kadırga
+[kadırga:galley_ship] noun · C1
+  gloss: a long low ship rowed by oars, used in the past
+  definition: eskiden küreklerle çekilen uzun ve alçak gemi
+  example: Müzede eski bir kadırganın büyük maketi sergileniyor.
+  en: galley
+  de: Galeere  <- CHECK
+
+## WORD: kafa
+[kafa:head_body_part] noun · A1
+  gloss: the part of the body above the neck
+  definition: boynun üstünde kalan vücut bölümü
+  example: Top oynarken kafama top çarptı.
+  en: head
+  de: Kopf  <- CHECK
+[kafa:mind_intellect] noun · A2
+  gloss: the mind, intelligence or ability to think
+  definition: düşünme ve anlama yeteneği
+  example: Bu problemi çözmek için kafanı kullanmalısın.
+  en: mind   | alternatives: brain
+  de: Kopf   | alternatives: Verstand  <- CHECK
+
+## WORD: kafası karışık
+[kafası karışık:confused] adjective · A2
+  gloss: unable to think clearly or understand what is happening
+  definition: olanları anlayamayan ve doğru düşünemeyen
+  example: Yeni kuralları duyunca kafası karışık görünüyordu.
+  en: confused
+  de: verwirrt   | alternatives: durcheinander  <- CHECK
+
+## WORD: kafasını karıştırmak
+[kafasını karıştırmak:confuse] verb · B1
+  gloss: to make someone unable to understand or think clearly
+  definition: birinin ne düşüneceğini bilemez duruma getirmek
+  example: Yeni kurallar onun kafasını karıştırdı.
+  en: to confuse
+  de: verwirren   | alternatives: durcheinanderbringen  <- CHECK
+
+## WORD: kafe
+[kafe:coffee_shop] noun · A1
+  gloss: a place where people buy and drink coffee and other drinks
+  definition: insanların oturup kahve ve başka içecekler içtiği yer
+  example: Arkadaşlarımla her cumartesi kafede buluşuruz.
+  en: cafe   | alternatives: coffee shop
+  de: Café   | alternatives: Kaffeehaus  <- CHECK
+
+## WORD: kafein
+[kafein:caffeine_substance] noun · B1
+  gloss: a stimulant substance found in coffee, tea and cola
+  definition: kahve, çay ve kolada bulunan, insanı uyanık tutan madde
+  example: Akşam kafein içeren içeceklerden kaçınırım.
+  en: caffeine
+  de: Koffein  <- CHECK
+
+## WORD: kafes
+[kafes:cage_for_animals] noun · B1
+  gloss: a box of bars or wire for keeping birds or animals
+  definition: kuşları veya küçük hayvanları içinde tutmaya yarayan telli ya da çubuklu kutu
+  example: Muhabbet kuşumuz kafesinden çıkınca pencereyi kapattık.
+  en: cage
+  de: Käfig  <- CHECK
+[kafes:grillwork] noun · B2
+  gloss: a screen or grille made of bars or lattice
+  definition: kapı veya pencere önüne takılan, aralıklı demir çubuklardan oluşan koruyucu bölüm
+  example: Eski evin pencerelerinde demir kafes vardı.
+  en: grille
+  de: Gitter   | alternatives: Gitterrost  <- CHECK
+
+## WORD: kafeterya
+[kafeterya:cafeteria] noun · A2
+  gloss: a self-service restaurant, e.g. at a workplace or school
+  definition: müşterilerin yemeklerini kendilerinin seçip aldığı lokanta
+  example: Öğle yemeğini kafeteryada arkadaşlarımla yedim.
+  en: cafeteria
+  de: Kantine   | alternatives: Cafeteria  <- CHECK
+
+## WORD: kafile
+[kafile:group_of_travellers] noun · B2
+  gloss: a group of people travelling together
+  definition: birlikte yolculuk eden bir topluluk
+  example: Kafile sabah erkenden yola çıktı.
+  en: convoy   | alternatives: caravan / group
+  de: Reisegruppe   | alternatives: Gruppe  <- CHECK
+
+## WORD: kafiye
+[kafiye:rhyme_in_verse] noun · C1
+  gloss: correspondence of sounds at the ends of words, especially in poetry
+  definition: şiirde dizelerin sonundaki ses benzerliği
+  example: Şair bu şiirde zengin bir kafiye kullanmış.
+  en: rhyme
+  de: Reim  <- CHECK
+
+## WORD: kaftan
+[kaftan:long_robe] noun · B2
+  gloss: a long loose robe worn as traditional clothing
+  definition: uzun ve bol kesimli, geleneksel olarak giyilen bir giysi
+  example: Müzede eski bir kaftan sergileniyordu.
+  en: kaftan   | alternatives: robe
+  de: Kaftan  <- CHECK
+
+## WORD: kahkaha
+[kahkaha:loud_laughter] noun · A1
+  gloss: the act or sound of laughing loudly
+  definition: çok yüksek sesle gülme sesi
+  example: Komik filmi izlerken kahkaha attık.
+  en: laughter   | alternatives: laugh
+  de: Gelächter   | alternatives: Lachen  <- CHECK
+
+## WORD: kahraman
+[kahraman:hero_person] noun · A2
+  gloss: a person admired for brave or noble deeds
+  definition: cesur davranışlarıyla herkesin sevgisini kazanan kişi
+  example: İtfaiyeci yanan evden çocuğu kurtardı ve kahraman oldu.
+  en: hero
+  de: Held  <- CHECK
+[kahraman:heroic_brave] adjective · A2
+  gloss: brave and noble, like a hero
+  definition: çok cesur ve yürekli olan
+  example: Askerler kahraman bir tavırla köyü korudu.
+  en: heroic   | alternatives: brave
+  de: heldenhaft  <- CHECK
+
+## WORD: kahretmek
+[kahretmek:grieve_distress] verb · B2
+  gloss: to make someone very sad or distressed
+  definition: birini çok üzüp derinden yaralamak
+  example: Bu kötü haber hepimizi kahretti.
+  en: to devastate   | alternatives: to distress / to upset / to grieve
+  de: erschüttern   | alternatives: betrüben / bestürzen  <- CHECK
+
+## WORD: kahrolası
+[kahrolası:damned_cursed] adjective · B2
+  gloss: expressing anger or frustration about someone or something; cursed
+  definition: öfke veya bıkkınlıkla, kötü ve istenmeyen görülen
+  example: Bu kahrolası trafik yüzünden yine geç kaldım.
+  en: damn   | alternatives: damned / cursed
+  de: verdammt   | alternatives: verflucht  <- CHECK
+
+## WORD: kahrolsun
+[kahrolsun:curse_down_with] interjection · C1
+  gloss: expression of anger or rejection: may something be destroyed
+  definition: bir şeyin yok olmasını isteyen öfkeli bir söz
+  example: Kahrolsun böyle haksız uygulamalar, hep birlikte karşı çıkmalıyız.
+  en: down with   | alternatives: to hell with
+  de: Nieder mit  <- CHECK
+
+## WORD: kahvaltı
+[kahvaltı:breakfast] noun · A1
+  gloss: the first meal of the day, eaten in the morning
+  definition: sabahleyin yenen ilk yemek
+  example: Her sabah ailemle birlikte kahvaltı yaparız.
+  en: breakfast
+  de: Frühstück  <- CHECK
+
+## WORD: kahve
+[kahve:coffee_drink] noun · A1
+  gloss: a hot drink made from roasted ground coffee beans
+  definition: kavrulmuş ve öğütülmüş çekirdeklerle hazırlanan sıcak içecek
+  example: Sabah kahvemi şeker koymadan içerim.
+  en: coffee
+  de: Kaffee  <- CHECK
+[kahve:cafe_place] noun · A2
+  gloss: a place where coffee and other drinks are served
+  definition: içecek satılan ve oturup içilen yer
+  example: Arkadaşlarımla her sabah kahvede buluşuruz.
+  en: coffeehouse   | alternatives: coffee shop / cafe
+  de: Café   | alternatives: Kaffeehaus  <- CHECK
+
+## WORD: kahvehane
+[kahvehane:coffee_house] noun · B1
+  gloss: a café where people drink coffee or tea and socialize
+  definition: insanların sıcak içecekler içip sohbet ettiği yer
+  example: Babam her akşam arkadaşlarıyla kahvehaneye gider.
+  en: coffeehouse   | alternatives: coffee shop
+  de: Café   | alternatives: Kaffeehaus  <- CHECK

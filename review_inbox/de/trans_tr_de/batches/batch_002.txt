@@ -1,0 +1,2275 @@
+## WORD: alçalmak
+[alçalmak:descend_go_down] verb · B2
+  gloss: to move or become lower in height, level, or position
+  definition: bulunduğu yerden daha aşağıya doğru inmek
+  example: Uçak piste yaklaşırken yavaşça alçaldı.
+  en: to descend   | alternatives: to go down
+  de: sinken   | alternatives: sich senken  <- CHECK
+[alçalmak:decrease] verb · B2
+  gloss: to decrease in amount, intensity, or value
+  definition: miktarı, gücü ya da değeri azalmak
+  example: Yaz aylarında sıcaklık akşamları belirgin biçimde alçalır.
+  en: to fall   | alternatives: to decrease / to drop
+  de: sinken   | alternatives: zurückgehen  <- CHECK
+[alçalmak:lower_oneself_debase] verb · C1
+  gloss: to stoop to low, undignified behaviour
+  definition: saygınlığını yitirecek kadar kötü davranmak
+  example: Onunla kavga ederken böyle alçalmamalısın.
+  en: to stoop   | alternatives: to lower oneself
+  de: sich herablassen   | alternatives: sich erniedrigen  <- CHECK
+
+## WORD: alçı
+[alçı:plaster_material] noun · A2
+  gloss: powder or paste used for coating walls or making casts
+  definition: duvarları düzeltmek veya biçim vermek için kullanılan toz ya da macun
+  example: Usta, çatlak duvarı alçıyla kapladı.
+  en: plaster
+  de: Gips   | alternatives: Putz  <- CHECK
+[alçı:plaster_cast] noun · A2
+  gloss: a hard covering used to support a broken bone while it heals
+  definition: kırık bir kemiğin iyileşirken hareket etmesini önleyen sert kaplama
+  example: Doktor, kolumdaki alçıyı üç hafta sonra çıkaracak.
+  en: cast   | alternatives: plaster cast
+  de: Gips   | alternatives: Gipsverband  <- CHECK
+
+## WORD: alüminyum
+[alüminyum:aluminium_metal] noun · B2
+  gloss: a light silvery metal used in cans, foil, aircraft, and other products
+  definition: gümüş renkli, hafif ve kolay işlenen bir metal
+  example: Mutfakta alüminyum folyo kullanarak yemeği sardım.
+  en: aluminum
+  de: Aluminium  <- CHECK
+
+## WORD: alüvyon
+[alüvyon:river_deposit] noun · C1
+  gloss: sand and soil deposited by rivers or floods
+  definition: akarsuların taşıyıp biriktirdiği kum ve toprak karışımı
+  example: Nehir yatağındaki alüvyon verimli tarım toprağı oluşturur.
+  en: alluvium
+  de: Schwemmland   | alternatives: Alluvium  <- CHECK
+
+## WORD: alıcı
+[alıcı:buyer_purchaser] noun · B1
+  gloss: a person who buys something
+  definition: bir malı parasını ödeyerek edinen kişi
+  example: Alıcı, ürünü teslim almadan önce kontrol etti.
+  en: buyer   | alternatives: purchaser
+  de: Käufer  <- CHECK
+[alıcı:receiver_device] noun · B2
+  gloss: device that receives signals, e.g. a telephone handset
+  definition: sinyalleri sese veya görüntüye çeviren cihaz
+  example: Telefonun alıcısı bozulduğu için karşı tarafı duyamıyorum.
+  en: receiver
+  de: Empfangsgerät   | alternatives: Hörer / Empfänger  <- CHECK
+[alıcı:recipient] noun · B2
+  gloss: a person or organization that receives something
+  definition: gönderilen bir şeyin kendisine ulaştığı kişi ya da kurum
+  example: Kargo şirketi paketi alıcıya iki gün içinde teslim etti.
+  en: recipient
+  de: Empfänger  <- CHECK
+
+## WORD: alıkonulmak
+[alıkonulmak:be_detained] verb · C1
+  gloss: to be held or kept somewhere, not allowed to leave
+  definition: bir yerde tutulup ayrılmasına izin verilmemek
+  example: Sınırda saatlerce alıkonuldu ama sonra serbest bırakıldı.
+  en: to be detained   | alternatives: to be held
+  de: festgehalten werden  <- CHECK
+
+## WORD: alıkoymak
+[alıkoymak:detain_hold] verb · B1
+  gloss: to keep someone somewhere, prevent them from leaving
+  definition: birinin gitmesine izin vermeyip onu bir yerde tutmak
+  example: Polis, şüpheliyi birkaç saat karakolda alıkoydu.
+  en: to detain   | alternatives: to hold
+  de: festhalten   | alternatives: zurückhalten / aufhalten  <- CHECK
+[alıkoymak:prevent_from] verb · B2
+  gloss: to keep someone from doing something
+  definition: birinin bir işi yapmasına engel olmak
+  example: Kötü hava bizi dışarı çıkmaktan alıkoydu.
+  en: to prevent   | alternatives: to stop / to keep
+  de: abhalten   | alternatives: hindern  <- CHECK
+
+## WORD: alım
+[alım:purchase_buying] noun · B1
+  gloss: the act of buying something
+  definition: bir şeyi para vererek edinme işi
+  example: Bu ay kitap alımı için bütçe ayırdık.
+  en: purchase   | alternatives: buying
+  de: Kauf  <- CHECK
+
+## WORD: alın
+[alın:forehead] noun · A2
+  gloss: the part of the face above the eyes
+  definition: yüzün, gözlerin üstünde ve saçın altında kalan bölümü
+  example: Sıcakta alnından terler damlıyordu.
+  en: forehead
+  de: Stirn  <- CHECK
+
+## WORD: alıngan
+[alıngan:easily_offended] adjective · B2
+  gloss: easily hurt or offended by what others say or do
+  definition: başkalarının sözlerinden ya da davranışlarından çabuk üzülen
+  example: Onun yanında şaka yaparken dikkatli ol; çok alıngan.
+  en: touchy   | alternatives: sensitive / easily offended
+  de: empfindlich  <- CHECK
+
+## WORD: alıntı
+[alıntı:quotation_from_text] noun · B1
+  gloss: words taken from a text or speech by someone else
+  definition: başka birinin metninden veya konuşmasından aynen aktarılan söz
+  example: Sunumunda kitaptan kısa bir alıntı kullandı.
+  en: quotation   | alternatives: quote
+  de: Zitat  <- CHECK
+[alıntı:borrowed_word] noun · B2
+  gloss: a word taken from another language
+  definition: başka bir dilden geçerek kullanılan sözcük
+  example: Bu dilde birçok Fransızca alıntı bulunuyor.
+  en: loanword   | alternatives: borrowed word
+  de: Lehnwort   | alternatives: Fremdwort  <- CHECK
+
+## WORD: alıntılamak
+[alıntılamak:quote_cite] verb · B2
+  gloss: to repeat someone's words or text, citing the source
+  definition: başkasının sözlerini kaynağını belirterek kullanmak
+  example: Yazısında bu araştırmadan bir cümle alıntıladı.
+  en: to quote   | alternatives: to cite
+  de: zitieren  <- CHECK
+
+## WORD: alıç
+[alıç:hawthorn_fruit] noun · C1
+  gloss: small red fruit of the hawthorn tree
+  definition: sonbaharda olgunlaşan, genellikle kırmızı renkli küçük yabani meyve
+  example: Köy yolunda birkaç alıç topladık.
+  en: hawthorn berry   | alternatives: haw / hawthorn fruit
+  de: Weißdornbeere  <- CHECK
+
+## WORD: alışkanlık
+[alışkanlık:habit_custom] noun · A2
+  gloss: something a person does regularly, often without thinking
+  definition: bir kişinin sık sık yaptığı ve zamanla düşünmeden yaptığı şey
+  example: Sabah kahvesi içmek benim için bir alışkanlık oldu.
+  en: habit
+  de: Gewohnheit   | alternatives: Angewohnheit  <- CHECK
+
+## WORD: alışkın
+[alışkın:accustomed] adjective · B1
+  gloss: used to something, having the habit of it
+  definition: bir durumu daha önce çok yaşadığı için ona yabancılık duymayan
+  example: Soğuk havaya alışkınım, ama bugün çok üşüdüm.
+  en: used to   | alternatives: accustomed
+  de: gewöhnt  <- CHECK
+
+## WORD: alışmak
+[alışmak:get_used_to] verb · B1
+  gloss: to become familiar with something and accept it as normal
+  definition: bir durumu zamanla normal karşılamaya başlamak
+  example: Yeni işime kısa sürede alıştım.
+  en: to get used to
+  de: sich gewöhnen  <- CHECK
+
+## WORD: alıştırma
+[alıştırma:practice_exercise] noun · A1
+  gloss: a task done repeatedly to learn or improve a skill
+  definition: bir beceriyi geliştirmek için tekrar tekrar yapılan küçük iş
+  example: Her gün on dakika matematik alıştırması yapıyorum.
+  en: exercise   | alternatives: drill
+  de: Übung  <- CHECK
+
+## WORD: alıştırma yapmak
+[alıştırma yapmak:practice_exercise] verb · A2
+  gloss: to do exercises or practice to improve a skill
+  definition: bir beceriyi geliştirmek için tekrar tekrar çalışmak
+  example: Her gün piyano çalarak alıştırma yapmak istiyorum.
+  en: to practice   | alternatives: to do exercises
+  de: üben   | alternatives: Übungen machen  <- CHECK
+
+## WORD: alışveriş
+[alışveriş:shopping] noun · A1
+  gloss: the activity of buying goods in shops
+  definition: mağazalardan ihtiyaç duyulan şeyleri parayla edinme işi
+  example: Cumartesi günü annemle markete alışverişe gidiyoruz.
+  en: shopping
+  de: Einkaufen   | alternatives: Einkauf / Shopping  <- CHECK
+[alışveriş:trade_transaction] noun · B2
+  gloss: the exchange of goods or money between people or businesses
+  definition: mal veya para karşılığında yapılan karşılıklı değiş tokuş
+  example: İki şirket arasındaki alışveriş sözleşmeyle resmileşti.
+  en: trade   | alternatives: business
+  de: Handel   | alternatives: Geschäft  <- CHECK
+
+## WORD: alışveriş etmek
+[alışveriş etmek:shopping] verb · A2
+  gloss: to go to shops and buy things
+  definition: mağazalara gidip para ödeyerek eşya edinmek
+  example: Cumartesi günleri ailemle birlikte alışveriş etmeyi severim.
+  en: to shop   | alternatives: to go shopping
+  de: einkaufen  <- CHECK
+
+## WORD: alışveriş yapmak
+[alışveriş yapmak:shopping] verb · A2
+  gloss: to go to shops and buy things
+  definition: mağazalara gidip ihtiyaç duyulan şeyleri parayla edinmek
+  example: Cumartesi günleri ailemle markette alışveriş yaparız.
+  en: to shop   | alternatives: to go shopping
+  de: einkaufen  <- CHECK
+
+## WORD: alışık
+[alışık:accustomed] adjective · B1
+  gloss: used to something, having the habit of it
+  definition: bir durumla sık sık karşılaştığı için artık yadırgamayan
+  example: Erken kalkmaya alışık olduğu için hiç zorlanmadı.
+  en: used to   | alternatives: accustomed
+  de: gewohnt  <- CHECK
+
+## WORD: alışılmadık
+[alışılmadık:unusual] adjective · A2
+  gloss: not usual or common; different from what is expected
+  definition: her zamankinden farklı olan, pek görülmeyen
+  example: Bu sabah hava alışılmadık biçimde sıcaktı.
+  en: unusual   | alternatives: uncommon
+  de: ungewöhnlich   | alternatives: unüblich  <- CHECK
+
+## WORD: alışılmış
+[alışılmış:customary_usual] adjective · A2
+  gloss: usual, normal, done as a habit or custom
+  definition: sık sık yapılan veya görülen, farklı olmayan
+  example: Akşam yemeğini alışılmış saatte yedik.
+  en: usual   | alternatives: customary
+  de: üblich   | alternatives: gewohnt / gewöhnlich  <- CHECK
+
+## WORD: ama
+[ama:but_contrast] conjunction · A1
+  gloss: used to introduce a contrast or exception
+  definition: iki düşünce arasında karşıtlık kuran söz
+  example: Gitmek istiyorum ama bugün çok yorgunum.
+  en: but
+  de: aber   | alternatives: doch  <- CHECK
+
+## WORD: aman
+[aman:mercy_plea] interjection · B1
+  gloss: a cry asking for mercy or for someone to stop
+  definition: birinden merhamet dilemek veya durmasını istemek için söylenen söz
+  example: Aman, bırak beni, artık yeter!
+  en: please   | alternatives: mercy
+  de: Bitte!   | alternatives: Gnade  <- CHECK
+[aman:surprise_expression] interjection · B1
+  gloss: an exclamation expressing surprise, alarm, or distress
+  definition: şaşkınlık, korku veya üzüntü belirten bir ünlem
+  example: Aman, ne kadar da büyük bir köpek!
+  en: oh   | alternatives: oh my / goodness / wow
+  de: Ach!   | alternatives: Mensch / Oh  <- CHECK
+[aman:pleading] interjection · B1
+  gloss: a forceful or urgent way to ask someone to do something
+  definition: birinden bir şeyi hemen yapmasını güçlü biçimde istemek için söylenen söz
+  example: Aman, lütfen biraz daha bekle!
+  en: please
+  de: bitte   | alternatives: um Himmels willen  <- CHECK
+
+## WORD: amansız
+[amansız:relentless] adjective · C1
+  gloss: never stopping or giving in; merciless and determined
+  definition: durmadan süren, geri adım atmayan ve acımayan
+  example: Amansız rakibi son ana kadar mücadele etti.
+  en: relentless   | alternatives: merciless
+  de: unerbittlich   | alternatives: gnadenlos  <- CHECK
+
+## WORD: amatör
+[amatör:non_professional] adjective · B1
+  gloss: doing an activity for pleasure, not as a profession
+  definition: bir işi para kazanmak için değil, zevk için yapan
+  example: Amatör bir fotoğrafçı olarak hafta sonları doğa resimleri çekiyorum.
+  en: amateur   | alternatives: non-professional
+  de: Amateur   | alternatives: Hobby  <- CHECK
+
+## WORD: amaç
+[amaç:goal_purpose] noun · A1
+  gloss: the aim or purpose of an action
+  definition: bir işi yaparken ulaşmak istediğimiz sonuç
+  example: Bu kursun amacı İngilizce öğrenmek.
+  en: aim   | alternatives: purpose / goal
+  de: Ziel   | alternatives: Zweck  <- CHECK
+
+## WORD: amaçlamak
+[amaçlamak:intend_aim] verb · B1
+  gloss: to intend to do something; to have as a goal
+  definition: bir şeyi yapmayı düşünmek veya hedef olarak belirlemek
+  example: Bu projeyle şehirdeki trafiği azaltmayı amaçlıyoruz.
+  en: to aim   | alternatives: to intend
+  de: beabsichtigen   | alternatives: anstreben  <- CHECK
+
+## WORD: ambalaj
+[ambalaj:packaging] noun · B1
+  gloss: material used to wrap and protect goods for sale
+  definition: satılan bir ürünü sarmak ve korumak için kullanılan malzeme
+  example: Kırılacak eşyaları kalın ambalajla sarıp kutuya koyduk.
+  en: packaging
+  de: Verpackung   | alternatives: Verpackungsmaterial  <- CHECK
+
+## WORD: ambar
+[ambar:storehouse] noun · B1
+  gloss: a building or room used for storing goods or supplies
+  definition: eşyaların veya ürünlerin saklandığı depo olarak kullanılan yer
+  example: Köydeki ambar buğdayla doluydu.
+  en: storehouse   | alternatives: warehouse
+  de: Lager   | alternatives: Lagerhaus / Speicher  <- CHECK
+
+## WORD: ambargo
+[ambargo:trade_embargo] noun · B2
+  gloss: an official ban on trade or other dealings with a country
+  definition: bir ülkeyle ticaret yapmayı resmen yasaklama
+  example: Savaş nedeniyle o ülkeye ambargo uygulandı.
+  en: embargo
+  de: Embargo  <- CHECK
+
+## WORD: amber
+[amber:fossil_resin] noun · C1
+  gloss: hard yellowish fossil resin used for jewellery
+  definition: eski ağaç reçinesinin taşlaşıp sarı renk alan ve takıda kullanılan hâli
+  example: Bu kolyede küçük bir amber parçası var.
+  en: amber
+  de: Bernstein  <- CHECK
+
+## WORD: amblem
+[amblem:emblem_symbol] noun · B1
+  gloss: a symbol or design representing an organization or idea
+  definition: bir kuruluşu veya düşünceyi tanıtan özel işaret
+  example: Okulun amblemi formamızın sol tarafında bulunuyor.
+  en: emblem   | alternatives: logo / symbol
+  de: Emblem   | alternatives: Symbol / Wappen  <- CHECK
+
+## WORD: ambulans
+[ambulans:emergency_vehicle] noun · A2
+  gloss: a vehicle that takes sick or injured people to hospital
+  definition: hasta veya yaralı insanları hastaneye götüren özel araç
+  example: Ambulans gelene kadar yanında bekledik.
+  en: ambulance
+  de: Krankenwagen  <- CHECK
+
+## WORD: amca
+[amca:uncle_fathers_brother] noun · A1
+  gloss: the brother of one's father
+  definition: babanın erkek kardeşi
+  example: Amcam bu hafta sonu bize gelecek.
+  en: uncle
+  de: Onkel  <- CHECK
+[amca:respectful_address_older_man] interjection · A2
+  gloss: a polite way to address an older man
+  definition: yaşça büyük bir erkeğe saygıyla seslenirken kullanılan söz
+  example: Amca, şu durağa nasıl gidebilirim?
+  en: sir   | alternatives: mister
+  de: mein Herr  <- CHECK
+
+## WORD: amele
+[amele:manual_laborer] noun · B2
+  gloss: a worker who does hard physical or unskilled work
+  definition: beden gücüyle, özel uzmanlık gerektirmeyen işler yapan kişi
+  example: Amele sabah erkenden inşaat alanına geldi.
+  en: laborer   | alternatives: manual worker
+  de: Arbeiter   | alternatives: Hilfsarbeiter  <- CHECK
+
+## WORD: ameliyat
+[ameliyat:surgical_operation] noun · A2
+  gloss: a medical operation in which a doctor cuts into the body
+  definition: doktorun hastalığı tedavi etmek için vücutta yaptığı tıbbi işlem
+  example: Annem ameliyattan sonra birkaç gün dinlendi.
+  en: operation   | alternatives: surgery
+  de: Operation  <- CHECK
+
+## WORD: ameliyathane
+[ameliyathane:operating_room] noun · B2
+  gloss: a room in a hospital where surgical operations are performed
+  definition: hastanede cerrahi müdahalelerin yapıldığı özel oda
+  example: Doktorlar ameliyathaneye girmeden önce ellerini yıkadı.
+  en: operating room
+  de: Operationssaal   | alternatives: OP-Saal  <- CHECK
+
+## WORD: ametist
+[ametist:amethyst_gemstone] noun · B2
+  gloss: a purple variety of quartz used as a gemstone
+  definition: takı yapımında kullanılan mor renkli bir taş
+  example: Ametistli kolyeyi doğum günümde takacağım.
+  en: amethyst
+  de: Amethyst  <- CHECK
+
+## WORD: amfi
+[amfi:lecture_hall] noun · B2
+  gloss: a large room with rows of seats for lectures or classes
+  definition: sıraların basamak biçiminde yükseldiği geniş ders salonu
+  example: Dersimiz sabah dokuzda büyük amfide başlayacak.
+  en: lecture hall
+  de: Hörsaal  <- CHECK
+[amfi:amphitheatre] noun · C1
+  gloss: a round or oval open building with rows of seats
+  definition: açık havada, basamak biçiminde sıralanmış oturma yerleri olan yuvarlak yapı
+  example: Antik kentteki amfide bu akşam bir konser düzenlenecek.
+  en: amphitheater
+  de: Amphitheater  <- CHECK
+
+## WORD: amfibi
+[amfibi:amphibious] adjective · B2
+  gloss: able to operate on both land and water
+  definition: hem karada hem suda kullanılabilen veya yaşayabilen
+  example: Askerler amfibi bir araçla nehri geçtiler.
+  en: amphibious
+  de: amphibisch  <- CHECK
+[amfibi:amphibian_animal] noun · B2
+  gloss: an animal such as a frog that lives on land and in water
+  definition: hem karada hem suda yaşayabilen hayvan
+  example: Kurbağa ve semender birer amfibidir.
+  en: amphibian
+  de: Amphibie  <- CHECK
+
+## WORD: amfizem
+[amfizem:lung_disease] noun · C1
+  gloss: a disease that damages the lungs and makes breathing difficult
+  definition: akciğerlere zarar veren ve nefes almayı zorlaştıran bir hastalık
+  example: Doktor, uzun yıllar sigara içen hastaya amfizem teşhisi koydu.
+  en: emphysema
+  de: Lungenemphysem   | alternatives: Emphysem  <- CHECK
+
+## WORD: amin
+[amin:amen] noun · B2
+  gloss: word said at the end of a prayer, meaning 'so be it'
+  definition: duanın sonunda, istenenin gerçekleşmesi dileğiyle söylenen söz
+  example: Dua bitince herkes sessizce amin dedi.
+  en: amen
+  de: Amen  <- CHECK
+
+## WORD: amip
+[amip:amoeba] noun · C1
+  gloss: a tiny single-celled organism, often found in water
+  definition: suda yaşayan, tek hücreli çok küçük bir canlı
+  example: Durgun suda amip gibi küçük canlılar bulunabilir.
+  en: amoeba
+  de: Amöbe  <- CHECK
+
+## WORD: amir
+[amir:boss_commander] noun · A2
+  gloss: a person in charge of others; a superior or commander
+  definition: bir iş yerinde başkalarına görev veren ve onları yöneten kişi
+  example: Amir, toplantının saatini herkese bildirdi.
+  en: boss   | alternatives: commander / superior
+  de: Vorgesetzter   | alternatives: Chef / Befehlshaber  <- CHECK
+
+## WORD: amiral
+[amiral:naval_rank] noun · B2
+  gloss: a high-ranking naval officer
+  definition: deniz kuvvetlerinde en üst rütbelerden birini taşıyan asker
+  example: Amiral, gemilerin güvenliğini toplantıda değerlendirdi.
+  en: admiral
+  de: Admiral  <- CHECK
+
+## WORD: amma
+[amma:but_however] conjunction · B2
+  gloss: used to introduce a contrast; but, however
+  definition: önce söylenen düşünceye zıt bir durumu belirtmek için kullanılan söz
+  example: Çok çalıştı, amma sınavı geçemedi.
+  en: but   | alternatives: however
+  de: aber   | alternatives: jedoch  <- CHECK
+[amma:very_extremely] adverb · B2
+  gloss: to a very great degree; extremely
+  definition: çok büyük ölçüde, son derece
+  example: Amma güzel bir manzara, saatlerce bakabilirim!
+  en: very   | alternatives: so / really / extremely
+  de: sehr  <- CHECK
+
+## WORD: amnezi
+[amnezi:memory_loss] noun · C1
+  gloss: loss of memory, especially due to illness or injury
+  definition: hastalık veya yaralanma nedeniyle geçmişte yaşananları hatırlayamama durumu
+  example: Kazadan sonra bir süre amnezi yaşadı.
+  en: amnesia
+  de: Amnesie   | alternatives: Gedächtnisverlust  <- CHECK
+
+## WORD: amonyak
+[amonyak:chemical_compound] noun · B2
+  gloss: a strong-smelling colourless gas or cleaning liquid
+  definition: keskin kokulu, renksiz bir gaz ve temizlik sıvısı
+  example: Banyoyu temizlerken amonyak kokusu bütün eve yayıldı.
+  en: ammonia
+  de: Ammoniak  <- CHECK
+
+## WORD: amortisör
+[amortisör:vehicle_shock_absorber] noun · C1
+  gloss: a device on a vehicle that reduces bouncing and vibration
+  definition: aracın sarsıntısını ve tekerleklerin zıplamasını azaltan parça
+  example: Bozuk yolda amortisörler daha çok çalışır.
+  en: shock absorber
+  de: Stoßdämpfer  <- CHECK
+
+## WORD: amplifikatör
+[amplifikatör:signal_amplifier] noun · B2
+  gloss: a device that increases the strength or volume of an electrical or audio signal
+  definition: elektrik veya ses sinyalinin gücünü artıran cihaz
+  example: Stüdyodaki amplifikatörü bugün servise götürdük.
+  en: amplifier
+  de: Verstärker  <- CHECK
+
+## WORD: ampul
+[ampul:light_bulb] noun · A2
+  gloss: the glass part of a lamp that produces light
+  definition: elektrik verildiğinde ışık sağlayan, lambaya takılan cam parça
+  example: Akşam olunca ampulü değiştirmemiz gerekti.
+  en: light bulb
+  de: Glühbirne  <- CHECK
+[ampul:medical_ampoule] noun · B2
+  gloss: a small sealed glass container for a dose of medicine
+  definition: tek dozluk ilacın içinde saklandığı küçük cam kap
+  example: Hemşire ilaç ampulünü dikkatlice açtı.
+  en: ampoule
+  de: Ampulle  <- CHECK
+
+## WORD: an
+[an:moment] noun · A1
+  gloss: a very short period of time; a moment
+  definition: çok kısa bir zaman parçası
+  example: Bir an kapının önünde bekledim.
+  en: moment   | alternatives: instant
+  de: Augenblick   | alternatives: Moment  <- CHECK
+
+## WORD: ana
+[ana:mother] noun · A1
+  gloss: a female parent
+  definition: bir çocuğu doğuran kadın
+  example: Anam bana her sabah kahvaltı hazırlardı.
+  en: mother
+  de: Mutter   | alternatives: Mama  <- CHECK
+[ana:main_principal] adjective · A1
+  gloss: most important or primary
+  definition: bir şeyin en önemli veya temel olanı
+  example: Ana kapı akşam saat sekizde kapanıyor.
+  en: main   | alternatives: principal / primary
+  de: Haupt  <- CHECK
+
+## WORD: ana dili
+[ana dili:native_language] noun · A2
+  gloss: the first language a person learns as a child
+  definition: kişinin çocukken öğrendiği ilk iletişim sistemi
+  example: Evde ana diliyle konuşuyor.
+  en: native language   | alternatives: mother tongue / first language
+  de: Muttersprache  <- CHECK
+
+## WORD: anagram
+[anagram:word_puzzle] noun · C1
+  gloss: a word formed by rearranging the letters of another word
+  definition: başka bir kelimenin harfleri yer değiştirilerek oluşturulan kelime
+  example: Bu bulmacada her kelimenin anagramını bulmalısın.
+  en: anagram
+  de: Anagramm  <- CHECK
+
+## WORD: anahtar
+[anahtar:door_key] noun · A1
+  gloss: a metal object used to open or lock a door
+  definition: kapıyı açmak veya kilitlemek için kullanılan metal bir nesne
+  example: Evden çıkarken anahtarı yanına almayı unutma.
+  en: key
+  de: Schlüssel  <- CHECK
+[anahtar:crucial] adjective · B1
+  gloss: most important; essential for understanding or achieving something
+  definition: bir işi başarmak için en gerekli olan, çok önemli
+  example: Başarılı olmanın anahtar koşulu düzenli çalışmaktır.
+  en: key   | alternatives: crucial / essential
+  de: entscheidend   | alternatives: wesentlich / ausschlaggebend  <- CHECK
+[anahtar:answer_key] noun · B1
+  gloss: a list of correct answers to questions or exercises
+  definition: soruların veya alıştırmaların doğru cevaplarını gösteren liste
+  example: Öğretmen, sınavdan sonra cevap anahtarını dağıttı.
+  en: answer key   | alternatives: key
+  de: Lösungsschlüssel   | alternatives: Antwortschlüssel  <- CHECK
+
+## WORD: anakara
+[anakara:mainland] noun · B2
+  gloss: the main land mass of a country, as opposed to its islands
+  definition: bir ülkenin adaları dışında kalan büyük toprak parçası
+  example: Ada halkı her yaz anakaraya gemiyle geçer.
+  en: mainland
+  de: Festland  <- CHECK
+
+## WORD: analist
+[analist:analyst_professional] noun · B2
+  gloss: a person who examines data or situations professionally
+  definition: bilgileri veya durumları inceleyip sonuç çıkaran uzman kişi
+  example: Analist, rapordaki verileri dikkatle inceledi.
+  en: analyst
+  de: Analyst   | alternatives: Analytiker  <- CHECK
+
+## WORD: analitik
+[analitik:analytical] adjective · B2
+  gloss: relating to analysis; using logical reasoning
+  definition: bilgileri mantıklı biçimde değerlendirerek sonuca ulaşmaya dayanan
+  example: Sorunu çözmek için analitik bir yaklaşım benimsedi.
+  en: analytical
+  de: analytisch  <- CHECK
+
+## WORD: analiz
+[analiz:examination_analysis] noun · B1
+  gloss: a detailed examination of something to understand it
+  definition: bir konuyu daha iyi anlamak için ayrıntılarını dikkatle inceleme
+  example: Raporun analizini toplantıda birlikte değerlendirdik.
+  en: analysis
+  de: Analyse   | alternatives: Untersuchung  <- CHECK
+
+## WORD: analog
+[analog:not_digital] adjective · B2
+  gloss: using physical signals rather than digital technology
+  definition: sayısal olmayan, fiziksel sinyallerle çalışan
+  example: Dedem hâlâ eski bir analog saat kullanıyor.
+  en: analog   | alternatives: analogue
+  de: analog  <- CHECK
+
+## WORD: ananas
+[ananas:pineapple_fruit] noun · A2
+  gloss: large tropical fruit with spiky skin and sweet yellow flesh
+  definition: sarı etli, dikenli kabuklu, iri ve tatlı bir tropikal meyve
+  example: Marketten bir ananas alıp kahvaltıda dilimledik.
+  en: pineapple
+  de: Ananas  <- CHECK
+
+## WORD: anarşi
+[anarşi:anarchy] noun · B2
+  gloss: a state of disorder caused by the absence or breakdown of government
+  definition: hükümetin olmadığı ya da işlemediği durumda ortaya çıkan düzensizlik
+  example: Ülkede anarşi başladı ve sokaklar güvenli değildi.
+  en: anarchy
+  de: Anarchie   | alternatives: Gesetzlosigkeit / Chaos  <- CHECK
+
+## WORD: anarşist
+[anarşist:anarchist_person] noun · B2
+  gloss: a person who believes in or supports anarchy
+  definition: toplumda devlet ve otorite olmamasını savunan kişi
+  example: Toplantıda anarşist olduğunu açıkça söyledi.
+  en: anarchist
+  de: Anarchist  <- CHECK
+
+## WORD: anatomi
+[anatomi:science_of_body_structure] noun · B2
+  gloss: the scientific study of the structure of the body
+  definition: insan bedenindeki organların yerini ve biçimini inceleyen bilim dalı
+  example: Tıp öğrencileri bu dönem anatomi dersine başladı.
+  en: anatomy
+  de: Anatomie  <- CHECK
+
+## WORD: anatomik
+[anatomik:relating_to_anatomy] adjective · C1
+  gloss: relating to the structure of the body
+  definition: vücudun yapısı ve organlarıyla ilgili olan
+  example: Doktor, kasların anatomik yapısını ayrıntılı olarak anlattı.
+  en: anatomical
+  de: anatomisch  <- CHECK
+
+## WORD: anavatan
+[anavatan:motherland] noun · B1
+  gloss: the country where a person was born or comes from
+  definition: kişinin doğduğu ya da ailesinin geldiği ülke
+  example: Uzun yıllar sonra anavatanına dönmek istedi.
+  en: homeland   | alternatives: motherland / native country
+  de: Heimatland   | alternatives: Vaterland  <- CHECK
+
+## WORD: anayasa
+[anayasa:constitution_law] noun · B1
+  gloss: the fundamental law of a state
+  definition: bir devletin yönetim biçimini ve vatandaşların temel haklarını belirleyen en üst hukuk metni
+  example: Yeni anayasa mecliste uzun süre tartışıldı.
+  en: constitution
+  de: Verfassung   | alternatives: Grundgesetz  <- CHECK
+
+## WORD: anayasal
+[anayasal:constitutional] adjective · B2
+  gloss: relating to a constitution or constitutional law
+  definition: bir ülkenin temel yönetim kurallarıyla ilgili
+  example: Mahkeme, kararın anayasal olup olmadığını inceledi.
+  en: constitutional
+  de: verfassungsrechtlich   | alternatives: verfassungsmäßig  <- CHECK
+
+## WORD: anca
+[anca:only_merely] adverb · B2
+  gloss: only, just, merely
+  definition: başka bir şey değil, sadece
+  example: Bu işi anca senin gibi biri başarabilir.
+  en: only   | alternatives: just / merely
+  de: nur   | alternatives: lediglich  <- CHECK
+[anca:hardly_barely] adverb · B2
+  gloss: hardly, barely, scarcely
+  definition: güçlükle, son anda ya da çok az ölçüde
+  example: Koşarak otobüse anca yetiştim.
+  en: barely   | alternatives: hardly
+  de: gerade noch   | alternatives: kaum / knapp  <- CHECK
+
+## WORD: ancak
+[ancak:but_however] conjunction · A1
+  gloss: but, however; introduces a contrast
+  definition: bir düşünceden sonra ona karşıt başka bir düşünce ekleyen söz
+  example: Dışarı çıkmak istedim, ancak yağmur başladı.
+  en: but   | alternatives: however
+  de: aber   | alternatives: jedoch  <- CHECK
+[ancak:only_merely] adverb · A1
+  gloss: only, just, no more than
+  definition: sadece, daha fazlası değil
+  example: Bu çantaya ancak iki kitap sığar.
+  en: only   | alternatives: just
+  de: nur  <- CHECK
+
+## WORD: andırmak
+[andırmak:remind_of] verb · B1
+  gloss: to make someone think of something or someone similar
+  definition: görünüş veya özellik bakımından başka bir şeye benzemek
+  example: Bu bulut uzaktan bir kuşu andırıyor.
+  en: to resemble   | alternatives: to look like
+  de: ähneln   | alternatives: erinnern an  <- CHECK
+
+## WORD: anekdot
+[anekdot:short_story] noun · B2
+  gloss: a short, interesting or amusing story about a real event or person
+  definition: gerçek bir olay veya kişi hakkında kısa ve ilginç bir hikâye
+  example: Toplantıda anlattığı anekdot herkesi çok güldürdü.
+  en: anecdote
+  de: Anekdote  <- CHECK
+
+## WORD: anemi
+[anemi:blood_condition] noun · C1
+  gloss: a medical condition with too few red blood cells
+  definition: kandaki alyuvar sayısının azalmasıyla ortaya çıkan sağlık sorunu
+  example: Doktor, yorgunluğunun sebebinin anemi olduğunu söyledi.
+  en: anemia
+  de: Anämie   | alternatives: Blutarmut  <- CHECK
+
+## WORD: anestezi
+[anestezi:medical_anesthesia] noun · B2
+  gloss: loss of feeling or consciousness caused by drugs during surgery
+  definition: ameliyat sırasında ilaçlarla duyunun veya bilincin geçici olarak ortadan kaldırılması
+  example: Ameliyattan önce anestezi hakkında bilgi aldım.
+  en: anesthesia
+  de: Anästhesie   | alternatives: Narkose  <- CHECK
+
+## WORD: anevrizma
+[anevrizma:aneurysm] noun · C1
+  gloss: a bulge in a blood vessel caused by weakness in its wall
+  definition: damar duvarındaki zayıflık nedeniyle oluşan balon biçimindeki genişleme
+  example: Doktor, tetkiklerden sonra anevrizma olduğunu söyledi.
+  en: aneurysm
+  de: Aneurysma  <- CHECK
+
+## WORD: ani
+[ani:sudden] adjective · A2
+  gloss: happening quickly and without warning
+  definition: önceden bilinmeyen ve çok kısa sürede gerçekleşen
+  example: Ani yağmur yüzünden pikniği erken bitirdik.
+  en: sudden
+  de: plötzlich  <- CHECK
+
+## WORD: aniden
+[aniden:suddenly] adverb · B1
+  gloss: quickly and without warning
+  definition: beklenmedik bir şekilde, hiçbir uyarı olmadan
+  example: Yolda yürürken aniden yağmur başladı.
+  en: suddenly
+  de: plötzlich   | alternatives: auf einmal  <- CHECK
+
+## WORD: animasyon
+[animasyon:cartoon_film] noun · B1
+  gloss: a film made from drawings or computer images that appear to move
+  definition: çizimlerin veya bilgisayar görüntülerinin hareketli görünmesiyle yapılan film
+  example: Çocuklar akşam birlikte bir animasyon izledi.
+  en: animated film   | alternatives: animation / cartoon
+  de: Animationsfilm   | alternatives: Zeichentrickfilm  <- CHECK
+
+## WORD: anime
+[anime:japanese_animation] noun · B1
+  gloss: Japanese style of animated film and television
+  definition: bir Japon çizim tarzında hazırlanan hareketli film ve diziler
+  example: Kardeşim akşamları televizyonda anime izlemeyi çok sever.
+  en: anime
+  de: Anime  <- CHECK
+
+## WORD: anket
+[anket:survey_questionnaire] noun · A2
+  gloss: a set of questions asked to gather people's opinions
+  definition: insanların düşüncelerini öğrenmek için sorulan soruların bütünü
+  example: Bu anketi doldurmak beş dakikamı aldı.
+  en: questionnaire   | alternatives: survey
+  de: Fragebogen   | alternatives: Umfrage  <- CHECK
+[anket:poll_vote] noun · B1
+  gloss: a count of opinions or votes, as in an election poll
+  definition: halkın görüşünü veya oy tercihini ölçmek için yapılan sayım
+  example: Seçimden önce yapılan anket sonuçları herkesi şaşırttı.
+  en: poll   | alternatives: survey
+  de: Umfrage   | alternatives: Meinungsumfrage  <- CHECK
+
+## WORD: anksiyete
+[anksiyete:anxiety_feeling] noun · C1
+  gloss: a strong feeling of worry or nervousness
+  definition: güçlü bir endişe veya huzursuzluk hissi
+  example: Sınavdan önce yoğun bir anksiyete hissetti.
+  en: anxiety   | alternatives: nervousness / worry
+  de: Angst   | alternatives: Unruhe  <- CHECK
+
+## WORD: anlam
+[anlam:meaning] noun · A2
+  gloss: what something signifies or expresses
+  definition: bir sözün veya davranışın ne demek istediği
+  example: Bu kelimenin anlamını sözlükte bulamadım.
+  en: meaning
+  de: Bedeutung   | alternatives: Sinn  <- CHECK
+[anlam:sense_understanding] noun · A2
+  gloss: the sense or point of something; understanding
+  definition: bir işin yapılma nedeni veya amacı
+  example: Bu işin anlamı ne, neden yapıyoruz?
+  en: point   | alternatives: sense
+  de: Sinn   | alternatives: Bedeutung  <- CHECK
+
+## WORD: anlamak
+[anlamak:understand] verb · A2
+  gloss: to know the meaning of something or grasp an idea
+  definition: bir sözün ya da düşüncenin ne demek olduğunu kavramak
+  example: Bu metindeki son cümleyi anlamadım.
+  en: to understand
+  de: verstehen   | alternatives: begreifen / kapieren  <- CHECK
+[anlamak:realize] verb · B1
+  gloss: to become aware of or recognize a fact
+  definition: bir durumun gerçek olduğunu fark etmek
+  example: Kapının açık kaldığını sonunda anladım.
+  en: to realize
+  de: merken   | alternatives: bemerken / erkennen  <- CHECK
+
+## WORD: anlamına gelmek
+[anlamına gelmek:mean_signify] verb · A1
+  gloss: to have a particular meaning or signify something
+  definition: bir sözün veya işaretin neyi gösterdiğini ifade etmek
+  example: Bu işaret ne anlamına geliyor?
+  en: to mean   | alternatives: to signify
+  de: bedeuten   | alternatives: heißen  <- CHECK
+
+## WORD: anlatmak
+[anlatmak:explain] verb · A1
+  gloss: to make information clear by describing it
+  definition: bir konuyu sözlerle açık ve kolayca kavranır hâle getirmek
+  example: Öğretmen bu soruyu bir kez daha anlattı.
+  en: to explain
+  de: erklären   | alternatives: erläutern  <- CHECK
+[anlatmak:tell_narrate] verb · A1
+  gloss: to tell or recount a story or sequence of events
+  definition: bir olayın nasıl olduğunu sözlü olarak başkasına aktarmak
+  example: Dedem akşam bize eski günleri anlattı.
+  en: to tell   | alternatives: to recount / to narrate
+  de: erzählen   | alternatives: schildern / berichten  <- CHECK
+
+## WORD: anlatı
+[anlatı:narrative_story] noun · B1
+  gloss: an account of events, a story or narrative
+  definition: kişilerin ve olayların belli bir sırayla verildiği yazılı ya da sözlü metin
+  example: Bu anlatı, köyde geçen eski bir olayı konu alıyor.
+  en: story   | alternatives: narrative
+  de: Erzählung   | alternatives: Geschichte  <- CHECK
+
+## WORD: anlatım
+[anlatım:expression] noun · B1
+  gloss: the way an idea is communicated in speech or writing
+  definition: bir düşüncenin sözle ya da yazıyla aktarılma biçimi
+  example: Bu metnin anlatımı oldukça etkileyici.
+  en: expression   | alternatives: style / wording
+  de: Ausdruck   | alternatives: Ausdrucksweise / Darstellung  <- CHECK
+[anlatım:explanation] noun · B1
+  gloss: a clear account that explains a subject or idea
+  definition: bir konuyu açık ve kolay kavranır biçimde ortaya koyma
+  example: Öğretmenin konudaki anlatımı çok açıktı.
+  en: explanation   | alternatives: account
+  de: Erklärung   | alternatives: Erläuterung  <- CHECK
+[anlatım:narration] noun · B2
+  gloss: the telling of events as a story
+  definition: olayları bir hikâye gibi sözle veya yazıyla aktarma biçimi
+  example: Romanın anlatımı okuyucuyu hemen içine çekiyor.
+  en: narration   | alternatives: narrative
+  de: Erzählung   | alternatives: Erzählweise  <- CHECK
+
+## WORD: anlayış
+[anlayış:understanding_comprehension] noun · A2
+  gloss: the ability to understand or grasp something
+  definition: bir konunun ne demek olduğunu zihinde kavrama yeteneği
+  example: Onun matematik anlayışı yaşıtlarından çok ileride.
+  en: understanding   | alternatives: comprehension
+  de: Verständnis  <- CHECK
+[anlayış:tolerance_sympathy] noun · B1
+  gloss: sympathetic tolerance towards others' views or mistakes
+  definition: başkalarının düşüncelerini veya hatalarını sakinlikle ve hoşgörüyle karşılama
+  example: Öğretmenimiz hatamız için anlayış gösterdi.
+  en: understanding   | alternatives: tolerance / sympathy
+  de: Verständnis   | alternatives: Nachsicht / Toleranz  <- CHECK
+[anlayış:conception_view] noun · B2
+  gloss: a particular way of thinking about or interpreting something
+  definition: bir konuyu ele alış veya yorumlayış biçimi
+  example: Bu konuda senin anlayışın benimkinden çok farklı.
+  en: understanding   | alternatives: view / interpretation / conception
+  de: Auffassung   | alternatives: Sichtweise  <- CHECK
+
+## WORD: anlaşma
+[anlaşma:agreement_deal] noun · A2
+  gloss: an arrangement or deal reached between people or groups
+  definition: iki tarafın bir konuda vardığı ortak karar
+  example: Şirketler arasında yeni bir anlaşma imzalandı.
+  en: agreement   | alternatives: deal
+  de: Vereinbarung   | alternatives: Abkommen  <- CHECK
+[anlaşma:understanding_mutual] noun · B1
+  gloss: the state of understanding each other
+  definition: kişilerin birbirlerinin ne demek istediğini kavraması
+  example: Farklı diller konuşsalar da aralarında anlaşma vardı.
+  en: understanding
+  de: Verständigung   | alternatives: Verständnis  <- CHECK
+[anlaşma:treaty] noun · B2
+  gloss: a formal agreement between states or governments
+  definition: devletlerin veya hükümetlerin resmî olarak yaptığı ortak karar
+  example: İki ülke sınır güvenliği için anlaşma imzaladı.
+  en: treaty   | alternatives: agreement / pact
+  de: Abkommen   | alternatives: Vertrag  <- CHECK
+
+## WORD: anlaşmak
+[anlaşmak:reach_agreement] verb · A2
+  gloss: to come to an agreement with someone
+  definition: bir konuda ortak bir karara varmak
+  example: İki taraf sonunda fiyat konusunda anlaştı.
+  en: to agree
+  de: sich einigen   | alternatives: übereinkommen  <- CHECK
+[anlaşmak:get_along] verb · B1
+  gloss: to have a good relationship with someone
+  definition: biriyle iyi geçinmek, arada sorun yaşamamak
+  example: Yeni komşularımızla hemen anlaştık.
+  en: to get along   | alternatives: to get on
+  de: sich verstehen   | alternatives: sich gut verstehen  <- CHECK
+[anlaşmak:understand_each_other] verb · B1
+  gloss: to understand one another, communicate successfully
+  definition: karşılıklı olarak birbirini doğru biçimde kavramak
+  example: Farklı diller konuşsak da işaretlerle anlaştık.
+  en: to understand each other   | alternatives: to communicate
+  de: sich verständigen   | alternatives: sich verstehen  <- CHECK
+
+## WORD: anlaşılmaz
+[anlaşılmaz:incomprehensible] adjective · B1
+  gloss: impossible to understand; not clear
+  definition: kolayca kavranamayan, açık olmayan, kafa karıştıran
+  example: Bu kadar anlaşılmaz bir yazıyı kimse okuyamaz.
+  en: incomprehensible   | alternatives: unintelligible / unclear
+  de: unverständlich   | alternatives: unklar  <- CHECK
+
+## WORD: anlaşılır
+[anlaşılır:comprehensible] adjective · A2
+  gloss: easy to understand, clear
+  definition: kolayca kavranan ve açık olan
+  example: Öğretmen konuyu anlaşılır bir dille anlattı.
+  en: clear
+  de: verständlich   | alternatives: klar  <- CHECK
+
+## WORD: anlık
+[anlık:momentary] adjective · A2
+  gloss: lasting only a very short time; instantaneous
+  definition: yalnızca çok kısa süre devam eden
+  example: Elektrik kesilince ekranda anlık bir uyarı çıktı.
+  en: momentary   | alternatives: brief / instantaneous
+  de: kurzzeitig   | alternatives: kurz / momentan / augenblicklich  <- CHECK
+
+## WORD: anne
+[anne:mother] noun · A1
+  gloss: a female parent
+  definition: bir çocuğu dünyaya getiren kadın
+  example: Annem akşam yemeğini çok güzel yapar.
+  en: mother   | alternatives: mom
+  de: Mutter  <- CHECK
+
+## WORD: anneanne
+[anneanne:maternal_grandmother] noun · A2
+  gloss: the mother of one's mother
+  definition: bir kişinin annesinin annesi
+  example: Anneannem bize her hafta sonu börek yapar.
+  en: grandmother   | alternatives: maternal grandmother
+  de: Großmutter mütterlicherseits  <- CHECK
+
+## WORD: anomali
+[anomali:irregularity] noun · B2
+  gloss: something that deviates from the normal or expected
+  definition: beklenen düzenden farklı olan durum
+  example: Test sonuçlarında küçük bir anomali fark edildi.
+  en: anomaly   | alternatives: irregularity
+  de: Anomalie   | alternatives: Unregelmäßigkeit / Abweichung  <- CHECK
+
+## WORD: anonim
+[anonim:anonymous] adjective · B2
+  gloss: having an unknown or unnamed author or identity
+  definition: kimin hazırladığı veya kime ait olduğu bilinmeyen
+  example: Bu şiiri anonim bir yazar göndermiş.
+  en: anonymous
+  de: anonym   | alternatives: namenlos  <- CHECK
+
+## WORD: anons etmek
+[anons etmek:announce_publicly] verb · B2
+  gloss: to make something known to the public officially
+  definition: bir bilgiyi herkese resmî olarak duyurmak
+  example: Görevli, trenin geciktiğini salonda anons etti.
+  en: to announce
+  de: bekannt geben   | alternatives: verkünden  <- CHECK
+
+## WORD: anorak
+[anorak:jacket_with_hood] noun · B1
+  gloss: a waterproof hooded jacket, often worn outdoors
+  definition: yağmurda giyilen, başı örten bölümü olan su geçirmez üst giysi
+  example: Yağmur başlayınca anorağımı hemen giydim.
+  en: anorak   | alternatives: parka
+  de: Anorak   | alternatives: Regenjacke  <- CHECK
+
+## WORD: anoreksik
+[anoreksik:person_with_anorexia] noun · C1
+  gloss: a person who suffers from anorexia
+  definition: yemek yemeyi uzun süre çok azaltması nedeniyle ciddi sağlık sorunu yaşayan kişi
+  example: Bu kliniğe her yıl birçok anoreksik başvuruyor.
+  en: anorexic
+  de: Magersüchtiger   | alternatives: Anorektiker  <- CHECK
+
+## WORD: anormal
+[anormal:abnormal] adjective · B1
+  gloss: not normal; different from what is usual or expected
+  definition: alışılandan veya beklenenden farklı olan
+  example: Doktor, test sonuçlarında anormal bir durum görmedi.
+  en: abnormal   | alternatives: unusual
+  de: abnormal   | alternatives: anormal / unnormal  <- CHECK
+
+## WORD: ansiklopedi
+[ansiklopedi:encyclopedia] noun · B1
+  gloss: a book or digital work containing information on many subjects
+  definition: farklı konular hakkında bilgi veren başvuru kitabı veya dijital kaynak
+  example: Ödevim için ansiklopediden bilgi buldum.
+  en: encyclopedia
+  de: Enzyklopädie  <- CHECK
+
+## WORD: ansızın
+[ansızın:suddenly] adverb · B1
+  gloss: happening quickly and without warning
+  definition: hiçbir uyarı olmadan, beklenmedik biçimde
+  example: Kapı ansızın açılınca hepimiz şaşırdık.
+  en: suddenly
+  de: plötzlich  <- CHECK
+
+## WORD: ant
+[ant:oath_promise] noun · B2
+  gloss: a solemn promise or sworn statement
+  definition: bir şeyi yapacağına veya doğru söylediğine dair verilen ciddi söz
+  example: Tanık, mahkemede ant içip doğruyu söyledi.
+  en: oath   | alternatives: vow / pledge
+  de: Eid   | alternatives: Schwur  <- CHECK
+
+## WORD: anten
+[anten:device_for_signals] noun · B1
+  gloss: a device that receives or sends radio or TV signals
+  definition: radyo veya televizyon sinyallerini alan ya da gönderen araç
+  example: Çatıdaki anten bozulunca televizyon yayını kesildi.
+  en: antenna   | alternatives: aerial
+  de: Antenne  <- CHECK
+
+## WORD: antibiyotik
+[antibiyotik:antibiotic_medicine] noun · B1
+  gloss: a medicine that kills bacteria and treats infections
+  definition: bakterilerin yol açtığı hastalıkları tedavi etmek için kullanılan ilaç
+  example: Doktor boğaz enfeksiyonu için antibiyotik yazdı.
+  en: antibiotic
+  de: Antibiotikum  <- CHECK
+
+## WORD: antidepresan
+[antidepresan:antidepressant_drug] noun · C1
+  gloss: a medicine used to treat depression
+  definition: ruhsal çökkünlüğü tedavi etmek için kullanılan ilaç
+  example: Doktoru ona hafif bir antidepresan yazdı.
+  en: antidepressant
+  de: Antidepressivum  <- CHECK
+
+## WORD: antifriz
+[antifriz:antifreeze] noun · B2
+  gloss: liquid added to a vehicle’s cooling system to prevent freezing
+  definition: motorun soğutma sistemine eklenen, donmayı önleyen sıvı
+  example: Kış gelmeden arabaya antifriz eklemelisin.
+  en: antifreeze
+  de: Frostschutzmittel  <- CHECK
+
+## WORD: antijen
+[antijen:antigen_substance] noun · C1
+  gloss: a substance that triggers an immune response in the body
+  definition: vücudun savunma sistemini harekete geçiren madde
+  example: Doktor, test sonucunda antijen düzeyimin yüksek olduğunu söyledi.
+  en: antigen
+  de: Antigen  <- CHECK
+
+## WORD: antik
+[antik:ancient_old] adjective · A2
+  gloss: belonging to ancient times; very old
+  definition: çok eski zamanlardan kalma
+  example: Müzede antik bir vazo gördük.
+  en: ancient   | alternatives: old
+  de: antik  <- CHECK
+
+## WORD: antika
+[antika:antique_object] noun · B1
+  gloss: an old valuable object, such as furniture or art
+  definition: geçmişte yapılmış ve bugün değerli olan eşya
+  example: Bu antikayı müzayedede satın aldılar.
+  en: antique
+  de: Antiquität  <- CHECK
+[antika:old_fashioned] adjective · B1
+  gloss: very old and out of date; quaint
+  definition: eski olduğu için değerli sayılan
+  example: Dedemin antika radyosu hâlâ çalışıyor.
+  en: antique   | alternatives: vintage
+  de: altmodisch   | alternatives: antik  <- CHECK
+
+## WORD: antikor
+[antikor:immune_antibody] noun · B2
+  gloss: a protein made by the body to fight infection
+  definition: vücutta hastalıklara yol açan mikroplarla savaşmaya yardımcı olan protein
+  example: Doktor, test sonuçlarında antikor bulunduğunu söyledi.
+  en: antibody
+  de: Antikörper  <- CHECK
+
+## WORD: antilop
+[antilop:antelope_animal] noun · B2
+  gloss: a fast, slender wild animal with horns, like a gazelle
+  definition: Afrika ve Asya'da yaşayan, ince yapılı, hızlı koşan boynuzlu yaban hayvanı
+  example: Belgeselde antiloplar aslandan hızla kaçıyordu.
+  en: antelope
+  de: Antilope  <- CHECK
+
+## WORD: antipati
+[antipati:dislike] noun · B2
+  gloss: a feeling of not liking someone or something
+  definition: birine veya bir şeye karşı duyulan hoşlanmama duygusu
+  example: İlk görüşte ona karşı bir antipati hissettim.
+  en: dislike   | alternatives: aversion / antipathy
+  de: Abneigung   | alternatives: Antipathie  <- CHECK
+
+## WORD: antisemit
+[antisemit:anti_semitic] adjective · C1
+  gloss: hostile or prejudiced against Jewish people
+  definition: özellikle Yahudi halkına karşı düşmanca ve önyargılı olan
+  example: Gazete, antisemit yazıları nedeniyle sert biçimde eleştirildi.
+  en: antisemitic
+  de: antisemitisch  <- CHECK
+
+## WORD: antiseptik
+[antiseptik:disinfectant_substance] adjective · C1
+  gloss: killing germs, used to clean wounds or surfaces
+  definition: mikropları öldürerek yaraları ve yüzeyleri temizlemeye yarayan
+  example: Yarayı temizlemeden önce antiseptik solüsyon kullandı.
+  en: antiseptic
+  de: antiseptisch   | alternatives: desinfizierend  <- CHECK
+
+## WORD: antisosyal
+[antisosyal:unsociable_person] noun · C1
+  gloss: a person who avoids social interaction or is not sociable
+  definition: başkalarıyla buluşmayı ve konuşmayı istemeyen kişi
+  example: Arkadaşım tam bir antisosyal; davetlere hiç gelmiyor.
+  en: loner   | alternatives: antisocial person
+  de: Einzelgänger  <- CHECK
+
+## WORD: antivirüs
+[antivirüs:antivirus_software] adjective · B2
+  gloss: designed to detect and remove computer viruses
+  definition: bilgisayardaki zararlı programları bulup yok eden
+  example: Bilgisayarıma yeni bir antivirüs programı kurdum.
+  en: antivirus
+  de: Antiviren-  <- CHECK
+
+## WORD: antlaşma
+[antlaşma:agreement_pact] noun · B1
+  gloss: a formal arrangement or deal between countries or groups
+  definition: iki ülke veya grup arasında yapılan resmî düzenleme
+  example: İki ülke arasında yeni bir antlaşma imzalandı.
+  en: treaty   | alternatives: agreement / pact
+  de: Abkommen   | alternatives: Vertrag  <- CHECK
+
+## WORD: antoloji
+[antoloji:literary_anthology] noun · C1
+  gloss: a published collection of selected literary works or excerpts
+  definition: seçilmiş edebî metinlerin bir araya getirildiği kitap
+  example: Öğretmenimiz bu dönem bir şiir antolojisi okumamızı istedi.
+  en: anthology
+  de: Anthologie  <- CHECK
+
+## WORD: antrenman
+[antrenman:training_practice] noun · A2
+  gloss: regular exercise or practice to improve a skill or fitness
+  definition: bir beceriyi geliştirmek için düzenli olarak yapılan çalışma
+  example: Takım her sabah sahada antrenman yapıyor.
+  en: training   | alternatives: practice
+  de: Training   | alternatives: Übung  <- CHECK
+
+## WORD: antrenör
+[antrenör:sports_coach] noun · A2
+  gloss: a person who trains and instructs athletes or a team
+  definition: bir takımın daha iyi oynaması için sporculara yol gösteren kişi
+  example: Antrenör bugün takımla iki saat çalıştı.
+  en: coach   | alternatives: trainer
+  de: Trainer   | alternatives: Coach  <- CHECK
+
+## WORD: antropolog
+[antropolog:anthropologist] noun · C1
+  gloss: a person who studies human societies and cultures
+  definition: insan toplumlarını ve kültürlerini bilimsel olarak inceleyen uzman
+  example: Antropolog, köydeki gelenekleri aylarca gözlemledi.
+  en: anthropologist
+  de: Anthropologe   | alternatives: Ethnologe  <- CHECK
+
+## WORD: antropoloji
+[antropoloji:study_of_humankind] noun · B2
+  gloss: the scientific study of human beings, societies, cultures, and development
+  definition: insanları, toplumları ve kültürleri inceleyen bilim dalı
+  example: Üniversitede antropoloji okuyup farklı kültürleri araştırdı.
+  en: anthropology
+  de: Anthropologie  <- CHECK
+
+## WORD: anı
+[anı:memory_recollection] noun · A2
+  gloss: something remembered from the past; a recollection
+  definition: geçmişte yaşanan bir olayın zihinde kalan görüntüsü veya bilgisi
+  example: Eski okul günlerim aklımda güzel bir anı olarak kaldı.
+  en: memory   | alternatives: recollection
+  de: Erinnerung   | alternatives: Andenken  <- CHECK
+[anı:memoir] noun · C1
+  gloss: a written account of events from the writer’s own life
+  definition: bir kişinin kendi hayatından olayları yazdığı eser
+  example: Dedesinin savaş yıllarını anlattığı anılarını büyük bir ilgiyle okudum.
+  en: memoir
+  de: Lebenserinnerungen   | alternatives: Memoiren  <- CHECK
+
+## WORD: anımsamak
+[anımsamak:remember_recall] verb · A2
+  gloss: to bring something back to mind; recall
+  definition: geçmişte öğrendiği veya yaşadığı bir şeyi yeniden aklına getirmek
+  example: Onun adını bir türlü anımsamıyorum.
+  en: to remember   | alternatives: to recall
+  de: sich erinnern  <- CHECK
+
+## WORD: anında
+[anında:immediately] adverb · A2
+  gloss: at once, without delay
+  definition: hiç beklemeden, hemen o sırada
+  example: Haberler anında telefonuma geldi.
+  en: immediately   | alternatives: at once
+  de: sofort   | alternatives: unverzüglich  <- CHECK
+
+## WORD: anıt
+[anıt:monument] noun · B1
+  gloss: a structure built to remember a person or event
+  definition: önemli bir kişiyi ya da olayı hatırlatmak için dikilen yapı
+  example: Şehir meydanındaki anıt her yıl çiçeklerle süslenir.
+  en: monument   | alternatives: memorial
+  de: Denkmal   | alternatives: Monument  <- CHECK
+
+## WORD: apandis
+[apandis:appendix_organ] noun · B2
+  gloss: small tube-shaped organ attached to the large intestine
+  definition: kalın bağırsağın başlangıcına bağlı küçük, boru biçiminde organ
+  example: Doktor, apandisin iltihaplandığını söyleyince hemen ameliyata aldılar.
+  en: appendix
+  de: Blinddarm   | alternatives: Wurmfortsatz  <- CHECK
+
+## WORD: apandisit
+[apandisit:appendicitis] noun · B2
+  gloss: inflammation of the appendix
+  definition: kör bağırsağın iltihaplanmasıyla ortaya çıkan hastalık
+  example: Karnındaki şiddetli ağrı yüzünden apandisit olabilir diye doktora gitti.
+  en: appendicitis
+  de: Blinddarmentzündung  <- CHECK
+
+## WORD: aparmak
+[aparmak:snatch] verb · B2
+  gloss: to grab or snatch something suddenly
+  definition: bir şeyi fark ettirmeden hızla alıp götürmek
+  example: Çocuk masadan son kurabiyeyi aparıp kaçtı.
+  en: to swipe   | alternatives: to pinch / to snatch
+  de: schnappen   | alternatives: sich schnappen  <- CHECK
+
+## WORD: apartman
+[apartman:apartment_building] noun · A2
+  gloss: a multi-storey building divided into separate homes
+  definition: içinde birçok ailenin ayrı ayrı yaşadığı çok katlı yapı
+  example: Yeni evimiz şehrin merkezindeki bir apartmanda.
+  en: apartment building   | alternatives: block of flats
+  de: Mehrfamilienhaus   | alternatives: Wohnhaus  <- CHECK
+
+## WORD: apartman dairesi
+[apartman dairesi:apartment_flat] noun · A1
+  gloss: a set of rooms for living in within a larger building
+  definition: büyük bir binanın içinde bulunan, bir ailenin yaşadığı bölüm
+  example: Yeni evimiz üçüncü kattaki apartman dairesi.
+  en: apartment   | alternatives: flat
+  de: Wohnung   | alternatives: Apartment  <- CHECK
+
+## WORD: apayrı
+[apayrı:completely_different] adjective · B2
+  gloss: completely different or distinct from something else
+  definition: bir şeyden bütünüyle farklı olan
+  example: Bu konuyu apayrı bir açıdan ele aldık.
+  en: completely different   | alternatives: entirely different / totally different
+  de: völlig anders   | alternatives: ganz anders  <- CHECK
+
+## WORD: apaçık
+[apaçık:obvious] adjective · B1
+  gloss: completely clear or easy to recognize
+  definition: anlaşılması çok kolay olan, hiç kuşku bırakmayan
+  example: Gerçek artık herkes için apaçık ortadaydı.
+  en: obvious   | alternatives: clear / plain
+  de: offensichtlich   | alternatives: klar  <- CHECK
+[apaçık:wide_open] adjective · B2
+  gloss: fully open, as of a door or window
+  definition: kanadı sonuna kadar yana itilmiş olan
+  example: Kapı apaçık kaldığı için içeri soğuk girdi.
+  en: wide open
+  de: sperrangelweit offen   | alternatives: weit offen / ganz offen  <- CHECK
+
+## WORD: aperitif
+[aperitif:drink_before_meal] noun · B1
+  gloss: an alcoholic drink taken before a meal
+  definition: yemekten önce içilen alkollü içecek
+  example: Yemekten önce misafirlere aperitif ikram ettik.
+  en: aperitif   | alternatives: pre-dinner drink
+  de: Aperitif  <- CHECK
+
+## WORD: apse
+[apse:abscess] noun · C1
+  gloss: a painful collection of pus in the body
+  definition: vücudun bir yerinde irin birikmesiyle oluşan ağrılı şişlik
+  example: Doktor, apse için ilaç yazdı.
+  en: abscess
+  de: Abszess  <- CHECK
+
+## WORD: aptal
+[aptal:stupid_person] adjective · A2
+  gloss: lacking intelligence; foolish
+  definition: düşünme ve anlama yeteneği zayıf olan
+  example: Aptal bir hata yüzünden bütün işi kaybettik.
+  en: stupid   | alternatives: foolish / silly
+  de: dumm   | alternatives: blöd  <- CHECK
+
+## WORD: aptalca
+[aptalca:stupid_foolish] adjective · A2
+  gloss: silly or foolish, showing a lack of intelligence
+  definition: akla uygun olmayan, iyi düşünülmeden yapılan
+  example: Bu aptalca davranış yüzünden geç kaldık.
+  en: stupid   | alternatives: foolish / silly
+  de: dumm   | alternatives: töricht  <- CHECK
+
+## WORD: ara
+[ara:interval_gap] noun · A2
+  gloss: a space or period between two things or events
+  definition: iki şey ya da olayın birbirinden ayrı olduğu boşluk veya süre
+  example: Otobüsler yarım saat arayla geliyor.
+  en: gap   | alternatives: interval
+  de: Abstand   | alternatives: Zwischenraum  <- CHECK
+[ara:break_pause] noun · A2
+  gloss: a short pause or rest between activities
+  definition: çalışma veya etkinlik sırasında dinlenmek için verilen kısa süre
+  example: Ders çalışırken her saat başı kısa bir ara veririm.
+  en: break   | alternatives: pause / rest
+  de: Pause   | alternatives: Unterbrechung  <- CHECK
+[ara:intermediate] adjective · A2
+  gloss: located or occurring between two things or stages
+  definition: iki şeyin veya iki durumun ortasında olan
+  example: Bu iş için ara bir çözüm bulmalıyız.
+  en: intermediate   | alternatives: in-between
+  de: zwischenliegend  <- CHECK
+
+## WORD: ara sıra
+[ara sıra:occasionally] adverb · A1
+  gloss: sometimes, from time to time, not often
+  definition: her zaman değil, zaman zaman
+  example: Ara sıra dedemleri ziyaret ederiz.
+  en: occasionally   | alternatives: sometimes
+  de: gelegentlich   | alternatives: ab und zu / manchmal  <- CHECK
+
+## WORD: araba
+[araba:car_vehicle] noun · A1
+  gloss: a road vehicle with four wheels and an engine
+  definition: insanları ve eşyaları yolda taşımak için kullanılan motorlu taşıt
+  example: Babam işe arabayla gidiyor.
+  en: car
+  de: Auto   | alternatives: Wagen / Pkw  <- CHECK
+
+## WORD: araba kullanmak
+[araba kullanmak:drive_vehicle] verb · A2
+  gloss: to operate and control a car or other vehicle
+  definition: bir motorlu aracı hareket ettirip yönünü belirlemek
+  example: Ehliyet aldıktan sonra araba kullanmayı öğrendi.
+  en: to drive
+  de: Auto fahren   | alternatives: fahren  <- CHECK
+
+## WORD: arabesk
+[arabesk:music_genre] noun · B2
+  gloss: a Turkish popular music style blending folk melodies with Arabic influences
+  definition: halk ezgileriyle Arap etkilerini birleştiren bir müzik türü
+  example: Yolculuk boyunca arabesk dinleyip sohbet ettik.
+  en: arabesk   | alternatives: arabesque
+  de: Arabesk  <- CHECK
+
+## WORD: aracılığıyla
+[aracılığıyla:by_means_of] adverb · A2
+  gloss: by means of; through the agency of someone or something
+  definition: bir şeyin yardımıyla veya onun üzerinden
+  example: Haberi arkadaşım aracılığıyla öğrendim.
+  en: through   | alternatives: by means of / via
+  de: durch   | alternatives: über  <- CHECK
+
+## WORD: aralamak
+[aralamak:open_slightly] verb · B2
+  gloss: to open something a little, leave a gap
+  definition: bir şeyi tamamen açmadan hafifçe açık bırakmak
+  example: Hava sıcak olduğu için pencereyi biraz araladık.
+  en: to open slightly
+  de: einen Spalt öffnen  <- CHECK
+[aralamak:widen_gap] verb · B2
+  gloss: to make a space or distance between things larger
+  definition: iki şeyi birbirinden biraz uzaklaştırıp ortalarında boşluk açmak
+  example: Dalları elleriyle aralayarak ormanda ilerledi.
+  en: to part   | alternatives: to spread apart
+  de: auseinanderziehen   | alternatives: auseinanderdrücken  <- CHECK
+
+## WORD: aralık
+[aralık:december] noun · A1
+  gloss: the twelfth month of the year
+  definition: yılın on ikinci ve son ayı
+  example: Aralık ayında hava çok soğuk olur.
+  en: December
+  de: Dezember  <- CHECK
+[aralık:interval_gap] noun · B1
+  gloss: a space or period of time between two things
+  definition: bir olay bitip öteki başlayana kadar geçen süre
+  example: İki ders arasında on dakikalık aralık var.
+  en: interval   | alternatives: gap / break
+  de: Abstand   | alternatives: Intervall / Pause / Zeitspanne  <- CHECK
+[aralık:gap_space] noun · B1
+  gloss: an empty space or opening between things
+  definition: iki şeyin birbirine değmediği boş yer
+  example: Kalem, iki dolap arasındaki aralığa düştü.
+  en: gap   | alternatives: space / opening
+  de: Lücke   | alternatives: Spalt  <- CHECK
+[aralık:ajar] adjective · B1
+  gloss: slightly open, especially of a door
+  definition: tam kapanmamış, az miktarda açık olan
+  example: Kapı gece boyunca aralık kaldı.
+  en: ajar
+  de: angelehnt  <- CHECK
+
+## WORD: arama
+[arama:search] noun · A1
+  gloss: the act of looking for something or someone
+  definition: bir şeyi veya birini bulmaya çalışma işi
+  example: Uzun arama sırasında çekmeceleri tek tek açtım.
+  en: search   | alternatives: hunt
+  de: Suche  <- CHECK
+[arama:phone_call] noun · A2
+  gloss: a telephone call to someone
+  definition: birine telefonla ulaşmaya çalışma
+  example: Dün akşam sana bir arama yaptım ama açmadın.
+  en: call
+  de: Anruf  <- CHECK
+
+## WORD: aramak
+[aramak:search_for] verb · A1
+  gloss: to try to find someone or something
+  definition: bulmak için bir kişiye ya da şeye bakmak
+  example: Kaybolan anahtarımı bütün evde aradım.
+  en: to look for   | alternatives: to search for
+  de: suchen  <- CHECK
+[aramak:call_phone] verb · A1
+  gloss: to telephone someone
+  definition: telefonla biriyle konuşmaya çalışmak
+  example: Akşam annemi aradım, ama telefonu açmadı.
+  en: to call   | alternatives: to phone
+  de: anrufen  <- CHECK
+
+## WORD: aranje
+[aranje:musically_arranged] adjective · C1
+  gloss: adapted or organized for performance, especially as a musical piece
+  definition: çalgılara veya seslere göre yeniden düzenlenmiş olan
+  example: Konserde aranje edilmiş şarkı yaylılarla seslendirildi.
+  en: arranged   | alternatives: adapted
+  de: arrangiert   | alternatives: bearbeitet  <- CHECK
+
+## WORD: aranjman
+[aranjman:musical_arrangement] noun · B2
+  gloss: a musical work adapted or prepared for performance
+  definition: bir müzik parçasının belirli bir topluluk veya ses için yeniden düzenlenmiş hali
+  example: Orkestra bu şarkının yeni aranjmanını çok güzel çaldı.
+  en: arrangement
+  de: Arrangement   | alternatives: Bearbeitung  <- CHECK
+
+## WORD: aranjör
+[aranjör:music_arranger] noun · C1
+  gloss: person who adapts a piece of music for instruments or voices
+  definition: bir müzik parçasını farklı çalgılara veya seslere uyarlayan kişi
+  example: Orkestra için yeni bir düzenleme yapan aranjörle görüştük.
+  en: arranger
+  de: Arrangeur  <- CHECK
+
+## WORD: arasında
+[arasında:between_among] preposition · A1
+  gloss: in the space or relation separating two or more things
+  definition: iki veya daha fazla şeyin ortasında bulunan konumda
+  example: Kedi ile köpek arasında bir oyuncak var.
+  en: between   | alternatives: among
+  de: zwischen  <- CHECK
+
+## WORD: arasından
+[arasından:from_between] preposition · A2
+  gloss: from among or out of a group of things or people
+  definition: bir grubun içinden, ötekilerden ayrılarak
+  example: Kalabalığın arasından bir çocuk bize doğru koştu.
+  en: out of   | alternatives: from among
+  de: aus  <- CHECK
+[arasından:through_gap] preposition · A2
+  gloss: through the space between two things
+  definition: iki şeyin ortasındaki boşluktan geçerek
+  example: Top, iki arabanın arasından hızla geçti.
+  en: between
+  de: zwischen ... hindurch  <- CHECK
+
+## WORD: arayüz
+[arayüz:user_interface] noun · B2
+  gloss: the way a user interacts with a computer program or device
+  definition: kullanıcının bir programı veya cihazı kullanmasını sağlayan araçların bütünü
+  example: Bu uygulamanın arayüzü çok sade ve kullanımı kolay.
+  en: interface   | alternatives: user interface
+  de: Benutzeroberfläche  <- CHECK
+
+## WORD: arazi
+[arazi:land_terrain] noun · A2
+  gloss: an area of land, especially open ground or terrain
+  definition: geniş ve açık bir toprak parçası
+  example: Köyün arkasında büyük bir arazi var.
+  en: land   | alternatives: terrain / ground
+  de: Gelände   | alternatives: Land  <- CHECK
+[arazi:plot_property] noun · B1
+  gloss: a piece of land owned or used for a purpose
+  definition: bir amaç için sahip olunan ya da kullanılan toprak parçası
+  example: Bu araziye küçük bir ev yapacağız.
+  en: plot   | alternatives: plot of land / lot / piece of land
+  de: Grundstück  <- CHECK
+
+## WORD: araç
+[araç:vehicle] noun · A1
+  gloss: a machine such as a car or bus used for transport
+  definition: insanları veya eşyaları bir yerden başka bir yere götüren makine
+  example: Bu sokağa araçla girmek yasak.
+  en: vehicle
+  de: Fahrzeug  <- CHECK
+[araç:tool_means] noun · B1
+  gloss: something used to achieve a goal; a means or instrument
+  definition: bir işi yapmak ya da bir amaca ulaşmak için kullanılan şey
+  example: Bu uygulama, öğrenme sürecinde yararlı bir araç oldu.
+  en: tool   | alternatives: means / instrument
+  de: Mittel   | alternatives: Instrument / Werkzeug  <- CHECK
+
+## WORD: araştırma
+[araştırma:research] noun · B1
+  gloss: systematic study to discover facts or develop knowledge
+  definition: bilgi edinmek için yapılan düzenli ve ayrıntılı inceleme
+  example: Üniversitede su kirliliği üzerine bir araştırma yapıyor.
+  en: research
+  de: Forschung   | alternatives: Untersuchung / Studie  <- CHECK
+
+## WORD: araştırmak
+[araştırmak:investigate_research] verb · A2
+  gloss: to study or examine something carefully to find facts
+  definition: bir konuyu ayrıntılı biçimde inceleyip bilgi toplamak
+  example: Bilim insanları bu hastalığı yıllardır araştırıyor.
+  en: to research   | alternatives: to investigate
+  de: erforschen   | alternatives: untersuchen  <- CHECK
+[araştırmak:search_for] verb · B1
+  gloss: to look for a person or thing by checking different places
+  definition: bir kişiyi ya da şeyi bulmak için farklı yerlere bakmak
+  example: Çantamı bulamayınca bütün odayı araştırdım.
+  en: to search   | alternatives: to look for
+  de: suchen   | alternatives: durchsuchen / absuchen  <- CHECK
+
+## WORD: arbede
+[arbede:brawl_fight] noun · C1
+  gloss: a noisy fight or violent disturbance among a crowd
+  definition: kalabalık bir grup arasında çıkan gürültülü ve sert kavga
+  example: Maç çıkışında arbede yaşanınca polis araya girdi.
+  en: brawl   | alternatives: scuffle / melee
+  de: Handgemenge   | alternatives: Tumult / Schlägerei  <- CHECK
+
+## WORD: ardıl
+[ardıl:successor] noun · C1
+  gloss: a person who takes over a position or role after another
+  definition: bir görev veya makamı önceki kişiden sonra üstlenen kişi
+  example: Görevden ayrılınca ardılı kısa sürede belli oldu.
+  en: successor
+  de: Nachfolger  <- CHECK
+
+## WORD: ardına kadar
+[ardına kadar:wide_open] adverb · A2
+  gloss: fully open, as in a door or window opened completely
+  definition: tamamen açık olacak şekilde
+  example: Pencereyi ardına kadar aç, hava girsin.
+  en: wide open
+  de: weit  <- CHECK
+
+## WORD: ardından
+[ardından:after_that] adverb · A2
+  gloss: following that; then, afterwards
+  definition: bir olaydan sonra, daha sonra
+  example: Yemek bitti, ardından çay içtik.
+  en: afterwards   | alternatives: then
+  de: danach   | alternatives: anschließend / daraufhin  <- CHECK
+[ardından:behind_someone] adverb · B1
+  gloss: following behind a person or thing
+  definition: bir kişinin ya da şeyin arkasından, onu takip ederek
+  example: Küçük çocuk annesinin ardından sessizce yürüdü.
+  en: behind   | alternatives: after
+  de: hinterher  <- CHECK
+
+## WORD: ardıç
+[ardıç:juniper_tree] noun · C1
+  gloss: an evergreen shrub or tree with berries, used for wood and oil
+  definition: iğne yapraklı, küçük meyveleri olan bir ağaç türü
+  example: Dedem, bahçenin kenarına bir ardıç dikti.
+  en: juniper
+  de: Wacholder  <- CHECK
+
+## WORD: ardışık
+[ardışık:consecutive] adjective · B2
+  gloss: following one after another in order, without interruption
+  definition: araya başka bir şey girmeden sırayı izleyen
+  example: Yarışmada üç ardışık maç kazandık.
+  en: consecutive   | alternatives: successive
+  de: aufeinanderfolgend  <- CHECK
+
+## WORD: arena
+[arena:event_venue] noun · B2
+  gloss: a large venue for sports, concerts, or other events
+  definition: spor karşılaşmaları ve konserler için yapılmış büyük kapalı alan
+  example: Konser bu akşam şehirdeki büyük arenada yapılacak.
+  en: arena
+  de: Arena  <- CHECK
+[arena:field_of_activity] noun · B2
+  gloss: a sphere of activity, competition, or public debate
+  definition: insanların yarıştığı veya tartıştığı alan
+  example: Bu konu artık siyaset arenasında tartışılıyor.
+  en: arena   | alternatives: field / sphere
+  de: Bereich   | alternatives: Arena / Feld  <- CHECK
+
+## WORD: argo
+[argo:slang] noun · B2
+  gloss: informal language used by a particular group
+  definition: belirli bir grubun kendi arasında kullandığı resmî olmayan sözler
+  example: Bu argo ifadeyi toplantıda kullanmamalısın.
+  en: slang
+  de: Slang   | alternatives: Jargon  <- CHECK
+
+## WORD: argüman
+[argüman:reason_for_position] noun · B1
+  gloss: a reason or set of reasons given to support an opinion
+  definition: bir görüşü desteklemek için öne sürülen gerekçe
+  example: Toplantıda fikrini güçlü bir argümanla savundu.
+  en: argument
+  de: Argument   | alternatives: Begründung  <- CHECK
+
+## WORD: arife
+[arife:day_before_holiday] noun · B1
+  gloss: the day before a religious or public holiday
+  definition: bir bayramdan önceki gün
+  example: Arife günü bütün aile bize gelir.
+  en: eve
+  de: Vortag  <- CHECK
+
+## WORD: aristokrasi
+[aristokrasi:noble_class] noun · B2
+  gloss: the privileged social class of nobles, traditionally holding power through inherited status
+  definition: soy yoluyla hak ve güç sahibi olan ayrıcalıklı toplumsal sınıf
+  example: Bu ülkede aristokrasi uzun süre yönetimde etkiliydi.
+  en: aristocracy
+  de: Adel   | alternatives: Aristokratie  <- CHECK
+
+## WORD: aristokrat
+[aristokrat:noble_person] adjective · B2
+  gloss: belonging to or typical of the upper noble class
+  definition: soylu ve üst sınıfa ait olan
+  example: Aristokrat bir aileden geldiğini herkes biliyordu.
+  en: aristocratic
+  de: aristokratisch  <- CHECK
+
+## WORD: aritmetik
+[aritmetik:arithmetic_subject] noun · B1
+  gloss: the branch of mathematics dealing with numbers and basic calculations
+  definition: sayılarla toplama, çıkarma, çarpma ve bölmeyi inceleyen matematik dalı
+  example: Aritmetik sınavına yarın birlikte çalışacağız.
+  en: arithmetic
+  de: Arithmetik  <- CHECK
+
+## WORD: arka
+[arka:rear_part] noun · A1
+  gloss: the rear side of something, opposite the front
+  definition: bir şeyin ön tarafının karşısındaki bölüm
+  example: Otobüste en arkaya oturduk.
+  en: back   | alternatives: rear
+  de: Rückseite   | alternatives: hinterer Teil  <- CHECK
+[arka:back_adjective] adjective · A1
+  gloss: situated at the back or behind something
+  definition: ön tarafın karşısında olan, geride bulunan
+  example: Arka kapıyı kapatmayı unuttum.
+  en: back   | alternatives: rear
+  de: hintere   | alternatives: rückwärtig  <- CHECK
+
+## WORD: arka plan
+[arka plan:background] noun · B1
+  gloss: the setting or circumstances behind something
+  definition: bir olayın oluştuğu ortam veya onu etkileyen geçmiş durumlar
+  example: Bu kararın arka planını henüz bilmiyoruz.
+  en: background
+  de: Hintergrund  <- CHECK
+
+## WORD: arkadaş
+[arkadaş:friend] noun · A1
+  gloss: a person you know well and like, not a family member
+  definition: birlikte vakit geçirdiğin ve sevdiğin, ailenden olmayan kişi
+  example: Arkadaşım bugün okuldan sonra bize gelecek.
+  en: friend
+  de: Freund  <- CHECK
+
+## WORD: arkadaşlık
+[arkadaşlık:friendship] noun · A2
+  gloss: the relationship between friends
+  definition: iki kişinin birbirine yakınlık ve güven duyduğu ilişki
+  example: Bu arkadaşlık yıllardır sürüyor.
+  en: friendship
+  de: Freundschaft  <- CHECK
+
+## WORD: arkadaşça
+[arkadaşça:friendly_manner] adverb · B1
+  gloss: in a friendly way, like a friend
+  definition: dost gibi, sıcak ve iyi niyetli biçimde
+  example: Yeni komşusuyla arkadaşça konuştu.
+  en: in a friendly way
+  de: freundlich   | alternatives: freundschaftlich  <- CHECK
+
+## WORD: arkaik
+[arkaik:archaic] adjective · B2
+  gloss: belonging to an earlier historical period; no longer current
+  definition: çok eski dönemlere ait olan ve artık kullanılmayan
+  example: Bu şiirdeki arkaik sözcükleri anlamak oldukça zor.
+  en: archaic   | alternatives: old-fashioned / outdated
+  de: archaisch  <- CHECK
+
+## WORD: arkasında
+[arkasında:behind_back_of] preposition · A1
+  gloss: at the back of something or someone
+  definition: bir şeyin ya da kişinin ön yüzünün karşı tarafında
+  example: Kedi koltuğun arkasında uyuyor.
+  en: behind
+  de: hinter  <- CHECK
+
+## WORD: arkeolog
+[arkeolog:archaeologist] noun · B2
+  gloss: a person who studies ancient cultures through their remains
+  definition: eski toplumların bıraktığı eşya ve yapıları inceleyen kişi
+  example: Arkeolog, müzedeki buluntular hakkında konuştu.
+  en: archaeologist
+  de: Archäologe  <- CHECK
+
+## WORD: arkeoloji
+[arkeoloji:archaeology] noun · B1
+  gloss: the study of past human life through its material remains
+  definition: geçmişteki insanların yaşamını, bıraktıkları eşya ve yapıları inceleyen bilim dalı
+  example: Üniversitede arkeoloji okumak istiyorum.
+  en: archaeology
+  de: Archäologie  <- CHECK
+
+## WORD: arkeolojik
+[arkeolojik:archaeological] adjective · B1
+  gloss: relating to the study of ancient remains and sites
+  definition: eski çağlardan kalan yapı ve eşyalarla ilgili olan
+  example: Bu bölgede arkeolojik kazılar yeni başladı.
+  en: archaeological
+  de: archäologisch  <- CHECK
+
+## WORD: arma
+[arma:coat_of_arms] noun · B2
+  gloss: a heraldic emblem or symbol of a family, city or state
+  definition: bir ailenin, şehrin veya devletin simgesi olan özel resim veya işaret
+  example: Eski binanın kapısında şehrin arması vardı.
+  en: coat of arms
+  de: Wappen  <- CHECK
+
+## WORD: armada
+[armada:fleet_of_ships] noun · C1
+  gloss: a large group of warships, especially a naval fleet
+  definition: bir devletin büyük savaş gemilerinden oluşan deniz gücü
+  example: Düşman armadası kıyıya yaklaşınca savunma hazırlandı.
+  en: fleet   | alternatives: armada
+  de: Flotte   | alternatives: Kriegsflotte / Armada  <- CHECK
+
+## WORD: armağan
+[armağan:gift_present] noun · A2
+  gloss: something given to someone as a present
+  definition: birini sevindirmek için ona verilen şey
+  example: Doğum günümde ondan güzel bir armağan aldım.
+  en: gift   | alternatives: present
+  de: Geschenk   | alternatives: Präsent  <- CHECK
+
+## WORD: armonika
+[armonika:harmonica] noun · B1
+  gloss: a small wind instrument played by blowing and drawing air through it
+  definition: ağızla üflenip nefes çekilerek çalınan küçük bir müzik aleti
+  example: Dedem akşamları balkonda armonika çalardı.
+  en: harmonica
+  de: Mundharmonika   | alternatives: Harmonika  <- CHECK
+
+## WORD: armut
+[armut:pear_fruit] noun · A1
+  gloss: a sweet juicy fruit with a rounded body tapering to the stem
+  definition: ağaçta yetişen, genellikle yeşil ya da sarı, tatlı bir meyve
+  example: Öğle yemeğinden sonra bir armut yedim.
+  en: pear
+  de: Birne  <- CHECK
+
+## WORD: aroma
+[aroma:pleasant_smell_or_flavor] noun · B1
+  gloss: a distinctive, usually pleasant smell or flavor, especially of food or drink
+  definition: yiyecek veya içeceğin hoş kokusu ya da tadı
+  example: Bu kahvenin aroması çok hoşuma gitti.
+  en: aroma
+  de: Aroma   | alternatives: Duft / Geschmack  <- CHECK
+
+## WORD: aromatik
+[aromatik:aromatic] adjective · B2
+  gloss: having a pleasant, distinctive smell or flavor
+  definition: hoş ve belirgin bir koku veya tadı olan
+  example: Bu çayın aromatik kokusu bütün mutfağa yayıldı.
+  en: aromatic   | alternatives: fragrant
+  de: aromatisch   | alternatives: duftend  <- CHECK
+
+## WORD: arp
+[arp:musical_instrument] noun · B2
+  gloss: a large stringed musical instrument played with the fingers
+  definition: parmaklarla çalınan, büyük ve telli bir müzik aleti
+  example: Konserde sanatçı arp çalarken salon sessizleşti.
+  en: harp
+  de: Harfe  <- CHECK
+
+## WORD: arpa
+[arpa:barley_grain] noun · B2
+  gloss: the cereal grain used for food and animal feed
+  definition: hayvan yemi ve gıda olarak kullanılan bir tahıl tanesi
+  example: Tavukların yemine biraz arpa ekledim.
+  en: barley
+  de: Gerste  <- CHECK
+
+## WORD: arsa
+[arsa:plot_of_land] noun · B1
+  gloss: an empty piece of land, often intended for building
+  definition: üzerine ev veya başka bir yapı yapılması düşünülen boş toprak parçası
+  example: Yeni evimiz için şehir dışında bir arsa aldık.
+  en: plot   | alternatives: plot of land / lot
+  de: Grundstück   | alternatives: Baugrundstück  <- CHECK
+
+## WORD: arsenik
+[arsenik:chemical_element] noun · B2
+  gloss: a toxic chemical element, a grey semi-metal
+  definition: gri renkli, çok zehirli bir kimyasal element
+  example: Uzmanlar, toprakta arsenik bulunduğunu açıkladı.
+  en: arsenic
+  de: Arsen  <- CHECK
+
+## WORD: arsız
+[arsız:shameless] adjective · B2
+  gloss: having no sense of shame; not embarrassed by bad behavior
+  definition: kötü davranışları için utanma duygusu taşımayan
+  example: Yaptığı hataya rağmen arsız tavırlarıyla herkesi şaşırttı.
+  en: shameless   | alternatives: brazen
+  de: schamlos   | alternatives: unverschämt  <- CHECK
+[arsız:impudent_persistent] adjective · B2
+  gloss: boldly persistent in asking for things; not discouraged by refusal
+  definition: istediğini almak için utanmadan ve vazgeçmeden ısrar eden
+  example: Arsız çocuk, annesinden sürekli yeni oyuncak istedi.
+  en: pushy   | alternatives: insistent / persistent
+  de: aufdringlich   | alternatives: hartnäckig / dreist  <- CHECK
+
+## WORD: artakalmak
+[artakalmak:be_left_over] verb · B2
+  gloss: to remain or be left after the rest has gone or been used
+  definition: kullanım ya da tüketim sona erdiğinde varlığını sürdürmek
+  example: Partiden sonra masada birkaç tabak artakaldı.
+  en: to be left over   | alternatives: to remain
+  de: übrig bleiben   | alternatives: zurückbleiben  <- CHECK
+
+## WORD: arter
+[arter:blood_vessel] noun · B2
+  gloss: a blood vessel that carries blood away from the heart
+  definition: kanı kalpten vücudun diğer bölgelerine taşıyan damar
+  example: Doktor, bu arterde daralma olduğunu söyledi.
+  en: artery
+  de: Arterie  <- CHECK
+
+## WORD: artikel
+[artikel:grammar_article] noun · B1
+  gloss: a word like “the” or “a” used before a noun
+  definition: bir ismin önüne gelerek onu belirten kısa dil bilgisi sözcüğü
+  example: Bu cümlede artikel kullanmayı unuttum.
+  en: article
+  de: Artikel  <- CHECK
+
+## WORD: artist
+[artist:performer_entertainer] noun · B2
+  gloss: a performer such as a singer, actor or dancer
+  definition: sahnede şarkı söyleyen, dans eden veya rol yapan kişi
+  example: Bu akşamki konserde ünlü bir artist sahne alacak.
+  en: performer   | alternatives: entertainer
+  de: Künstler  <- CHECK
+
+## WORD: artistik
+[artistik:artistic] adjective · B1
+  gloss: relating to art or showing skill and taste in art
+  definition: sanatla ilgili olan veya sanatta yetenek gösteren
+  example: Bu filmdeki artistik görüntüler herkesi etkiledi.
+  en: artistic
+  de: künstlerisch  <- CHECK
+
+## WORD: artmak
+[artmak:increase] verb · A2
+  gloss: to become greater in amount, number, size, or intensity
+  definition: miktarı veya sayısı daha çok olmak
+  example: Yazın bu şehirde turist sayısı çok artar.
+  en: to increase
+  de: zunehmen   | alternatives: steigen  <- CHECK
+[artmak:be_left_over] verb · B1
+  gloss: to remain after some has been used, eaten, or taken
+  definition: bir kısmı kullanıldıktan, yenildikten veya alındıktan sonra geriye kalmak
+  example: Yemekten sonra biraz çorba arttı.
+  en: to be left over   | alternatives: to remain
+  de: übrig bleiben   | alternatives: übrig sein  <- CHECK
+
+## WORD: artrit
+[artrit:joint_inflammation] noun · B2
+  gloss: a medical condition in which joints become painful and swollen
+  definition: eklemlerde ağrı ve şişmeye yol açan hastalık
+  example: Doktor, artrit için yeni bir tedavi önerdi.
+  en: arthritis
+  de: Arthritis   | alternatives: Gelenkentzündung  <- CHECK
+
+## WORD: artçı
+[artçı:aftershock] noun · B2
+  gloss: a smaller earthquake that follows a larger one
+  definition: büyük bir depremden sonra gelen daha küçük sarsıntı
+  example: Depremden sonra günlerce artçı sarsıntılar devam etti.
+  en: aftershock
+  de: Nachbeben  <- CHECK
+
+## WORD: artı
+[artı:plus_sign] noun · A2
+  gloss: the mathematical symbol (+) used for addition
+  definition: iki sayıyı toplarken kullanılan işaret
+  example: Öğretmen tahtaya bir artı çizdi.
+  en: plus sign
+  de: Pluszeichen   | alternatives: Plus  <- CHECK
+[artı:advantage] noun · B1
+  gloss: a favorable feature or benefit
+  definition: bir şeyi daha iyi veya daha yararlı yapan özellik
+  example: Bu işin en büyük artısı, eve yakın olması.
+  en: advantage   | alternatives: benefit / plus
+  de: Vorteil   | alternatives: Pluspunkt  <- CHECK
+[artı:additional] adjective · A2
+  gloss: extra or added to what is usual or expected
+  definition: beklenenden fazla olan veya sonradan eklenen
+  example: Yeni sürüme artı özellikler eklediler.
+  en: extra   | alternatives: additional
+  de: zusätzlich   | alternatives: extra  <- CHECK
+
+## WORD: artık
+[artık:any_more] adverb · A2
+  gloss: from now on; no longer
+  definition: bundan sonra veya eskisi gibi değil anlamı veren söz
+  example: Artık her akşam erken yatıyorum.
+  en: now   | alternatives: from now on / no longer / any more
+  de: ab jetzt   | alternatives: jetzt  <- CHECK
+[artık:leftover] noun · A2
+  gloss: what remains after the rest is used or gone
+  definition: bir şey kullanıldıktan sonra elde kalan bölüm
+  example: Yemekten kalan artıkları buzdolabına koydum.
+  en: leftover
+  de: Rest  <- CHECK
+[artık:remaining] adjective · B1
+  gloss: left over; remaining from a larger amount
+  definition: kullanıldıktan sonra geriye kalan, fazladan olan
+  example: Artık yemekleri buzdolabında saklayabilirsin.
+  en: leftover   | alternatives: remaining
+  de: übrig  <- CHECK
+
+## WORD: artırmak
+[artırmak:increase_amount] verb · A2
+  gloss: to make an amount, number or level larger
+  definition: bir şeyin sayısını, miktarını ya da düzeyini daha büyük yapmak
+  example: Bu ay kitaplara ayırdığım parayı artırdım.
+  en: to increase   | alternatives: to raise / to boost
+  de: erhöhen   | alternatives: steigern / vergrößern  <- CHECK
+
+## WORD: aruz
+[aruz:prosody_meter] noun · C1
+  gloss: a traditional system of poetic meter based on syllable length
+  definition: şiirde hecelerin uzunluk ve kısalıklarına dayanan ölçü düzeni
+  example: Divan şairleri çoğunlukla aruzla şiir yazardı.
+  en: quantitative meter
+  de: Versmaß   | alternatives: Aruz  <- CHECK
+
+## WORD: arya
+[arya:opera_aria] noun · B2
+  gloss: a solo song in an opera, usually performed with orchestral accompaniment
+  definition: operada tek bir kişinin orkestra eşliğinde söylediği şarkı
+  example: Solist sahnede uzun ve duygusal bir arya söyledi.
+  en: aria
+  de: Arie  <- CHECK
+
+## WORD: arz
+[arz:presentation_submission] noun · C1
+  gloss: the act of presenting or submitting something to someone
+  definition: bir belgeyi ya da isteği yetkili kişiye değerlendirmesi için verme işi
+  example: Raporu müdürün değerlendirmesine arz ettik.
+  en: submission   | alternatives: presentation
+  de: Vorlage   | alternatives: Einreichung  <- CHECK
+[arz:supply_offer] noun · B2
+  gloss: supply or offering of goods available
+  definition: bir malın satışa sunulan miktarı
+  example: Depremden sonra çadır arzı yetersiz kaldı.
+  en: supply   | alternatives: availability
+  de: Angebot   | alternatives: Versorgung  <- CHECK
+
+## WORD: arzu
+[arzu:wish_desire] noun · A2
+  gloss: a feeling of wanting something to happen; a wish
+  definition: bir şeyin olmasını isteme duygusu
+  example: En büyük arzusu ailesini görmekti.
+  en: wish   | alternatives: desire
+  de: Wunsch  <- CHECK
+
+## WORD: arzulamak
+[arzulamak:desire_want] verb · A2
+  gloss: to want or wish for something strongly
+  definition: bir şeyin olmasını ya da ona sahip olmayı çok istemek
+  example: Uzun bir tatilden sonra eve dönmeyi arzuluyorum.
+  en: to desire   | alternatives: to long for
+  de: sich sehnen   | alternatives: ersehnen / sich wünschen / sich sehnen nach  <- CHECK
+
+## WORD: arı
+[arı:bee_insect] noun · A1
+  gloss: a small flying insect that makes honey
+  definition: çiçeklerden bal yapan küçük uçan böcek
+  example: Bahçedeki çiçeklerin üstünde bir arı uçuyor.
+  en: bee
+  de: Biene  <- CHECK
+[arı:pure_clean] adjective · B1
+  gloss: free from dirt or impurities; clean
+  definition: içinde kir veya başka maddeler bulunmayan, temiz
+  example: Yazar, arı bir Türkçe kullanmaya özen gösterir.
+  en: pure   | alternatives: clean
+  de: rein  <- CHECK
+
+## WORD: arınmak
+[arınmak:become_pure] verb · B2
+  gloss: to free oneself from something bad; to become clean or pure
+  definition: kötü bir şeyden kurtulup temiz ve saf duruma gelmek
+  example: Tatilde tüm stresimden arındım.
+  en: to cleanse oneself   | alternatives: to purify oneself
+  de: sich befreien   | alternatives: sich reinigen / sich läutern  <- CHECK
+
+## WORD: arıtmak
+[arıtmak:purify_clean] verb · B2
+  gloss: to remove impurities from water, air or a substance
+  definition: içindeki zararlı ya da istenmeyen maddeleri gidererek temiz hâle getirmek
+  example: Bu cihaz içme suyunu zararlı maddelerden arıtıyor.
+  en: to purify   | alternatives: to clean
+  de: reinigen  <- CHECK
+
+## WORD: arıza
+[arıza:mechanical_malfunction] noun · A2
+  gloss: a fault or breakdown in a machine or system
+  definition: bir makinenin çalışmasını engelleyen bozukluk
+  example: Arabada bir arıza çıktı, yolda kaldık.
+  en: breakdown   | alternatives: fault / malfunction
+  de: Defekt   | alternatives: Störung / Panne  <- CHECK
+
+## WORD: arşiv
+[arşiv:collection_of_records] noun · B2
+  gloss: a collection of documents and records kept for reference
+  definition: ileride bakmak için saklanan belge ve kayıtların toplamı
+  example: Eski belgeleri şirketin arşivinde bulduk.
+  en: archive   | alternatives: records
+  de: Archiv  <- CHECK
+
+## WORD: asa
+[asa:staff_rod] noun · B2
+  gloss: a long stick carried as a symbol of authority or support
+  definition: yetkiyi göstermek veya yürümeye destek olmak için taşınan uzun çubuk
+  example: Tören sırasında elinde altın bir asa taşıyordu.
+  en: staff   | alternatives: rod / scepter
+  de: Stab   | alternatives: Zepter  <- CHECK
+
+## WORD: asabi
+[asabi:irritable] adjective · B2
+  gloss: easily annoyed or angered; bad-tempered
+  definition: çabuk sinirlenen ve kolayca öfkelenen
+  example: Bugün çok asabi, kimseyle konuşmak istemiyor.
+  en: irritable   | alternatives: bad-tempered / short-tempered
+  de: reizbar  <- CHECK
+
+## WORD: asal
+[asal:prime_number] adjective · B1
+  gloss: of a number, divisible only by one and itself
+  definition: birden büyük olup yalnızca bire ve kendisine bölünebilen sayı
+  example: Öğretmen tahtaya üç tane asal sayı yazdı.
+  en: prime
+  de: prim  <- CHECK
+
+## WORD: asalet
+[asalet:noble_status] noun · B2
+  gloss: high social rank or noble birth
+  definition: toplumda yüksek bir yerde bulunan aileden gelme durumu
+  example: Dedesi, ailesinin asaletini anlatan belgeleri sakladı.
+  en: nobility   | alternatives: noble birth
+  de: Adel   | alternatives: Adelsstand  <- CHECK
+[asalet:dignity] noun · B2
+  gloss: dignified, noble character or bearing
+  definition: davranışlarındaki ağırbaşlılık ve yücelik
+  example: Konuşurken gösterdiği asalet herkesi etkiledi.
+  en: dignity   | alternatives: nobility
+  de: Würde   | alternatives: Erhabenheit  <- CHECK
+
+## WORD: asansör
+[asansör:elevator] noun · A2
+  gloss: a machine that carries people up and down between floors
+  definition: insanları katlar arasında yukarı ve aşağı taşıyan makine
+  example: Beşinci kata çıkmak için asansöre bindik.
+  en: elevator   | alternatives: lift
+  de: Aufzug   | alternatives: Fahrstuhl  <- CHECK
+
+## WORD: asayiş
+[asayiş:public_order] noun · C1
+  gloss: public order and security; peace in a place
+  definition: bir yerde huzuru ve güvenliği sağlayan düzen
+  example: Polis, şehirde asayişi korumak için gece de devriye geziyor.
+  en: public order   | alternatives: law and order
+  de: öffentliche Ordnung   | alternatives: öffentliche Sicherheit  <- CHECK
+
+## WORD: asetik
+[asetik:sour_acid] adjective · C1
+  gloss: sour-tasting; relating to or containing acetic acid
+  definition: sirkeye benzer keskin ve ekşi bir tat taşıyan
+  example: Deneyde asetik asit kullandık.
+  en: acetic
+  de: essigsauer  <- CHECK
+
+## WORD: asfalt
+[asfalt:road_surface_material] noun · B2
+  gloss: the dark material used to pave roads and other surfaces
+  definition: yolları ve başka yüzeyleri örtmek için kullanılan koyu renkli madde
+  example: İşçiler yeni asfaltı kamyonlarla getirdi.
+  en: asphalt   | alternatives: tarmac
+  de: Asphalt  <- CHECK
+[asfalt:paved_road] noun · B2
+  gloss: a road covered with asphalt
+  definition: siyah maddeyle kaplanmış, araçların gittiği yol
+  example: Yeni asfalt sayesinde köye artık daha hızlı varıyoruz.
+  en: asphalt road   | alternatives: paved road
+  de: Asphaltstraße  <- CHECK
+
+## WORD: asgari
+[asgari:minimum] adjective · B1
+  gloss: the lowest possible amount or level; minimum
+  definition: kabul edilebilecek en düşük miktar veya seviye
+  example: Bu iş için asgari bir maaş belirlendi.
+  en: minimum
+  de: minimal   | alternatives: Mindest-  <- CHECK
+
+## WORD: asi
+[asi:rebellious] adjective · B2
+  gloss: refusing to obey authority; rebellious
+  definition: kurallara ve kendisini yöneten kişilere uymayan
+  example: Bu genç, ailesinin kararlarına karşı asi davranıyor.
+  en: rebellious   | alternatives: defiant
+  de: rebellisch   | alternatives: aufrührerisch / aufsässig  <- CHECK
+
+## WORD: asidik
+[asidik:acidic] noun · C1
+  gloss: having the properties of an acid; sour or acidic in nature
+  definition: pH değeri düşük olan ve ekşi tat verebilen
+  example: Bu içeceğin tadı bana oldukça asidik geldi.
+  en: acidic   | alternatives: sour
+  de: sauer   | alternatives: säuerlich  <- CHECK
+
+## WORD: asil
+[asil:noble_aristocratic] adjective · B2
+  gloss: belonging to the highest social class; aristocratic
+  definition: toplumun en üst tabakasına ait olan, soylu
+  example: Bu eski konak, asil bir ailenin eviydi.
+  en: aristocratic   | alternatives: noble
+  de: adlig   | alternatives: aristokratisch  <- CHECK
+
+## WORD: asimetrik
+[asimetrik:lacking_symmetry] adjective · C1
+  gloss: not symmetrical; having two sides that are different
+  definition: iki yanı birbirine eşit olmayan, dengeli görünmeyen
+  example: Bu elbisenin asimetrik kesimi çok hoşuma gitti.
+  en: asymmetric   | alternatives: asymmetrical
+  de: asymmetrisch  <- CHECK
+
+## WORD: asimile
+[asimile:assimilated] adjective · C1
+  gloss: absorbed into a group or culture; made similar to the majority
+  definition: bir topluluğun çoğunluğunun dilini ve yaşam biçimini benimsemiş
+  example: Ailesi kendi dilini korusa da, o toplumda asimile olmuştu.
+  en: assimilated
+  de: assimiliert  <- CHECK
+
+## WORD: asist
+[asist:scoring_pass] noun · B2
+  gloss: a pass that directly helps a teammate score in a sport
+  definition: bir takım arkadaşının sayı veya gol yapmasını sağlayan pas
+  example: Son dakikada yaptığı asist maçın sonucunu değiştirdi.
+  en: assist
+  de: Vorlage   | alternatives: Assist  <- CHECK
+
+## WORD: asistan
+[asistan:assistant_person] noun · B1
+  gloss: a person who helps someone with their work
+  definition: bir kişinin işlerini yapmasına yardım eden kişi
+  example: Yeni asistanım bugün işe başladı.
+  en: assistant   | alternatives: helper
+  de: Assistent  <- CHECK
+[asistan:academic_assistant] noun · B2
+  gloss: a junior university teacher who helps a professor
+  definition: bir üniversitede profesöre ders ve araştırma çalışmalarında yardım eden genç öğretim görevlisi
+  example: Asistan, bu hafta laboratuvar dersini yürütecek.
+  en: teaching assistant
+  de: wissenschaftlicher Mitarbeiter   | alternatives: Assistent / Hochschulassistent  <- CHECK
+
+## WORD: asit
+[asit:chemical_acid] noun · B1
+  gloss: a chemical substance that reacts with bases and may have a sour taste
+  definition: bazlarla tepkimeye giren, tadı ekşi olabilen kimyasal madde
+  example: Laboratuvarda bu asidi dikkatlice suya ekledik.
+  en: acid
+  de: Säure  <- CHECK
+
+## WORD: asker
+[asker:soldier] noun · A2
+  gloss: a member of an army, especially a private
+  definition: orduda görev yapan, üniforma giyen kişi
+  example: Askerler sabah erkenden nöbete gitti.
+  en: soldier
+  de: Soldat  <- CHECK
+[asker:armed_forces] noun · B1
+  gloss: the organized armed forces of a country
+  definition: bir ülkenin düzenli silahlı birliklerinin bütünü
+  example: Asker sabah erkenden şehre girdi.
+  en: troops   | alternatives: army / military
+  de: Militär   | alternatives: Armee / Streitkräfte  <- CHECK
+
+## WORD: askeri
+[askeri:military_related] adjective · A2
+  gloss: relating to the army or armed forces
+  definition: ordu veya silahlı kuvvetlerle ilgili
+  example: Askerî araçlar sabah erkenden geçit törenine katıldı.
+  en: military
+  de: militärisch  <- CHECK

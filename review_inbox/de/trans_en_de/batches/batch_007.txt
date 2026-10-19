@@ -1,0 +1,2149 @@
+## WORD: carve
+[carve:cut_shape] verb · B2
+  gloss: cut a shape or pattern into wood, stone, or other material
+  definition: to make a design by cutting into wood, stone, or another hard material
+  example: She carved a small bird from a piece of wood.
+  tr: oymak   | alternatives: yontmak
+  de: schnitzen   | alternatives: meißeln  <- CHECK
+[carve:cut_meat] verb · B1
+  gloss: cut cooked meat into slices for serving
+  definition: to cut cooked food into pieces before serving it
+  example: Dad will carve the roast while we set the table.
+  tr: dilimlemek   | alternatives: kesmek
+  de: tranchieren   | alternatives: aufschneiden  <- CHECK
+
+## WORD: cascade
+[cascade:waterfall] noun · B2
+  gloss: a small waterfall, or water falling down rocks
+  definition: water flowing over a steep edge of rocks
+  example: We stopped to photograph the cascade during our hike.
+  tr: şelale   | alternatives: çağlayan
+  de: Wasserfall   | alternatives: Kaskade  <- CHECK
+[cascade:chain_reaction] noun · B2
+  gloss: a series of things happening one after another
+  definition: a series of events happening quickly one after another
+  example: The decision caused a cascade of problems for the whole team.
+  tr: zincirleme olaylar   | alternatives: silsile
+  de: Kettenreaktion   | alternatives: Kaskade  <- CHECK
+
+## WORD: case
+[case:instance] noun · B1
+  gloss: a particular situation or example of something
+  definition: a particular situation or example of something happening
+  example: In this case, we should wait and see what happens.
+  tr: durum   | alternatives: örnek
+  de: Fall   | alternatives: Situation / Beispiel  <- CHECK
+[case:container] noun · A2
+  gloss: a container for carrying or storing things
+  definition: a container used for carrying or keeping things
+  example: She put her glasses in a hard case.
+  tr: kılıf   | alternatives: kutu / kap
+  de: Etui   | alternatives: Behälter / Koffer  <- CHECK
+[case:legal_proceeding] noun · B1
+  gloss: a matter decided in a court of law
+  definition: a matter that a judge or court must decide
+  example: The lawyer presented new evidence during the case.
+  tr: dava   | alternatives: mahkeme davası
+  de: Verfahren   | alternatives: Fall / Gerichtsverfahren / Prozess  <- CHECK
+
+## WORD: cash
+[cash:cash_money] noun · A2
+  gloss: money in coins or notes, or payment made with them rather than cards
+  definition: money in coins or notes, not in a bank account
+  example: I paid for the coffee with cash, not a card.
+  tr: nakit   | alternatives: peşin para
+  de: Bargeld  <- CHECK
+
+## WORD: cashpoint
+[cashpoint:cash_machine] noun · B1
+  gloss: a machine that lets people withdraw cash from a bank account
+  definition: a machine that gives out money from your bank account
+  example: I stopped at the cashpoint to get some money.
+  tr: bankamatik   | alternatives: ATM
+  de: Geldautomat   | alternatives: Bankautomat  <- CHECK
+
+## WORD: casino
+[casino:gambling_place] noun · B1
+  gloss: a building where people play games to win money
+  definition: a building where people play games and risk money to win
+  example: We walked past the casino on our way to dinner.
+  tr: kumarhane
+  de: Casino   | alternatives: Spielbank  <- CHECK
+
+## WORD: cassette
+[cassette:tape_container] noun · A2
+  gloss: a small plastic case holding magnetic tape for recording sound or video
+  definition: a small plastic box holding tape for recording sound or video
+  example: He put a cassette into the player and pressed play.
+  tr: kaset
+  de: Kassette  <- CHECK
+
+## WORD: cast
+[cast:throw] verb · B2
+  gloss: to throw something somewhere
+  definition: to send something through the air with your hand
+  example: She cast the fishing line far into the river.
+  tr: atmak   | alternatives: fırlatmak
+  de: werfen   | alternatives: schleudern  <- CHECK
+[cast:actors] noun · B2
+  gloss: all the actors in a film or play
+  definition: all the performers who appear in a film or play
+  example: The whole cast came on stage to take a bow.
+  tr: oyuncu kadrosu   | alternatives: kadro
+  de: Besetzung   | alternatives: Ensemble  <- CHECK
+[cast:cast_for_broken_limb] noun · A2
+  gloss: a hard covering that supports a broken bone while it heals
+  definition: a hard cover that holds a broken arm or leg still
+  example: He wore a cast on his arm for six weeks.
+  tr: alçı
+  de: Gipsverband   | alternatives: Gips  <- CHECK
+[cast:select_actors] verb · B2
+  gloss: to choose actors for roles in a film or play
+  definition: to choose which performers will play each part in a show
+  example: The director will cast a famous actress as the queen.
+  tr: oyuncu seçmek   | alternatives: rol vermek
+  de: besetzen  <- CHECK
+
+## WORD: casting
+[casting:actor_selection] noun · B2
+  gloss: the process of choosing actors for roles in a film or play
+  definition: the process of choosing performers for roles in a film or play
+  example: The director spent three months on casting before filming began.
+  tr: oyuncu seçimi   | alternatives: rol dağıtımı
+  de: Besetzung   | alternatives: Casting  <- CHECK
+
+## WORD: castle
+[castle:fortified_building] noun · A2
+  gloss: a large strong historic building, often built for defense or as a residence
+  definition: a large old strong building with thick walls and towers
+  example: We visited an old castle on the hill last summer.
+  tr: kale   | alternatives: şato
+  de: Burg   | alternatives: Schloss  <- CHECK
+[castle:chess_piece] noun · B1
+  gloss: a chess piece shaped like a tower
+  definition: a tall chess piece that moves in straight lines
+  example: He moved his castle across the board to protect the king.
+  tr: kale
+  de: Turm  <- CHECK
+
+## WORD: casual
+[casual:informal_relaxed] adjective · B1
+  gloss: relaxed and informal, not formal or serious
+  definition: relaxed and not formal or serious
+  example: He wore casual clothes to the party instead of a suit.
+  tr: gündelik   | alternatives: rahat / spor
+  de: lässig  <- CHECK
+[casual:temporary_occasional] adjective · B1
+  gloss: not regular or permanent; done occasionally
+  definition: not regular or permanent, happening only sometimes
+  example: He has a casual job at the cafe on weekends.
+  tr: geçici   | alternatives: ara sıra yapılan
+  de: gelegentlich   | alternatives: vorübergehend  <- CHECK
+
+## WORD: casually
+[casually:informally] adverb · B2
+  gloss: in a relaxed, informal way, without following formal rules
+  definition: in a relaxed way, without using formal language or following strict customs
+  example: He dressed casually for the family dinner.
+  tr: rahatça   | alternatives: teklifsizce / gayriresmî olarak
+  de: lässig  <- CHECK
+[casually:without_attention] adverb · B2
+  gloss: without much thought, care, or seriousness
+  definition: in a way that shows little thought, care, or seriousness
+  example: She casually tossed the expensive gift aside without even looking.
+  tr: gelişigüzel   | alternatives: umursamazca / öylesine
+  de: achtlos   | alternatives: beiläufig  <- CHECK
+[casually:without_commitment] adverb · B2
+  gloss: as a temporary or occasional interest, without serious commitment
+  definition: as a temporary interest, without a serious commitment
+  example: She is casually learning French, just for fun on weekends.
+  tr: hobi olarak
+  de: nebenbei   | alternatives: unverbindlich  <- CHECK
+
+## WORD: casualty
+[casualty:injured_or_killed] noun · C1
+  gloss: a person injured or killed in an accident or war
+  definition: a person hurt or killed in an accident or fighting
+  example: The report listed three casualties after the train crash.
+  tr: kayıp   | alternatives: kazazede / kurban
+  de: Opfer  <- CHECK
+
+## WORD: cat
+[cat:animal] noun · A1
+  gloss: a small furry animal kept as a pet
+  definition: a small furry animal that many people keep as a pet
+  example: Our cat sleeps on the sofa all day.
+  tr: kedi
+  de: Katze  <- CHECK
+
+## WORD: catalog
+[catalog:list_of_items] noun · B2
+  gloss: an organized list of goods or other items, often in print or online
+  definition: an organized collection of products or objects shown for people to choose from
+  example: I found the lamp in an online catalog.
+  tr: katalog
+  de: Katalog   | alternatives: Verzeichnis  <- CHECK
+[catalog:course_guide] noun · B2
+  gloss: a book describing courses at a school or college
+  definition: a book that gives details about classes students can take
+  example: I checked the catalog before choosing my college courses.
+  tr: ders kataloğu   | alternatives: katalog
+  de: Vorlesungsverzeichnis   | alternatives: Kursverzeichnis  <- CHECK
+
+## WORD: catalyst
+[catalyst:cause_of_change] noun · B2
+  gloss: a person or thing that causes or speeds up change
+  definition: a person or thing that makes change happen faster
+  example: Her speech was a catalyst for change in the company.
+  tr: tetikleyici   | alternatives: katalizör
+  de: Katalysator   | alternatives: Auslöser  <- CHECK
+
+## WORD: catastrophe
+[catastrophe:disastrous_event] noun · B2
+  gloss: a terrible event causing great damage or suffering
+  definition: a terrible event that causes great damage or suffering
+  example: The flood became a catastrophe for several nearby villages.
+  tr: felaket   | alternatives: yıkım
+  de: Katastrophe   | alternatives: Unglück  <- CHECK
+
+## WORD: catastrophic
+[catastrophic:disastrous] adjective · B2
+  gloss: causing great damage, suffering, or failure
+  definition: causing extremely serious harm or failure
+  example: The storm caused catastrophic damage to several coastal towns.
+  tr: yıkıcı   | alternatives: feci
+  de: katastrophal   | alternatives: verheerend  <- CHECK
+
+## WORD: catch
+[catch:grab_hold] verb · A1
+  gloss: to take hold of a moving person or thing
+  definition: to take hold of a moving person or thing
+  example: She ran to catch the ball with both hands.
+  tr: yakalamak
+  de: fangen   | alternatives: ergreifen / auffangen  <- CHECK
+[catch:catch_transport] verb · A2
+  gloss: to get on or reach transport in time
+  definition: to get on a bus, train, or plane before it leaves
+  example: Hurry up, or we will not catch the last train.
+  tr: yetişmek   | alternatives: yakalamak
+  de: erwischen   | alternatives: erreichen  <- CHECK
+[catch:become_ill] verb · A2
+  gloss: to get an illness or disease
+  definition: to get sick with an illness from someone or something
+  example: I hope you don't catch my cold.
+  tr: kapmak   | alternatives: yakalanmak
+  de: bekommen  <- CHECK
+[catch:notice_or_understand] verb · B1
+  gloss: to hear, notice, or understand something
+  definition: to hear or understand something that is said or shown
+  example: I did not catch your name; please say it again.
+  tr: anlamak   | alternatives: duymak
+  de: verstehen   | alternatives: mitbekommen  <- CHECK
+
+## WORD: catchy
+[catchy:memorable_and_attention_grabbing] adjective · B2
+  gloss: easy to remember and likely to attract attention
+  definition: easy to remember and likely to make people notice it
+  example: That song has a catchy chorus, so everyone sings along.
+  tr: akılda kalıcı
+  de: eingängig   | alternatives: einprägsam  <- CHECK
+
+## WORD: categorization
+[categorization:classification] noun · B2
+  gloss: the process of organizing things into groups based on shared features
+  definition: the process of placing items into groups according to shared features
+  example: The software uses categorization to organize customer feedback.
+  tr: sınıflandırma   | alternatives: kategorilere ayırma
+  de: Kategorisierung   | alternatives: Klassifizierung  <- CHECK
+
+## WORD: categorize
+[categorize:assign_to_group] verb · B1
+  gloss: to put people or things into groups by type
+  definition: to put people or things into groups based on their type
+  example: The librarian categorized the books before adding them to shelves.
+  tr: sınıflandırmak
+  de: einordnen   | alternatives: einteilen / kategorisieren  <- CHECK
+
+## WORD: category
+[category:group_or_class] noun · B1
+  gloss: a group of things sharing particular features
+  definition: a set of things that have similar qualities
+  example: Please choose a category before you submit the form.
+  tr: kategori   | alternatives: sınıf / grup
+  de: Kategorie   | alternatives: Klasse / Gruppe  <- CHECK
+
+## WORD: cater
+[cater:provide_food_service] verb · B2
+  gloss: to provide food and drink for an event or group
+  definition: to supply food and drinks for a party or other gathering
+  example: A local restaurant will cater the wedding for two hundred guests.
+  tr: yemek servisi vermek   | alternatives: yemek sağlamak
+  de: bewirten   | alternatives: verpflegen  <- CHECK
+[cater:meet_needs] verb · B2
+  gloss: to provide people with what they need or want
+  definition: to provide what a person or group needs or wants
+  example: The course caters to students who need flexible evening classes.
+  tr: ihtiyaçlarını karşılamak   | alternatives: hitap etmek
+  de: gerecht werden   | alternatives: eingehen auf / bedienen  <- CHECK
+
+## WORD: catering
+[catering:food_service] noun · B2
+  gloss: the business of providing food and drink for events
+  definition: the business of supplying food and drink for parties and events
+  example: The hotel handles the catering for all our company events.
+  tr: yemek hizmeti   | alternatives: yiyecek içecek hizmeti / catering
+  de: Catering   | alternatives: Verpflegung  <- CHECK
+
+## WORD: caterpillar
+[caterpillar:insect_larva] noun · B1
+  gloss: the wormlike larva of a butterfly or moth
+  definition: the soft, long-bodied young stage of a butterfly or moth
+  example: A caterpillar crawled across the garden path.
+  tr: tırtıl
+  de: Raupe  <- CHECK
+
+## WORD: cathedral
+[cathedral:cathedral] noun · B2
+  gloss: a large, important Christian church, often the main church of a bishop
+  definition: a large Christian church, often the main one led by a bishop
+  example: We climbed the tower of the old cathedral to see the city.
+  tr: katedral
+  de: Kathedrale   | alternatives: Dom  <- CHECK
+
+## WORD: cattle
+[cattle:farm_animals] noun · B1
+  gloss: large farm animals kept for milk or meat
+  definition: large farm animals raised for their milk or meat
+  example: The cattle moved slowly across the field.
+  tr: sığır
+  de: Rinder   | alternatives: Rind / Vieh  <- CHECK
+
+## WORD: cause
+[cause:make_happen] verb · A2
+  gloss: to make something happen, usually something bad
+  definition: to make something happen, especially something unpleasant
+  example: Heavy rain caused problems on the roads yesterday.
+  tr: neden olmak   | alternatives: yol açmak
+  de: verursachen  <- CHECK
+[cause:reason] noun · B1
+  gloss: the reason why something happens
+  definition: the thing that makes something happen
+  example: The cause of the delay was heavy rain.
+  tr: neden   | alternatives: sebep
+  de: Grund   | alternatives: Ursache  <- CHECK
+[cause:aim_or_principle] noun · B2
+  gloss: an aim or principle that people support or work for
+  definition: an aim or belief that people support and work for
+  example: She gave her life to the cause of equal rights.
+  tr: dava   | alternatives: amaç
+  de: Sache   | alternatives: Anliegen / Ziel  <- CHECK
+
+## WORD: caution
+[caution:carefulness] noun · B1
+  gloss: great care to avoid danger or mistakes
+  definition: great care taken to avoid danger or mistakes
+  example: Drive with caution when the roads are wet.
+  tr: dikkat   | alternatives: tedbir
+  de: Vorsicht   | alternatives: Umsicht / Sorgfalt  <- CHECK
+[caution:warning] noun · B1
+  gloss: a warning about a possible danger or problem
+  definition: words telling someone about a possible danger or problem
+  example: The medicine label carries a caution against driving.
+  tr: uyarı   | alternatives: ikaz / ihtar
+  de: Warnung   | alternatives: Warnhinweis / Hinweis  <- CHECK
+
+## WORD: cautious
+[cautious:careful_about_risk] adjective · B1
+  gloss: careful to avoid danger, mistakes, or risks
+  definition: careful because something may be dangerous or go wrong
+  example: She was cautious when driving on the icy road.
+  tr: temkinli   | alternatives: dikkatli
+  de: vorsichtig   | alternatives: umsichtig  <- CHECK
+
+## WORD: cautiously
+[cautiously:with_care] adverb · B1
+  gloss: in a careful way to avoid danger or mistakes
+  definition: in a way that helps prevent danger or mistakes
+  example: She cautiously stepped onto the icy path.
+  tr: dikkatlice   | alternatives: ihtiyatla
+  de: vorsichtig   | alternatives: behutsam  <- CHECK
+
+## WORD: cavalry
+[cavalry:horse_soldiers] noun · C1
+  gloss: soldiers who fight on horseback
+  definition: soldiers who ride horses as part of a fighting force
+  example: The cavalry crossed the field before the infantry arrived.
+  tr: süvari
+  de: Kavallerie   | alternatives: Reiterei  <- CHECK
+
+## WORD: cave
+[cave:natural_cave] noun · B1
+  gloss: a large natural hollow space in rock or underground
+  definition: a large empty space inside rock or under the ground
+  example: The explorers found ancient paintings inside the dark cave.
+  tr: mağara
+  de: Höhle   | alternatives: Grotte  <- CHECK
+
+## WORD: cavity
+[cavity:hole_in_tooth] noun · B1
+  gloss: a hole in a tooth caused by decay
+  definition: a damaged area in a tooth where part of it has been eaten away
+  example: The dentist found a cavity during my checkup.
+  tr: çürük
+  de: Loch   | alternatives: Kariesloch  <- CHECK
+[cavity:hollow_space] noun · C1
+  gloss: an empty space or hole inside something
+  definition: an empty space or hole inside something solid
+  example: The builders filled the cavity inside the wall with foam.
+  tr: boşluk   | alternatives: oyuk
+  de: Hohlraum  <- CHECK
+
+## WORD: cease
+[cease:stop_happening] verb · B2
+  gloss: to stop happening or existing; to come to an end
+  definition: to stop or no longer continue
+  example: The rain ceased just before we left the house.
+  tr: sona ermek   | alternatives: kesilmek / bitmek
+  de: aufhören   | alternatives: enden  <- CHECK
+
+## WORD: ceiling
+[ceiling:top_of_room] noun · A2
+  gloss: the upper inside surface of a room
+  definition: the top surface inside a room, above your head
+  example: There is a small crack in the ceiling above my bed.
+  tr: tavan
+  de: Decke  <- CHECK
+[ceiling:upper_limit] noun · B2
+  gloss: an upper limit on an amount or level
+  definition: the highest amount or level that is allowed or possible
+  example: The budget ceiling was reached before the final repairs.
+  tr: üst sınır   | alternatives: tavan
+  de: Obergrenze  <- CHECK
+
+## WORD: celebrate
+[celebrate:mark_occasion] verb · A1
+  gloss: to do something special to mark an important event
+  definition: to do something special for an important day or event
+  example: We celebrate her birthday with cake and music.
+  tr: kutlamak
+  de: feiern   | alternatives: begehen  <- CHECK
+[celebrate:praise] verb · B2
+  gloss: to praise someone or something publicly
+  definition: to praise someone or something publicly
+  example: The whole nation gathered to celebrate the hero's brave actions.
+  tr: övmek   | alternatives: yüceltmek
+  de: würdigen   | alternatives: loben / feiern  <- CHECK
+
+## WORD: celebration
+[celebration:party_event] noun · A1
+  gloss: a party or special event to mark a happy occasion
+  definition: a happy event or party for a special occasion
+  example: We had a big celebration for my sister's birthday.
+  tr: kutlama
+  de: Feier   | alternatives: Fest  <- CHECK
+
+## WORD: celebrity
+[celebrity:famous_person] noun · B1
+  gloss: a famous person, especially in entertainment or sport
+  definition: a person many people know from films, music, or sports
+  example: The celebrity signed posters after the concert.
+  tr: ünlü   | alternatives: meşhur
+  de: Prominente   | alternatives: Berühmtheit / Star  <- CHECK
+
+## WORD: celestial
+[celestial:of_the_sky] adjective · C1
+  gloss: relating to the sky or heaven
+  definition: connected with the sky or the heavens
+  example: The telescope revealed a celestial body near the horizon.
+  tr: göksel   | alternatives: gökyüzüne ait
+  de: himmlisch  <- CHECK
+
+## WORD: cell
+[cell:biological_unit] noun · B1
+  gloss: the smallest basic unit of a living thing
+  definition: the smallest part of a living thing that can carry out its basic functions
+  example: Each cell in the leaf needs water and sunlight.
+  tr: hücre
+  de: Zelle  <- CHECK
+[cell:battery_unit] noun · B1
+  gloss: a device that stores and supplies electrical power
+  definition: a small unit that stores energy and provides electrical power
+  example: The technician tested each cell before installing the battery.
+  tr: pil   | alternatives: hücre
+  de: Batteriezelle   | alternatives: Zelle  <- CHECK
+
+## WORD: cellar
+[cellar:underground_room] noun · B2
+  gloss: a room below ground level, often under a house
+  definition: a room below the ground, usually under a house
+  example: We keep old wine bottles in the cellar.
+  tr: mahzen   | alternatives: bodrum / kiler
+  de: Keller  <- CHECK
+
+## WORD: cellist
+[cellist:cello_player] noun · B2
+  gloss: a person who plays the cello
+  definition: a musician who performs on a large stringed instrument held between the knees
+  example: The cellist tuned her instrument before the concert began.
+  tr: çellist
+  de: Cellist   | alternatives: Cellospieler  <- CHECK
+
+## WORD: cello
+[cello:cello_instrument] noun · B2
+  gloss: a large string instrument played with a bow, held between the knees
+  definition: a large musical instrument with strings, played with a bow while seated
+  example: She practiced the cello before the orchestra rehearsal.
+  tr: çello   | alternatives: viyolonsel
+  de: Cello   | alternatives: Violoncello  <- CHECK
+
+## WORD: cellphone
+[cellphone:mobile_phone] noun · A1
+  gloss: a telephone you can carry with you and use anywhere
+  definition: a small device you use to speak to people while away from home
+  example: I keep my cellphone in my bag at school.
+  tr: cep telefonu
+  de: Handy   | alternatives: Mobiltelefon  <- CHECK
+
+## WORD: cement
+[cement:building_material] noun · B1
+  gloss: a grey powder mixed with water to make concrete
+  definition: a gray powder that becomes hard when mixed with water
+  example: The workers mixed cement with sand and water.
+  tr: çimento
+  de: Zement  <- CHECK
+[cement:make_stronger] verb · B2
+  gloss: to make a relationship or agreement stronger
+  definition: to make a relationship or agreement more firm and lasting
+  example: The shared project cemented their friendship over time.
+  tr: pekiştirmek   | alternatives: sağlamlaştırmak / güçlendirmek
+  de: festigen   | alternatives: stärken  <- CHECK
+
+## WORD: cemetery
+[cemetery:burial_ground] noun · B2
+  gloss: an area of ground where dead people are buried
+  definition: an area of land where dead people are buried
+  example: The old cemetery is quiet in the early morning.
+  tr: mezarlık
+  de: Friedhof  <- CHECK
+
+## WORD: censor
+[censor:suppress_content] verb · B2
+  gloss: to officially remove or ban parts of books, films, or news
+  definition: to officially remove parts of books, films, or news that authorities consider unacceptable
+  example: The station censored the report before it aired.
+  tr: sansürlemek
+  de: zensieren  <- CHECK
+[censor:official_censor] noun · C1
+  gloss: an official who checks and removes unacceptable content
+  definition: an official who examines books or films and removes parts they disapprove of
+  example: The censor removed several scenes from the film before release.
+  tr: sansürcü
+  de: Zensor  <- CHECK
+
+## WORD: census
+[census:population_count] noun · C1
+  gloss: an official count of the people in a country
+  definition: an official count of all the people living in a country
+  example: The government uses the census to plan schools and hospitals.
+  tr: nüfus sayımı
+  de: Volkszählung  <- CHECK
+
+## WORD: cent
+[cent:coin_unit] noun · A2
+  gloss: a small unit of money, one hundredth of a dollar or euro
+  definition: a small coin worth one hundredth of a dollar or euro
+  example: This candy costs fifty cents at the corner shop.
+  tr: sent
+  de: Cent  <- CHECK
+
+## WORD: center
+[center:middle_point] noun · A2
+  gloss: the middle point or part of something
+  definition: the middle part of something
+  example: There is a small table in the center of the room.
+  tr: merkez   | alternatives: orta
+  de: Mitte  <- CHECK
+
+## WORD: centigrade
+[centigrade:temperature_scale] noun · B2
+  gloss: a temperature scale where water freezes at 0 and boils at 100
+  definition: a scale for measuring temperature where water freezes at zero and boils at a hundred
+  example: The thermometer showed twenty degrees centigrade in the warm room.
+  tr: santigrat
+  de: Celsius  <- CHECK
+
+## WORD: centimeter
+[centimeter:unit_of_length] noun · A2
+  gloss: a unit of length equal to one hundredth of a metre
+  definition: a small unit for measuring length, about as wide as a fingernail
+  example: The plant grew five centimeters this week.
+  tr: santimetre
+  de: Zentimeter  <- CHECK
+
+## WORD: central
+[central:main_most_important] adjective · B1
+  gloss: most important or main
+  definition: most important or having the biggest role
+  example: Good communication is central to a successful team.
+  tr: temel   | alternatives: ana
+  de: zentral   | alternatives: wichtig / wesentlich  <- CHECK
+[central:middle_of_area] adjective · B1
+  gloss: in the middle of an area or place
+  definition: located in the middle of an area or place
+  example: Our hotel is central, so we can walk everywhere.
+  tr: merkezî
+  de: zentral  <- CHECK
+
+## WORD: century
+[century:hundred_years] noun · A2
+  gloss: a period of one hundred years
+  definition: a period of one hundred years
+  example: This building was built in the last century.
+  tr: yüzyıl   | alternatives: asır
+  de: Jahrhundert  <- CHECK
+
+## WORD: cereal
+[cereal:breakfast_food] noun · A2
+  gloss: a breakfast food made from grain, often eaten with milk
+  definition: a breakfast food made from grain, often eaten with milk
+  example: I eat cereal with cold milk every morning.
+  tr: kahvaltılık gevrek   | alternatives: tahıl gevreği / gevrek
+  de: Müsli  <- CHECK
+[cereal:grain_crop] noun · B1
+  gloss: a plant grown for its grain, such as wheat or rice
+  definition: a plant grown for its grain, used as food
+  example: Farmers harvest this cereal in late summer.
+  tr: tahıl   | alternatives: hububat
+  de: Getreide  <- CHECK
+
+## WORD: ceremony
+[ceremony:formal_event] noun · B1
+  gloss: a formal public event held to mark an occasion
+  definition: a formal public event held to mark an important occasion
+  example: The wedding ceremony took place in a small church.
+  tr: tören   | alternatives: merasim
+  de: Zeremonie   | alternatives: Feierlichkeit  <- CHECK
+
+## WORD: certain
+[certain:sure_positive] adjective · A2
+  gloss: sure; having no doubt about something
+  definition: sure that something is true or will happen
+  example: I am certain that she will come to the party.
+  tr: emin   | alternatives: kesin
+  de: sicher   | alternatives: überzeugt / gewiss  <- CHECK
+[certain:specific_particular] adjective · A2
+  gloss: particular; used to name a specific person or thing
+  definition: used to refer to one particular person or thing without naming it
+  example: Certain books must stay in the library overnight.
+  tr: belirli   | alternatives: bazı
+  de: bestimmt   | alternatives: gewiss  <- CHECK
+
+## WORD: certainly
+[certainly:without_doubt] adverb · A2
+  gloss: without any doubt; definitely true or certain to happen
+  definition: in a way that is completely sure to be true or happen
+  example: The weather will certainly be warmer next week.
+  tr: kesinlikle   | alternatives: elbette / şüphesiz
+  de: bestimmt   | alternatives: sicherlich / gewiss  <- CHECK
+[certainly:of_course] adverb · A2
+  gloss: used to agree or say yes strongly
+  definition: used to say yes in a strong and polite way
+  example: When I asked for help, she said, "Certainly, no problem."
+  tr: elbette   | alternatives: tabii / kesinlikle
+  de: natürlich   | alternatives: selbstverständlich / gerne  <- CHECK
+
+## WORD: certainty
+[certainty:state_of_being_sure] noun · B1
+  gloss: the state of being sure that something is true or will happen
+  definition: the feeling that something is true or will happen
+  example: She spoke with certainty about the team’s chances.
+  tr: kesinlik
+  de: Gewissheit   | alternatives: Sicherheit  <- CHECK
+[certainty:sure_thing] noun · B2
+  gloss: something that is definitely true or will definitely happen
+  definition: a fact or future event that nobody can reasonably doubt
+  example: The team treated a place in the final as a certainty.
+  tr: kesinlik   | alternatives: garanti
+  de: sichere Sache   | alternatives: Sicherheit / Gewissheit  <- CHECK
+
+## WORD: certificate
+[certificate:official_document] noun · B2
+  gloss: an official document proving a fact or qualification
+  definition: an official paper that shows someone has completed training or that something is true
+  example: Please bring your birth certificate when you register.
+  tr: belge   | alternatives: sertifika
+  de: Urkunde   | alternatives: Bescheinigung / Zertifikat  <- CHECK
+
+## WORD: certification
+[certification:official_document] noun · B2
+  gloss: an official document proving a fact or qualification
+  definition: an official paper showing that someone has a skill or completed training
+  example: Please bring your certification to the interview tomorrow.
+  tr: belge   | alternatives: sertifika
+  de: Bescheinigung   | alternatives: Zertifikat / Nachweis  <- CHECK
+[certification:official_approval] noun · B2
+  gloss: the official process of confirming that someone or something meets requirements
+  definition: an official process that confirms someone or something meets set standards
+  example: The company needs certification before selling its new equipment.
+  tr: belgelendirme   | alternatives: sertifikasyon
+  de: Zertifizierung  <- CHECK
+
+## WORD: certify
+[certify:officially_confirm] verb · B2
+  gloss: to state officially that something is true or valid
+  definition: to state officially that something is true or valid
+  example: The doctor must certify that the patient is fit to travel.
+  tr: onaylamak   | alternatives: tasdik etmek / belgelemek
+  de: bescheinigen   | alternatives: bestätigen  <- CHECK
+[certify:give_qualification] verb · B2
+  gloss: to give someone an official document of qualification
+  definition: to give someone an official document showing they have a qualification
+  example: The board certified her as a nurse and handed her the document.
+  tr: sertifika vermek   | alternatives: belgelendirmek / belge vermek
+  de: zertifizieren   | alternatives: bescheinigen / anerkennen  <- CHECK
+
+## WORD: chain
+[chain:connected_links] noun · A2
+  gloss: a series of connected links, especially metal rings used for fastening or pulling
+  definition: a line of connected metal rings used to hold or pull things
+  example: The dog was tied to the fence with a heavy chain.
+  tr: zincir
+  de: Kette  <- CHECK
+[chain:series_of_events] noun · B1
+  gloss: a series of connected events or things
+  definition: a number of events or things linked together in order
+  example: One small mistake started a chain of problems at work.
+  tr: zincir   | alternatives: dizi / silsile
+  de: Kette   | alternatives: Reihe  <- CHECK
+
+## WORD: chair
+[chair:furniture_seat] noun · A1
+  gloss: a seat with a back for one person
+  definition: a piece of furniture for one person to sit on, with a back
+  example: Please bring another chair to the kitchen.
+  tr: sandalye
+  de: Stuhl  <- CHECK
+[chair:meeting_leader] noun · B2
+  gloss: the person in charge of a meeting or committee
+  definition: the person who leads a meeting and makes sure it runs properly
+  example: The chair asked everyone to keep their comments brief.
+  tr: başkan
+  de: Vorsitzende   | alternatives: Leiter  <- CHECK
+[chair:university_position] noun · C1
+  gloss: a professorship or official post at a university
+  definition: an important teaching or research post at a university
+  example: She was offered the chair after years of academic work.
+  tr: kürsü   | alternatives: profesörlük
+  de: Lehrstuhl   | alternatives: Professur  <- CHECK
+
+## WORD: chairman
+[chairman:head_of_meeting] noun · A2
+  gloss: the person who leads a meeting or organization
+  definition: the person who leads a meeting or a group
+  example: The chairman asked everyone to sit down and be quiet.
+  tr: başkan   | alternatives: toplantı başkanı
+  de: Vorsitzende  <- CHECK
+
+## WORD: chalk
+[chalk:writing_substance] noun · A2
+  gloss: a soft white rock used for writing or drawing
+  definition: a soft white rock used for writing on boards
+  example: The teacher used chalk to write today's date.
+  tr: tebeşir
+  de: Kreide  <- CHECK
+[chalk:write_with_chalk] verb · B1
+  gloss: to write or draw something with chalk
+  definition: to write words or make pictures on a surface using a soft white stick
+  example: The children chalked a hopscotch grid on the playground.
+  tr: tebeşirle yazmak   | alternatives: tebeşirle çizmek
+  de: mit Kreide schreiben   | alternatives: schreiben  <- CHECK
+
+## WORD: challenge
+[challenge:difficult_task] noun · A2
+  gloss: something difficult that tests your ability
+  definition: a difficult thing that tests your skill or effort
+  example: Learning to swim was a big challenge for me.
+  tr: zorluk   | alternatives: güçlük / meydan okuma
+  de: Herausforderung  <- CHECK
+[challenge:question_validity] verb · B2
+  gloss: to question whether something is right, true, fair, or acceptable
+  definition: to say that something may not be right or fair
+  example: Several workers challenged the manager's decision at the meeting.
+  tr: sorgulamak   | alternatives: itiraz etmek / karşı çıkmak
+  de: infrage stellen   | alternatives: anzweifeln  <- CHECK
+[challenge:challenge_to_compete] noun · A2
+  gloss: an invitation to compete or prove who is stronger or better
+  definition: an invitation to show that you are stronger or better than someone
+  example: She accepted his challenge to play tennis.
+  tr: meydan okuma
+  de: Herausforderung  <- CHECK
+
+## WORD: challenging
+[challenging:difficult] adjective · B1
+  gloss: difficult in an interesting or demanding way
+  definition: needing a lot of effort while keeping your interest
+  example: The puzzle was challenging, but I kept trying until midnight.
+  tr: zorlayıcı   | alternatives: zorlu / çetin / güç
+  de: anspruchsvoll   | alternatives: herausfordernd  <- CHECK
+[challenging:provocative] adjective · B2
+  gloss: questioning or opposing something in a bold way
+  definition: boldly questioning accepted ideas or decisions
+  example: Her challenging questions made the officials reconsider the new rule.
+  tr: meydan okuyan   | alternatives: sorgulayıcı
+  de: provokant   | alternatives: kritisch / herausfordernd  <- CHECK
+
+## WORD: chamber
+[chamber:room_hall] noun · C1
+  gloss: a large formal room, often used for meetings or official purposes
+  definition: a large, formal space used for important gatherings or official events
+  example: The guests waited in the chamber before the ceremony began.
+  tr: salon   | alternatives: oda
+  de: Saal   | alternatives: Kammer  <- CHECK
+[chamber:legislative_body] noun · C1
+  gloss: one part of a parliament or law-making group
+  definition: one of the separate groups within a parliament or similar law-making organization
+  example: The upper chamber approved the budget after a long debate.
+  tr: meclis
+  de: Kammer   | alternatives: Parlamentskammer  <- CHECK
+
+## WORD: champagne
+[champagne:sparkling_wine] noun · A2
+  gloss: a French sparkling white wine drunk on special occasions
+  definition: a fizzy alcoholic drink from France, often served at celebrations
+  example: They served champagne at the wedding dinner.
+  tr: şampanya
+  de: Champagner  <- CHECK
+
+## WORD: champion
+[champion:winner] noun · B1
+  gloss: a person or team that has won a competition
+  definition: a person or team that has won a competition
+  example: She became the champion after winning the final race.
+  tr: şampiyon   | alternatives: birinci / kazanan
+  de: Sieger  <- CHECK
+[champion:supporter] noun · B2
+  gloss: a person who strongly supports a cause or group
+  definition: a person who strongly supports a cause or group
+  example: She became a champion of better public transport after years of commuting.
+  tr: savunucu   | alternatives: destekçi / taraftar
+  de: Verfechter   | alternatives: Fürsprecher  <- CHECK
+
+## WORD: championship
+[championship:competition_title] noun · A2
+  gloss: a competition to find the best player or team
+  definition: a contest to decide the best player or team
+  example: Our school won the basketball championship last year.
+  tr: şampiyona
+  de: Meisterschaft  <- CHECK
+[championship:winning_title] noun · B1
+  gloss: the position or title of being the best
+  definition: the position of being the best in a sport or game
+  example: Our team won the championship for the third year.
+  tr: şampiyonluk   | alternatives: birincilik
+  de: Meisterschaft  <- CHECK
+
+## WORD: chance
+[chance:possibility] noun · A2
+  gloss: the possibility that something may happen
+  definition: the possibility that something may happen
+  example: There is a chance of rain this afternoon.
+  tr: olasılık   | alternatives: ihtimal
+  de: Möglichkeit   | alternatives: Chance / Wahrscheinlichkeit  <- CHECK
+[chance:opportunity] noun · A2
+  gloss: an opportunity to do something
+  definition: a time when you are able to do something you want
+  example: This is your chance to ask the teacher a question.
+  tr: fırsat   | alternatives: olanak / şans
+  de: Gelegenheit   | alternatives: Möglichkeit / Chance  <- CHECK
+[chance:luck] noun · B1
+  gloss: the way things happen without being planned
+  definition: the way things happen without being planned or controlled
+  example: It was pure chance that we met at the station.
+  tr: tesadüf   | alternatives: rastlantı
+  de: Zufall  <- CHECK
+
+## WORD: chancellor
+[chancellor:head_of_government] noun · B2
+  gloss: the leader of the government in some countries
+  definition: the person who leads the government in some countries
+  example: The chancellor met with other leaders to discuss the new agreement.
+  tr: şansölye   | alternatives: başbakan
+  de: Kanzler   | alternatives: Regierungschef  <- CHECK
+[chancellor:university_head] noun · B2
+  gloss: the ceremonial head of a university
+  definition: the person who holds the highest formal position at a university
+  example: The chancellor welcomed new students at the graduation ceremony.
+  tr: rektör
+  de: Rektor   | alternatives: Präsident / Kanzler  <- CHECK
+[chancellor:finance_minister] noun · B2
+  gloss: a senior government minister in charge of finance
+  definition: a senior government official who decides how public money is raised and spent
+  example: The chancellor presented the new budget to parliament.
+  tr: maliye bakanı
+  de: Finanzminister  <- CHECK
+
+## WORD: change
+[change:become_different] verb · A1
+  gloss: to become different or make something different
+  definition: to become different, or make something different
+  example: The weather can change quickly in the mountains.
+  tr: değişmek
+  de: sich ändern   | alternatives: ändern / sich verändern  <- CHECK
+[change:alteration] noun · A1
+  gloss: the act or result of becoming or making something different
+  definition: the act of becoming or making something different
+  example: There was a big change in the weather today.
+  tr: değişiklik   | alternatives: değişim
+  de: Veränderung   | alternatives: Änderung  <- CHECK
+[change:money_returned] noun · A2
+  gloss: money given back when you pay more than the price
+  definition: money a seller gives you back when you pay too much
+  example: The shop assistant gave me my change with the receipt.
+  tr: paraüstü
+  de: Wechselgeld  <- CHECK
+[change:replace_or_switch] verb · A1
+  gloss: to use or take a different thing instead of the original
+  definition: to use a different thing instead of the first one
+  example: I changed my shoes before the walk.
+  tr: değiştirmek
+  de: wechseln   | alternatives: tauschen  <- CHECK
+
+## WORD: channel
+[channel:broadcast_channel] noun · B1
+  gloss: a television or radio service that broadcasts programs
+  definition: a television or radio service that shows programs
+  example: This channel shows cartoons every Saturday morning.
+  tr: kanal
+  de: Sender   | alternatives: Kanal  <- CHECK
+[channel:waterway] noun · B1
+  gloss: a narrow stretch of water or passage made for water
+  definition: a narrow path through which water flows
+  example: The boat moved slowly through the channel.
+  tr: kanal   | alternatives: su yolu
+  de: Kanal   | alternatives: Wasserstraße  <- CHECK
+
+## WORD: chant
+[chant:repeated_song] noun · B2
+  gloss: repeated rhythmic words or music, often sung by a group
+  definition: repeated rhythmic words or music, often sung or repeated by a group
+  example: The crowd sang a loud chant to support their team.
+  tr: tezahürat   | alternatives: slogan
+  de: Sprechgesang   | alternatives: Gesang  <- CHECK
+[chant:sing_repeatedly] verb · B2
+  gloss: to sing or say words repeatedly
+  definition: to repeat words or sounds in a singing voice many times
+  example: The crowd began to chant the team's name over and over.
+  tr: tekrarlayarak söylemek   | alternatives: tezahürat yapmak / slogan atmak
+  de: skandieren  <- CHECK
+
+## WORD: chaos
+[chaos:disorder_confusion] noun · B1
+  gloss: a state of complete disorder and confusion
+  definition: a situation where everything is confused and out of control
+  example: After the power went out, chaos filled the office.
+  tr: kaos   | alternatives: kargaşa
+  de: Chaos   | alternatives: Durcheinander  <- CHECK
+
+## WORD: chaotic
+[chaotic:disorderly] adjective · B2
+  gloss: in a state of complete confusion or disorder
+  definition: in a state of complete confusion or disorder
+  example: The office was chaotic after the computers suddenly stopped working.
+  tr: kaotik   | alternatives: karmakarışık / düzensiz
+  de: chaotisch   | alternatives: durcheinander  <- CHECK
+
+## WORD: chapel
+[chapel:small_church] noun · B1
+  gloss: a small building or room used for Christian worship
+  definition: a small building where Christians meet to pray and worship
+  example: We stopped at the chapel before the wedding began.
+  tr: şapel   | alternatives: küçük kilise
+  de: Kapelle  <- CHECK
+
+## WORD: chapter
+[chapter:book_section] noun · A2
+  gloss: a main division of a book
+  definition: a main part of a book, with a number or title
+  example: I read the first chapter of the book last night.
+  tr: bölüm
+  de: Kapitel  <- CHECK
+[chapter:period_of_life] noun · B1
+  gloss: a period or stage in a person's life or history
+  definition: a period in someone's life or in the history of a group
+  example: After moving abroad, she began a new chapter in her career.
+  tr: dönem   | alternatives: evre / aşama
+  de: Phase   | alternatives: Kapitel / Abschnitt  <- CHECK
+
+## WORD: character
+[character:personality_traits] noun · A2
+  gloss: the qualities that make a person behave in a particular way
+  definition: the kind of person you are and how you behave
+  example: She has a kind and gentle character.
+  tr: karakter   | alternatives: kişilik
+  de: Charakter   | alternatives: Wesen / Persönlichkeit  <- CHECK
+[character:fictional_person] noun · A2
+  gloss: a person in a book, film, or play
+  definition: a person who appears in a story, film, or play
+  example: My favorite character in the book is the brave young girl.
+  tr: karakter
+  de: Figur   | alternatives: Charakter  <- CHECK
+
+## WORD: characteristic
+[characteristic:typical_feature] noun · B1
+  gloss: a typical quality or feature of someone or something
+  definition: a typical quality that makes someone or something different from others
+  example: Kindness is her most attractive characteristic.
+  tr: özellik   | alternatives: nitelik
+  de: Eigenschaft   | alternatives: Merkmal  <- CHECK
+[characteristic:typical] adjective · B2
+  gloss: typical of a person or thing
+  definition: usual for a particular person or thing
+  example: Her characteristic calm helped the team during the crisis.
+  tr: tipik   | alternatives: karakteristik / kendine özgü / ayırt edici
+  de: typisch   | alternatives: charakteristisch  <- CHECK
+
+## WORD: characterize
+[characterize:describe_qualities] verb · B1
+  gloss: to describe the typical qualities of someone or something
+  definition: to say what someone or something is usually like
+  example: The report characterizes the town as quiet and friendly.
+  tr: nitelemek   | alternatives: nitelendirmek / tanımlamak / betimlemek
+  de: beschreiben   | alternatives: charakterisieren  <- CHECK
+[characterize:be_typical_of] verb · B2
+  gloss: to be a typical feature of something
+  definition: to be a usual quality or part of a person or thing
+  example: Long winters characterize life in this northern town.
+  tr: özelliği olmak   | alternatives: karakterize etmek
+  de: kennzeichnen   | alternatives: prägen / charakterisieren  <- CHECK
+
+## WORD: charge
+[charge:fee] noun · B1
+  gloss: an amount of money you must pay for something
+  definition: money you have to pay for a service or product
+  example: There is an extra charge for delivery.
+  tr: ücret   | alternatives: bedel / masraf
+  de: Gebühr   | alternatives: Kosten  <- CHECK
+[charge:electrify] verb · A2
+  gloss: to put electricity into a device or battery
+  definition: to put electricity into a device so it can work again
+  example: I need to charge my phone before we leave.
+  tr: şarj etmek
+  de: aufladen   | alternatives: laden  <- CHECK
+[charge:accuse] verb · B1
+  gloss: to accuse someone officially of a crime
+  definition: to officially say that someone may have committed a crime
+  example: The police charged him after finding the stolen car.
+  tr: suçlamak   | alternatives: itham etmek / suç isnat etmek
+  de: anklagen   | alternatives: beschuldigen  <- CHECK
+[charge:request_payment] verb · B1
+  gloss: to ask someone to pay a particular amount
+  definition: to ask someone to pay a particular amount for something
+  example: The hotel charged us extra for breakfast.
+  tr: ücret almak   | alternatives: para almak
+  de: berechnen   | alternatives: verlangen  <- CHECK
+
+## WORD: chariot
+[chariot:ancient_chariot] noun · B1
+  gloss: a two-wheeled vehicle pulled by horses in ancient times
+  definition: an ancient two-wheeled vehicle pulled by horses
+  example: The soldier rode a chariot into the battle.
+  tr: savaş arabası   | alternatives: atlı araba
+  de: Streitwagen   | alternatives: Wagen  <- CHECK
+
+## WORD: charitable
+[charitable:generous_giving] adjective · C1
+  gloss: kind and generous in giving money or help to people in need
+  definition: willing to give money or help to people who need it
+  example: The charitable group delivered food after the floods.
+  tr: hayırsever   | alternatives: yardımsever
+  de: wohltätig   | alternatives: mildtätig  <- CHECK
+[charitable:kind_understanding] adjective · C1
+  gloss: kind and forgiving when judging other people
+  definition: ready to view people's mistakes in a kind, forgiving way
+  example: Try to be charitable when you hear both sides of the story.
+  tr: hoşgörülü   | alternatives: anlayışlı
+  de: nachsichtig   | alternatives: wohlwollend  <- CHECK
+
+## WORD: charity
+[charity:organization_helping] noun · B1
+  gloss: an organization that helps people in need
+  definition: a group that gives help to people who are poor or sick
+  example: She gives money to a charity that helps homeless people.
+  tr: hayır kurumu   | alternatives: yardım kuruluşu
+  de: Hilfsorganisation   | alternatives: Wohltätigkeitsorganisation  <- CHECK
+[charity:generosity_giving] noun · B1
+  gloss: the act of giving money or help to people in need
+  definition: the act of giving money or help to people in need
+  example: She showed great charity by giving food to the homeless.
+  tr: hayırseverlik   | alternatives: yardımseverlik
+  de: Wohltätigkeit   | alternatives: Nächstenliebe  <- CHECK
+
+## WORD: charm
+[charm:attractive_quality] noun · B1
+  gloss: a pleasant quality that makes people like you
+  definition: a pleasant quality that makes people feel warmly toward someone
+  example: Her charm helped her make friends at the new school.
+  tr: çekicilik   | alternatives: cazibe / sevimlilik
+  de: Charme   | alternatives: Anziehungskraft  <- CHECK
+[charm:lucky_object] noun · B1
+  gloss: a small object believed to bring good luck
+  definition: a small thing people carry because they believe it brings luck
+  example: She keeps a lucky charm in her pocket during exams.
+  tr: tılsım   | alternatives: muska
+  de: Glücksbringer   | alternatives: Talisman  <- CHECK
+[charm:ornamental_pendant] noun · B1
+  gloss: a small decorative object worn on a bracelet or necklace
+  definition: a small decoration worn on a chain around your neck or wrist
+  example: She added a silver charm to her bracelet.
+  tr: takı süsü   | alternatives: takı ucu / kolye ucu / süs
+  de: Anhänger  <- CHECK
+
+## WORD: charming
+[charming:pleasant_attractive] adjective · B2
+  gloss: pleasant and attractive in a likeable way
+  definition: pleasant and likeable in a way that attracts people
+  example: The old village has a charming little square with flowers.
+  tr: şirin   | alternatives: çekici / sevimli / hoş
+  de: charmant   | alternatives: reizend  <- CHECK
+
+## WORD: chart
+[chart:information_chart] noun · A2
+  gloss: a visual display of information using graphs, tables, lines, bars, or symbols
+  definition: a drawing that shows information with lines, bars or pictures
+  example: The chart shows how many students passed the test.
+  tr: grafik   | alternatives: tablo / çizelge
+  de: Diagramm   | alternatives: Schaubild / Grafik  <- CHECK
+
+## WORD: charter
+[charter:official_document] noun · C1
+  gloss: an official document giving rights or permission
+  definition: an official paper that gives a group special rights or permission
+  example: The city granted a charter to the new university last year.
+  tr: yetki belgesi   | alternatives: imtiyaz belgesi
+  de: Urkunde   | alternatives: Charta  <- CHECK
+[charter:hire_vehicle] verb · B2
+  gloss: to rent a plane, boat or bus for private use
+  definition: to pay to use a plane, boat or bus for your own group
+  example: The company chartered a bus to take everyone to the conference.
+  tr: kiralamak
+  de: chartern   | alternatives: mieten  <- CHECK
+
+## WORD: chase
+[chase:pursue] verb · B2
+  gloss: to run after someone or something to catch them
+  definition: to run after someone or something in order to catch them
+  example: The dog chased the cat across the garden.
+  tr: kovalamak   | alternatives: peşinden koşmak
+  de: jagen   | alternatives: verfolgen  <- CHECK
+
+## WORD: chat
+[chat:talk_informally] verb · A2
+  gloss: to talk in a friendly, informal way
+  definition: to talk in a friendly, relaxed way with someone
+  example: We sat in the kitchen and chatted for an hour.
+  tr: sohbet etmek   | alternatives: konuşmak
+  de: plaudern   | alternatives: sich unterhalten / quatschen  <- CHECK
+[chat:informal_conversation] noun · B1
+  gloss: a friendly, informal conversation
+  definition: a relaxed, friendly talk about everyday things
+  example: We had a chat while waiting for the bus.
+  tr: sohbet   | alternatives: muhabbet
+  de: Plausch   | alternatives: Gespräch  <- CHECK
+[chat:online_talk] noun · B1
+  gloss: an online conversation or messaging service
+  definition: a conversation between people using the internet
+  example: We used the chat to plan our weekend trip.
+  tr: sohbet   | alternatives: mesajlaşma
+  de: Chat  <- CHECK
+
+## WORD: cheap
+[cheap:low_price] adjective · A2
+  gloss: costing little money
+  definition: costing little money
+  example: These shoes were cheap, so I bought two pairs.
+  tr: ucuz
+  de: günstig   | alternatives: billig  <- CHECK
+[cheap:low_quality] adjective · B1
+  gloss: of poor quality, often seeming badly made or unattractive
+  definition: badly made and not attractive to look at
+  example: The furniture looked cheap and broke after a month.
+  tr: kalitesiz   | alternatives: ucuz
+  de: billig   | alternatives: minderwertig  <- CHECK
+
+## WORD: cheat
+[cheat:act_dishonestly] verb · B2
+  gloss: to act dishonestly to get an advantage
+  definition: to act dishonestly to get an advantage
+  example: He tried to cheat his customers by hiding the extra fees.
+  tr: aldatmak   | alternatives: kandırmak
+  de: betrügen   | alternatives: täuschen / hintergehen  <- CHECK
+[cheat:break_rules] verb · B1
+  gloss: to break rules in a game or exam
+  definition: to act dishonestly to win a game or pass a test
+  example: He tried to cheat during the exam and got caught.
+  tr: hile yapmak   | alternatives: kopya çekmek
+  de: schummeln  <- CHECK
+[cheat:dishonest_person] noun · B2
+  gloss: a person who behaves dishonestly
+  definition: a person who lies or tricks others for personal gain
+  example: Nobody wanted to play cards with him because he was a cheat.
+  tr: hilekâr   | alternatives: dolandırıcı / sahtekâr
+  de: Betrüger   | alternatives: Schwindler  <- CHECK
+
+## WORD: check
+[check:examine_verify] verb · A2
+  gloss: to look at something to make sure it is correct or safe
+  definition: to look at something carefully to see if it is right or safe
+  example: Please check the door before you leave.
+  tr: kontrol etmek   | alternatives: denetlemek
+  de: prüfen   | alternatives: überprüfen / kontrollieren  <- CHECK
+[check:restaurant_bill] noun · A1
+  gloss: a written bill for food or drinks in a restaurant
+  definition: a paper showing how much you must pay for a meal
+  example: Could we have the check, please?
+  tr: hesap
+  de: Rechnung  <- CHECK
+[check:mark_tick] noun · A1
+  gloss: a written mark showing something is correct or done
+  definition: a small mark that shows an answer is right
+  example: Put a check next to each correct answer.
+  tr: tik   | alternatives: onay işareti / işaret
+  de: Häkchen   | alternatives: Haken  <- CHECK
+[check:stop_restrain] verb · B2
+  gloss: to stop or control something from continuing
+  definition: to keep something from growing or continuing freely
+  example: We need new rules to check rising costs.
+  tr: kontrol altına almak   | alternatives: durdurmak / dizginlemek
+  de: eindämmen   | alternatives: bremsen  <- CHECK
+
+## WORD: checker
+[checker:person_who_checks] noun · C1
+  gloss: a person who examines or tests something
+  definition: a person who carefully examines things for errors or problems
+  example: The checker found a missing price on the label.
+  tr: denetleyici   | alternatives: kontrolör / denetçi
+  de: Prüfer   | alternatives: Kontrolleur  <- CHECK
+[checker:patterned_squares] noun · B2
+  gloss: a pattern of squares of two colours, like a chessboard
+  definition: a pattern of squares in two different colors, like a chessboard
+  example: The tablecloth had a red and white checker pattern.
+  tr: damalı desen   | alternatives: dama tahtası deseni / kareli desen
+  de: Schachbrettmuster   | alternatives: Karomuster / Karo  <- CHECK
+
+## WORD: checkout
+[checkout:payment_counter] noun · B1
+  gloss: the place in a shop where you pay for goods
+  definition: the place in a shop where you pay for the things you buy
+  example: We waited in line at the checkout with our groceries.
+  tr: kasa
+  de: Kasse  <- CHECK
+[checkout:leaving_hotel] noun · A2
+  gloss: the act or time of leaving a hotel and paying the bill
+  definition: the time when guests leave their room and pay for their stay
+  example: Our checkout is at eleven, so we need to pack soon.
+  tr: çıkış   | alternatives: otel çıkışı
+  de: Abreise   | alternatives: Auschecken  <- CHECK
+
+## WORD: checkpoint
+[checkpoint:border_control] noun · B2
+  gloss: a place where people or vehicles are stopped and checked
+  definition: a place where vehicles or people are stopped and examined
+  example: The soldiers stopped our car at the checkpoint near the border.
+  tr: kontrol noktası
+  de: Kontrollpunkt  <- CHECK
+[checkpoint:progress_marker] noun · B2
+  gloss: a stage used to measure progress or achievement
+  definition: a stage in a process used to see how much has been achieved
+  example: We reached the first checkpoint after completing three training modules.
+  tr: aşama   | alternatives: kilometre taşı
+  de: Meilenstein   | alternatives: Etappenziel / Zwischenziel  <- CHECK
+
+## WORD: cheek
+[cheek:part_of_face] noun · A2
+  gloss: the soft side of the face below the eye
+  definition: the soft side of your face below your eye
+  example: She kissed her baby on the cheek.
+  tr: yanak
+  de: Wange   | alternatives: Backe  <- CHECK
+[cheek:rude_behavior] noun · B2
+  gloss: rude or disrespectful behavior toward someone
+  definition: rude or disrespectful behavior toward someone
+  example: He had the cheek to ask me for more money.
+  tr: cüret   | alternatives: küstahlık / arsızlık / yüzsüzlük
+  de: Frechheit   | alternatives: Unverschämtheit  <- CHECK
+
+## WORD: cheeky
+[cheeky:impudent] adjective · B2
+  gloss: rude in a playful or amusing way
+  definition: slightly rude in a funny, confident way
+  example: He gave his teacher a cheeky grin after the joke.
+  tr: muzip   | alternatives: yaramaz / arsız / şımarık
+  de: frech   | alternatives: vorlaut / keck  <- CHECK
+
+## WORD: cheer
+[cheer:shout_support] verb · A2
+  gloss: to shout in support or encouragement of someone
+  definition: to shout loudly to show that you want someone to do well
+  example: The fans cheered as their team ran onto the field.
+  tr: tezahürat etmek   | alternatives: tezahürat yapmak / alkışlamak
+  de: anfeuern   | alternatives: zujubeln / jubeln  <- CHECK
+[cheer:make_happier] verb · B1
+  gloss: to make someone feel happier or more hopeful
+  definition: to help someone feel less sad or more positive
+  example: The good news from the hospital cheered the whole family.
+  tr: neşelendirmek
+  de: aufmuntern  <- CHECK
+[cheer:shout_of_joy] noun · B1
+  gloss: a shout expressing joy or support
+  definition: a loud cry showing happiness or approval
+  example: The crowd gave a loud cheer when the team scored.
+  tr: tezahürat   | alternatives: alkış
+  de: Jubel  <- CHECK
+
+## WORD: cheerful
+[cheerful:happy_mood] adjective · B1
+  gloss: feeling or showing happiness in a pleasant, positive way
+  definition: happy and positive in manner or mood
+  example: She stayed cheerful during the long trip.
+  tr: neşeli   | alternatives: keyifli / mutlu
+  de: fröhlich   | alternatives: gut gelaunt / heiter  <- CHECK
+[cheerful:bright_place] adjective · B1
+  gloss: bright and pleasant in appearance
+  definition: bright and pleasant to look at
+  example: The cheerful yellow curtains made the whole room feel warm.
+  tr: iç açıcı   | alternatives: canlı / neşeli / ferah
+  de: freundlich  <- CHECK
+
+## WORD: cheerfully
+[cheerfully:in_happy_manner] adverb · B2
+  gloss: in a happy, friendly and positive way
+  definition: in a friendly, positive way that shows someone feels pleased
+  example: She cheerfully welcomed the new volunteers into the office.
+  tr: neşeyle   | alternatives: sevinçle / keyifle
+  de: fröhlich   | alternatives: heiter  <- CHECK
+[cheerfully:willingly] adverb · B2
+  gloss: in a willing and ready way, without complaining
+  definition: in a ready way, without showing reluctance or making complaints
+  example: She cheerfully took the extra shift when asked.
+  tr: isteyerek   | alternatives: memnuniyetle
+  de: bereitwillig  <- CHECK
+
+## WORD: cheerfulness
+[cheerfulness:good_spirits] noun · B2
+  gloss: the state of being happy and in good spirits
+  definition: a feeling of being positive and pleased, even in difficult times
+  example: Her cheerfulness helped everyone enjoy the long bus ride.
+  tr: neşe   | alternatives: neşelilik
+  de: Fröhlichkeit   | alternatives: Heiterkeit / gute Laune  <- CHECK
+
+## WORD: cheese
+[cheese:dairy_food] noun · A1
+  gloss: a solid food made from milk
+  definition: a solid food made from milk
+  example: I like cheese on my bread.
+  tr: peynir
+  de: Käse  <- CHECK
+
+## WORD: chef
+[chef:professional_cook] noun · A2
+  gloss: a trained person who cooks in a restaurant
+  definition: a trained person who cooks food in a restaurant
+  example: The chef made a delicious soup for our dinner.
+  tr: şef   | alternatives: şef aşçı
+  de: Koch  <- CHECK
+
+## WORD: chemical
+[chemical:chemical_substance] noun · B1
+  gloss: a substance used or produced in chemistry
+  definition: a substance used or produced in laboratory reactions
+  example: This cleaning product contains a strong chemical.
+  tr: kimyasal   | alternatives: kimyasal madde
+  de: Chemikalie  <- CHECK
+[chemical:relating_to_chemistry] adjective · A2
+  gloss: relating to chemistry or involving substances produced by chemical processes
+  definition: relating to substances and how they change or combine
+  example: The factory uses a chemical process to make clean water.
+  tr: kimyasal
+  de: chemisch  <- CHECK
+
+## WORD: chemist
+[chemist:chemist_shop] noun · B1
+  gloss: a shop where medicines are sold
+  definition: a shop where you can buy medicines
+  example: I need to stop at the chemist for some cough medicine.
+  tr: eczane
+  de: Apotheke  <- CHECK
+[chemist:pharmacy_worker] noun · B1
+  gloss: a person who prepares or sells medicines
+  definition: a person who prepares or sells medicine, often following a doctor's instructions
+  example: The chemist checked my prescription before giving me the tablets.
+  tr: eczacı
+  de: Apotheker   | alternatives: Apothekerin  <- CHECK
+[chemist:chemistry_scientist] noun · B1
+  gloss: a scientist who studies or works with chemical substances
+  definition: a scientist who studies substances and how they change
+  example: The chemist mixed two liquids and watched the reaction.
+  tr: kimyager
+  de: Chemiker  <- CHECK
+
+## WORD: chemistry
+[chemistry:science_of_substances] noun · B1
+  gloss: the science that studies substances and how they react
+  definition: the study of materials and how they change when combined
+  example: We have chemistry exams next week, so I'm studying tonight.
+  tr: kimya
+  de: Chemie  <- CHECK
+[chemistry:mutual_attraction] noun · B2
+  gloss: a strong feeling of attraction between two people
+  definition: a strong, natural connection between two people who understand and want each other
+  example: There was instant chemistry between them at dinner.
+  tr: çekim   | alternatives: elektrik
+  de: Chemie   | alternatives: Anziehung  <- CHECK
+
+## WORD: chemotherapy
+[chemotherapy:cancer_treatment] noun · B2
+  gloss: medical treatment for cancer using strong chemical drugs
+  definition: medical treatment that uses strong drugs to fight cancer
+  example: She lost her hair during chemotherapy but stayed hopeful.
+  tr: kemoterapi
+  de: Chemotherapie  <- CHECK
+
+## WORD: cheque
+[cheque:bank_payment_order] noun · A2
+  gloss: a written order telling a bank to pay money from an account
+  definition: a paper that tells a bank to pay money from your account
+  example: I paid the plumber by cheque last week.
+  tr: çek
+  de: Scheck  <- CHECK
+
+## WORD: cherish
+[cherish:love_and_value_deeply] verb · B1
+  gloss: to love or value someone or something deeply
+  definition: to care about someone or something very much
+  example: She cherishes the letters her grandmother sent her.
+  tr: çok değer vermek   | alternatives: değer vermek / çok sevmek / el üstünde tutmak
+  de: schätzen   | alternatives: lieben  <- CHECK
+
+## WORD: cherished
+[cherished:deeply_loved] adjective · B2
+  gloss: loved and valued very much
+  definition: loved and valued very much by someone
+  example: She kept the cherished letters from her grandmother in a box.
+  tr: çok sevilen   | alternatives: değerli / kıymetli
+  de: geliebt   | alternatives: lieb und teuer / geschätzt  <- CHECK
+
+## WORD: cherry
+[cherry:fruit] noun · A1
+  gloss: a small, round, usually red fruit with a hard stone
+  definition: a small, round fruit, often red, with a hard part inside
+  example: She put a cherry on top of the cake.
+  tr: kiraz
+  de: Kirsche  <- CHECK
+[cherry:cherry_tree] noun · B1
+  gloss: a tree that produces cherries
+  definition: a tree that grows small, round fruit with a hard stone
+  example: The cherry tree in our garden blooms with white flowers every spring.
+  tr: kiraz ağacı
+  de: Kirschbaum  <- CHECK
+
+## WORD: chess
+[chess:board_game] noun · A2
+  gloss: a board game for two players with pieces like kings and pawns
+  definition: a board game for two people played with pieces like kings and pawns
+  example: My brother and I play chess every evening after dinner.
+  tr: satranç
+  de: Schach  <- CHECK
+
+## WORD: chest
+[chest:body_part] noun · A2
+  gloss: the front part of the body between the neck and stomach
+  definition: the front part of your body below your neck and above your stomach
+  example: She felt a tightness in her chest after running.
+  tr: göğüs
+  de: Brust  <- CHECK
+[chest:storage_box] noun · B1
+  gloss: a strong box with a lid for keeping valuable things
+  definition: a large, strong container with a hinged top for keeping valuable objects
+  example: She keeps her grandmother’s letters in a wooden chest.
+  tr: sandık   | alternatives: kutu
+  de: Truhe   | alternatives: Kiste  <- CHECK
+
+## WORD: chestnut
+[chestnut:nut] noun · B1
+  gloss: a shiny brown nut that is cooked and eaten
+  definition: a smooth, brown food from a tree that people often roast
+  example: We bought warm chestnuts from a street vendor.
+  tr: kestane
+  de: Kastanie   | alternatives: Esskastanie  <- CHECK
+[chestnut:tree] noun · B1
+  gloss: the large tree that produces chestnuts
+  definition: a large tree that produces shiny brown edible nuts
+  example: The old chestnut in our garden gives us shade all summer.
+  tr: kestane ağacı   | alternatives: kestane
+  de: Kastanie  <- CHECK
+[chestnut:reddish_brown] adjective · C1
+  gloss: of a deep reddish-brown colour
+  definition: having a deep reddish-brown color, like some horse coats
+  example: She brushed her chestnut horse until its coat shone.
+  tr: kestane rengi   | alternatives: kestane
+  de: kastanienbraun   | alternatives: rotbraun  <- CHECK
+
+## WORD: chew
+[chew:bite_food] verb · A2
+  gloss: to bite food repeatedly with your teeth before swallowing
+  definition: to bite food again and again with your teeth
+  example: My little brother chews his food with his mouth open.
+  tr: çiğnemek
+  de: kauen  <- CHECK
+
+## WORD: chick
+[chick:baby_bird] noun · A2
+  gloss: a baby bird, especially a young chicken
+  definition: a very young bird, especially one that has just come out of an egg
+  example: The little chick followed its mother around the farm.
+  tr: civciv
+  de: Küken  <- CHECK
+
+## WORD: chicken
+[chicken:bird] noun · A1
+  gloss: a farm bird kept for its eggs and meat
+  definition: a common farm bird that lays eggs and is also eaten
+  example: We keep three chickens in a small coop.
+  tr: tavuk
+  de: Huhn   | alternatives: Hühnchen  <- CHECK
+
+## WORD: chief
+[chief:leader_of_group] noun · B2
+  gloss: the leader or head of a group or organization
+  definition: the person in charge of a group or organization
+  example: The chief of the village called a meeting for everyone.
+  tr: lider   | alternatives: şef / başkan / reis
+  de: Anführer   | alternatives: Leiter / Chef  <- CHECK
+[chief:most_important] adjective · B1
+  gloss: most important or main
+  definition: more important than all the others
+  example: Her chief concern was getting the children home safely.
+  tr: başlıca   | alternatives: temel
+  de: hauptsächlich   | alternatives: wichtigste / Haupt-  <- CHECK
+
+## WORD: chiefly
+[chiefly:mainly] adverb · C1
+  gloss: mostly or mainly; more than anything else
+  definition: mostly, or more than anything else
+  example: The region is chiefly known for its beautiful lakes.
+  tr: esas olarak   | alternatives: çoğunlukla / başlıca
+  de: hauptsächlich   | alternatives: vor allem / überwiegend  <- CHECK
+
+## WORD: child
+[child:young_person] noun · A1
+  gloss: a young human being who is not yet an adult
+  definition: a young person who is not yet an adult
+  example: The child is playing with a ball in the park.
+  tr: çocuk
+  de: Kind  <- CHECK
+[child:offspring] noun · A1
+  gloss: a son or daughter of any age
+  definition: a person's son or daughter, whatever their age
+  example: Our child is thirty now and has a family of her own.
+  tr: evlat   | alternatives: çocuk
+  de: Kind  <- CHECK
+
+## WORD: childhood
+[childhood:childhood_period] noun · A2
+  gloss: the period of life when someone is a child
+  definition: the time in your life when you were young
+  example: She spent her childhood in a small village.
+  tr: çocukluk
+  de: Kindheit  <- CHECK
+
+## WORD: childish
+[childish:immature] adjective · B2
+  gloss: behaving in a silly way like a young child
+  definition: behaving in a silly way that is not suitable for a grown person
+  example: Stop being so childish and take this seriously.
+  tr: çocukça   | alternatives: çocuksu
+  de: kindisch   | alternatives: albern / unreif  <- CHECK
+[childish:of_children] adjective · B2
+  gloss: typical of or suitable for a young child
+  definition: typical of or suitable for someone in the earliest years of life
+  example: The room was full of childish drawings and toys.
+  tr: çocuklara özgü   | alternatives: çocuksu
+  de: kindlich  <- CHECK
+
+## WORD: chili
+[chili:spicy_pepper] noun · A2
+  gloss: a small hot-tasting red or green pepper
+  definition: a small hot red or green vegetable used in cooking
+  example: She added one chili to the soup for extra heat.
+  tr: acı biber
+  de: Chili   | alternatives: Chilischote  <- CHECK
+[chili:spiced_stew] noun · A2
+  gloss: a thick spicy dish of beans and meat
+  definition: a thick, spicy meal made with beans and meat
+  example: We ate chili with rice after the game.
+  tr: acılı fasulye yemeği
+  de: Chili   | alternatives: Chili con Carne  <- CHECK
+
+## WORD: chill
+[chill:cold_feeling] noun · B1
+  gloss: an unpleasant feeling of coldness in the air or body
+  definition: an unpleasant feeling caused by cold air or a low body temperature
+  example: I felt a chill when the wind came through the window.
+  tr: üşüme   | alternatives: soğukluk
+  de: Frösteln   | alternatives: Kältegefühl  <- CHECK
+[chill:fear_tingle] noun · B2
+  gloss: a sudden feeling of fear or unease
+  definition: a sudden feeling of fear or worry
+  example: A chill ran down my spine when I heard the strange noise.
+  tr: ürperti
+  de: Schauer  <- CHECK
+
+## WORD: chimney
+[chimney:smoke_structure] noun · B2
+  gloss: a pipe or structure that carries smoke out of a building
+  definition: a tall structure that lets smoke leave a building
+  example: Birds have built a nest on our old chimney.
+  tr: baca
+  de: Schornstein  <- CHECK
+
+## WORD: chimpanzee
+[chimpanzee:ape] noun · A2
+  gloss: an intelligent ape that lives in African forests
+  definition: a large, clever ape that lives in African forests
+  example: We saw a chimpanzee eating fruit in the trees.
+  tr: şempanze
+  de: Schimpanse  <- CHECK
+
+## WORD: chin
+[chin:lower_face_part] noun · A2
+  gloss: the part of the face below the mouth
+  definition: the front part of your face just below your mouth
+  example: He rested his chin on his hand while reading.
+  tr: çene
+  de: Kinn  <- CHECK
+
+## WORD: chip
+[chip:small_piece] noun · B1
+  gloss: a small piece broken off from something hard
+  definition: a small piece that breaks off a hard object
+  example: A chip of paint fell from the old door.
+  tr: parça   | alternatives: kırıntı
+  de: Splitter   | alternatives: Stück / Absplitterung  <- CHECK
+[chip:fried_potato] noun · A2
+  gloss: a long thin piece of potato cooked in oil
+  definition: a long, thin piece of potato cooked in hot oil
+  example: We ordered chips with our fish at lunch.
+  tr: patates kızartması
+  de: Pommes   | alternatives: Pommes frites  <- CHECK
+[chip:computer_component] noun · B2
+  gloss: a small electronic part inside a computer
+  definition: a tiny electronic part that makes a computer work
+  example: This laptop has a faster chip than my old one.
+  tr: çip   | alternatives: yonga
+  de: Chip   | alternatives: Mikrochip  <- CHECK
+[chip:game_counter] noun · B2
+  gloss: a small round piece used to represent money in a game
+  definition: a small round marker that stands for money during a game
+  example: She pushed two chips forward and waited for the next card.
+  tr: jeton   | alternatives: fiş
+  de: Spielchip   | alternatives: Spielmarke / Jeton  <- CHECK
+
+## WORD: chirp
+[chirp:bird_sound] noun · B2
+  gloss: a short high sound made by a small bird or insect
+  definition: a short, high sound made by a small bird or insect
+  example: We heard a chirp from the tree above us.
+  tr: cıvıltı
+  de: Zwitschern   | alternatives: Zirpen  <- CHECK
+
+## WORD: chocolate
+[chocolate:sweet_food] noun · A1
+  gloss: a sweet brown food made from cocoa beans
+  definition: a sweet brown food made from cocoa beans
+  example: She put chocolate in the cake mix.
+  tr: çikolata
+  de: Schokolade  <- CHECK
+[chocolate:hot_drink] noun · A2
+  gloss: a hot sweet drink made from cocoa powder or melted chocolate
+  definition: a warm, sweet drink made with cocoa powder
+  example: We ordered hot chocolate after walking in the snow.
+  tr: sıcak çikolata
+  de: Kakao   | alternatives: heiße Schokolade  <- CHECK
+
+## WORD: choice
+[choice:act_of_selecting] noun · A2
+  gloss: the act of deciding between two or more possibilities
+  definition: the act of deciding which of two or more things you want
+  example: It was hard to make a choice between the two shirts.
+  tr: seçim   | alternatives: tercih
+  de: Wahl   | alternatives: Entscheidung / Auswahl  <- CHECK
+[choice:range_of_options] noun · A2
+  gloss: the range of different things you can choose from
+  definition: the number and variety of things that are available to pick
+  example: The shop has a good choice of fresh fruit.
+  tr: çeşitlilik   | alternatives: çeşit / seçenek yelpazesi
+  de: Auswahl   | alternatives: Angebot  <- CHECK
+[choice:available_option] noun · A2
+  gloss: one of the things you can select
+  definition: one thing you can select from several possibilities
+  example: The blue shirt is a good choice for the party.
+  tr: seçenek   | alternatives: tercih
+  de: Option   | alternatives: Wahl / Möglichkeit  <- CHECK
+
+## WORD: choir
+[choir:singing_group] noun · B1
+  gloss: a group of people who sing together
+  definition: a group of singers who perform music together
+  example: Our choir will sing at the school concert tonight.
+  tr: koro
+  de: Chor  <- CHECK
+
+## WORD: choke
+[choke:block_airway] verb · B1
+  gloss: to be unable to breathe because something blocks the throat
+  definition: to be unable to breathe because something is stuck in your throat
+  example: She began to choke on a piece of bread.
+  tr: boğulmak
+  de: ersticken  <- CHECK
+[choke:fail_to_perform] verb · B2
+  gloss: to fail to do something well under pressure
+  definition: to perform badly because you feel too nervous or stressed
+  example: She had practiced for weeks but choked during the final.
+  tr: baskıya yenilmek   | alternatives: heyecanına yenilmek / bocalamak
+  de: versagen  <- CHECK
+
+## WORD: choose
+[choose:select] verb · A1
+  gloss: to pick one thing or person rather than another
+  definition: to take the one you want from two or more things
+  example: You can choose any book from this shelf.
+  tr: seçmek
+  de: wählen   | alternatives: auswählen  <- CHECK
+[choose:decide] verb · A2
+  gloss: to decide to do one thing rather than another
+  definition: to decide which action or possibility you want
+  example: We chose to stay home because it was raining.
+  tr: karar vermek   | alternatives: seçmek / tercih etmek
+  de: sich entscheiden   | alternatives: beschließen  <- CHECK
+
+## WORD: chop
+[chop:cut_into_pieces] verb · B2
+  gloss: cut something into smaller pieces with repeated forceful strokes
+  definition: to divide something into smaller parts with repeated strong movements of a sharp tool
+  example: Could you chop some onions while I heat the pan?
+  tr: doğramak   | alternatives: parçalamak
+  de: hacken   | alternatives: klein schneiden  <- CHECK
+
+## WORD: chord
+[chord:musical_chord] noun · B1
+  gloss: a group of musical notes played or heard at the same time
+  definition: several musical notes sounded together at the same time
+  example: She played a soft chord on the piano to end the song.
+  tr: akor
+  de: Akkord  <- CHECK
+
+## WORD: chore
+[chore:household_task] noun · B1
+  gloss: a regular job around the house, such as cleaning or washing
+  definition: a regular job you do to keep your home clean and organized
+  example: I usually do my chores before watching television.
+  tr: ev işi
+  de: Hausarbeit  <- CHECK
+[chore:unpleasant_duty] noun · B2
+  gloss: a boring or unpleasant task that must be done
+  definition: a task that someone must do, even though they do not want to
+  example: Filing these forms is a chore, but it must be done.
+  tr: angarya
+  de: lästige Pflicht   | alternatives: Plackerei  <- CHECK
+
+## WORD: chorus
+[chorus:group_of_singers] noun · B1
+  gloss: a group of people who sing together
+  definition: a group of people who sing together
+  example: The chorus sang beautifully at the school concert last night.
+  tr: koro
+  de: Chor  <- CHECK
+[chorus:repeated_part_of_song] noun · B1
+  gloss: the part of a song that is repeated after each verse
+  definition: the part of a song that comes back after each verse
+  example: Everyone joined in when the chorus began.
+  tr: nakarat
+  de: Refrain  <- CHECK
+
+## WORD: chromosome
+[chromosome:dna_structure] noun · C1
+  gloss: a thread-like structure in cells that carries genetic information
+  definition: a tiny thread-like part of a cell that carries genetic information
+  example: Scientists studied the chromosomes of the plant to learn about its traits.
+  tr: kromozom
+  de: Chromosom  <- CHECK
+
+## WORD: chronic
+[chronic:long_lasting_illness] adjective · C1
+  gloss: lasting a long time and hard to cure
+  definition: lasting a very long time and difficult to cure
+  example: She has chronic pain in her back after the accident.
+  tr: kronik   | alternatives: müzmin
+  de: chronisch  <- CHECK
+[chronic:persistent_problem] adjective · C1
+  gloss: continuing for a long time and hard to solve
+  definition: continuing for a long time and very difficult to solve
+  example: The city faces a chronic shortage of affordable housing.
+  tr: kronik
+  de: chronisch   | alternatives: anhaltend / dauerhaft  <- CHECK
+
+## WORD: chronicle
+[chronicle:written_record] noun · C1
+  gloss: a written account of events in the order they happened
+  definition: a document describing past events in the order they occurred
+  example: The family chronicle includes letters from three generations.
+  tr: kronik   | alternatives: tarihçe / vakayiname
+  de: Chronik   | alternatives: Aufzeichnung  <- CHECK
+[chronicle:record_events] verb · C1
+  gloss: to record events in writing as they happen
+  definition: to write down events in order as they happen
+  example: During the expedition, she chronicled each day's discoveries in her journal.
+  tr: kaydetmek   | alternatives: kayda geçirmek
+  de: festhalten   | alternatives: aufzeichnen / dokumentieren  <- CHECK
+
+## WORD: chronological
+[chronological:time_order] adjective · B1
+  gloss: arranged in the order in which events happened
+  definition: arranged in the order that things happened in time
+  example: The book tells her life story in chronological order.
+  tr: kronolojik
+  de: chronologisch  <- CHECK
+
+## WORD: chuckle
+[chuckle:quiet_laugh] noun · B1
+  gloss: a quiet laugh, often showing mild amusement
+  definition: a soft, quiet laugh showing you are slightly amused
+  example: She gave a little chuckle at his funny story.
+  tr: kıkırdama
+  de: Kichern   | alternatives: Lachen  <- CHECK
+
+## WORD: chunk
+[chunk:thick_piece] noun · B2
+  gloss: a thick or substantial piece or amount of something
+  definition: a thick, solid piece broken or cut from something larger
+  example: He cut a large chunk of cheese from the block.
+  tr: iri parça   | alternatives: parça
+  de: Stück   | alternatives: Brocken  <- CHECK
+
+## WORD: church
+[church:religious_building] noun · A1
+  gloss: a building where Christians go to worship
+  definition: a building where Christians meet for religious services
+  example: We visited the church on Sunday morning.
+  tr: kilise
+  de: Kirche  <- CHECK
+
+## WORD: cigar
+[cigar:tobacco_roll] noun · B1
+  gloss: a thick roll of tobacco leaves that is smoked
+  definition: a thick brown roll of dried leaves that people smoke slowly
+  example: The old man sat on the porch and lit a cigar.
+  tr: puro
+  de: Zigarre  <- CHECK
+
+## WORD: cigarette
+[cigarette:tobacco_cigarette] noun · A2
+  gloss: a small paper tube containing tobacco that people smoke
+  definition: a small paper tube of tobacco that people smoke
+  example: He stood outside and smoked a cigarette.
+  tr: sigara
+  de: Zigarette  <- CHECK
+
+## WORD: cinema
+[cinema:movie_theater] noun · A1
+  gloss: a building where people go to watch films
+  definition: a building where people go to watch films
+  example: We went to the cinema to see a funny film.
+  tr: sinema
+  de: Kino  <- CHECK
+
+## WORD: circle
+[circle:round_shape] noun · A1
+  gloss: a perfectly round shape or ring
+  definition: a perfectly round shape, like a ring
+  example: The children sat in a circle on the floor.
+  tr: daire   | alternatives: çember
+  de: Kreis  <- CHECK
+[circle:group_of_people] noun · B1
+  gloss: a group of people with a shared interest
+  definition: a group of people who enjoy or care about the same activity
+  example: Their book circle meets at the library on Fridays.
+  tr: grup   | alternatives: çevre / topluluk
+  de: Kreis  <- CHECK
+[circle:move_around] verb · B1
+  gloss: to move in a circle around something
+  definition: to keep moving around a person or thing in a curved path
+  example: The birds circled above the lake before landing.
+  tr: dönmek   | alternatives: daire çizmek
+  de: kreisen   | alternatives: umkreisen  <- CHECK
+[circle:mark_round] verb · B1
+  gloss: to draw a circle around something to mark it
+  definition: to draw a line around something to show it is important
+  example: Please circle the correct answer on your test paper.
+  tr: daire içine almak
+  de: einkreisen   | alternatives: umkreisen  <- CHECK
+
+## WORD: circuit
+[circuit:electrical_circuit] noun · B2
+  gloss: a complete path through which electric current can flow
+  definition: a closed path that lets electricity flow through a device
+  example: The engineer checked the circuit before turning on the machine.
+  tr: devre   | alternatives: elektrik devresi
+  de: Stromkreis   | alternatives: Schaltkreis  <- CHECK
+[circuit:circular_route] noun · B2
+  gloss: a route that goes around an area or is followed regularly
+  definition: a path that goes around an area and returns to where it started
+  example: The runners complete three laps of the circuit around the park.
+  tr: tur   | alternatives: güzergâh
+  de: Rundkurs  <- CHECK
+[circuit:racing_track] noun · B2
+  gloss: a track used for racing or other sporting events
+  definition: a prepared course where vehicles or athletes compete
+  example: The race was delayed after heavy rain flooded the circuit.
+  tr: pist
+  de: Rennstrecke  <- CHECK
+
+## WORD: circuitry
+[circuitry:electronic_network] noun · B2
+  gloss: the system of electronic circuits in a device
+  definition: the system of connected electronic parts inside a device
+  example: A tiny fault in the circuitry stopped the whole machine.
+  tr: devre
+  de: Schaltung   | alternatives: Schaltkreis  <- CHECK
+
+## WORD: circular
+[circular:round_shape] adjective · B1
+  gloss: shaped like a circle or ring
+  definition: round and without corners
+  example: The table has a circular top and four wooden legs.
+  tr: yuvarlak   | alternatives: dairesel
+  de: rund   | alternatives: kreisförmig / kreisrund  <- CHECK
+[circular:repeated_argument] adjective · C1
+  gloss: using the same reasoning again and again
+  definition: repeating the same points without reaching a conclusion
+  example: Their circular argument kept returning to the same weak point.
+  tr: döngüsel   | alternatives: kısır döngüye dayalı
+  de: zirkulär  <- CHECK
+
+## WORD: circulate
+[circulate:spread_around] verb · C1
+  gloss: to spread information, ideas, rumours, or objects among people
+  definition: to pass news, ideas, or items from one person to another
+  example: The memo circulated among staff before the meeting.
+  tr: dolaşmak   | alternatives: yayılmak
+  de: verbreiten   | alternatives: kursieren  <- CHECK
+[circulate:move_around] verb · C1
+  gloss: to move or cause something to move continuously around a place or system
+  definition: to move in a continuous loop through a closed space or system
+  example: The heating system makes warm air circulate through every room.
+  tr: dolaşmak
+  de: zirkulieren   | alternatives: umlaufen  <- CHECK
+
+## WORD: circulation
+[circulation:blood_flow] noun · B1
+  gloss: the movement of blood around the body
+  definition: the way blood moves through the body
+  example: The doctor checked my circulation after I hurt my leg.
+  tr: kan dolaşımı   | alternatives: dolaşım
+  de: Blutkreislauf   | alternatives: Durchblutung  <- CHECK
+[circulation:publication_circulation] noun · B2
+  gloss: the number of copies of a newspaper or magazine distributed or sold
+  definition: the number of copies of a newspaper or magazine that are distributed or sold
+  example: The magazine's circulation has grown since they changed the design.
+  tr: tiraj
+  de: Auflage  <- CHECK
+
+## WORD: circumstance
+[circumstance:situation_condition] noun · B2
+  gloss: a fact or condition affecting a situation or what someone can do
+  definition: a fact or condition that changes what is possible or what happens
+  example: Under the circumstances, we had to cancel the picnic.
+  tr: durum   | alternatives: koşul / şart
+  de: Umstand   | alternatives: Bedingung  <- CHECK
+
+## WORD: circus
+[circus:travelling_show] noun · B1
+  gloss: a travelling show featuring performers, acrobats, and sometimes animals
+  definition: a traveling show with acrobats, clowns, and trained animals
+  example: The children laughed at the clowns at the circus.
+  tr: sirk
+  de: Zirkus  <- CHECK
+[circus:noisy_confusion] noun · B2
+  gloss: a noisy, confused, or chaotic situation or scene
+  definition: a noisy, confused situation with too much activity
+  example: The meeting turned into a circus when everyone argued at once.
+  tr: curcuna   | alternatives: kargaşa
+  de: Chaos   | alternatives: Zirkus / Durcheinander  <- CHECK
+
+## WORD: citation
+[citation:quoted_words] noun · C1
+  gloss: words or a passage quoted from another source
+  definition: a passage copied exactly from someone else's writing or speech
+  example: The editor kept the citation inside quotation marks.
+  tr: alıntı
+  de: Zitat  <- CHECK
+[citation:source_reference] noun · C1
+  gloss: a reference identifying a source used in writing
+  definition: details that show where information in a written work came from
+  example: Please add a citation to support the claim in your report.
+  tr: atıf
+  de: Quellenangabe  <- CHECK
+[citation:traffic_ticket] noun · B2
+  gloss: an official notice requiring court appearance or payment of a fine
+  definition: an official paper ordering someone to pay a fine or appear in court
+  example: The officer gave me a citation for speeding.
+  tr: trafik cezası   | alternatives: ceza makbuzu
+  de: Strafzettel   | alternatives: Bußgeldbescheid  <- CHECK
+
+## WORD: cite
+[cite:quote_as_evidence] verb · C1
+  gloss: to mention something as an example or proof
+  definition: to mention something as support for an idea or claim
+  example: The report cites several studies to support its conclusion.
+  tr: atıfta bulunmak   | alternatives: referans vermek
+  de: anführen   | alternatives: zitieren  <- CHECK
+[cite:summon_legally] verb · C1
+  gloss: to officially order someone to appear in court
+  definition: to officially order someone to come to a court of law
+  example: The judge decided to cite the witness for the next hearing.
+  tr: mahkemeye çağırmak
+  de: vorladen   | alternatives: zitieren  <- CHECK
+
+## WORD: citizen
+[citizen:national_of_country] noun · A2
+  gloss: a person who legally belongs to a country
+  definition: a person with legal membership in a country
+  example: Every citizen must follow the country’s laws.
+  tr: vatandaş   | alternatives: yurttaş
+  de: Staatsbürger   | alternatives: Bürger  <- CHECK
+[citizen:inhabitant_of_town] noun · B1
+  gloss: a person who lives in a particular town or city
+  definition: a person who lives in a particular place, such as a town
+  example: Every citizen was invited to the town meeting.
+  tr: sakin
+  de: Einwohner  <- CHECK
+
+## WORD: citizenship
+[citizenship:legal_membership] noun · B1
+  gloss: the legal status of being a member of a country
+  definition: the legal status of belonging to a country
+  example: She applied for citizenship after living there for years.
+  tr: vatandaşlık   | alternatives: yurttaşlık
+  de: Staatsbürgerschaft   | alternatives: Staatsangehörigkeit  <- CHECK
+[citizenship:responsible_behavior] noun · B2
+  gloss: the behavior of a responsible member of a community
+  definition: the behavior of someone who cares about their community and acts responsibly
+  example: She showed good citizenship by organizing a cleanup in her neighborhood.
+  tr: toplumsal sorumluluk   | alternatives: vatandaşlık bilinci
+  de: Bürgersinn   | alternatives: Gemeinsinn  <- CHECK
+
+## WORD: city
+[city:large_town] noun · A1
+  gloss: a large town where many people live and work
+  definition: a large place where many people live and have jobs
+  example: We moved to the city last year for work.
+  tr: şehir   | alternatives: kent
+  de: Stadt  <- CHECK
+
+## WORD: citywide
+[citywide:citywide] adjective · B2
+  gloss: happening in or affecting an entire city
+  definition: happening in or affecting every part of a large town
+  example: The mayor announced a citywide effort to clean up the parks.
+  tr: şehir çapında
+  de: stadtweit  <- CHECK
+
+## WORD: civic
+[civic:of_a_city] adjective · C1
+  gloss: relating to a town or city and its citizens
+  definition: relating to a town or city and the people who live there
+  example: The mayor spoke about civic pride at the town meeting.
+  tr: kentsel   | alternatives: şehirle ilgili
+  de: städtisch   | alternatives: kommunal  <- CHECK
+[civic:public_duty] adjective · C1
+  gloss: relating to the duties of citizens in a community
+  definition: relating to the duties people have in their local community
+  example: Voting in local elections is an important civic duty.
+  tr: vatandaşlık   | alternatives: yurttaşlık / vatandaşlıkla ilgili
+  de: bürgerlich   | alternatives: staatsbürgerlich  <- CHECK
+
+## WORD: civil
+[civil:polite_respectful] adjective · B1
+  gloss: polite and respectful in behaviour or speech
+  definition: polite and respectful, especially during a disagreement
+  example: Even after the argument, they stayed civil at dinner.
+  tr: kibar   | alternatives: nazik
+  de: höflich   | alternatives: freundlich  <- CHECK
+[civil:not_military] adjective · B1
+  gloss: relating to citizens or ordinary public life, not the military or church
+  definition: relating to ordinary people and daily life, not the army
+  example: After the war, the country rebuilt its civil society.
+  tr: sivil
+  de: zivil   | alternatives: bürgerlich  <- CHECK
+[civil:legal_matters] adjective · B2
+  gloss: relating to private legal matters rather than criminal law
+  definition: relating to legal matters between people or organizations, rather than crimes
+  example: The two companies settled their civil dispute without going to court.
+  tr: hukuki   | alternatives: medeni
+  de: zivilrechtlich  <- CHECK
+
+## WORD: civilian
+[civilian:non_military_person] noun · C1
+  gloss: a person who is not a member of the armed forces
+  definition: a person who is not a member of the army, navy or air force
+  example: The soldiers helped the civilians leave the dangerous area safely.
+  tr: sivil
+  de: Zivilist   | alternatives: Zivilperson  <- CHECK
+
+## WORD: civilization
+[civilization:society] noun · B1
+  gloss: a developed society with its own culture and way of life
+  definition: an advanced community with its own customs, beliefs, and way of life
+  example: We studied ancient civilization in history class.
+  tr: uygarlık   | alternatives: medeniyet
+  de: Zivilisation   | alternatives: Kultur  <- CHECK
+[civilization:process_of_development] noun · B2
+  gloss: the process of a society becoming more developed
+  definition: the process by which a society becomes more developed and organized
+  example: The rise of cities marked an important stage in civilization.
+  tr: medenileşme   | alternatives: uygarlaşma
+  de: Zivilisation  <- CHECK
+
+## WORD: claim
+[claim:state_as_true] verb · A2
+  gloss: to say that something is true without proof
+  definition: to say something is true when you have no proof
+  example: He claimed the lost keys were under the sofa.
+  tr: iddia etmek   | alternatives: öne sürmek
+  de: behaupten   | alternatives: angeben  <- CHECK
+[claim:assertion] noun · B1
+  gloss: a statement that something is true
+  definition: a statement that something is true, without proof
+  example: Her claim about the missing money was never proved.
+  tr: iddia   | alternatives: sav
+  de: Behauptung  <- CHECK
+[claim:ask_for_money] verb · A2
+  gloss: to ask for money you have a right to
+  definition: to ask an office to give you money you are allowed to receive
+  example: She claimed money for the train tickets after her trip.
+  tr: talep etmek   | alternatives: istemek
+  de: beanspruchen   | alternatives: geltend machen / einfordern  <- CHECK
+[claim:request_for_money] noun · B2
+  gloss: a request for money you have a right to
+  definition: a formal request to receive money that is owed to you
+  example: She submitted a claim after the flight was canceled.
+  tr: talep   | alternatives: tazminat talebi
+  de: Anspruch   | alternatives: Forderung  <- CHECK
+
+## WORD: clam
+[clam:sea_shellfish] noun · B2
+  gloss: a sea animal with a hard shell, eaten as food
+  definition: a sea animal with a hard shell that people eat
+  example: We ordered a bowl of steamed clams at the seafood restaurant.
+  tr: deniz tarağı
+  de: Muschel   | alternatives: Venusmuschel  <- CHECK

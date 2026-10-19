@@ -1,0 +1,2157 @@
+## WORD: clan
+[clan:family_group] noun · C1
+  gloss: a large group of related families sharing ancestry and identity
+  definition: a large group of families who share ancestors and a common identity
+  example: The clan gathered at the annual celebration in their village.
+  tr: kabile   | alternatives: boy / sülale
+  de: Sippe   | alternatives: Clan  <- CHECK
+[clan:close_knit_group] noun · B2
+  gloss: a close group of people with a shared interest
+  definition: a close group of people who share the same interest
+  example: The whole clan of football fans gathered at the stadium.
+  tr: grup   | alternatives: topluluk
+  de: Clique   | alternatives: Gemeinschaft  <- CHECK
+
+## WORD: clap
+[clap:hit_palms_together] verb · A2
+  gloss: to hit your hands together to show approval
+  definition: to hit your hands together to show that you like something
+  example: The audience clapped loudly after the song.
+  tr: alkışlamak
+  de: klatschen   | alternatives: applaudieren  <- CHECK
+
+## WORD: clarify
+[clarify:make_clear] verb · B2
+  gloss: to make something easier to understand
+  definition: to explain something so people can understand it better
+  example: Could you clarify the last point before we vote?
+  tr: açıklığa kavuşturmak   | alternatives: netleştirmek / açıklamak
+  de: klären   | alternatives: klarstellen / erläutern / verdeutlichen  <- CHECK
+
+## WORD: clarinet
+[clarinet:clarinet_instrument] noun · B1
+  gloss: a woodwind instrument played by blowing through a single reed
+  definition: a musical instrument with a long tube and keys, played by blowing into it
+  example: She practices the clarinet for an hour after school.
+  tr: klarnet
+  de: Klarinette  <- CHECK
+
+## WORD: clarity
+[clarity:clear_understanding] noun · C1
+  gloss: the quality of being easy to understand or think about clearly
+  definition: the quality of being easy to follow or think about
+  example: The report's clarity helped the team make a decision.
+  tr: açıklık   | alternatives: netlik
+  de: Klarheit   | alternatives: Verständlichkeit  <- CHECK
+
+## WORD: clash
+[clash:fight_conflict] noun · B2
+  gloss: a fight or serious disagreement between people or groups
+  definition: a serious disagreement or fight between people or groups
+  example: There was a violent clash between the two groups outside the stadium.
+  tr: çatışma
+  de: Auseinandersetzung   | alternatives: Zusammenstoß  <- CHECK
+[clash:fight_verb] verb · B2
+  gloss: to fight or argue with someone
+  definition: to have a serious disagreement or physical fight with someone
+  example: The two players clashed after a disputed goal.
+  tr: çatışmak   | alternatives: kavga etmek / tartışmak
+  de: aneinandergeraten   | alternatives: sich streiten  <- CHECK
+[clash:mismatch] noun · B2
+  gloss: a situation where two things are different and do not fit
+  definition: a situation in which two things seem unsuitable or do not work well together
+  example: There was a clash between the formal menu and the casual setting.
+  tr: uyumsuzluk   | alternatives: çelişki
+  de: Unstimmigkeit   | alternatives: Widerspruch / Missverhältnis  <- CHECK
+[clash:colors_combine_badly] verb · B1
+  gloss: to look bad together because colours or styles do not match
+  definition: to look bad together because the colors or styles do not match
+  example: That orange shirt will clash with your green pants.
+  tr: uymamak   | alternatives: uyuşmamak
+  de: sich beißen   | alternatives: nicht zusammenpassen  <- CHECK
+
+## WORD: class
+[class:lesson] noun · A1
+  gloss: a period of teaching in a school or college
+  definition: a time at school when a teacher teaches students
+  example: I have English class after lunch today.
+  tr: ders
+  de: Unterricht   | alternatives: Stunde  <- CHECK
+[class:lesson_group] noun · A1
+  gloss: a group of students taught together
+  definition: a group of students who learn together
+  example: Our class has twenty students this year.
+  tr: sınıf
+  de: Klasse   | alternatives: Schulklasse  <- CHECK
+[class:category] noun · B1
+  gloss: a group of things of the same type or kind
+  definition: a group of things that are the same type
+  example: Scientists divided the rock samples into two classes.
+  tr: sınıf   | alternatives: kategori / tür
+  de: Klasse   | alternatives: Kategorie / Gruppe  <- CHECK
+
+## WORD: classic
+[classic:typical_example] adjective · A2
+  gloss: considered an excellent or typical example of its kind
+  definition: widely seen as an excellent example of its kind
+  example: That café serves a classic Italian pasta dish.
+  tr: klasik
+  de: klassisch  <- CHECK
+
+## WORD: classical
+[classical:traditional_style] adjective · B1
+  gloss: following established artistic or cultural traditions, especially ancient Greek and Roman ones
+  definition: following old artistic or cultural traditions, especially from ancient Greece and Rome
+  example: The building has classical columns and a simple, balanced design.
+  tr: klasik
+  de: klassisch  <- CHECK
+
+## WORD: classification
+[classification:grouping_category] noun · B2
+  gloss: the act or system of arranging things into groups by type
+  definition: the act or system of arranging things according to their type
+  example: The new classification system helped organize the museum's collection.
+  tr: sınıflandırma   | alternatives: tasnif
+  de: Einteilung   | alternatives: Klassifizierung / Kategorisierung  <- CHECK
+[classification:assigned_category] noun · B2
+  gloss: a group or category that something is placed into
+  definition: a group that something is put into based on its type
+  example: The library gave each book a clear classification on its spine.
+  tr: sınıflandırma   | alternatives: kategori / sınıf
+  de: Kategorie   | alternatives: Einstufung  <- CHECK
+
+## WORD: classify
+[classify:put_in_category] verb · B1
+  gloss: to put or describe people or things as belonging to a particular group
+  definition: to decide which group people or things belong to
+  example: The guide classified the birds by their colors.
+  tr: sınıflandırmak   | alternatives: gruplandırmak
+  de: einordnen   | alternatives: einteilen / klassifizieren  <- CHECK
+[classify:declare_secret] verb · B2
+  gloss: to officially mark information as secret
+  definition: to officially mark information as secret so only certain people can see it
+  example: The general decided to classify the report for national security.
+  tr: gizlilik derecesi vermek   | alternatives: gizli damgası vurmak / gizli ilan etmek
+  de: als geheim einstufen   | alternatives: geheim halten  <- CHECK
+
+## WORD: classmate
+[classmate:fellow_student] noun · A1
+  gloss: a student in the same class as you
+  definition: a student who is taught with you in the same group
+  example: My classmate sits next to me in math.
+  tr: sınıf arkadaşı
+  de: Mitschüler   | alternatives: Klassenkamerad  <- CHECK
+
+## WORD: classroom
+[classroom:classroom] noun · A1
+  gloss: a room where a teacher teaches students
+  definition: a room at school where students learn together
+  example: Please leave your bags in the classroom.
+  tr: sınıf
+  de: Klassenzimmer   | alternatives: Unterrichtsraum  <- CHECK
+
+## WORD: clause
+[clause:grammar_unit] noun · B2
+  gloss: a group of words containing a subject and verb, forming part of a sentence
+  definition: a set of words with its own subject and verb
+  example: The second clause begins with the word because.
+  tr: yan cümle   | alternatives: cümlecik
+  de: Teilsatz   | alternatives: Nebensatz  <- CHECK
+[clause:contract_condition] noun · B2
+  gloss: a separate item or condition in a legal document or contract
+  definition: a separate condition written in a legal agreement
+  example: The contract has a clause about working extra hours.
+  tr: madde   | alternatives: hüküm / koşul
+  de: Klausel   | alternatives: Bestimmung / Vertragsklausel  <- CHECK
+
+## WORD: claw
+[claw:animal_nail] noun · B1
+  gloss: a sharp curved nail on the foot of an animal or bird
+  definition: a sharp curved nail on the foot of an animal or bird
+  example: The eagle held the fish tightly in its claw.
+  tr: pençe   | alternatives: tırnak
+  de: Kralle  <- CHECK
+[claw:scratch_grab] verb · B1
+  gloss: to scratch or pull at something with sharp nails
+  definition: to scratch or pull at something using sharp nails
+  example: The cat clawed at the door when it wanted out.
+  tr: tırmalamak   | alternatives: pençelemek
+  de: kratzen  <- CHECK
+[claw:gripping_device] noun · B2
+  gloss: a curved part or tool used to grip or lift things
+  definition: a curved tool or part used for holding or lifting objects
+  example: The machine's metal claw lifted the heavy box easily.
+  tr: kıskaç   | alternatives: pençe
+  de: Greifer   | alternatives: Klaue  <- CHECK
+
+## WORD: clay
+[clay:clay_material] noun · B1
+  gloss: sticky fine-grained earth that hardens when baked, used for pottery and bricks
+  definition: heavy, sticky earth that becomes hard when baked, used for pots
+  example: She shaped the wet clay into a small bowl.
+  tr: kil
+  de: Ton  <- CHECK
+
+## WORD: clean
+[clean:not_dirty] adjective · A1
+  gloss: free from dirt or marks; not dirty
+  definition: not dirty and without marks or stains
+  example: Wash your hands so they are clean.
+  tr: temiz
+  de: sauber  <- CHECK
+[clean:make_clean] verb · A1
+  gloss: to remove dirt from something
+  definition: to remove dirt from something
+  example: Please clean the table before we eat.
+  tr: temizlemek
+  de: reinigen   | alternatives: sauber machen / säubern / putzen  <- CHECK
+
+## WORD: cleaner
+[cleaner:cleaning_worker] noun · A2
+  gloss: a person whose job is to clean places
+  definition: a person paid to make rooms and buildings tidy
+  example: The cleaner comes to our office every Monday.
+  tr: temizlikçi
+  de: Reinigungskraft  <- CHECK
+[cleaner:cleaning_product] noun · A2
+  gloss: a substance or product used for cleaning
+  definition: a substance or product that you use to remove dirt
+  example: Spray some cleaner on the table and wipe it.
+  tr: temizleyici   | alternatives: temizlik ürünü
+  de: Reinigungsmittel   | alternatives: Putzmittel / Reiniger  <- CHECK
+
+## WORD: cleanse
+[cleanse:clean_thoroughly] verb · C1
+  gloss: to clean something thoroughly or remove unwanted substances
+  definition: to remove dirt or unwanted substances completely from something
+  example: She used a mild soap to cleanse her face each evening.
+  tr: temizlemek   | alternatives: arındırmak
+  de: reinigen   | alternatives: säubern  <- CHECK
+
+## WORD: clear
+[clear:easy_to_understand] adjective · A2
+  gloss: easy to understand, see, or hear
+  definition: easy to understand, see, or hear
+  example: Her instructions were clear, so we finished the task quickly.
+  tr: açık   | alternatives: anlaşılır / net
+  de: klar   | alternatives: verständlich  <- CHECK
+[clear:free_of_obstruction] adjective · A2
+  gloss: not blocked or covered; empty or transparent
+  definition: not blocked or covered by anything
+  example: The road is clear, so we can drive home.
+  tr: açık   | alternatives: boş
+  de: frei  <- CHECK
+[clear:remove_obstacles] verb · B1
+  gloss: to remove things that block or cover something
+  definition: to take away things that are blocking or covering a place
+  example: Please clear the path before the guests arrive.
+  tr: temizlemek   | alternatives: açmak / boşaltmak
+  de: freimachen   | alternatives: räumen / freiräumen  <- CHECK
+[clear:transparent] adjective · A2
+  gloss: allowing you to see through it; not cloudy
+  definition: easy to see through, like glass or water
+  example: The lake water was so clear we saw the fish.
+  tr: berrak   | alternatives: şeffaf
+  de: klar   | alternatives: durchsichtig  <- CHECK
+
+## WORD: clearing
+[clearing:open_land] noun · B2
+  gloss: an open area of land without trees, especially in a forest
+  definition: an open space without trees, often surrounded by woods
+  example: We stopped for lunch in a sunny clearing.
+  tr: açıklık
+  de: Lichtung  <- CHECK
+
+## WORD: clearly
+[clearly:clearly_understandable] adverb · A2
+  gloss: in a way that is easy to see, hear, or understand
+  definition: so that people can see, hear, or understand it easily
+  example: Please speak clearly because the room is noisy.
+  tr: anlaşılır biçimde   | alternatives: net bir şekilde / açıkça
+  de: deutlich   | alternatives: klar / verständlich  <- CHECK
+[clearly:obviously_true] adverb · B1
+  gloss: used to show that something is certainly true or easy to recognize
+  definition: in a way that shows something is certainly true
+  example: Clearly, she was upset about the bad news.
+  tr: belli ki   | alternatives: açıkça / besbelli
+  de: offensichtlich   | alternatives: eindeutig / klar  <- CHECK
+
+## WORD: clearness
+[clearness:easy_to_understand] noun · B2
+  gloss: the quality of being easy to understand, see, or hear
+  definition: the quality of being easy to follow, see, or hear
+  example: I liked the clearness of her voice during the call.
+  tr: netlik   | alternatives: berraklık / açıklık
+  de: Klarheit   | alternatives: Deutlichkeit  <- CHECK
+
+## WORD: clerical
+[clerical:office_work] adjective · B2
+  gloss: relating to office work and routine paperwork
+  definition: connected with office work and the handling of routine papers
+  example: She spends most of her day on clerical tasks like filing.
+  tr: ofis işleriyle ilgili   | alternatives: büro işlerine ilişkin / idari
+  de: Büro  <- CHECK
+[clerical:religious_cleric] adjective · B2
+  gloss: relating to priests or religious clergy
+  definition: relating to priests or people who perform religious duties
+  example: He wore a clerical collar during the church service.
+  tr: ruhani   | alternatives: din adamlarına ait
+  de: geistlich   | alternatives: klerikal  <- CHECK
+
+## WORD: clerk
+[clerk:office_worker] noun · A2
+  gloss: a person who does office or administrative work
+  definition: a person who does office work, like keeping records or files
+  example: The clerk typed the letter and put it in the file.
+  tr: kâtip   | alternatives: büro memuru / memur
+  de: Büroangestellter   | alternatives: Angestellte / Sachbearbeiter  <- CHECK
+[clerk:shop_assistant] noun · A2
+  gloss: a person who serves customers in a shop
+  definition: a person in a shop who helps customers buy things
+  example: The clerk showed me where the bread was.
+  tr: tezgâhtar   | alternatives: satış görevlisi
+  de: Verkäufer  <- CHECK
+
+## WORD: clever
+[clever:intelligent] adjective · A1
+  gloss: able to learn and understand things quickly
+  definition: quick to learn and understand things
+  example: My clever sister solved the puzzle before dinner.
+  tr: zeki   | alternatives: akıllı
+  de: klug   | alternatives: intelligent / schlau  <- CHECK
+[clever:ingenious] adjective · B1
+  gloss: skilful and original in design or idea
+  definition: showing an unusual and useful way to solve a problem
+  example: The clever design lets this chair fold flat.
+  tr: zekice   | alternatives: yaratıcı / akıllıca / dahice
+  de: raffiniert   | alternatives: clever  <- CHECK
+
+## WORD: click
+[click:press_button] verb · A2
+  gloss: to press a button or switch, especially on a computer
+  definition: to press a button or switch, especially on a computer
+  example: Click the green button to save your work.
+  tr: tıklamak   | alternatives: basmak
+  de: klicken   | alternatives: anklicken  <- CHECK
+[click:make_sharp_sound] verb · B1
+  gloss: to make a short, sharp sound
+  definition: to make a short, sharp sound like a small switch
+  example: The lock clicked when I turned the key.
+  tr: tık etmek   | alternatives: tıkırdamak
+  de: klicken  <- CHECK
+[click:short_sound] noun · B1
+  gloss: a short, sharp sound
+  definition: a brief, sharp noise, often made by a small object
+  example: I heard a click as the door lock turned.
+  tr: tık   | alternatives: klik / tıkırtı
+  de: Klicken   | alternatives: Klick  <- CHECK
+[click:mouse_press] noun · B1
+  gloss: an action of pressing a mouse button
+  definition: the action of pressing a mouse button once
+  example: One click took me to the next page.
+  tr: tıklama
+  de: Klick  <- CHECK
+
+## WORD: client
+[client:customer] noun · B2
+  gloss: a person who pays a business for goods or services
+  definition: a person who pays a company for its services
+  example: The lawyer met with her client to discuss the new contract.
+  tr: müşteri
+  de: Kunde   | alternatives: Klient  <- CHECK
+
+## WORD: cliff
+[cliff:steep_rock_face] noun · B1
+  gloss: a high steep face of rock, often by the sea
+  definition: a high, steep wall of stone, often beside the sea
+  example: We stopped to watch the waves below the cliff.
+  tr: uçurum   | alternatives: yar
+  de: Klippe   | alternatives: Felswand  <- CHECK
+
+## WORD: climate
+[climate:weather_conditions] noun · B1
+  gloss: the usual weather conditions in an area over a long period
+  definition: the usual weather conditions in a place over many years
+  example: The climate here is warm and dry all year.
+  tr: iklim
+  de: Klima  <- CHECK
+[climate:general_atmosphere] noun · B2
+  gloss: the general mood or conditions in a place, group, or situation
+  definition: the general mood or feeling among a group of people
+  example: The climate at work improved after the new manager arrived.
+  tr: ortam   | alternatives: hava
+  de: Klima   | alternatives: Atmosphäre / Stimmung  <- CHECK
+
+## WORD: climb
+[climb:go_up] verb · A2
+  gloss: to move upward, often using hands and feet
+  definition: to move upward using your hands and feet
+  example: We climb the steep rocks to reach the cabin.
+  tr: tırmanmak   | alternatives: çıkmak
+  de: klettern   | alternatives: steigen  <- CHECK
+[climb:rise_increase] noun · B2
+  gloss: to rise or increase in amount or level
+  definition: a rise in amount, level, or value over time
+  example: The climb in fuel prices worried many drivers last year.
+  tr: artış   | alternatives: yükseliş
+  de: Anstieg   | alternatives: Zunahme  <- CHECK
+
+## WORD: climber
+[climber:person_who_climbs] noun · B1
+  gloss: a person who climbs mountains, rocks, or other difficult surfaces
+  definition: a person who goes up mountains or steep rocks, often as a sport
+  example: The climber checked her ropes before starting the long route.
+  tr: tırmanıcı   | alternatives: dağcı
+  de: Kletterer   | alternatives: Bergsteiger  <- CHECK
+[climber:climbing_plant] noun · B1
+  gloss: a plant that grows upward by attaching itself to a support
+  definition: a plant that grows up walls or poles by holding on to them
+  example: The climber on our garden wall is full of pink flowers.
+  tr: sarmaşık   | alternatives: tırmanıcı bitki
+  de: Kletterpflanze  <- CHECK
+
+## WORD: climbing
+[climbing:sport_activity] noun · A2
+  gloss: the sport or activity of going up rocks or mountains
+  definition: a sport where people go up rocks or mountains
+  example: My brother loves climbing in the mountains every summer.
+  tr: tırmanış   | alternatives: tırmanma
+  de: Klettern   | alternatives: Bergsteigen  <- CHECK
+
+## WORD: cling
+[cling:hold_tightly] verb · B1
+  gloss: to hold on to something or someone tightly
+  definition: to hold on to something or someone very tightly
+  example: The little girl clung to her father's hand in the crowd.
+  tr: sıkıca tutunmak   | alternatives: tutunmak / yapışmak
+  de: sich festklammern   | alternatives: sich klammern / sich festhalten  <- CHECK
+[cling:stay_close] verb · B2
+  gloss: to stay very close to someone for comfort or support
+  definition: to stay very near a person because you need comfort or safety
+  example: The frightened child clung to her father during the storm.
+  tr: sokulmak   | alternatives: sarılmak
+  de: sich klammern  <- CHECK
+
+## WORD: clinic
+[clinic:medical_facility] noun · B1
+  gloss: a place where people receive medical treatment or advice
+  definition: a place where people go for help with health problems
+  example: She went to the clinic after hurting her ankle.
+  tr: klinik
+  de: Klinik   | alternatives: Praxis  <- CHECK
+[clinic:teaching_session] noun · B2
+  gloss: a session where a group is taught or given advice
+  definition: a meeting where a small group is taught or given advice
+  example: She attended a writing clinic to improve her short stories.
+  tr: atölye
+  de: Workshop   | alternatives: Seminar / Kurs  <- CHECK
+
+## WORD: clinical
+[clinical:medical_treatment] adjective · C1
+  gloss: relating to the examination and treatment of patients
+  definition: relating to the examination and treatment of patients
+  example: The drug is now in the final stage of clinical testing.
+  tr: klinik
+  de: klinisch  <- CHECK
+[clinical:without_emotion] adjective · B2
+  gloss: calm and objective, showing little emotion or personal warmth
+  definition: calm and factual, with little feeling or friendliness
+  example: His clinical response to the news upset his friends.
+  tr: duygusuz   | alternatives: soğuk / nesnel
+  de: nüchtern   | alternatives: sachlich  <- CHECK
+
+## WORD: clip
+[clip:fastener] noun · B1
+  gloss: a small object that holds things together or in place
+  definition: a small object that holds things together or in place
+  example: She fastened the papers together with a metal clip.
+  tr: ataş   | alternatives: klips
+  de: Klammer   | alternatives: Clip  <- CHECK
+[clip:media_segment] noun · B1
+  gloss: a short section of a film, video, or audio recording
+  definition: a short piece taken from a longer film or recording
+  example: She showed us a funny clip from the movie.
+  tr: klip
+  de: Ausschnitt   | alternatives: Clip  <- CHECK
+
+## WORD: cloak
+[cloak:outer_garment] noun · C1
+  gloss: a loose outer garment worn over other clothes
+  definition: a loose piece of clothing worn over your clothes outdoors
+  example: She pulled her cloak tighter as the wind swept across the hill.
+  tr: pelerin
+  de: Umhang   | alternatives: Mantel / Cape  <- CHECK
+[cloak:conceal] verb · C1
+  gloss: to hide or disguise something
+  definition: to make something difficult to see or understand by hiding it
+  example: He cloaks his doubts with a confident smile.
+  tr: gizlemek   | alternatives: saklamak / örtmek
+  de: verbergen   | alternatives: verschleiern  <- CHECK
+
+## WORD: clock
+[clock:time_device] noun · A1
+  gloss: a device that shows the time
+  definition: a device that shows the time, often on a wall
+  example: The clock in the kitchen is five minutes fast.
+  tr: saat
+  de: Uhr  <- CHECK
+
+## WORD: clog
+[clog:block_passage] verb · B2
+  gloss: to block or become blocked so nothing can pass through
+  definition: to block something so that nothing can pass through
+  example: Leaves clog the drain every autumn and cause flooding.
+  tr: tıkamak
+  de: verstopfen   | alternatives: blockieren  <- CHECK
+
+## WORD: clone
+[clone:make_genetic_copy] verb · B2
+  gloss: to make an exact genetic copy of a living thing
+  definition: to produce a living thing with the same genetic information as another
+  example: Scientists cloned the sheep in a carefully controlled laboratory.
+  tr: klonlamak   | alternatives: kopyalamak
+  de: klonen  <- CHECK
+[clone:copy_imitate] verb · B2
+  gloss: to copy something exactly, especially data or a device
+  definition: to make an exact copy of data or a device
+  example: The technician will clone the hard drive before the upgrade.
+  tr: kopyalamak   | alternatives: klonlamak
+  de: klonen   | alternatives: kopieren  <- CHECK
+
+## WORD: close
+[close:nearby] adjective · A2
+  gloss: only a short distance away
+  definition: only a short distance away from someone or something
+  example: The school is close to our house, so we walk there.
+  tr: yakın
+  de: nah   | alternatives: in der Nähe  <- CHECK
+[close:shut] verb · A1
+  gloss: to shut something, or to become shut
+  definition: to move something so it is not open, or to become not open
+  example: Please close the door quietly when you leave.
+  tr: kapatmak
+  de: schließen   | alternatives: zumachen  <- CHECK
+[close:intimate] adjective · B1
+  gloss: knowing someone very well and liking them
+  definition: having a strong friendship with someone you know well
+  example: We became close after working together for a year.
+  tr: yakın   | alternatives: samimi
+  de: eng  <- CHECK
+
+## WORD: closed
+[closed:not_open] adjective · A1
+  gloss: not open; shut, so you cannot go in or through
+  definition: shut so people cannot enter or pass through
+  example: The gate is closed, so we must use the other entrance.
+  tr: kapalı
+  de: geschlossen   | alternatives: zu  <- CHECK
+
+## WORD: closely
+[closely:in_close_relation] adverb · B1
+  gloss: in a near or intimate way, with little distance or difference
+  definition: in a way that shows a strong personal connection
+  example: The two families are closely related.
+  tr: yakından
+  de: eng   | alternatives: nahe  <- CHECK
+[closely:carefully] adverb · B1
+  gloss: with careful attention, examining something in detail
+  definition: with careful attention to small details
+  example: The doctor examined the X-ray closely for any problems.
+  tr: dikkatle   | alternatives: dikkatlice / yakından
+  de: genau   | alternatives: sorgfältig  <- CHECK
+
+## WORD: closer
+[closer:final_part] noun · B2
+  gloss: the last part of a performance or event
+  definition: the last act or piece that ends a show or event
+  example: The band saved their most famous song for the closer.
+  tr: kapanış   | alternatives: final
+  de: Finale   | alternatives: Schlussnummer / Abschluss  <- CHECK
+
+## WORD: closet
+[closet:storage_cupboard] noun · A2
+  gloss: a small cupboard for clothes or other things
+  definition: a small space with a door for keeping clothes or other things
+  example: Please put your shoes in the closet by the door.
+  tr: dolap
+  de: Schrank   | alternatives: Wandschrank  <- CHECK
+
+## WORD: closing
+[closing:final] adjective · B2
+  gloss: happening at the end of an event, period, or activity
+  definition: happening at the end of an event or period
+  example: The speaker thanked everyone during her closing remarks.
+  tr: son   | alternatives: kapanış
+  de: abschließend   | alternatives: Schluss-  <- CHECK
+[closing:act_of_ending_or_shutting] noun · C1
+  gloss: the act of ending something or shutting it
+  definition: the act of bringing something to an end or shutting it down
+  example: The closing of the factory left many people without jobs.
+  tr: kapatma   | alternatives: kapanış
+  de: Schließung   | alternatives: Beendigung  <- CHECK
+
+## WORD: closure
+[closure:shutting_down] noun · B2
+  gloss: the permanent shutting of a business, school, or road
+  definition: the permanent ending of a business, school, or road's operation
+  example: The factory closure left many workers looking for jobs.
+  tr: kapanma   | alternatives: kapatılma / kapanış
+  de: Schließung   | alternatives: Stilllegung  <- CHECK
+[closure:emotional_resolution] noun · B2
+  gloss: a feeling of emotional resolution after a difficult experience
+  definition: a feeling that a painful experience is finished and can be left behind
+  example: After the final meeting, she finally found closure and moved on.
+  tr: iç huzur   | alternatives: huzur
+  de: innerer Abschluss   | alternatives: Abschluss  <- CHECK
+
+## WORD: cloth
+[cloth:fabric_material] noun · A1
+  gloss: material made from cotton, wool, etc., used for clothes
+  definition: material made from cotton or wool, used to make things
+  example: She bought some cloth to make a dress.
+  tr: kumaş
+  de: Stoff   | alternatives: Gewebe  <- CHECK
+[cloth:piece_for_cleaning] noun · A2
+  gloss: a small piece of fabric used for cleaning or wiping
+  definition: a small piece of material used for wiping things
+  example: She wiped the table with a wet cloth.
+  tr: bez
+  de: Lappen   | alternatives: Tuch  <- CHECK
+
+## WORD: clothe
+[clothe:dress_someone] verb · C1
+  gloss: to put clothes on someone or provide them with clothes
+  definition: to put garments on someone or provide garments for them to wear
+  example: The charity works to clothe families after the flood.
+  tr: giydirmek
+  de: einkleiden   | alternatives: kleiden  <- CHECK
+
+## WORD: clothes
+[clothes:garments] noun · A1
+  gloss: things you wear, such as shirts, trousers and dresses
+  definition: things people wear to cover their bodies
+  example: I packed warm clothes for our trip to the mountains.
+  tr: giysi   | alternatives: kıyafet
+  de: Kleidung  <- CHECK
+
+## WORD: clothing
+[clothing:garments_collectively] noun · A2
+  gloss: the things people wear, such as shirts and trousers
+  definition: things people wear on their bodies
+  example: Please pack enough clothing for the whole trip.
+  tr: giysi   | alternatives: kıyafet
+  de: Kleidung   | alternatives: Kleidungsstücke  <- CHECK
+
+## WORD: cloud
+[cloud:in_sky] noun · A1
+  gloss: a white or grey mass of water drops in the sky
+  definition: a white or gray mass of water drops in the sky
+  example: Dark clouds covered the sky before the rain started.
+  tr: bulut
+  de: Wolke  <- CHECK
+[cloud:computing_storage] noun · B1
+  gloss: remote servers used to store data or run software
+  definition: online servers where you can store files or use programs
+  example: I saved the photos to the cloud before traveling.
+  tr: bulut
+  de: Cloud  <- CHECK
+
+## WORD: cloudy
+[cloudy:overcast_sky] adjective · A1
+  gloss: covered with clouds; not clear or sunny
+  definition: when the sky is gray and the sun is hidden
+  example: It is cloudy today, so take your umbrella.
+  tr: bulutlu
+  de: bewölkt   | alternatives: wolkig  <- CHECK
+[cloudy:not_transparent] adjective · B1
+  gloss: not clear or transparent, especially of a liquid
+  definition: not clear, usually because small pieces are floating in it
+  example: The water in the pond looked cloudy and full of dirt.
+  tr: bulanık
+  de: trüb   | alternatives: undurchsichtig / milchig  <- CHECK
+
+## WORD: clown
+[clown:circus_performer] noun · A2
+  gloss: a performer who entertains people with jokes, costumes, and silly behavior
+  definition: a person who makes people laugh at a circus with funny clothes and actions
+  example: The clown waved to the children from the small stage.
+  tr: palyaço
+  de: Clown  <- CHECK
+[clown:foolish_person] noun · B1
+  gloss: a person who behaves in a silly or foolish way
+  definition: a person who acts in a silly or foolish way
+  example: Stop acting like a clown and take this seriously.
+  tr: soytarı
+  de: Dummkopf   | alternatives: Clown / Trottel / Narr  <- CHECK
+
+## WORD: club
+[club:organization] noun · A1
+  gloss: a group of people who meet to share an activity
+  definition: a group that meets regularly to enjoy the same activity
+  example: I joined the chess club at my school.
+  tr: kulüp   | alternatives: dernek
+  de: Verein   | alternatives: Club  <- CHECK
+[club:weapon] noun · B1
+  gloss: a heavy stick used as a weapon
+  definition: a heavy stick used to hit someone or protect yourself
+  example: The guard carried a wooden club during the night patrol.
+  tr: sopa
+  de: Keule   | alternatives: Knüppel  <- CHECK
+[club:nightclub] noun · A2
+  gloss: a place where people go to dance and drink at night
+  definition: a place where people dance and drink at night
+  example: We went to a club and danced until two in the morning.
+  tr: gece kulübü   | alternatives: kulüp
+  de: Club   | alternatives: Nachtclub / Diskothek  <- CHECK
+
+## WORD: clue
+[clue:hint_information] noun · A2
+  gloss: a piece of information that helps solve a problem or mystery
+  definition: a small piece of information that helps you find an answer
+  example: The police found an important clue near the broken window.
+  tr: ipucu
+  de: Hinweis   | alternatives: Anhaltspunkt  <- CHECK
+
+## WORD: clumsy
+[clumsy:awkward_movement] adjective · B2
+  gloss: moving or done in an awkward, ungraceful way
+  definition: moving in a way that is not smooth or controlled
+  example: He made a clumsy turn and nearly knocked over the lamp.
+  tr: sakar   | alternatives: beceriksiz / hantal
+  de: ungeschickt   | alternatives: tollpatschig  <- CHECK
+[clumsy:tactless] adjective · B2
+  gloss: said or done without skill or tact, causing offence
+  definition: said or done in a way that upsets people without meaning to
+  example: His clumsy remark about her weight upset everyone at dinner.
+  tr: patavatsız   | alternatives: düşüncesiz
+  de: taktlos   | alternatives: ungeschickt  <- CHECK
+
+## WORD: cluster
+[cluster:group_of_things] noun · C1
+  gloss: a small group of similar things or people close together
+  definition: a small number of similar things or people gathered close together
+  example: A cluster of bright stars shone above the dark hills.
+  tr: küme   | alternatives: grup
+  de: Gruppe   | alternatives: Ansammlung  <- CHECK
+[cluster:form_a_group] verb · C1
+  gloss: to come together or form a close group
+  definition: to gather closely together in a small group
+  example: The fans clustered around the singer after the show.
+  tr: toplanmak   | alternatives: kümeleşmek
+  de: sich scharen   | alternatives: sich versammeln  <- CHECK
+
+## WORD: clutch
+[clutch:hold_tightly] verb · B2
+  gloss: to hold something tightly
+  definition: to grip something very firmly with your hands
+  example: She clutched the railing as the boat rocked.
+  tr: sıkıca tutmak   | alternatives: sımsıkı tutmak / kavramak
+  de: festhalten   | alternatives: umklammern  <- CHECK
+[clutch:vehicle_clutch] noun · B1
+  gloss: a vehicle device or pedal that connects and disconnects the engine and wheels
+  definition: a pedal you press to change gears in a car
+  example: Press the clutch before you change gear.
+  tr: debriyaj
+  de: Kupplung  <- CHECK
+[clutch:small_handbag] noun · C1
+  gloss: a small handbag without handles, held in the hand
+  definition: a small bag with no handles that you hold in your hand
+  example: She took a silver clutch to the party.
+  tr: portföy   | alternatives: el çantası
+  de: Clutch   | alternatives: Abendtasche  <- CHECK
+
+## WORD: coach
+[coach:trainer] noun · A1
+  gloss: a person who trains a sports team or players
+  definition: a person who helps a sports team get better at playing
+  example: Our coach gave us new drills before the match.
+  tr: antrenör
+  de: Trainer  <- CHECK
+[coach:long_distance_bus] noun · A2
+  gloss: a comfortable bus for long journeys between towns
+  definition: a large comfortable vehicle that carries people between distant towns
+  example: We took a coach from London to Edinburgh last weekend.
+  tr: otobüs   | alternatives: şehirlerarası otobüs / uzun yol otobüsü
+  de: Fernbus   | alternatives: Reisebus  <- CHECK
+[coach:private_tutor] noun · B1
+  gloss: a person who teaches a student privately
+  definition: a person who gives one student extra lessons outside school
+  example: I meet my coach twice a week to study math.
+  tr: özel öğretmen
+  de: Nachhilfelehrer   | alternatives: Tutor / Privatlehrer  <- CHECK
+[coach:train_someone] verb · B2
+  gloss: to teach or train someone in a skill
+  definition: to help someone improve at a skill through practice and advice
+  example: She coached me before my first job interview.
+  tr: eğitmek   | alternatives: yetiştirmek / çalıştırmak
+  de: coachen   | alternatives: trainieren / schulen  <- CHECK
+
+## WORD: coaching
+[coaching:guided_training] noun · B2
+  gloss: instruction and guidance to help someone improve skills or performance
+  definition: practical instruction and advice to help someone perform better
+  example: She received coaching before her first job interview.
+  tr: koçluk   | alternatives: eğitim
+  de: Coaching   | alternatives: Anleitung  <- CHECK
+
+## WORD: coal
+[coal:black_fuel] noun · B1
+  gloss: a hard black substance burned to produce heat or power
+  definition: a hard black material dug from the ground and burned for heat
+  example: The old train used coal to make steam for its engine.
+  tr: kömür
+  de: Kohle  <- CHECK
+
+## WORD: coalition
+[coalition:political_alliance] noun · B2
+  gloss: a government formed by two or more political parties together
+  definition: a government formed by two or more parties working together
+  example: The two parties formed a coalition after the election.
+  tr: koalisyon
+  de: Koalition  <- CHECK
+[coalition:group_alliance] noun · B2
+  gloss: a temporary union of groups or people for a shared aim
+  definition: a temporary group of people or organizations working toward the same goal
+  example: Several local groups formed a coalition to clean the river.
+  tr: koalisyon   | alternatives: ittifak
+  de: Bündnis   | alternatives: Koalition  <- CHECK
+
+## WORD: coarse
+[coarse:rough_texture] adjective · B2
+  gloss: rough and not smooth to touch, often made of large pieces
+  definition: having a surface with large, uneven grains
+  example: The coarse sand scratched my feet as we walked along the beach.
+  tr: kaba   | alternatives: pürüzlü / iri taneli
+  de: grob   | alternatives: rau  <- CHECK
+[coarse:rude_offensive] adjective · B2
+  gloss: rude, offensive, or vulgar in language or behavior
+  definition: rude and offensive in the way someone speaks or behaves
+  example: His coarse jokes made everyone at the table uncomfortable.
+  tr: kaba
+  de: derb   | alternatives: grob / vulgär  <- CHECK
+
+## WORD: coast
+[coast:land_by_sea] noun · A2
+  gloss: the land beside the sea
+  definition: the land next to the sea
+  example: We drove along the coast and stopped to swim.
+  tr: kıyı   | alternatives: sahil
+  de: Küste  <- CHECK
+[coast:move_without_power] verb · B1
+  gloss: to move smoothly without power or effort, especially in a vehicle
+  definition: to move easily without using power or effort
+  example: The car coasted down the hill with the engine off.
+  tr: süzülmek
+  de: rollen   | alternatives: gleiten / ausrollen  <- CHECK
+
+## WORD: coastal
+[coastal:relating_to_coast] adjective · B1
+  gloss: relating to or near the coast or seashore
+  definition: relating to the land beside the sea
+  example: We stayed in a small coastal town last summer.
+  tr: kıyı   | alternatives: sahil
+  de: Küsten-   | alternatives: küstennah  <- CHECK
+
+## WORD: coastline
+[coastline:coastline] noun · B2
+  gloss: the land along the edge of the sea
+  definition: the area of land that borders the sea
+  example: We followed the coastline until we reached the fishing village.
+  tr: kıyı şeridi   | alternatives: sahil şeridi / kıyı
+  de: Küste   | alternatives: Küstenlinie  <- CHECK
+
+## WORD: coat
+[coat:outer_garment] noun · A1
+  gloss: a piece of clothing worn over other clothes for warmth
+  definition: a warm piece of clothing you wear over other clothes
+  example: Put on your coat; it is cold outside.
+  tr: mont   | alternatives: palto / kaban
+  de: Mantel  <- CHECK
+[coat:animal_fur] noun · B1
+  gloss: the fur or hair covering an animal's body
+  definition: the soft hair or fur that covers an animal's body
+  example: The dog's coat is thick and shiny after its bath.
+  tr: tüy   | alternatives: kürk
+  de: Fell   | alternatives: Behaarung  <- CHECK
+[coat:layer_covering] noun · B1
+  gloss: a layer of paint or other substance covering a surface
+  definition: a layer of paint or another substance spread over a surface
+  example: The old wall needs a fresh coat of white paint.
+  tr: kat   | alternatives: katman / tabaka
+  de: Schicht   | alternatives: Anstrich / Lage  <- CHECK
+
+## WORD: coating
+[coating:covering_layer] noun · C1
+  gloss: a thin layer of a substance covering a surface
+  definition: a thin film of material on the outside of something
+  example: The pan's coating began to peel after years of use.
+  tr: kaplama
+  de: Beschichtung   | alternatives: Überzug  <- CHECK
+
+## WORD: cockroach
+[cockroach:insect] noun · B1
+  gloss: a flat brown insect that lives in dirty places
+  definition: a flat brown insect often found in dark, unclean places
+  example: We found a cockroach near the kitchen sink last night.
+  tr: hamamböceği
+  de: Kakerlake   | alternatives: Schabe  <- CHECK
+
+## WORD: cocktail
+[cocktail:mixed_alcoholic_drink] noun · B2
+  gloss: an alcoholic drink made by mixing several drinks
+  definition: a drink with alcohol mixed with other drinks or juices
+  example: She ordered a cocktail with orange juice at the bar.
+  tr: kokteyl
+  de: Cocktail  <- CHECK
+[cocktail:mixture_of_things] noun · B2
+  gloss: a mixture of different things or substances
+  definition: a mixture of several different things or substances
+  example: The recipe uses a cocktail of spices and herbs.
+  tr: karışım
+  de: Mischung   | alternatives: Gemisch  <- CHECK
+
+## WORD: cocoa
+[cocoa:brown_powder] noun · B1
+  gloss: brown powder made from cacao seeds, used in drinks and food
+  definition: a brown powder from tropical seeds, used in drinks and baking
+  example: She added cocoa to the cake mixture before baking.
+  tr: kakao
+  de: Kakao  <- CHECK
+
+## WORD: coconut
+[coconut:fruit] noun · B2
+  gloss: a large brown tropical fruit with hard shell and white flesh
+  definition: a large tropical fruit with a hard brown shell and white flesh
+  example: She added fresh coconut to the rice before serving.
+  tr: hindistan cevizi
+  de: Kokosnuss  <- CHECK
+
+## WORD: cod
+[cod:fish] noun · B1
+  gloss: a large sea fish eaten as food
+  definition: a large fish that lives in the sea and is eaten as food
+  example: We had cod with potatoes for dinner last night.
+  tr: morina
+  de: Kabeljau   | alternatives: Dorsch  <- CHECK
+
+## WORD: code
+[code:secret_message_code] noun · A2
+  gloss: a system of symbols used to hide the meaning of a message
+  definition: a secret way of writing that hides what a message means
+  example: The spy wrote the message in a secret code.
+  tr: şifre   | alternatives: kod
+  de: Geheimcode   | alternatives: Geheimschrift / Code  <- CHECK
+[code:identification_code] noun · A2
+  gloss: a set of letters or numbers used to identify something
+  definition: a set of letters or numbers used to recognize or find something
+  example: Please enter the code on your ticket at the door.
+  tr: kod
+  de: Code   | alternatives: Kennnummer  <- CHECK
+[code:computer_code] noun · B1
+  gloss: instructions written in a programming language for a computer
+  definition: instructions written in a special language that tell a computer what to do
+  example: She checked the code before running the program.
+  tr: kod
+  de: Code   | alternatives: Programmcode  <- CHECK
+
+## WORD: coffee
+[coffee:drink] noun · A1
+  gloss: a hot drink made from roasted ground beans
+  definition: a hot, dark drink made from beans
+  example: I usually drink coffee after breakfast.
+  tr: kahve
+  de: Kaffee  <- CHECK
+
+## WORD: coffin
+[coffin:burial_coffin] noun · B1
+  gloss: a box in which a dead person is placed for burial
+  definition: a box used to carry a dead person to a burial place
+  example: The family placed flowers beside the coffin before the service.
+  tr: tabut
+  de: Sarg  <- CHECK
+
+## WORD: cognitive
+[cognitive:mental_processes] adjective · C1
+  gloss: relating to thinking, learning, and understanding
+  definition: relating to the ways people think, learn, and understand
+  example: The study examined cognitive changes after several weeks of training.
+  tr: bilişsel   | alternatives: zihinsel
+  de: kognitiv   | alternatives: geistig  <- CHECK
+
+## WORD: coherence
+[coherence:logical_coherence] noun · B2
+  gloss: the quality of being logical, clear, and consistently connected
+  definition: the quality of being clear, logical and well connected
+  example: Her essay lacks coherence because the ideas jump around.
+  tr: tutarlılık
+  de: Kohärenz   | alternatives: Zusammenhang  <- CHECK
+
+## WORD: coherent
+[coherent:logically_consistent] adjective · B2
+  gloss: clear and logical; easy to understand because ideas connect well
+  definition: easy to understand because its ideas fit together in a sensible way
+  example: The speaker gave a coherent answer during the interview.
+  tr: tutarlı   | alternatives: mantıklı / anlaşılır
+  de: schlüssig   | alternatives: zusammenhängend / logisch  <- CHECK
+
+## WORD: coil
+[coil:spiral_shape] noun · B2
+  gloss: a length of rope or wire wound into a series of circles
+  definition: a series of circles made by winding a long, flexible object around itself
+  example: She packed the rope neatly into a coil before storing it.
+  tr: kangal   | alternatives: sarmal / halka
+  de: Rolle   | alternatives: Spule  <- CHECK
+[coil:wind_into_circles] verb · B2
+  gloss: to wind something into a series of circles
+  definition: to wrap something around itself in a series of loops
+  example: She coiled the garden hose neatly beside the shed.
+  tr: dolamak   | alternatives: sarmak / kıvırmak
+  de: aufwickeln   | alternatives: zusammenrollen / aufrollen  <- CHECK
+
+## WORD: coin
+[coin:metal_money] noun · A2
+  gloss: a small flat piece of metal used as money
+  definition: a small, flat piece of metal used to pay for things
+  example: I found a coin under the sofa this morning.
+  tr: madeni para
+  de: Münze  <- CHECK
+
+## WORD: coincide
+[coincide:happen_together] verb · B2
+  gloss: to happen at the same time as something else
+  definition: to happen at the same time as another event
+  example: Our holidays coincide this year, so we can travel together.
+  tr: aynı zamana denk gelmek   | alternatives: çakışmak
+  de: zusammenfallen  <- CHECK
+[coincide:be_same] verb · B2
+  gloss: to be the same or very similar to something else
+  definition: to be the same as or very like another thing
+  example: Her opinion on the matter coincides with mine.
+  tr: örtüşmek   | alternatives: uyuşmak / aynı olmak
+  de: übereinstimmen  <- CHECK
+
+## WORD: coincidence
+[coincidence:chance_occurrence] noun · B2
+  gloss: two or more events happening together by chance
+  definition: a situation where two things happen together by chance
+  example: By pure coincidence, we both chose the same restaurant.
+  tr: tesadüf   | alternatives: rastlantı
+  de: Zufall   | alternatives: Zusammentreffen  <- CHECK
+
+## WORD: coke
+[coke:soft_drink] noun · A1
+  gloss: a sweet fizzy drink, especially cola
+  definition: a sweet drink with bubbles, often dark brown
+  example: Would you like a coke with your lunch?
+  tr: kola
+  de: Cola  <- CHECK
+
+## WORD: cola
+[cola:cola_drink] noun · A2
+  gloss: a sweet, dark fizzy drink, often flavoured with kola nuts
+  definition: a sweet, dark, fizzy drink
+  example: Would you like a cola with your sandwich?
+  tr: kola
+  de: Cola  <- CHECK
+
+## WORD: cold
+[cold:low_temperature] adjective · A1
+  gloss: having or causing a low temperature; not warm
+  definition: not warm; at a low temperature
+  example: Put on a jacket because it is cold outside.
+  tr: soğuk
+  de: kalt  <- CHECK
+[cold:common_cold] noun · A2
+  gloss: a common illness affecting the nose and throat
+  definition: an illness that often causes a runny nose and sore throat
+  example: I stayed home because I had a bad cold.
+  tr: soğuk algınlığı   | alternatives: nezle
+  de: Erkältung  <- CHECK
+
+## WORD: collaborate
+[collaborate:work_together] verb · C1
+  gloss: to work together with others on a shared task
+  definition: to join with other people to produce something or achieve a goal
+  example: The two departments collaborated on the annual report.
+  tr: iş birliği yapmak   | alternatives: birlikte çalışmak
+  de: zusammenarbeiten   | alternatives: kooperieren  <- CHECK
+
+## WORD: collaboration
+[collaboration:working_together] noun · C1
+  gloss: the act of working together with others on something
+  definition: the act of working with other people to achieve something
+  example: The project succeeded thanks to close collaboration between the two teams.
+  tr: iş birliği   | alternatives: ortak çalışma
+  de: Zusammenarbeit   | alternatives: Kooperation  <- CHECK
+[collaboration:joint_creation] noun · C1
+  gloss: a work created by two or more people working together
+  definition: a piece of work that two or more people made together
+  example: The album was a collaboration between the singer and a famous pianist.
+  tr: ortak çalışma   | alternatives: iş birliği
+  de: Gemeinschaftswerk   | alternatives: Gemeinschaftsarbeit  <- CHECK
+[collaboration:assisting_enemy] noun · C1
+  gloss: the act of helping an enemy or opposing group
+  definition: the act of giving help to an enemy or opposing side
+  example: He was arrested for collaboration with the occupying forces.
+  tr: iş birlikçilik
+  de: Kollaboration  <- CHECK
+
+## WORD: collapse
+[collapse:fall_down] verb · B2
+  gloss: to fall down suddenly, or to break apart
+  definition: to suddenly fall down or stop working completely
+  example: The old bridge may collapse if more trucks cross it.
+  tr: çökmek   | alternatives: yıkılmak
+  de: einstürzen   | alternatives: zusammenbrechen  <- CHECK
+[collapse:sudden_failure] noun · B1
+  gloss: a sudden failure or breakdown of something
+  definition: a sudden failure of a system, business or government
+  example: The collapse of the company left many people without jobs.
+  tr: çöküş   | alternatives: iflas
+  de: Zusammenbruch   | alternatives: Kollaps  <- CHECK
+[collapse:lose_consciousness] verb · B2
+  gloss: to fall down and become unconscious because of illness
+  definition: to suddenly fall and become unconscious because you are ill
+  example: After complaining of dizziness, she collapsed in the waiting room.
+  tr: bayılmak   | alternatives: kendinden geçmek
+  de: ohnmächtig werden   | alternatives: zusammenbrechen / das Bewusstsein verlieren  <- CHECK
+[collapse:fold_together] verb · B2
+  gloss: to fold something so it becomes flat and smaller
+  definition: to fold a piece of furniture so it takes up less space
+  example: We collapsed the folding table and carried it to the shed.
+  tr: katlamak   | alternatives: kapatmak
+  de: zusammenklappen   | alternatives: zusammenfalten  <- CHECK
+
+## WORD: collar
+[collar:clothing_part] noun · B1
+  gloss: the part of a shirt or coat around the neck
+  definition: the part of a shirt or coat that goes around your neck
+  example: He loosened his collar after a long day at work.
+  tr: yaka
+  de: Kragen  <- CHECK
+[collar:animal_neck_band] noun · A2
+  gloss: a band put around an animal's neck
+  definition: a band that goes around a pet's neck
+  example: The dog wore a red collar with a small bell.
+  tr: tasma
+  de: Halsband  <- CHECK
+
+## WORD: colleague
+[colleague:coworker] noun · B2
+  gloss: a person you work with, especially in a profession
+  definition: a person who works with you in the same job or profession
+  example: I asked a colleague to review the report before sending it.
+  tr: iş arkadaşı   | alternatives: meslektaş
+  de: Kollege  <- CHECK
+
+## WORD: collect
+[collect:gather_things] verb · A1
+  gloss: to bring things together from different places
+  definition: to bring things together from different places
+  example: She likes to collect shells on the beach.
+  tr: toplamak   | alternatives: biriktirmek
+  de: sammeln  <- CHECK
+[collect:pick_up_person] verb · A2
+  gloss: to go and get someone or something from a place
+  definition: to go to a place and bring someone or something back
+  example: I will collect my sister from the airport at six.
+  tr: almak   | alternatives: gidip almak / alıp getirmek
+  de: abholen  <- CHECK
+[collect:receive_payment] verb · A2
+  gloss: to receive money that is owed or agreed to be paid
+  definition: to get money that another person must pay you
+  example: The shop collects payment when the order arrives.
+  tr: tahsil etmek   | alternatives: almak
+  de: einziehen   | alternatives: kassieren / einnehmen  <- CHECK
+
+## WORD: collection
+[collection:group_of_things] noun · A1
+  gloss: a group of similar things gathered or owned together
+  definition: a group of similar things kept together
+  example: She showed me her collection of small stones.
+  tr: koleksiyon   | alternatives: birikim / derleme
+  de: Sammlung  <- CHECK
+[collection:act_of_collecting] noun · B1
+  gloss: the act of gathering things, information, or money
+  definition: the act of bringing things, information, or money together
+  example: The charity began a collection for families after the storm.
+  tr: toplama
+  de: Sammlung   | alternatives: Sammeln  <- CHECK
+
+## WORD: collective
+[collective:shared_by_group] adjective · C1
+  gloss: shared, done by, or relating to all members of a group
+  definition: shared by or involving all the people in a team or organization
+  example: The team made a collective decision after hearing everyone's views.
+  tr: ortak   | alternatives: kolektif
+  de: gemeinsam   | alternatives: kollektiv / gemeinschaftlich  <- CHECK
+
+## WORD: collector
+[collector:person_who_collects] noun · B2
+  gloss: a person who gathers and keeps objects of a particular kind
+  definition: a person who finds and keeps objects of one particular type
+  example: As a collector, she checks flea markets for rare postcards.
+  tr: koleksiyoncu
+  de: Sammler   | alternatives: Sammlerin  <- CHECK
+[collector:debt_collector] noun · B2
+  gloss: a person whose job is to obtain money owed
+  definition: a person whose job is to get back money that people owe
+  example: The collector called about the unpaid bill several times.
+  tr: tahsilatçı
+  de: Schuldeneintreiber   | alternatives: Inkassobeauftragter / Inkassomitarbeiter  <- CHECK
+
+## WORD: college
+[college:higher_education_institution] noun · A1
+  gloss: a place where students study after high school for a degree
+  definition: a place where students learn for a degree after finishing high school
+  example: He went to college and studied history for three years.
+  tr: üniversite
+  de: Hochschule   | alternatives: Universität  <- CHECK
+[college:further_education_school] noun · B1
+  gloss: a school for training after secondary school, not a university
+  definition: a place to study after high school, often for practical skills
+  example: She learned to be a nurse at the local college.
+  tr: yüksekokul   | alternatives: meslek yüksekokulu
+  de: Berufsfachschule   | alternatives: Fachschule / Berufsschule  <- CHECK
+
+## WORD: collide
+[collide:crash_together] verb · B1
+  gloss: to hit something or each other with force
+  definition: to hit something or each other with force
+  example: The two cars collided at the busy crossroads.
+  tr: çarpışmak
+  de: zusammenstoßen   | alternatives: kollidieren  <- CHECK
+[collide:conflict_clash] verb · B2
+  gloss: to be in strong disagreement or opposition
+  definition: to have opposing ideas or aims and be unable to agree
+  example: The coworkers collided over how to organize the event.
+  tr: çatışmak   | alternatives: ters düşmek
+  de: aneinandergeraten  <- CHECK
+
+## WORD: collision
+[collision:crash] noun · B1
+  gloss: an accident in which two vehicles hit each other
+  definition: an accident where two vehicles hit each other
+  example: The collision damaged both cars, but nobody was hurt.
+  tr: çarpışma   | alternatives: kaza
+  de: Zusammenstoß   | alternatives: Kollision / Unfall  <- CHECK
+[collision:conflict_clash] noun · B2
+  gloss: a strong disagreement or conflict between people or ideas
+  definition: a strong disagreement between people or opposing ideas
+  example: The collision of opinions made the meeting very tense.
+  tr: çatışma
+  de: Konflikt   | alternatives: Zusammenstoß / Aufeinandertreffen  <- CHECK
+
+## WORD: collocation
+[collocation:word_combination] noun · B2
+  gloss: a habitual combination of words that often occur together
+  definition: a pair or group of words that commonly appear together
+  example: Our teacher asked us to use this collocation in a sentence.
+  tr: eşdizim   | alternatives: sözcük birlikteliği
+  de: Wortverbindung   | alternatives: Kollokation / Wortkombination  <- CHECK
+
+## WORD: colon
+[colon:large_intestine] noun · B2
+  gloss: the lower part of the intestine that removes water from waste
+  definition: the lower part of the bowel that takes water from waste
+  example: The doctor said the cancer was in his colon.
+  tr: kalın bağırsak
+  de: Dickdarm  <- CHECK
+[colon:punctuation_mark] noun · B1
+  gloss: a punctuation mark used to introduce a list, explanation, or quotation
+  definition: a sign made of two dots, used before a list or explanation
+  example: There should be a colon after “Dear Sam” in this letter.
+  tr: iki nokta
+  de: Doppelpunkt  <- CHECK
+
+## WORD: colonial
+[colonial:relating_to_colony] adjective · B2
+  gloss: relating to colonies or the control of another territory
+  definition: connected with a country ruling a distant territory
+  example: The museum displayed colonial maps from the eighteenth century.
+  tr: sömürge   | alternatives: sömürgeci / kolonyal
+  de: kolonial  <- CHECK
+
+## WORD: colonization
+[colonization:settling_control] noun · C1
+  gloss: the act of taking control of another country and settling people there
+  definition: the act of taking over another land and sending people to live there
+  example: The museum tells the story of European colonization across the region.
+  tr: sömürgeleştirme   | alternatives: kolonileştirme
+  de: Kolonisierung  <- CHECK
+
+## WORD: colonize
+[colonize:settle_territory] verb · C1
+  gloss: to establish control over another country and settle people there
+  definition: to take control of another land and send people to live there
+  example: European powers sought to colonize distant lands for trade.
+  tr: sömürgeleştirmek   | alternatives: kolonileştirmek
+  de: kolonisieren  <- CHECK
+[colonize:live_in_group] verb · C1
+  gloss: to live and breed in a particular place, of animals or plants
+  definition: to settle and reproduce in a new area, as animals or plants do
+  example: These birds colonize the islands during the warmer months.
+  tr: yerleşmek
+  de: besiedeln  <- CHECK
+
+## WORD: colony
+[colony:territory_ruled] noun · C1
+  gloss: a country or area ruled by another country
+  definition: an area controlled by a government in another country
+  example: The colony gained independence after years of political change.
+  tr: sömürge
+  de: Kolonie  <- CHECK
+[colony:settlement_abroad] noun · C1
+  gloss: a settlement of people from one country in another land
+  definition: a community founded by people from one country in a distant land
+  example: The colony struggled to grow enough food during its first winter.
+  tr: koloni   | alternatives: yerleşim yeri
+  de: Kolonie   | alternatives: Siedlung / Niederlassung  <- CHECK
+
+## WORD: color
+[color:hue] noun · A1
+  gloss: the quality that makes something look red, blue, green, or another shade
+  definition: what you see when something is red, blue, green, or another shade
+  example: Which color should I use for the front door?
+  tr: renk
+  de: Farbe  <- CHECK
+[color:skin_tone] noun · B1
+  gloss: the natural shade of a person's skin, especially their face
+  definition: the natural shade of a person's skin, especially on the face
+  example: Her color looked better after she rested.
+  tr: ten rengi
+  de: Teint   | alternatives: Gesichtsfarbe / Hautfarbe  <- CHECK
+[color:add_color] verb · A1
+  gloss: to give something color, for example with paint or crayons
+  definition: to put paint or crayon on something to change how it looks
+  example: The children color the pictures with bright crayons.
+  tr: boyamak   | alternatives: renklendirmek
+  de: ausmalen   | alternatives: färben  <- CHECK
+
+## WORD: colorful
+[colorful:having_many_colours] adjective · A2
+  gloss: having many bright or different colours
+  definition: having many bright or different shades
+  example: Her garden is full of colorful flowers in spring.
+  tr: renkli
+  de: bunt   | alternatives: farbenfroh  <- CHECK
+[colorful:vivid_interesting] adjective · B1
+  gloss: interesting and full of variety, detail, or lively events
+  definition: full of interesting details and lively events
+  example: The guide told us colorful stories about life at sea.
+  tr: renkli   | alternatives: canlı
+  de: bunt   | alternatives: lebendig / abwechslungsreich  <- CHECK
+
+## WORD: column
+[column:vertical_support] noun · A2
+  gloss: a tall upright structure that supports a building
+  definition: a tall upright post that holds up part of a building
+  example: The old stone column supports the heavy roof.
+  tr: sütun
+  de: Säule   | alternatives: Pfeiler  <- CHECK
+[column:newspaper_column] noun · B1
+  gloss: a regular article or opinion piece in a newspaper or magazine
+  definition: a regular article in a newspaper or magazine, often giving opinions
+  example: She writes a weekly column about food for the local paper.
+  tr: köşe yazısı
+  de: Kolumne  <- CHECK
+
+## WORD: columnist
+[columnist:opinion_writer] noun · B1
+  gloss: a person who regularly writes articles for a newspaper or magazine
+  definition: a writer who regularly shares opinions in a newspaper or magazine
+  example: The columnist criticized the new plan in Sunday's paper.
+  tr: köşe yazarı   | alternatives: yazar
+  de: Kolumnist  <- CHECK
+
+## WORD: coma
+[coma:unconscious_state] noun · B2
+  gloss: a deep unconscious state caused by illness or injury
+  definition: a deep state of unconsciousness from which a person cannot be woken
+  example: After the accident, he was in a coma for three weeks.
+  tr: koma
+  de: Koma  <- CHECK
+
+## WORD: comb
+[comb:hair_tool] noun · A2
+  gloss: a toothed tool for arranging or untangling hair
+  definition: a tool with many thin teeth for making hair tidy
+  example: She used a comb to fix her messy hair.
+  tr: tarak
+  de: Kamm  <- CHECK
+[comb:tidy_hair] verb · A2
+  gloss: to arrange or untangle hair using a comb
+  definition: to make your hair neat and smooth with a special tool
+  example: She combed her wet hair before going to school.
+  tr: taramak
+  de: kämmen  <- CHECK
+
+## WORD: combat
+[combat:fighting_war] noun · C1
+  gloss: fighting, especially in a war
+  definition: active fighting between soldiers or armies, especially during a war
+  example: Many soldiers were wounded in close combat during the battle.
+  tr: çatışma   | alternatives: muharebe / savaş
+  de: Kampf   | alternatives: Gefecht  <- CHECK
+[combat:fight_against] verb · C1
+  gloss: to fight against or try to stop something bad
+  definition: to take strong action to fight against or stop something harmful
+  example: The government introduced new laws to combat rising pollution.
+  tr: mücadele etmek   | alternatives: karşı koymak
+  de: bekämpfen   | alternatives: vorgehen gegen  <- CHECK
+
+## WORD: combination
+[combination:mixture] noun · B1
+  gloss: two or more things joined or mixed together
+  definition: two or more things mixed or joined together
+  example: The dish uses a tasty combination of rice and beans.
+  tr: karışım   | alternatives: kombinasyon
+  de: Mischung   | alternatives: Kombination  <- CHECK
+[combination:number_lock_code] noun · B1
+  gloss: a series of numbers or letters that opens a lock
+  definition: a secret sequence of digits or letters used to open a lock
+  example: I forgot the combination, so I couldn't open my locker.
+  tr: şifre   | alternatives: kombinasyon
+  de: Zahlencode   | alternatives: Kombination  <- CHECK
+
+## WORD: combine
+[combine:join_together] verb · B1
+  gloss: to join two or more things together
+  definition: to put two or more things together to make one
+  example: Please combine the two lists into one document.
+  tr: birleştirmek   | alternatives: bir araya getirmek
+  de: zusammenführen   | alternatives: verbinden  <- CHECK
+[combine:mix_ingredients] verb · B1
+  gloss: to mix substances or ingredients together
+  definition: to mix two or more substances or ingredients together
+  example: Combine the flour and sugar in a large bowl.
+  tr: karıştırmak   | alternatives: birleştirmek
+  de: mischen   | alternatives: vermischen / zusammenmischen  <- CHECK
+
+## WORD: come
+[come:move_toward] verb · A1
+  gloss: to move or travel towards a place or person
+  definition: to move or travel towards a person or place
+  example: Come closer so you can see the picture.
+  tr: gelmek
+  de: kommen  <- CHECK
+[come:arrive] verb · A1
+  gloss: to arrive at or reach a place
+  definition: to reach a place after traveling there
+  example: What time does your train come?
+  tr: gelmek   | alternatives: varmak / ulaşmak
+  de: ankommen   | alternatives: eintreffen  <- CHECK
+[come:originate] verb · B1
+  gloss: to have a particular origin or source
+  definition: to have a particular place or thing as your source
+  example: Most of our coffee comes from farms in Brazil.
+  tr: gelmek   | alternatives: kaynaklanmak
+  de: stammen   | alternatives: kommen  <- CHECK
+[come:take_place] verb · B1
+  gloss: to happen or occur, especially at a particular time
+  definition: to happen or take place at a certain time
+  example: The day of the school concert will come sooner than we think.
+  tr: gelmek   | alternatives: gerçekleşmek
+  de: kommen   | alternatives: eintreten / stattfinden  <- CHECK
+
+## WORD: comeback
+[comeback:return_to_success] noun · B2
+  gloss: a return to success or popularity after a period of failure
+  definition: a period when someone becomes successful or popular again after difficulties
+  example: After years away from the charts, the singer made a comeback.
+  tr: geri dönüş   | alternatives: yeniden yükseliş
+  de: Comeback   | alternatives: Rückkehr  <- CHECK
+[comeback:clever_reply] noun · B2
+  gloss: a quick, clever reply to someone
+  definition: a quick, clever answer to something someone has said
+  example: When he teased her, she had a witty comeback ready.
+  tr: nükteli cevap   | alternatives: esprili cevap
+  de: schlagfertige Antwort   | alternatives: Erwiderung / Konter  <- CHECK
+
+## WORD: comedian
+[comedian:comedian_performer] noun · B1
+  gloss: a person who entertains people by telling jokes or performing comedy
+  definition: a person whose job is to make people laugh
+  example: The comedian told funny stories about his family.
+  tr: komedyen
+  de: Komiker  <- CHECK
+
+## WORD: comedy
+[comedy:comedy_entertainment] noun · B1
+  gloss: a play, film, or other entertainment intended to make people laugh
+  definition: a funny film, play, or show that makes people laugh
+  example: We watched a comedy last night and laughed a lot.
+  tr: komedi
+  de: Komödie  <- CHECK
+[comedy:humorous_quality] noun · B2
+  gloss: the quality of being funny and amusing
+  definition: the quality of being funny and making people laugh
+  example: The comedy in his performance kept the whole audience laughing.
+  tr: komiklik   | alternatives: mizah
+  de: Komik   | alternatives: Humor  <- CHECK
+
+## WORD: comet
+[comet:comet] noun · B1
+  gloss: an icy object that travels around the sun, often with a bright tail
+  definition: a ball of ice and dust that travels around the sun with a glowing tail
+  example: We watched a comet pass through the night sky.
+  tr: kuyruklu yıldız
+  de: Komet  <- CHECK
+
+## WORD: comfort
+[comfort:ease_and_wellbeing] noun · B1
+  gloss: a pleasant state of physical ease or freedom from distress
+  definition: a pleasant state of physical ease and freedom from worry
+  example: The new seats let passengers travel in comfort.
+  tr: rahatlık   | alternatives: konfor
+  de: Komfort   | alternatives: Bequemlichkeit  <- CHECK
+[comfort:consolation] noun · B1
+  gloss: help or words that make someone feel less sad or worried
+  definition: kind words or support that help someone feel less sad or worried
+  example: Her friends offered comfort after she lost her job.
+  tr: teselli
+  de: Trost   | alternatives: Zuspruch / Beistand  <- CHECK
+
+## WORD: comfortable
+[comfortable:at_ease] adjective · A2
+  gloss: physically or mentally relaxed and free from discomfort
+  definition: pleasant to wear or sit in, or feeling relaxed and free from pain
+  example: These shoes feel comfortable during our long walk.
+  tr: rahat   | alternatives: konforlu
+  de: bequem   | alternatives: angenehm / komfortabel  <- CHECK
+[comfortable:financially_secure] adjective · B2
+  gloss: having enough money to live well without financial worry
+  definition: having enough money for a good life without worrying about paying for things
+  example: My grandparents were not rich, but they were comfortable.
+  tr: hâli vakti yerinde   | alternatives: maddi durumu iyi / rahat
+  de: wohlhabend   | alternatives: gut situiert / finanziell abgesichert  <- CHECK
+
+## WORD: comfortably
+[comfortably:in_comfort] adverb · B2
+  gloss: in a physically relaxed and pleasant way
+  definition: in a relaxed and pleasant physical position or way
+  example: She sat comfortably in the soft armchair by the fire.
+  tr: rahatça   | alternatives: rahat bir şekilde
+  de: bequem   | alternatives: gemütlich  <- CHECK
+[comfortably:with_ease] adverb · B2
+  gloss: easily, without difficulty, or by a large margin
+  definition: in a way that shows no difficulty or effort
+  example: She passed the final exam comfortably, with time to spare.
+  tr: rahatça   | alternatives: kolayca
+  de: mühelos   | alternatives: problemlos  <- CHECK
+
+## WORD: comic
+[comic:funny] adjective · A2
+  gloss: funny; making people laugh
+  definition: making people laugh
+  example: He played a comic role in the school play.
+  tr: komik   | alternatives: eğlenceli
+  de: komisch   | alternatives: lustig  <- CHECK
+[comic:magazine] noun · A2
+  gloss: a magazine with stories told in pictures
+  definition: a magazine with stories told in pictures
+  example: My little brother reads a comic every night before bed.
+  tr: çizgi roman
+  de: Comic   | alternatives: Comicheft  <- CHECK
+[comic:comedian] noun · B1
+  gloss: a person who tells jokes to make people laugh
+  definition: a person whose job is to make people laugh
+  example: The comic told a funny story about his family.
+  tr: komedyen
+  de: Komiker   | alternatives: Comedian  <- CHECK
+
+## WORD: comma
+[comma:punctuation_mark] noun · A2
+  gloss: a punctuation mark (,) used to separate parts of a sentence
+  definition: a small mark used to separate parts of a sentence
+  example: Put a comma between the two names in the list.
+  tr: virgül
+  de: Komma  <- CHECK
+
+## WORD: command
+[command:order] noun · B1
+  gloss: an instruction telling someone to do something that must be obeyed
+  definition: an instruction that someone is required to follow
+  example: The coach's command sent the players running onto the field.
+  tr: emir   | alternatives: talimat
+  de: Befehl   | alternatives: Anweisung  <- CHECK
+[command:authority] noun · B1
+  gloss: the power to control people or make decisions
+  definition: the power to direct others and make important decisions
+  example: She took command of the team during the emergency.
+  tr: komuta   | alternatives: yönetim / yetki
+  de: Kommando   | alternatives: Führung / Befehlsgewalt / Leitung  <- CHECK
+[command:computer_instruction] noun · B1
+  gloss: an instruction typed into a computer
+  definition: an instruction entered on a computer to make it do something
+  example: Type the command to open the file.
+  tr: komut
+  de: Befehl   | alternatives: Kommando  <- CHECK
+[command:mastery] noun · B2
+  gloss: strong ability or knowledge of a subject or skill
+  definition: a high level of skill or knowledge in a subject
+  example: She has a good command of three foreign languages.
+  tr: hâkimiyet   | alternatives: yetkinlik / ustalık
+  de: Beherrschung  <- CHECK
+
+## WORD: commander
+[commander:military_leader] noun · B2
+  gloss: an officer who leads a military group or operation
+  definition: an officer who leads a group of soldiers or a military operation
+  example: The commander ordered his troops to advance at dawn.
+  tr: komutan
+  de: Kommandeur   | alternatives: Befehlshaber  <- CHECK
+
+## WORD: commemorate
+[commemorate:honor_memory] verb · B2
+  gloss: to honor and remember a person or event with a ceremony or monument
+  definition: to honor a person or event with a ceremony or monument
+  example: The town built a statue to commemorate the soldiers who died.
+  tr: anmak
+  de: gedenken   | alternatives: ehren / würdigen  <- CHECK
+
+## WORD: commence
+[commence:begin] verb · C1
+  gloss: to start or begin something
+  definition: to start doing something
+  example: The ceremony will commence after all the guests arrive.
+  tr: başlamak
+  de: beginnen   | alternatives: anfangen / starten  <- CHECK
+
+## WORD: comment
+[comment:remark_opinion] noun · B1
+  gloss: something said or written expressing an opinion or observation
+  definition: something you say or write to give your opinion
+  example: She left a nice comment under my photo.
+  tr: yorum   | alternatives: görüş
+  de: Kommentar   | alternatives: Bemerkung  <- CHECK
+[comment:make_remark] verb · B2
+  gloss: to say or write an opinion or observation about something
+  definition: to say or write what you think about something
+  example: Several readers commented on the article about climate change.
+  tr: yorum yapmak   | alternatives: yorumda bulunmak
+  de: kommentieren   | alternatives: sich äußern  <- CHECK
+
+## WORD: commentary
+[commentary:live_spoken_description] noun · B2
+  gloss: a spoken description of an event as it happens
+  definition: words spoken to describe an event while it is happening
+  example: We listened to the radio commentary during the whole match.
+  tr: canlı anlatım   | alternatives: anlatım / yorum
+  de: Kommentar   | alternatives: Reportage  <- CHECK
+
+## WORD: commentator
+[commentator:broadcast_analyst] noun · B2
+  gloss: a person who describes events or gives opinions about them, especially in broadcasts
+  definition: someone who describes events or shares views on radio or television
+  example: The commentator sounded excited when the final goal went in.
+  tr: yorumcu   | alternatives: spiker
+  de: Kommentator  <- CHECK
+
+## WORD: commerce
+[commerce:trade_business] noun · B2
+  gloss: the buying and selling of goods and services
+  definition: the activity of buying and selling goods and services
+  example: Online commerce has grown quickly in recent years.
+  tr: ticaret
+  de: Handel  <- CHECK
+
+## WORD: commercial
+[commercial:business_related] adjective · B1
+  gloss: connected with buying and selling goods or services
+  definition: connected with the buying and selling of goods or services
+  example: The town has several commercial buildings near the station.
+  tr: ticari
+  de: gewerblich   | alternatives: geschäftlich / kommerziell  <- CHECK
+[commercial:advertisement] noun · B2
+  gloss: an advertisement on television or radio
+  definition: a short message on television or radio that tries to sell something
+  example: We muted the commercial during the football match.
+  tr: reklam
+  de: Werbespot   | alternatives: Werbung  <- CHECK
+[commercial:profit_making] adjective · B2
+  gloss: intended to make a profit
+  definition: planned to earn money rather than serve another purpose
+  example: The artist refused to make a commercial film.
+  tr: ticari
+  de: kommerziell   | alternatives: gewinnorientiert  <- CHECK
+
+## WORD: commercially
+[commercially:business_related] adverb · C1
+  gloss: in a way connected with business or trade
+  definition: in a way connected with buying, selling or trade
+  example: The new drug is not yet available commercially in most countries.
+  tr: ticari olarak
+  de: kommerziell  <- CHECK
+[commercially:profitably] adverb · C1
+  gloss: in a way that makes money or is profitable
+  definition: in a way that earns money or makes a profit
+  example: The farm is now commercially viable and sells its crops abroad.
+  tr: kârlı bir şekilde   | alternatives: kâr getirerek
+  de: rentabel   | alternatives: gewinnbringend / wirtschaftlich  <- CHECK
+
+## WORD: commission
+[commission:payment_for_service] noun · B2
+  gloss: money earned for selling goods or services, often as a percentage of a sale
+  definition: money paid to someone based on how much they sell
+  example: She earns a commission on every car she sells.
+  tr: komisyon   | alternatives: prim
+  de: Provision  <- CHECK
+[commission:assigned_work] noun · B2
+  gloss: a piece of work someone is asked or paid to create or do
+  definition: a piece of work someone is asked or paid to create
+  example: The artist accepted a commission to paint the mayor's portrait.
+  tr: sipariş
+  de: Auftrag   | alternatives: Bestellung  <- CHECK
+
+## WORD: commissioner
+[commissioner:senior_official] noun · C1
+  gloss: an appointed official who leads or oversees a department or organization
+  definition: a person chosen to lead a government department or large organization
+  example: The commissioner promised to improve safety across the whole city.
+  tr: komiser
+  de: Beauftragter   | alternatives: Kommissar  <- CHECK
+
+## WORD: commit
+[commit:carry_out] verb · B1
+  gloss: to do something wrong or illegal
+  definition: to do something that is wrong or against the law
+  example: He did not commit any crime, so they let him go.
+  tr: işlemek
+  de: begehen   | alternatives: verüben  <- CHECK
+[commit:dedicate_oneself] verb · B1
+  gloss: to promise to give your time or effort to something
+  definition: to promise to give your time and effort to something
+  example: She decided to commit herself to helping the local community.
+  tr: kendini adamak   | alternatives: adamak
+  de: sich engagieren   | alternatives: sich verpflichten  <- CHECK
+
+## WORD: commitment
+[commitment:dedication] noun · B1
+  gloss: willingness to give your time and effort to something
+  definition: willingness to give your time and effort to something
+  example: Her commitment to the project impressed everyone on the team.
+  tr: bağlılık   | alternatives: adanmışlık / özveri
+  de: Engagement   | alternatives: Hingabe / Einsatz  <- CHECK
+[commitment:promise_obligation] noun · B1
+  gloss: a promise or duty that you must fulfil
+  definition: a promise or responsibility that you are expected to keep
+  example: She has a commitment to help at the food bank every Saturday.
+  tr: yükümlülük   | alternatives: taahhüt / sorumluluk
+  de: Verpflichtung   | alternatives: Zusage  <- CHECK
+
+## WORD: committee
+[committee:decision_group] noun · A2
+  gloss: a group of people chosen to make decisions or plans
+  definition: a group chosen to discuss and decide what should be done
+  example: The committee will meet after lunch to review the budget.
+  tr: komite   | alternatives: kurul
+  de: Ausschuss   | alternatives: Komitee  <- CHECK
+
+## WORD: commodity
+[commodity:tradeable_goods] noun · C1
+  gloss: a raw material or product that can be bought and sold
+  definition: a basic material or product bought and sold in large quantities
+  example: The company imports coffee as a commodity from several countries.
+  tr: emtia   | alternatives: ticari mal
+  de: Handelsware   | alternatives: Ware / Rohstoff  <- CHECK
+[commodity:useful_quality] noun · B2
+  gloss: something useful or valuable that people want
+  definition: a useful or valuable thing that people want and value
+  example: In this busy world, free time has become a rare commodity.
+  tr: değer   | alternatives: değerli şey
+  de: Gut  <- CHECK
+
+## WORD: common
+[common:usual_ordinary] adjective · A2
+  gloss: happening often or found in many places; usual
+  definition: happening often or found in many places; not unusual
+  example: Rain is common here during the winter months.
+  tr: yaygın   | alternatives: olağan
+  de: häufig   | alternatives: üblich  <- CHECK
+[common:shared_together] adjective · A2
+  gloss: shared by two or more people or things
+  definition: shared by two or more people or things
+  example: The two sisters have a common love of music.
+  tr: ortak
+  de: gemeinsam  <- CHECK
+
+## WORD: commonly
+[commonly:usually] adverb · B1
+  gloss: usually; in most cases or most of the time
+  definition: usually, in most situations or most of the time
+  example: People commonly drink tea in the afternoon in Britain.
+  tr: genellikle   | alternatives: çoğunlukla
+  de: gewöhnlich   | alternatives: häufig  <- CHECK
+
+## WORD: commonwealth
+[commonwealth:political_community] noun · B2
+  gloss: a country or group of countries organized for the common good
+  definition: a country or group of countries governed for everyone's benefit
+  example: The commonwealth met to discuss its new education policy.
+  tr: siyasi topluluk   | alternatives: siyasi birlik / devletler topluluğu / topluluk
+  de: Gemeinwesen   | alternatives: Staatengemeinschaft / Staatenbund  <- CHECK
+
+## WORD: commune
+[commune:collective_community] noun · C1
+  gloss: a group living together and sharing property or responsibilities
+  definition: a group whose members live together and share belongings or duties
+  example: After the harvest, the commune held a meeting to plan winter repairs.
+  tr: komün   | alternatives: ortak yaşam topluluğu
+  de: Kommune  <- CHECK
+[commune:local_government] noun · C1
+  gloss: the smallest unit of local government in some countries
+  definition: the smallest local government area in certain countries
+  example: She was elected to lead the commune in her rural district.
+  tr: komün   | alternatives: belediye / yerel yönetim birimi
+  de: Gemeinde   | alternatives: Kommune  <- CHECK
+
+## WORD: communicate
+[communicate:share_information] verb · A2
+  gloss: to share information, ideas or feelings with others
+  definition: to share news, thoughts or feelings with other people
+  example: We communicate with our family by phone every week.
+  tr: iletişim kurmak   | alternatives: haberleşmek
+  de: kommunizieren   | alternatives: sich verständigen  <- CHECK
+
+## WORD: communication
+[communication:exchange_of_information] noun · A2
+  gloss: the act of sharing information, ideas, or feelings with others
+  definition: the act of sharing information, ideas, or feelings with others
+  example: Good communication between parents and children is very important.
+  tr: iletişim
+  de: Kommunikation   | alternatives: Austausch  <- CHECK
+[communication:sent_message] noun · B2
+  gloss: a message or piece of information sent to someone
+  definition: a message or piece of information that someone sends to another person
+  example: I received an urgent communication from the head office this morning.
+  tr: mesaj   | alternatives: ileti
+  de: Mitteilung   | alternatives: Nachricht  <- CHECK
+
+## WORD: communicative
+[communicative:willing_to_talk] adjective · B2
+  gloss: willing to talk and share information with others
+  definition: willing to talk and share information with other people
+  example: She is very communicative and always tells us her plans.
+  tr: konuşkan   | alternatives: iletişime açık
+  de: mitteilsam   | alternatives: gesprächig  <- CHECK
+[communicative:relating_to_communication] adjective · B2
+  gloss: relating to communication or the exchange of information
+  definition: involving the exchange of ideas or information between people
+  example: The course uses communicative activities to help students work together.
+  tr: iletişimsel   | alternatives: iletişime dayalı
+  de: kommunikativ  <- CHECK
+
+## WORD: communism
+[communism:communism] noun · C1
+  gloss: a political system aiming for shared ownership and a classless society
+  definition: a political system where property is shared and there are no social classes
+  example: The history class discussed how communism developed in the twentieth century.
+  tr: komünizm
+  de: Kommunismus  <- CHECK
+
+## WORD: communist
+[communist:communist_supporter] noun · C1
+  gloss: a person who supports communism or belongs to a communist party
+  definition: a person who supports collective ownership of businesses and property
+  example: The communist joined the party meeting after work.
+  tr: komünist
+  de: Kommunist  <- CHECK
+
+## WORD: community
+[community:community_group] noun · B2
+  gloss: people connected by living in one place or sharing interests or identity
+  definition: a group of people who live together or share the same interests
+  example: Our community organized a clean-up day for the local park.
+  tr: topluluk   | alternatives: toplum
+  de: Gemeinschaft   | alternatives: Gemeinde  <- CHECK
+
+## WORD: commute
+[commute:travel_to_work] verb · B2
+  gloss: to travel regularly between home and work
+  definition: to travel between your home and your workplace on a regular basis
+  example: She commutes by train and reads during the journey.
+  tr: işe gidip gelmek
+  de: pendeln  <- CHECK
+[commute:reduce_sentence] verb · C1
+  gloss: to reduce a punishment to a less severe one
+  definition: to make a punishment less severe than it was
+  example: The judge decided to commute his sentence to a fine.
+  tr: hafifletmek   | alternatives: indirmek
+  de: umwandeln   | alternatives: mildern  <- CHECK
+
+## WORD: compact
+[compact:small_compact] adjective · B2
+  gloss: small and arranged efficiently, taking up little space
+  definition: small and arranged to take up little space
+  example: This compact camera is easy to carry on trips.
+  tr: kompakt   | alternatives: küçük
+  de: kompakt  <- CHECK
+
+## WORD: companion
+[companion:person_with_you] noun · B1
+  gloss: a person who spends time with you or travels with you
+  definition: someone who spends time with you or travels alongside you
+  example: My companion and I shared a map during the long walk.
+  tr: yol arkadaşı   | alternatives: refakatçi
+  de: Begleiter   | alternatives: Gefährte  <- CHECK
+
+## WORD: company
+[company:business_organization] noun · A2
+  gloss: an organization that does business or sells goods
+  definition: a business that sells goods or provides services
+  example: Her company makes furniture for homes and offices.
+  tr: şirket   | alternatives: firma
+  de: Unternehmen   | alternatives: Firma  <- CHECK
+[company:being_with_others] noun · B1
+  gloss: the fact of being with other people
+  definition: the presence of other people, rather than being alone
+  example: I enjoyed her company during the long train ride.
+  tr: arkadaşlık   | alternatives: eşlik / birliktelik
+  de: Gesellschaft  <- CHECK
+
+## WORD: comparable
+[comparable:similar_enough] adjective · C1
+  gloss: similar enough in size, quality, or importance to be compared
+  definition: almost alike in size, quality, or importance
+  example: The two teams received comparable funding for their research.
+  tr: benzer   | alternatives: karşılaştırılabilir
+  de: vergleichbar  <- CHECK
+
+## WORD: comparative
+[comparative:comparative_form] noun · A2
+  gloss: an adjective or adverb form used to compare two things
+  definition: a word form showing a difference in degree between two things
+  example: In English, 'taller' is the comparative of 'tall'.
+  tr: karşılaştırma biçimi   | alternatives: karşılaştırma derecesi
+  de: Komparativ  <- CHECK
+
+## WORD: compare
+[compare:examine_differences] verb · A2
+  gloss: to examine things to see how they are alike or different
+  definition: to look at two or more things and notice how they are alike or different
+  example: We compared the two maps before choosing a route.
+  tr: karşılaştırmak
+  de: vergleichen   | alternatives: gegenüberstellen  <- CHECK
+
+## WORD: comparison
+[comparison:act_of_comparing] noun · B1
+  gloss: the act of examining how things are similar or different
+  definition: the act of looking at how things are alike or different
+  example: A comparison of the two phones helped me choose one.
+  tr: karşılaştırma
+  de: Vergleich  <- CHECK
+
+## WORD: compartment
+[compartment:separate_section] noun · B2
+  gloss: a separate section of a container, vehicle, or space
+  definition: a divided part of a larger container, vehicle, or space
+  example: She put her passport in the front compartment of her bag.
+  tr: bölme   | alternatives: göz
+  de: Fach   | alternatives: Abteil  <- CHECK
+
+## WORD: compass
+[compass:navigation_instrument] noun · B1
+  gloss: a device with a needle that shows the direction of north
+  definition: a small tool with a needle that always points north
+  example: Without a compass, we got lost in the forest.
+  tr: pusula
+  de: Kompass  <- CHECK
+[compass:drawing_tool] noun · B1
+  gloss: a tool for drawing circles
+  definition: a tool with two arms used to draw circles
+  example: She used a compass to draw a neat circle.
+  tr: pergel
+  de: Zirkel  <- CHECK
+
+## WORD: compassion
+[compassion:sympathy_for_suffering] noun · B2
+  gloss: a feeling of pity and kindness for someone who is suffering
+  definition: a desire to help someone who is in pain or trouble
+  example: Her compassion led her to volunteer at the shelter.
+  tr: şefkat   | alternatives: merhamet
+  de: Mitgefühl   | alternatives: Mitleid  <- CHECK
+
+## WORD: compassionate
+[compassionate:showing_sympathy] adjective · B2
+  gloss: feeling sympathy and concern for others, especially those who are suffering
+  definition: kind and caring about other people's suffering
+  example: The nurse was compassionate towards every patient in the ward.
+  tr: şefkatli   | alternatives: merhametli
+  de: mitfühlend   | alternatives: mitleidig  <- CHECK
+
+## WORD: compatible
+[compatible:able_to_coexist] adjective · B2
+  gloss: able to exist or be used together without problems
+  definition: able to work or exist together without causing problems
+  example: This software is compatible with both old and new computers.
+  tr: uyumlu
+  de: kompatibel   | alternatives: verträglich  <- CHECK
+
+## WORD: compel
+[compel:force_someone] verb · C1
+  gloss: to force someone to do something
+  definition: to make someone do something they do not want to do
+  example: The new law compels companies to report all accidents.
+  tr: zorlamak
+  de: zwingen   | alternatives: verpflichten  <- CHECK
+
+## WORD: compensate
+[compensate:make_up_for] verb · B2
+  gloss: to reduce or balance the negative effect of something
+  definition: to reduce or balance the bad effect of something
+  example: The company gave us free coffee to compensate for the long wait.
+  tr: telafi etmek   | alternatives: dengelemek
+  de: ausgleichen   | alternatives: wettmachen  <- CHECK
+[compensate:pay_money] verb · B2
+  gloss: to pay someone for loss, harm, or work
+  definition: to give someone money because of damage, loss, or work done
+  example: The company agreed to compensate the workers for their extra hours.
+  tr: karşılığını ödemek   | alternatives: tazmin etmek
+  de: entschädigen   | alternatives: vergüten  <- CHECK
+
+## WORD: compensation
+[compensation:money_for_loss] noun · B2
+  gloss: money paid to someone for loss, damage or injury
+  definition: money given to someone because they suffered a loss or were harmed
+  example: The airline offered compensation after my luggage was lost.
+  tr: tazminat
+  de: Entschädigung   | alternatives: Ausgleich  <- CHECK
+[compensation:payment_for_work] noun · B2
+  gloss: money or benefits given for work or services
+  definition: money or other rewards that someone receives for doing a job
+  example: The company offers good compensation for extra hours worked.
+  tr: ücret   | alternatives: karşılık
+  de: Vergütung   | alternatives: Entlohnung / Bezahlung  <- CHECK
+
+## WORD: compete
+[compete:take_part_contest] verb · B1
+  gloss: to take part in a contest or try to win against others
+  definition: to try to win in a game or event against others
+  example: Our school will compete in the swimming race next Friday.
+  tr: yarışmak
+  de: teilnehmen   | alternatives: antreten  <- CHECK
+[compete:rival_for_success] verb · B2
+  gloss: to try to be more successful than others
+  definition: to try to be more successful than others, especially in business
+  example: Small firms compete for customers by offering lower prices.
+  tr: rekabet etmek   | alternatives: yarışmak
+  de: konkurrieren  <- CHECK
+
+## WORD: competence
+[competence:ability_skill] noun · B2
+  gloss: the ability to do something well or effectively
+  definition: the ability to do something well or effectively
+  example: Her competence in managing the project impressed everyone.
+  tr: beceri   | alternatives: yetkinlik / yeterlilik
+  de: Fähigkeit   | alternatives: Kompetenz / Können  <- CHECK
+[competence:official_authority] noun · C1
+  gloss: the legal power or authority to decide or act
+  definition: the legal right to make decisions or take action in a particular area
+  example: The court questioned its competence to hear the case.
+  tr: yetki
+  de: Zuständigkeit   | alternatives: Befugnis  <- CHECK
+
+## WORD: competent
+[competent:having_ability] adjective · B2
+  gloss: having enough skill or knowledge to do something well
+  definition: having enough skill or knowledge to do something well
+  example: She is a competent driver and never has accidents.
+  tr: yetkin   | alternatives: yeterli / becerikli
+  de: kompetent   | alternatives: fähig  <- CHECK
+
+## WORD: competition
+[competition:contest_event] noun · A2
+  gloss: an organized event where people try to win
+  definition: an organized event where people try to win a prize
+  example: She won first prize in the singing competition at school.
+  tr: yarışma   | alternatives: müsabaka
+  de: Wettbewerb   | alternatives: Wettkampf  <- CHECK
+[competition:rivalry] noun · B1
+  gloss: the activity of trying to do better than others
+  definition: the act of trying to be better than other people
+  example: There is strong competition between the two shops.
+  tr: rekabet
+  de: Konkurrenz   | alternatives: Wettbewerb  <- CHECK
+
+## WORD: competitive
+[competitive:wanting_to_win] adjective · B1
+  gloss: eager to win or be more successful than others
+  definition: eager to win or do better than other people
+  example: She's very competitive when we play board games.
+  tr: rekabetçi
+  de: ehrgeizig   | alternatives: wettbewerbsorientiert  <- CHECK
+
+## WORD: competitor
+[competitor:rival_person] noun · B1
+  gloss: a person or company that competes against another
+  definition: a person or company that tries to do better than another
+  example: Our main competitor lowered its prices last month.
+  tr: rakip
+  de: Konkurrent   | alternatives: Wettbewerber / Rivale  <- CHECK
+[competitor:contest_participant] noun · B1
+  gloss: someone taking part in a competition or contest
+  definition: a person who takes part in a contest or sporting event
+  example: Each competitor received a number before the race began.
+  tr: yarışmacı   | alternatives: katılımcı
+  de: Teilnehmer   | alternatives: Konkurrent  <- CHECK
+
+## WORD: compile
+[compile:make_from_sources] verb · B2
+  gloss: to make a book, list, or report from various sources
+  definition: to make a book or list by gathering things from many places
+  example: She compiled a list of all the books in the library.
+  tr: derlemek
+  de: zusammenstellen   | alternatives: erstellen / zusammentragen  <- CHECK
+
+## WORD: complain
+[complain:express_dissatisfaction] verb · A2
+  gloss: say you are unhappy or annoyed about something
+  definition: to say that something is wrong or not good enough
+  example: The food was cold, so I complained to the waiter.
+  tr: şikayet etmek   | alternatives: yakınmak
+  de: sich beschweren  <- CHECK
+
+## WORD: complaint
+[complaint:expression_of_dissatisfaction] noun · A2
+  gloss: a statement that you are unhappy or not satisfied
+  definition: something you say when you are not happy about a situation
+  example: She made a complaint about the cold food.
+  tr: şikayet   | alternatives: yakınma
+  de: Beschwerde   | alternatives: Klage  <- CHECK
+[complaint:illness] noun · B2
+  gloss: a medical problem or illness affecting the body
+  definition: a physical problem or illness that affects part of your body
+  example: He suffers from a chronic stomach complaint.
+  tr: rahatsızlık   | alternatives: hastalık
+  de: Beschwerde   | alternatives: Leiden / Erkrankung  <- CHECK
+
+## WORD: complement
+[complement:something_that_completes] noun · B1
+  gloss: a thing that completes or goes well with another
+  definition: a thing that makes another thing complete or better
+  example: This wine is a perfect complement to the fish.
+  tr: tamamlayıcı
+  de: Ergänzung  <- CHECK
+
+## WORD: complete
+[complete:whole_entire] adjective · A2
+  gloss: having all parts or including everything necessary
+  definition: having every part, with nothing missing
+  example: Please send the complete report before Friday.
+  tr: tam   | alternatives: eksiksiz / bütün
+  de: vollständig   | alternatives: komplett  <- CHECK
+[complete:finish_make_whole] verb · B1
+  gloss: to finish doing or making something
+  definition: to do the last parts of a task or activity
+  example: Please complete the form before you leave.
+  tr: tamamlamak   | alternatives: bitirmek
+  de: ausfüllen   | alternatives: fertigstellen / abschließen  <- CHECK
+
+## WORD: completely
+[completely:completely] adverb · B1
+  gloss: to the fullest extent; in every part or respect
+  definition: in every way, with nothing missing or left out
+  example: The room was completely dark after the lights went out.
+  tr: tamamen   | alternatives: büsbütün / tümüyle
+  de: völlig   | alternatives: vollkommen / ganz  <- CHECK

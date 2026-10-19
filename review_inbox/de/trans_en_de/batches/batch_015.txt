@@ -1,0 +1,2163 @@
+## WORD: epidemic
+[epidemic:disease_outbreak] noun · B2
+  gloss: a widespread outbreak of disease or another serious problem
+  definition: a situation where a disease spreads quickly to many people
+  example: Schools closed after the epidemic began to affect children across the region.
+  tr: salgın
+  de: Epidemie   | alternatives: Seuche  <- CHECK
+[epidemic:rapid_spread] adjective · B2
+  gloss: spreading quickly and affecting many people
+  definition: spreading quickly and affecting a very large number of people
+  example: Fake news became epidemic after the new app launched.
+  tr: salgın   | alternatives: hızla yayılan / yaygın
+  de: epidemisch   | alternatives: grassierend  <- CHECK
+
+## WORD: episode
+[episode:tv_installment] noun · A2
+  gloss: one part of a television or radio series
+  definition: one part of a television or radio series
+  example: I watched the final episode of the show last night.
+  tr: bölüm
+  de: Folge   | alternatives: Episode  <- CHECK
+[episode:event_occurrence] noun · B1
+  gloss: a particular event or period of time
+  definition: a single event or short period in a longer series of events
+  example: That was a strange episode in our family history.
+  tr: olay   | alternatives: hadise / dönem
+  de: Ereignis   | alternatives: Episode / Begebenheit  <- CHECK
+
+## WORD: equal
+[equal:same_in_amount] adjective · B1
+  gloss: the same in size, amount, value, or level
+  definition: having the same size, amount, or value as another thing
+  example: Cut the cake into eight equal pieces for the guests.
+  tr: eşit
+  de: gleich   | alternatives: gleich groß  <- CHECK
+[equal:be_same_as] verb · B2
+  gloss: to be the same in amount or value as something
+  definition: to have the same amount or value as something else
+  example: Her savings now equal three months of rent.
+  tr: eşit olmak   | alternatives: denk olmak
+  de: entsprechen   | alternatives: gleichkommen  <- CHECK
+
+## WORD: equality
+[equality:equal_rights] noun · B1
+  gloss: the state of having the same rights, status, and opportunities
+  definition: the state of everyone having the same rights and chances
+  example: The new law promises equality for all workers in the country.
+  tr: eşitlik
+  de: Gleichberechtigung   | alternatives: Gleichheit  <- CHECK
+
+## WORD: equally
+[equally:in_equal_degree] adverb · B1
+  gloss: to the same degree or amount; in the same way
+  definition: to the same degree or in the same way
+  example: Both teams played equally well and the game ended in a draw.
+  tr: eşit derecede
+  de: ebenso   | alternatives: gleichermaßen  <- CHECK
+
+## WORD: equation
+[equation:mathematical_statement] noun · B2
+  gloss: a mathematical statement showing two amounts are equal
+  definition: a mathematical statement showing that two amounts have the same value
+  example: The teacher wrote an equation on the board for us to solve.
+  tr: denklem
+  de: Gleichung  <- CHECK
+
+## WORD: equilibrium
+[equilibrium:balanced_state] noun · C1
+  gloss: a state of balance between opposing forces or influences
+  definition: a state where opposing forces or influences are equal and steady
+  example: After months of change, the company finally reached a stable equilibrium.
+  tr: denge
+  de: Gleichgewicht   | alternatives: Balance  <- CHECK
+
+## WORD: equip
+[equip:provide_equipment] verb · B2
+  gloss: to provide someone or something with the things needed for a purpose
+  definition: to give someone the tools or objects needed for a particular activity
+  example: The school will equip the lab with new computers.
+  tr: donatmak   | alternatives: teçhiz etmek
+  de: ausstatten   | alternatives: ausrüsten  <- CHECK
+[equip:prepare_train] verb · B2
+  gloss: to give someone the skills or knowledge needed for a task
+  definition: to give someone the knowledge and abilities needed to do a particular job
+  example: The course equips new staff to handle customer questions.
+  tr: hazırlamak   | alternatives: donatmak / yetiştirmek
+  de: befähigen   | alternatives: qualifizieren  <- CHECK
+
+## WORD: equipment
+[equipment:tools_for_activity] noun · B1
+  gloss: the tools or items needed for a particular activity
+  definition: the tools or things you need for a certain activity
+  example: The team packed all its equipment before the long climb.
+  tr: ekipman   | alternatives: donanım / malzeme
+  de: Ausrüstung   | alternatives: Ausstattung  <- CHECK
+
+## WORD: equity
+[equity:fairness] noun · B2
+  gloss: fair and impartial treatment of people
+  definition: the quality of treating every person fairly
+  example: The new rules promote equity in hiring and pay.
+  tr: adalet   | alternatives: hakkaniyet / eşitlik
+  de: Gerechtigkeit   | alternatives: Fairness  <- CHECK
+[equity:ownership_value] noun · B2
+  gloss: the value of someone’s ownership in a company or property
+  definition: the value of the shares a person owns in a company
+  example: She sold her equity in the startup for a large profit.
+  tr: hisse   | alternatives: sermaye payı
+  de: Anteil   | alternatives: Unternehmensanteil / Beteiligung / Eigenkapital  <- CHECK
+
+## WORD: equivalent
+[equivalent:equal_in_value] adjective · C1
+  gloss: equal in value, amount, meaning, or function to something else
+  definition: having the same worth, amount, meaning, or purpose as something else
+  example: The two currencies are equivalent at today's exchange rate.
+  tr: eşdeğer   | alternatives: denk / eşit
+  de: gleichwertig   | alternatives: äquivalent  <- CHECK
+
+## WORD: era
+[era:historical_period] noun · B1
+  gloss: a long period of history with a particular character
+  definition: a long period of history with a special character
+  example: In the internet era, people find information in seconds.
+  tr: dönem   | alternatives: çağ / devir
+  de: Zeitalter   | alternatives: Ära  <- CHECK
+
+## WORD: erase
+[erase:remove_marks] verb · A2
+  gloss: to remove writing or marks from something
+  definition: to make writing or lines disappear from a surface
+  example: Please erase the old answer before you write again.
+  tr: silmek
+  de: ausradieren   | alternatives: wegradieren / löschen  <- CHECK
+
+## WORD: erect
+[erect:upright_position] adjective · B2
+  gloss: in a straight, upright position
+  definition: standing or pointing straight up, not bent or leaning
+  example: The soldiers stood erect during the whole ceremony.
+  tr: dik
+  de: aufrecht  <- CHECK
+
+## WORD: erode
+[erode:wear_away] verb · C1
+  gloss: to gradually wear away rock or soil by wind or water
+  definition: to slowly remove the surface of land through the action of wind or water
+  example: Heavy rain can erode the riverbank after a storm.
+  tr: aşındırmak   | alternatives: erozyona uğratmak
+  de: abtragen   | alternatives: erodieren  <- CHECK
+[erode:weaken_gradually] verb · C1
+  gloss: to gradually reduce or destroy power, value or confidence
+  definition: to slowly make someone's power, worth, or confidence weaker
+  example: Repeated delays eroded customers' confidence in the service.
+  tr: aşındırmak   | alternatives: zayıflatmak
+  de: untergraben   | alternatives: schwächen  <- CHECK
+
+## WORD: erosion
+[erosion:wearing_away] noun · C1
+  gloss: the gradual wearing away of rock or soil by wind or water
+  definition: the slow removal of land by moving air or water
+  example: After heavy rain, erosion exposed the tree roots.
+  tr: erozyon   | alternatives: aşınma
+  de: Erosion   | alternatives: Abtragung  <- CHECK
+[erosion:gradual_decline] noun · C1
+  gloss: the gradual weakening or loss of power, value, or support
+  definition: the slow loss of strength, worth, or support over time
+  example: The scandal caused an erosion of public trust.
+  tr: aşınma   | alternatives: erozyon / zayıflama
+  de: Schwächung   | alternatives: Schwund / Verlust / Aushöhlung  <- CHECK
+
+## WORD: error
+[error:mistake] noun · A2
+  gloss: something incorrect, or a wrong action or decision
+  definition: something that is not correct, or an action or decision that is wrong
+  example: There was an error in the address, so the letter came back.
+  tr: hata   | alternatives: yanlışlık
+  de: Fehler   | alternatives: Irrtum  <- CHECK
+
+## WORD: erupt
+[erupt:volcano] verb · B2
+  gloss: to send out lava and ash, as a volcano does
+  definition: to send hot rock, gas, and ash out from inside the earth
+  example: The volcano erupted during the night, covering nearby roads with ash.
+  tr: püskürmek   | alternatives: patlamak
+  de: ausbrechen  <- CHECK
+[erupt:start_suddenly] verb · B2
+  gloss: to start suddenly and violently, as violence or a war
+  definition: to begin suddenly with great force, such as fighting or conflict
+  example: Violence erupted after the crowd began throwing stones.
+  tr: patlak vermek
+  de: ausbrechen   | alternatives: aufflammen  <- CHECK
+
+## WORD: eruption
+[eruption:volcanic_eruption] noun · B2
+  gloss: a sudden release of lava, ash, and gases from a volcano
+  definition: a sudden release of hot rock, dust, and gas from a mountain
+  example: The eruption closed the airport for two days.
+  tr: patlama   | alternatives: volkanik patlama
+  de: Vulkanausbruch   | alternatives: Ausbruch  <- CHECK
+[eruption:sudden_outbreak] noun · B2
+  gloss: a sudden appearance or expression of violence, disease, or strong feeling
+  definition: a sudden start of violence, disease, or strong feeling
+  example: The eruption of anger in the room surprised everyone.
+  tr: patlama   | alternatives: patlak verme
+  de: Ausbruch  <- CHECK
+
+## WORD: escalate
+[escalate:intensify] verb · C1
+  gloss: to become or make something more serious or intense
+  definition: to become more serious or forceful, or cause something to do so
+  example: Tensions escalated after both sides rejected the proposed compromise.
+  tr: tırmanmak   | alternatives: artmak / şiddetlenmek
+  de: sich verschärfen   | alternatives: zunehmen  <- CHECK
+[escalate:refer_higher] verb · C1
+  gloss: to pass a problem or decision to someone with more authority
+  definition: to send a difficult issue to someone higher in an organization for a decision
+  example: If the customer remains unhappy, I'll escalate the complaint to my manager.
+  tr: üst makama iletmek
+  de: weiterleiten   | alternatives: eskalieren  <- CHECK
+
+## WORD: escalator
+[escalator:moving_stairs] noun · A2
+  gloss: moving stairs that carry people between floors
+  definition: a moving set of steps that carries people between floors
+  example: We took the escalator to the second floor.
+  tr: yürüyen merdiven
+  de: Rolltreppe  <- CHECK
+
+## WORD: escape
+[escape:get_away] verb · B1
+  gloss: to get free from a place, person, or danger
+  definition: to get away from a person, place, or dangerous situation
+  example: The hikers escaped the storm by taking shelter in a cave.
+  tr: kaçmak   | alternatives: kurtulmak
+  de: entkommen  <- CHECK
+[escape:avoid] verb · B1
+  gloss: to avoid something unpleasant or unwanted
+  definition: to avoid experiencing or dealing with something unpleasant
+  example: He tried to escape the extra work by leaving early.
+  tr: kaçınmak   | alternatives: kurtulmak
+  de: vermeiden   | alternatives: entgehen  <- CHECK
+[escape:act_of_getting_away] noun · A2
+  gloss: the act of getting away from a place or danger
+  definition: the act of getting away from a dangerous or bad place
+  example: The prisoners planned their escape through a small window.
+  tr: kaçış   | alternatives: firar
+  de: Flucht  <- CHECK
+[escape:relief] noun · B2
+  gloss: an activity or experience that provides relief from everyday life
+  definition: something you do to get away from daily problems or boring routines
+  example: Reading novels is her escape from a stressful job.
+  tr: kaçış   | alternatives: sığınak
+  de: Ausgleich   | alternatives: Zuflucht  <- CHECK
+
+## WORD: escort
+[escort:accompany_person] verb · C1
+  gloss: to go with someone to protect or guide them
+  definition: to go with someone to keep them safe or show them where to go
+  example: A guard escorted the visitors through the building.
+  tr: eşlik etmek   | alternatives: refakat etmek / götürmek
+  de: begleiten   | alternatives: geleiten / eskortieren  <- CHECK
+[escort:companion_guide] noun · C1
+  gloss: a person who goes with someone to protect or guide them
+  definition: a person who stays with someone to keep them safe or help them find places
+  example: The museum provided an escort through the restricted area.
+  tr: refakatçi   | alternatives: eşlikçi
+  de: Begleiter  <- CHECK
+
+## WORD: especially
+[especially:particularly] adverb · A2
+  gloss: more than usual, or more than other things
+  definition: more than usual or more than other things
+  example: I enjoy fruit, especially fresh strawberries in summer.
+  tr: özellikle   | alternatives: bilhassa
+  de: besonders   | alternatives: vor allem / insbesondere  <- CHECK
+
+## WORD: essay
+[essay:written_composition] noun · A2
+  gloss: a short piece of writing about a subject
+  definition: a short piece of writing about a subject
+  example: Our teacher asked us to write an essay about our family.
+  tr: kompozisyon   | alternatives: deneme / yazı
+  de: Aufsatz   | alternatives: Essay  <- CHECK
+
+## WORD: essayist
+[essayist:essay_writer] noun · B2
+  gloss: a person who writes essays
+  definition: a person who writes short pieces about ideas or opinions
+  example: The essayist published a thoughtful piece about modern life.
+  tr: denemeci   | alternatives: deneme yazarı
+  de: Essayist  <- CHECK
+
+## WORD: essence
+[essence:core_nature] noun · B1
+  gloss: the most important quality or true nature of something
+  definition: the most important quality that makes something what it is
+  example: The report captured the essence of our busy neighborhood.
+  tr: öz
+  de: Wesen   | alternatives: Kern  <- CHECK
+[essence:concentrated_extract] noun · B2
+  gloss: a concentrated substance from a plant, used for flavoring or scent
+  definition: a strong liquid taken from a plant for taste or smell
+  example: Add a few drops of vanilla essence to the cake mixture.
+  tr: esans   | alternatives: özüt
+  de: Essenz   | alternatives: Extrakt  <- CHECK
+
+## WORD: essential
+[essential:absolutely_needed] adjective · B1
+  gloss: completely necessary or very important; impossible to do without
+  definition: needed so much that something cannot happen or work without it
+  example: Water is essential when we hike in hot weather.
+  tr: gerekli   | alternatives: zorunlu
+  de: unerlässlich   | alternatives: unbedingt nötig / unverzichtbar / notwendig  <- CHECK
+[essential:basic_central] adjective · B1
+  gloss: relating to the most basic and important part of something
+  definition: forming the main part of something
+  example: The course focuses on the essential ideas of biology.
+  tr: temel   | alternatives: esas
+  de: grundlegend   | alternatives: wesentlich / zentral  <- CHECK
+
+## WORD: essentially
+[essentially:basically] adverb · B2
+  gloss: used to state the basic or most important nature of something
+  definition: in the most basic and important way
+  example: The plan is essentially the same as the old one.
+  tr: özünde   | alternatives: esasen / temelde
+  de: im Wesentlichen   | alternatives: grundsätzlich / im Grunde  <- CHECK
+
+## WORD: establish
+[establish:create_found] verb · B2
+  gloss: to start or create something that will last
+  definition: to start something new that will continue for a long time
+  example: They plan to establish a new school in the village.
+  tr: kurmak   | alternatives: oluşturmak / tesis etmek
+  de: gründen   | alternatives: errichten  <- CHECK
+[establish:prove_certain] verb · B1
+  gloss: to find out or prove that something is true
+  definition: to discover or show that something is definitely true
+  example: The tests helped establish the cause of the problem.
+  tr: saptamak   | alternatives: belirlemek / kanıtlamak
+  de: feststellen   | alternatives: nachweisen / ermitteln  <- CHECK
+
+## WORD: establishment
+[establishment:business_organization] noun · B1
+  gloss: a business, company, or other organization providing a service
+  definition: a business or organization that provides goods or services
+  example: The establishment offers free meals to local families.
+  tr: işletme   | alternatives: kuruluş
+  de: Betrieb   | alternatives: Einrichtung / Unternehmen  <- CHECK
+[establishment:act_of_founding] noun · B2
+  gloss: the act of starting or creating an organization or system
+  definition: the act of starting a new company, school, or system
+  example: The establishment of the new school took almost two years.
+  tr: kuruluş   | alternatives: kurma
+  de: Gründung   | alternatives: Einrichtung / Errichtung  <- CHECK
+[establishment:powerful_group] noun · B2
+  gloss: people with established power and influence in society
+  definition: the people who hold most power and influence in a society or organization
+  example: The establishment did not welcome his radical new ideas.
+  tr: egemen çevreler   | alternatives: iktidar çevreleri
+  de: Establishment  <- CHECK
+
+## WORD: estate
+[estate:land_property] noun · B2
+  gloss: a large area of land, often with a large house on it
+  definition: a large area of land, often with a big house
+  example: The family owns a large estate in the countryside.
+  tr: malikâne   | alternatives: arazi / çiftlik
+  de: Gut   | alternatives: Landgut / Anwesen  <- CHECK
+[estate:inherited_property] noun · B2
+  gloss: everything a person owns, especially at death
+  definition: all the money and things that someone leaves when they die
+  example: After the funeral, the family divided his estate among the children.
+  tr: miras   | alternatives: tereke
+  de: Nachlass   | alternatives: Erbe / Vermögen  <- CHECK
+[estate:housing_development] noun · B2
+  gloss: an area of houses or buildings built together
+  definition: an area where many homes or buildings have been constructed together
+  example: The new housing estate has a community center and playground.
+  tr: konut sitesi   | alternatives: site / yerleşim alanı
+  de: Siedlung   | alternatives: Wohnsiedlung  <- CHECK
+
+## WORD: esteem
+[esteem:respect_admiration] noun · C1
+  gloss: a feeling of respect and admiration for someone
+  definition: a strong feeling of respect and admiration for someone
+  example: Her work earned the esteem of colleagues across the department.
+  tr: saygı
+  de: Achtung   | alternatives: Wertschätzung  <- CHECK
+[esteem:regard_highly] verb · C1
+  gloss: to respect and admire someone or something
+  definition: to think very highly of someone or something
+  example: Many people esteem her for her honesty.
+  tr: saygı duymak   | alternatives: değer vermek
+  de: schätzen   | alternatives: achten / hochschätzen  <- CHECK
+
+## WORD: estimate
+[estimate:rough_calculation] verb · B1
+  gloss: to judge or calculate an amount, value, or number approximately
+  definition: to guess an amount or number without being exact
+  example: We estimate that about two hundred people will come.
+  tr: tahmin etmek
+  de: schätzen   | alternatives: veranschlagen  <- CHECK
+[estimate:rough_calculation_noun] noun · B2
+  gloss: a rough calculation of an amount or value
+  definition: an approximate idea of an amount or value
+  example: The builder gave us an estimate before starting the repairs.
+  tr: tahmin   | alternatives: yaklaşık hesap / kestirim
+  de: Schätzung   | alternatives: Kostenvoranschlag  <- CHECK
+
+## WORD: estimated
+[estimated:approximate] adjective · B2
+  gloss: roughly calculated, not exact
+  definition: calculated as a likely amount, but not known exactly
+  example: The estimated travel time is about three hours.
+  tr: tahmini   | alternatives: yaklaşık
+  de: geschätzt   | alternatives: ungefähr  <- CHECK
+
+## WORD: estuary
+[estuary:river_mouth] noun · C1
+  gloss: the wide part of a river where it meets the sea
+  definition: a wide area where fresh water mixes with seawater
+  example: We watched fishing boats move through the estuary at sunset.
+  tr: haliç   | alternatives: nehir ağzı
+  de: Flussmündung   | alternatives: Mündung / Ästuar  <- CHECK
+
+## WORD: eternal
+[eternal:lasting_forever] adjective · B1
+  gloss: lasting or existing forever, without end
+  definition: lasting for all time, with no end
+  example: They promised each other eternal love on their wedding day.
+  tr: sonsuz
+  de: ewig   | alternatives: unendlich  <- CHECK
+
+## WORD: eternally
+[eternally:forever] adverb · B2
+  gloss: for all time, without ever ending
+  definition: for all time, with no end ever
+  example: They promised to love each other eternally.
+  tr: sonsuza dek   | alternatives: ebediyen
+  de: ewig   | alternatives: für immer  <- CHECK
+[eternally:constantly] adverb · B2
+  gloss: all the time; seeming never to stop
+  definition: happening or continuing all the time, without a break
+  example: She is eternally complaining about the noisy office.
+  tr: sürekli   | alternatives: durmadan / hep
+  de: ständig  <- CHECK
+
+## WORD: eternity
+[eternity:endless_time] noun · B1
+  gloss: time that never ends or has no limits
+  definition: time that continues forever without stopping
+  example: Their promise to stay friends felt like it would last an eternity.
+  tr: sonsuzluk   | alternatives: ebediyet
+  de: Ewigkeit  <- CHECK
+
+## WORD: ethic
+[ethic:moral_principle] noun · B2
+  gloss: a moral principle or set of principles guiding behaviour
+  definition: a belief about right and wrong that guides a person's actions
+  example: He followed a strict ethic when making difficult choices.
+  tr: ahlaki ilke   | alternatives: ilke / ahlak ilkesi
+  de: Ethik   | alternatives: Moral / Ethos  <- CHECK
+[ethic:group_values] noun · B2
+  gloss: the moral values associated with a group or activity
+  definition: the shared ideas about right and wrong within a group or activity
+  example: Their environmental ethic shapes how they choose new projects.
+  tr: etik   | alternatives: ahlak
+  de: Ethos  <- CHECK
+
+## WORD: ethical
+[ethical:morally_right] adjective · C1
+  gloss: morally good or correct
+  definition: following accepted ideas about what is right and fair
+  example: We discussed at lunch whether the new policy was ethical.
+  tr: etik   | alternatives: ahlaki
+  de: ethisch   | alternatives: moralisch  <- CHECK
+
+## WORD: ethnic
+[ethnic:of_a_people_group] adjective · B2
+  gloss: relating to a group sharing culture, race, nationality, or ancestry
+  definition: connected with a group of people who share a culture or background
+  example: The festival featured ethnic music and traditional food.
+  tr: etnik
+  de: ethnisch  <- CHECK
+
+## WORD: ethnicity
+[ethnicity:ethnic_group_identity] noun · C1
+  gloss: the fact of belonging to a group with a shared culture or origin
+  definition: the fact of belonging to a group sharing culture, language or origin
+  example: The form asks about your age, language and ethnicity.
+  tr: etnik köken   | alternatives: etnik kimlik
+  de: ethnische Zugehörigkeit   | alternatives: Ethnie  <- CHECK
+
+## WORD: euro
+[euro:currency_unit] noun · A2
+  gloss: the official money used in many European countries
+  definition: a type of money used in several countries
+  example: The museum ticket costs five euros for adults.
+  tr: avro   | alternatives: euro
+  de: Euro  <- CHECK
+
+## WORD: evacuate
+[evacuate:evacuate_dangerous_place] verb · B2
+  gloss: to move people from danger to safety or leave a dangerous place
+  definition: to move people away from a dangerous place to somewhere safe
+  example: Police told residents to evacuate the building before the storm arrived.
+  tr: tahliye etmek   | alternatives: boşaltmak
+  de: evakuieren   | alternatives: räumen  <- CHECK
+
+## WORD: evacuation
+[evacuation:leaving_danger] noun · B2
+  gloss: the act of moving people away from a dangerous place
+  definition: the act of moving people away from a dangerous place
+  example: The evacuation of the village began before the fire reached it.
+  tr: tahliye
+  de: Evakuierung   | alternatives: Räumung  <- CHECK
+
+## WORD: evaluate
+[evaluate:assess_quality] verb · B2
+  gloss: to judge or assess the value or quality of something
+  definition: to form an opinion about how good or useful something is
+  example: The team will evaluate the new software after a month.
+  tr: değerlendirmek
+  de: bewerten   | alternatives: beurteilen / einschätzen  <- CHECK
+
+## WORD: evaluation
+[evaluation:assessment_judgment] noun · B2
+  gloss: the act of judging the value or quality of something
+  definition: a careful judgment about how good or useful something is
+  example: The manager scheduled an evaluation after the project ended.
+  tr: değerlendirme
+  de: Bewertung   | alternatives: Beurteilung / Einschätzung  <- CHECK
+
+## WORD: even
+[even:used_for_emphasis] adverb · A2
+  gloss: used to emphasize something surprising or unexpected
+  definition: used to show that something is more surprising than expected
+  example: Even my little brother finished the puzzle before me.
+  tr: bile   | alternatives: hatta
+  de: sogar  <- CHECK
+[even:equal_amount] adjective · B1
+  gloss: equal or balanced in number, amount, value, or distribution
+  definition: the same in number, value, or amount on each side
+  example: We split the bill into even shares.
+  tr: eşit   | alternatives: denk / dengeli
+  de: gleich   | alternatives: gleichmäßig / ausgeglichen  <- CHECK
+[even:flat_level] adjective · B1
+  gloss: flat, smooth, or level across a surface
+  definition: having a surface that is flat and smooth, with no bumps
+  example: The table's top is not even, so the cup wobbles.
+  tr: düz   | alternatives: pürüzsüz
+  de: eben   | alternatives: glatt  <- CHECK
+[even:divisible_by_two] adjective · B1
+  gloss: able to be divided by two without a remainder
+  definition: able to be divided by two with nothing left over
+  example: We need an even number of chairs for the teams.
+  tr: çift
+  de: gerade  <- CHECK
+
+## WORD: evening
+[evening:late_day] noun · A1
+  gloss: the part of the day between afternoon and night
+  definition: the time after the afternoon and before night
+  example: We usually eat dinner in the evening.
+  tr: akşam
+  de: Abend  <- CHECK
+[evening:event_occasion] noun · B2
+  gloss: a social event happening in the evening
+  definition: a social occasion that happens after the sun goes down
+  example: The gallery is hosting a special evening for its members.
+  tr: gece   | alternatives: akşam etkinliği
+  de: Abendveranstaltung   | alternatives: Abend  <- CHECK
+
+## WORD: evenly
+[evenly:in_equal_amounts] adverb · B1
+  gloss: in equal amounts, shares, spacing, or with consistent distribution
+  definition: in equal amounts or with the same amount for each
+  example: She cut the cake evenly so everyone got a piece.
+  tr: eşit şekilde   | alternatives: eşit
+  de: gleichmäßig   | alternatives: gleich  <- CHECK
+
+## WORD: event
+[event:occurrence] noun · A1
+  gloss: something that happens, especially something important
+  definition: something that happens, especially something important
+  example: The wedding was a happy event for our family.
+  tr: olay   | alternatives: hadise
+  de: Ereignis  <- CHECK
+[event:organized_occasion] noun · A2
+  gloss: an organized occasion such as a party or sports competition
+  definition: an organized occasion like a party or a game
+  example: The school is holding a sports event next Saturday.
+  tr: etkinlik   | alternatives: organizasyon
+  de: Veranstaltung   | alternatives: Ereignis  <- CHECK
+
+## WORD: eventually
+[eventually:in_the_end] adverb · B1
+  gloss: in the end, after a long time or many delays
+  definition: after a long time or many delays
+  example: The bus was late, but it eventually arrived.
+  tr: sonunda
+  de: schließlich   | alternatives: letztendlich  <- CHECK
+
+## WORD: ever
+[ever:at_any_time] adverb · A2
+  gloss: at any time, in questions, negatives or comparisons
+  definition: at any time, especially in questions or negative sentences
+  example: Have you ever visited the new library?
+  tr: hiç
+  de: jemals   | alternatives: schon einmal  <- CHECK
+
+## WORD: everlasting
+[everlasting:endless_duration] adjective · B2
+  gloss: lasting forever or for a very long time
+  definition: continuing without stopping, possibly for all time
+  example: She hoped their quiet happiness would be everlasting.
+  tr: sonsuz   | alternatives: ebedi / kalıcı
+  de: ewig  <- CHECK
+
+## WORD: every
+[every:each_one_of_all] determiner · A1
+  gloss: all the members of a group, considered one by one
+  definition: each person or thing in a group, with none left out
+  example: Every morning, we walk to school together.
+  tr: her
+  de: jeder   | alternatives: jede  <- CHECK
+
+## WORD: everybody
+[everybody:all_people] pronoun · A1
+  gloss: all the people in a group or in general
+  definition: all the people in a place or group
+  example: Everybody enjoyed the music at the school party.
+  tr: herkes
+  de: alle   | alternatives: jeder  <- CHECK
+
+## WORD: everyday
+[everyday:ordinary_daily] adjective · A1
+  gloss: ordinary, usual, or happening every day
+  definition: usual and common in normal life
+  example: She wears her everyday shoes to work.
+  tr: günlük   | alternatives: gündelik
+  de: alltäglich   | alternatives: gewöhnlich  <- CHECK
+
+## WORD: everyone
+[everyone:all_people] pronoun · A1
+  gloss: all the people in a group or in general
+  definition: all people in a group or in the world
+  example: Everyone was ready when the bus arrived.
+  tr: herkes
+  de: alle  <- CHECK
+
+## WORD: everything
+[everything:all_things] pronoun · A1
+  gloss: all things or all of a group
+  definition: all the things in a place or group
+  example: Everything is ready for the picnic.
+  tr: her şey
+  de: alles  <- CHECK
+
+## WORD: everywhere
+[everywhere:in_all_places] adverb · A1
+  gloss: in or to all places
+  definition: in or to all places
+  example: I looked everywhere for my keys.
+  tr: her yerde
+  de: überall  <- CHECK
+
+## WORD: evict
+[evict:force_out_of_property] verb · C1
+  gloss: to legally force someone to leave a rented home or land
+  definition: to legally make a person move out of the place they rent
+  example: The landlord tried to evict the family after they stopped paying rent.
+  tr: tahliye etmek
+  de: räumen  <- CHECK
+
+## WORD: evidence
+[evidence:proof] noun · A2
+  gloss: facts or objects that show something is true
+  definition: facts or things that show something is true
+  example: The police found evidence that he took the money.
+  tr: kanıt   | alternatives: delil
+  de: Beweis   | alternatives: Beleg  <- CHECK
+[evidence:testimony] noun · B2
+  gloss: information given in a court to decide a case
+  definition: information that someone tells a court about what happened
+  example: The witness gave evidence about what she had seen that night.
+  tr: ifade   | alternatives: tanıklık
+  de: Aussage   | alternatives: Zeugenaussage  <- CHECK
+
+## WORD: evident
+[evident:clearly_obvious] adjective · B1
+  gloss: easy to see or understand; obvious
+  definition: easy to see or understand; clear to anyone
+  example: It was evident that she had been crying all night.
+  tr: belli   | alternatives: aşikâr
+  de: offensichtlich   | alternatives: klar / deutlich  <- CHECK
+
+## WORD: evidently
+[evidently:clearly_obviously] adverb · B2
+  gloss: used to say something is clearly true from the facts
+  definition: in a way that is easy to see or understand
+  example: He was evidently tired after working all night.
+  tr: besbelli   | alternatives: belli ki
+  de: offensichtlich   | alternatives: eindeutig / klar  <- CHECK
+[evidently:apparently_seemingly] adverb · B2
+  gloss: based on what seems to be true, but not certain
+  definition: in a way that seems true from the signs, though it may not be
+  example: Evidently, the train is delayed, but no one has confirmed it.
+  tr: görünüşe göre   | alternatives: anlaşılan / galiba
+  de: offenbar   | alternatives: anscheinend / scheinbar  <- CHECK
+
+## WORD: evil
+[evil:morally_wrong] adjective · B2
+  gloss: morally bad, cruel, or intending to harm others
+  definition: very bad because it is cruel or meant to hurt others
+  example: The evil plan would put many people in danger.
+  tr: kötü   | alternatives: kötücül / şeytani
+  de: böse   | alternatives: gemein  <- CHECK
+[evil:wickedness] noun · B2
+  gloss: something morally wrong or causing serious harm
+  definition: a force or action that is morally wrong and causes harm
+  example: They believed that evil would be defeated by kindness.
+  tr: kötülük   | alternatives: şer
+  de: Böses   | alternatives: Übel / das Böse  <- CHECK
+
+## WORD: evoke
+[evoke:bring_to_mind] verb · C1
+  gloss: to make someone think of or remember something
+  definition: to make someone remember a past experience or imagine something
+  example: The old photograph evokes summers spent at the lake.
+  tr: anımsatmak   | alternatives: çağrıştırmak / akla getirmek
+  de: wachrufen   | alternatives: hervorrufen  <- CHECK
+[evoke:produce_reaction] verb · C1
+  gloss: to cause a feeling or reaction in people
+  definition: to make people feel an emotion or have a reaction
+  example: The old photographs evoked strong feelings of sadness in her.
+  tr: uyandırmak
+  de: hervorrufen   | alternatives: auslösen / wecken  <- CHECK
+
+## WORD: evolution
+[evolution:gradual_development] noun · B2
+  gloss: the gradual process of change and development over time
+  definition: a slow process in which something changes and becomes different over time
+  example: The evolution of the city is clear in its old buildings.
+  tr: gelişim   | alternatives: evrim
+  de: Entwicklung   | alternatives: Evolution  <- CHECK
+
+## WORD: evolutionary
+[evolutionary:gradual_development] adjective · C1
+  gloss: relating to gradual change and development over time
+  definition: relating to slow, natural change in living things or systems over time
+  example: The scientists studied the evolutionary changes in these birds over time.
+  tr: evrimsel
+  de: evolutionär  <- CHECK
+
+## WORD: evolve
+[evolve:develop_gradually] verb · B2
+  gloss: to develop or change gradually over time
+  definition: to change or develop slowly over a long period
+  example: The small village evolved into a busy modern city.
+  tr: gelişmek   | alternatives: evrilmek / değişmek
+  de: sich entwickeln   | alternatives: sich wandeln  <- CHECK
+[evolve:biological_change] verb · B2
+  gloss: to change slowly into a different species over generations
+  definition: to change across many generations until becoming a different kind of living thing
+  example: Scientists study how island birds evolve over time.
+  tr: evrim geçirmek   | alternatives: evrilmek
+  de: sich entwickeln  <- CHECK
+
+## WORD: ewe
+[ewe:female_sheep] noun · C1
+  gloss: an adult female sheep
+  definition: an adult female sheep
+  example: The farmer kept one ram and twenty ewes in the field.
+  tr: koyun   | alternatives: dişi koyun
+  de: Mutterschaf  <- CHECK
+
+## WORD: exact
+[exact:precise] adjective · B1
+  gloss: completely correct or precise in every detail
+  definition: completely correct in every small detail
+  example: Please give me the exact time of the meeting.
+  tr: kesin   | alternatives: tam
+  de: genau   | alternatives: exakt  <- CHECK
+[exact:same_specific] adjective · B1
+  gloss: the same one, not just similar
+  definition: the very same one, not a different but similar one
+  example: Please bring the exact book you borrowed yesterday.
+  tr: aynı   | alternatives: tıpatıp aynı
+  de: derselbe   | alternatives: genau derselbe  <- CHECK
+
+## WORD: exactly
+[exactly:precisely] adverb · A2
+  gloss: no more and no less; precisely
+  definition: in a precise way, with no more or less
+  example: The recipe says to add exactly two cups of flour.
+  tr: tam olarak   | alternatives: tam
+  de: genau   | alternatives: exakt  <- CHECK
+[exactly:emphasis_agreement] adverb · B1
+  gloss: used to emphasize or agree strongly
+  definition: used to show strong agreement or to make a statement stronger
+  example: That is exactly what I was thinking too.
+  tr: aynen   | alternatives: tam olarak / kesinlikle
+  de: genau  <- CHECK
+
+## WORD: exactness
+[exactness:precision] noun · B2
+  gloss: the quality of being completely accurate and precise
+  definition: the quality of being completely correct and precise in every detail
+  example: The exactness of her measurements impressed the whole team.
+  tr: hassasiyet   | alternatives: kesinlik / doğruluk
+  de: Genauigkeit   | alternatives: Präzision  <- CHECK
+
+## WORD: exaggerate
+[exaggerate:overstate] noun · B2
+  gloss: to make something seem larger or worse than it really is
+  definition: to describe something as bigger or more serious than it really is
+  example: He tends to exaggerate when telling stories about fishing.
+  tr: abartmak   | alternatives: mübalağa etmek
+  de: übertreiben  <- CHECK
+
+## WORD: exaggeration
+[exaggeration:overstatement] noun · B2
+  gloss: a statement that makes something seem bigger or better than it is
+  definition: a statement that makes something seem larger or more important than it is
+  example: Saying you waited for hours is a slight exaggeration.
+  tr: abartı   | alternatives: abartma / mübalağa
+  de: Übertreibung  <- CHECK
+
+## WORD: exalt
+[exalt:praise_highly] verb · B2
+  gloss: to praise someone or something greatly
+  definition: to speak about someone or something with great admiration
+  example: The article exalted her work as a major achievement.
+  tr: yüceltmek   | alternatives: övmek / göklere çıkarmak
+  de: preisen   | alternatives: rühmen  <- CHECK
+
+## WORD: exam
+[exam:test_of_knowledge] noun · A2
+  gloss: an official test of knowledge or ability
+  definition: an important test that shows how much you know
+  example: She studied all week because her final exam is on Monday.
+  tr: sınav   | alternatives: imtihan
+  de: Prüfung   | alternatives: Examen / Test  <- CHECK
+
+## WORD: examination
+[examination:test] noun · B1
+  gloss: an official test of knowledge or ability
+  definition: an official test of what you know or can do
+  example: She passed the final examination and got her degree.
+  tr: sınav   | alternatives: imtihan
+  de: Prüfung   | alternatives: Test  <- CHECK
+[examination:medical_check] noun · B1
+  gloss: a medical check of the body by a doctor
+  definition: a doctor’s check of your body to see if you are healthy
+  example: The doctor scheduled an examination before I started treatment.
+  tr: muayene
+  de: Untersuchung   | alternatives: ärztliche Untersuchung  <- CHECK
+[examination:careful_study] noun · B2
+  gloss: a careful look at or study of something
+  definition: a close review of something to understand its details
+  example: The report needs further examination before we accept its findings.
+  tr: inceleme   | alternatives: tetkik / araştırma
+  de: Prüfung   | alternatives: Untersuchung / Überprüfung  <- CHECK
+
+## WORD: examine
+[examine:inspect_closely] verb · B1
+  gloss: to look at something carefully in order to learn about it
+  definition: to look at something carefully to learn more about it
+  example: The scientists examined the rocks under a microscope.
+  tr: incelemek
+  de: untersuchen   | alternatives: prüfen / begutachten  <- CHECK
+[examine:test_knowledge] verb · B1
+  gloss: to ask someone questions to test their knowledge
+  definition: to ask someone questions to find out what they know
+  example: The teacher will examine us on the history chapter tomorrow.
+  tr: sınava çekmek   | alternatives: sınav yapmak
+  de: prüfen   | alternatives: abfragen  <- CHECK
+[examine:medical_check] verb · B1
+  gloss: to check someone's body or health
+  definition: to check someone's body to find out if they are ill
+  example: The doctor will examine you before prescribing medicine.
+  tr: muayene etmek
+  de: untersuchen  <- CHECK
+
+## WORD: examinee
+[examinee:test_taker] noun · B2
+  gloss: a person who is taking an exam
+  definition: a person answering questions during an official school or job assessment
+  example: Each examinee must leave their phone outside the room.
+  tr: sınav adayı   | alternatives: sınava giren kişi
+  de: Prüfling   | alternatives: Prüfungsteilnehmer  <- CHECK
+
+## WORD: examiner
+[examiner:test_judge] noun · B1
+  gloss: a person who tests or assesses someone's knowledge or ability
+  definition: a person who checks how well someone knows a subject or can do something
+  example: The examiner asked me to explain my answer.
+  tr: sınav görevlisi   | alternatives: sınavı yapan kişi
+  de: Prüfer   | alternatives: Prüferin  <- CHECK
+
+## WORD: example
+[example:instance_illustration] noun · A1
+  gloss: a thing or case that shows what something is like
+  definition: a thing or case that shows what something is like
+  example: This is a good example of her kindness.
+  tr: örnek
+  de: Beispiel  <- CHECK
+[example:model_to_follow] noun · B1
+  gloss: a person or thing that others should copy or imitate
+  definition: a person or thing people can learn from and try to be like
+  example: Her honesty makes her an example for the whole team.
+  tr: örnek   | alternatives: rol model
+  de: Vorbild  <- CHECK
+
+## WORD: excavation
+[excavation:digging_process] noun · C1
+  gloss: the act of digging and removing earth or archaeological remains
+  definition: the process of removing soil or buried objects by digging
+  example: The excavation uncovered pottery beneath the old road.
+  tr: kazı   | alternatives: kazı çalışması
+  de: Ausgrabung  <- CHECK
+[excavation:archaeological_site] noun · C1
+  gloss: a place where archaeologists dig for old objects
+  definition: a place where experts dig carefully to find old objects
+  example: The team uncovered ancient pottery at the excavation near the river.
+  tr: kazı alanı   | alternatives: kazı yeri
+  de: Ausgrabungsstätte   | alternatives: Grabungsstätte  <- CHECK
+
+## WORD: exceed
+[exceed:be_greater_than] verb · B2
+  gloss: to be greater in amount or number than something
+  definition: to be more than a particular amount or number
+  example: The final cost may exceed our original budget by a lot.
+  tr: aşmak   | alternatives: geçmek
+  de: übersteigen   | alternatives: überschreiten  <- CHECK
+
+## WORD: excel
+[excel:do_very_well] verb · B2
+  gloss: to be extremely good at an activity or subject
+  definition: to do something extremely well, especially compared with others
+  example: She excels at science and often helps her classmates.
+  tr: çok başarılı olmak   | alternatives: üstün olmak
+  de: sich auszeichnen   | alternatives: glänzen / hervorragend sein  <- CHECK
+
+## WORD: excellence
+[excellence:high_quality] noun · B1
+  gloss: the quality of being extremely good
+  definition: the state of being among the very best
+  example: The award recognizes excellence in design and service.
+  tr: mükemmellik   | alternatives: üstünlük
+  de: Exzellenz   | alternatives: Spitzenqualität  <- CHECK
+
+## WORD: excellent
+[excellent:very_good] adjective · A1
+  gloss: extremely good; of very high quality
+  definition: extremely good or of very high quality
+  example: She did an excellent job on her homework.
+  tr: mükemmel   | alternatives: harika
+  de: ausgezeichnet   | alternatives: hervorragend / sehr gut  <- CHECK
+
+## WORD: except
+[except:not_including] preposition · A2
+  gloss: not including a particular person or thing
+  definition: with one person or thing left out
+  example: Everyone came to the picnic except my brother.
+  tr: dışında   | alternatives: hariç
+  de: außer   | alternatives: mit Ausnahme von  <- CHECK
+[except:but_not] conjunction · A2
+  gloss: used before stating the only exception
+  definition: but; used to introduce the only reason something is not true
+  example: I would join you, except I have to work.
+  tr: ama   | alternatives: ancak / fakat
+  de: aber   | alternatives: nur  <- CHECK
+
+## WORD: exception
+[exception:exceptional_case] noun · B2
+  gloss: a person, thing, or situation that does not follow a general rule or usual pattern
+  definition: a case that does not follow the usual rule
+  example: Everyone must attend, but she is an exception.
+  tr: istisna
+  de: Ausnahme  <- CHECK
+
+## WORD: exceptional
+[exceptional:unusually_good] adjective · B2
+  gloss: much better than usual; extremely good
+  definition: much better than most others of its kind
+  example: The chef prepared an exceptional meal for the guests.
+  tr: olağanüstü   | alternatives: mükemmel / fevkalade
+  de: hervorragend   | alternatives: außergewöhnlich / ausgezeichnet  <- CHECK
+[exceptional:unusual] adjective · B2
+  gloss: unusual and not happening often
+  definition: not usual and happening only rarely
+  example: Snow in this region is exceptional, especially in May.
+  tr: olağandışı   | alternatives: nadir / ender
+  de: ungewöhnlich   | alternatives: selten / außergewöhnlich  <- CHECK
+
+## WORD: exceptionally
+[exceptionally:to_a_high_degree] adverb · B2
+  gloss: to a much greater degree than usual; extremely
+  definition: to a much greater degree than usual
+  example: The restaurant was exceptionally busy on Friday night.
+  tr: son derece   | alternatives: olağanüstü
+  de: außergewöhnlich  <- CHECK
+
+## WORD: excess
+[excess:too_much_amount] noun · B1
+  gloss: an amount that is more than needed or allowed
+  definition: an amount greater than what is needed or permitted
+  example: Any excess will be returned to your account.
+  tr: fazlalık
+  de: Überschuss   | alternatives: Übermaß  <- CHECK
+[excess:extra_amount] adjective · C1
+  gloss: more than is usual, needed, or allowed
+  definition: more than what is needed, usual, or permitted
+  example: The airline charged us for our excess luggage at the gate.
+  tr: fazla   | alternatives: aşırı
+  de: überschüssig   | alternatives: übermäßig / zusätzlich  <- CHECK
+
+## WORD: excessive
+[excessive:too_much] adjective · B2
+  gloss: much more than is necessary or reasonable
+  definition: greater than what is needed or fair
+  example: The hotel charged an excessive fee for late checkout.
+  tr: aşırı   | alternatives: fazla
+  de: übermäßig   | alternatives: übertrieben  <- CHECK
+
+## WORD: exchange
+[exchange:give_and_receive] verb · B1
+  gloss: to give something and get something else in return
+  definition: to give something to someone and receive something from them
+  example: We exchanged books after finishing our reading.
+  tr: değiş tokuş etmek   | alternatives: takas etmek / değiştirmek
+  de: tauschen   | alternatives: austauschen  <- CHECK
+[exchange:mutual_exchange] noun · A2
+  gloss: the act of giving something and receiving something else in return
+  definition: the act of giving something and getting something else back
+  example: They arranged an exchange of books after class.
+  tr: değiş tokuş   | alternatives: değişim / takas
+  de: Tausch   | alternatives: Austausch  <- CHECK
+[exchange:currency_conversion] verb · A2
+  gloss: to change money into another currency
+  definition: to change money from one country's currency to another
+  example: We exchanged our dollars for euros at the airport.
+  tr: bozdurmak
+  de: wechseln   | alternatives: umtauschen  <- CHECK
+[exchange:currency_market] noun · B2
+  gloss: a place or system where currencies or goods are traded
+  definition: a place or system where people buy and sell currencies or goods
+  example: Prices on the stock exchange fell sharply this morning.
+  tr: borsa
+  de: Börse  <- CHECK
+
+## WORD: excite
+[excite:make_eager] verb · B1
+  gloss: to make someone feel excited, happy, or enthusiastic
+  definition: to make someone feel very happy and eager about something
+  example: The news of our school trip excited everyone.
+  tr: heyecanlandırmak   | alternatives: coşturmak
+  de: begeistern   | alternatives: aufregen  <- CHECK
+[excite:arouse_interest] verb · B2
+  gloss: to cause interest or curiosity in someone
+  definition: to make someone want to learn more about something
+  example: The book's opening chapter excited me enough to keep reading.
+  tr: ilgisini çekmek   | alternatives: meraklandırmak
+  de: interessieren   | alternatives: begeistern / neugierig machen  <- CHECK
+
+## WORD: excited
+[excited:happy_eager] adjective · A1
+  gloss: feeling happy and eager about something
+  definition: feeling very happy and wanting something to happen
+  example: The children are excited about the school trip.
+  tr: heyecanlı
+  de: aufgeregt   | alternatives: begeistert / gespannt  <- CHECK
+
+## WORD: excitedly
+[excitedly:with_enthusiasm] adverb · B1
+  gloss: in a happy, eager, or enthusiastic way
+  definition: in a happy and eager way
+  example: The children ran excitedly to open their presents.
+  tr: heyecanla   | alternatives: coşkuyla
+  de: begeistert   | alternatives: aufgeregt  <- CHECK
+
+## WORD: excitement
+[excitement:feeling_of_enthusiasm] noun · B1
+  gloss: a strong feeling of happiness and eagerness
+  definition: a strong, happy feeling when you are eager for something
+  example: The children shouted with excitement before the school trip.
+  tr: heyecan
+  de: Begeisterung   | alternatives: Aufregung  <- CHECK
+
+## WORD: exciting
+[exciting:thrilling] adjective · A1
+  gloss: making you feel happy, interested and full of energy
+  definition: making you feel very happy, interested, and full of energy
+  example: The football match was exciting and we all cheered.
+  tr: heyecan verici
+  de: aufregend   | alternatives: spannend  <- CHECK
+
+## WORD: exclaim
+[exclaim:cry_out] verb · B2
+  gloss: to say something suddenly and loudly because of strong feeling
+  definition: to speak suddenly and loudly because you feel a strong emotion
+  example: “That was amazing!” she exclaimed after the final song.
+  tr: haykırmak   | alternatives: bağırmak
+  de: ausrufen   | alternatives: rufen  <- CHECK
+
+## WORD: exclude
+[exclude:exclude_or_leave_out] verb · B2
+  gloss: to keep someone or something out or deliberately not include them
+  definition: to deliberately keep someone or something out of a group or list
+  example: The club decided to exclude members who never paid their fees.
+  tr: dışlamak   | alternatives: hariç tutmak / dışarıda bırakmak
+  de: ausschließen   | alternatives: nicht berücksichtigen  <- CHECK
+
+## WORD: exclusion
+[exclusion:exclusion] noun · B2
+  gloss: the act of keeping someone or something out or not including them
+  definition: the act of leaving someone or something out or stopping them from entering
+  example: The policy led to the exclusion of local families from the event.
+  tr: dışlama   | alternatives: hariç tutma
+  de: Ausschluss   | alternatives: Ausgrenzung  <- CHECK
+
+## WORD: exclusive
+[exclusive:restricted_access] adjective · B1
+  gloss: limited to or available only to a particular person or group
+  definition: only for a certain person or group, not everyone
+  example: She was invited to an exclusive event at the hotel.
+  tr: özel
+  de: exklusiv  <- CHECK
+[exclusive:high_class] adjective · B2
+  gloss: expensive and intended for rich or upper-class people
+  definition: costing a lot and designed for wealthy people
+  example: They booked a table at an exclusive restaurant downtown.
+  tr: lüks   | alternatives: seçkin
+  de: exklusiv   | alternatives: vornehm  <- CHECK
+
+## WORD: exclusively
+[exclusively:only_for_one] adverb · B2
+  gloss: only, and not including anyone or anything else
+  definition: only for one person or group, with no others included
+  example: This room is exclusively for staff during the event.
+  tr: yalnızca   | alternatives: sadece
+  de: ausschließlich   | alternatives: nur  <- CHECK
+
+## WORD: excursion
+[excursion:short_trip] noun · B2
+  gloss: a short trip made for pleasure or education
+  definition: a short trip taken for fun or to learn something
+  example: Our class went on an excursion to the science museum.
+  tr: gezi   | alternatives: kısa yolculuk
+  de: Ausflug  <- CHECK
+
+## WORD: excuse
+[excuse:reason_justification] noun · B1
+  gloss: a reason you give to explain or defend your behaviour
+  definition: a reason you give to explain why you did something
+  example: He gave a good excuse for being late to class.
+  tr: bahane   | alternatives: mazeret / gerekçe
+  de: Ausrede   | alternatives: Entschuldigung / Begründung  <- CHECK
+[excuse:forgive] verb · B1
+  gloss: to forgive someone for something they did
+  definition: to decide not to be angry with someone for something they did
+  example: Please excuse me for forgetting your birthday.
+  tr: affetmek   | alternatives: bağışlamak
+  de: verzeihen   | alternatives: vergeben  <- CHECK
+[excuse:release_from_duty] verb · B2
+  gloss: to allow someone not to do a duty or task
+  definition: to let someone not do a job or duty
+  example: The coach excused him from training because of his injury.
+  tr: muaf tutmak   | alternatives: izin vermek
+  de: befreien  <- CHECK
+
+## WORD: execute
+[execute:carry_out_plan] verb · B2
+  gloss: to carry out a plan, order, or piece of work
+  definition: to do or complete a plan or task
+  example: The team executed the project exactly as planned.
+  tr: uygulamak   | alternatives: gerçekleştirmek
+  de: ausführen   | alternatives: umsetzen / durchführen  <- CHECK
+[execute:kill_legally] verb · B2
+  gloss: to kill someone as a legal punishment
+  definition: to kill someone as a punishment ordered by a court
+  example: The judge said the murderer would be executed at dawn.
+  tr: idam etmek   | alternatives: infaz etmek
+  de: hinrichten  <- CHECK
+[execute:run_computer_code] verb · B2
+  gloss: to run a computer program or command
+  definition: to make a computer program or instruction work
+  example: Select the file and execute it from the menu.
+  tr: çalıştırmak   | alternatives: yürütmek
+  de: ausführen   | alternatives: starten  <- CHECK
+
+## WORD: execution
+[execution:killing_sentence] noun · B2
+  gloss: the act of killing someone as a legal punishment
+  definition: the legal punishment of killing someone
+  example: The court debated whether execution was ever justified.
+  tr: idam   | alternatives: infaz
+  de: Hinrichtung  <- CHECK
+[execution:carrying_out] noun · B2
+  gloss: the act of doing or carrying out a plan or task
+  definition: the process of putting a plan or task into action
+  example: The team's execution of the strategy impressed the board.
+  tr: uygulama   | alternatives: gerçekleştirme
+  de: Umsetzung   | alternatives: Ausführung / Durchführung  <- CHECK
+
+## WORD: executive
+[executive:senior_manager] noun · B2
+  gloss: a senior manager in a company or organization
+  definition: a person with a high position who makes important decisions
+  example: The executive approved the new budget for the project.
+  tr: yönetici   | alternatives: üst düzey yönetici / idareci
+  de: Führungskraft   | alternatives: Manager  <- CHECK
+[executive:relating_to_management] adjective · B2
+  gloss: relating to management or carrying out decisions
+  definition: connected with the people who run an organization and make important decisions
+  example: She joined the executive team after the company changed its structure.
+  tr: yönetici   | alternatives: idari / yönetsel
+  de: leitend   | alternatives: geschäftsführend  <- CHECK
+
+## WORD: exempt
+[exempt:not_required] adjective · C1
+  gloss: not having to do something that others must do
+  definition: not required to follow a rule or meet a condition that applies to others
+  example: Students with medical certificates are exempt from the fitness test.
+  tr: muaf
+  de: befreit   | alternatives: ausgenommen  <- CHECK
+[exempt:free_from_obligation] verb · C1
+  gloss: to officially free someone from a duty or payment
+  definition: to officially say someone does not have to do a duty or pay
+  example: The new rules exempt small businesses from paying the tax.
+  tr: muaf tutmak
+  de: befreien   | alternatives: ausnehmen  <- CHECK
+
+## WORD: exercise
+[exercise:physical_activity] noun · A2
+  gloss: physical activity done to stay healthy or keep fit
+  definition: physical activity that you do to stay healthy and strong
+  example: She does exercise every morning before going to work.
+  tr: egzersiz   | alternatives: spor
+  de: Sport   | alternatives: Bewegung  <- CHECK
+[exercise:do_physical_activity] verb · A1
+  gloss: to do physical activity to stay healthy or keep fit
+  definition: to move your body to stay healthy and strong
+  example: I exercise for thirty minutes every morning.
+  tr: egzersiz yapmak   | alternatives: spor yapmak
+  de: trainieren   | alternatives: Sport treiben  <- CHECK
+[exercise:practice_task] noun · A2
+  gloss: a task or set of questions for practising or testing a skill
+  definition: a set of questions or tasks used to help you learn or test a skill
+  example: Please finish the exercise on page twelve before class.
+  tr: alıştırma   | alternatives: egzersiz
+  de: Übung   | alternatives: Aufgabe  <- CHECK
+
+## WORD: exert
+[exert:apply_force_effort] verb · C1
+  gloss: to use force, influence, or effort to achieve an effect
+  definition: to use strength or influence to make something happen
+  example: The committee exerted pressure on officials to change the policy.
+  tr: uygulamak   | alternatives: sarf etmek / kullanmak
+  de: ausüben  <- CHECK
+
+## WORD: exhaust
+[exhaust:make_tired] verb · B1
+  gloss: to make someone very tired
+  definition: to make someone feel very tired
+  example: The long hike exhausted us by the time we reached camp.
+  tr: yormak   | alternatives: bitkin düşürmek
+  de: erschöpfen   | alternatives: ermüden / auslaugen  <- CHECK
+[exhaust:use_up] verb · B2
+  gloss: to use all of something until none is left
+  definition: to use all of a supply until nothing remains
+  example: The long journey exhausted all the fuel in the tank.
+  tr: tüketmek   | alternatives: bitirmek
+  de: aufbrauchen   | alternatives: erschöpfen / verbrauchen  <- CHECK
+[exhaust:waste_gas] noun · B2
+  gloss: waste gas released from an engine
+  definition: waste gas that comes out of an engine
+  example: The old truck released a cloud of black exhaust.
+  tr: egzoz   | alternatives: egzoz gazı
+  de: Abgas   | alternatives: Auspuffgas  <- CHECK
+
+## WORD: exhausted
+[exhausted:very_tired] adjective · B1
+  gloss: extremely tired, with no energy left
+  definition: having no energy left and needing to rest
+  example: After the long hike, we were completely exhausted.
+  tr: bitkin   | alternatives: tükenmiş
+  de: erschöpft  <- CHECK
+[exhausted:used_up] adjective · B2
+  gloss: completely used up or finished
+  definition: completely used up, with nothing left
+  example: The team's budget was exhausted before the project ended.
+  tr: tükenmiş   | alternatives: bitmiş
+  de: aufgebraucht   | alternatives: erschöpft / verbraucht  <- CHECK
+
+## WORD: exhausting
+[exhausting:very_tiring] adjective · B2
+  gloss: making you feel very tired
+  definition: requiring great effort and leaving you with little energy
+  example: The hike was exhausting, but the views were worth it.
+  tr: yorucu
+  de: anstrengend   | alternatives: ermüdend  <- CHECK
+
+## WORD: exhaustion
+[exhaustion:extreme_tiredness] noun · B2
+  gloss: a state of being extremely tired
+  definition: a state of having no energy after too much work or activity
+  example: After the long hike, exhaustion made him sit down.
+  tr: bitkinlik   | alternatives: tükenmişlik
+  de: Erschöpfung   | alternatives: Müdigkeit  <- CHECK
+[exhaustion:using_up] noun · B2
+  gloss: the act of using all of something up
+  definition: the act of using all of a supply until none remains
+  example: The exhaustion of the city's water reserves worried everyone.
+  tr: tüketme
+  de: Erschöpfung   | alternatives: Aufbrauch / Verbrauch  <- CHECK
+
+## WORD: exhibit
+[exhibit:show_publicly] verb · B2
+  gloss: to show something in a public place for people to see
+  definition: to put something in a public place so people can see it
+  example: The gallery will exhibit her paintings for three weeks.
+  tr: sergilemek   | alternatives: teşhir etmek / göstermek
+  de: ausstellen   | alternatives: zeigen / präsentieren  <- CHECK
+[exhibit:display_quality] verb · B2
+  gloss: to show a quality, feeling, or sign
+  definition: to show a particular quality, feeling, or sign
+  example: The team exhibited great courage during the difficult match.
+  tr: sergilemek   | alternatives: göstermek / ortaya koymak
+  de: zeigen   | alternatives: aufweisen  <- CHECK
+[exhibit:displayed_object] noun · C1
+  gloss: an object displayed in a museum or exhibition
+  definition: an object put in a museum for people to look at
+  example: The museum's most famous exhibit is a golden mask.
+  tr: sergilenen eser   | alternatives: sergilenen nesne / sergi eseri
+  de: Exponat   | alternatives: Ausstellungsstück  <- CHECK
+
+## WORD: exhibition
+[exhibition:public_display] noun · A2
+  gloss: a public event where art or other objects are shown
+  definition: a public event where people can see paintings or other objects
+  example: We saw old tools at the exhibition yesterday.
+  tr: sergi
+  de: Ausstellung  <- CHECK
+[exhibition:displaying_quality] noun · B2
+  gloss: an act that shows a quality, skill, or kind of behavior
+  definition: an act that makes a particular ability or type of behavior clear
+  example: Her calm exhibition of patience impressed the whole team.
+  tr: sergileme
+  de: Demonstration   | alternatives: Beweis / Zurschaustellung / Ausdruck  <- CHECK
+
+## WORD: exile
+[exile:forced_absence] noun · B2
+  gloss: being forced to live away from your own country
+  definition: a period when someone must live outside their own country
+  example: During his exile, he wrote letters to his family.
+  tr: sürgün
+  de: Exil   | alternatives: Verbannung  <- CHECK
+[exile:exiled_person] noun · B2
+  gloss: a person forced to live away from their country
+  definition: a person forced to live outside their own country
+  example: The exile wrote letters home but could not return.
+  tr: sürgün
+  de: Verbannter   | alternatives: Exilant  <- CHECK
+
+## WORD: exist
+[exist:be_real] verb · A2
+  gloss: to be real or present in the world
+  definition: to be real or present in the world
+  example: Scientists are asking whether life exists on other planets.
+  tr: var olmak   | alternatives: mevcut olmak
+  de: existieren  <- CHECK
+
+## WORD: existence
+[existence:state_of_being] noun · B1
+  gloss: the state of being real or present
+  definition: the state of being real or present in the world
+  example: Many people question the existence of life on other planets.
+  tr: varlık   | alternatives: mevcudiyet / varoluş
+  de: Existenz   | alternatives: Dasein  <- CHECK
+
+## WORD: existing
+[existing:currently_present] adjective · B2
+  gloss: already present or in use; not new or newly created
+  definition: already there or in use, not new
+  example: We must improve the existing system instead of building a new one.
+  tr: mevcut   | alternatives: var olan
+  de: bestehend   | alternatives: vorhanden  <- CHECK
+
+## WORD: exit
+[exit:way_out] noun · A2
+  gloss: a door or passage you use to leave a place
+  definition: a door or passage that lets you leave a place
+  example: The fire exit is at the end of the hall.
+  tr: çıkış
+  de: Ausgang  <- CHECK
+[exit:leave_a_place] verb · A2
+  gloss: to go out of a place or building
+  definition: to go out of a room or building
+  example: Please exit the building through the back door.
+  tr: çıkmak
+  de: verlassen   | alternatives: hinausgehen  <- CHECK
+
+## WORD: exotic
+[exotic:foreign_strange] adjective · B2
+  gloss: unusual and interesting because it comes from a distant place
+  definition: unusual and interesting because it comes from a faraway country
+  example: The market sells exotic fruits from South America.
+  tr: egzotik   | alternatives: yabancı
+  de: exotisch  <- CHECK
+
+## WORD: expand
+[expand:become_larger] verb · B1
+  gloss: to become larger in size, amount, or number
+  definition: to become bigger in size, amount, or number
+  example: The company expects its customer base to expand next year.
+  tr: büyümek   | alternatives: genişlemek / artmak
+  de: wachsen   | alternatives: sich vergrößern / zunehmen  <- CHECK
+[expand:make_larger] verb · B1
+  gloss: to make something larger in size, amount, or number
+  definition: to add to something so that it takes up more space or contains more
+  example: They plan to expand the kitchen before winter.
+  tr: genişletmek   | alternatives: büyütmek
+  de: erweitern   | alternatives: vergrößern / ausbauen  <- CHECK
+
+## WORD: expansion
+[expansion:growth_increase] noun · B2
+  gloss: the process of becoming larger or increasing in amount
+  definition: the process of becoming larger or greater in size or amount
+  example: The rapid expansion of the city surprised many longtime residents.
+  tr: büyüme   | alternatives: genişleme
+  de: Wachstum   | alternatives: Ausdehnung  <- CHECK
+
+## WORD: expect
+[expect:think_will_happen] verb · A2
+  gloss: to think that something will probably happen
+  definition: to believe that something will probably happen
+  example: We expect rain, so take an umbrella.
+  tr: beklemek   | alternatives: ummak
+  de: erwarten  <- CHECK
+[expect:demand_require] verb · B1
+  gloss: to demand that someone does something
+  definition: to demand that someone does something
+  example: The teacher expects us to finish our homework on time.
+  tr: beklemek   | alternatives: istemek / talep etmek
+  de: erwarten   | alternatives: verlangen  <- CHECK
+
+## WORD: expectation
+[expectation:belief_something_will_happen] noun · B2
+  gloss: a belief that something will happen or someone will act in a certain way
+  definition: a belief about what is likely to happen or how someone will behave
+  example: Her expectation was that the train would arrive on time.
+  tr: beklenti
+  de: Erwartung   | alternatives: Annahme  <- CHECK
+
+## WORD: expected
+[expected:anticipated] adjective · B2
+  gloss: believed or thought likely to happen or arrive
+  definition: believed likely to happen or arrive
+  example: The expected guests were delayed by heavy traffic.
+  tr: beklenen
+  de: erwartet  <- CHECK
+
+## WORD: expedition
+[expedition:journey] noun · B2
+  gloss: an organized journey made for a special purpose
+  definition: an organized journey to a far place for a special purpose
+  example: The team joined an expedition to the mountains last spring.
+  tr: sefer   | alternatives: keşif gezisi / gezi
+  de: Expedition   | alternatives: Forschungsreise  <- CHECK
+
+## WORD: expel
+[expel:force_out_of_school] verb · B2
+  gloss: to officially make a student leave a school
+  definition: to officially make a student leave a school permanently
+  example: The school decided to expel him for cheating on the exam.
+  tr: okuldan atmak   | alternatives: okuldan uzaklaştırmak
+  de: verweisen   | alternatives: der Schule verweisen  <- CHECK
+[expel:force_out_of_country] verb · B2
+  gloss: to force a foreigner to leave a country
+  definition: to officially make a foreign person leave a country
+  example: The government decided to expel the diplomat after the incident.
+  tr: sınır dışı etmek
+  de: ausweisen   | alternatives: des Landes verweisen  <- CHECK
+[expel:force_out] verb · B2
+  gloss: to make someone or something leave a place or group
+  definition: to make a person or thing leave a place or group
+  example: The club voted to expel him after the argument.
+  tr: kovmak   | alternatives: atmak / çıkarmak
+  de: ausschließen   | alternatives: hinauswerfen  <- CHECK
+[expel:push_out_substance] verb · C1
+  gloss: to force air, gas or liquid out of something
+  definition: to force air, gas or liquid out of something
+  example: The pump expels the water through a narrow pipe.
+  tr: dışarı atmak   | alternatives: boşaltmak / püskürtmek
+  de: ausstoßen  <- CHECK
+
+## WORD: expenditure
+[expenditure:spending_money] noun · C1
+  gloss: the total amount of money spent on something
+  definition: the total amount of money paid for a particular purpose
+  example: The report shows a sharp rise in household expenditure this year.
+  tr: harcama   | alternatives: gider / masraf
+  de: Ausgaben   | alternatives: Aufwendungen  <- CHECK
+
+## WORD: expense
+[expense:cost_money_spent] noun · B1
+  gloss: money that you spend on something
+  definition: money you pay for something
+  example: Travel expenses are higher when we book late.
+  tr: masraf   | alternatives: gider / harcama
+  de: Ausgabe   | alternatives: Kosten  <- CHECK
+
+## WORD: expensive
+[expensive:costing_a_lot] adjective · A1
+  gloss: costing a lot of money
+  definition: having a high price
+  example: We chose the cheaper room because this one was expensive.
+  tr: pahalı
+  de: teuer  <- CHECK
+
+## WORD: experience
+[experience:knowledge_from_doing] noun · A2
+  gloss: knowledge or skill gained by doing something
+  definition: knowledge or skill you get from doing something
+  example: She has years of experience in teaching young children.
+  tr: deneyim   | alternatives: tecrübe
+  de: Erfahrung  <- CHECK
+[experience:event_that_happens] noun · B1
+  gloss: an event or situation that you live through
+  definition: something that happens to you, especially an important event
+  example: The whole experience felt strange, but I enjoyed it.
+  tr: deneyim   | alternatives: yaşantı / tecrübe
+  de: Erlebnis   | alternatives: Erfahrung  <- CHECK
+[experience:undergo_feel] verb · B1
+  gloss: to feel or go through something happening to you
+  definition: to feel something happen to you or affect you
+  example: Many visitors experience heavy rain during the spring.
+  tr: yaşamak   | alternatives: deneyimlemek
+  de: erleben   | alternatives: erfahren / durchmachen  <- CHECK
+
+## WORD: experienced
+[experienced:having_skill] adjective · B1
+  gloss: having knowledge or skill from doing something for a long time
+  definition: having a lot of knowledge or skill from doing something for a long time
+  example: She is an experienced nurse who has worked here for years.
+  tr: deneyimli   | alternatives: tecrübeli
+  de: erfahren   | alternatives: versiert  <- CHECK
+
+## WORD: experiment
+[experiment:scientific_test] noun · B1
+  gloss: a scientific test done to find out what happens
+  definition: a scientific test done to find out what happens
+  example: The students did an experiment with plants and water.
+  tr: deney
+  de: Experiment   | alternatives: Versuch  <- CHECK
+[experiment:try_something_new] noun · B1
+  gloss: an attempt to do something new to see the result
+  definition: a try at doing something new to see what happens
+  example: The school started a small experiment with longer lunch breaks.
+  tr: deneme
+  de: Versuch   | alternatives: Experiment  <- CHECK
+[experiment:conduct_test] verb · B2
+  gloss: to do a scientific test or try something new
+  definition: to try a new method or test an idea carefully
+  example: Scientists experiment with new drugs before giving them to patients.
+  tr: deney yapmak   | alternatives: denemek
+  de: experimentieren   | alternatives: ausprobieren  <- CHECK
+
+## WORD: experimental
+[experimental:test_based] adjective · C1
+  gloss: involving experiments or using ideas that are still being tested
+  definition: using controlled tests or ideas that are still being checked
+  example: The hospital offered an experimental treatment in a carefully monitored study.
+  tr: deneysel
+  de: experimentell  <- CHECK
+[experimental:innovative] adjective · C1
+  gloss: using new ideas or methods that are not yet established
+  definition: using original ideas or methods that have not yet become common
+  example: Her experimental furniture combines desks with indoor gardens.
+  tr: yenilikçi   | alternatives: deneysel
+  de: innovativ   | alternatives: experimentell / neuartig  <- CHECK
+
+## WORD: expert
+[expert:skilled_person] noun · A2
+  gloss: a person with special knowledge or skill in a subject
+  definition: a person who knows a lot about a subject
+  example: She is an expert on ancient history.
+  tr: uzman
+  de: Experte   | alternatives: Fachmann  <- CHECK
+
+## WORD: expertise
+[expertise:specialist_skill] noun · C1
+  gloss: great skill or knowledge in a particular field
+  definition: a high level of skill or knowledge in a subject
+  example: Her expertise in medicine saved many patients' lives.
+  tr: uzmanlık
+  de: Fachwissen   | alternatives: Fachkenntnis / Expertise  <- CHECK
+
+## WORD: expire
+[expire:come_to_an_end] verb · B2
+  gloss: to stop being valid or usable after a period of time
+  definition: to stop being usable or accepted after a set period of time
+  example: My passport will expire next month, so I need a new one.
+  tr: süresi dolmak
+  de: ablaufen   | alternatives: verfallen  <- CHECK
+
+## WORD: explain
+[explain:make_clear] verb · A2
+  gloss: to make something clear or easy to understand
+  definition: to help someone understand an idea or fact
+  example: Can you explain how this machine works?
+  tr: açıklamak   | alternatives: anlatmak
+  de: erklären  <- CHECK
+[explain:give_reason] verb · B1
+  gloss: to give a reason for something you did
+  definition: to say why you did something
+  example: She explained why she arrived late to the meeting.
+  tr: açıklamak   | alternatives: izah etmek
+  de: erklären   | alternatives: begründen  <- CHECK
+
+## WORD: explanation
+[explanation:clarifying_account] noun · A2
+  gloss: a statement that makes something easier to understand
+  definition: words that make something easier to understand
+  example: Her explanation helped me understand the difficult math problem.
+  tr: açıklama   | alternatives: izah
+  de: Erklärung   | alternatives: Erläuterung  <- CHECK
+
+## WORD: explicit
+[explicit:clearly_stated] adjective · C1
+  gloss: said or shown clearly and directly, leaving nothing hidden
+  definition: stated in a direct way, with no need to guess what is meant
+  example: The instructions were explicit about where to submit the form.
+  tr: açık   | alternatives: net
+  de: eindeutig   | alternatives: ausdrücklich / klar  <- CHECK
+
+## WORD: explicitly
+[explicitly:clearly_stated] adverb · C1
+  gloss: in a clear and direct way, leaving no doubt
+  definition: in a clear and direct way that leaves no doubt
+  example: The teacher explicitly told us which chapters to study.
+  tr: açıkça   | alternatives: açık bir şekilde
+  de: ausdrücklich   | alternatives: explizit / klar und deutlich  <- CHECK
+
+## WORD: explode
+[explode:blow_up] verb · B2
+  gloss: to burst violently with a loud noise, as a bomb does
+  definition: to burst apart with a very loud noise and great force
+  example: The old bomb exploded in the empty field.
+  tr: patlamak
+  de: explodieren   | alternatives: detonieren  <- CHECK
+[explode:increase_suddenly] verb · B2
+  gloss: to increase or grow very quickly
+  definition: to become much larger or more numerous in a very short time
+  example: Online sales exploded during the holiday season.
+  tr: hızla artmak   | alternatives: patlamak
+  de: explodieren   | alternatives: rasant ansteigen  <- CHECK
+[explode:lose_temper] verb · B2
+  gloss: to suddenly show strong anger
+  definition: to suddenly become very angry and shout
+  example: He exploded when he saw the broken window.
+  tr: öfkelenmek   | alternatives: küplere binmek
+  de: ausrasten   | alternatives: explodieren  <- CHECK
+
+## WORD: exploit
+[exploit:take_advantage] verb · B2
+  gloss: to treat someone unfairly to benefit from their work
+  definition: to make someone work unfairly so you gain money or other benefits
+  example: The company was accused of exploiting workers who could not complain.
+  tr: sömürmek
+  de: ausbeuten  <- CHECK
+[exploit:use_fully] verb · B2
+  gloss: to make full use of a resource or opportunity
+  definition: to use something as much and as well as possible
+  example: We should exploit the quiet morning to finish the report.
+  tr: değerlendirmek   | alternatives: yararlanmak / faydalanmak
+  de: nutzen   | alternatives: ausnutzen  <- CHECK
+
+## WORD: exploitation
+[exploitation:unfair_treatment] noun · C1
+  gloss: the unfair use of people or situations for someone's benefit
+  definition: unfair treatment of people to gain money or another advantage
+  example: The report exposed exploitation in the factory's hiring practices.
+  tr: sömürü   | alternatives: istismar
+  de: Ausbeutung   | alternatives: Ausnutzung  <- CHECK
+[exploitation:using_resources] noun · C1
+  gloss: the use of resources or opportunities to gain a benefit
+  definition: the use of available materials or chances to gain an advantage
+  example: The report examines the exploitation of solar power in rural areas.
+  tr: yararlanma   | alternatives: kullanım
+  de: Nutzung   | alternatives: Ausnutzung  <- CHECK
+
+## WORD: exploration
+[exploration:travel_discovery] noun · B1
+  gloss: the act of travelling to learn about unknown places
+  definition: the act of going to new places to learn about them
+  example: Their exploration of the desert took three weeks.
+  tr: keşif   | alternatives: araştırma
+  de: Erkundung   | alternatives: Erforschung  <- CHECK
+[exploration:careful_examination] noun · B2
+  gloss: the act of examining or discussing a subject carefully
+  definition: a careful study of an idea or subject
+  example: Her exploration of the topic took several months of research.
+  tr: inceleme   | alternatives: araştırma / irdeleme
+  de: Untersuchung  <- CHECK
+
+## WORD: explore
+[explore:travel_discover] verb · A2
+  gloss: travel through a place to learn about it
+  definition: to travel around a place and learn what is there
+  example: We explored the old town before dinner.
+  tr: keşfetmek   | alternatives: gezmek
+  de: erkunden   | alternatives: erforschen  <- CHECK
+[explore:investigate] verb · B1
+  gloss: to examine a subject or possibility to learn more about it
+  definition: to examine a subject or possibility to learn more about it
+  example: Scientists continue to explore new ways to treat this disease.
+  tr: araştırmak   | alternatives: incelemek / keşfetmek
+  de: erforschen   | alternatives: untersuchen / erkunden  <- CHECK
+
+## WORD: explorer
+[explorer:traveler_discoverer] noun · B2
+  gloss: a person who travels to unknown places to learn about them
+  definition: a person who travels to unknown places to learn about them
+  example: The explorer crossed the desert and mapped the ancient ruins.
+  tr: kâşif
+  de: Entdecker   | alternatives: Forscher  <- CHECK
+
+## WORD: explosion
+[explosion:blowing_up] noun · B1
+  gloss: a sudden violent burst with a loud noise
+  definition: a sudden event in which something bursts apart with a loud sound
+  example: We heard an explosion outside, so we moved away from the window.
+  tr: patlama
+  de: Explosion   | alternatives: Detonation  <- CHECK
+[explosion:sudden_increase] noun · B2
+  gloss: a rapid and large increase in number or amount
+  definition: a sudden and very large rise in number or amount
+  example: There was an explosion in online sales during the holiday season.
+  tr: patlama
+  de: sprunghafter Anstieg   | alternatives: Explosion / Boom / Anstieg  <- CHECK
+
+## WORD: explosive
+[explosive:able_to_explode] adjective · B2
+  gloss: able to explode, or suddenly forceful and intense
+  definition: able to blow up with great force
+  example: The workers found an explosive device near the bridge.
+  tr: patlayıcı
+  de: explosiv  <- CHECK
+[explosive:likely_to_become_violent] adjective · B2
+  gloss: likely to become angry or violent very suddenly
+  definition: likely to become angry or violent very suddenly
+  example: The situation in the city became explosive after the announcement.
+  tr: gergin   | alternatives: patlamaya hazır
+  de: explosiv  <- CHECK
+
+## WORD: export
+[export:sell_abroad] verb · B2
+  gloss: to send goods to another country to be sold
+  definition: to send products to another country in order to sell them
+  example: The company exports coffee to several European countries.
+  tr: ihraç etmek
+  de: exportieren   | alternatives: ausführen  <- CHECK
+[export:goods_sold_abroad] noun · B2
+  gloss: goods sent to another country to be sold
+  definition: a product sent to another country for sale
+  example: Coffee is one of the country's main exports.
+  tr: ihraç ürünü   | alternatives: ihraç malı / ihracat
+  de: Export   | alternatives: Ausfuhr  <- CHECK
+[export:save_file_out] verb · B2
+  gloss: to save computer data in a different format or program
+  definition: to create a copy of digital information in a format another program can use
+  example: Please export the chart as a PDF before sending it.
+  tr: dışa aktarmak
+  de: exportieren   | alternatives: ausgeben  <- CHECK
+
+## WORD: expose
+[expose:reveal_truth] verb · B1
+  gloss: to make a secret or wrong thing known to people
+  definition: to tell people about something secret or dishonest
+  example: The newspaper exposed the truth about the stolen money.
+  tr: açığa çıkarmak   | alternatives: ortaya çıkarmak / ifşa etmek
+  de: aufdecken   | alternatives: enthüllen  <- CHECK
+[expose:leave_unprotected] verb · B1
+  gloss: to leave someone or something without protection from harm
+  definition: to leave someone or something open to danger or harm
+  example: The broken window exposed the room to cold air.
+  tr: maruz bırakmak   | alternatives: korumasız bırakmak
+  de: aussetzen   | alternatives: ungeschützt lassen  <- CHECK
+
+## WORD: exposure
+[exposure:contact_exposure] noun · C1
+  gloss: the state of experiencing or being affected by something
+  definition: the state of being affected by something, such as danger or an idea
+  example: Long exposure to loud noise can damage your hearing.
+  tr: maruz kalma   | alternatives: maruziyet
+  de: Einwirkung   | alternatives: Ausgesetztsein / Exposition  <- CHECK
+[exposure:publicity] noun · C1
+  gloss: public attention that makes someone or something widely known
+  definition: public attention that helps people or things become widely known
+  example: The festival gave the local artists valuable exposure.
+  tr: tanıtım   | alternatives: görünürlük
+  de: Aufmerksamkeit   | alternatives: Bekanntheit / Publizität / Öffentlichkeit  <- CHECK
+
+## WORD: express
+[express:convey_thoughts] verb · B1
+  gloss: to say or show what you think or feel
+  definition: to make your thoughts or feelings known through words or actions
+  example: She found it hard to express her feelings during the meeting.
+  tr: ifade etmek   | alternatives: dile getirmek / anlatmak
+  de: ausdrücken   | alternatives: äußern  <- CHECK
+[express:fast_train] noun · A2
+  gloss: a fast train that stops at few stations
+  definition: a fast train that stops at only a few stations
+  example: We caught the express to the city this morning.
+  tr: ekspres   | alternatives: ekspres tren / hızlı tren
+  de: Schnellzug  <- CHECK
+[express:fast_service] noun · B1
+  gloss: a quick postal or delivery service
+  definition: a service that sends letters or packages very quickly
+  example: Send the documents by express so they arrive tomorrow.
+  tr: ekspres gönderi   | alternatives: hızlı gönderi
+  de: Expressversand   | alternatives: Express / Eilversand  <- CHECK
+
+## WORD: expression
+[expression:facial_expression] noun · A2
+  gloss: the look on someone's face showing how they feel or what they think
+  definition: the look on your face that shows how you feel
+  example: Her happy expression showed that she liked the gift.
+  tr: yüz ifadesi   | alternatives: ifade / mimik
+  de: Gesichtsausdruck  <- CHECK
+[expression:phrase] noun · B1
+  gloss: a word or group of words with a particular meaning or use
+  definition: a fixed group of words with a special meaning
+  example: I learned a useful expression from my English teacher today.
+  tr: ifade   | alternatives: tabir
+  de: Ausdruck   | alternatives: Redewendung / Wendung  <- CHECK
+
+## WORD: expressive
+[expressive:showing_feeling] adjective · B2
+  gloss: showing what someone feels or thinks clearly
+  definition: showing feelings or ideas clearly and strongly
+  example: Her expressive face showed exactly how happy she was.
+  tr: ifadeli   | alternatives: anlamlı
+  de: ausdrucksvoll   | alternatives: ausdrucksstark  <- CHECK
+
+## WORD: exquisite
+[exquisite:beautifully_made] adjective · B2
+  gloss: extremely beautiful or skillfully made, with delicate details
+  definition: extremely beautiful or made with great skill and care
+  example: She wore an exquisite silk dress to the ceremony.
+  tr: zarif
+  de: exquisit   | alternatives: wunderschön / kunstvoll / erlesen  <- CHECK
+[exquisite:keenly_felt] adjective · C1
+  gloss: extremely strong or intense, especially of a feeling or sensation
+  definition: felt very strongly and deeply, often in a pleasant way
+  example: She felt exquisite joy when she held her newborn baby.
+  tr: yoğun   | alternatives: çok yoğun / derin / şiddetli
+  de: intensiv  <- CHECK
+
+## WORD: extend
+[extend:make_longer] verb · B1
+  gloss: to make something longer in length or time
+  definition: to add more time or distance to something
+  example: The school agreed to extend the deadline until Friday.
+  tr: uzatmak
+  de: verlängern  <- CHECK
+[extend:offer_give] verb · B1
+  gloss: to offer or give something such as help or an invitation
+  definition: to offer or give something such as help or an invitation
+  example: They extended an invitation to us for the party.
+  tr: sunmak   | alternatives: vermek
+  de: aussprechen  <- CHECK
+[extend:reach_out] verb · B1
+  gloss: to stretch out a part of your body
+  definition: to move an arm or leg outward from your body
+  example: She extended her hand to greet the new guest.
+  tr: uzatmak
+  de: ausstrecken  <- CHECK
+[extend:include_cover] verb · B2
+  gloss: to include or affect more people or things
+  definition: to apply to a wider group or range of things
+  example: The new safety rules extend to all visitors.
+  tr: kapsamak   | alternatives: içermek
+  de: gelten für   | alternatives: sich erstrecken auf  <- CHECK
+
+## WORD: extension
+[extension:added_part] noun · B2
+  gloss: an extra part added to something, making it longer or larger
+  definition: an extra section joined to something to make it larger
+  example: They built an extension at the back of the house.
+  tr: ek bölüm
+  de: Anbau   | alternatives: Erweiterung  <- CHECK
+[extension:extra_time] noun · B2
+  gloss: additional time allowed to finish or do something
+  definition: extra time given to finish something or meet a deadline
+  example: The professor gave us an extension on the essay.
+  tr: ek süre   | alternatives: süre uzatımı
+  de: Verlängerung   | alternatives: Fristverlängerung / Aufschub  <- CHECK
+[extension:telephone_extension] noun · B1
+  gloss: an additional telephone line or number connected to a main one
+  definition: an extra phone line connected to the main one in a building
+  example: Please dial extension 204 to reach the sales office.
+  tr: dahili numara   | alternatives: dahili
+  de: Durchwahl  <- CHECK
+
+## WORD: extensive
+[extensive:covering_large_area] adjective · B2
+  gloss: covering a large area or amount
+  definition: including a very large amount or reaching across a wide area
+  example: The museum has an extensive collection of local photographs.
+  tr: geniş   | alternatives: kapsamlı
+  de: umfangreich   | alternatives: ausgedehnt  <- CHECK
+
+## WORD: extensively
+[extensively:in_great_detail] adverb · B1
+  gloss: in a thorough, detailed way, covering a lot
+  definition: in a way that covers many details and facts
+  example: She researched the topic extensively before writing her report.
+  tr: ayrıntılı olarak   | alternatives: ayrıntılı bir şekilde / kapsamlı bir şekilde / derinlemesine
+  de: ausführlich   | alternatives: gründlich / eingehend  <- CHECK
+[extensively:over_large_area] adverb · B2
+  gloss: over a large area or distance
+  definition: across a wide region or distance
+  example: The forest stretches extensively along the coast.
+  tr: geniş bir alana
+  de: weiträumig   | alternatives: weitläufig  <- CHECK
+
+## WORD: extent
+[extent:degree_amount] noun · B1
+  gloss: the degree or amount to which something is true
+  definition: how much something is true or how big it is
+  example: I agree with you to some extent, but not completely.
+  tr: derece   | alternatives: ölçü / boyut
+  de: Ausmaß   | alternatives: Maß / Grad  <- CHECK
+[extent:size_range] noun · B1
+  gloss: the size, length, or area that something covers
+  definition: the size, length, or area that something covers
+  example: The extent of the forest can be seen from the hill.
+  tr: büyüklük   | alternatives: kapsam
+  de: Ausdehnung   | alternatives: Größe  <- CHECK
+
+## WORD: exterior
+[exterior:outer_surface] noun · C1
+  gloss: the outer surface or outside part of a building or object
+  definition: the outside surface of a building or object
+  example: The exterior of the old house needs a fresh coat of paint.
+  tr: dış   | alternatives: dış yüzey / dış cephe
+  de: Außenseite   | alternatives: Außenfläche  <- CHECK
+
+## WORD: external
+[external:outside_body] adjective · B2
+  gloss: coming from or located on the outside of the body
+  definition: on or from the outside of the body
+  example: This cream is for external use only, so don't swallow it.
+  tr: dış   | alternatives: harici
+  de: äußerlich  <- CHECK
+
+## WORD: extinct
+[extinct:no_longer_existing] adjective · B1
+  gloss: no longer existing, especially because all members of a species have died
+  definition: having no living members left anywhere in the world
+  example: Scientists found fossils of an extinct animal in the desert.
+  tr: nesli tükenmiş   | alternatives: soyu tükenmiş
+  de: ausgestorben  <- CHECK
+[extinct:no_longer_active_or_used] adjective · B2
+  gloss: no longer active or used; having died out
+  definition: no longer being used or practiced
+  example: That old practice is now extinct in most schools.
+  tr: kullanımdan kalkmış   | alternatives: ortadan kalkmış / terk edilmiş
+  de: ausgestorben   | alternatives: überholt  <- CHECK
+
+## WORD: extinction
+[extinction:species_extinction] noun · B1
+  gloss: the complete dying out of a species or type of living thing
+  definition: the death of all members of a kind of animal or plant
+  example: Many scientists fear the extinction of these rare birds.
+  tr: neslin tükenmesi   | alternatives: soyun tükenmesi / yok olma
+  de: Aussterben  <- CHECK
+[extinction:ending_or_disappearance] noun · B2
+  gloss: the complete end or disappearance of something
+  definition: the complete end or disappearance of something
+  example: The old language faces extinction as fewer people speak it.
+  tr: yok olma   | alternatives: ortadan kalkma
+  de: Aussterben   | alternatives: Verschwinden / Untergang  <- CHECK
+
+## WORD: extinguish
+[extinguish:put_out_fire] verb · B2
+  gloss: to make a fire or light stop burning
+  definition: to make a flame or lamp stop burning
+  example: Please extinguish the candle before you leave the room.
+  tr: söndürmek
+  de: löschen   | alternatives: ausmachen  <- CHECK
+[extinguish:end_completely] verb · C1
+  gloss: to end or destroy something completely
+  definition: to make something disappear or stop existing completely
+  example: Years of neglect eventually extinguished their hopes for reform.
+  tr: söndürmek   | alternatives: yok etmek / ortadan kaldırmak
+  de: zunichtemachen   | alternatives: auslöschen  <- CHECK
+
+## WORD: extra
+[extra:additional] adjective · A2
+  gloss: more than usual, expected, or already included
+  definition: more than the usual or needed amount
+  example: We need an extra chair for the new guest.
+  tr: ekstra   | alternatives: fazladan / ilave / ek
+  de: zusätzlich   | alternatives: extra  <- CHECK
+[extra:additional_amount] noun · B1
+  gloss: an amount added to what is usual or paid
+  definition: an amount added to the usual price or payment
+  example: The final bill included a few extras we didn't expect.
+  tr: ek ücret
+  de: Mehrbetrag   | alternatives: Aufpreis  <- CHECK
+[extra:in_addition] adverb · A2
+  gloss: in addition to the usual amount
+  definition: in addition to the usual amount
+  example: We had to pay extra for breakfast.
+  tr: fazladan   | alternatives: ekstra
+  de: extra   | alternatives: zusätzlich  <- CHECK
+[extra:especially] adverb · B1
+  gloss: to a greater degree than usual
+  definition: more strongly or noticeably than is usual
+  example: Please be extra careful when you cross this busy street.
+  tr: özellikle
+  de: besonders   | alternatives: extra  <- CHECK
+
+## WORD: extract
+[extract:remove_take_out] verb · B2
+  gloss: to take something out of a place or obtain it from a source
+  definition: to take something out of a place or get it from a source
+  example: Scientists extract oil from the seeds of this plant.
+  tr: çıkarmak   | alternatives: elde etmek / özütlemek
+  de: gewinnen   | alternatives: extrahieren  <- CHECK
+[extract:short_passage] noun · B2
+  gloss: a short piece taken from a book, document, speech, or film
+  definition: a brief section selected from a longer written or recorded work
+  example: The documentary ended with an extract from her speech.
+  tr: alıntı   | alternatives: parça
+  de: Auszug   | alternatives: Ausschnitt  <- CHECK
+[extract:obtain_by_pressure] verb · B2
+  gloss: to obtain something from someone by force or pressure
+  definition: to make someone give you something using threats or force
+  example: The gang tried to extract money from the shop owner.
+  tr: koparmak   | alternatives: zorla almak
+  de: erpressen   | alternatives: abpressen  <- CHECK
+[extract:concentrated_substance] noun · B2
+  gloss: a concentrated substance made from a plant or other material
+  definition: a concentrated substance obtained from a plant or other material
+  example: Add a few drops of vanilla extract to the cake mixture.
+  tr: özüt
+  de: Extrakt   | alternatives: Auszug  <- CHECK
+
+## WORD: extraordinarily
+[extraordinarily:very_unusually] adverb · B2
+  gloss: in a very unusual or extreme way; extremely
+  definition: in a way that is far beyond what is normal
+  example: The small village was extraordinarily quiet after the festival.
+  tr: olağanüstü derecede   | alternatives: olağanüstü / son derece / fevkalade
+  de: außergewöhnlich   | alternatives: extrem  <- CHECK
+
+## WORD: extraordinary
+[extraordinary:unusual_remarkable] adjective · B1
+  gloss: very unusual or remarkable; far from ordinary
+  definition: very unusual and surprising; much greater or better than expected
+  example: Her singing voice is extraordinary; everyone stops to listen.
+  tr: olağanüstü   | alternatives: sıra dışı
+  de: außergewöhnlich   | alternatives: ungewöhnlich / bemerkenswert  <- CHECK
+
+## WORD: extreme
+[extreme:very_great_in_degree] adjective · B1
+  gloss: very great in degree or intensity
+  definition: much greater than usual in amount, level, or strength
+  example: The desert heat was extreme, so we stayed inside all day.
+  tr: aşırı   | alternatives: şiddetli / yoğun
+  de: extrem   | alternatives: äußerst  <- CHECK
+
+## WORD: extremely
+[extremely:to_a_high_degree] adverb · A2
+  gloss: to a very great degree; very
+  definition: to a very great degree
+  example: The soup is extremely hot, so eat it slowly.
+  tr: son derece   | alternatives: çok
+  de: extrem   | alternatives: äußerst / sehr  <- CHECK
+
+## WORD: exultant
+[exultant:joyful_triumph] adjective · B2
+  gloss: feeling or showing great joy and triumph
+  definition: feeling or showing great happiness because of a success
+  example: The exultant fans cheered when their team won the final.
+  tr: coşkulu   | alternatives: sevinçli / zafer sarhoşu
+  de: jubelnd   | alternatives: triumphierend  <- CHECK
+
+## WORD: eye
+[eye:organ_of_sight] noun · A1
+  gloss: the part of the body you see with
+  definition: one of two parts of your face that let you see
+  example: My eye hurts after reading for a long time.
+  tr: göz
+  de: Auge  <- CHECK
+[eye:hole_of_needle] noun · B1
+  gloss: the small hole in a needle for thread
+  definition: a small opening in a needle where you put the thread
+  example: The thread would not go through the eye of the needle.
+  tr: iğne deliği
+  de: Öhr  <- CHECK
+
+## WORD: eyebrow
+[eyebrow:hair_above_eye] noun · A2
+  gloss: the line of hair above each eye
+  definition: the short hairs that grow above each eye
+  example: She raised one eyebrow when I told her.
+  tr: kaş
+  de: Augenbraue  <- CHECK
+
+## WORD: eyelash
+[eyelash:hair_on_eyelid] noun · B2
+  gloss: one of the short hairs growing on the edge of the eyelid
+  definition: one of the short hairs that grow along the edge of your eyelid
+  example: She blinked, and a loose eyelash fell onto her cheek.
+  tr: kirpik
+  de: Wimper  <- CHECK
+
+## WORD: eyelid
+[eyelid:eye_cover] noun · B2
+  gloss: the piece of skin that covers the eye
+  definition: a piece of skin that can move down to cover the eye
+  example: She closed her eyelids and fell asleep quickly.
+  tr: göz kapağı
+  de: Augenlid  <- CHECK
+
+## WORD: eyesight
+[eyesight:ability_to_see] noun · B1
+  gloss: the ability to see; the power of sight
+  definition: the ability to see
+  example: Her eyesight is so good that she never needs glasses.
+  tr: görme   | alternatives: görme yetisi / görüş
+  de: Sehkraft   | alternatives: Sehvermögen  <- CHECK
+
+## WORD: fabric
+[fabric:cloth_material] noun · B2
+  gloss: cloth or material used for making clothes and things
+  definition: material made by weaving or knitting threads, used for clothing and other items
+  example: She chose a soft blue fabric for the curtains.
+  tr: kumaş   | alternatives: bez
+  de: Stoff   | alternatives: Gewebe  <- CHECK
+[fabric:basic_structure] noun · B2
+  gloss: the basic structure of a society or system
+  definition: the main parts and connections that hold a society or system together
+  example: Trust is essential to the fabric of a healthy society.
+  tr: doku   | alternatives: yapı
+  de: Gefüge   | alternatives: Struktur  <- CHECK
+
+## WORD: fabulous
+[fabulous:wonderful] adjective · B2
+  gloss: extremely good, attractive, or enjoyable
+  definition: very pleasing or impressive, and making people feel happy
+  example: We had a fabulous time at the concert last night.
+  tr: harika   | alternatives: muhteşem
+  de: großartig   | alternatives: wunderbar / fantastisch  <- CHECK

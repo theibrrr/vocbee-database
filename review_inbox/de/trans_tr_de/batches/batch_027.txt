@@ -1,0 +1,2279 @@
+## WORD: parkur
+[parkur:course_route] noun · B2
+  gloss: a route or set course for a race, exercise, or activity
+  definition: yarış, spor veya etkinlik için önceden belirlenmiş izlenecek yol
+  example: Koşucular parkuru bir saatte tamamladı.
+  en: course   | alternatives: route / track
+  de: Strecke   | alternatives: Route / Kurs  <- CHECK
+[parkur:obstacle_course] noun · B2
+  gloss: a course with obstacles used for training or competitions
+  definition: üzerinde aşılması gereken engeller bulunan antrenman veya yarışma alanı
+  example: Askerler engelli parkuru kısa sürede tamamladı.
+  en: obstacle course
+  de: Hindernisparcours  <- CHECK
+
+## WORD: parlak
+[parlak:shiny] adjective · A1
+  gloss: reflecting light; glossy or shining
+  definition: ışığı yansıtan ve ışıl ışıl görünen
+  example: Yeni ayakkabılarım güneşte çok parlak görünüyor.
+  en: shiny   | alternatives: glossy
+  de: glänzend   | alternatives: schimmernd  <- CHECK
+[parlak:bright_vivid] adjective · A1
+  gloss: having a strong, vivid color or bright appearance
+  definition: rengi canlı ve göze çok belirgin görünen
+  example: Kızın üzerinde parlak kırmızı bir elbise vardı.
+  en: bright   | alternatives: vivid
+  de: leuchtend   | alternatives: kräftig  <- CHECK
+[parlak:promising] adjective · B1
+  gloss: likely to succeed or impress in the future
+  definition: gelecekte başarılı olacağına inanılan, umut veren
+  example: Öğretmenim bu çocukta çok parlak bir gelecek görüyor.
+  en: promising
+  de: vielversprechend  <- CHECK
+[parlak:clever_intelligent] adjective · B1
+  gloss: mentally quick and clever
+  definition: çabuk anlayan ve doğru çözümler bulan
+  example: Öğretmeni, parlak öğrenciyi zor bir soruyla sınadı.
+  en: bright   | alternatives: clever / intelligent
+  de: klug   | alternatives: intelligent  <- CHECK
+
+## WORD: parlamak
+[parlamak:shine_emit_light] verb · A2
+  gloss: to give off light or reflect light brightly
+  definition: ışık vermek ya da ışığı güçlü biçimde yansıtmak
+  example: Gece gökyüzündeki yıldızlar parlıyor.
+  en: to shine   | alternatives: to gleam / to sparkle
+  de: leuchten   | alternatives: glänzen / strahlen  <- CHECK
+[parlamak:stand_out_excel] verb · B1
+  gloss: to attract attention or be very successful
+  definition: yaptığı işle dikkat çekip çok başarılı olmak
+  example: Genç oyuncu ilk filminde hemen parladı.
+  en: to shine   | alternatives: to stand out
+  de: glänzen  <- CHECK
+
+## WORD: parlatmak
+[parlatmak:make_shiny] verb · A2
+  gloss: to make something shine or clean it until it gleams
+  definition: bir şeyi temizleyip ışık saçacak duruma getirmek
+  example: Babam her sabah ayakkabılarını fırçayla parlatır.
+  en: to polish
+  de: polieren  <- CHECK
+
+## WORD: parmak
+[parmak:finger_digit] noun · A1
+  gloss: one of the five long parts at the end of the hand
+  definition: elin ucundaki beş uzun bölümden her biri
+  example: Bebeğim küçük parmağıyla elimi tuttu.
+  en: finger
+  de: Finger  <- CHECK
+[parmak:toe_digit] noun · A1
+  gloss: one of the parts at the end of the foot
+  definition: ayağın ucunda bulunan küçük bölümlerden her biri
+  example: Ayağımın küçük parmağı çok ağrıyor.
+  en: toe
+  de: Zeh   | alternatives: Zehe  <- CHECK
+
+## WORD: parmaklık
+[parmaklık:railing_fence] noun · A2
+  gloss: a barrier of bars, e.g. on a balcony or around a garden
+  definition: bir yeri çevreleyen veya kenarında bulunan metal ya da tahta çubuklardan yapılmış engel
+  example: Çocuklar balkondaki parmaklığa yaslanmadan oynadı.
+  en: railing   | alternatives: fence
+  de: Geländer   | alternatives: Gitter  <- CHECK
+[parmaklık:bars_prison] noun · B1
+  gloss: the metal bars of a prison cell or window
+  definition: tutukluların kaçmasını önlemek için pencereye konan demir çubuklar
+  example: Mahkum demir parmaklıkların arkasından dışarıyı izliyordu.
+  en: bars
+  de: Gitter   | alternatives: Gitterstäbe  <- CHECK
+
+## WORD: parodi
+[parodi:parody_imitation] noun · B2
+  gloss: a humorous imitation of a work, style or person
+  definition: bir eseri, tarzı ya da kişiyi güldürmek için taklit eden çalışma
+  example: Oyuncular, ünlü dizinin parodisini sahnede oynadı.
+  en: parody   | alternatives: spoof / send-up
+  de: Parodie  <- CHECK
+
+## WORD: parola
+[parola:password] noun · A2
+  gloss: a secret word or code used to gain access
+  definition: bir yere girmek için bilinmesi gereken gizli söz
+  example: Telefonumu açmak için parolamı unuttum.
+  en: password
+  de: Passwort   | alternatives: Kennwort / Code  <- CHECK
+[parola:motto] noun · B2
+  gloss: a short phrase expressing a principle or slogan
+  definition: bir ilkeyi kısa ve özlü biçimde anlatan söz
+  example: Şirketin parolası her zaman dürüstlük oldu.
+  en: motto   | alternatives: slogan
+  de: Motto   | alternatives: Leitspruch  <- CHECK
+
+## WORD: parsel
+[parsel:plot_of_land] noun · B2
+  gloss: a piece of land, especially one marked for building
+  definition: sınırları belirlenmiş, üzerine yapı yapılabilen toprak parçası
+  example: Yeni ev için uygun bir parsel arıyoruz.
+  en: plot   | alternatives: parcel
+  de: Grundstück  <- CHECK
+
+## WORD: parti
+[parti:political_party] noun · A2
+  gloss: an organized political group that contests elections
+  definition: seçimlere katılan ve ülkeyi yönetmek için çalışan siyasi grup
+  example: Parti, seçim çalışmalarına bu yıl erken başladı.
+  en: party   | alternatives: political party
+  de: Partei  <- CHECK
+[parti:social_gathering] noun · A2
+  gloss: a social event where people meet, eat and enjoy themselves
+  definition: insanların bir araya gelip eğlendiği toplantı
+  example: Cumartesi akşamı arkadaşımın evinde parti var.
+  en: party
+  de: Party   | alternatives: Feier  <- CHECK
+
+## WORD: partizan
+[partizan:political_supporter] noun · B2
+  gloss: a committed, often uncritical supporter of a party or cause
+  definition: bir siyasi görüşü ya da grubu güçlü biçimde savunan kişi
+  example: Partizanlar toplantıda kendi partilerini savundu.
+  en: partisan   | alternatives: supporter
+  de: Parteigänger   | alternatives: Parteianhänger  <- CHECK
+[partizan:resistance_fighter] noun · B2
+  gloss: a member of an armed resistance group, especially under occupation
+  definition: işgal altındaki bir yerde düşmana karşı silahlı mücadele eden kişi
+  example: Dağlarda saklanan partizanlar köye yiyecek getirdi.
+  en: partisan   | alternatives: guerrilla / resistance fighter
+  de: Widerstandskämpfer   | alternatives: Partisan  <- CHECK
+
+## WORD: partner
+[partner:romantic_partner] noun · A2
+  gloss: the person someone is in a romantic relationship with
+  definition: biriyle duygusal bir ilişki yaşadığı kişi
+  example: Partnerimle her akşam telefonda konuşuruz.
+  en: partner   | alternatives: boyfriend / girlfriend
+  de: Partner   | alternatives: Lebensgefährte / Freund  <- CHECK
+[partner:business_partner] noun · A2
+  gloss: a person who shares ownership of a business with others
+  definition: bir şirketin sahiplerinden biri
+  example: Partnerim yeni şubemiz için sermaye sağladı.
+  en: partner   | alternatives: business partner / co-owner
+  de: Teilhaber   | alternatives: Mitinhaber / Geschäftspartner  <- CHECK
+
+## WORD: parça
+[parça:piece_part] noun · A1
+  gloss: a part or piece of something larger
+  definition: bütünün ayrılmış küçük bir bölümü
+  example: Pastanın bir parçasını bana ayırır mısın?
+  en: piece   | alternatives: part
+  de: Stück   | alternatives: Teil  <- CHECK
+[parça:musical_piece] noun · B1
+  gloss: a single song or musical composition
+  definition: belirli bir müzik eseri
+  example: Radyoda çok güzel bir piyano parçası çaldı.
+  en: piece
+  de: Musikstück   | alternatives: Stück  <- CHECK
+
+## WORD: parçalamak
+[parçalamak:break_into_pieces] verb · B1
+  gloss: to break or tear something into pieces
+  definition: bir şeyi küçük ve ayrı bölümlere ayırmak
+  example: Eski mektupları öfkeyle parçaladı.
+  en: to break apart   | alternatives: to tear apart / to tear up
+  de: zerreißen  <- CHECK
+
+## WORD: parıldamak
+[parıldamak:shine_sparkle] verb · B2
+  gloss: to shine or sparkle with small flashes of light
+  definition: küçük ve kısa ışıklar saçarak göz alıcı görünmek
+  example: Gece gökyüzünde yıldızlar parıldıyordu.
+  en: to sparkle   | alternatives: to glitter / to shine
+  de: funkeln   | alternatives: glitzern  <- CHECK
+
+## WORD: parıltı
+[parıltı:shine_glow] noun · B1
+  gloss: a bright light or sparkle reflected from something
+  definition: bir yüzeyden yansıyan güçlü ve dikkat çekici ışık
+  example: Güneş, denizin üzerinde güzel bir parıltı oluşturdu.
+  en: glitter   | alternatives: glimmer / sparkle / shine
+  de: Glanz   | alternatives: Glitzern / Schimmer  <- CHECK
+
+## WORD: parşömen
+[parşömen:parchment_material] noun · C1
+  gloss: a writing material made from animal skin
+  definition: üzerine yazı yazmak için işlenmiş hayvan derisi
+  example: Eski belge, parşömen üzerine özenle yazılmıştı.
+  en: parchment
+  de: Pergament  <- CHECK
+
+## WORD: pas
+[pas:rust] noun · B1
+  gloss: reddish-brown coating on metal caused by moisture
+  definition: nem yüzünden metalin yüzeyinde oluşan kızıl kahverengi tabaka
+  example: Eski bisikletin demir kısımları tamamen pas içindeydi.
+  en: rust
+  de: Rost  <- CHECK
+[pas:dirt_grime] noun · B1
+  gloss: dirt or grime on a surface
+  definition: bir yüzeyde birikip onu kirli gösteren tabaka
+  example: Masanın üstündeki pası ıslak bezle sildim.
+  en: dirt   | alternatives: grime
+  de: Schmutz   | alternatives: Dreck  <- CHECK
+[pas:passing_in_game] noun · B1
+  gloss: act of passing the ball to another player
+  definition: topu başka bir oyuncuya gönderme işi
+  example: Son dakikada yaptığı pas takımına galibiyet getirdi.
+  en: pass
+  de: Pass  <- CHECK
+
+## WORD: pasaj
+[pasaj:shopping_arcade] noun · B1
+  gloss: a covered passage or building lined with shops
+  definition: içinde yan yana dükkânların bulunduğu üstü kapalı geçit veya yapı
+  example: Yağmur başlayınca pasajdaki kafeye girdik.
+  en: arcade   | alternatives: shopping arcade
+  de: Einkaufspassage   | alternatives: Passage  <- CHECK
+[pasaj:passage_from_text] noun · B2
+  gloss: a section of a written text
+  definition: bir yazının içinden alınan kısa bölüm
+  example: Kitabın bu pasajı beni çok etkiledi.
+  en: passage   | alternatives: excerpt / extract
+  de: Textstelle   | alternatives: Passage / Abschnitt  <- CHECK
+
+## WORD: pasaport
+[pasaport:travel_document] noun · A2
+  gloss: official document for travelling to other countries
+  definition: başka ülkelere gitmek için gereken resmî belge
+  example: Havaalanında pasaportumu görevliye gösterdim.
+  en: passport
+  de: Reisepass  <- CHECK
+
+## WORD: pasif
+[pasif:not_active] adjective · B1
+  gloss: Not active; accepting or receiving action rather than initiating or resisting it.
+  definition: hareket etmeyen, karşı koymayan, sadece kabul eden
+  example: Toplantıda pasif kaldı ve hiç konuşmadı.
+  en: passive   | alternatives: inactive
+  de: passiv  <- CHECK
+
+## WORD: pasifist
+[pasifist:pacifist_person] noun · C1
+  gloss: a person who opposes war and supports peaceful solutions
+  definition: savaşa karşı çıkan ve barışçıl çözümleri savunan kişi
+  example: Toplantıda pasifistler savaş karşıtı görüşlerini açıkça dile getirdi.
+  en: pacifist
+  de: Pazifist  <- CHECK
+
+## WORD: paslanmak
+[paslanmak:rust_metal] verb · B2
+  gloss: to become covered with rust; to corrode
+  definition: hava ve su etkisiyle yüzeyi kızıl kahverengi bir tabakayla kaplanmak
+  example: Bahçedeki eski kapı yağmurda paslandı.
+  en: to rust   | alternatives: to corrode
+  de: rosten  <- CHECK
+[paslanmak:lose_skills] verb · B2
+  gloss: to lose skill or freshness through inactivity
+  definition: uzun süre bir işi yapmayınca yeteneğini kaybetmek
+  example: Yıllardır piyano çalmadım, parmaklarım paslandı.
+  en: to get rusty
+  de: einrosten  <- CHECK
+
+## WORD: paso
+[paso:public_transport_pass] noun · B2
+  gloss: Card or pass allowing free or reduced-fare public transport
+  definition: toplu taşıma araçlarında ücretsiz veya indirimli binmeyi sağlayan kart
+  example: Öğrenci pasomla otobüse indirimli binebiliyorum.
+  en: pass   | alternatives: transit pass
+  de: Fahrkarte  <- CHECK
+
+## WORD: paspas
+[paspas:floor_mop] noun · B1
+  gloss: a tool with a handle used for washing floors
+  definition: yerleri ıslatarak temizlemeye yarayan, saplı bir araç
+  example: Mutfak zeminini paspasla güzelce sildim.
+  en: mop
+  de: Wischmopp  <- CHECK
+[paspas:doormat] noun · B1
+  gloss: a small mat placed at a door to wipe shoes
+  definition: kapının önünde ayakkabıların altını silmek için kullanılan küçük örtü
+  example: Eve girmeden önce ayakkabılarını paspasa sil.
+  en: doormat   | alternatives: mat
+  de: Fußmatte   | alternatives: Fußabtreter  <- CHECK
+
+## WORD: pasta
+[pasta:cake] noun · A1
+  gloss: a sweet baked food, often served on special occasions
+  definition: un, şeker ve yumurtayla yapılan tatlı yiyecek
+  example: Doğum günümde annem bana pasta yaptı.
+  en: cake
+  de: Torte   | alternatives: Kuchen  <- CHECK
+
+## WORD: pastane
+[pastane:pastry_shop] noun · A2
+  gloss: a shop that sells cakes, pastries and sweets
+  definition: kek, börek ve tatlı çeşitlerinin satıldığı dükkân
+  example: Doğum günü için pastaneden güzel bir kek aldık.
+  en: pastry shop   | alternatives: bakery / patisserie
+  de: Konditorei  <- CHECK
+
+## WORD: pastel
+[pastel:pale_soft_color] adjective · B1
+  gloss: having a pale, soft, light color
+  definition: açık ve yumuşak renk tonlarında olan
+  example: Pastel tonlar bu odaya çok yakıştı.
+  en: pastel
+  de: pastellfarben   | alternatives: pastell  <- CHECK
+
+## WORD: pastırma
+[pastırma:cured_beef] noun · A2
+  gloss: salted, dried, spiced cured beef, usually eaten in slices
+  definition: tuzlanıp kurutulan ve baharatlanan, genellikle ince dilimler hâlinde yenen et
+  example: Kahvaltıda yumurtaya biraz pastırma ekledim.
+  en: pastirma
+  de: Pastirma  <- CHECK
+
+## WORD: pasör
+[pasör:volleyball_setter] noun · C1
+  gloss: a volleyball player who sets up attacks by passing the ball to teammates
+  definition: voleybolda hücum edecek oyuncuya topu hazırlayan takım oyuncusu
+  example: Pasör, topu smaçörün önüne bıraktı.
+  en: setter
+  de: Zuspieler  <- CHECK
+
+## WORD: pat
+[pat:sound_bang] noun · B1
+  gloss: a short loud noise, as of something falling or bursting
+  definition: bir şey düşerken ya da aniden açılırken çıkan kısa ve yüksek ses
+  example: Üst kattan bir pat sesi geldi.
+  en: bang   | alternatives: pop
+  de: Knall  <- CHECK
+
+## WORD: pataklamak
+[pataklamak:beat_up] verb · C1
+  gloss: to beat or thrash someone with blows
+  definition: birine tekrar tekrar vurarak onu hırpalamak
+  example: Kavga sırasında iki adam onu sokakta pataklamış.
+  en: to beat up   | alternatives: to thrash
+  de: verprügeln   | alternatives: zusammenschlagen  <- CHECK
+
+## WORD: patates
+[patates:potato_vegetable] noun · A1
+  gloss: a round root vegetable with brown skin and white flesh
+  definition: kahverengi kabuğu ve beyaz içi olan, toprak altında yetişen yenilebilir sebze
+  example: Akşam yemeğinde patates kızartması yedik.
+  en: potato
+  de: Kartoffel  <- CHECK
+
+## WORD: patates kızartması
+[patates kızartması:fried_potatoes] noun · A2
+  gloss: potatoes cut into strips and fried; chips or fries
+  definition: ince uzun parçalar hâlinde kesilip yağda pişirilen sebze
+  example: Hamburgerin yanında patates kızartması da istedik.
+  en: fries   | alternatives: chips
+  de: Pommes   | alternatives: Pommes frites  <- CHECK
+
+## WORD: paten
+[paten:ice_skate] noun · A2
+  gloss: a boot with a blade for gliding on ice
+  definition: buz üstünde kaymak için ayağa takılan, altında bıçak olan ayakkabı
+  example: Kışın gölde paten kaymak çok eğlenceli.
+  en: ice skate
+  de: Schlittschuh  <- CHECK
+[paten:roller_skate] noun · A2
+  gloss: a boot with wheels for skating on a hard surface
+  definition: altında tekerlekleri olan, sert zeminde kaymak için giyilen ayakkabı
+  example: Paten giyip parkta bir saat kaydık.
+  en: roller skate
+  de: Rollschuh  <- CHECK
+
+## WORD: paten kayma
+[paten kayma:roller_skating] noun · A2
+  gloss: the activity of moving on roller skates
+  definition: ayaklara takılan tekerlekli araçlarla yerde ilerleme etkinliği
+  example: Paten kayma dersi için erken geldim.
+  en: roller skating
+  de: Rollschuhlaufen   | alternatives: Inlineskaten  <- CHECK
+
+## WORD: patent
+[patent:legal_right] noun · B1
+  gloss: official legal right to be the only one to make or sell an invention
+  definition: bir buluşu belirli süreyle yalnızca yapma veya satma hakkı
+  example: Yeni buluşu için patent başvurusu yaptı.
+  en: patent
+  de: Patent  <- CHECK
+
+## WORD: pati
+[pati:animal_paw] noun · B1
+  gloss: the soft foot of a cat, dog or other animal
+  definition: kedi ve köpek gibi hayvanların yumuşak ayağı
+  example: Köpeğim patisiyle kapıyı tırmalıyor.
+  en: paw
+  de: Pfote  <- CHECK
+
+## WORD: patika
+[patika:narrow_path] noun · A2
+  gloss: a narrow footpath, especially in the countryside
+  definition: kırsal yerde insanların yürüyerek kullandığı dar yol
+  example: Patikadan yürüyerek tepeye çıktık.
+  en: path   | alternatives: trail / footpath
+  de: Pfad   | alternatives: Fußweg  <- CHECK
+
+## WORD: patinaj
+[patinaj:ice_skating] noun · B1
+  gloss: the activity or sport of moving on ice or rollers with skates
+  definition: ayağa takılan özel ayakkabılarla buz üzerinde kayma sporu
+  example: Hafta sonu arkadaşlarımla patinaj yapmaya gideceğim.
+  en: ice skating   | alternatives: skating
+  de: Schlittschuhlaufen   | alternatives: Eislaufen  <- CHECK
+[patinaj:skidding] noun · B1
+  gloss: the slipping or sliding of a vehicle's wheels on a surface
+  definition: aracın tekerleklerinin yolda kayması
+  example: Buzlu yolda araba patinaj yaptı.
+  en: skidding   | alternatives: skid
+  de: Durchdrehen   | alternatives: Rutschen / Schleudern  <- CHECK
+
+## WORD: patlak
+[patlak:burst_punctured] adjective · B1
+  gloss: burst, split, or punctured, especially describing a tire or object
+  definition: yırtıldığı veya delindiği için havası kaçmış
+  example: Bisikletin patlak lastiğini tamir ettik.
+  en: flat   | alternatives: punctured / burst
+  de: geplatzt   | alternatives: platt  <- CHECK
+[patlak:puncture] noun · B1
+  gloss: a hole or leak, especially in a tire
+  definition: havanın kaçmasına yol açan delik veya yarık
+  example: Yolda lastiğimizde bir patlak oluştu ve durduk.
+  en: puncture
+  de: Reifenpanne   | alternatives: Platten  <- CHECK
+
+## WORD: patlama
+[patlama:explosion] noun · A2
+  gloss: a sudden violent burst, e.g. of a bomb
+  definition: bir bombanın aniden büyük bir gürültü ve güçle parçalanması
+  example: Patlama sesini uzaktan duyduk.
+  en: explosion
+  de: Explosion   | alternatives: Detonation  <- CHECK
+[patlama:outbreak_sudden_rise] noun · B1
+  gloss: a sudden start or rapid increase of something
+  definition: bir olayın aniden başlaması veya bir şeyin kısa sürede çok artması
+  example: İnternet kullanımı son yıllarda büyük bir patlama yaşadı.
+  en: surge   | alternatives: explosion / boom
+  de: Boom   | alternatives: Anstieg  <- CHECK
+
+## WORD: patlamak
+[patlamak:explode] verb · A2
+  gloss: to burst or blow up with a loud noise
+  definition: büyük bir ses çıkararak parçalanmak veya havaya uçmak
+  example: Eski bomba uzakta patladı.
+  en: to explode   | alternatives: to blow up
+  de: explodieren   | alternatives: detonieren  <- CHECK
+[patlamak:burst] verb · A2
+  gloss: to break open suddenly, as a balloon or tire
+  definition: içindeki hava nedeniyle birden açılıp parçalanmak
+  example: Çocukların balonu bahçede patladı.
+  en: to burst   | alternatives: to pop
+  de: platzen  <- CHECK
+
+## WORD: patlamış mısır
+[patlamış mısır:popcorn] noun · A2
+  gloss: corn kernels heated until they burst open, eaten as a snack
+  definition: ısıtılınca açılan küçük tanelerden yapılan hafif yiyecek
+  example: Film başlarken patlamış mısır aldık.
+  en: popcorn
+  de: Popcorn  <- CHECK
+
+## WORD: patlıcan
+[patlıcan:eggplant_vegetable] noun · A2
+  gloss: a purple vegetable used in cooking
+  definition: mor renkli, yemeklerde kullanılan bir sebze
+  example: Annem fırında patlıcan pişiriyor.
+  en: eggplant   | alternatives: aubergine
+  de: Aubergine  <- CHECK
+
+## WORD: patojen
+[patojen:disease_causing_agent] adjective · C1
+  gloss: causing disease; a germ or organism that causes disease
+  definition: hastalığa yol açan
+  example: Laboratuvar ekibi patojen örnekleri dikkatle inceliyor.
+  en: pathogenic   | alternatives: disease-causing
+  de: krankheitserregend   | alternatives: pathogen  <- CHECK
+
+## WORD: patoloji
+[patoloji:medical_science] noun · C1
+  gloss: the branch of medicine that studies diseases
+  definition: hastalıkların nedenlerini ve vücutta oluşturduğu değişiklikleri inceleyen tıp alanı
+  example: Uzmanlık eğitimini patoloji alanında tamamladı.
+  en: pathology
+  de: Pathologie  <- CHECK
+
+## WORD: patolojik
+[patolojik:disease_related] adjective · C1
+  gloss: relating to disease or an abnormal, unhealthy condition
+  definition: hastalıkla ilgili ya da normal olmayan, sağlıksız bir duruma ait
+  example: Doktor, test sonuçlarında patolojik bir değişiklik gördü.
+  en: pathological
+  de: pathologisch   | alternatives: krankhaft  <- CHECK
+
+## WORD: patrik
+[patrik:religious_patriarch] noun · C1
+  gloss: the head of certain Christian churches, especially Eastern churches
+  definition: bazı Hristiyan kiliselerinde en yüksek dinî yetkiye sahip kişi
+  example: Patrik, pazar ayininden sonra gazetecilerin sorularını yanıtladı.
+  en: patriarch
+  de: Patriarch  <- CHECK
+
+## WORD: patron
+[patron:boss_employer] noun · A2
+  gloss: the person in charge of a workplace or business
+  definition: bir iş yerinde çalışanlara emir veren ve onları yöneten kişi
+  example: Patron bugün bütün çalışanlarla toplantı yaptı.
+  en: boss   | alternatives: employer
+  de: Chef   | alternatives: Arbeitgeber / Vorgesetzter  <- CHECK
+
+## WORD: pavyon
+[pavyon:nightclub_showbar] noun · C1
+  gloss: a nightclub with music, dancing and hostesses
+  definition: müzik ve dansın olduğu, kadın çalışanların konuklarla ilgilendiği gece eğlence yeri
+  example: Sokağın sonunda gece geç saatlere kadar açık bir pavyon vardı.
+  en: nightclub
+  de: Nachtclub   | alternatives: Tanzlokal / Nachtlokal  <- CHECK
+
+## WORD: pay
+[pay:share_portion] noun · A2
+  gloss: a share or portion of something that is divided
+  definition: bir şey bölündüğünde kişiye düşen miktar
+  example: Pastadan kardeşimin payını ayırdım.
+  en: share   | alternatives: portion
+  de: Anteil   | alternatives: Portion / Teil  <- CHECK
+
+## WORD: payda
+[payda:math_denominator] noun · B1
+  gloss: the number below the line in a fraction
+  definition: bir kesirde çizginin altında bulunan sayı
+  example: Bu kesrin paydası dört olmalı.
+  en: denominator
+  de: Nenner  <- CHECK
+
+## WORD: paydos
+[paydos:end_of_work] interjection · B2
+  gloss: A call announcing that work is over and it is time to stop.
+  definition: işin bittiğini ve artık durulması gerektiğini bildiren söz
+  example: Saat beşte ustabaşı yüksek sesle paydos diye bağırdı.
+  en: quitting time   | alternatives: work's over / time to stop
+  de: Feierabend  <- CHECK
+[paydos:work_break] noun · B2
+  gloss: A break or period when work or school stops.
+  definition: çalışmaya veya derse ara verilen süre
+  example: Paydosta arkadaşlarımla çay içtim.
+  en: break   | alternatives: quitting time
+  de: Pause   | alternatives: Arbeitspause  <- CHECK
+
+## WORD: paye
+[paye:rank_status] noun · C1
+  gloss: a rank, position or degree of status
+  definition: bir kişinin toplumdaki yeri ve taşıdığı saygınlık düzeyi
+  example: Bu görev ona toplumda yüksek bir paye kazandırdı.
+  en: status   | alternatives: rank / standing
+  de: Rang   | alternatives: Stellung / Status  <- CHECK
+
+## WORD: paylaşmak
+[paylaşmak:share_with_others] verb · A1
+  gloss: to give part of something to others or use it together
+  definition: bir şeyin bir bölümünü başkalarına vermek veya birlikte kullanmak
+  example: Yemeğimi kardeşimle her gün paylaşırım.
+  en: to share
+  de: teilen  <- CHECK
+[paylaşmak:express_feelings] verb · B1
+  gloss: to tell someone about your thoughts or feelings
+  definition: duygu ve düşüncelerini başka birine anlatmak
+  example: Bu konudaki kaygılarımı onunla paylaştım.
+  en: to share   | alternatives: to confide
+  de: mitteilen  <- CHECK
+
+## WORD: paylaştırmak
+[paylaştırmak:distribute_share_out] verb · A2
+  gloss: to divide something among people or groups and give each a share
+  definition: bir şeyi kişiler arasında bölerek her birine vermek
+  example: Annem pastayı çocuklar arasında eşit paylaştırdı.
+  en: to distribute   | alternatives: to share out / to divide up
+  de: verteilen   | alternatives: aufteilen  <- CHECK
+
+## WORD: paylaşım
+[paylaşım:sharing] noun · B1
+  gloss: the act of dividing something among people or using it together
+  definition: bir şeyi birkaç kişi arasında bölme veya birlikte kullanma işi
+  example: Ortak evde masrafların paylaşımı önemlidir.
+  en: sharing   | alternatives: division
+  de: Teilen   | alternatives: Aufteilung  <- CHECK
+[paylaşım:online_post] noun · B1
+  gloss: a piece of content posted and shared on social media
+  definition: sosyal medya hesabında herkesin görebilmesi için yayımlanan yazı, fotoğraf ya da video
+  example: Arkadaşımın paylaşımına hemen bir yorum yazdım.
+  en: post
+  de: Beitrag   | alternatives: Post  <- CHECK
+
+## WORD: pazar
+[pazar:market_place] noun · A2
+  gloss: a place where people buy and sell goods, often outdoors
+  definition: insanların alışveriş yaptığı açık satış yeri
+  example: Cumartesi sabahı pazardan taze meyve aldık.
+  en: market
+  de: Markt   | alternatives: Marktplatz  <- CHECK
+[pazar:day_sunday] noun · A1
+  gloss: the day of the week after Saturday
+  definition: cumartesiden sonra gelen haftanın günü
+  example: Pazar günü ailemle parka gidiyoruz.
+  en: Sunday
+  de: Sonntag  <- CHECK
+
+## WORD: pazarlamak
+[pazarlamak:market_products] verb · B2
+  gloss: to promote and sell products or services
+  definition: bir ürün ya da hizmeti tanıtıp satışını yapmak
+  example: Şirket yeni uygulamasını sosyal medyada pazarlıyor.
+  en: to market   | alternatives: to promote
+  de: vermarkten   | alternatives: bewerben  <- CHECK
+
+## WORD: pazarlık
+[pazarlık:bargaining_negotiation] noun · A2
+  gloss: discussion to reach an agreement, often about price
+  definition: bir konuda anlaşmak için karşılıklı konuşma
+  example: Satıcıyla fiyat konusunda uzun bir pazarlık yaptık.
+  en: bargaining   | alternatives: negotiation
+  de: Verhandlung   | alternatives: Feilschen / Preisverhandlung  <- CHECK
+
+## WORD: pazartesi
+[pazartesi:monday] noun · A1
+  gloss: the day of the week after Sunday
+  definition: haftanın ilk günü, salıdan önce gelen gün
+  example: Pazartesi sabahı erken işe gidiyorum.
+  en: Monday
+  de: Montag  <- CHECK
+
+## WORD: pazı
+[pazı:chard_vegetable] noun · B1
+  gloss: a leafy vegetable with thick stems, often eaten cooked
+  definition: kalın saplı, geniş yeşil yaprakları olan bir sebze
+  example: Annem pazıyı zeytinyağlı olarak pişirdi.
+  en: chard   | alternatives: Swiss chard
+  de: Mangold  <- CHECK
+
+## WORD: paça
+[paça:trouser_leg] noun · B2
+  gloss: the leg or lower part of a pair of trousers
+  definition: pantolonun bacağı saran alt bölümü
+  example: Terzi pantolonun paçasını biraz kısalttı.
+  en: trouser leg
+  de: Hosenbein  <- CHECK
+[paça:soup_trotters] noun · B2
+  gloss: cooked animal feet or head served as a soup or dish
+  definition: hayvanın ayak veya kafa kısmından yapılan çorba
+  example: Soğuk kış günlerinde sıcak paça içmek iyi gelir.
+  en: trotter soup   | alternatives: trotters
+  de: Kopf- und Fußsuppe   | alternatives: Pfotensuppe / Kopfsuppe  <- CHECK
+
+## WORD: paçavra
+[paçavra:rag_cloth] noun · B2
+  gloss: a torn, worn piece of old cloth used for cleaning
+  definition: temizlik için kullanılan eski ve yırtık bez parçası
+  example: Mutfağın zeminini eski bir paçavrayla sildi.
+  en: rag
+  de: Lappen   | alternatives: Putzlappen  <- CHECK
+
+## WORD: pedal
+[pedal:bicycle_foot_lever] noun · A2
+  gloss: a foot-operated lever on a bicycle or machine
+  definition: bisikleti hareket ettirmek için ayakla çevrilen parça
+  example: Yokuşta pedal çevirmek çok zorlaştı.
+  en: pedal
+  de: Pedal  <- CHECK
+
+## WORD: peder
+[peder:father] noun · B1
+  gloss: a male parent; used especially in religious or formal contexts
+  definition: babanın eski veya şakacı bir söyleniş biçimi
+  example: Pederim bu akşam eve biraz geç gelecek.
+  en: father   | alternatives: dad
+  de: Vater  <- CHECK
+[peder:priest] noun · B2
+  gloss: a Christian clergyman, especially a priest
+  definition: Hristiyanlıkta ibadetleri yöneten ve dinî görevleri yapan erkek din görevlisi
+  example: Peder, ayinden sonra bizi kilisenin kapısında karşıladı.
+  en: priest   | alternatives: clergyman
+  de: Priester   | alternatives: Geistlicher  <- CHECK
+
+## WORD: pedikür
+[pedikür:foot_care] noun · B2
+  gloss: cosmetic care and treatment of the feet and toenails
+  definition: ayakların ve tırnakların bakımıyla ilgili güzellik işlemi
+  example: Kuaförden sonra güzellik salonunda pedikür yaptırdım.
+  en: pedicure
+  de: Pediküre   | alternatives: Fußpflege  <- CHECK
+
+## WORD: pehlivan
+[pehlivan:wrestler] noun · B2
+  gloss: a person who wrestles, especially in traditional Turkish oil wrestling
+  definition: güreş yapan, özellikle yağlı güreşe katılan güçlü kişi
+  example: Köydeki şenlikte iki pehlivan er meydanında karşılaştı.
+  en: wrestler
+  de: Ringer  <- CHECK
+
+## WORD: pek
+[pek:very_much] adverb · A1
+  gloss: to a great degree; very or much
+  definition: bir şeyin derecesinin çok yüksek olduğunu belirten söz
+  example: Bu çorba pek lezzetli olmuş.
+  en: very   | alternatives: quite
+  de: sehr  <- CHECK
+[pek:hardly_not_much] adverb · A2
+  gloss: with a negative verb, hardly or not much
+  definition: olumsuz fiillerle kullanılan, çok az anlamı veren söz
+  example: Bu akşam pek yorgun değilim, dışarı çıkabiliriz.
+  en: not very   | alternatives: not much / hardly
+  de: nicht besonders   | alternatives: kaum / nicht sehr  <- CHECK
+
+## WORD: pek çok
+[pek çok:many_a_lot] determiner · A1
+  gloss: a large number or amount of something
+  definition: sayısı veya miktarı fazla olan
+  example: Pek çok kişi bu filmi izledi.
+  en: many   | alternatives: a lot of
+  de: viele   | alternatives: zahlreiche / eine Menge  <- CHECK
+
+## WORD: peki
+[peki:okay_agreement] adverb · A2
+  gloss: used to agree, accept, or say all right
+  definition: bir şeyi kabul etmek veya onaylamak için söylenen söz
+  example: Peki, senin dediğin gibi olsun.
+  en: okay   | alternatives: all right
+  de: okay   | alternatives: in Ordnung  <- CHECK
+[peki:so_then] adverb · A2
+  gloss: used to introduce a question or move the conversation forward
+  definition: bir konuya devam ederken soru sormak veya yeni bir konuya geçmek için kullanılan söz
+  example: Peki, yarın saat kaçta buluşalım?
+  en: so   | alternatives: then
+  de: also  <- CHECK
+
+## WORD: pekiyi
+[pekiyi:highest_school_grade] noun · B1
+  gloss: the highest grade awarded in a school grading system
+  definition: okulda verilen en yüksek not
+  example: Sınavdan pekiyi alınca ailesi çok sevindi.
+  en: top grade
+  de: sehr gut  <- CHECK
+
+## WORD: pekişmek
+[pekişmek:become_firm] verb · C1
+  gloss: to become stronger, firmer or more solid
+  definition: daha güçlü, sağlam veya sert duruma gelmek
+  example: Toprak yağmurdan sonra iyice pekişti.
+  en: to firm up   | alternatives: to harden
+  de: sich festigen   | alternatives: sich verfestigen / fest werden  <- CHECK
+
+## WORD: pekmez
+[pekmez:grape_molasses] noun · B2
+  gloss: thick sweet syrup made by boiling fruit juice, especially grapes
+  definition: üzüm suyunu uzun süre kaynatarak yapılan koyu ve tatlı yiyecek
+  example: Kış sabahları tahinli pekmez yemeyi severim.
+  en: grape molasses
+  de: Traubensirup  <- CHECK
+
+## WORD: pekâlâ
+[pekâlâ:agree_okay] adverb · B2
+  gloss: used to agree emphatically or accept a suggestion
+  definition: bir öneriyi güçlü biçimde kabul ederken kullanılan söz
+  example: Pekâlâ, yarın saat üçte buluşalım.
+  en: all right   | alternatives: very well / okay
+  de: in Ordnung   | alternatives: einverstanden / abgemacht  <- CHECK
+[pekâlâ:very_well_degree] adverb · B2
+  gloss: to a very good or complete degree
+  definition: çok iyi ya da eksiksiz bir biçimde
+  example: Bu işi pekâlâ tek başıma yapabilirim.
+  en: very well   | alternatives: perfectly well / quite well
+  de: sehr gut   | alternatives: durchaus  <- CHECK
+
+## WORD: pelerin
+[pelerin:cloak_cape] noun · C1
+  gloss: a sleeveless cloak worn over the shoulders
+  definition: omuzlara alınan, kolları olmayan ve vücudun üstünü örten giysi
+  example: Oyuncu sahneye uzun, siyah bir pelerinle çıktı.
+  en: cape   | alternatives: cloak
+  de: Umhang   | alternatives: Cape  <- CHECK
+
+## WORD: pelikan
+[pelikan:bird_pelican] noun · B2
+  gloss: a large water bird with a big pouch under its beak
+  definition: gagası altında büyük bir kese bulunan iri su kuşu
+  example: Pelikan gölün kıyısında balık avlıyordu.
+  en: pelican
+  de: Pelikan  <- CHECK
+
+## WORD: pelte
+[pelte:jelly_dessert] noun · B2
+  gloss: a soft jelly-like dessert made with fruit juice and starch
+  definition: meyve suyu ve nişastayla hazırlanan yumuşak tatlı
+  example: Yemekten sonra vişneli pelte ikram ettiler.
+  en: jelly
+  de: Fruchtgelee   | alternatives: Götterspeise  <- CHECK
+
+## WORD: peltek
+[peltek:lisping_speaker] adjective · C1
+  gloss: speaking with a lisp, pronouncing s and z imperfectly
+  definition: s ve z seslerini düzgün söyleyemeyen
+  example: Toplantıda peltek konuşması kimsenin dikkatini çekmedi.
+  en: lisping
+  de: lispelnd  <- CHECK
+
+## WORD: pembe
+[pembe:pink_color] adjective · A1
+  gloss: of a pale red colour
+  definition: açık kırmızı renkte olan
+  example: Kızıma pembe bir elbise aldım.
+  en: pink
+  de: rosa   | alternatives: pink  <- CHECK
+
+## WORD: penaltı
+[penaltı:sports_penalty] noun · B1
+  gloss: a kick awarded for a foul inside the penalty area
+  definition: ceza sahası içinde yapılan kural dışı harekete karşılık verilen vuruş
+  example: Hakem penaltı noktasını gösterdi ve oyuncular itiraz etti.
+  en: penalty   | alternatives: penalty kick
+  de: Elfmeter  <- CHECK
+
+## WORD: pencere
+[pencere:window_opening] noun · A1
+  gloss: an opening in a wall fitted with glass, admitting light and air
+  definition: duvarda ışık ve hava girmesi için cam takılan açıklık
+  example: Lütfen pencereyi aç, oda çok sıcak.
+  en: window
+  de: Fenster  <- CHECK
+
+## WORD: penguen
+[penguen:bird_penguin] noun · A2
+  gloss: a black-and-white sea bird that cannot fly
+  definition: denizde yaşayan, siyah beyaz tüylü ve uçamayan bir kuş
+  example: Penguenler buzların üzerinde yavaşça yürür.
+  en: penguin
+  de: Pinguin  <- CHECK
+
+## WORD: peni
+[peni:british_coin] noun · B1
+  gloss: a small British coin, worth one hundredth of a pound
+  definition: İngiliz parasının yüzde birine eşit küçük bir madeni para
+  example: Cebimde sadece birkaç peni kaldı.
+  en: penny
+  de: Penny  <- CHECK
+
+## WORD: penisilin
+[penisilin:antibiotic_drug] noun · B2
+  gloss: an antibiotic medicine used to treat bacterial infections
+  definition: bakterilerin neden olduğu hastalıkları tedavi etmek için kullanılan ilaç
+  example: Doktor, enfeksiyon için penisilin verdi.
+  en: penicillin
+  de: Penicillin  <- CHECK
+
+## WORD: pense
+[pense:pliers] noun · B2
+  gloss: a hand tool with hinged jaws for gripping or bending things
+  definition: iki kolu sıkarak nesneleri tutmaya yarayan el aleti
+  example: Teli bükmek için pense kullandım.
+  en: pliers
+  de: Zange  <- CHECK
+
+## WORD: pençe
+[pençe:animal_claw] noun · B1
+  gloss: the sharp curved nail of a cat, bird or other animal
+  definition: bazı hayvanların ayak uçlarında bulunan sert ve sivri bölüm
+  example: Kedi, oyuncağı pençesiyle kendine çekti.
+  en: claw
+  de: Kralle   | alternatives: Klaue  <- CHECK
+
+## WORD: perakende
+[perakende:retail_sale] adjective · B1
+  gloss: sold in small quantities directly to customers, not wholesale
+  definition: malların doğrudan müşterilere az miktarda satıldığı
+  example: Bu ürünün perakende fiyatı oldukça uygun.
+  en: retail
+  de: Einzelhandels   | alternatives: im Einzelhandel  <- CHECK
+
+## WORD: perde
+[perde:window_curtain] noun · A2
+  gloss: cloth hung at a window to block light or views
+  definition: pencereden gelen ışığı veya dışarıdan görünmeyi engellemek için asılan kumaş
+  example: Akşam olunca perdeyi kapatır mısın?
+  en: curtain
+  de: Vorhang   | alternatives: Gardine  <- CHECK
+[perde:act_of_play] noun · B2
+  gloss: one of the main divisions of a play
+  definition: bir tiyatro oyununun büyük bölümlerinden her biri
+  example: İkinci perdede sahne çok daha hareketliydi.
+  en: act
+  de: Akt  <- CHECK
+[perde:projection_screen] noun · B1
+  gloss: a surface onto which images are projected or displayed
+  definition: üzerine görüntü yansıtılan geniş yüzey
+  example: Film başlamadan herkes perdeye doğru döndü.
+  en: screen
+  de: Leinwand   | alternatives: Projektionsfläche  <- CHECK
+
+## WORD: performans
+[performans:performance_quality] noun · A2
+  gloss: how well someone or something does a task or activity
+  definition: bir kişinin ya da şeyin bir işi ne kadar iyi yaptığı
+  example: Takımın performansı bu sezon çok iyi.
+  en: performance
+  de: Leistung  <- CHECK
+[performans:public_show] noun · B1
+  gloss: a show or act presented to an audience
+  definition: seyircilerin önünde sunulan gösteri veya sahne çalışması
+  example: Konserdeki performans herkesi çok etkiledi.
+  en: performance   | alternatives: show
+  de: Auftritt   | alternatives: Darbietung  <- CHECK
+
+## WORD: perhiz
+[perhiz:diet_abstinence] noun · B2
+  gloss: restricting food or drink, often for health or religious reasons
+  definition: sağlık veya inanç nedeniyle bazı yiyecek ve içecekleri tüketmeme durumu
+  example: Doktor, mide sorunları için perhiz önerdi.
+  en: diet   | alternatives: abstinence
+  de: Diät   | alternatives: Enthaltsamkeit / Fasten  <- CHECK
+
+## WORD: peri
+[peri:fairy] noun · A2
+  gloss: a small magical being with wings, in stories
+  definition: masallarda görülen, kanatlı küçük sihirli varlık
+  example: Masalda kanatlı bir peri gökyüzünde uçuyordu.
+  en: fairy
+  de: Fee  <- CHECK
+
+## WORD: periyodik
+[periyodik:recurring_regularly] adjective · B2
+  gloss: happening again at regular intervals
+  definition: belirli aralıklarla yeniden gerçekleşen
+  example: Periyodik bakım için aracı servise götürdüm.
+  en: periodic   | alternatives: regular
+  de: regelmäßig   | alternatives: periodisch  <- CHECK
+
+## WORD: periyot
+[periyot:time_period] noun · C1
+  gloss: a length or span of time
+  definition: başlangıcı ve bitişi belirli olan süre
+  example: Bu periyot içinde üç önemli karar aldık.
+  en: period
+  de: Zeitraum   | alternatives: Periode / Zeitspanne  <- CHECK
+
+## WORD: perişan
+[perişan:miserable_condition] adjective · B1
+  gloss: in a very unhappy, distressed, or disordered condition
+  definition: çok kötü durumda olan, düzensiz ve mutsuz
+  example: Sınav sonuçlarını görünce perişan bir halde eve döndü.
+  en: miserable
+  de: verzweifelt   | alternatives: elend  <- CHECK
+[perişan:exhausted] adjective · B1
+  gloss: extremely tired and worn out
+  definition: çok yorgun ve gücü tükenmiş olan
+  example: Bütün gün çalıştım, şimdi perişan haldeyim.
+  en: exhausted   | alternatives: worn out
+  de: erschöpft   | alternatives: fix und fertig / ausgelaugt  <- CHECK
+
+## WORD: peron
+[peron:train_platform] noun · B1
+  gloss: the raised area beside a railway track where passengers get on and off
+  definition: tren istasyonunda yolcuların trene binip indiği yüksek yer
+  example: Tren perona yaklaşırken herkes bavulunu aldı.
+  en: platform
+  de: Bahnsteig  <- CHECK
+
+## WORD: personel
+[personel:staff_employees] noun · A2
+  gloss: the people who work for a company or organization
+  definition: bir kurumda çalışan kişilerin hepsi
+  example: Şirketin personeli her sabah dokuzda işe başlar.
+  en: staff   | alternatives: personnel / employees
+  de: Personal   | alternatives: Belegschaft / Mitarbeiter  <- CHECK
+
+## WORD: perspektif
+[perspektif:viewpoint_outlook] noun · B2
+  gloss: a way of thinking about or interpreting something
+  definition: bir konuya bakış açısı, onu anlama ve yorumlama biçimi
+  example: Bu olaya farklı bir perspektiften bakmalıyız.
+  en: perspective   | alternatives: viewpoint / outlook
+  de: Perspektive  <- CHECK
+
+## WORD: peruk
+[peruk:hairpiece_wig] noun · B1
+  gloss: artificial hair worn on the head
+  definition: başa takılan yapay saç
+  example: Sahneye çıkmadan önce peruğunu dikkatle taktı.
+  en: wig   | alternatives: hairpiece
+  de: Perücke  <- CHECK
+
+## WORD: pervane
+[pervane:propeller] noun · B2
+  gloss: rotating blades that drive a boat or aircraft
+  definition: hava veya su içinde dönerek aracı hareket ettiren kanatlar
+  example: Motor çalışınca teknenin pervanesi hızla dönmeye başladı.
+  en: propeller
+  de: Propeller  <- CHECK
+[pervane:fan] noun · A2
+  gloss: a device with rotating blades that moves air
+  definition: havayı hareket ettiren, dönen kanatları olan araç
+  example: Sıcakta serinlemek için pervaneyi açtık.
+  en: fan
+  de: Ventilator   | alternatives: Lüfter  <- CHECK
+[pervane:moth] noun · C1
+  gloss: a usually nocturnal insect related to butterflies
+  definition: geceleri ışığın çevresinde uçan, kelebeğe benzeyen küçük bir böcek
+  example: Lambanın etrafında birkaç pervane dönüyordu.
+  en: moth
+  de: Nachtfalter   | alternatives: Motte  <- CHECK
+
+## WORD: pervaz
+[pervaz:window_frame] noun · C1
+  gloss: the frame around a window or door
+  definition: kapı veya pencerenin çevresini saran kenar çerçevesi
+  example: Boyacı pencere pervazını beyaza boyadı.
+  en: window frame   | alternatives: frame
+  de: Fensterrahmen   | alternatives: Rahmen / Türrahmen  <- CHECK
+
+## WORD: perçinlemek
+[perçinlemek:strengthen_confirm] verb · C1
+  gloss: to make something stronger or more firmly established
+  definition: bir düşünceyi veya bağı daha sağlam duruma getirmek
+  example: Bu başarı, ekibin birlikte çalışma kararını perçinledi.
+  en: to cement   | alternatives: to reinforce / to strengthen
+  de: festigen   | alternatives: stärken  <- CHECK
+
+## WORD: perşembe
+[perşembe:weekday_thursday] noun · A1
+  gloss: the day of the week between Wednesday and Friday
+  definition: haftanın çarşamba ile cuma arasındaki günü
+  example: Her perşembe akşam yemeğe misafir geliyor.
+  en: Thursday
+  de: Donnerstag  <- CHECK
+
+## WORD: pes
+[pes:low_pitched] adjective · B1
+  gloss: having a low pitch, especially of a voice or sound
+  definition: ince olmayan, kalın ve derinden gelen ses için kullanılan
+  example: Dedem bu şarkıyı pes bir sesle söyledi.
+  en: low   | alternatives: low-pitched
+  de: tief  <- CHECK
+[pes:astonishment_disapproval] interjection · B1
+  gloss: expressing disapproval or astonishment at something excessive or outrageous
+  definition: aşırı bir durum karşısında şaşkınlık veya kızgınlık bildiren söz
+  example: Bu kadar pahalıya satmak da pes artık!
+  en: unbelievable   | alternatives: that's outrageous / that's too much
+  de: unglaublich   | alternatives: Donnerwetter  <- CHECK
+
+## WORD: peso
+[peso:currency_unit] noun · B1
+  gloss: the basic unit of money in several Spanish-speaking countries
+  definition: bazı İspanyolca konuşulan ülkelerde kullanılan temel para birimi
+  example: Meksika'da kahve için on peso ödedim.
+  en: peso
+  de: Peso  <- CHECK
+
+## WORD: pestil
+[pestil:fruit_leather] noun · B2
+  gloss: thin dried sheet of fruit pulp, a traditional sweet
+  definition: meyve püresinin ince bir tabaka halinde kurutulmasıyla yapılan tatlı
+  example: Çocukken cevizle birlikte pestil yemeyi çok severdim.
+  en: fruit leather
+  de: Fruchtleder  <- CHECK
+
+## WORD: petek
+[petek:honeycomb] noun · B1
+  gloss: the wax structure with holes that bees make to store honey
+  definition: arıların balı saklamak için yaptığı, göz göz balmumu yapı
+  example: Arılar bu petekte bal biriktiriyor.
+  en: honeycomb
+  de: Wabe   | alternatives: Bienenwabe  <- CHECK
+[petek:radiator] noun · A2
+  gloss: a heating device with metal sections, fixed to a wall
+  definition: odadaki havayı ısıtmak için duvara takılan metal araç
+  example: Kışın peteğin yanına sandalye koyarım.
+  en: radiator
+  de: Heizkörper  <- CHECK
+
+## WORD: petrol
+[petrol:fuel_petroleum] noun · A2
+  gloss: a liquid fuel made from petroleum, used in engines
+  definition: yer altından çıkarılan, koyu renkli, yanıcı ve yağlı sıvı
+  example: Bu ülke petrol satarak çok zenginleşti.
+  en: oil   | alternatives: petroleum / crude oil
+  de: Benzin   | alternatives: Treibstoff / Erdöl  <- CHECK
+
+## WORD: peygamber
+[peygamber:prophet] noun · A2
+  gloss: a person believed to be sent by God to deliver a message
+  definition: tanrının mesajını insanlara iletmek için gönderdiğine inanılan kişi
+  example: Bu kitapta eski zamanlarda yaşamış bir peygamberin hikâyesi anlatılıyor.
+  en: prophet
+  de: Prophet  <- CHECK
+
+## WORD: peynir
+[peynir:dairy_cheese] noun · A1
+  gloss: a solid food made from milk
+  definition: sütten yapılan, genellikle kahvaltıda yenen katı yiyecek
+  example: Kahvaltıda ekmekle biraz peynir yedim.
+  en: cheese
+  de: Käse  <- CHECK
+
+## WORD: peyzaj
+[peyzaj:landscape_view] noun · B1
+  gloss: the visible natural or built features of an area
+  definition: bir yerin görünen doğal veya yapay özellikleri
+  example: Dağ evinden bakınca çok güzel bir peyzaj görüyoruz.
+  en: landscape   | alternatives: scenery / view
+  de: Landschaft   | alternatives: Panorama  <- CHECK
+
+## WORD: peçe
+[peçe:face_veil] noun · B2
+  gloss: a piece of cloth worn by women to cover the face
+  definition: kadınların yüzünü örtmek için kullandığı kumaş parçası
+  example: Eski fotoğraflarda kadınların yüzü peçeyle örtülüydü.
+  en: veil   | alternatives: face veil
+  de: Schleier   | alternatives: Gesichtsschleier  <- CHECK
+
+## WORD: peçete
+[peçete:table_napkin] noun · A1
+  gloss: a square piece of paper or cloth used at meals to wipe hands and mouth
+  definition: yemekte elleri ve ağzı silmek için kullanılan kâğıt parçası
+  example: Yemekten sonra ağzımı peçeteyle sildim.
+  en: napkin
+  de: Serviette  <- CHECK
+
+## WORD: peş
+[peş:rear_behind] noun · A2
+  gloss: the back part or rear of someone or something
+  definition: bir kişinin ya da şeyin arka tarafı
+  example: Çocuk, annesinin peşinden koştu.
+  en: back   | alternatives: rear
+  de: Rückseite   | alternatives: Rücken / Hinterteil  <- CHECK
+
+## WORD: peşin
+[peşin:paid_in_advance] adjective · B1
+  gloss: paid before receiving goods or services, rather than later or in installments
+  definition: mal veya hizmet alınmadan önce ödenen
+  example: Oteli peşin ödeyince indirim yaptılar.
+  en: upfront   | alternatives: in advance
+  de: vorausbezahlt   | alternatives: im Voraus bezahlt / vorab bezahlt / im Voraus  <- CHECK
+
+## WORD: peşinen
+[peşinen:in_advance] adverb · B2
+  gloss: beforehand; before something happens or is paid
+  definition: bir şey olmadan veya ödenmeden önce, önceden
+  example: Kiranın yarısını peşinen ödedik.
+  en: in advance   | alternatives: beforehand
+  de: im Voraus   | alternatives: vorab  <- CHECK
+
+## WORD: pide
+[pide:flatbread] noun · A2
+  gloss: a flat bread, often topped and baked, typical of Turkey
+  definition: fırında pişirilen, yassı ve yuvarlak ekmek
+  example: Akşam yemeğinde sıcak pide aldık.
+  en: flatbread
+  de: Fladenbrot  <- CHECK
+
+## WORD: pigment
+[pigment:coloring_substance] noun · C1
+  gloss: a natural or synthetic substance that gives color to something
+  definition: bir maddeye renk veren doğal ya da yapay öğe
+  example: Bu boyada kullanılan pigment ışıkta solmuyor.
+  en: pigment
+  de: Pigment   | alternatives: Farbstoff  <- CHECK
+
+## WORD: pijama
+[pijama:sleepwear] noun · A2
+  gloss: comfortable clothes worn for sleeping
+  definition: gece uyurken giyilen rahat giysi
+  example: Tatile giderken pijamamı çantama koydum.
+  en: pajamas   | alternatives: pyjamas
+  de: Schlafanzug   | alternatives: Pyjama  <- CHECK
+
+## WORD: pikap
+[pikap:record_player] noun · B2
+  gloss: device that plays music from vinyl records
+  definition: plak üzerindeki sesleri iğneyle okuyup hoparlöre veren cihaz
+  example: Dedemden kalan eski plakları pikapla dinledik.
+  en: record player   | alternatives: turntable
+  de: Plattenspieler  <- CHECK
+[pikap:pickup_truck] noun · B1
+  gloss: small open-backed truck for carrying loads
+  definition: yük taşımak için arkası açık küçük kamyonet
+  example: Çiftçi, pikabın arkasına saman balyalarını yükledi.
+  en: pickup truck
+  de: Pickup  <- CHECK
+
+## WORD: piknik
+[piknik:outdoor_meal] noun · A1
+  gloss: an outdoor meal, usually in the countryside or a park
+  definition: açık havada, genellikle parkta yenen yemek
+  example: Hafta sonu ailecek parkta piknik yaptık.
+  en: picnic
+  de: Picknick  <- CHECK
+
+## WORD: pil
+[pil:battery_power] noun · A2
+  gloss: a small device that stores and supplies electric power
+  definition: içinde elektrik depolanan ve gereken yere güç veren küçük aygıt
+  example: Kumandanın pili bitti, yenisini takmam lazım.
+  en: battery
+  de: Batterie   | alternatives: Akku  <- CHECK
+
+## WORD: pilav
+[pilav:rice_dish] noun · A1
+  gloss: cooked rice, often a savoury dish made with rice
+  definition: genellikle pirinçten yapılan, sıcak yenen yemek
+  example: Akşam yemeğinde pilav ve tavuk vardı.
+  en: rice   | alternatives: pilaf
+  de: Reis   | alternatives: Reisgericht  <- CHECK
+
+## WORD: piliç
+[piliç:young_chicken] noun · B2
+  gloss: a young chicken raised for meat
+  definition: eti için beslenen genç tavuk
+  example: Fırında piliç kızartması bütün aileyi mutlu etti.
+  en: chicken   | alternatives: broiler
+  de: Hähnchen   | alternatives: Brathähnchen / Masthähnchen  <- CHECK
+
+## WORD: pilot
+[pilot:aircraft_pilot] noun · A2
+  gloss: a person who flies an aircraft
+  definition: uçakları kullanan ve yolculuğu yöneten kişi
+  example: Pilot, yolculara kemerlerini bağlamalarını söyledi.
+  en: pilot
+  de: Pilot  <- CHECK
+
+## WORD: pim
+[pim:fastening_pin] noun · B2
+  gloss: a small pin or peg used to connect or secure parts
+  definition: iki parçayı birbirine tutturan küçük metal parça
+  example: Kapı kolunun pimi yerinden çıkmış.
+  en: pin   | alternatives: peg
+  de: Stift   | alternatives: Bolzen  <- CHECK
+
+## WORD: pinti
+[pinti:stingy] adjective · B2
+  gloss: unwilling to spend money; very miserly
+  definition: parasını harcamaktan kaçınan, başkalarına karşı eli sıkı olan
+  example: Pinti davranınca arkadaşları hesabı kendi aralarında ödedi.
+  en: stingy   | alternatives: miserly / tight-fisted
+  de: geizig   | alternatives: knauserig  <- CHECK
+
+## WORD: pipet
+[pipet:drinking_straw] noun · A2
+  gloss: a thin tube used for drinking a beverage
+  definition: içeceği ağza çekmek için kullanılan ince boru
+  example: Meyve suyunu pipetle içmeyi çok seviyor.
+  en: straw   | alternatives: drinking straw
+  de: Trinkhalm   | alternatives: Strohhalm  <- CHECK
+
+## WORD: pipo
+[pipo:smoking_pipe] noun · B2
+  gloss: a tube with a bowl for smoking tobacco
+  definition: içine tütün konan bir haznesi olan, ağızla çekilen uzun çubuk
+  example: Dedesinin elinde eski bir pipo vardı.
+  en: pipe
+  de: Pfeife  <- CHECK
+
+## WORD: pir
+[pir:master_expert] noun · B2
+  gloss: a very skilled or respected master of a craft or art
+  definition: bir sanatta ya da işte çok usta ve saygın kişi
+  example: Dedem, halı dokumacılığının piri olarak bilinirdi.
+  en: master   | alternatives: expert
+  de: Meister  <- CHECK
+
+## WORD: piramit
+[piramit:geometric_pyramid] noun · B1
+  gloss: a solid shape with a flat base and triangular sides meeting at a point
+  definition: düz bir tabanı ve bir noktada birleşen üçgen yüzleri olan geometrik cisim
+  example: Öğrenciler kartonla bir piramit yapıp sınıfa getirdi.
+  en: pyramid
+  de: Pyramide  <- CHECK
+
+## WORD: pirana
+[pirana:piranha_fish] noun · C1
+  gloss: a small fierce South American freshwater fish that eats meat
+  definition: tatlı sularda yaşayan, keskin dişli, etle beslenen küçük Güney Amerika balığı
+  example: Belgeselde piranaların nasıl avlandığını izledik.
+  en: piranha
+  de: Piranha  <- CHECK
+
+## WORD: pire
+[pire:flea_insect] noun · A2
+  gloss: a small jumping insect that bites animals and people
+  definition: hayvanları ve insanları ısıran, zıplayan küçük bir böcek
+  example: Köpeğin tüylerinde bir pire gördüm.
+  en: flea
+  de: Floh  <- CHECK
+
+## WORD: pirinç
+[pirinç:rice_grain] noun · A1
+  gloss: the white grain of a cereal plant used as food
+  definition: yemeklerde kullanılan küçük, beyaz tahıl tanesi
+  example: Akşam yemeğine pirinç pilavı yaptım.
+  en: rice
+  de: Reis  <- CHECK
+[pirinç:brass_metal] noun · B2
+  gloss: a yellow metal made from copper and zinc
+  definition: bakır ve çinkonun karışımından oluşan sarı renkli bir metal
+  example: Bu eski kapı kolu pirinçten yapılmış.
+  en: brass
+  de: Messing  <- CHECK
+
+## WORD: pirzola
+[pirzola:meat_chop] noun · B2
+  gloss: a chop or cutlet of meat, usually cooked with its bone
+  definition: kemiğiyle birlikte pişirilen et dilimi
+  example: Akşam yemeğinde ızgarada pirzola pişirdik.
+  en: chop   | alternatives: cutlet
+  de: Kotelett  <- CHECK
+
+## WORD: pis
+[pis:dirty_filthy] adjective · A1
+  gloss: covered with dirt; not clean
+  definition: üzerinde toz, çamur veya leke bulunan; temiz olmayan
+  example: Çamurlu ayakkabılarım çok pis oldu.
+  en: dirty   | alternatives: filthy
+  de: schmutzig   | alternatives: dreckig  <- CHECK
+
+## WORD: piskopos
+[piskopos:bishop_church] noun · B1
+  gloss: a senior Christian priest who leads a region of the church
+  definition: Hristiyanlıkta bir bölgedeki kiliselerin başında bulunan din görevlisi
+  example: Piskopos, yeni kilisenin açılışına katıldı.
+  en: bishop
+  de: Bischof  <- CHECK
+
+## WORD: pislemek
+[pislemek:make_dirty] verb · B1
+  gloss: to make something dirty or unclean
+  definition: bir şeyi kirli veya temiz olmayan duruma getirmek
+  example: Çamurlu ayakkabılarınla halıyı pislememelisin.
+  en: to dirty   | alternatives: to make dirty
+  de: beschmutzen   | alternatives: schmutzig machen / verschmutzen  <- CHECK
+
+## WORD: pist
+[pist:airport_runway] noun · A2
+  gloss: a strip where aircraft take off and land
+  definition: uçakların kalktığı ve indiği uzun, düz yol
+  example: Uçağımız pistin sonunda yavaşladı.
+  en: runway
+  de: Landebahn   | alternatives: Startbahn  <- CHECK
+[pist:race_track] noun · A2
+  gloss: a track used for racing vehicles or sports
+  definition: araçların ya da sporcuların yarıştığı özel yol
+  example: Bisiklet yarışını pistin kenarından izledik.
+  en: track
+  de: Rennstrecke   | alternatives: Rennbahn  <- CHECK
+[pist:ski_slope] noun · B1
+  gloss: a prepared slope or route for skiing
+  definition: kayak yapmak için kar üzerinde hazırlanmış eğimli yol
+  example: Kayak yapmak için piste erkenden gittik.
+  en: ski slope   | alternatives: piste / ski run
+  de: Piste   | alternatives: Skipiste  <- CHECK
+
+## WORD: piston
+[piston:engine_part] noun · C1
+  gloss: a part that moves inside a cylinder in an engine or pump
+  definition: motor veya pompada silindir içinde ileri geri hareket eden parça
+  example: Usta, motorun pistonunu dikkatlice kontrol etti.
+  en: piston
+  de: Kolben  <- CHECK
+
+## WORD: piyade
+[piyade:infantry] noun · B2
+  gloss: soldiers who fight on foot
+  definition: kara ordusunda yaya olarak savaşan asker sınıfı
+  example: Piyade birlikleri sabah erkenden ilerlemeye başladı.
+  en: infantry
+  de: Infanterie  <- CHECK
+[piyade:foot_soldier] noun · B2
+  gloss: a soldier who fights on foot
+  definition: savaşta yürüyerek çarpışan tek bir asker
+  example: Yaralı piyadeyi sırtına alıp güvenli bir yere taşıdı.
+  en: foot soldier   | alternatives: infantryman
+  de: Fußsoldat   | alternatives: Infanterist  <- CHECK
+
+## WORD: piyango
+[piyango:lottery] noun · B1
+  gloss: a game of chance where numbered tickets win prizes
+  definition: numaralı kâğıtlar arasından kazananların seçildiği ve ödül verilen şans oyunu
+  example: Bu yıl piyangodan büyük bir ödül kazandı.
+  en: lottery
+  de: Lotterie  <- CHECK
+[piyango:windfall] noun · B2
+  gloss: an unexpected piece of good luck or gain
+  definition: beklenmedik bir anda gelen büyük şans veya kazanç
+  example: Bu iş teklifi ona tam bir piyango gibi geldi.
+  en: windfall   | alternatives: stroke of luck
+  de: Glücksfall  <- CHECK
+
+## WORD: piyanist
+[piyanist:piano_player] noun · B1
+  gloss: a person who plays the piano
+  definition: tuşlarına basarak ses çıkarılan büyük bir çalgıyı çalan kişi
+  example: Piyanist akşamki konserde çok güzel çaldı.
+  en: pianist
+  de: Pianist  <- CHECK
+
+## WORD: piyano
+[piyano:piano_instrument] noun · A1
+  gloss: a keyboard instrument with strings struck by hammers
+  definition: tuşlarına basınca içindeki tellere küçük çekiçlerin vurduğu büyük müzik aleti
+  example: Akşamları ablamla piyano çalıyoruz.
+  en: piano
+  de: Klavier  <- CHECK
+
+## WORD: piyasa
+[piyasa:market_economy] noun · B1
+  gloss: the buying and selling of goods; the market as an economic system
+  definition: malların alınıp satıldığı ekonomik düzen
+  example: Bu ürünün piyasası son aylarda büyüdü.
+  en: market
+  de: Markt  <- CHECK
+
+## WORD: piyes
+[piyes:theatrical_play] noun · B2
+  gloss: a story written to be performed by actors on stage
+  definition: oyuncuların sahnede canlandırması için yazılmış olaylı metin
+  example: Okulda yazdığı piyes gelecek hafta sahnelenecek.
+  en: play   | alternatives: stage play
+  de: Theaterstück   | alternatives: Bühnenstück / Schauspiel  <- CHECK
+
+## WORD: piyon
+[piyon:chess_pawn] noun · B2
+  gloss: the small piece of lowest value in chess
+  definition: satrançta yalnızca ileri gidebilen, en az değerli taş
+  example: Rakibin piyonunu vezir yapmasına izin verme.
+  en: pawn
+  de: Bauer  <- CHECK
+
+## WORD: pizza
+[pizza:food_pizza] noun · A1
+  gloss: a flat round bread baked with cheese and toppings
+  definition: peynir ve başka yiyeceklerle fırında pişen yuvarlak, yassı yiyecek
+  example: Akşam yemeğinde pizza sipariş ettik.
+  en: pizza
+  de: Pizza  <- CHECK
+
+## WORD: pişirme
+[pişirme:cooking_act] noun · A2
+  gloss: the act or process of cooking food
+  definition: yiyecekleri yenmeye hazır hâle getirmek için uygulanan işlem
+  example: Bu yemeğin pişirme süresi yaklaşık yarım saat.
+  en: cooking
+  de: Kochen   | alternatives: Garen  <- CHECK
+
+## WORD: pişirmek
+[pişirmek:cook_food] verb · A1
+  gloss: to prepare food by heating it
+  definition: yiyecekleri ısıtarak yemeye hazır duruma getirmek
+  example: Akşam yemeği için sebze pişiriyorum.
+  en: to cook
+  de: kochen   | alternatives: garen  <- CHECK
+
+## WORD: pişman
+[pişman:regretful] adjective · A2
+  gloss: feeling sorry about something one has done
+  definition: yaptığı bir şeyden dolayı üzgün hisseden
+  example: Ona kaba davrandığım için çok pişmanım.
+  en: sorry   | alternatives: regretful
+  de: reumütig   | alternatives: bedauernd  <- CHECK
+
+## WORD: pişman olmak
+[pişman olmak:regret] verb · A2
+  gloss: to feel sorry about something one has done
+  definition: yaptığı bir şeyden dolayı üzüntü duymak
+  example: O sözleri söylediğim için çok pişman oldum.
+  en: to regret   | alternatives: to be sorry
+  de: bereuen  <- CHECK
+
+## WORD: pişmek
+[pişmek:cook_be_cooked] verb · A2
+  gloss: to become cooked, to be cooked (of food)
+  definition: ısı etkisiyle yenmeye hazır duruma gelmek
+  example: Pilav pişti, artık sofraya oturabiliriz.
+  en: to cook   | alternatives: to be cooked
+  de: gar werden   | alternatives: garen / kochen  <- CHECK
+[pişmek:ripen] verb · B1
+  gloss: to ripen, to become ripe (of fruit)
+  definition: meyvenin olgunlaşıp yenmeye hazır duruma gelmek
+  example: Bahçedeki domatesler güneşte iyice pişti.
+  en: to ripen
+  de: reifen  <- CHECK
+[pişmek:gain_experience] verb · B2
+  gloss: to become more skilled or mature through experience
+  definition: yaşadıklarından ders alarak daha bilgili ve becerikli hâle gelmek
+  example: Bu işte birkaç yılda iyice pişti.
+  en: to mature   | alternatives: to become seasoned / to gain experience
+  de: Erfahrung sammeln   | alternatives: reifen  <- CHECK
+
+## WORD: pişmiş
+[pişmiş:cooked] adjective · A2
+  gloss: having been cooked, ready to eat
+  definition: ısı kullanılarak yenmeye hazır duruma gelmiş
+  example: Yumurtayı iyice pişmiş seviyorum.
+  en: cooked   | alternatives: done
+  de: gekocht   | alternatives: gar  <- CHECK
+
+## WORD: plaj
+[plaj:beach] noun · A1
+  gloss: a sandy or pebbly area by the sea where people swim and relax
+  definition: deniz kenarında kumlu ya da çakıllı, yüzüp dinlenilen yer
+  example: Yazın çocuklarla her gün plaja gideriz.
+  en: beach
+  de: Strand  <- CHECK
+
+## WORD: plak
+[plak:record_vinyl] noun · B1
+  gloss: a flat disc that plays recorded music on a turntable
+  definition: üzerinde müzik kaydı bulunan, döner tablada çalınan yuvarlak levha
+  example: Dedem eski plaklarını her akşam dinlerdi.
+  en: record
+  de: Schallplatte   | alternatives: Platte  <- CHECK
+
+## WORD: plaka
+[plaka:vehicle_license_plate] noun · A2
+  gloss: the metal plate with a number on a vehicle
+  definition: aracın önüne ve arkasına takılan numaralı metal levha
+  example: Polis, arabanın plakasına dikkatle baktı.
+  en: license plate   | alternatives: number plate
+  de: Nummernschild   | alternatives: Kennzeichen  <- CHECK
+
+## WORD: plaket
+[plaket:commemorative_award_plaque] noun · B2
+  gloss: a small decorative plate given as an award or bearing a commemorative inscription
+  definition: bir başarıyı anmak için verilen, üzerinde yazı bulunan küçük levha
+  example: Yarışmayı kazanan takıma bir plaket verdiler.
+  en: plaque   | alternatives: award plaque
+  de: Plakette  <- CHECK
+
+## WORD: plan
+[plan:arrangement_plan] noun · A1
+  gloss: an organized set of things you intend to do
+  definition: bir işi yapmak için önceden hazırlanan işler ve adımlar
+  example: Hafta sonu için güzel bir plan yaptık.
+  en: plan
+  de: Plan   | alternatives: Vorhaben  <- CHECK
+
+## WORD: planetaryum
+[planetaryum:planetarium] noun · B2
+  gloss: a building or dome where images of stars and planets are projected
+  definition: gökyüzündeki yıldız ve gezegenlerin görüntülerinin perdeye yansıtıldığı yer
+  example: Öğrenciler planetaryumda yıldızları ve gezegenleri yakından inceledi.
+  en: planetarium
+  de: Planetarium  <- CHECK
+
+## WORD: plankton
+[plankton:drifting_aquatic_organisms] noun · B2
+  gloss: small organisms that drift in water, often serving as food for aquatic animals
+  definition: suda akıntıyla sürüklenen ve su canlılarına yem olan küçük canlılar
+  example: Bazı balinalar denizde planktonla beslenir.
+  en: plankton
+  de: Plankton  <- CHECK
+
+## WORD: planlamak
+[planlamak:make_plan] verb · A2
+  gloss: to decide in advance how to do something
+  definition: bir işi önceden düşünüp nasıl yapacağını kararlaştırmak
+  example: Hafta sonu için bir gezi planlıyoruz.
+  en: to plan
+  de: planen  <- CHECK
+
+## WORD: planör
+[planör:glider_aircraft] noun · B2
+  gloss: a light aircraft that flies without an engine
+  definition: motoru olmadan havada süzülen hafif hava aracı
+  example: Planör, tepeden sessizce havalandı.
+  en: glider
+  de: Segelflugzeug  <- CHECK
+
+## WORD: plasenta
+[plasenta:placenta_organ] noun · C1
+  gloss: organ that nourishes a fetus in the womb
+  definition: bebeği anne karnında besleyen geçici organ
+  example: Doktor, plasentanın sağlıklı olduğunu söyledi.
+  en: placenta
+  de: Plazenta   | alternatives: Mutterkuchen  <- CHECK
+
+## WORD: plastik
+[plastik:synthetic_material] noun · A2
+  gloss: a synthetic material made from chemicals, used to make many objects
+  definition: kimyasal maddelerden yapılan, birçok eşyada kullanılan yapay malzeme
+  example: Bu oyuncaklar sert plastikten yapılmış.
+  en: plastic
+  de: Kunststoff   | alternatives: Plastik  <- CHECK
+
+## WORD: platform
+[platform:raised_flat_surface] noun · B1
+  gloss: a raised flat surface for standing, boarding, displaying, or working
+  definition: üzerinde durmak veya bir şeye binmek için yüksek ve düz yüzey
+  example: Tren platformda durdu ve yolcular indi.
+  en: platform
+  de: Plattform   | alternatives: Bahnsteig  <- CHECK
+
+## WORD: platin
+[platin:metal_platinum] noun · B2
+  gloss: a valuable silvery-white metal used in jewellery
+  definition: takı yapımında kullanılan, gümüş renginde değerli bir maden
+  example: Bu yüzük platin olduğu için çok pahalı.
+  en: platinum
+  de: Platin  <- CHECK
+
+## WORD: platonik
+[platonik:unrequited_love] adjective · B2
+  gloss: of love felt for someone without being returned
+  definition: karşı tarafın aynı duyguları hissetmediği sevgiyle ilgili
+  example: Ona duyduğu platonik aşkı kimseye anlatmadı.
+  en: unrequited
+  de: unerwidert  <- CHECK
+
+## WORD: plaza
+[plaza:office_building] noun · B2
+  gloss: a modern multi-storey building with offices or shops
+  definition: içinde büroların ve dükkânların bulunduğu çok katlı çağdaş yapı
+  example: Yeni iş yerimiz şehir merkezindeki büyük bir plazada.
+  en: office building
+  de: Bürogebäude   | alternatives: Geschäftshaus  <- CHECK
+
+## WORD: plazma
+[plazma:ionized_gas] noun · B2
+  gloss: a hot electrically charged gas, found in stars and fluorescent lamps
+  definition: çok ısınmış ve elektrik yükü taşıyan gaz
+  example: Floresan lambanın içindeki plazma ışık verir.
+  en: plasma
+  de: Plasma  <- CHECK
+
+## WORD: plütonyum
+[plütonyum:chemical_element] noun · C1
+  gloss: a radioactive metallic chemical element used in nuclear technology
+  definition: nükleer teknolojide kullanılan, radyoaktif bir metal element
+  example: Bu laboratuvarda plütonyum ile ilgili deneyler yapılıyor.
+  en: plutonium
+  de: Plutonium  <- CHECK
+
+## WORD: podyum
+[podyum:fashion_runway] noun · B1
+  gloss: raised platform where models show clothes
+  definition: modellerin yeni giysileri izleyicilere gösterdiği uzun, yüksek geçit
+  example: Modeller podyumda yeni sezon kıyafetlerini tanıttı.
+  en: runway
+  de: Laufsteg  <- CHECK
+[podyum:raised_platform] noun · B1
+  gloss: raised platform for speakers, winners or performers
+  definition: konuşmacıların ya da sanatçıların üzerinde durduğu yüksek düz yer
+  example: Kazanan sporcular madalyalarını almak için podyuma çıktı.
+  en: podium   | alternatives: platform
+  de: Podest   | alternatives: Podium / Bühne  <- CHECK
+
+## WORD: pohpohlamak
+[pohpohlamak:flatter_praise] verb · B2
+  gloss: to praise someone excessively to please them
+  definition: birini hoşnut etmek için gereğinden fazla övmek
+  example: Onu sürekli pohpohlayınca istediği işi aldı.
+  en: to flatter   | alternatives: to butter up
+  de: schmeicheln  <- CHECK
+
+## WORD: poker
+[poker:card_game] noun · B1
+  gloss: a card game played for money
+  definition: oyuncuların para kazanmak için kartlarla oynadığı bir oyun
+  example: Arkadaşlarıyla poker oynarken çok heyecanlandı.
+  en: poker
+  de: Poker  <- CHECK
+
+## WORD: polar
+[polar:polar_fleece] noun · B1
+  gloss: soft warm synthetic fabric used for clothing and blankets
+  definition: giysi ve battaniye yapımında kullanılan yumuşak, sıcak sentetik kumaş
+  example: Kışın hep bu polar ceketi giyerim.
+  en: fleece   | alternatives: polar fleece
+  de: Fleece  <- CHECK
+
+## WORD: polemik
+[polemik:public_controversy] noun · C1
+  gloss: a heated public discussion or dispute over a controversial issue
+  definition: bir konu üzerinde karşıt görüşlerin sert biçimde tartışılması
+  example: Gazetedeki yazısı büyük bir polemiğe yol açtı.
+  en: controversy   | alternatives: dispute / debate
+  de: Kontroverse   | alternatives: Streit  <- CHECK
+
+## WORD: polen
+[polen:flower_pollen] noun · B1
+  gloss: the fine powder produced by flowers that fertilizes other plants
+  definition: çiçeklerin ürettiği, başka bitkileri dölleyen ince toz
+  example: Arılar çiçeklerden polen toplayarak kovana taşır.
+  en: pollen
+  de: Pollen   | alternatives: Blütenstaub  <- CHECK
+
+## WORD: poligon
+[poligon:shooting_range] noun · C1
+  gloss: an area where people practise shooting at targets
+  definition: insanların hedeflere ateş etme alıştırması yaptığı özel alan
+  example: Eğitim için sabah poligona gittik.
+  en: shooting range
+  de: Schießstand   | alternatives: Schießplatz / Schießanlage  <- CHECK
+[poligon:geometry_polygon] noun · C1
+  gloss: a flat shape with three or more straight sides
+  definition: üç veya daha çok düz kenarı olan kapalı düzlem şekli
+  example: Öğretmen tahtaya bir poligon çizip açılarını gösterdi.
+  en: polygon
+  de: Vieleck   | alternatives: Polygon  <- CHECK
+
+## WORD: polimer
+[polimer:polymer_chemical] adjective · C1
+  gloss: relating to a large molecule made of repeating units
+  definition: çok sayıda benzer küçük parçanın birleşmesiyle oluşan büyük molekülle ilgili
+  example: Polimer kaplama, yüzeyi suya karşı koruyor.
+  en: polymer   | alternatives: polymeric
+  de: Polymer-  <- CHECK
+
+## WORD: polip
+[polip:growth_tissue] noun · C1
+  gloss: an abnormal growth of tissue, as in the nose or intestine
+  definition: vücutta anormal biçimde büyüyen doku parçası
+  example: Doktor burnundaki polip için küçük bir ameliyat önerdi.
+  en: polyp
+  de: Polyp  <- CHECK
+
+## WORD: polis
+[polis:police_force] noun · A1
+  gloss: the official organization that keeps order and enforces the law
+  definition: suçları önleyen ve düzeni koruyan resmî kurum
+  example: Polis ülke genelinde yeni bir güvenlik planı uyguluyor.
+  en: police
+  de: Polizei  <- CHECK
+[polis:police_officer] noun · A1
+  gloss: a member of the police force
+  definition: insanların güvenliğini sağlayan ve kurallara uymayanları durduran görevli
+  example: Polis, kaybolan çocuğa ailesini bulması için yardım etti.
+  en: police officer   | alternatives: policeman
+  de: Polizist   | alternatives: Polizeibeamter  <- CHECK
+
+## WORD: polis memuru
+[polis memuru:police_officer] noun · A2
+  gloss: a member of the police force
+  definition: halkın güvenliğini ve düzeni sağlamakla görevli devlet çalışanı
+  example: Polis memuru kayıp çocuğu ailesine teslim etti.
+  en: police officer
+  de: Polizist   | alternatives: Polizeibeamter  <- CHECK
+
+## WORD: polisiye
+[polisiye:detective_genre] adjective · B1
+  gloss: relating to detective stories or crime fiction
+  definition: suçları ve onları çözmeye çalışan kişileri anlatan
+  example: Akşamları polisiye roman okumayı seviyorum.
+  en: detective   | alternatives: crime / mystery
+  de: Krimi   | alternatives: Kriminal-  <- CHECK
+
+## WORD: polisiye roman
+[polisiye roman:detective_novel] noun · A2
+  gloss: a book about a crime and its investigation
+  definition: bir suçu ve onu araştıran kişileri anlatan kitap
+  example: Bu polisiye romanı iki günde bitirdim.
+  en: detective novel   | alternatives: crime novel
+  de: Kriminalroman   | alternatives: Krimi  <- CHECK
+
+## WORD: politik
+[politik:political] adjective · A2
+  gloss: relating to government or public affairs
+  definition: devlet işleri ve yönetimle ilgili olan
+  example: Gazetede ülkenin politik sorunları hakkında bir yazı okudum.
+  en: political
+  de: politisch  <- CHECK
+
+## WORD: politika
+[politika:politics_activity] noun · A2
+  gloss: the activity of government and political parties
+  definition: devlet yönetimi ve siyasi partilerle ilgili çalışmalar
+  example: Dedem emekli olduktan sonra politikayla daha çok ilgilenmeye başladı.
+  en: politics
+  de: Politik  <- CHECK
+[politika:policy_plan] noun · B1
+  gloss: a plan or course of action chosen by a government or organization
+  definition: bir hükümetin veya kurumun belirli bir konuda izlediği yol
+  example: Şirket, çevre politikasını gelecek ay açıklayacak.
+  en: policy
+  de: Politik  <- CHECK
+
+## WORD: poliçe
+[poliçe:insurance_policy] noun · B1
+  gloss: a document stating the terms of an insurance contract
+  definition: sigorta şirketiyle yapılan anlaşmanın koşullarını gösteren belge
+  example: Kaza sonrası poliçemi hemen şirkete gönderdim.
+  en: insurance policy   | alternatives: policy
+  de: Versicherungspolice   | alternatives: Versicherungsschein  <- CHECK
+
+## WORD: polo
+[polo:sport_game] noun · B2
+  gloss: a ball game played on horseback with long-handled mallets
+  definition: at üstünde uzun sopalarla topa vurularak oynanan bir oyun
+  example: Polo maçını izlemek için hipodroma gittik.
+  en: polo
+  de: Polo  <- CHECK
+[polo:shirt] noun · B1
+  gloss: a casual short-sleeved shirt with a collar
+  definition: yakalı ve kısa kollu, günlük giyilen bir üst
+  example: Yazın hep beyaz bir polo giyerim.
+  en: polo shirt
+  de: Poloshirt   | alternatives: Polohemd  <- CHECK
+
+## WORD: pompa
+[pompa:pump_device] noun · B1
+  gloss: a machine that moves liquid or gas by pressure
+  definition: sıvı veya gazı basınçla bir yerden başka yere taşıyan makine
+  example: Bisikletin lastiğine hava basmak için pompa aldım.
+  en: pump
+  de: Pumpe  <- CHECK
+
+## WORD: pompalamak
+[pompalamak:pump_inflate] verb · B2
+  gloss: to fill something with air or gas using a pump
+  definition: bir alet yardımıyla içine hava veya gaz doldurmak
+  example: Bisikletin lastiğini iyice pompalamam gerekiyor.
+  en: to pump up   | alternatives: to inflate
+  de: aufpumpen  <- CHECK
+[pompalamak:pump_liquid] verb · B2
+  gloss: to move liquid or air using a pump
+  definition: bir sıvıyı veya havayı araçla bir yerden başka yere aktarmak
+  example: Bu motor suyu kuyudan depoya pompalıyor.
+  en: to pump
+  de: pumpen  <- CHECK
+
+## WORD: ponpon
+[ponpon:pompom_ball] noun · B1
+  gloss: a small fluffy ball of threads used as decoration
+  definition: iplikten yapılan küçük, yumuşak, yuvarlak süs
+  example: Bereye renkli bir ponpon dikti.
+  en: pom-pom
+  de: Bommel   | alternatives: Pompon  <- CHECK
+
+## WORD: pop
+[pop:popular_music] adjective · A2
+  gloss: relating to popular music
+  definition: sevilen, geniş kitlelerin dinlediği müzik türüyle ilgili
+  example: Kardeşim pop müzik dinlemeyi çok sever.
+  en: pop
+  de: Pop  <- CHECK
+
+## WORD: pop müzik
+[pop müzik:pop_music] noun · A1
+  gloss: popular music, a light commercial style of modern music
+  definition: geniş kitlelerin sevdiği, kolay dinlenen çağdaş şarkı türü
+  example: Otobüste giderken pop müzik dinliyorum.
+  en: pop music
+  de: Popmusik  <- CHECK
+
+## WORD: popo
+[popo:buttocks] noun · B1
+  gloss: the rear part of the body that you sit on
+  definition: insanın oturduğu, vücudun arka alt bölümü
+  example: Düştükten sonra poposunda küçük bir morluk oluştu.
+  en: bottom
+  de: Popo   | alternatives: Po / Hintern  <- CHECK
+
+## WORD: popülarite
+[popülarite:popularity] noun · B2
+  gloss: the state of being liked or admired by many people
+  definition: çok sayıda kişinin sevdiği veya beğendiği durumda olma
+  example: Yeni dizinin popülaritesi kısa sürede arttı.
+  en: popularity
+  de: Beliebtheit   | alternatives: Popularität  <- CHECK
+
+## WORD: popülasyon
+[popülasyon:population_group] noun · B2
+  gloss: the people or animals living in a particular area
+  definition: belirli bir bölgede yaşayan insanların veya hayvanların tümü
+  example: Bu adada kuş popülasyonu her yıl artıyor.
+  en: population
+  de: Population   | alternatives: Bevölkerung  <- CHECK
+
+## WORD: popüler
+[popüler:well_known] adjective · A2
+  gloss: liked or known by many people; fashionable
+  definition: birçok kişi tarafından sevilen ve bilinen
+  example: Bu şarkıcı gençler arasında çok popüler.
+  en: popular   | alternatives: fashionable
+  de: beliebt   | alternatives: populär  <- CHECK
+
+## WORD: pornografik
+[pornografik:pornographic] adjective · B2
+  gloss: showing or describing sexual acts explicitly
+  definition: cinsel ilişkileri açıkça gösteren veya anlatan
+  example: Bu tür pornografik içerik çocukların erişimine kapalı olmalı.
+  en: pornographic
+  de: pornografisch  <- CHECK
+
+## WORD: porselen
+[porselen:porcelain_material] noun · B2
+  gloss: a hard, smooth, usually white ceramic material
+  definition: fırında pişirilmiş, sert ve parlak yüzeyli beyaz seramik malzeme
+  example: Bu fincanlar ince porselenden yapılmış, çok hafifler.
+  en: porcelain
+  de: Porzellan  <- CHECK
+
+## WORD: porsiyon
+[porsiyon:serving_portion] noun · A2
+  gloss: a single portion of food served to one person
+  definition: bir kişiye verilen tek ölçü yemek miktarı
+  example: Bu lokantada her yemeğin porsiyonu çok büyük.
+  en: portion   | alternatives: serving
+  de: Portion  <- CHECK
+
+## WORD: porsuk
+[porsuk:badger_animal] noun · B2
+  gloss: a burrowing mammal with a striped face
+  definition: yüzünde açık ve koyu çizgiler bulunan, yer altında yuva yapan memeli hayvan
+  example: Gece ormanda bir porsuk gördük.
+  en: badger
+  de: Dachs  <- CHECK
+
+## WORD: portakal
+[portakal:orange_fruit] noun · A1
+  gloss: a round citrus fruit with a thick orange skin
+  definition: kalın turuncu kabuğu olan yuvarlak ve sulu bir meyve
+  example: Çantama iki portakal koydum.
+  en: orange
+  de: Orange  <- CHECK
+
+## WORD: portal
+[portal:web_portal] noun · B2
+  gloss: a website providing access to information and online services
+  definition: internette bilgi ve hizmetlere ulaşmayı sağlayan ana web sitesi
+  example: Haberleri okumak için her sabah bu portalı açıyorum.
+  en: portal
+  de: Portal   | alternatives: Webportal  <- CHECK
+
+## WORD: portatif
+[portatif:portable] adjective · B2
+  gloss: light and easy to carry or move around
+  definition: hafif olduğu için kolayca taşınabilen veya başka yere konabilen
+  example: Kamp için portatif bir sandalye satın aldık.
+  en: portable
+  de: tragbar   | alternatives: mobil / transportabel  <- CHECK
+
+## WORD: portföy
+[portföy:investment_portfolio] noun · B2
+  gloss: the collection of investments and shares a person or company owns
+  definition: bir kişinin sahip olduğu hisse ve yatırımların tümü
+  example: Yatırımcı, portföyünü farklı sektörlere dağıtmaya karar verdi.
+  en: portfolio
+  de: Portfolio  <- CHECK
+[portföy:work_collection] noun · B2
+  gloss: a collection of someone's work or projects used to show their abilities
+  definition: bir kişinin yeteneklerini göstermek için topladığı işler bütünü
+  example: Başvuru için tasarımcı kendi portföyünü hazırladı.
+  en: portfolio
+  de: Portfolio   | alternatives: Arbeitsproben  <- CHECK
+
+## WORD: portre
+[portre:portrait_picture] noun · A2
+  gloss: a painting or photograph of a person
+  definition: bir kişinin yüzünü gösteren resim veya fotoğraf
+  example: Dedemin portresi salonda asılı duruyor.
+  en: portrait
+  de: Porträt  <- CHECK
+[portre:description_of_person] noun · B2
+  gloss: a written description of a person's character
+  definition: bir kişinin huylarını ve kişilik özelliklerini anlatan yazı
+  example: Gazetedeki portre, sanatçının çocukluğundan da söz ediyordu.
+  en: portrait   | alternatives: profile / character sketch
+  de: Porträt   | alternatives: Charakterbild  <- CHECK
+
+## WORD: post
+[post:animal_fur_skin] noun · B1
+  gloss: the skin or fur of an animal, especially when used for clothing
+  definition: tüyleri üzerinde bırakılarak kurutulmuş hayvan derisi
+  example: Odanın ortasına büyük bir koyun postu serilmişti.
+  en: pelt   | alternatives: animal skin / hide
+  de: Fell   | alternatives: Pelz  <- CHECK
+
+## WORD: posta
+[posta:mail_service] noun · A1
+  gloss: the postal system for sending letters and parcels
+  definition: mektup ve paketleri bir yerden başka bir yere ulaştırma hizmeti
+  example: Kitapları anneme posta ile gönderdim.
+  en: mail   | alternatives: postal service
+  de: Post  <- CHECK
+
+## WORD: postalamak
+[postalamak:send_by_mail] verb · A2
+  gloss: to send something by post or mail
+  definition: bir mektubu ya da paketi gönderilmesi için görevliye vermek
+  example: Paketi bugün postalamak için şubeye gittim.
+  en: to mail   | alternatives: to post
+  de: verschicken  <- CHECK
+
+## WORD: postane
+[postane:post_office] noun · A2
+  gloss: a place where mail is sent and stamps are sold
+  definition: mektup gönderilen ve pul satılan yer
+  example: Mektubu göndermek için postaneye gittim.
+  en: post office
+  de: Postamt   | alternatives: Post  <- CHECK
+
+## WORD: poster
+[poster:printed_poster] noun · A2
+  gloss: a large printed sheet displayed on a wall, often for decoration or advertising
+  definition: duvara asılan, üzerinde resim veya yazı olan büyük kâğıt
+  example: Odasının duvarına bir müzik posteri astı.
+  en: poster
+  de: Poster   | alternatives: Plakat  <- CHECK
+
+## WORD: postmodern
+[postmodern:cultural_movement] adjective · B2
+  gloss: relating to postmodernism in art, culture or thought
+  definition: modern dönemin düşünce ve sanat anlayışını sorgulayan kültürel akımla ilgili
+  example: Sergide postmodern eserler dikkat çekiyordu.
+  en: postmodern
+  de: postmodern  <- CHECK
+
+## WORD: pota
+[pota:basketball_hoop] noun · B1
+  gloss: the ring with a net that players throw the ball through in basketball
+  definition: basketbolda topun içinden geçirildiği ağlı halka
+  example: Son saniyede topu potadan geçirdi.
+  en: hoop   | alternatives: basketball hoop
+  de: Basketballkorb   | alternatives: Korb  <- CHECK
+
+## WORD: potansiyel
+[potansiyel:capacity_ability] noun · B1
+  gloss: capacity or possibility for future development or success
+  definition: bir kişinin ileride başarılı olma veya gelişme gücü
+  example: Öğretmenim bu çocukta büyük potansiyel görüyor.
+  en: potential
+  de: Potenzial  <- CHECK
+
+## WORD: potasyum
+[potasyum:chemical_element] noun · B1
+  gloss: a soft silvery-white chemical element, symbol K
+  definition: sembolü K olan, yumuşak ve gümüşi beyaz bir element
+  example: Muzda bol miktarda potasyum bulunur.
+  en: potassium
+  de: Kalium  <- CHECK
+
+## WORD: pound
+[pound:currency_unit] noun · A2
+  gloss: the unit of money used in Britain and some other countries
+  definition: İngiltere'de kullanılan para birimi
+  example: Bu kitap kaç pound, biliyor musun?
+  en: pound
+  de: Pfund  <- CHECK
+
+## WORD: poyraz
+[poyraz:north_wind] noun · B2
+  gloss: a cold strong wind blowing from the north
+  definition: kuzeyden esen soğuk ve sert rüzgâr
+  example: Poyraz bugün denizi iyice dalgalandırdı.
+  en: north wind   | alternatives: northerly
+  de: Nordwind  <- CHECK
+
+## WORD: poz
+[poz:pose_attitude] noun · B2
+  gloss: a deliberate attitude or way of behaving shown to impress others
+  definition: başkalarını etkilemek için takınılan yapmacık tavır
+  example: Bu kadar poz yapmana gerek yok.
+  en: pose
+  de: Getue   | alternatives: Gehabe  <- CHECK
+[poz:photo_shot] noun · B1
+  gloss: a single photograph or exposure taken with a camera
+  definition: bir kamerayla çekilen tek bir fotoğraf
+  example: Bu poz çok güzel olmuş, hemen çerçeveletelim.
+  en: shot   | alternatives: photo
+  de: Foto   | alternatives: Aufnahme  <- CHECK
+
+## WORD: pozisyon
+[pozisyon:job_post] noun · A2
+  gloss: a job or role in a company or team
+  definition: bir şirkette veya takımda kişinin yaptığı görev
+  example: Şirkette yeni bir pozisyon için başvurdum.
+  en: position   | alternatives: job / role
+  de: Stelle   | alternatives: Position  <- CHECK
+[pozisyon:stance_position] noun · B1
+  gloss: a way of standing or holding the body, or a point of view
+  definition: bir kişinin bedenini tuttuğu biçim ya da bir konuya ilişkin düşüncesi
+  example: Bu konuda pozisyonumu değiştirmeyi düşünmüyorum.
+  en: position   | alternatives: stance / viewpoint
+  de: Haltung   | alternatives: Standpunkt / Position  <- CHECK
+[pozisyon:sports_standing] noun · B1
+  gloss: a player's or team's rank in a competition table
+  definition: bir oyuncunun veya takımın yarışma tablosundaki yeri
+  example: Takımımızın ligdeki pozisyonu bu hafta değişti.
+  en: standing   | alternatives: position
+  de: Tabellenplatz   | alternatives: Platzierung / Rang  <- CHECK
+
+## WORD: pozitif
+[pozitif:positive_optimistic] adjective · B1
+  gloss: favorable, affirmative, or hopeful and confident
+  definition: iyi şeyler olacağını düşünen ve kendine güvenen
+  example: Zor günlerde bile pozitif kalmaya çalışıyor.
+  en: positive   | alternatives: optimistic
+  de: positiv   | alternatives: optimistisch  <- CHECK
+
+## WORD: poşet
+[poşet:small_bag] noun · A2
+  gloss: a small, often plastic bag for carrying items
+  definition: alışverişte eşyaları koymaya yarayan küçük, ince torba
+  example: Markette meyveleri poşete koyduk.
+  en: bag   | alternatives: plastic bag
+  de: Tüte   | alternatives: Beutel  <- CHECK
+
+## WORD: pragmatik
+[pragmatik:practical_person] adjective · C1
+  gloss: dealing with things in a practical, sensible way rather than theoretical
+  definition: işleri kuramdan çok günlük faydaya göre ele alan
+  example: Pragmatik bir yaklaşımla sorunu hemen çözdük.
+  en: pragmatic   | alternatives: practical
+  de: pragmatisch   | alternatives: praktisch  <- CHECK
+
+## WORD: pratik
+[pratik:practical_convenient] adjective · A1
+  gloss: useful and easy to use; convenient in practice
+  definition: kullanması kolay ve işe yarayan
+  example: Bu çanta çok pratik, her yere sığıyor.
+  en: practical   | alternatives: convenient
+  de: praktisch   | alternatives: handlich  <- CHECK
+[pratik:practice_exercise] noun · A2
+  gloss: a practical exercise or training session
+  definition: bir beceriyi geliştirmek için yapılan alıştırma veya çalışma
+  example: Her sabah on dakika İngilizce pratik yapıyorum.
+  en: practice   | alternatives: training
+  de: Übung   | alternatives: Training  <- CHECK
+
+## WORD: pratik yapmak
+[pratik yapmak:practice_skill] verb · A2
+  gloss: to do something repeatedly to improve a skill
+  definition: bir beceriyi geliştirmek için aynı işi tekrar tekrar yapmak
+  example: Her gün piyano çalarak pratik yapıyorum.
+  en: to practice
+  de: üben   | alternatives: trainieren  <- CHECK
+
+## WORD: pratisyen
+[pratisyen:practitioner_general] adjective · C1
+  gloss: practising; working in practice rather than theory
+  definition: tıpta bir dalda uzmanlaşmamış, her türlü hastaya bakan (hekim)
+  example: Küçük kasabada çalışan pratisyen bir hekim bulduk.
+  en: non-specialist   | alternatives: general practitioner / GP
+  de: praktizierend  <- CHECK
+
+## WORD: prens
+[prens:royal_prince] noun · A1
+  gloss: the son of a king or queen; a royal male heir
+  definition: kral veya kraliçenin erkek çocuğu
+  example: Prens bugün sarayda bir konuşma yaptı.
+  en: prince
+  de: Prinz  <- CHECK
+
+## WORD: prenses
+[prenses:princess] noun · A1
+  gloss: a daughter of a king or queen, or the wife of a prince
+  definition: kralın veya kraliçenin kızı ya da onların oğlunun eşi
+  example: Prenses, baloya gitmek için mavi elbisesini seçti.
+  en: princess
+  de: Prinzessin  <- CHECK
+
+## WORD: prensip
+[prensip:principle_rule] noun · B1
+  gloss: a basic rule or belief that guides behaviour
+  definition: davranışlara yön veren temel kural veya inanç
+  example: Doğruluk benim için önemli bir prensiptir.
+  en: principle   | alternatives: rule
+  de: Prinzip  <- CHECK
+
+## WORD: prestij
+[prestij:prestige] noun · B2
+  gloss: respect and admiration gained through reputation or achievement
+  definition: başarıları ve iyi adı nedeniyle başkalarının duyduğu büyük saygı
+  example: Yeni proje, şirketin prestijini artırdı.
+  en: prestige
+  de: Ansehen   | alternatives: Prestige  <- CHECK
+
+## WORD: prezervatif
+[prezervatif:condom] noun · B2
+  gloss: a thin rubber sheath worn during sex to prevent pregnancy or disease
+  definition: cinsel ilişki sırasında kullanılan ince, koruyucu kılıf
+  example: Prezervatif bazı hastalıkların bulaşmasını önler.
+  en: condom
+  de: Kondom   | alternatives: Präservativ  <- CHECK
+
+## WORD: prim
+[prim:bonus_payment] noun · B1
+  gloss: extra payment given as a reward or incentive
+  definition: başarıyı veya iyi çalışmayı ödüllendirmek için verilen ek para
+  example: Hedefi geçince bu ay prim alacağım.
+  en: bonus
+  de: Prämie   | alternatives: Bonus  <- CHECK
+
+## WORD: primat
+[primat:primate_animal] noun · C1
+  gloss: a mammal such as a monkey, ape or human
+  definition: maymun, insansı maymun ya da insan gibi memeli bir hayvan
+  example: Bazı primat türleri ağaçlarda yaşamayı tercih eder.
+  en: primate
+  de: Primat  <- CHECK
+
+## WORD: priz
+[priz:electrical_socket] noun · A2
+  gloss: a hole in the wall where you plug in electrical devices
+  definition: duvarda bulunan ve elektrikli aletlerin fişinin takıldığı yer
+  example: Şarj aletini prize taktı.
+  en: socket   | alternatives: outlet
+  de: Steckdose  <- CHECK
+
+## WORD: prizma
+[prizma:geometry_solid] noun · B2
+  gloss: a solid shape with two matching parallel polygonal ends
+  definition: iki eş ve paralel çokgen yüzü olan geometrik cisim
+  example: Öğretmen, tahtada prizmanın hacmini hesapladı.
+  en: prism
+  de: Prisma  <- CHECK
+
+## WORD: problem
+[problem:difficulty_issue] noun · A1
+  gloss: a difficulty or trouble that needs to be solved
+  definition: çözülmesi gereken zor durum
+  example: Bu problem için öğretmenime danıştım.
+  en: problem   | alternatives: issue
+  de: Problem   | alternatives: Schwierigkeit  <- CHECK
+
+## WORD: prodüksiyon
+[prodüksiyon:film_production] noun · B1
+  gloss: the process of making a film, show or recording
+  definition: bir film, dizi ya da ses kaydını hazırlama işi
+  example: Prodüksiyon ekibi çekim yerini sabah erkenden hazırladı.
+  en: production
+  de: Produktion  <- CHECK
+
+## WORD: prodüktör
+[prodüktör:film_music_producer] noun · C1
+  gloss: person who manages and finances a film, show or music recording
+  definition: film, gösteri veya müzik kaydının yapımını yöneten ve parasını sağlayan kişi
+  example: Yeni albümün prodüktörü stüdyoda uzun saatler çalıştı.
+  en: producer
+  de: Produzent  <- CHECK
+
+## WORD: profesyonel
+[profesyonel:professional_expert] adjective · A2
+  gloss: doing something as a paid job, not as a hobby
+  definition: bir işi para kazanmak için yapan, hobi olarak yapmayan
+  example: O, bu işi profesyonel olarak yapıyor.
+  en: professional
+  de: beruflich   | alternatives: professionell  <- CHECK
+[profesyonel:skilled_expert] adjective · A2
+  gloss: showing skill and high quality; expert
+  definition: bir işi çok iyi bilen ve yapan, kaliteli işler ortaya koyan
+  example: Sunum çok profesyonel görünüyor.
+  en: professional   | alternatives: skilled
+  de: professionell  <- CHECK
+
+## WORD: profesör
+[profesör:university_professor] noun · B1
+  gloss: a senior teacher at a university, the highest academic rank
+  definition: üniversitede en yüksek dereceli ders veren kişi
+  example: Profesör, sınav sorularını öğrencilere önceden açıkladı.
+  en: professor
+  de: Professor  <- CHECK

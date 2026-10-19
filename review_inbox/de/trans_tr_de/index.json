@@ -1,0 +1,248 @@
+[
+ {
+  "batch": "batch_001",
+  "senses": 299,
+  "first": "-den beri",
+  "last": "alçaktan"
+ },
+ {
+  "batch": "batch_002",
+  "senses": 300,
+  "first": "alçalmak",
+  "last": "askeri"
+ },
+ {
+  "batch": "batch_003",
+  "senses": 300,
+  "first": "askerî",
+  "last": "bagaj"
+ },
+ {
+  "batch": "batch_004",
+  "senses": 298,
+  "first": "baget",
+  "last": "bekçi"
+ },
+ {
+  "batch": "batch_005",
+  "senses": 300,
+  "first": "bel",
+  "last": "boncuk"
+ },
+ {
+  "batch": "batch_006",
+  "senses": 300,
+  "first": "bonservis",
+  "last": "cankurtaran"
+ },
+ {
+  "batch": "batch_007",
+  "senses": 299,
+  "first": "canlanmak",
+  "last": "delicesine"
+ },
+ {
+  "batch": "batch_008",
+  "senses": 300,
+  "first": "delik",
+  "last": "dize"
+ },
+ {
+  "batch": "batch_009",
+  "senses": 298,
+  "first": "dizel",
+  "last": "düzenek"
+ },
+ {
+  "batch": "batch_010",
+  "senses": 300,
+  "first": "düzenlemek",
+  "last": "epey"
+ },
+ {
+  "batch": "batch_011",
+  "senses": 300,
+  "first": "epeyce",
+  "last": "fethetmek"
+ },
+ {
+  "batch": "batch_012",
+  "senses": 300,
+  "first": "fetih",
+  "last": "gerçekten mi"
+ },
+ {
+  "batch": "batch_013",
+  "senses": 300,
+  "first": "gerçi",
+  "last": "güneş gözlüğü"
+ },
+ {
+  "batch": "batch_014",
+  "senses": 299,
+  "first": "güneş ışığı",
+  "last": "haykırış"
+ },
+ {
+  "batch": "batch_015",
+  "senses": 300,
+  "first": "haylaz",
+  "last": "hızlıca"
+ },
+ {
+  "batch": "batch_016",
+  "senses": 298,
+  "first": "hıçkırmak",
+  "last": "irtifa"
+ },
+ {
+  "batch": "batch_017",
+  "senses": 300,
+  "first": "isabet",
+  "last": "kahvehane"
+ },
+ {
+  "batch": "batch_018",
+  "senses": 300,
+  "first": "kahverengi",
+  "last": "kasket"
+ },
+ {
+  "batch": "batch_019",
+  "senses": 300,
+  "first": "kasnak",
+  "last": "kimin"
+ },
+ {
+  "batch": "batch_020",
+  "senses": 300,
+  "first": "kimlik",
+  "last": "kraliçe"
+ },
+ {
+  "batch": "batch_021",
+  "senses": 300,
+  "first": "kramp",
+  "last": "küçük"
+ },
+ {
+  "batch": "batch_022",
+  "senses": 300,
+  "first": "küçükbaş",
+  "last": "magma"
+ },
+ {
+  "batch": "batch_023",
+  "senses": 300,
+  "first": "magnezyum",
+  "last": "metafizik"
+ },
+ {
+  "batch": "batch_024",
+  "senses": 300,
+  "first": "metafor",
+  "last": "müjde"
+ },
+ {
+  "batch": "batch_025",
+  "senses": 300,
+  "first": "müjdelemek",
+  "last": "okul çocuğu"
+ },
+ {
+  "batch": "batch_026",
+  "senses": 299,
+  "first": "okuma",
+  "last": "parke"
+ },
+ {
+  "batch": "batch_027",
+  "senses": 300,
+  "first": "parkur",
+  "last": "profesör"
+ },
+ {
+  "batch": "batch_028",
+  "senses": 300,
+  "first": "profil",
+  "last": "sabun"
+ },
+ {
+  "batch": "batch_029",
+  "senses": 300,
+  "first": "sabıka",
+  "last": "seccade"
+ },
+ {
+  "batch": "batch_030",
+  "senses": 300,
+  "first": "secde",
+  "last": "sokmak"
+ },
+ {
+  "batch": "batch_031",
+  "senses": 300,
+  "first": "sokulgan",
+  "last": "süt"
+ },
+ {
+  "batch": "batch_032",
+  "senses": 300,
+  "first": "sütun",
+  "last": "tapu"
+ },
+ {
+  "batch": "batch_033",
+  "senses": 300,
+  "first": "tapınak",
+  "last": "terlemek"
+ },
+ {
+  "batch": "batch_034",
+  "senses": 299,
+  "first": "termal",
+  "last": "tüfek"
+ },
+ {
+  "batch": "batch_035",
+  "senses": 300,
+  "first": "tükenmek",
+  "last": "vasıtasıyla"
+ },
+ {
+  "batch": "batch_036",
+  "senses": 300,
+  "first": "vatan",
+  "last": "yasal"
+ },
+ {
+  "batch": "batch_037",
+  "senses": 300,
+  "first": "yasama",
+  "last": "yumak"
+ },
+ {
+  "batch": "batch_038",
+  "senses": 300,
+  "first": "yummak",
+  "last": "çakı"
+ },
+ {
+  "batch": "batch_039",
+  "senses": 299,
+  "first": "çakıl",
+  "last": "çıkar"
+ },
+ {
+  "batch": "batch_040",
+  "senses": 300,
+  "first": "çıkarmak",
+  "last": "üzgünüm"
+ },
+ {
+  "batch": "batch_041",
+  "senses": 276,
+  "first": "üzücü",
+  "last": "şırınga"
+ }
+]

@@ -1,0 +1,1141 @@
+## WORD: Kurs
+[Kurs:course_class] noun · A1 · game · gender m
+  gloss: a series of lessons or classes on a subject
+  definition: eine Reihe von Stunden, in denen man ein Thema lernt
+  example: Mein Kurs beginnt jeden Dienstag um neun Uhr.
+  en: course   | alternatives: class
+  tr: kurs   | alternatives: ders
+[Kurs:direction_route] noun · B1 · game · gender m
+  gloss: the direction followed by a ship, aircraft, vehicle, or events
+  definition: die Richtung, in die sich ein Schiff, Flugzeug oder Fahrzeug bewegt
+  example: Der Kapitän änderte den Kurs wegen des starken Windes.
+  en: course
+  tr: rota   | alternatives: yön
+[Kurs:exchange_rate] noun · B2 · game · gender m
+  gloss: the value of one currency in relation to another
+  definition: der Wert einer Währung im Vergleich zu einer anderen
+  example: Der Kurs des Euro ist heute gegenüber dem Dollar gestiegen.
+  en: exchange rate   | alternatives: rate
+  tr: kur   | alternatives: döviz kuru
+
+## WORD: Kurve
+[Kurve:road_bend] noun · B1 · game · gender f
+  gloss: a bend in a road or other line
+  definition: eine Stelle, an der eine Straße oder Linie ihre Richtung ändert
+  example: Vor der Kurve musst du langsamer fahren.
+  en: bend   | alternatives: curve
+  tr: viraj
+
+## WORD: Kurzgeschichte   (too long/short for the puzzle wheel)
+[Kurzgeschichte:short_story] noun · B2 · no-game · gender f
+  gloss: a short work of fiction, shorter than a novel
+  definition: eine erzählende Textform, die deutlich weniger Seiten als ein Roman hat
+  example: Für den Deutschunterricht müssen wir bis Montag eine Kurzgeschichte lesen.
+  en: short story
+  tr: öykü   | alternatives: kısa öykü / kısa hikâye / hikâye
+
+## WORD: Kuss
+[Kuss:kiss_gesture] noun · A2 · game · gender m
+  gloss: a touch with the lips to show love or affection
+  definition: eine Berührung mit den Lippen, mit der man Zuneigung zeigt
+  example: Vor dem Schlafengehen gab sie ihrem Sohn einen Kuss.
+  en: kiss
+  tr: öpücük
+
+## WORD: Kutsche
+[Kutsche:horse_drawn_carriage] noun · B1 · game · gender f
+  gloss: a vehicle pulled by horses, used for passengers
+  definition: ein Wagen, den Pferde ziehen und in dem Menschen sitzen
+  example: Im Park konnten wir eine gemütliche Fahrt mit der Kutsche machen.
+  en: carriage   | alternatives: horse-drawn carriage
+  tr: at arabası   | alternatives: fayton
+
+## WORD: Käfer
+[Käfer:beetle_insect] noun · A2 · game · gender m
+  gloss: a small insect with hard shiny wing covers
+  definition: ein kleines Tier mit einem harten, oft glänzenden Panzer auf dem Rücken
+  example: Ein roter Käfer krabbelt über den Weg.
+  en: beetle
+  tr: böcek   | alternatives: kınkanatlı
+
+## WORD: Käfig
+[Käfig:animal_cage] noun · B1 · game · gender m
+  gloss: a box or enclosure of bars for keeping animals or birds
+  definition: ein Gehäuse aus Stäben, in dem Tiere oder Vögel gehalten werden
+  example: Der Papagei sitzt tagsüber gern in seinem Käfig.
+  en: cage
+  tr: kafes
+
+## WORD: Kälte
+[Kälte:low_temperature] noun · A2 · game · gender f
+  gloss: the state of being cold; low temperature
+  definition: ein Zustand mit sehr wenig Wärme in der Umgebung
+  example: Wegen der Kälte trug sie einen dicken Schal.
+  en: cold
+  tr: soğuk
+
+## WORD: Kämpfer
+[Kämpfer:fighter_combatant] noun · B1 · game · gender m
+  gloss: a person who fights, especially in a war or sport
+  definition: eine Person, die im Krieg oder im Ring gegen andere antritt
+  example: Der Kämpfer betrat vor dem Publikum ruhig den Ring.
+  en: fighter   | alternatives: combatant
+  tr: dövüşçü   | alternatives: savaşçı
+
+## WORD: Käse
+[Käse:dairy_cheese] noun · A1 · game · gender m
+  gloss: a solid food made from milk
+  definition: ein festes Lebensmittel, das aus Milch gemacht wird
+  example: Ich esse morgens gern Brot mit Käse.
+  en: cheese
+  tr: peynir
+
+## WORD: Kästchen   (too long/short for the puzzle wheel)
+[Kästchen:small_box] noun · A2 · no-game · gender n
+  gloss: a small container, usually with a lid, for keeping things
+  definition: ein kleiner Behälter mit Deckel, in dem man Dinge aufbewahrt
+  example: Sie legt ihren Schmuck in ein Kästchen aus Holz.
+  en: box
+  tr: kutu
+[Kästchen:checkbox] noun · B1 · no-game · gender n
+  gloss: a small square on a form or grid to mark or fill in
+  definition: ein kleines Quadrat auf einem Formular, das man ankreuzen kann
+  example: Auf dem Formular habe ich das Kästchen für den Newsletter leer gelassen.
+  en: checkbox   | alternatives: box
+  tr: kutucuk   | alternatives: kutu
+
+## WORD: Kätzchen   (too long/short for the puzzle wheel)
+[Kätzchen:small_cat] noun · A1 · no-game · gender n
+  gloss: a young or small cat
+  definition: ein kleines, junges Haustier, das miaut und gern spielt
+  example: Das Kätzchen spielt heute mit einem Wollknäuel.
+  en: kitten
+  tr: yavru kedi   | alternatives: kedi yavrusu
+
+## WORD: Käufer
+[Käufer:buyer_person] noun · B1 · game · gender m
+  gloss: a person who buys something
+  definition: eine Person, die etwas gegen Geld nimmt
+  example: Der Käufer prüft den Vertrag vor der Unterschrift.
+  en: buyer   | alternatives: purchaser
+  tr: alıcı
+
+## WORD: Köchin
+[Köchin:female_cook] noun · B2 · game · gender f
+  gloss: a woman who prepares food, especially professionally
+  definition: eine Frau, die beruflich Speisen zubereitet
+  example: Die Köchin hat heute ein besonderes Menü vorbereitet.
+  en: cook   | alternatives: chef
+  tr: aşçı
+
+## WORD: König
+[König:male_monarch] noun · A1 · game · gender m
+  gloss: a man who rules a country as its monarch
+  definition: ein Mann, der ein Land regiert und meist von Geburt an Herrscher ist
+  example: Der König wohnt in einem großen Schloss.
+  en: king
+  tr: kral
+
+## WORD: Königin
+[Königin:female_monarch] noun · A2 · game · gender f
+  gloss: a woman who rules a country as its monarch
+  definition: eine Frau, die ein Land als oberste Herrscherin regiert
+  example: Die Königin begrüßte die Gäste im großen Saal.
+  en: queen
+  tr: kraliçe
+
+## WORD: Königreich   (too long/short for the puzzle wheel)
+[Königreich:monarchy_state] noun · A2 · no-game · gender n
+  gloss: a country ruled by a king or queen
+  definition: ein Land, das von einem Monarchen regiert wird
+  example: Im Königreich besucht die Familie oft den Palast.
+  en: kingdom
+  tr: krallık
+
+## WORD: Königstochter   (too long/short for the puzzle wheel)
+[Königstochter:kings_daughter] noun · B1 · no-game · gender f
+  gloss: the daughter of a king; a princess
+  definition: weibliches Kind eines männlichen Herrschers
+  example: Die Königstochter wohnt mit ihrer Familie in einem großen Palast.
+  en: princess   | alternatives: king's daughter
+  tr: prenses   | alternatives: kral kızı
+
+## WORD: Körper
+[Körper:body_organism] noun · A1 · game · gender m
+  gloss: the whole physical structure of a person or animal
+  definition: alles, was zu einem Menschen oder Tier gehört, außer Gedanken und Gefühlen
+  example: Nach dem langen Lauf tut mir der ganze Körper weh.
+  en: body
+  tr: vücut   | alternatives: beden
+[Körper:solid_object] noun · B2 · game · gender m
+  gloss: a three-dimensional shape or physical object in geometry
+  definition: eine Form im Raum mit Länge, Breite und Höhe
+  example: In der Aufgabe sollen wir jeden Körper nach seinem Volumen ordnen.
+  en: solid
+  tr: cisim
+
+## WORD: Küche
+[Küche:room_for_cooking] noun · A1 · game · gender f
+  gloss: a room where food is prepared and cooked
+  definition: ein Raum, in dem man Essen zubereitet
+  example: In der Küche steht noch eine Tasse Kaffee.
+  en: kitchen
+  tr: mutfak
+[Küche:style_of_cooking] noun · B1 · game · gender f
+  gloss: the cooking style or food of a region or country
+  definition: typische Gerichte und Arten des Kochens aus einer bestimmten Gegend
+  example: Im Urlaub probieren wir gern die lokale Küche.
+  en: cuisine   | alternatives: cooking
+  tr: mutfak   | alternatives: yemek kültürü
+
+## WORD: Kühlbox
+[Kühlbox:cooler_box] noun · B2 · game · gender f
+  gloss: an insulated box that keeps food and drinks cold
+  definition: ein gut isolierter Behälter, der Lebensmittel und Getränke lange kalt hält
+  example: Für das Picknick packen wir Wasser und Obst in die Kühlbox.
+  en: cooler   | alternatives: cool box
+  tr: buzluk   | alternatives: soğutucu kutu / soğutucu
+
+## WORD: Kühlschrank   (too long/short for the puzzle wheel)
+[Kühlschrank:refrigerator_appliance] noun · A2 · no-game · gender m
+  gloss: a large appliance that keeps food and drinks cold
+  definition: ein großes Gerät in der Küche, das Essen und Getränke kalt hält
+  example: Die Milch steht im Kühlschrank, damit sie frisch bleibt.
+  en: fridge   | alternatives: refrigerator
+  tr: buzdolabı
+
+## WORD: Küken
+[Küken:chick] noun · B1 · game · gender n
+  gloss: a very young bird, especially a newly hatched chicken
+  definition: ein sehr junger Vogel, besonders ein gerade aus dem Ei gekommenes Huhn
+  example: Die Kinder beobachteten, wie das Küken seiner Mutter folgte.
+  en: chick
+  tr: civciv
+
+## WORD: Kündigung   (too long/short for the puzzle wheel)
+[Kündigung:termination_of_contract] noun · B2 · no-game · gender f
+  gloss: the act of ending an employment or rental contract
+  definition: das Beenden eines Arbeits- oder Mietverhältnisses durch eine Erklärung
+  example: Nach zehn Jahren im Job reichte sie ihre Kündigung ein.
+  en: termination   | alternatives: notice / resignation
+  tr: fesih
+[Kündigung:notice_of_dismissal] noun · B2 · no-game · gender f
+  gloss: a letter or notice stating that someone is dismissed
+  definition: eine schriftliche Mitteilung, dass jemand seine Arbeitsstelle verliert
+  example: Nach dem Gespräch erhielt sie die Kündigung per Post.
+  en: dismissal notice   | alternatives: notice of dismissal
+  tr: işten çıkarma bildirimi   | alternatives: işten çıkarılma bildirimi
+
+## WORD: Künstler   (too long/short for the puzzle wheel)
+[Künstler:artist_creator] noun · A2 · no-game · gender m
+  gloss: a person who creates art, such as a painter or musician
+  definition: eine Person, die Bilder malt, Musik macht oder andere kreative Werke schafft
+  example: Der Künstler malt ein großes Bild von der Stadt.
+  en: artist
+  tr: sanatçı
+
+## WORD: Künstlerin   (too long/short for the puzzle wheel)
+[Künstlerin:artist_creator] noun · B1 · no-game · gender f
+  gloss: a woman who creates art, especially painting or sculpture
+  definition: eine Frau, die Bilder malt oder Figuren aus Stein und Holz gestaltet
+  example: Die Künstlerin zeigt ihre neuen Bilder in einer kleinen Galerie.
+  en: artist
+  tr: sanatçı   | alternatives: ressam
+
+## WORD: Kürbis
+[Kürbis:pumpkin_squash] noun · A2 · game · gender m
+  gloss: a large round orange vegetable with a hard skin
+  definition: ein großes rundes Gemüse mit harter Schale, das oft orange ist
+  example: Im Herbst kaufen wir einen großen Kürbis für die Suppe.
+  en: pumpkin   | alternatives: squash
+  tr: bal kabağı   | alternatives: kabak
+
+## WORD: Kürze
+[Kürze:shortness_brevity] noun · B2 · game · gender f
+  gloss: the quality of being short in length or duration
+  definition: geringe Länge oder Dauer
+  example: Die Kürze des Vortrags machte ihn besonders verständlich.
+  en: brevity   | alternatives: shortness
+  tr: kısalık
+
+## WORD: Kürzel
+[Kürzel:abbreviation] noun · B2 · game · gender n
+  gloss: a short form of a word or name
+  definition: eine Form aus wenigen Buchstaben, die für ein Wort oder einen Namen steht
+  example: Im Protokoll steht statt des langen Namens nur ein kurzes Kürzel.
+  en: abbreviation   | alternatives: short form
+  tr: kısaltma
+
+## WORD: Küste
+[Küste:coast_shoreline] noun · A2 · game · gender f
+  gloss: land along the edge of the sea or a large lake
+  definition: Land am Rand eines Meeres oder eines großen Sees
+  example: Im Sommer machen wir Urlaub an der Küste.
+  en: coast
+  tr: kıyı   | alternatives: sahil
+
+## WORD: Labor
+[Labor:laboratory] noun · B1 · game · gender n
+  gloss: a room or facility equipped for scientific research or testing
+  definition: ein Raum mit Geräten, in dem Fachleute Stoffe untersuchen und Versuche machen
+  example: Die Proben werden heute im Labor untersucht.
+  en: laboratory   | alternatives: lab
+  tr: laboratuvar
+
+## WORD: Laboratorium   (too long/short for the puzzle wheel)
+[Laboratorium:research_lab] noun · B2 · no-game · gender n
+  gloss: a room or building for scientific experiments and research
+  definition: ein Raum, in dem Fachleute wissenschaftliche Versuche durchführen und Erkenntnisse gewinnen
+  example: Im Laboratorium untersuchen Forschende die Proben unter dem Mikroskop.
+  en: laboratory   | alternatives: lab
+  tr: laboratuvar
+
+## WORD: Labyrinth   (too long/short for the puzzle wheel)
+[Labyrinth:maze_structure] noun · B1 · no-game · gender n
+  gloss: a confusing network of paths where it is easy to get lost
+  definition: ein verwirrendes Netz aus Wegen, in dem man sich leicht verirrt
+  example: Im Labyrinth des alten Gartens haben wir den Ausgang lange gesucht.
+  en: maze   | alternatives: labyrinth
+  tr: labirent
+
+## WORD: Lachs
+[Lachs:salmon_fish] noun · B1 · game · gender m
+  gloss: a large fish with pink flesh that is eaten as food
+  definition: ein großer Fisch mit rosa Fleisch, den man oft isst
+  example: Zum Abendessen gibt es heute gebratenen Lachs mit Gemüse.
+  en: salmon
+  tr: somon
+
+## WORD: Laden
+[Laden:shop_store] noun · A2 · game · gender m
+  gloss: a place where goods are sold to customers
+  definition: ein Geschäft, in dem man Dinge kaufen kann
+  example: Der kleine Laden an der Ecke schließt heute früher.
+  en: shop   | alternatives: store
+  tr: dükkân   | alternatives: mağaza
+
+## WORD: Ladung
+[Ladung:cargo_load] noun · B1 · game · gender f
+  gloss: goods or material carried by a vehicle, ship, or animal
+  definition: waren oder Materialien, die ein Fahrzeug oder Tier transportiert
+  example: Der Lastwagen brachte eine schwere Ladung Steine zur Baustelle.
+  en: load   | alternatives: cargo
+  tr: yük   | alternatives: kargo
+[Ladung:explosive_charge] noun · B2 · no-game · gender f
+  gloss: an amount of explosive used in a bomb or blast
+  definition: eine Menge Sprengstoff, die bei einer Explosion eingesetzt wird
+  example: Die Polizei sicherte den Bereich, bevor die Ladung entfernt wurde.
+  en: charge   | alternatives: explosive charge
+  tr: patlayıcı   | alternatives: patlayıcı madde / patlayıcı yük
+
+## WORD: Lady
+[Lady:respectful_woman] noun · B2 · game · gender f
+  gloss: a woman treated with respect or formality
+  definition: eine Frau, die man höflich und mit besonderem Respekt behandelt
+  example: Die Lady wurde bei der Eröffnung herzlich begrüßt.
+  en: lady   | alternatives: woman
+  tr: hanımefendi   | alternatives: hanım
+
+## WORD: Lage
+[Lage:situation_circumstances] noun · A2 · game · gender f
+  gloss: the situation or circumstances at a particular time
+  definition: wie die Dinge zu einem bestimmten Zeitpunkt sind
+  example: Die Lage hat sich seit gestern deutlich verbessert.
+  en: situation   | alternatives: circumstances
+  tr: durum
+[Lage:location_position] noun · B1 · game · gender f
+  gloss: the place where something is located
+  definition: der Ort, an dem sich etwas befindet
+  example: Das Hotel hat eine ruhige Lage direkt am See.
+  en: location   | alternatives: position / setting
+  tr: konum   | alternatives: yer
+
+## WORD: Lager
+[Lager:storage_warehouse] noun · A1 · game · gender n
+  gloss: a place where goods are stored, a warehouse or depot
+  definition: ein großes Gebäude, in dem viele Waren aufbewahrt werden
+  example: Die neuen Möbel stehen noch im Lager der Firma.
+  en: warehouse
+  tr: depo   | alternatives: ambar
+[Lager:camp_temporary] noun · B1 · game · gender n
+  gloss: a place where people live temporarily, e.g. a refugee or military camp
+  definition: ein Ort, an dem Menschen vorübergehend in einfachen Unterkünften wohnen
+  example: Viele Familien lebten monatelang in einem Lager am Stadtrand.
+  en: camp
+  tr: kamp
+[Lager:stock_inventory] noun · B1 · game · gender n
+  gloss: goods kept available for sale or use
+  definition: waren, die für den Verkauf oder Gebrauch bereitliegen
+  example: Vor dem Feiertag füllen wir unser Lager mit Getränken auf.
+  en: stock   | alternatives: inventory
+  tr: stok
+
+## WORD: Lagerfeuer   (too long/short for the puzzle wheel)
+[Lagerfeuer:campfire] noun · A2 · no-game · gender n
+  gloss: a fire built outdoors for warmth or cooking while camping
+  definition: eine offene Flamme im Freien, die beim Zelten wärmt oder zum Kochen dient
+  example: Am Abend saßen wir alle zusammen am Lagerfeuer.
+  en: campfire
+  tr: kamp ateşi
+
+## WORD: Laib
+[Laib:loaf_of_bread] noun · B2 · game · gender m
+  gloss: a whole loaf of bread or a round block of cheese
+  definition: ein ganzes, geformtes Stück Brot oder ein runder Block Käse
+  example: Der Bäcker legt den frischen Laib auf den Tisch.
+  en: loaf
+  tr: somun
+
+## WORD: Laie
+[Laie:layperson] noun · B2 · game · gender m
+  gloss: a person without professional or specialized knowledge in a subject
+  definition: eine Person, die von einer Sache keine Fachkenntnisse hat
+  example: Als Laie verstehe ich von dieser Technik leider fast nichts.
+  en: layperson   | alternatives: layman
+  tr: meslekten olmayan   | alternatives: amatör / uzman olmayan kişi
+
+## WORD: Laken
+[Laken:bed_sheet] noun · B2 · game · gender n
+  gloss: a large piece of cloth used to cover a bed
+  definition: ein großes Stück Stoff, das man über die Matratze legt
+  example: Ich wechsle die Laken jede Woche, damit das Bett frisch bleibt.
+  en: sheet   | alternatives: bed sheet
+  tr: çarşaf
+
+## WORD: Lamm
+[Lamm:young_sheep] noun · B1 · game · gender n
+  gloss: a young sheep
+  definition: ein junges Tier, das später Wolle trägt und oft auf einer Weide lebt
+  example: Das Lamm läuft im Frühling neben seiner Mutter über die Weide.
+  en: lamb
+  tr: kuzu
+
+## WORD: Lampe
+[Lampe:lamp_light_fixture] noun · A2 · game · gender f
+  gloss: a device that produces light, e.g. on a table or ceiling
+  definition: ein Gerät, das einen Raum mit Licht hell macht
+  example: Abends schalte ich die Lampe neben meinem Bett ein.
+  en: lamp   | alternatives: light
+  tr: lamba
+
+## WORD: Land
+[Land:country_nation] noun · A2 · game · gender n
+  gloss: a nation or politically defined territory
+  definition: ein Gebiet mit einer eigenen Regierung und festen Grenzen
+  example: In welchem Land möchtest du später leben?
+  en: country   | alternatives: nation
+  tr: ülke   | alternatives: memleket
+[Land:rural_area] noun · A2 · game · gender n
+  gloss: the countryside, especially as opposed to a city
+  definition: die Gegend außerhalb der Städte, wo es Felder und Wiesen gibt
+  example: Am Wochenende fahren wir oft aufs Land.
+  en: countryside
+  tr: kır
+[Land:land_ground] noun · B1 · game · gender n
+  gloss: an area of the earth’s surface, especially as opposed to water
+  definition: eine feste Fläche der Erde, die nicht von Wasser bedeckt ist
+  example: Nach vielen Tagen auf dem Meer sahen wir endlich wieder Land.
+  en: land
+  tr: kara   | alternatives: toprak
+
+## WORD: Landesgrenze   (too long/short for the puzzle wheel)
+[Landesgrenze:national_border] noun · B1 · no-game · gender f
+  gloss: the border between two countries
+  definition: eine Linie, die zwei Staaten voneinander trennt
+  example: Wir mussten an der Landesgrenze unsere Pässe zeigen.
+  en: border   | alternatives: national border
+  tr: sınır   | alternatives: ülke sınırı / devlet sınırı
+
+## WORD: Landkarte   (too long/short for the puzzle wheel)
+[Landkarte:geographic_map] noun · A2 · no-game · gender f
+  gloss: a drawing of an area showing countries, roads, or features
+  definition: ein Bild auf Papier, das zeigt, wo Orte und Straßen liegen
+  example: Auf der Landkarte suchen wir den Weg zum See.
+  en: map
+  tr: harita
+
+## WORD: Landkreis   (too long/short for the puzzle wheel)
+[Landkreis:administrative_district] noun · B1 · no-game · gender m
+  gloss: a regional administrative district in Germany
+  definition: ein Gebiet mit mehreren Städten und Gemeinden, die gemeinsam verwaltet werden
+  example: Der Landkreis unterstützt kleine Gemeinden beim Ausbau der Buslinien.
+  en: district
+  tr: ilçe
+
+## WORD: Landschaft   (too long/short for the puzzle wheel)
+[Landschaft:natural_scenery] noun · A2 · no-game · gender f
+  gloss: the natural features of an area, especially as seen from a place
+  definition: die natürliche Umgebung mit Bergen, Feldern und Wäldern, die man sieht
+  example: Von unserem Hotel aus fotografieren wir jeden Morgen die schöne Landschaft.
+  en: landscape   | alternatives: scenery
+  tr: manzara
+[Landschaft:geographical_region] noun · B1 · no-game · gender f
+  gloss: a large area of land with a particular character or identity
+  definition: ein großes Gebiet mit eigenen Merkmalen, zum Beispiel in Natur oder Kultur
+  example: Diese Landschaft umfasst mehrere Dörfer und zwei Städte.
+  en: region   | alternatives: area / landscape
+  tr: bölge   | alternatives: yöre
+
+## WORD: Landsmann   (too long/short for the puzzle wheel)
+[Landsmann:compatriot] noun · B2 · no-game · gender m
+  gloss: a person from the same country as oneself
+  definition: eine Person, die aus demselben Staat kommt wie man selbst
+  example: Im Urlaub traf ich einen Landsmann aus meiner Heimatstadt.
+  en: compatriot   | alternatives: fellow countryman
+  tr: vatandaş   | alternatives: yurttaş / hemşehri
+
+## WORD: Landstraße   (too long/short for the puzzle wheel)
+[Landstraße:rural_road] noun · B1 · no-game · gender f
+  gloss: a road outside towns connecting places in the countryside
+  definition: ein Weg für Autos zwischen Dörfern und kleinen Orten
+  example: Auf der Landstraße fahren wir oft mit dem Fahrrad.
+  en: country road   | alternatives: rural road
+  tr: kırsal yol   | alternatives: köy yolu
+
+## WORD: Landtag
+[Landtag:state_parliament] noun · B2 · game · gender m
+  gloss: the parliament of a German federal state or region
+  definition: das Parlament eines deutschen Bundeslandes
+  example: Bei der Wahl zum Landtag gaben viele Bürger ihre Stimme ab.
+  en: state parliament   | alternatives: regional parliament
+  tr: eyalet meclisi   | alternatives: eyalet parlamentosu
+
+## WORD: Landung
+[Landung:aircraft_landing] noun · B1 · game · gender f
+  gloss: the act of an aircraft or spacecraft arriving on the ground
+  definition: das Ankommen eines Flugzeugs auf dem Boden
+  example: Nach der Landung durften die Passagiere endlich aussteigen.
+  en: landing
+  tr: iniş
+
+## WORD: Landwirt   (too long/short for the puzzle wheel)
+[Landwirt:farmer] noun · B1 · no-game · gender m
+  gloss: a person who owns or works a farm
+  definition: eine Person, die einen Bauernhof besitzt oder dort arbeitet
+  example: Der Landwirt füttert jeden Morgen seine Kühe im Stall.
+  en: farmer
+  tr: çiftçi
+
+## WORD: Landwirtschaft   (too long/short for the puzzle wheel)
+[Landwirtschaft:agriculture_farming] noun · B1 · no-game · gender f
+  gloss: the practice or business of growing crops and raising animals
+  definition: das Anbauen von Pflanzen und das Halten von Tieren für die Ernährung
+  example: Viele Familien hier arbeiten in der Landwirtschaft und haben Kühe.
+  en: agriculture   | alternatives: farming
+  tr: tarım   | alternatives: ziraat
+
+## WORD: Langeweile   (too long/short for the puzzle wheel)
+[Langeweile:boredom] noun · B1 · no-game · gender f
+  gloss: the feeling of being bored or having nothing interesting to do
+  definition: ein Gefühl, wenn nichts interessant ist und man nichts zu tun hat
+  example: In den Ferien hatte ich manchmal große Langeweile.
+  en: boredom
+  tr: can sıkıntısı   | alternatives: sıkıntı
+
+## WORD: Lappen
+[Lappen:cloth_rag] noun · B1 · game · gender m
+  gloss: a piece of cloth used for cleaning or wiping
+  definition: ein Stück Stoff, mit dem man Flächen sauber macht
+  example: Nach dem Kochen wischte sie den Tisch mit einem Lappen ab.
+  en: cloth   | alternatives: rag
+  tr: bez
+
+## WORD: Laptop
+[Laptop:portable_computer] noun · B1 · game · gender m
+  gloss: a small computer that can be carried and used anywhere
+  definition: ein kleiner Rechner, den man leicht mitnehmen und überall benutzen kann
+  example: Ich nehme meinen Laptop mit, damit ich im Zug arbeiten kann.
+  en: laptop
+  tr: dizüstü bilgisayar   | alternatives: laptop
+
+## WORD: Last
+[Last:burden_load] noun · B1 · game · gender f
+  gloss: a heavy weight or something difficult that one must bear
+  definition: eine schwere Sorge oder Aufgabe, die jemand ertragen muss
+  example: Die Pflege seiner Mutter wurde für ihn zur Last.
+  en: burden   | alternatives: load / weight
+  tr: yük
+
+## WORD: Lastwagen   (too long/short for the puzzle wheel)
+[Lastwagen:truck_lorry] noun · A2 · no-game · gender m
+  gloss: a large motor vehicle for carrying goods
+  definition: ein großes Fahrzeug mit Motor, das Waren transportiert
+  example: Der Lastwagen bringt neue Möbel zum Geschäft.
+  en: truck   | alternatives: lorry
+  tr: kamyon
+
+## WORD: Latein
+[Latein:latin_language] noun · B1 · game · gender n
+  gloss: the ancient language of the Romans
+  definition: eine alte Sprache, die die Römer früher gesprochen haben
+  example: In der Schule lernen wir seit diesem Jahr Latein.
+  en: Latin
+  tr: Latince
+
+## WORD: Laterne
+[Laterne:street_lamp] noun · B1 · game · gender f
+  gloss: a light on a post that lights a street at night
+  definition: eine Lampe auf einem hohen Pfahl, die nachts eine Straße beleuchtet
+  example: Die Laterne vor unserem Haus geht jeden Abend automatisch an.
+  en: streetlight   | alternatives: street lamp
+  tr: sokak lambası
+[Laterne:hand_lantern] noun · B2 · game · gender f
+  gloss: a portable lamp with a handle, often carried at night
+  definition: eine tragbare Lampe mit Griff, die man oft nachts benutzt
+  example: Bei der Nachtwanderung trug jedes Kind eine Laterne.
+  en: lantern
+  tr: fener   | alternatives: el feneri
+
+## WORD: Latte
+[Latte:wooden_slat] noun · C1 · game · gender f
+  gloss: a long thin piece of wood used in fences or furniture
+  definition: ein langes, schmales Stück Holz für Zäune oder Möbel
+  example: Eine der Latten am Gartenzaun ist gestern abgebrochen.
+  en: slat
+  tr: çıta   | alternatives: tahta çıta
+[Latte:coffee_latte] noun · A2 · game · gender m
+  gloss: a coffee drink made with espresso and hot milk
+  definition: ein warmes Getränk aus Kaffee und viel heißer Milch
+  example: Ich bestelle mir jeden Morgen einen Latte im Café.
+  en: latte
+  tr: latte   | alternatives: sütlü kahve
+
+## WORD: Laub
+[Laub:tree_leaves] noun · B1 · game · gender n
+  gloss: the leaves of trees and plants, especially fallen ones
+  definition: die Blätter von Bäumen, besonders wenn sie auf dem Boden liegen
+  example: Im Herbst müssen wir das Laub im Garten zusammenrechen.
+  en: leaves
+  tr: yaprak
+
+## WORD: Lauf
+[Lauf:race_run] noun · A2 · game · gender m
+  gloss: a race or run, especially in sports
+  definition: ein sportlicher Wettbewerb, bei dem Menschen um die Wette rennen
+  example: Beim Lauf am Samstag mache ich zum ersten Mal mit.
+  en: race   | alternatives: run
+  tr: koşu   | alternatives: yarış
+[Lauf:course_flow] noun · B2 · game · gender m
+  gloss: the course or flow of something over time
+  definition: die Art, wie sich etwas mit der Zeit entwickelt
+  example: Im Lauf der Verhandlungen änderte sich die Stimmung.
+  en: course   | alternatives: progress
+  tr: akış   | alternatives: süreç / seyir / gidişat
+
+## WORD: Laufbahn   (too long/short for the puzzle wheel)
+[Laufbahn:career_path] noun · B1 · no-game · gender f
+  gloss: the course of a person's professional or working life
+  definition: die berufliche Entwicklung eines Menschen über die Jahre
+  example: Nach dem Studium begann sie eine Laufbahn als Ärztin.
+  en: career   | alternatives: professional career
+  tr: kariyer   | alternatives: meslek hayatı
+[Laufbahn:running_track] noun · A2 · no-game · gender f
+  gloss: a track with lanes for running races
+  definition: eine Strecke mit markierten Spuren für sportliche Wettbewerbe
+  example: Die Sportler starten heute auf der neuen Laufbahn.
+  en: running track   | alternatives: track
+  tr: koşu pisti
+
+## WORD: Laune
+[Laune:mood] noun · B1 · game · gender f
+  gloss: the way someone feels at a particular time
+  definition: die Gefühle einer Person zu einem bestimmten Zeitpunkt
+  example: Heute habe ich gute Laune und gehe gern spazieren.
+  en: mood
+  tr: ruh hali   | alternatives: keyif
+
+## WORD: Laus
+[Laus:louse] noun · B1 · game · gender f
+  gloss: a tiny blood-sucking insect that lives on skin or hair
+  definition: ein sehr kleines Tier, das auf der Haut lebt und Blut saugt
+  example: Nach dem Urlaub fand sie eine Laus im Haar.
+  en: louse
+  tr: bit
+
+## WORD: Lautsprecher   (too long/short for the puzzle wheel)
+[Lautsprecher:speaker_device] noun · B1 · no-game · gender m
+  gloss: a device that converts electrical signals into audible sound
+  definition: ein Gerät, das elektrische Signale in hörbaren Schall umwandelt
+  example: Der Lautsprecher in meinem Handy ist kaputt, ich höre nichts.
+  en: speaker   | alternatives: loudspeaker
+  tr: hoparlör
+
+## WORD: Lautstärke   (too long/short for the puzzle wheel)
+[Lautstärke:volume_sound_level] noun · B2 · no-game · gender f
+  gloss: how loud or quiet a sound is
+  definition: maß dafür, wie stark ein Geräusch oder Musik zu hören ist
+  example: Bitte stell die Lautstärke am Fernseher etwas niedriger.
+  en: volume
+  tr: ses düzeyi   | alternatives: ses seviyesi
+
+## WORD: Leben
+[Leben:life_existence] noun · A1 · game · gender n
+  gloss: the state, period, and experience of being alive
+  definition: die Zeit, in der ein Mensch oder Tier nicht tot ist
+  example: Sie möchte ein ruhiges Leben auf dem Land führen.
+  en: life
+  tr: hayat   | alternatives: yaşam
+[Leben:biography] noun · B2 · game · gender n
+  gloss: the story of a person's life
+  definition: eine Darstellung der wichtigsten Ereignisse im Werdegang einer Person
+  example: Das Buch über ihr Leben erschien kurz nach ihrem Tod.
+  en: life   | alternatives: biography
+  tr: biyografi   | alternatives: yaşam öyküsü
+
+## WORD: Lebensbedingung   (too long/short for the puzzle wheel)
+[Lebensbedingung:living_condition] noun · C1 · no-game · gender f
+  gloss: the circumstances in which a person or animal lives
+  definition: die Umstände, in denen sich jemand oder ein Tier befindet
+  example: Sauberes Wasser ist eine wichtige Lebensbedingung für alle Menschen.
+  en: living conditions   | alternatives: conditions of life
+  tr: yaşam koşulu   | alternatives: yaşam şartı
+
+## WORD: Lebensdauer   (too long/short for the puzzle wheel)
+[Lebensdauer:lifespan] noun · B2 · no-game · gender f
+  gloss: the length of time something or someone lives or lasts
+  definition: Zeitraum, in dem ein Mensch, ein Tier oder ein Gegenstand besteht oder funktioniert
+  example: Die Lebensdauer des Akkus hängt stark von der Nutzung ab.
+  en: lifespan
+  tr: ömür   | alternatives: kullanım ömrü / yaşam süresi
+
+## WORD: Lebensende   (too long/short for the puzzle wheel)
+[Lebensende:end_of_life] noun · B2 · no-game · gender n
+  gloss: the final period or moment of a person's life
+  definition: der letzte Abschnitt im Dasein eines Menschen
+  example: Im hohen Alter dachte sie oft über das Lebensende nach.
+  en: end of life
+  tr: hayatın sonu   | alternatives: yaşamın sonu
+
+## WORD: Lebenserwartung   (too long/short for the puzzle wheel)
+[Lebenserwartung:life_expectancy] noun · C1 · no-game · gender f
+  gloss: the average number of years a person is expected to live
+  definition: die durchschnittliche Zahl der Jahre, die Menschen erreichen
+  example: In diesem Land ist die Lebenserwartung in den letzten Jahren gestiegen.
+  en: life expectancy
+  tr: yaşam beklentisi   | alternatives: beklenen yaşam süresi / yaşam süresi / ortalama yaşam süresi
+
+## WORD: Lebensform   (too long/short for the puzzle wheel)
+[Lebensform:way_of_life] noun · C1 · no-game · gender f
+  gloss: the way a person or group lives and organizes daily life
+  definition: die Art, wie eine Person oder Gruppe ihren Alltag gestaltet
+  example: Die digitale Lebensform verändert, wie wir arbeiten und kommunizieren.
+  en: way of life   | alternatives: lifestyle
+  tr: yaşam biçimi   | alternatives: yaşam tarzı
+[Lebensform:living_organism] noun · C1 · no-game · gender f
+  gloss: a kind of organism or form in which life exists
+  definition: ein Organismus, der wächst, Energie nutzt und sich fortpflanzen kann
+  example: Tief im Meer entdeckten Forschende eine unbekannte Lebensform.
+  en: life form
+  tr: yaşam formu   | alternatives: canlı türü
+
+## WORD: Lebensgefahr   (too long/short for the puzzle wheel)
+[Lebensgefahr:mortal_danger] noun · B2 · no-game · gender f
+  gloss: a situation in which someone’s life is in danger
+  definition: eine Situation, in der jemand sterben könnte
+  example: Der Bergsteiger geriet bei dem Wetter in Lebensgefahr.
+  en: mortal danger   | alternatives: life-threatening danger
+  tr: hayati tehlike   | alternatives: ölüm tehlikesi
+
+## WORD: Lebensgeschichte   (too long/short for the puzzle wheel)
+[Lebensgeschichte:life_story] noun · C1 · no-game · gender f
+  gloss: the story of a person's whole life
+  definition: die Erzählung über alle wichtigen Ereignisse im Dasein eines Menschen
+  example: Ihre Lebensgeschichte wurde später verfilmt.
+  en: life story   | alternatives: biography
+  tr: hayat hikayesi   | alternatives: yaşam öyküsü
+
+## WORD: Lebensjahr   (too long/short for the puzzle wheel)
+[Lebensjahr:year_of_life] noun · B1 · no-game · gender n
+  gloss: a year counted in a person's age, as in 'im zehnten Lebensjahr'
+  definition: ein Zeitraum zwischen zwei Geburtstagen, der beim Alter mitgezählt wird
+  example: Im ersten Lebensjahr schlafen Babys besonders viel.
+  en: year of life
+  tr: yaş   | alternatives: yaşam yılı
+
+## WORD: Lebenslauf   (too long/short for the puzzle wheel)
+[Lebenslauf:resume_cv] noun · B1 · no-game · gender m
+  gloss: a written summary of a person's education and work experience
+  definition: ein Text mit Angaben zu Ausbildung und bisheriger Arbeit einer Person
+  example: Bitte schicken Sie Ihren Lebenslauf zusammen mit der Bewerbung.
+  en: CV
+  tr: özgeçmiş   | alternatives: cv
+[Lebenslauf:course_of_life] noun · B2 · no-game · gender m
+  gloss: the sequence of events in a person's or thing's life
+  definition: die Abfolge von Ereignissen im Dasein eines Menschen oder einer Sache
+  example: Der Lebenslauf dieses alten Hauses erzählt von vielen Veränderungen.
+  en: life story
+  tr: hayat hikâyesi   | alternatives: yaşam öyküsü
+
+## WORD: Lebensmittel   (too long/short for the puzzle wheel)
+[Lebensmittel:food_groceries] noun · A2 · no-game · gender n
+  gloss: things people eat, especially sold in shops
+  definition: Dinge, die man isst und im Geschäft kauft
+  example: Wir müssen noch Lebensmittel für das Wochenende einkaufen.
+  en: food   | alternatives: groceries
+  tr: gıda   | alternatives: yiyecek
+
+## WORD: Lebensmittelgeschäft   (too long/short for the puzzle wheel)
+[Lebensmittelgeschäft:grocery_store] noun · B1 · no-game · gender n
+  gloss: a shop that sells food and everyday household goods
+  definition: ein Laden, in dem man Essen und Dinge für den Alltag kauft
+  example: Ich gehe schnell ins Lebensmittelgeschäft, weil wir kein Brot mehr haben.
+  en: grocery store   | alternatives: supermarket
+  tr: bakkal   | alternatives: market
+
+## WORD: Lebensqualität   (too long/short for the puzzle wheel)
+[Lebensqualität:quality_of_life] noun · C1 · no-game · gender f
+  gloss: the general well-being and comfort of a person's life
+  definition: der allgemeine Zustand, in dem jemand zufrieden und gesund ist
+  example: Ein Garten in der Stadt kann die Lebensqualität der Bewohner deutlich verbessern.
+  en: quality of life
+  tr: yaşam kalitesi
+
+## WORD: Lebensraum   (too long/short for the puzzle wheel)
+[Lebensraum:habitat] noun · B1 · no-game · gender m
+  gloss: the natural environment where an animal or plant lives
+  definition: eine natürliche Umgebung, in der Tiere oder Pflanzen vorkommen
+  example: Der Wald ist der Lebensraum vieler seltener Tiere.
+  en: habitat
+  tr: yaşam alanı   | alternatives: habitat
+
+## WORD: Lebensstil   (too long/short for the puzzle wheel)
+[Lebensstil:way_of_living] noun · B1 · no-game · gender m
+  gloss: the typical way a person or group lives
+  definition: die Art und Weise, wie jemand sein Dasein gestaltet
+  example: Mein Lebensstil ist sehr ruhig, ich brauche keine Partys.
+  en: lifestyle
+  tr: yaşam tarzı   | alternatives: hayat tarzı
+
+## WORD: Lebensunterhalt   (too long/short for the puzzle wheel)
+[Lebensunterhalt:livelihood_subsistence] noun · B2 · no-game · gender m
+  gloss: the money or resources needed to support oneself
+  definition: die finanziellen Mittel, die eine Person für ihren Alltag benötigt
+  example: Mit diesem Gehalt kann sie ihren Lebensunterhalt kaum bestreiten.
+  en: livelihood   | alternatives: living
+  tr: geçim   | alternatives: geçim kaynağı
+
+## WORD: Lebensweg   (too long/short for the puzzle wheel)
+[Lebensweg:life_path] noun · C1 · no-game · gender m
+  gloss: the course of a person's life and experiences
+  definition: die Gesamtheit der Erfahrungen und Stationen im Dasein eines Menschen
+  example: Sie hat auf ihrem Lebensweg viele schwierige Entscheidungen getroffen.
+  en: path   | alternatives: life path
+  tr: hayat yolu   | alternatives: yaşam yolu
+
+## WORD: Lebensweise   (too long/short for the puzzle wheel)
+[Lebensweise:way_of_living] noun · B2 · no-game · gender f
+  gloss: the way a person or group lives and behaves
+  definition: die Art, wie jemand seinen Alltag gestaltet und handelt
+  example: Seit dem Umzug hat sich ihre Lebensweise stark verändert.
+  en: way of life   | alternatives: lifestyle
+  tr: yaşam tarzı
+
+## WORD: Lebenszeit   (too long/short for the puzzle wheel)
+[Lebenszeit:lifetime] noun · B2 · no-game · gender f
+  gloss: the period of time during which someone is alive
+  definition: die Jahre von der Geburt eines Menschen bis zu seinem Tod
+  example: Während seiner Lebenszeit reiste er in viele Länder.
+  en: lifetime
+  tr: ömür   | alternatives: yaşam süresi
+
+## WORD: Leber
+[Leber:body_organ_liver] noun · B1 · game · gender f
+  gloss: the large organ in the body that cleans the blood
+  definition: ein großes Organ im Körper, das das Blut reinigt
+  example: Der Arzt hat meine Leber untersucht und war zufrieden.
+  en: liver
+  tr: karaciğer
+
+## WORD: Lebewesen   (too long/short for the puzzle wheel)
+[Lebewesen:living_being] noun · B1 · no-game · gender n
+  gloss: a living creature, such as an animal, plant, or person
+  definition: ein Organismus, der wachsen und Nahrung aufnehmen kann
+  example: Im Wald begegnen wir vielen verschiedenen Lebewesen.
+  en: living being   | alternatives: living thing / organism
+  tr: canlı   | alternatives: canlı varlık
+
+## WORD: Lebzeit
+[Lebzeit:lifetime] noun · B2 · game · gender f
+  gloss: the period during which someone is alive
+  definition: der Zeitraum zwischen der Geburt und dem Tod eines Menschen
+  example: Zu Lebzeiten hat er viele Länder besucht.
+  en: lifetime
+  tr: ömür   | alternatives: yaşam
+
+## WORD: Leder
+[Leder:leather_material] noun · B2 · game · gender n
+  gloss: material made from animal skin, used for shoes, bags, etc.
+  definition: ein festes Material aus der Haut von Tieren, aus dem man Schuhe und Taschen macht
+  example: Diese Jacke aus weichem Leder war wirklich sehr teuer.
+  en: leather
+  tr: deri
+
+## WORD: Legende
+[Legende:myth_story] noun · B2 · game · gender f
+  gloss: an old story about famous people or events, often not true
+  definition: eine alte Erzählung über bekannte Personen oder Ereignisse, die oft nicht wahr ist
+  example: Über den König gibt es eine Legende, die viele kennen.
+  en: legend   | alternatives: myth
+  tr: efsane   | alternatives: söylence
+[Legende:map_key] noun · B2 · game · gender f
+  gloss: an explanation of the symbols on a map or chart
+  definition: eine Erklärung der Zeichen auf einer Karte oder in einer Grafik
+  example: Die Legende zeigt, welche Farbe für Wald steht.
+  en: key   | alternatives: legend
+  tr: lejant
+
+## WORD: Legion
+[Legion:military_unit] noun · C1 · game · gender f
+  gloss: a large unit of soldiers in ancient Rome or in an army
+  definition: eine große militärische Einheit aus vielen Soldaten, besonders im alten Rom
+  example: Der Feldherr ließ die Legion am Flussufer ein Lager errichten.
+  en: legion
+  tr: lejyon
+
+## WORD: Lehm
+[Lehm:clay_material] noun · C1 · game · gender m
+  gloss: a fine-grained sticky earth used for building and making pottery
+  definition: feinkörnige, formbare Erde, die beim Trocknen hart wird und zum Bauen oder Töpfern dient
+  example: Das alte Haus wurde aus Lehm gebaut.
+  en: clay
+  tr: kil
+
+## WORD: Lehrbuch   (too long/short for the puzzle wheel)
+[Lehrbuch:textbook] noun · A2 · no-game · gender n
+  gloss: a book used for studying a subject
+  definition: ein Buch, mit dem man in der Schule oder im Kurs lernt
+  example: Ich habe mein Lehrbuch für den Deutschkurs zu Hause vergessen.
+  en: textbook
+  tr: ders kitabı
+
+## WORD: Lehre
+[Lehre:apprenticeship_training] noun · B1 · game · gender f
+  gloss: a period of practical training for a trade or job
+  definition: eine Zeit, in der man bei einem Betrieb praktische Kenntnisse für einen Beruf erwirbt
+  example: Nach der Schule beginnt sie eine Lehre als Bäckerin.
+  en: apprenticeship   | alternatives: training
+  tr: çıraklık   | alternatives: mesleki eğitim
+[Lehre:teaching_doctrine] noun · B2 · game · gender f
+  gloss: a set of ideas or principles taught by someone
+  definition: ein System von Gedanken und Regeln, das jemand für wichtig hält und weitergibt
+  example: Viele Menschen folgen der Lehre dieses Philosophen.
+  en: teaching   | alternatives: doctrine
+  tr: öğreti   | alternatives: doktrin
+[Lehre:lesson_moral] noun · B2 · game · gender f
+  gloss: a lesson learned from an experience or story
+  definition: eine Erkenntnis, die man aus einem Erlebnis oder einer Geschichte gewinnt
+  example: Aus diesem Fehler habe ich eine wichtige Lehre gezogen.
+  en: lesson
+  tr: ders   | alternatives: ibret
+
+## WORD: Lehrer
+[Lehrer:teacher_person] noun · A1 · game · gender m
+  gloss: a person whose job is to teach in a school
+  definition: eine Person, die in der Schule Kinder unterrichtet
+  example: Unser Lehrer erklärt die Aufgabe noch einmal.
+  en: teacher
+  tr: öğretmen   | alternatives: hoca
+
+## WORD: Lehrerin   (too long/short for the puzzle wheel)
+[Lehrerin:female_teacher] noun · A2 · no-game · gender f
+  gloss: a woman who teaches pupils, especially at a school
+  definition: eine Frau, die Kindern oder Jugendlichen in der Schule Wissen vermittelt
+  example: Unsere Lehrerin gibt uns heute keine Hausaufgaben.
+  en: teacher
+  tr: öğretmen
+
+## WORD: Lehrkraft   (too long/short for the puzzle wheel)
+[Lehrkraft:teacher] noun · C1 · no-game · gender f
+  gloss: a person whose job is to teach in a school
+  definition: eine Person, die beruflich in einer Schule unterrichtet
+  example: Unsere Lehrkraft hat uns heute eine schwere Aufgabe gegeben.
+  en: teacher
+  tr: öğretmen
+
+## WORD: Lehrling   (too long/short for the puzzle wheel)
+[Lehrling:apprentice] noun · B2 · no-game · gender m
+  gloss: a person learning a trade from a skilled employer
+  definition: eine Person, die in einem Betrieb einen Beruf erlernt
+  example: Der neue Lehrling arbeitet seit Montag in unserer Werkstatt.
+  en: apprentice
+  tr: çırak
+
+## WORD: Lehrmeister   (too long/short for the puzzle wheel)
+[Lehrmeister:teacher_instructor] noun · C1 · no-game · gender m
+  gloss: a person who teaches or trains someone in a craft or practical skill
+  definition: eine Person, die jemandem ein Handwerk oder eine praktische Fähigkeit beibringt
+  example: Mein Lehrmeister zeigte mir, wie man das Holz richtig sägt.
+  en: instructor   | alternatives: teacher / trainer / master
+  tr: usta   | alternatives: usta öğretici / eğitmen
+
+## WORD: Lehrplan   (too long/short for the puzzle wheel)
+[Lehrplan:curriculum] noun · B2 · no-game · gender m
+  gloss: the set of subjects and content taught in a school or course
+  definition: eine Übersicht über die Themen und Fächer, die in einer Schule behandelt werden
+  example: Im neuen Lehrplan gibt es mehr Zeit für Kunst.
+  en: curriculum   | alternatives: syllabus
+  tr: müfredat   | alternatives: öğretim programı
+
+## WORD: Leib
+[Leib:body_torso] noun · B1 · game · gender m
+  gloss: the human body, especially the trunk or main part
+  definition: der Körper eines Menschen, besonders der Rumpf
+  example: Nach der langen Krankheit spürte sie ihren Leib wieder stärker.
+  en: body
+  tr: beden   | alternatives: vücut
+
+## WORD: Leiche
+[Leiche:dead_body] noun · B1 · game · gender f
+  gloss: the body of a dead person
+  definition: der Körper eines Menschen, der gestorben ist
+  example: Die Polizei fand die Leiche am Rand des Waldes.
+  en: corpse   | alternatives: dead body
+  tr: ceset
+
+## WORD: Leichnam   (too long/short for the puzzle wheel)
+[Leichnam:dead_body] noun · B2 · no-game · gender m
+  gloss: a dead human body
+  definition: der Körper eines Menschen, der gestorben ist
+  example: Die Polizei fand den Leichnam am frühen Morgen im Park.
+  en: body   | alternatives: corpse
+  tr: ceset
+
+## WORD: Leichtigkeit   (too long/short for the puzzle wheel)
+[Leichtigkeit:ease_simplicity] noun · B2 · no-game · gender f
+  gloss: the quality of being easy to do or understand
+  definition: die Eigenschaft, dass etwas einfach zu tun oder zu verstehen ist
+  example: Mit etwas Übung erledigte sie die Aufgabe mit Leichtigkeit.
+  en: ease   | alternatives: simplicity
+  tr: kolaylık   | alternatives: rahatlık
+[Leichtigkeit:lightness_weight] noun · B2 · no-game · gender f
+  gloss: the quality of being light in weight
+  definition: das geringe Gewicht eines Gegenstands
+  example: Der Rucksack überzeugt mich durch seine Leichtigkeit auf langen Touren.
+  en: lightness
+  tr: hafiflik
+
+## WORD: Leiden
+[Leiden:suffering_pain] noun · B2 · game · gender n
+  gloss: physical or emotional pain and hardship
+  definition: ein schwerer Zustand voller Schmerz und Not
+  example: Nach dem Unfall war sein Leiden kaum zu ertragen.
+  en: suffering   | alternatives: pain
+  tr: acı   | alternatives: ıstırap
+
+## WORD: Leidenschaft   (too long/short for the puzzle wheel)
+[Leidenschaft:passion_enthusiasm] noun · B1 · no-game · gender f
+  gloss: a strong feeling of enthusiasm for something
+  definition: eine sehr starke Begeisterung für etwas
+  example: Ihre Leidenschaft für Musik begann schon in der Kindheit.
+  en: passion   | alternatives: enthusiasm
+  tr: tutku
+
+## WORD: Lein
+[Lein:flax_plant] noun · C1 · game · gender m
+  gloss: a plant grown for its fibre and seeds; flax
+  definition: eine Nutzpflanze, deren Fasern zu Stoff und deren Samen zu Öl verarbeitet werden
+  example: Auf dem Feld wächst Lein, den Bauern später ernten.
+  en: flax
+  tr: keten
+
+## WORD: Leine
+[Leine:dog_leash] noun · B1 · game · gender f
+  gloss: a rope or strap used to lead an animal, especially a dog
+  definition: ein langes Band, mit dem man einen Hund beim Spazierengehen führt
+  example: Vor dem Spaziergang befestige ich die Leine am Halsband.
+  en: leash   | alternatives: lead
+  tr: tasma
+
+## WORD: Leinwand   (too long/short for the puzzle wheel)
+[Leinwand:painting_canvas] noun · B2 · no-game · gender f
+  gloss: strong cloth used for painting or making durable goods
+  definition: starkes Gewebe, auf das man malt oder aus dem man robuste Waren herstellt
+  example: Für das neue Gemälde spannte sie die Leinwand auf einen Rahmen.
+  en: canvas
+  tr: tuval
+[Leinwand:cinema_screen] noun · B1 · no-game · gender f
+  gloss: a screen in a cinema on which films are shown
+  definition: eine große weiße Fläche im Kino, auf der der Film zu sehen ist
+  example: Im Kino war die Leinwand so groß wie eine ganze Wand.
+  en: screen
+  tr: perde
+
+## WORD: Leistung   (too long/short for the puzzle wheel)
+[Leistung:performance_achievement] noun · B1 · no-game · gender f
+  gloss: the quality or result of someone's work or effort
+  definition: die Qualität oder das Ergebnis von Arbeit oder Anstrengung
+  example: Für ihre gute Leistung bekam sie viel Lob.
+  en: performance   | alternatives: achievement
+  tr: başarı   | alternatives: performans
+[Leistung:output_power] noun · B1 · no-game · gender f
+  gloss: the power or energy produced by a machine or engine
+  definition: die Menge an Arbeit, die eine Maschine in einer bestimmten Zeit verrichtet
+  example: Der neue Motor hat eine höhere Leistung als der alte.
+  en: power   | alternatives: output / performance
+  tr: güç
+[Leistung:service_or_benefit] noun · B2 · no-game · gender f
+  gloss: a service, payment, or support provided by an institution or employer
+  definition: eine Hilfe, Zahlung oder Betreuung, die eine Behörde oder ein Arbeitgeber anbietet
+  example: Die Krankenkasse übernimmt die Kosten für diese Leistung.
+  en: benefit   | alternatives: service
+  tr: hizmet   | alternatives: yardım
+
+## WORD: Leistungsfähigkeit   (too long/short for the puzzle wheel)
+[Leistungsfähigkeit:performance_capacity] noun · C1 · no-game · gender f
+  gloss: the ability to perform well or work effectively
+  definition: wie gut jemand Aufgaben bewältigen und Ziele erreichen kann
+  example: Nach der Pause war ihre Leistungsfähigkeit deutlich höher.
+  en: capacity   | alternatives: capability / ability
+  tr: performans   | alternatives: çalışma kapasitesi / verimlilik
+
+## WORD: Leiter
+[Leiter:ladder] noun · A2 · game · gender f
+  gloss: a device with steps used for climbing up
+  definition: ein Gerät mit Sprossen, auf das man steigt, um höher zu kommen
+  example: Die Leiter steht in der Garage neben dem Werkzeug.
+  en: ladder
+  tr: merdiven
+[Leiter:leader_person] noun · B1 · game · gender m
+  gloss: a person who leads a group or organization
+  definition: eine Person, die eine Gruppe oder Organisation führt
+  example: Der Leiter der Firma hielt eine kurze Rede.
+  en: leader   | alternatives: head
+  tr: yönetici   | alternatives: başkan / lider
+
+## WORD: Leitung
+[Leitung:pipe_cable] noun · A2 · game · gender f
+  gloss: a pipe or cable carrying water, gas, electricity, or data
+  definition: ein Rohr oder Kabel, durch das Wasser, Gas, Strom oder Daten fließen
+  example: Der Techniker prüft die Leitung unter dem Waschbecken.
+  en: pipe   | alternatives: cable / line
+  tr: boru   | alternatives: hat
+[Leitung:management_leadership] noun · B1 · game · gender f
+  gloss: the act or responsibility of directing a group or organization
+  definition: die Verantwortung dafür, eine Gruppe oder Firma zu organisieren und ihre Arbeit zu lenken
+  example: Unter der neuen Leitung läuft die Arbeit im Team viel besser.
+  en: leadership   | alternatives: management
+  tr: yönetim
+
+## WORD: Lektion
+[Lektion:lesson_unit] noun · A2 · game · gender f
+  gloss: a teaching period or unit of study in a course or textbook
+  definition: ein Teil eines Kurses oder Buches, in dem man ein Thema lernt
+  example: Heute machen wir in der dritten Lektion eine kleine Übung.
+  en: lesson
+  tr: ders
+
+## WORD: Lektüre
+[Lektüre:reading_material] noun · B1 · game · gender f
+  gloss: a text or book that someone reads, often for study
+  definition: ein Text oder Buch, das jemand zum Lernen oder in der Freizeit liest
+  example: Für den Kurs müssen wir bis Freitag diese Lektüre beenden.
+  en: reading   | alternatives: reading material
+  tr: okuma   | alternatives: okuma metni / kitap
+
+## WORD: Lenkrad
+[Lenkrad:steering_wheel] noun · B1 · game · gender n
+  gloss: the wheel in a vehicle used to control its direction
+  definition: ein rundes Teil im Auto, mit dem man die Richtung bestimmt
+  example: Er hielt das Lenkrad mit beiden Händen ganz fest.
+  en: steering wheel
+  tr: direksiyon

@@ -1,0 +1,2185 @@
+## WORD: palace
+[palace:royal_residence] noun · A1
+  gloss: a large grand house where a king or queen lives
+  definition: a very large, beautiful home where a king or queen lives
+  example: We visited the palace during our trip to the capital.
+  tr: saray
+  de: Palast   | alternatives: Schloss  <- CHECK
+
+## WORD: pale
+[pale:light_in_colour] adjective · B1
+  gloss: light in colour, not strong or dark
+  definition: having a light shade, not strong or dark
+  example: She painted the kitchen a pale blue.
+  tr: açık   | alternatives: soluk
+  de: hell   | alternatives: blass  <- CHECK
+[pale:looking_unwell] adjective · B1
+  gloss: having a whitish face, often because of illness
+  definition: having a face with little color, often because you feel sick
+  example: After the long fever, he looked pale and tired.
+  tr: solgun
+  de: blass   | alternatives: bleich  <- CHECK
+
+## WORD: pallet
+[pallet:shipping_platform] noun · B2
+  gloss: a flat platform used for storing and moving goods
+  definition: a flat platform used to store and move heavy goods
+  example: The workers loaded the boxes onto a pallet for shipping.
+  tr: palet
+  de: Palette   | alternatives: Ladepalette  <- CHECK
+
+## WORD: palm
+[palm:inner_hand] noun · B1
+  gloss: the flat inner surface of the hand
+  definition: the flat area on the inside of your hand
+  example: She held the small coin in her palm.
+  tr: avuç içi   | alternatives: avuç
+  de: Handfläche  <- CHECK
+[palm:tropical_tree] noun · B1
+  gloss: a tropical tree with a tall trunk and large leaves
+  definition: a tall tropical tree with big leaves at the top
+  example: We rested in the shade of a palm near the beach.
+  tr: palmiye
+  de: Palme  <- CHECK
+
+## WORD: pamphlet
+[pamphlet:informational_booklet] noun · C1
+  gloss: a thin book with information about a subject
+  definition: a small, thin publication that gives readers facts about a particular subject
+  example: The clinic gave me a pamphlet about healthy eating.
+  tr: broşür
+  de: Broschüre   | alternatives: Heft  <- CHECK
+
+## WORD: pan
+[pan:cooking_vessel] noun · A2
+  gloss: a metal container used for cooking food
+  definition: a metal container with a handle, used for cooking food
+  example: She heated some oil in the pan and fried an egg.
+  tr: tava
+  de: Pfanne  <- CHECK
+
+## WORD: pancake
+[pancake:flat_food] noun · A2
+  gloss: a thin, flat cake cooked in a pan
+  definition: a thin, flat food made from flour and eggs, cooked in a pan
+  example: We eat pancakes with sugar and lemon on Sundays.
+  tr: krep
+  de: Pfannkuchen   | alternatives: Eierkuchen  <- CHECK
+
+## WORD: pandemic
+[pandemic:pandemic_disease_spread] adjective · B2
+  gloss: affecting many people across several countries or the world
+  definition: affecting very many people across several countries or around the world
+  example: The pandemic flu spread to every continent within months.
+  tr: pandemik
+  de: pandemisch  <- CHECK
+
+## WORD: panel
+[panel:flat_board] noun · B2
+  gloss: a flat board or section forming part of a surface or device
+  definition: a flat piece that forms part of a wall, door, or machine
+  example: The technician removed the front panel to check the wires.
+  tr: panel   | alternatives: levha / kapak
+  de: Platte   | alternatives: Paneel  <- CHECK
+[panel:discussion_group] noun · B2
+  gloss: a group of people who discuss, advise, or judge something
+  definition: a group of people chosen to discuss or decide something together
+  example: The panel answered questions from the audience after the talk.
+  tr: panel
+  de: Gremium   | alternatives: Diskussionsrunde / Podium  <- CHECK
+
+## WORD: panic
+[panic:sudden_fear] noun · A2
+  gloss: a sudden strong feeling of fear that makes you unable to think
+  definition: a sudden strong feeling of fear that stops you thinking
+  example: She felt panic when she could not find her child.
+  tr: panik   | alternatives: korku
+  de: Panik  <- CHECK
+[panic:feel_fear] verb · B2
+  gloss: to suddenly feel very frightened and unable to think clearly
+  definition: to suddenly feel very afraid and unable to think clearly
+  example: She began to panic when she could not find her passport.
+  tr: paniğe kapılmak   | alternatives: paniklemek
+  de: in Panik geraten   | alternatives: panisch werden  <- CHECK
+
+## WORD: pants
+[pants:trousers] noun · A1
+  gloss: clothing covering the body from the waist to the ankles, with separate legs
+  definition: clothing with two legs that covers you from your waist down
+  example: He put on his pants before going to work.
+  tr: pantolon
+  de: Hose  <- CHECK
+[pants:underwear] noun · A2
+  gloss: underwear worn on the lower body
+  definition: a piece of clothing worn under your other clothes on the lower body
+  example: He packed clean pants and socks for the trip.
+  tr: külot   | alternatives: iç çamaşırı
+  de: Unterhose   | alternatives: Unterwäsche  <- CHECK
+
+## WORD: papaya
+[papaya:tropical_fruit] noun · B2
+  gloss: a large sweet tropical fruit with orange flesh
+  definition: a large, sweet fruit with soft orange flesh that grows in warm countries
+  example: She added fresh papaya to the fruit salad.
+  tr: papaya
+  de: Papaya  <- CHECK
+
+## WORD: paper
+[paper:writing_material] noun · A1
+  gloss: thin material used for writing, printing, or wrapping
+  definition: thin material that you write on or wrap things in
+  example: She wrote her name on a piece of paper.
+  tr: kâğıt
+  de: Papier  <- CHECK
+[paper:newspaper] noun · A2
+  gloss: a newspaper
+  definition: a printed publication with articles about recent events
+  example: Dad reads the paper with breakfast every morning.
+  tr: gazete
+  de: Zeitung  <- CHECK
+[paper:academic_essay] noun · B1
+  gloss: a piece of writing on a subject, often academic
+  definition: a written study that explains or discusses one subject
+  example: She presented her paper at the science conference.
+  tr: makale   | alternatives: bildiri
+  de: Arbeit   | alternatives: Fachaufsatz / wissenschaftliche Arbeit  <- CHECK
+[paper:official_document] noun · B1
+  gloss: an official or other written or printed document
+  definition: an official written document that gives information or proves something
+  example: I signed the papers at the office this morning.
+  tr: belge   | alternatives: evrak
+  de: Dokument   | alternatives: Unterlage / Schriftstück  <- CHECK
+
+## WORD: paperless
+[paperless:without_paper] adjective · B2
+  gloss: using electronic records instead of paper documents
+  definition: using electronic records instead of physical documents
+  example: Our office is going paperless to reduce storage costs.
+  tr: kâğıtsız
+  de: papierlos  <- CHECK
+
+## WORD: paperwork
+[paperwork:administrative_documents] noun · B2
+  gloss: documents and forms needed for routine official or administrative tasks
+  definition: documents needed to complete ordinary official tasks
+  example: Please finish the paperwork before your appointment tomorrow.
+  tr: evrak işleri
+  de: Papierkram   | alternatives: Formulare  <- CHECK
+
+## WORD: par
+[par:golf_score] noun · B2
+  gloss: the standard number of strokes for a golf hole or course
+  definition: the expected number of strokes for a golf hole or course
+  example: He finished the hole one stroke under par.
+  tr: par
+  de: Par  <- CHECK
+[par:normal_level] noun · B2
+  gloss: the usual or expected standard, level, or amount
+  definition: the usual or expected standard, level, or amount
+  example: Her performance was not up to par this week.
+  tr: standart   | alternatives: seviye / normal
+  de: Norm  <- CHECK
+
+## WORD: parachute
+[parachute:parachute_device] noun · B1
+  gloss: a fabric device that slows a falling person or object
+  definition: a piece of cloth that opens in the air and slows a fall
+  example: The pilot used a parachute after leaving the damaged plane.
+  tr: paraşüt
+  de: Fallschirm  <- CHECK
+
+## WORD: parade
+[parade:public_procession] noun · B2
+  gloss: a public procession of people marching to celebrate something
+  definition: a public event where people walk together to mark a special occasion
+  example: We watched the parade pass through the town square.
+  tr: geçit töreni
+  de: Umzug   | alternatives: Parade  <- CHECK
+[parade:series_of_people] noun · B2
+  gloss: a continuous series of people or things passing by
+  definition: a continuous stream of people or things moving past one after another
+  example: A parade of customers walked past the shop all morning.
+  tr: geçit   | alternatives: akın
+  de: Reihe  <- CHECK
+
+## WORD: paradise
+[paradise:heaven] noun · B1
+  gloss: a place of perfect happiness, often after death
+  definition: a perfect place where people are believed to live happily after death
+  example: Many people hope to meet loved ones in paradise.
+  tr: cennet
+  de: Paradies   | alternatives: Himmel  <- CHECK
+
+## WORD: paradox
+[paradox:self_contradictory_statement] noun · B2
+  gloss: a statement that seems contradictory but may be true
+  definition: a statement that seems impossible because its parts disagree, but may be true
+  example: It's a paradox: less can sometimes give us more.
+  tr: paradoks
+  de: Paradox   | alternatives: Paradoxon  <- CHECK
+
+## WORD: paragraph
+[paragraph:text_section] noun · A1
+  gloss: a section of a piece of writing, starting on a new line
+  definition: a group of sentences about one idea in a piece of writing
+  example: Please read the first paragraph of the story aloud.
+  tr: paragraf
+  de: Absatz  <- CHECK
+
+## WORD: parallel
+[parallel:side_by_side] adjective · B1
+  gloss: extending in the same direction and staying equally far apart
+  definition: going in the same direction and staying the same distance apart
+  example: The two roads run parallel through the valley.
+  tr: paralel
+  de: parallel   | alternatives: parallel verlaufend  <- CHECK
+[parallel:similar] adjective · B2
+  gloss: similar in nature or happening at the same time
+  definition: existing or happening in a similar way, often at the same time
+  example: The two teams faced parallel challenges during the final year.
+  tr: benzer   | alternatives: paralel
+  de: ähnlich   | alternatives: vergleichbar  <- CHECK
+[parallel:be_similar] verb · C1
+  gloss: to be similar to or match something
+  definition: to closely resemble or correspond to something in important ways
+  example: Her career choices parallel those of her older sister.
+  tr: benzemek   | alternatives: paralellik göstermek
+  de: entsprechen   | alternatives: ähneln / gleichen  <- CHECK
+
+## WORD: paralysis
+[paralysis:loss_of_movement] noun · B2
+  gloss: loss of the ability to move part or all of the body
+  definition: a condition in which someone cannot move part or all of their body
+  example: After the accident, he suffered paralysis in both of his legs.
+  tr: felç   | alternatives: inme
+  de: Lähmung  <- CHECK
+
+## WORD: paralyze
+[paralyze:loss_of_movement] verb · B1
+  gloss: to make someone or something unable to move or function
+  definition: to make someone or something unable to move or work normally
+  example: The injury paralyzed his left arm for several weeks.
+  tr: felç etmek
+  de: lähmen  <- CHECK
+
+## WORD: paramedic
+[paramedic:emergency_medical_worker] adjective · B2
+  gloss: trained person who gives emergency medical care outside a hospital
+  definition: a trained worker who gives urgent medical help before someone reaches a hospital
+  example: A paramedic arrived quickly and checked the injured cyclist.
+  tr: paramedik
+  de: Rettungssanitäter   | alternatives: Sanitäter  <- CHECK
+
+## WORD: parameter
+[parameter:limiting_factor] noun · C1
+  gloss: a factor or limit that determines how something can happen
+  definition: a limit or condition that controls how something can be done
+  example: Cost is an important parameter when we plan the project.
+  tr: parametre
+  de: Parameter   | alternatives: Rahmenbedingung / Faktor  <- CHECK
+
+## WORD: paranoid
+[paranoid:unreasonably_suspicious] adjective · C1
+  gloss: unreasonably believing that others intend to harm, deceive, or criticize you
+  definition: feeling that people may secretly be trying to hurt or trick you, without good reason
+  example: He became paranoid after several strange emails arrived.
+  tr: paranoyak
+  de: paranoid   | alternatives: misstrauisch  <- CHECK
+
+## WORD: parasite
+[parasite:organism_feeding_on_host] noun · C1
+  gloss: an organism that lives on or in another and gets food from it
+  definition: a living thing that survives by taking food from another living thing
+  example: The parasite attached itself to the fish's skin.
+  tr: parazit   | alternatives: asalak
+  de: Parasit  <- CHECK
+[parasite:person_who_exploits] noun · B2
+  gloss: a person who lives off others without giving anything in return
+  definition: a person who depends on others for support but gives them nothing
+  example: Everyone avoids him because he is a parasite.
+  tr: asalak
+  de: Schmarotzer   | alternatives: Parasit  <- CHECK
+
+## WORD: paratrooper
+[paratrooper:soldier_air_drop] noun · B2
+  gloss: a soldier trained to jump from aircraft by parachute
+  definition: a trained army member who jumps from an aircraft to reach the ground
+  example: The paratrooper checked his equipment before boarding the aircraft.
+  tr: paraşütçü asker   | alternatives: paraşütçü
+  de: Fallschirmjäger   | alternatives: Fallschirmspringer  <- CHECK
+
+## WORD: parcel
+[parcel:wrapped_package] noun · B1
+  gloss: something wrapped in paper and sent by post
+  definition: a wrapped item sent to someone through the mail
+  example: A parcel arrived for me while I was at work.
+  tr: paket   | alternatives: koli
+  de: Paket   | alternatives: Päckchen  <- CHECK
+[parcel:piece_of_land] noun · B2
+  gloss: a piece of land, especially one sold as a unit
+  definition: a measured area of ground treated as one unit, often for sale
+  example: The fence marks the edge of the parcel they bought.
+  tr: arsa   | alternatives: parsel
+  de: Grundstück   | alternatives: Parzelle  <- CHECK
+
+## WORD: pardon
+[pardon:forgiveness] noun · B2
+  gloss: forgiveness for an offense or mistake
+  definition: an official decision to forgive a crime and cancel its punishment
+  example: The prisoner was set free after receiving a pardon.
+  tr: af   | alternatives: bağışlama
+  de: Vergebung  <- CHECK
+[pardon:forgive] verb · B1
+  gloss: to forgive someone for an offense or mistake
+  definition: to stop blaming someone for something wrong they did
+  example: He hoped his sister would pardon him after the argument.
+  tr: affetmek   | alternatives: bağışlamak
+  de: verzeihen   | alternatives: vergeben  <- CHECK
+[pardon:official_forgiveness] noun · C1
+  gloss: official forgiveness that cancels someone's punishment
+  definition: an official decision that removes the punishment for a crime
+  example: The governor granted him a pardon after years in prison.
+  tr: af
+  de: Begnadigung   | alternatives: Amnestie  <- CHECK
+
+## WORD: parent
+[parent:mother_or_father] noun · A1
+  gloss: a person's mother or father
+  definition: a person's mother or father
+  example: Every parent must sign the form before the school trip.
+  tr: ebeveyn
+  de: Elternteil  <- CHECK
+
+## WORD: parental
+[parental:relating_to_parents] adjective · B1
+  gloss: relating to or typical of a parent or parents
+  definition: connected with the duties or behavior of mothers and fathers
+  example: The school asked for parental permission before the trip.
+  tr: ebeveyn
+  de: elterlich  <- CHECK
+
+## WORD: parish
+[parish:church_area] noun · C1
+  gloss: a local area served by one church and its priest
+  definition: a local area with its own church and priest
+  example: The old church serves a small rural parish.
+  tr: kilise bölgesi
+  de: Pfarrei  <- CHECK
+
+## WORD: park
+[park:public_green_space] noun · A1
+  gloss: a public area with grass and trees for people to enjoy
+  definition: a public area with grass and trees for people to enjoy
+  example: The children played football in the park all afternoon.
+  tr: park
+  de: Park  <- CHECK
+[park:leave_vehicle] verb · A2
+  gloss: to leave a vehicle in a place for a time
+  definition: to leave a car or other vehicle in a place for a while
+  example: You can park your car behind the hotel.
+  tr: park etmek
+  de: parken  <- CHECK
+
+## WORD: parking
+[parking:space_for_vehicles] noun · B1
+  gloss: a space or area where vehicles can be left
+  definition: an area where drivers can leave their vehicles
+  example: There is plenty of parking behind the hotel.
+  tr: park yeri   | alternatives: otopark
+  de: Parkplatz  <- CHECK
+[parking:act_of_parking] noun · B1
+  gloss: the act of leaving a vehicle in a place for a time
+  definition: the act of leaving a vehicle in a place for a time
+  example: Parking on this busy street is very difficult.
+  tr: park etme
+  de: Parken  <- CHECK
+
+## WORD: parliament
+[parliament:legislative_body] noun · B2
+  gloss: the group of people who make the laws of a country
+  definition: a national group of elected representatives who debate and pass laws
+  example: The new tax proposal will be discussed in parliament next week.
+  tr: parlamento   | alternatives: meclis
+  de: Parlament  <- CHECK
+[parliament:building] noun · B2
+  gloss: the building where a country's lawmakers meet
+  definition: a large building where a country's lawmakers meet to make laws
+  example: The protesters gathered outside the parliament to demand change.
+  tr: parlamento binası   | alternatives: parlamento / meclis binası
+  de: Parlamentsgebäude  <- CHECK
+
+## WORD: parliamentary
+[parliamentary:relating_to_parliament] adjective · C1
+  gloss: relating to parliament, its members, procedures, or system of government
+  definition: connected with a country's elected law-making body and its work
+  example: The committee reviewed the parliamentary procedure before the debate began.
+  tr: parlamenter
+  de: parlamentarisch  <- CHECK
+
+## WORD: parole
+[parole:prisoner_release] noun · C1
+  gloss: early release of a prisoner before their sentence ends
+  definition: permission for a prisoner to leave prison early under certain conditions
+  example: He must report to his officer while on parole.
+  tr: şartlı tahliye
+  de: Bewährung  <- CHECK
+
+## WORD: parrot
+[parrot:bird] noun · B1
+  gloss: a colourful bird that can copy human speech
+  definition: a colorful bird that can copy human speech
+  example: The parrot in the pet shop said hello to us.
+  tr: papağan
+  de: Papagei  <- CHECK
+[parrot:repeat_speech] noun · B2
+  gloss: a person who repeats what others say without understanding
+  definition: a person who repeats other people's words without understanding them
+  example: He sounded like a parrot, repeating every slogan he heard.
+  tr: papağan   | alternatives: taklitçi
+  de: Papagei   | alternatives: Nachbeter / Nachplapperer  <- CHECK
+
+## WORD: part
+[part:piece_of_whole] noun · A2
+  gloss: a piece or section of something larger
+  definition: a piece or section of something bigger
+  example: This is my favorite part of the whole movie.
+  tr: bölüm   | alternatives: kısım / parça
+  de: Teil   | alternatives: Abschnitt / Stück  <- CHECK
+[part:role_in_play] noun · A2
+  gloss: a role played by an actor in a film or play
+  definition: a character that an actor performs in a film or play
+  example: She has a small part in the new movie.
+  tr: rol
+  de: Rolle   | alternatives: Part  <- CHECK
+[part:separate_apart] verb · B2
+  gloss: to separate or move away from someone or something
+  definition: to move away from someone or something, or make them move away
+  example: The crowd parted to let the ambulance through.
+  tr: ayrılmak
+  de: sich teilen   | alternatives: auseinandergehen / Platz machen  <- CHECK
+
+## WORD: partial
+[partial:not_complete] adjective · B1
+  gloss: Not complete or whole; involving only some parts or a limited amount
+  definition: not complete or whole, covering only some of something
+  example: We only got a partial refund for the damaged item.
+  tr: kısmi   | alternatives: eksik
+  de: teilweise   | alternatives: unvollständig  <- CHECK
+[partial:favouring_one_side] adjective · B2
+  gloss: Supporting one person or group more than another
+  definition: showing more support for one person or group than others
+  example: The referee seemed partial to the home team.
+  tr: taraflı   | alternatives: yanlı
+  de: parteiisch   | alternatives: voreingenommen / befangen  <- CHECK
+
+## WORD: partially
+[partially:partly] adverb · B2
+  gloss: not completely; only to some degree or in part
+  definition: not completely, but only to some degree
+  example: The road was partially closed after the heavy snow.
+  tr: kısmen   | alternatives: bir ölçüde
+  de: teilweise   | alternatives: zum Teil  <- CHECK
+
+## WORD: participant
+[participant:person_taking_part] noun · B1
+  gloss: a person who takes part in an activity or event
+  definition: someone who joins in an activity or event with others
+  example: Every participant in the race received a medal at the end.
+  tr: katılımcı
+  de: Teilnehmer   | alternatives: Mitwirkender  <- CHECK
+
+## WORD: participate
+[participate:take_part] verb · B1
+  gloss: to take part in an activity or event
+  definition: to join with others in doing something together
+  example: All the students will participate in the science fair.
+  tr: katılmak
+  de: teilnehmen   | alternatives: mitmachen  <- CHECK
+
+## WORD: participation
+[participation:taking_part] noun · B2
+  gloss: the act of taking part in an activity or event
+  definition: the act of being involved in an activity or event
+  example: Student participation increased after the teacher added group projects.
+  tr: katılım   | alternatives: katılma
+  de: Teilnahme   | alternatives: Beteiligung / Mitwirkung  <- CHECK
+
+## WORD: participle
+[participle:verb_form] noun · B1
+  gloss: a verb form used in compound tenses or as an adjective
+  definition: a form of a verb used with another verb or to describe a noun
+  example: The teacher asked us to identify the past participle.
+  tr: ortaç
+  de: Partizip  <- CHECK
+
+## WORD: particle
+[particle:tiny_piece] noun · B2
+  gloss: a very small piece of something
+  definition: a very small piece of matter or another substance
+  example: Dust particles floated in the sunlight near the window.
+  tr: parçacık   | alternatives: zerre / tanecik
+  de: Teilchen   | alternatives: Partikel  <- CHECK
+[particle:grammar_word] noun · B2
+  gloss: a small word like a preposition or adverb
+  definition: a small word used with another word to change its meaning
+  example: We studied the particle “up” in class yesterday.
+  tr: edat   | alternatives: ilgeç
+  de: Partikel  <- CHECK
+
+## WORD: particular
+[particular:specific_one] adjective · B2
+  gloss: referring to one specific person or thing, not others
+  definition: referring to one exact person or thing rather than others
+  example: Is there a particular seat you'd like?
+  tr: belirli   | alternatives: belli
+  de: bestimmt   | alternatives: speziell / konkret  <- CHECK
+[particular:special_unusual] adjective · B2
+  gloss: more special or unusual than ordinary
+  definition: more special or unusual than what is normal
+  example: Please pay particular attention to the last question.
+  tr: özel
+  de: besonders   | alternatives: speziell  <- CHECK
+[particular:fussy] adjective · B2
+  gloss: difficult to please and attentive to details
+  definition: difficult to satisfy because you notice and care about small details
+  example: She's very particular about how her tea is made.
+  tr: titiz   | alternatives: seçici
+  de: wählerisch   | alternatives: anspruchsvoll / pingelig  <- CHECK
+
+## WORD: particularly
+[particularly:especially] adverb · B1
+  gloss: more than usual or more than others; especially
+  definition: more than anything else or anyone else
+  example: I particularly enjoyed the quiet walk after dinner.
+  tr: özellikle   | alternatives: bilhassa
+  de: besonders   | alternatives: insbesondere / vor allem  <- CHECK
+
+## WORD: partisan
+[partisan:supporter] noun · B2
+  gloss: a strong supporter of a person, group, or cause
+  definition: a person who strongly supports a particular group or cause
+  example: A partisan spoke at the meeting before the vote.
+  tr: taraftar   | alternatives: destekçi / yandaş
+  de: Anhänger  <- CHECK
+
+## WORD: partition
+[partition:dividing_wall] noun · C1
+  gloss: a thin wall or screen that divides a room into parts
+  definition: a thin wall or screen that splits one room into separate areas
+  example: They put up a partition to create two small offices.
+  tr: bölme   | alternatives: paravan
+  de: Trennwand   | alternatives: Raumteiler  <- CHECK
+[partition:division_into_parts] noun · C1
+  gloss: the act of dividing something into separate parts
+  definition: the act of splitting something into separate sections
+  example: The partition of the land into small farms caused many arguments.
+  tr: bölünme
+  de: Aufteilung   | alternatives: Teilung  <- CHECK
+[partition:divide_into_parts] verb · C1
+  gloss: to divide a country, room or area into separate parts
+  definition: to split a country or space into separate sections
+  example: The old office was partitioned to create two smaller rooms.
+  tr: bölmek   | alternatives: ayırmak
+  de: aufteilen   | alternatives: unterteilen  <- CHECK
+
+## WORD: partly
+[partly:to_some_degree] adverb · A2
+  gloss: to some degree, but not completely
+  definition: not completely, but to a certain degree
+  example: The road was partly covered with snow this morning.
+  tr: kısmen   | alternatives: bir ölçüde
+  de: teilweise   | alternatives: zum Teil  <- CHECK
+
+## WORD: partner
+[partner:spouse_or_lover] noun · A1
+  gloss: a person you are married to or have a romantic relationship with
+  definition: the person you are married to or have a romantic relationship with
+  example: My partner and I cook dinner together every night.
+  tr: eş   | alternatives: partner
+  de: Partner  <- CHECK
+[partner:business_associate] noun · B1
+  gloss: someone who owns or runs a business together with another person
+  definition: a person who owns or runs a company with someone else
+  example: The two partners each own half of the company.
+  tr: ortak   | alternatives: iş ortağı
+  de: Geschäftspartner   | alternatives: Teilhaber  <- CHECK
+
+## WORD: partnership
+[partnership:cooperative_relationship] noun · B2
+  gloss: a relationship in which people or organizations work together
+  definition: a relationship where two or more people work together
+  example: The two companies formed a partnership to build the new bridge.
+  tr: ortaklık   | alternatives: iş birliği
+  de: Partnerschaft   | alternatives: Kooperation / Zusammenarbeit  <- CHECK
+[partnership:business_partnership] noun · B2
+  gloss: a business owned and run by two or more partners
+  definition: a company owned and operated by two or more people together
+  example: The two lawyers formed a partnership to open their own firm.
+  tr: ortaklık
+  de: Personengesellschaft   | alternatives: Partnerschaft  <- CHECK
+
+## WORD: party
+[party:social_gathering] noun · A1
+  gloss: a social event where people meet, eat, drink, and enjoy themselves
+  definition: a fun event where people meet, eat and enjoy themselves
+  example: We had a party for my birthday at home.
+  tr: parti   | alternatives: eğlence
+  de: Party   | alternatives: Feier  <- CHECK
+[party:political_group] noun · B1
+  gloss: an organized group with shared political aims
+  definition: an organized group of people with the same political aims
+  example: She joined a new party before the election.
+  tr: parti
+  de: Partei  <- CHECK
+[party:participant_in_proceeding] noun · B2
+  gloss: a person or group involved in an agreement, discussion, or legal case
+  definition: a person or group with a role in an agreement, discussion, or legal case
+  example: Each party signed the final page before leaving the meeting.
+  tr: taraf
+  de: Partei   | alternatives: Vertragspartei  <- CHECK
+
+## WORD: pass
+[pass:go_past] verb · A2
+  gloss: to move past or through a place, person, or point in time
+  definition: to go by someone or something as you continue moving
+  example: The bus passes our house every ten minutes.
+  tr: geçmek
+  de: vorbeifahren   | alternatives: passieren  <- CHECK
+[pass:succeed_exam] verb · A2
+  gloss: to achieve the required result in an examination or test
+  definition: to get a good enough result in an exam or test
+  example: I studied hard and passed my driving test.
+  tr: geçmek
+  de: bestehen  <- CHECK
+[pass:hand_over] verb · A2
+  gloss: to give something to someone by handing it to them
+  definition: to give something to someone by moving it into their hands
+  example: Could you pass me the salt, please?
+  tr: uzatmak   | alternatives: vermek
+  de: reichen   | alternatives: geben  <- CHECK
+[pass:spend_time] verb · B1
+  gloss: to spend time in a particular way
+  definition: to spend time in a particular way
+  example: We passed the afternoon playing cards by the lake.
+  tr: geçirmek
+  de: verbringen   | alternatives: zubringen  <- CHECK
+
+## WORD: passage
+[passage:text_section] noun · A2
+  gloss: a short section of writing, speech, or music
+  definition: a short part of a book, talk, or piece of music
+  example: We read a passage from the story in class.
+  tr: bölüm   | alternatives: parça / pasaj
+  de: Abschnitt   | alternatives: Passage  <- CHECK
+[passage:way_through] noun · A2
+  gloss: a narrow way or corridor through or within a building
+  definition: a narrow route inside a building that connects different places
+  example: We walked down the passage to reach the kitchen.
+  tr: koridor   | alternatives: geçit
+  de: Gang  <- CHECK
+[passage:journey] noun · B2
+  gloss: a journey, especially by ship or plane
+  definition: a trip from one place to another, often by sea or air
+  example: The passage across the ocean took three days by ship.
+  tr: yolculuk   | alternatives: sefer
+  de: Überfahrt   | alternatives: Reise  <- CHECK
+
+## WORD: passenger
+[passenger:person_travelling] noun · A2
+  gloss: a person travelling in a vehicle, plane, or ship
+  definition: a person who is traveling in a car, bus, train, or plane
+  example: The bus stopped and a new passenger got on.
+  tr: yolcu
+  de: Fahrgast   | alternatives: Passagier / Mitfahrer  <- CHECK
+
+## WORD: passion
+[passion:strong_enthusiasm] noun · B1
+  gloss: a very strong interest or enthusiasm for something
+  definition: a very strong feeling of interest and enjoyment in an activity
+  example: Her passion for cooking fills every free evening.
+  tr: tutku   | alternatives: heves
+  de: Leidenschaft   | alternatives: Begeisterung  <- CHECK
+
+## WORD: passionate
+[passionate:strong_feeling] adjective · B2
+  gloss: having or showing very strong feelings or beliefs
+  definition: having or showing very strong feelings or beliefs
+  example: She gave a passionate speech about protecting the forest.
+  tr: tutkulu   | alternatives: ateşli / coşkulu
+  de: leidenschaftlich  <- CHECK
+[passionate:enthusiastic_about] adjective · B2
+  gloss: very enthusiastic about an activity or subject
+  definition: showing great interest and energy for an activity or subject
+  example: She is passionate about helping young people learn.
+  tr: tutkulu   | alternatives: hevesli
+  de: begeistert   | alternatives: leidenschaftlich  <- CHECK
+
+## WORD: passionately
+[passionately:with_strong_feeling] adverb · B2
+  gloss: in a way showing very strong feeling or emotion
+  definition: in a way that shows very strong feelings
+  example: She spoke passionately about protecting the local forest.
+  tr: tutkuyla   | alternatives: coşkuyla
+  de: leidenschaftlich  <- CHECK
+
+## WORD: passive
+[passive:not_active] adjective · B1
+  gloss: accepting what happens without acting or resisting
+  definition: accepting what happens without doing anything to change it
+  example: He stayed passive and let others make all the decisions.
+  tr: pasif   | alternatives: edilgen
+  de: passiv   | alternatives: untätig  <- CHECK
+[passive:grammar_form] adjective · B1
+  gloss: grammatical form where the subject receives the action
+  definition: used when the subject is affected by an action rather than doing it
+  example: The report was written in the passive voice.
+  tr: edilgen
+  de: passiv  <- CHECK
+
+## WORD: passport
+[passport:travel_document] noun · A2
+  gloss: official document allowing you to travel to other countries
+  definition: an official booklet that proves who you are when you travel abroad
+  example: Please check that your passport is still valid before booking.
+  tr: pasaport
+  de: Reisepass  <- CHECK
+
+## WORD: password
+[password:secret_access_code] noun · B1
+  gloss: a secret word or set of characters used to log in
+  definition: a secret combination of letters, numbers, or symbols needed to enter an account
+  example: Please enter your password before opening the work file.
+  tr: şifre   | alternatives: parola
+  de: Passwort  <- CHECK
+
+## WORD: past
+[past:earlier_than_now] adverb · A1
+  gloss: before the present time; in earlier times
+  definition: before now; in earlier times
+  example: She lived in London in the past.
+  tr: geçmişte   | alternatives: eskiden
+  de: früher   | alternatives: in der Vergangenheit  <- CHECK
+[past:beyond_a_point] preposition · A1
+  gloss: further than a place or point; by
+  definition: on the other side of a place or point
+  example: Walk past the school and turn left.
+  tr: geçip   | alternatives: ötesinde
+  de: an ... vorbei  <- CHECK
+
+## WORD: pasta
+[pasta:pasta_food] noun · A2
+  gloss: food made from flour and water, shaped and cooked in water
+  definition: food made from flour and water, often served with sauce
+  example: We had pasta with tomato sauce for dinner.
+  tr: makarna
+  de: Nudeln   | alternatives: Pasta  <- CHECK
+
+## WORD: paste
+[paste:adhesive_mixture] noun · B1
+  gloss: a soft thick substance used to stick things together
+  definition: a thick, soft substance used to join pieces of paper or other materials
+  example: She used paste to repair the torn paper.
+  tr: yapıştırıcı   | alternatives: tutkal
+  de: Kleister   | alternatives: Klebstoff / Leim  <- CHECK
+[paste:stick_with_glue] verb · B1
+  gloss: to stick something onto a surface using glue
+  definition: to attach something to a surface with a sticky substance
+  example: Please paste the photo inside your notebook.
+  tr: yapıştırmak
+  de: aufkleben   | alternatives: kleben  <- CHECK
+[paste:food_spread] noun · B1
+  gloss: a soft food spread on bread, such as meat or fish paste
+  definition: a soft food made from meat or fish and spread on bread
+  example: We had crackers with a little fish paste before dinner.
+  tr: ezme
+  de: Aufstrich   | alternatives: Paste / Pastete / Brotaufstrich  <- CHECK
+
+## WORD: pastor
+[pastor:church_minister] noun · B2
+  gloss: a Christian minister who leads and cares for a church congregation
+  definition: a Christian leader who guides and cares for a church group
+  example: The pastor gave a thoughtful talk at Sunday's service.
+  tr: papaz
+  de: Pfarrer   | alternatives: Pastor / Geistlicher  <- CHECK
+
+## WORD: pastoral
+[pastoral:rural_countryside] adjective · B2
+  gloss: relating to the countryside and country life
+  definition: connected with the countryside and life outside cities
+  example: The painting shows a pastoral scene beside the river.
+  tr: kırsal
+  de: ländlich  <- CHECK
+[pastoral:clergy_related] adjective · B2
+  gloss: relating to the work of a Christian priest or minister
+  definition: relating to the caring work of a Christian priest or minister
+  example: The new priest takes his pastoral duties very seriously.
+  tr: ruhani   | alternatives: dini
+  de: seelsorgerisch   | alternatives: pastoral  <- CHECK
+
+## WORD: pastry
+[pastry:baked_dough_food] noun · A2
+  gloss: a small cake or sweet baked food made with dough
+  definition: a small sweet food baked in an oven, often with fruit or cream
+  example: We bought a warm pastry to eat with our tea.
+  tr: hamur işi
+  de: Gebäck   | alternatives: Teilchen  <- CHECK
+[pastry:dough_for_baking] noun · B2
+  gloss: dough made of flour, fat and water used for baking
+  definition: a mixture of flour, fat, and water used to make baked dishes
+  example: She rolled the pastry thin before adding the vegetables.
+  tr: hamur
+  de: Teig  <- CHECK
+
+## WORD: pasture
+[pasture:grassland_for_grazing] noun · B2
+  gloss: land covered with grass where farm animals feed
+  definition: an area of land where farm animals eat grass
+  example: The horses spent the afternoon in the pasture.
+  tr: mera   | alternatives: otlak
+  de: Weide   | alternatives: Weideland  <- CHECK
+
+## WORD: pat
+[pat:tap_gently] verb · B1
+  gloss: to touch or hit someone or something lightly with a flat hand
+  definition: to touch someone or something gently with your open hand
+  example: She patted the dog before leaving for work.
+  tr: okşamak   | alternatives: hafifçe vurmak
+  de: tätscheln   | alternatives: klopfen  <- CHECK
+[pat:light_touch] noun · B1
+  gloss: a light touch or tap with a flat hand
+  definition: a gentle touch made with an open hand
+  example: She gave the dog a pat before leaving.
+  tr: okşama   | alternatives: hafif vuruş / hafifçe vurma
+  de: Klaps   | alternatives: Tätscheln  <- CHECK
+
+## WORD: patch
+[patch:small_area] noun · B2
+  gloss: a small area different in type or quality from its surroundings
+  definition: a small area that looks different from the rest
+  example: There was a dry patch in the middle of the lawn.
+  tr: alan   | alternatives: bölge
+  de: Fleck   | alternatives: Stelle  <- CHECK
+[patch:repair_piece] noun · B1
+  gloss: a piece of material used to cover or mend a hole or damaged area
+  definition: a piece of cloth sewn over a hole to mend it
+  example: She sewed a patch over the hole in his jeans.
+  tr: yama
+  de: Flicken  <- CHECK
+[patch:small_land_area] noun · B2
+  gloss: a small piece of land, especially one used for growing vegetables
+  definition: a small piece of ground where vegetables or plants are grown
+  example: She grows tomatoes and herbs in a small patch behind the house.
+  tr: küçük bahçe   | alternatives: sebze bahçesi
+  de: Beet  <- CHECK
+[patch:software_update] noun · B2
+  gloss: a small software update that fixes problems in a program
+  definition: a small update that repairs problems in a computer program
+  example: The company released a patch to fix the security problem.
+  tr: yama   | alternatives: güncelleme
+  de: Patch   | alternatives: Softwareaktualisierung / Update  <- CHECK
+
+## WORD: patent
+[patent:legal_right] noun · C1
+  gloss: an official right to be the only maker or seller of an invention
+  definition: an official legal right to control who makes or sells a new invention
+  example: The company applied for a patent before showing its design.
+  tr: patent
+  de: Patent  <- CHECK
+
+## WORD: path
+[path:walkway] noun · A2
+  gloss: a narrow way for walking, often through fields or woods
+  definition: a narrow way for walking, often through fields or woods
+  example: We followed a narrow path through the tall grass.
+  tr: patika   | alternatives: yol
+  de: Pfad   | alternatives: Weg  <- CHECK
+[path:route_direction] noun · B1
+  gloss: the line or route along which something moves
+  definition: the direction followed by something as it moves
+  example: The storm changed the plane's path over the ocean.
+  tr: rota
+  de: Bahn   | alternatives: Weg / Kurs  <- CHECK
+
+## WORD: pathetic
+[pathetic:arousing_pity] adjective · C1
+  gloss: making you feel pity for someone weak, unhappy, or helpless
+  definition: making you feel sorry for someone who is suffering and cannot easily help themselves
+  example: The pathetic old man waited outside in the rain.
+  tr: acınası   | alternatives: zavallı
+  de: bemitleidenswert   | alternatives: erbärmlich  <- CHECK
+[pathetic:contemptible] adjective · C1
+  gloss: so bad or inadequate that it deserves contempt
+  definition: so bad or weak that it deserves scorn
+  example: Their excuse for missing the deadline was absolutely pathetic.
+  tr: rezil   | alternatives: berbat / acınası
+  de: erbärmlich  <- CHECK
+
+## WORD: pathway
+[pathway:route_or_track] noun · B2
+  gloss: a path or route from one place to another
+  definition: a route people can follow to travel between two places
+  example: We followed the pathway through the woods to the lake.
+  tr: patika   | alternatives: yol
+  de: Weg   | alternatives: Pfad  <- CHECK
+
+## WORD: patience
+[patience:ability_to_wait] noun · B1
+  gloss: the ability to wait or face difficulty calmly without becoming annoyed
+  definition: the ability to wait calmly without getting angry or upset
+  example: Learning a language takes patience and a lot of daily practice.
+  tr: sabır
+  de: Geduld  <- CHECK
+
+## WORD: patient
+[patient:sick_person] noun · A2
+  gloss: a person receiving medical care
+  definition: a person who is getting medical care
+  example: The patient waited quietly while the nurse checked her temperature.
+  tr: hasta
+  de: Patient   | alternatives: Kranke  <- CHECK
+[patient:able_to_wait] adjective · B1
+  gloss: able to wait calmly without getting annoyed
+  definition: able to stay calm while waiting, without becoming annoyed
+  example: Please be patient while I check the train times.
+  tr: sabırlı   | alternatives: tahammüllü
+  de: geduldig  <- CHECK
+
+## WORD: patiently
+[patiently:with_patience] adverb · B2
+  gloss: in a calm way, without getting annoyed while waiting
+  definition: in a calm way, without getting annoyed while waiting
+  example: She waited patiently for the doctor to call her name.
+  tr: sabırla   | alternatives: sabırlı bir şekilde
+  de: geduldig  <- CHECK
+
+## WORD: patriot
+[patriot:loves_country] noun · B2
+  gloss: a person who loves and supports their own country
+  definition: a person who loves and supports their own country
+  example: The old soldier was proud to be called a patriot.
+  tr: vatansever   | alternatives: yurtsever
+  de: Patriot  <- CHECK
+
+## WORD: patriotic
+[patriotic:loving_country] adjective · B2
+  gloss: showing love and loyalty for your own country
+  definition: showing strong love and loyalty to the nation where you live
+  example: She wore a patriotic badge during the national celebration.
+  tr: vatansever   | alternatives: yurtsever
+  de: patriotisch  <- CHECK
+
+## WORD: patriotism
+[patriotism:love_of_country] noun · B2
+  gloss: strong love for and loyalty to one's country
+  definition: a strong feeling of love and loyalty toward your nation
+  example: Patriotism brought the crowd together during the national celebration.
+  tr: vatanseverlik   | alternatives: yurtseverlik
+  de: Patriotismus   | alternatives: Vaterlandsliebe  <- CHECK
+
+## WORD: patrol
+[patrol:guarding_watch] noun · B1
+  gloss: the act of moving around an area to guard or watch it
+  definition: the act of moving around an area to guard or watch it
+  example: The soldiers went out on patrol along the border.
+  tr: devriye   | alternatives: devriye gezme
+  de: Patrouille   | alternatives: Streife  <- CHECK
+
+## WORD: patron
+[patron:customer] noun · B2
+  gloss: a person who regularly uses a shop, restaurant or hotel
+  definition: a person who regularly visits a shop, restaurant, or hotel
+  example: The restaurant gave each patron a menu at the door.
+  tr: müşteri
+  de: Kunde   | alternatives: Stammgast / Gast  <- CHECK
+[patron:financial_supporter] noun · B2
+  gloss: a person who gives money to support an artist or organization
+  definition: a person who gives money to support an artist or organization
+  example: A wealthy patron paid for the young painter's studio.
+  tr: destekçi   | alternatives: hami / sponsor
+  de: Mäzen   | alternatives: Förderer / Gönner  <- CHECK
+
+## WORD: pattern
+[pattern:repeated_design] noun · B1
+  gloss: a repeated design or arrangement of shapes or lines
+  definition: shapes or lines arranged in a design that repeats
+  example: She chose a shirt with blue flowers in a pattern.
+  tr: desen   | alternatives: motif
+  de: Muster  <- CHECK
+[pattern:regular_way] noun · B1
+  gloss: a repeated or usual way in which things happen or are done
+  definition: a usual or repeated way that things happen or are done
+  example: Her sleep pattern changed after the baby was born.
+  tr: düzen   | alternatives: alışkanlık / rutin
+  de: Muster  <- CHECK
+[pattern:model_template] noun · B2
+  gloss: a model used as a guide for making or doing something
+  definition: a guide that shows the shape or steps needed to make something
+  example: She cut the fabric using a paper pattern from the shop.
+  tr: kalıp   | alternatives: şablon
+  de: Vorlage   | alternatives: Schnittmuster / Muster  <- CHECK
+
+## WORD: pause
+[pause:short_stop] noun · B1
+  gloss: a short stop in an activity or speech
+  definition: a short break in an activity or speech
+  example: After a pause, she answered the difficult question.
+  tr: ara   | alternatives: duraklama / mola
+  de: Pause   | alternatives: Unterbrechung  <- CHECK
+[pause:stop_briefly] verb · B1
+  gloss: to stop doing something for a short time
+  definition: to take a short break from doing something
+  example: She paused to answer the phone before continuing her work.
+  tr: ara vermek   | alternatives: duraklamak
+  de: innehalten   | alternatives: pausieren / unterbrechen  <- CHECK
+
+## WORD: pave
+[pave:cover_road_surface] verb · B2
+  gloss: to cover a road or path with a hard surface
+  definition: to cover a road or path with stone, concrete, or another firm material
+  example: Workers will pave the lane before winter begins.
+  tr: döşemek   | alternatives: kaplamak
+  de: pflastern   | alternatives: befestigen  <- CHECK
+
+## WORD: pavement
+[pavement:sidewalk] noun · B1
+  gloss: a hard path beside a road for people to walk on
+  definition: a hard path beside a road where people walk
+  example: The children walked along the pavement to school.
+  tr: kaldırım
+  de: Bürgersteig   | alternatives: Gehweg  <- CHECK
+[pavement:road_surface] noun · B2
+  gloss: the hard surface of a road
+  definition: the hard top layer of a road that vehicles drive on
+  example: The heavy truck cracked the pavement along the main road.
+  tr: yol kaplaması   | alternatives: yol yüzeyi
+  de: Fahrbahnbelag   | alternatives: Straßenbelag / Fahrbahn  <- CHECK
+
+## WORD: paw
+[paw:animal_foot] noun · B2
+  gloss: the soft foot of an animal such as a cat or dog
+  definition: the foot of a furry animal, such as a cat or dog
+  example: The dog rested its muddy paw on my shoe.
+  tr: pati
+  de: Pfote  <- CHECK
+
+## WORD: pawn
+[pawn:chess_piece_or_person_used] noun · B2
+  gloss: a chess piece, or a person used by others to achieve their aims
+  definition: a small chess piece, or someone controlled by others for their goals
+  example: In the game, he moved a pawn forward two squares.
+  tr: piyon
+  de: Bauer  <- CHECK
+[pawn:give_as_security] verb · B2
+  gloss: to leave an object as security for a loan
+  definition: to leave an item with someone until you repay money borrowed
+  example: She pawned her watch to pay the unexpected repair bill.
+  tr: rehin vermek
+  de: verpfänden   | alternatives: versetzen  <- CHECK
+
+## WORD: pawnbroker
+[pawnbroker:pawnbroker] noun · B2
+  gloss: a person who lends money in exchange for valuable items
+  definition: a person who lends money and keeps valuable items as security
+  example: The pawnbroker gave him cash for his old watch.
+  tr: rehinci
+  de: Pfandleiher  <- CHECK
+
+## WORD: pawnshop
+[pawnshop:lending_shop] noun · B2
+  gloss: a shop that lends money in exchange for valuable items
+  definition: a shop that lends money when people leave valuable belongings as security
+  example: She took her gold watch to the pawnshop for cash.
+  tr: rehinci dükkânı   | alternatives: rehin dükkânı
+  de: Pfandleihhaus   | alternatives: Pfandhaus  <- CHECK
+
+## WORD: pay
+[pay:give_money] verb · A1
+  gloss: to give money for goods, work or a debt
+  definition: to give money for something you buy or for work
+  example: I need to pay for these apples.
+  tr: ödemek
+  de: bezahlen   | alternatives: zahlen  <- CHECK
+[pay:earnings] noun · A1
+  gloss: money you receive for work you do
+  definition: money you get for doing a job
+  example: My pay is higher this month.
+  tr: maaş   | alternatives: ücret / kazanç
+  de: Lohn   | alternatives: Bezahlung / Gehalt  <- CHECK
+
+## WORD: payment
+[payment:money_paid] noun · B2
+  gloss: money given for goods, work, or a debt
+  definition: money you give for goods, work, or a debt
+  example: The company requires payment within thirty days of the invoice.
+  tr: ödeme
+  de: Zahlung  <- CHECK
+
+## WORD: pea
+[pea:round_green_seed] noun · A2
+  gloss: a small round green seed eaten as a vegetable
+  definition: a small, round green vegetable often served with meals
+  example: She added peas to the rice before serving dinner.
+  tr: bezelye
+  de: Erbse  <- CHECK
+
+## WORD: peace
+[peace:no_war] noun · A1
+  gloss: a time when there is no war or fighting
+  definition: a time when countries are not fighting a war
+  example: People celebrated when peace returned to the country.
+  tr: barış
+  de: Frieden  <- CHECK
+[peace:calm_quiet] noun · A2
+  gloss: a state of calm and quiet, without worry or noise
+  definition: a time when everything is calm and quiet
+  example: I enjoy the peace of the garden in the morning.
+  tr: huzur
+  de: Ruhe   | alternatives: Stille  <- CHECK
+
+## WORD: peaceful
+[peaceful:calm_quiet] adjective · A2
+  gloss: quiet and calm; without noise or disturbance
+  definition: quiet and calm, with no loud sounds or interruptions
+  example: We enjoyed a peaceful afternoon in the garden.
+  tr: huzurlu   | alternatives: sakin
+  de: ruhig   | alternatives: friedlich  <- CHECK
+[peaceful:not_war] adjective · A2
+  gloss: without war or conflict
+  definition: without fighting or war between countries or groups
+  example: The two countries finally reached a peaceful agreement.
+  tr: barışçıl   | alternatives: barış içinde
+  de: friedlich  <- CHECK
+
+## WORD: peacefully
+[peacefully:without_violence] adverb · B2
+  gloss: in a calm way, without fighting or conflict
+  definition: without fighting or using force
+  example: The two groups protested peacefully outside the building.
+  tr: barışçıl bir şekilde
+  de: friedlich  <- CHECK
+[peacefully:calmly] adverb · B2
+  gloss: in a quiet and calm manner
+  definition: in a relaxed and quiet way
+  example: She sat peacefully by the window, reading her book.
+  tr: huzur içinde   | alternatives: sakin bir şekilde
+  de: ruhig   | alternatives: friedlich / gelassen  <- CHECK
+
+## WORD: peach
+[peach:fruit] noun · A2
+  gloss: a soft round fruit with a large stone and fuzzy skin
+  definition: a soft, sweet fruit with fuzzy skin and one large stone
+  example: Would you like a peach with your lunch?
+  tr: şeftali
+  de: Pfirsich  <- CHECK
+
+## WORD: peak
+[peak:mountain_top] noun · B2
+  gloss: the pointed top of a mountain
+  definition: the pointed highest part of a mountain
+  example: The climbers reached the peak after six long hours.
+  tr: zirve   | alternatives: doruk / tepe
+  de: Gipfel  <- CHECK
+[peak:highest_point] noun · B2
+  gloss: the highest or busiest point of something
+  definition: the time when something is at its highest or busiest level
+  example: Traffic reaches its peak between eight and nine in the morning.
+  tr: zirve   | alternatives: doruk / en yüksek nokta
+  de: Höhepunkt   | alternatives: Spitze  <- CHECK
+
+## WORD: peanut
+[peanut:edible_seed] noun · A2
+  gloss: a small edible seed with a thin brown shell
+  definition: a small food with a thin brown shell, often eaten as a snack
+  example: She added chopped peanuts to the salad for extra crunch.
+  tr: yer fıstığı   | alternatives: fıstık
+  de: Erdnuss  <- CHECK
+
+## WORD: pear
+[pear:fruit] noun · A2
+  gloss: a sweet juicy fruit with a green or yellow skin
+  definition: a sweet juicy fruit with green or yellow skin
+  example: She picked a ripe pear from the tree.
+  tr: armut
+  de: Birne  <- CHECK
+
+## WORD: pearl
+[pearl:gemstone] noun · B2
+  gloss: a small round white jewel formed inside an oyster
+  definition: a small round white jewel formed inside an oyster
+  example: She wore a necklace with a single pearl around her neck.
+  tr: inci
+  de: Perle  <- CHECK
+
+## WORD: peasant
+[peasant:poor_farmer] noun · C1
+  gloss: a poor person who works on the land, especially in the past
+  definition: a poor rural worker who grows crops, especially in earlier times
+  example: The peasants gathered outside the manor after the harvest.
+  tr: köylü   | alternatives: çiftçi
+  de: Bauer   | alternatives: Landarbeiter  <- CHECK
+
+## WORD: pebble
+[pebble:small_stone] noun · B2
+  gloss: a small round stone, often found on beaches
+  definition: a small, rounded piece of rock
+  example: We skipped pebbles across the lake after lunch.
+  tr: çakıl   | alternatives: çakıl taşı
+  de: Kiesel   | alternatives: Kieselstein  <- CHECK
+
+## WORD: peck
+[peck:bird_beak_strike] verb · B2
+  gloss: to strike or pick at something with a bird’s beak
+  definition: to strike or pick at something with a bird's pointed mouth
+  example: The hen pecked at seeds near the fence.
+  tr: gagalamak
+  de: picken  <- CHECK
+[peck:quick_light_kiss] noun · B2
+  gloss: a quick, light kiss
+  definition: a quick, gentle touch of the lips on someone
+  example: She gave her son a peck on the cheek before school.
+  tr: öpücük
+  de: Küsschen  <- CHECK
+
+## WORD: peculiar
+[peculiar:strange] adjective · B1
+  gloss: strange or unusual, often attracting attention
+  definition: strange or unusual in a way that gets attention
+  example: There was a peculiar smell coming from the kitchen.
+  tr: tuhaf   | alternatives: garip / acayip
+  de: seltsam   | alternatives: merkwürdig / eigenartig  <- CHECK
+[peculiar:specific_to] adjective · B2
+  gloss: belonging or relating only to a particular person, place, or group
+  definition: belonging only to one particular person, place, or group
+  example: This style of cooking is peculiar to the south.
+  tr: özgü
+  de: eigen   | alternatives: typisch  <- CHECK
+
+## WORD: pedal
+[pedal:foot_control] noun · B2
+  gloss: a part you push with your foot to control a machine
+  definition: a part you push down with your foot to make a machine work
+  example: Press the brake pedal firmly to stop the car.
+  tr: pedal
+  de: Pedal  <- CHECK
+
+## WORD: pedantic
+[pedantic:overly_precise] adjective · B2
+  gloss: too concerned with small details or formal rules
+  definition: too careful about small details and rules
+  example: He was pedantic about the commas in every report.
+  tr: kılı kırk yaran   | alternatives: titiz / ayrıntıcı
+  de: pingelig   | alternatives: pedantisch / kleinlich  <- CHECK
+[pedantic:showing_off_learning] adjective · B2
+  gloss: showing off book learning in an annoying way
+  definition: showing off knowledge in a boring, annoying way
+  example: His pedantic remarks about grammar made everyone at dinner sigh.
+  tr: bilgiç   | alternatives: ukalaca
+  de: besserwisserisch  <- CHECK
+
+## WORD: pedestrian
+[pedestrian:person_walking] noun · B2
+  gloss: a person who is walking, especially in a street
+  definition: a person traveling on foot, especially near road traffic
+  example: Pedestrians should use the crossing near the station.
+  tr: yaya
+  de: Fußgänger  <- CHECK
+
+## WORD: pee
+[pee:urinate] verb · A2
+  gloss: to pass liquid waste from the body
+  definition: to let liquid waste leave your body
+  example: The child needs to pee before the long car ride.
+  tr: çiş yapmak   | alternatives: işemek
+  de: pinkeln  <- CHECK
+
+## WORD: peek
+[peek:quick_look] verb · B1
+  gloss: to look at something quickly and secretly
+  definition: to look at something quickly and secretly
+  example: She peeked through the window to see the surprise.
+  tr: gizlice bakmak   | alternatives: gözetlemek
+  de: spähen  <- CHECK
+[peek:brief_view] noun · B1
+  gloss: a quick or secret look at something
+  definition: a short look at something, often when others cannot see you
+  example: We got a peek at the new room before the guests arrived.
+  tr: göz atma
+  de: Blick   | alternatives: Einblick  <- CHECK
+
+## WORD: peel
+[peel:remove_skin] verb · A2
+  gloss: to remove the skin from fruit or vegetables
+  definition: to take the outer covering off fruit or vegetables
+  example: Please peel the potatoes before you cook them.
+  tr: soymak
+  de: schälen  <- CHECK
+[peel:outer_skin] noun · B1
+  gloss: the outer covering of a fruit or vegetable
+  definition: the outer covering of a fruit or vegetable
+  example: She threw the orange peel into the bin.
+  tr: kabuk
+  de: Schale  <- CHECK
+[peel:come_off_in_layers] verb · B2
+  gloss: to come off a surface in thin pieces or strips
+  definition: to separate from a surface in thin pieces
+  example: The old paint began to peel near the window.
+  tr: soyulmak   | alternatives: pul pul dökülmek
+  de: abblättern   | alternatives: sich ablösen  <- CHECK
+
+## WORD: peep
+[peep:quick_look] noun · B2
+  gloss: a quick secret look at something
+  definition: a brief look at something when you do not want others to notice
+  example: She took a peep through the window before entering.
+  tr: kaçamak bakış   | alternatives: göz atma
+  de: verstohlener Blick   | alternatives: Blick / kurzer Blick  <- CHECK
+
+## WORD: peer
+[peer:equal_person] noun · B2
+  gloss: a person of the same age, status or ability as you
+  definition: someone who is at a similar level or has a similar role as you
+  example: Teenagers often care a lot about what their peers think.
+  tr: akran   | alternatives: denk
+  de: Gleichaltrige  <- CHECK
+[peer:look_closely] verb · C1
+  gloss: to look closely at something difficult to see
+  definition: to look very carefully at something that is hard to see
+  example: She peered at the tiny writing on the old map.
+  tr: dikkatle bakmak
+  de: genau hinsehen   | alternatives: spähen  <- CHECK
+[peer:noble_member] noun · C1
+  gloss: a noble in the UK, or a member of a similar high rank
+  definition: a person of high social rank in Britain
+  example: The duke sat with other peers in the upper house.
+  tr: lord   | alternatives: asilzade / soylu
+  de: Peer   | alternatives: Adliger  <- CHECK
+
+## WORD: peg
+[peg:fastener_pin] noun · B1
+  gloss: a small pin or clip used to fasten things
+  definition: a small pin used to hold things together or in place
+  example: She used a peg to hang the wet shirt outside.
+  tr: mandal
+  de: Klammer   | alternatives: Wäscheklammer  <- CHECK
+[peg:support_hook] noun · B1
+  gloss: a hook on a wall for hanging things on
+  definition: a small hook fixed to a wall for hanging things on
+  example: She hung her wet towel on the peg by the door.
+  tr: askı   | alternatives: çengel / kanca
+  de: Haken  <- CHECK
+
+## WORD: pen
+[pen:writing_instrument] noun · A1
+  gloss: a tool used for writing with ink
+  definition: a small tool you hold to write with ink
+  example: Please lend me a pen to sign this form.
+  tr: kalem   | alternatives: tükenmez kalem
+  de: Stift   | alternatives: Kugelschreiber / Füller  <- CHECK
+[pen:enclosure] noun · B1
+  gloss: a small fenced area for keeping animals
+  definition: a small fenced space where farm animals are kept
+  example: The goats stayed in the pen while we repaired the gate.
+  tr: ağıl
+  de: Gehege   | alternatives: Pferch  <- CHECK
+
+## WORD: penalize
+[penalize:punish] verb · B2
+  gloss: to punish someone for breaking a rule or law
+  definition: to make someone suffer a consequence for breaking a rule or law
+  example: The referee may penalize players who break the rules.
+  tr: cezalandırmak   | alternatives: ceza vermek
+  de: bestrafen   | alternatives: ahnden  <- CHECK
+[penalize:disadvantage] verb · B2
+  gloss: to put someone at a disadvantage unfairly
+  definition: to treat someone unfairly in a way that harms them
+  example: The new rules penalize small businesses that cannot afford lawyers.
+  tr: mağdur etmek   | alternatives: dezavantajlı duruma düşürmek
+  de: benachteiligen  <- CHECK
+
+## WORD: penalty
+[penalty:punishment] noun · B2
+  gloss: a punishment for breaking a law, rule, or agreement
+  definition: a consequence given for breaking a law, rule, or agreement
+  example: The court imposed a penalty for failing to pay taxes.
+  tr: ceza
+  de: Strafe   | alternatives: Sanktion  <- CHECK
+[penalty:sports_penalty] noun · B1
+  gloss: a sporting punishment that gives a team a free kick or shot
+  definition: a free kick or shot given to a team after a rule is broken
+  example: The referee awarded a penalty after the defender's foul.
+  tr: penaltı
+  de: Elfmeter   | alternatives: Strafstoß  <- CHECK
+
+## WORD: pence
+[pence:british_coin_unit] noun · A2
+  gloss: a unit of money in Britain, one hundredth of a pound
+  definition: a small unit of British money, with one hundred in a pound
+  example: The bus fare went up by ten pence.
+  tr: peni
+  de: Penny  <- CHECK
+
+## WORD: pencil
+[pencil:writing_tool] noun · A1
+  gloss: a thin wooden object with a dark centre used for writing
+  definition: a tool with a dark center for writing or drawing
+  example: Please write your name with a pencil.
+  tr: kurşun kalem
+  de: Bleistift  <- CHECK
+
+## WORD: penetrate
+[penetrate:enter_forcefully] verb · B2
+  gloss: to go into or through something, often with force
+  definition: to go into or through something, often using force
+  example: The bullet can penetrate thick metal doors.
+  tr: delmek   | alternatives: delip geçmek
+  de: durchdringen   | alternatives: eindringen  <- CHECK
+[penetrate:understand_deeply] verb · B2
+  gloss: to succeed in understanding an idea or meaning
+  definition: to succeed in understanding a difficult idea or meaning
+  example: It took me a while to penetrate his strange argument.
+  tr: kavramak   | alternatives: anlamak
+  de: durchschauen   | alternatives: verstehen / begreifen  <- CHECK
+
+## WORD: penfriend
+[penfriend:letter_writer] noun · A2
+  gloss: a person you exchange letters with but rarely meet
+  definition: a person you write letters to, often in another country
+  example: My penfriend in Japan sends me a letter every month.
+  tr: mektup arkadaşı
+  de: Brieffreund   | alternatives: Briefpartner  <- CHECK
+
+## WORD: penguin
+[penguin:flightless_seabird] noun · A2
+  gloss: a black-and-white bird that swims but cannot fly
+  definition: a black-and-white sea bird that moves through water using its wings
+  example: We watched a penguin swim near the rocks.
+  tr: penguen
+  de: Pinguin  <- CHECK
+
+## WORD: penicillin
+[penicillin:antibiotic_drug] noun · B2
+  gloss: a medicine that kills bacteria and treats infections
+  definition: a medicine used to treat infections caused by bacteria
+  example: The doctor prescribed penicillin for my ear infection.
+  tr: penisilin
+  de: Penicillin  <- CHECK
+
+## WORD: peninsula
+[peninsula:peninsula] noun · C1
+  gloss: a piece of land almost surrounded by water and joined to a larger land area
+  definition: a piece of land with water on most sides, joined to a larger area
+  example: The old town sits on a narrow peninsula beside the sea.
+  tr: yarımada
+  de: Halbinsel  <- CHECK
+
+## WORD: penniless
+[penniless:having_no_money] adjective · B1
+  gloss: having very little or no money
+  definition: having very little or no money at all
+  example: After losing his job, he was completely penniless for months.
+  tr: parasız   | alternatives: meteliksiz / beş parasız
+  de: mittellos   | alternatives: pleite  <- CHECK
+
+## WORD: penny
+[penny:coin_unit] noun · B1
+  gloss: a small British coin worth one hundredth of a pound
+  definition: a small piece of British money equal to one hundredth of a pound
+  example: I found a penny beside the ticket machine.
+  tr: peni
+  de: Penny  <- CHECK
+[penny:small_amount] noun · B1
+  gloss: a very small amount of money
+  definition: a very small sum of money
+  example: We saved every penny for our summer trip.
+  tr: kuruş
+  de: Cent  <- CHECK
+
+## WORD: pension
+[pension:retirement_payment] noun · B2
+  gloss: regular money paid to someone after they stop working
+  definition: regular money paid to someone after they stop working
+  example: After forty years of service, she lives on a modest pension.
+  tr: emekli maaşı   | alternatives: emekli aylığı
+  de: Rente   | alternatives: Pension  <- CHECK
+[pension:small_guesthouse] noun · B2
+  gloss: a small, inexpensive hotel or guesthouse
+  definition: a small, cheap place where you can stay and sleep
+  example: We found a quiet pension near the station for two nights.
+  tr: pansiyon
+  de: Pension   | alternatives: Gästehaus  <- CHECK
+
+## WORD: pentagon
+[pentagon:five_sided_shape] noun · B2
+  gloss: a flat shape with five straight sides
+  definition: a flat figure with five straight edges and five corners
+  example: The garden path forms a pentagon around the small lawn.
+  tr: beşgen
+  de: Fünfeck  <- CHECK
+
+## WORD: people
+[people:persons_general] noun · A1
+  gloss: human beings in general or a group of them
+  definition: human beings, or more than one person
+  example: Many people were waiting at the bus stop.
+  tr: insanlar   | alternatives: kişiler
+  de: Leute   | alternatives: Menschen  <- CHECK
+
+## WORD: pepper
+[pepper:spice] noun · A2
+  gloss: a hot-tasting powder used to flavour food
+  definition: a hot-tasting powder that people add to food
+  example: Add some pepper to the soup for extra flavor.
+  tr: karabiber   | alternatives: biber
+  de: Pfeffer  <- CHECK
+[pepper:vegetable] noun · A2
+  gloss: a hollow red, green or yellow vegetable eaten raw or cooked
+  definition: a hollow red, green or yellow vegetable eaten raw or cooked
+  example: She cut the red pepper into small pieces for the salad.
+  tr: biber
+  de: Paprika  <- CHECK
+
+## WORD: per
+[per:for_each] preposition · B1
+  gloss: for each one; used to give a rate or ratio
+  definition: for every one of something, often when giving a rate
+  example: The hotel charges 80 dollars per night.
+  tr: başına   | alternatives: her
+  de: pro   | alternatives: je  <- CHECK
+
+## WORD: perceive
+[perceive:become_aware] verb · B2
+  gloss: to notice or become aware of something
+  definition: to notice or become aware of something
+  example: She perceived a change in his tone of voice.
+  tr: fark etmek   | alternatives: algılamak
+  de: bemerken   | alternatives: wahrnehmen  <- CHECK
+[perceive:regard_as] verb · B2
+  gloss: to think of or understand something in a certain way
+  definition: to think of or understand something in a certain way
+  example: Many people perceive him as a strong and honest leader.
+  tr: algılamak   | alternatives: görmek
+  de: ansehen   | alternatives: betrachten / wahrnehmen  <- CHECK
+
+## WORD: percent
+[percent:one_in_hundred] noun · B1
+  gloss: a proportion expressed as a number out of one hundred
+  definition: a way to show how much of something there is for every hundred parts
+  example: The shop offered a ten percent discount this weekend.
+  tr: yüzde
+  de: Prozent  <- CHECK
+
+## WORD: percentage
+[percentage:proportion_out_of_hundred] noun · B2
+  gloss: an amount expressed as a part of a whole out of one hundred
+  definition: an amount shown as a part of a total of one hundred
+  example: A high percentage of the students passed the final exam.
+  tr: yüzde   | alternatives: oran
+  de: Prozentsatz  <- CHECK
+
+## WORD: perception
+[perception:opinion_belief] noun · B2
+  gloss: a belief or opinion people have about something
+  definition: a belief or opinion that people have about something
+  example: The public perception of the new law has changed recently.
+  tr: algı   | alternatives: görüş
+  de: Einschätzung   | alternatives: Meinung / Wahrnehmung / Auffassung  <- CHECK
+[perception:sensory_awareness] noun · B2
+  gloss: the process of noticing things through the senses
+  definition: the process of noticing things through your senses
+  example: Age can slowly change our perception of color and sound.
+  tr: algı   | alternatives: algılama
+  de: Wahrnehmung  <- CHECK
+
+## WORD: perch
+[perch:perch_on_surface] verb · B2
+  gloss: to sit or rest on a high, narrow, or edge-like surface
+  definition: to sit or rest on a high, narrow place
+  example: A small bird perched on the garden fence.
+  tr: tünemek
+  de: sitzen   | alternatives: sich niederlassen / hocken  <- CHECK
+[perch:perching_place] noun · C1
+  gloss: a branch or support where a bird can rest
+  definition: a raised branch or bar where a bird rests
+  example: The parrot climbed onto its perch and began to sing.
+  tr: tünek
+  de: Sitzstange  <- CHECK
+[perch:freshwater_fish] noun · B2
+  gloss: a freshwater fish with spiny fins, often eaten as food
+  definition: a freshwater fish with sharp points on its fins, often cooked and eaten
+  example: We ordered grilled perch with potatoes at the lakeside café.
+  tr: tatlı su levreği   | alternatives: levrek
+  de: Barsch  <- CHECK
+
+## WORD: perfect
+[perfect:faultless] adjective · A2
+  gloss: so good that nothing is wrong with it
+  definition: so good that nothing is wrong with it
+  example: The weather was perfect for a picnic in the park.
+  tr: kusursuz   | alternatives: mükemmel
+  de: perfekt   | alternatives: einwandfrei  <- CHECK
+[perfect:exact_match] adjective · A2
+  gloss: exactly right or suitable for a purpose
+  definition: exactly right or suitable for a particular need
+  example: This size is perfect for my small kitchen.
+  tr: ideal   | alternatives: uygun / mükemmel
+  de: ideal   | alternatives: perfekt / genau richtig  <- CHECK
+
+## WORD: perfection
+[perfection:flawless_state] noun · C1
+  gloss: the state of being completely free from faults or flaws
+  definition: a state in which nothing is wrong or has a flaw
+  example: She checked every detail, hoping the report would reach perfection.
+  tr: kusursuzluk   | alternatives: mükemmellik
+  de: Perfektion   | alternatives: Vollkommenheit  <- CHECK
+
+## WORD: perfectly
+[perfectly:completely] adverb · A2
+  gloss: completely, in every way
+  definition: completely or very, used to make a description stronger
+  example: It is perfectly normal to feel nervous before an exam.
+  tr: tamamen   | alternatives: gayet / son derece
+  de: völlig   | alternatives: vollkommen / ganz  <- CHECK
+[perfectly:in_a_perfect_way] adverb · A2
+  gloss: in a way that is without any faults
+  definition: in a way that has no mistakes or problems
+  example: She sang the song perfectly at the school show.
+  tr: kusursuzca   | alternatives: mükemmel bir şekilde
+  de: perfekt   | alternatives: fehlerlos  <- CHECK
+
+## WORD: perform
+[perform:carry_out_action] verb · A2
+  gloss: to do or complete a task, action, or duty
+  definition: to do a job, task, or duty
+  example: The doctor will perform the operation tomorrow morning.
+  tr: gerçekleştirmek   | alternatives: yapmak / yerine getirmek
+  de: durchführen   | alternatives: ausführen / erledigen  <- CHECK
+[perform:entertain_audience] verb · A2
+  gloss: to present music, acting, or a show to an audience
+  definition: to give a show with music, acting, or dancing for people
+  example: The children will perform a short play at school today.
+  tr: sahnelemek   | alternatives: oynamak
+  de: aufführen   | alternatives: vorführen  <- CHECK
+[perform:function] verb · B1
+  gloss: to work or operate in a particular way
+  definition: to work or operate in a particular way
+  example: This new engine performs well even in cold weather.
+  tr: çalışmak   | alternatives: işlemek / performans göstermek
+  de: funktionieren   | alternatives: arbeiten  <- CHECK
+
+## WORD: performance
+[performance:public_show] noun · A2
+  gloss: a show or act presented to an audience
+  definition: a show that people watch, like music or acting
+  example: The children gave a performance for their parents.
+  tr: gösteri   | alternatives: performans
+  de: Aufführung   | alternatives: Vorstellung  <- CHECK
+[performance:how_well_works] noun · B1
+  gloss: how well a person or thing does a task
+  definition: the quality of someone's work or how well a machine operates
+  example: The team's performance improved after daily practice.
+  tr: performans
+  de: Leistung  <- CHECK
+
+## WORD: performer
+[performer:entertainer] noun · B1
+  gloss: a person who entertains an audience, e.g. an actor or musician
+  definition: a person who sings, acts, or dances for an audience
+  example: The performer came on stage after the band finished.
+  tr: sanatçı
+  de: Künstler   | alternatives: Darsteller  <- CHECK
+
+## WORD: perfume
+[perfume:fragrant_liquid] noun · A2
+  gloss: a scented liquid worn to give the body a pleasant smell
+  definition: a liquid with a nice smell that you put on your skin
+  example: She put some perfume on her neck before the party.
+  tr: parfüm
+  de: Parfüm   | alternatives: Duft  <- CHECK
+
+## WORD: perhaps
+[perhaps:maybe] adverb · A2
+  gloss: used to say that something may be true or may happen
+  definition: possibly, but you are not certain
+  example: Perhaps we can meet after work if you are free.
+  tr: belki
+  de: vielleicht   | alternatives: möglicherweise  <- CHECK
+
+## WORD: period
+[period:length_of_time] noun · A1
+  gloss: a length of time during which something happens or continues
+  definition: an amount of time when something happens
+  example: We waited for a short period before the bus came.
+  tr: süre
+  de: Zeitraum   | alternatives: Zeitspanne  <- CHECK
+[period:school_lesson] noun · A2
+  gloss: a single lesson or class in a school
+  definition: one of the times in a school day when students study a subject
+  example: We have math in the second period today.
+  tr: ders   | alternatives: ders saati
+  de: Stunde   | alternatives: Unterrichtsstunde  <- CHECK
+[period:punctuation_mark] noun · A2
+  gloss: a dot used at the end of a sentence
+  definition: a small dot that marks the end of a sentence
+  example: Do not forget the period at the end.
+  tr: nokta
+  de: Punkt  <- CHECK
+[period:menstruation] noun · B1
+  gloss: the monthly process in which a woman bleeds
+  definition: the monthly bleeding that many women have
+  example: She wrote down the date her period started.
+  tr: âdet   | alternatives: regl / aybaşı
+  de: Periode   | alternatives: Menstruation  <- CHECK
+
+## WORD: periodic
+[periodic:recurring_at_intervals] adjective · C1
+  gloss: happening again repeatedly at regular intervals
+  definition: happening again after equal amounts of time
+  example: Our team holds periodic meetings to review the project.
+  tr: periyodik
+  de: regelmäßig   | alternatives: periodisch  <- CHECK
+
+## WORD: perish
+[perish:die] verb · C1
+  gloss: to die, especially in an accident or disaster
+  definition: to die, especially because of an accident or disaster
+  example: Several passengers perished when the ship sank.
+  tr: ölmek   | alternatives: hayatını kaybetmek / can vermek
+  de: umkommen   | alternatives: ums Leben kommen / sterben  <- CHECK
+[perish:be_destroyed] verb · C1
+  gloss: to be destroyed or ruined completely
+  definition: to be ruined so completely that nothing useful remains
+  example: Many old customs perished when the villages were abandoned.
+  tr: yok olmak
+  de: untergehen  <- CHECK
+
+## WORD: permanence
+[permanence:lasting_state] noun · B2
+  gloss: the state of lasting or continuing for a long time
+  definition: the state of lasting or continuing for a very long time
+  example: The permanence of the ancient stone walls amazed every visitor.
+  tr: kalıcılık   | alternatives: süreklilik
+  de: Beständigkeit   | alternatives: Dauerhaftigkeit  <- CHECK
+
+## WORD: permanent
+[permanent:lasting_forever] adjective · B1
+  gloss: lasting for a very long time or forever
+  definition: lasting for a very long time or forever
+  example: The accident left a permanent mark on his face.
+  tr: kalıcı   | alternatives: sürekli / daimi
+  de: dauerhaft   | alternatives: permanent  <- CHECK
+[permanent:regular_job] adjective · B1
+  gloss: employed regularly, not temporary
+  definition: used about a job that continues and is not only for a short time
+  example: After two years, the company finally gave her a permanent job.
+  tr: kadrolu   | alternatives: sürekli
+  de: fest   | alternatives: unbefristet  <- CHECK
+
+## WORD: permanently
+[permanently:lasting_indefinitely] adverb · B1
+  gloss: in a way that continues indefinitely, not temporarily
+  definition: for all future time, without ending or being changed back
+  example: The library will permanently close after this Friday.
+  tr: kalıcı olarak
+  de: dauerhaft   | alternatives: für immer / auf Dauer  <- CHECK
+
+## WORD: permeate
+[permeate:spread_through] verb · B2
+  gloss: to spread through and affect every part of something
+  definition: to reach and affect all parts of something
+  example: A quiet sense of excitement permeated the room before the concert.
+  tr: yayılmak   | alternatives: nüfuz etmek
+  de: durchdringen   | alternatives: erfüllen / durchziehen  <- CHECK
+
+## WORD: permission
+[permission:authorization] noun · A2
+  gloss: the act of allowing someone to do something
+  definition: the act of saying someone may do something
+  example: We need permission before we use the school hall.
+  tr: izin   | alternatives: müsaade
+  de: Erlaubnis   | alternatives: Genehmigung  <- CHECK
+
+## WORD: permit
+[permit:allow] verb · B1
+  gloss: to allow something to happen or someone to do something
+  definition: to say that someone may do something or that something may happen
+  example: The rules permit students to use calculators during the test.
+  tr: izin vermek   | alternatives: müsaade etmek / olanak tanımak
+  de: erlauben   | alternatives: zulassen / gestatten  <- CHECK
+
+## WORD: perpetrator
+[perpetrator:person_who_commits] noun · C1
+  gloss: a person who commits a crime or harmful act
+  definition: a person who does something illegal or very harmful
+  example: Police are still searching for the perpetrator of the attack.
+  tr: fail   | alternatives: suçlu
+  de: Täter   | alternatives: Übeltäter  <- CHECK
+
+## WORD: persecute
+[persecute:oppress_harass] verb · C1
+  gloss: to treat someone cruelly or unfairly, especially because of their beliefs
+  definition: to treat someone cruelly or unfairly, especially because of their beliefs
+  example: The group was persecuted for their religious beliefs.
+  tr: zulmetmek   | alternatives: eziyet etmek / baskı yapmak
+  de: verfolgen   | alternatives: unterdrücken  <- CHECK
+
+## WORD: persecution
+[persecution:oppression] noun · C1
+  gloss: cruel treatment of people because of their beliefs or race
+  definition: cruel and unfair treatment of people because of their race or beliefs
+  example: The report described persecution of religious minorities in the region.
+  tr: zulüm   | alternatives: baskı / eziyet
+  de: Verfolgung   | alternatives: Unterdrückung  <- CHECK
+
+## WORD: perseverance
+[perseverance:persistent_effort] noun · B2
+  gloss: continued effort despite difficulty or delay
+  definition: the quality of continuing to try hard even when things are difficult
+  example: Her perseverance finally paid off when she passed the exam.
+  tr: azim   | alternatives: sebat
+  de: Ausdauer   | alternatives: Durchhaltevermögen / Beharrlichkeit  <- CHECK
+
+## WORD: persist
+[persist:continue_stubbornly] verb · B2
+  gloss: to continue doing something despite difficulty or opposition
+  definition: to keep trying to do something even when it is difficult
+  example: Even after several failed attempts, she persisted with the project.
+  tr: ısrar etmek
+  de: beharren   | alternatives: beharrlich weitermachen  <- CHECK
+[persist:continue_to_exist] verb · B2
+  gloss: to continue to exist or happen over time
+  definition: to remain or keep happening over a period of time
+  example: Despite the repairs, the smell persisted in the kitchen.
+  tr: sürmek   | alternatives: devam etmek
+  de: fortbestehen   | alternatives: bestehen bleiben / anhalten  <- CHECK
+
+## WORD: persistence
+[persistence:determination] noun · B2
+  gloss: the quality of continuing to try despite difficulties
+  definition: the quality of not giving up when something is difficult
+  example: Her persistence helped the team finish the project on time.
+  tr: azim   | alternatives: kararlılık / sebat
+  de: Beharrlichkeit   | alternatives: Ausdauer / Hartnäckigkeit  <- CHECK
+[persistence:continuation] noun · B2
+  gloss: the fact of continuing to exist or happen
+  definition: the fact that something keeps existing or happening
+  example: The persistence of high prices worried many families this year.
+  tr: süreklilik   | alternatives: devamlılık / sürme
+  de: Fortbestehen   | alternatives: Anhalten  <- CHECK
+
+## WORD: persistent
+[persistent:continuing_stubbornly] adjective · B2
+  gloss: continuing firmly toward a goal despite difficulty or opposition
+  definition: refusing to give up on a goal despite problems or opposition
+  example: She was persistent and finally found a job she loved.
+  tr: azimli   | alternatives: kararlı / ısrarcı
+  de: beharrlich   | alternatives: hartnäckig / ausdauernd  <- CHECK
+[persistent:continuous] adjective · B2
+  gloss: continuing to exist or happen for a long time
+  definition: lasting for a long time and not stopping
+  example: Her persistent cough worried the doctor for weeks.
+  tr: sürekli   | alternatives: kalıcı
+  de: anhaltend   | alternatives: andauernd  <- CHECK
+
+## WORD: person
+[person:human_being] noun · A1
+  gloss: a human being, considered as an individual
+  definition: a man, woman, or child seen as one individual
+  example: Each person needs a ticket to enter the museum.
+  tr: kişi   | alternatives: insan
+  de: Person   | alternatives: Mensch  <- CHECK
+
+## WORD: personal
+[personal:belonging_to_self] adjective · A1
+  gloss: belonging to or relating to one particular person
+  definition: belonging to one particular person and not to others
+  example: This is my personal notebook, so please do not write in it.
+  tr: kişisel
+  de: eigen   | alternatives: persönlich  <- CHECK
+[personal:private_not_public] adjective · B1
+  gloss: private or intimate, rather than public or professional
+  definition: about someone's private life or feelings, not their job or public role
+  example: She prefers to keep her personal life away from work.
+  tr: özel   | alternatives: kişisel
+  de: privat  <- CHECK
+
+## WORD: personality
+[personality:character_traits] noun · A2
+  gloss: the qualities and ways of behaving that make a person who they are
+  definition: the qualities and ways of behaving that make a person who they are
+  example: She has a friendly personality and makes friends easily.
+  tr: kişilik   | alternatives: karakter
+  de: Persönlichkeit   | alternatives: Charakter  <- CHECK
+
+## WORD: personally
+[personally:speaking_for_self] adverb · B1
+  gloss: used to give your own opinion or feeling
+  definition: used to give your own opinion or feeling
+  example: Personally, I think the film was too long.
+  tr: şahsen   | alternatives: bence
+  de: persönlich   | alternatives: meiner Meinung nach  <- CHECK
+
+## WORD: personification
+[personification:human_personification] noun · B2
+  gloss: representing a thing or abstract idea as a human being
+  definition: the use of human qualities to describe an object or idea
+  example: The poem uses personification when the lonely moon watches us.
+  tr: kişileştirme
+  de: Personifikation   | alternatives: Vermenschlichung  <- CHECK
+[personification:embodiment] noun · B2
+  gloss: a person who perfectly represents a quality or idea
+  definition: someone who is a perfect example of a particular quality or idea
+  example: Her calm leadership made her the personification of patience.
+  tr: vücut bulmuş hâli   | alternatives: timsal / simge
+  de: Verkörperung   | alternatives: Inbegriff  <- CHECK
+
+## WORD: personify
+[personify:embody_quality] verb · B2
+  gloss: to be a clear example of a quality or idea
+  definition: to be a very clear example of a quality or idea
+  example: Her calm response personified the team's patience during the crisis.
+  tr: temsil etmek   | alternatives: simgelemek
+  de: verkörpern  <- CHECK
+
+## WORD: personnel
+[personnel:staff_members] noun · B2
+  gloss: the people who work for an organization
+  definition: the people who work for a company or organization
+  example: All personnel must wear a badge inside the building.
+  tr: personel   | alternatives: çalışanlar
+  de: Personal   | alternatives: Mitarbeiter  <- CHECK
+
+## WORD: perspective
+[perspective:point_of_view] noun · B2
+  gloss: a particular way of thinking about or understanding something
+  definition: a way of seeing or understanding a situation
+  example: The book offers a fresh perspective on city life.
+  tr: bakış açısı   | alternatives: perspektif
+  de: Sichtweise   | alternatives: Perspektive / Blickwinkel  <- CHECK
+[perspective:perspective_in_art] noun · B2
+  gloss: the representation of depth and distance in images
+  definition: a way of showing depth and distance in a picture
+  example: The artist used perspective to make the road look far away.
+  tr: perspektif
+  de: Perspektive  <- CHECK
+
+## WORD: perspiration
+[perspiration:sweat] noun · B2
+  gloss: the liquid that comes through your skin when you are hot
+  definition: liquid that comes through your skin when you are hot
+  example: After the long run, perspiration was running down his face.
+  tr: ter
+  de: Schweiß  <- CHECK
+
+## WORD: persuade
+[persuade:convince] verb · B1
+  gloss: to make someone agree to do or believe something
+  definition: to make someone believe or do something by giving them reasons
+  example: She persuaded her brother to join the school music club.
+  tr: ikna etmek   | alternatives: inandırmak
+  de: überreden   | alternatives: überzeugen  <- CHECK
+
+## WORD: persuasion
+[persuasion:act_of_convincing] noun · B2
+  gloss: the act of making someone agree or believe something
+  definition: the process of getting someone to accept an idea or do something
+  example: After some persuasion, he finally joined the hiking group.
+  tr: ikna   | alternatives: ikna etme
+  de: Überredung   | alternatives: Überzeugungsarbeit  <- CHECK
+
+## WORD: persuasive
+[persuasive:convincing] adjective · B1
+  gloss: able to make someone believe or agree with you
+  definition: giving strong reasons that make people accept an idea
+  example: Her persuasive speech helped the team support the new plan.
+  tr: ikna edici   | alternatives: inandırıcı
+  de: überzeugend   | alternatives: überredend  <- CHECK
+
+## WORD: pessimist
+[pessimist:negative_thinker] noun · B2
+  gloss: a person who expects bad things to happen
+  definition: someone who usually expects situations to end badly
+  example: Even the pessimist smiled when the team scored.
+  tr: karamsar   | alternatives: kötümser
+  de: Pessimist  <- CHECK
+
+## WORD: pessimistic
+[pessimistic:expecting_bad_outcomes] adjective · B2
+  gloss: expecting bad things to happen or situations to turn out badly
+  definition: believing that things are likely to go wrong or end badly
+  example: She felt pessimistic about finding a job after months of searching.
+  tr: kötümser   | alternatives: karamsar
+  de: pessimistisch   | alternatives: schwarzseherisch  <- CHECK
+
+## WORD: pest
+[pest:harmful_pest] noun · B1
+  gloss: an insect or small animal that damages crops, food, or property
+  definition: a small creature that damages plants, food or buildings
+  example: Farmers use chemicals to keep pests away from their crops.
+  tr: haşere   | alternatives: zararlı
+  de: Schädling   | alternatives: Ungeziefer  <- CHECK
+[pest:annoying_person] noun · B2
+  gloss: a person who annoys or bothers others
+  definition: someone who repeatedly bothers others and is difficult to ignore
+  example: Stop tapping my shoulder; you're being a pest.
+  tr: baş belası
+  de: Nervensäge   | alternatives: Quälgeist / Plagegeist  <- CHECK
+
+## WORD: pesticide
+[pesticide:pesticide] noun · C1
+  gloss: a chemical used to kill pests or other harmful organisms
+  definition: a substance used on crops or buildings to destroy insects and other unwanted organisms
+  example: The farmers tested the pesticide before spraying the fields.
+  tr: pestisit   | alternatives: tarım ilacı
+  de: Pestizid   | alternatives: Schädlingsbekämpfungsmittel / Pflanzenschutzmittel  <- CHECK
+
+## WORD: pet
+[pet:domestic_animal] noun · A1
+  gloss: an animal kept at home for company or pleasure
+  definition: an animal that lives with you and you care for
+  example: My pet sleeps on my bed every night.
+  tr: evcil hayvan
+  de: Haustier  <- CHECK
+[pet:favourite_person] noun · B1
+  gloss: a person treated with special kindness or favour
+  definition: a person someone treats with special kindness and favor
+  example: She is the teacher's pet and always gets extra help.
+  tr: gözde
+  de: Liebling   | alternatives: Günstling  <- CHECK
+
+## WORD: petal
+[petal:flower_petal] noun · B1
+  gloss: one of the usually brightly coloured parts of a flower
+  definition: one of the often brightly colored leaf-like parts of a flower
+  example: A single petal fell from the rose onto the table.
+  tr: taç yaprak
+  de: Blütenblatt  <- CHECK
+
+## WORD: petition
+[petition:formal_request] noun · C1
+  gloss: a written request signed by many people asking an authority to act
+  definition: a document signed by many people asking an official body to take action
+  example: Residents presented the petition at the town hall meeting.
+  tr: dilekçe   | alternatives: imza kampanyası
+  de: Petition   | alternatives: Eingabe  <- CHECK
+[petition:make_request] verb · C1
+  gloss: to make a formal request to someone in authority
+  definition: to formally ask a person or group with power to do something
+  example: Residents petitioned the council to repair the unsafe bridge.
+  tr: dilekçe vermek   | alternatives: başvurmak
+  de: ersuchen   | alternatives: bitten  <- CHECK
+
+## WORD: petrified
+[petrified:very_frightened] adjective · B2
+  gloss: extremely frightened, unable to move or think
+  definition: so scared that you cannot move or think clearly
+  example: I was petrified when the lights suddenly went out.
+  tr: dehşete düşmüş   | alternatives: donakalmış / korkudan donakalmış
+  de: starr vor Angst   | alternatives: zu Tode erschrocken  <- CHECK
+[petrified:turned_to_stone] adjective · B2
+  gloss: turned into stone over a long time
+  definition: changed into stone by natural processes over a very long time
+  example: Scientists found a petrified tree trunk in the desert.
+  tr: taşlaşmış
+  de: versteinert  <- CHECK
+
+## WORD: petrol
+[petrol:fuel_liquid] noun · A2
+  gloss: a liquid fuel used in cars and other engines
+  definition: a liquid that makes cars and engines run
+  example: We need to buy petrol before our long drive.
+  tr: benzin
+  de: Benzin  <- CHECK
+
+## WORD: petroleum
+[petroleum:crude_oil] noun · C1
+  gloss: thick dark oil found underground, used to make fuel
+  definition: a thick liquid found beneath the ground and processed into fuel
+  example: The country imports petroleum to meet its energy needs.
+  tr: petrol   | alternatives: ham petrol
+  de: Erdöl   | alternatives: Rohöl  <- CHECK
+
+## WORD: petty
+[petty:unimportant] adjective · B2
+  gloss: small and not important; of little importance
+  definition: having little importance or effect
+  example: They spent an hour discussing a petty change to the schedule.
+  tr: önemsiz   | alternatives: ufak
+  de: unbedeutend   | alternatives: geringfügig / klein  <- CHECK
+[petty:small_minded] adjective · B2
+  gloss: caring too much about small, unimportant things
+  definition: too concerned with minor issues and unwilling to be generous
+  example: It was petty of him to stay angry over five dollars.
+  tr: basit   | alternatives: dar görüşlü / dar kafalı
+  de: kleinlich   | alternatives: engstirnig  <- CHECK
+
+## WORD: phantom
+[phantom:ghostly_apparition] adjective · B1
+  gloss: like a ghost; not real and appearing suddenly
+  definition: appearing suddenly like the spirit of someone who has died
+  example: A phantom figure crossed the empty hallway at midnight.
+  tr: hayalet gibi
+  de: geisterhaft   | alternatives: gespenstisch / phantomhaft  <- CHECK
+[phantom:imaginary_false] adjective · B2
+  gloss: imagined or not real, existing only in the mind
+  definition: existing only in someone's thoughts and not in the real world
+  example: The team wasted hours investigating a phantom problem in the report.
+  tr: hayalî
+  de: eingebildet   | alternatives: fiktiv / scheinbar  <- CHECK
+
+## WORD: pharmaceutical
+[pharmaceutical:drug_related] adjective · C1
+  gloss: relating to medicines and their production or sale
+  definition: relating to medicines, especially how they are made, tested, or sold
+  example: She works for a pharmaceutical company in product safety.
+  tr: ilaç   | alternatives: farmasötik
+  de: pharmazeutisch  <- CHECK
+
+## WORD: pharmacist
+[pharmacist:pharmacist] noun · B2
+  gloss: a trained person who prepares and sells medicines
+  definition: a trained person who prepares and sells medicines
+  example: The pharmacist explained how often I should take the pills.
+  tr: eczacı
+  de: Apotheker  <- CHECK
+
+## WORD: pharmacy
+[pharmacy:shop_for_medicines] noun · B1
+  gloss: a shop where medicines are prepared and sold
+  definition: a shop where you can buy medicine
+  example: She went to the pharmacy to get her pills.
+  tr: eczane
+  de: Apotheke  <- CHECK
+[pharmacy:science_of_medicines] noun · B2
+  gloss: the science or study of preparing medicines
+  definition: the study of how medicines are made and prepared
+  example: She studied pharmacy for four years before working in a lab.
+  tr: eczacılık
+  de: Pharmazie  <- CHECK
+
+## WORD: phase
+[phase:stage_period] noun · B2
+  gloss: a stage or period in a process or development
+  definition: a particular part of a process or development
+  example: The project entered a difficult phase after funding was cut.
+  tr: aşama   | alternatives: evre / dönem
+  de: Phase   | alternatives: Abschnitt / Stadium  <- CHECK
+[phase:of_moon] noun · B1
+  gloss: the shape of the moon or a planet at a given time
+  definition: the way the moon looks from Earth at a particular time
+  example: We watched the moon's phase change during the trip.
+  tr: evre
+  de: Phase   | alternatives: Mondphase  <- CHECK
+
+## WORD: phenomenon
+[phenomenon:observable_event] noun · B1
+  gloss: a fact or event that can be seen or studied
+  definition: a fact or event that can be seen and studied
+  example: Scientists are studying this strange phenomenon in the ocean.
+  tr: olgu   | alternatives: olay / fenomen
+  de: Phänomen   | alternatives: Erscheinung  <- CHECK
+[phenomenon:remarkable_person] noun · B2
+  gloss: a very unusual or remarkable person or thing
+  definition: a very unusual or remarkable person or thing
+  example: At just twelve, the young chess player is a real phenomenon.
+  tr: fenomen   | alternatives: harika
+  de: Phänomen  <- CHECK

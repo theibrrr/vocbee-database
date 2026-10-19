@@ -1,0 +1,278 @@
+[
+ {
+  "batch": "batch_001",
+  "senses": 299,
+  "first": "abandon",
+  "last": "aggressive"
+ },
+ {
+  "batch": "batch_002",
+  "senses": 300,
+  "first": "aggressively",
+  "last": "appropriately"
+ },
+ {
+  "batch": "batch_003",
+  "senses": 300,
+  "first": "approval",
+  "last": "backpacker"
+ },
+ {
+  "batch": "batch_004",
+  "senses": 299,
+  "first": "backpacking",
+  "last": "biography"
+ },
+ {
+  "batch": "batch_005",
+  "senses": 300,
+  "first": "biological",
+  "last": "bring"
+ },
+ {
+  "batch": "batch_006",
+  "senses": 299,
+  "first": "broad",
+  "last": "cartoon"
+ },
+ {
+  "batch": "batch_007",
+  "senses": 300,
+  "first": "carve",
+  "last": "clam"
+ },
+ {
+  "batch": "batch_008",
+  "senses": 300,
+  "first": "clan",
+  "last": "completely"
+ },
+ {
+  "batch": "batch_009",
+  "senses": 300,
+  "first": "completion",
+  "last": "cool"
+ },
+ {
+  "batch": "batch_010",
+  "senses": 299,
+  "first": "cooler",
+  "last": "cushion"
+ },
+ {
+  "batch": "batch_011",
+  "senses": 298,
+  "first": "custody",
+  "last": "derivative"
+ },
+ {
+  "batch": "batch_012",
+  "senses": 300,
+  "first": "derive",
+  "last": "displease"
+ },
+ {
+  "batch": "batch_013",
+  "senses": 300,
+  "first": "displeasure",
+  "last": "earthquake"
+ },
+ {
+  "batch": "batch_014",
+  "senses": 299,
+  "first": "ease",
+  "last": "epic"
+ },
+ {
+  "batch": "batch_015",
+  "senses": 299,
+  "first": "epidemic",
+  "last": "fabulous"
+ },
+ {
+  "batch": "batch_016",
+  "senses": 298,
+  "first": "facade",
+  "last": "flap"
+ },
+ {
+  "batch": "batch_017",
+  "senses": 300,
+  "first": "flash",
+  "last": "frustrated"
+ },
+ {
+  "batch": "batch_018",
+  "senses": 298,
+  "first": "frustration",
+  "last": "graduation"
+ },
+ {
+  "batch": "batch_019",
+  "senses": 300,
+  "first": "grain",
+  "last": "hearing"
+ },
+ {
+  "batch": "batch_020",
+  "senses": 300,
+  "first": "heart",
+  "last": "idea"
+ },
+ {
+  "batch": "batch_021",
+  "senses": 300,
+  "first": "ideal",
+  "last": "input"
+ },
+ {
+  "batch": "batch_022",
+  "senses": 299,
+  "first": "inquire",
+  "last": "judge"
+ },
+ {
+  "batch": "batch_023",
+  "senses": 298,
+  "first": "judgment",
+  "last": "lettuce"
+ },
+ {
+  "batch": "batch_024",
+  "senses": 299,
+  "first": "level",
+  "last": "maintain"
+ },
+ {
+  "batch": "batch_025",
+  "senses": 300,
+  "first": "maintenance",
+  "last": "miner"
+ },
+ {
+  "batch": "batch_026",
+  "senses": 299,
+  "first": "mineral",
+  "last": "naval"
+ },
+ {
+  "batch": "batch_027",
+  "senses": 298,
+  "first": "navigate",
+  "last": "ointment"
+ },
+ {
+  "batch": "batch_028",
+  "senses": 300,
+  "first": "okay",
+  "last": "pal"
+ },
+ {
+  "batch": "batch_029",
+  "senses": 300,
+  "first": "palace",
+  "last": "phenomenon"
+ },
+ {
+  "batch": "batch_030",
+  "senses": 300,
+  "first": "philosopher",
+  "last": "possessive"
+ },
+ {
+  "batch": "batch_031",
+  "senses": 299,
+  "first": "possibility",
+  "last": "prompt"
+ },
+ {
+  "batch": "batch_032",
+  "senses": 300,
+  "first": "promptly",
+  "last": "rank"
+ },
+ {
+  "batch": "batch_033",
+  "senses": 299,
+  "first": "rap",
+  "last": "remarry"
+ },
+ {
+  "batch": "batch_034",
+  "senses": 299,
+  "first": "remedy",
+  "last": "roast"
+ },
+ {
+  "batch": "batch_035",
+  "senses": 300,
+  "first": "rob",
+  "last": "scream"
+ },
+ {
+  "batch": "batch_036",
+  "senses": 299,
+  "first": "screen",
+  "last": "shoe"
+ },
+ {
+  "batch": "batch_037",
+  "senses": 298,
+  "first": "shoot",
+  "last": "smoking"
+ },
+ {
+  "batch": "batch_038",
+  "senses": 300,
+  "first": "smooth",
+  "last": "spreadsheet"
+ },
+ {
+  "batch": "batch_039",
+  "senses": 300,
+  "first": "spring",
+  "last": "stubborn"
+ },
+ {
+  "batch": "batch_040",
+  "senses": 300,
+  "first": "stubbornly",
+  "last": "syrup"
+ },
+ {
+  "batch": "batch_041",
+  "senses": 298,
+  "first": "system",
+  "last": "throne"
+ },
+ {
+  "batch": "batch_042",
+  "senses": 300,
+  "first": "through",
+  "last": "trial"
+ },
+ {
+  "batch": "batch_043",
+  "senses": 300,
+  "first": "triangle",
+  "last": "unsuitable"
+ },
+ {
+  "batch": "batch_044",
+  "senses": 300,
+  "first": "unsure",
+  "last": "waitress"
+ },
+ {
+  "batch": "batch_045",
+  "senses": 300,
+  "first": "wake",
+  "last": "wornout"
+ },
+ {
+  "batch": "batch_046",
+  "senses": 94,
+  "first": "worried",
+  "last": "zoom"
+ }
+]

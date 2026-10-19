@@ -1,0 +1,2255 @@
+## WORD: kimlik
+[kimlik:identity] noun · B1
+  gloss: who a person is; their personal identity
+  definition: bir kişiyi başkalarından ayıran özelliklerin bütünü
+  example: Bu roman, insanın kendi kimliğini arayışını anlatıyor.
+  en: identity
+  de: Identität   | alternatives: Persönlichkeit  <- CHECK
+[kimlik:identity_document] noun · A2
+  gloss: an official card or document proving who a person is
+  definition: bir kişinin kim olduğunu gösteren resmî belge
+  example: Kimliğimi bankada görevliye gösterdim.
+  en: ID   | alternatives: ID card / identity card
+  de: Ausweis   | alternatives: Personalausweis  <- CHECK
+
+## WORD: kimono
+[kimono:japanese_garment] noun · B2
+  gloss: traditional Japanese long robe with wide sleeves and a sash
+  definition: geniş kollu ve kuşaklı, uzun, geleneksel Japon giysisi
+  example: Japonya'da düğünlerde gelin genellikle beyaz bir kimono giyer.
+  en: kimono
+  de: Kimono  <- CHECK
+
+## WORD: kimse
+[kimse:nobody] pronoun · A1
+  gloss: no person; not anyone
+  definition: hiçbir kişi, bir tek insan bile değil
+  example: Dün gece evde kimse yoktu.
+  en: nobody   | alternatives: no one
+  de: niemand  <- CHECK
+[kimse:somebody] pronoun · A1
+  gloss: some person; anyone (in questions and affirmatives)
+  definition: adı bilinmeyen veya belirtilmeyen bir kişi
+  example: Kapıda kimse var mı?
+  en: anybody   | alternatives: anyone / somebody
+  de: jemand   | alternatives: irgendjemand  <- CHECK
+[kimse:person] noun · B2
+  gloss: a person, an individual
+  definition: herhangi bir insan, bir kişi
+  example: Bu işi yapacak bir kimse bulmak zor.
+  en: person   | alternatives: individual
+  de: Person   | alternatives: Mensch  <- CHECK
+
+## WORD: kimya
+[kimya:science_of_substances] noun · B1
+  gloss: the science that studies substances and how they react
+  definition: maddelerin yapısını, özelliklerini ve birbirleriyle nasıl değiştiğini inceleyen bilim dalı
+  example: Kimya dersinde bugün ilginç bir deney yaptık.
+  en: chemistry
+  de: Chemie  <- CHECK
+
+## WORD: kimyager
+[kimyager:chemist_scientist] noun · B1
+  gloss: a scientist who studies chemistry
+  definition: maddelerin yapısını ve değişimini inceleyen bilim insanı
+  example: Kimyager laboratuvarda yeni bir maddeyi inceliyor.
+  en: chemist
+  de: Chemiker  <- CHECK
+
+## WORD: kimyasal
+[kimyasal:chemical_substance] adjective · A2
+  gloss: relating to chemistry or made by chemical processes
+  definition: maddelerin yapısıyla ilgili veya özel işlemlerle üretilmiş
+  example: Bu temizlik ürünü güçlü kimyasal maddeler içeriyor.
+  en: chemical
+  de: chemisch  <- CHECK
+
+## WORD: kin
+[kin:hatred_grudge] noun · B2
+  gloss: a strong feeling of hatred or resentment toward someone
+  definition: birine karşı uzun süre taşınan güçlü öfke ve düşmanlık duygusu
+  example: Aradan yıllar geçse de ona kin besliyordu.
+  en: resentment   | alternatives: hatred / grudge
+  de: Groll   | alternatives: Hass  <- CHECK
+
+## WORD: kinaye
+[kinaye:indirect_allusion] noun · C1
+  gloss: an indirect reference or remark that hints at something
+  definition: bir şeyi doğrudan söylemeden dolaylı olarak ima etme
+  example: Konuşmasındaki kinaye herkesi güldürdü.
+  en: allusion   | alternatives: innuendo
+  de: Anspielung   | alternatives: Andeutung  <- CHECK
+
+## WORD: kindar
+[kindar:spiteful] adjective · C1
+  gloss: holding a grudge and wanting to harm someone who wronged you
+  definition: kendisine kötülük yapana zarar vermek isteyen, öç duygusu taşıyan
+  example: Yıllar geçmesine rağmen o kindar adam onu affetmedi.
+  en: spiteful   | alternatives: vindictive / resentful
+  de: rachsüchtig   | alternatives: nachtragend  <- CHECK
+
+## WORD: kinetik
+[kinetik:relating_to_motion] adjective · C1
+  gloss: relating to movement or motion
+  definition: hareketle ve hareketin özellikleriyle ilgili olan
+  example: Fizik dersinde kinetik enerji konusunu işledik.
+  en: kinetic
+  de: kinetisch  <- CHECK
+
+## WORD: kip
+[kip:grammatical_mood] noun · B1
+  gloss: a verb form showing attitude such as indicative or subjunctive
+  definition: fiilin zamanını ya da dilek, emir gibi anlamını gösteren biçim
+  example: Öğretmen derste dilek kipi konusunu anlattı.
+  en: mood
+  de: Modus  <- CHECK
+
+## WORD: kir
+[kir:dirt_grime] noun · B1
+  gloss: dirt, filth on a surface or body
+  definition: bir yüzeyde veya bedende biriken pis madde
+  example: Banyodan sonra küvetin içinde çok kir kaldı.
+  en: dirt   | alternatives: grime / filth
+  de: Schmutz   | alternatives: Dreck  <- CHECK
+
+## WORD: kira
+[kira:rent_payment] noun · A2
+  gloss: money paid regularly to use a house or land
+  definition: bir evi ya da araziyi kullanmak için düzenli olarak ödenen para
+  example: Ev sahibine her ay kira ödememiz gerekiyor.
+  en: rent
+  de: Miete  <- CHECK
+
+## WORD: kiralamak
+[kiralamak:rent_hire] verb · A2
+  gloss: to pay money to use something temporarily
+  definition: bir şeyi bir süre kullanmak için para vermek
+  example: Tatil için küçük bir ev kiraladık.
+  en: to rent   | alternatives: to hire
+  de: mieten  <- CHECK
+
+## WORD: kiraz
+[kiraz:cherry_fruit] noun · A1
+  gloss: small round red fruit with a stone inside
+  definition: içinde sert bir çekirdek olan küçük, yuvarlak ve kırmızı meyve
+  example: Pazardan bir kilo kiraz aldım.
+  en: cherry
+  de: Kirsche  <- CHECK
+
+## WORD: kiremit
+[kiremit:roof_tile] noun · B2
+  gloss: a flat piece of baked clay used to cover roofs
+  definition: çatıları örtmek için kullanılan pişmiş toprak parça
+  example: Fırtınadan sonra çatıdaki birkaç kiremit kırılmıştı.
+  en: roof tile
+  de: Dachziegel  <- CHECK
+
+## WORD: kireç
+[kireç:lime_substance] noun · B1
+  gloss: white mineral material used in building, farming, or coating walls
+  definition: duvarları kaplamak veya toprağı iyileştirmek için kullanılan beyaz mineral madde
+  example: Usta, duvarları boyamadan önce kireç sürdü.
+  en: lime
+  de: Kalk  <- CHECK
+[kireç:mineral_deposit] noun · A2
+  gloss: hard mineral deposits that build up in kettles, pipes, and similar places
+  definition: suda kalan beyaz, sert tortu
+  example: Çaydanlığın içinde kalın bir kireç tabakası var.
+  en: limescale
+  de: Kalk  <- CHECK
+
+## WORD: kiriş
+[kiriş:beam_construction] noun · B2
+  gloss: a long strong piece supporting a structure
+  definition: bir yapıyı taşımak için kullanılan uzun ve sağlam ahşap ya da metal parça
+  example: İşçiler çatıya yeni bir kiriş yerleştirdi.
+  en: beam
+  de: Balken   | alternatives: Träger  <- CHECK
+[kiriş:tendon_anatomy] noun · B2
+  gloss: a tough cord connecting muscle to bone
+  definition: kası kemiğe bağlayan sert, dayanıklı bağ dokusu
+  example: Doktor, ayağımdaki kirişin zorlanmış olduğunu söyledi.
+  en: tendon
+  de: Sehne  <- CHECK
+
+## WORD: kirlenme
+[kirlenme:becoming_dirty] noun · A2
+  gloss: the state or process of becoming dirty or soiled
+  definition: bir yüzeyin temizliğini yitirme durumu
+  example: Yağmurdan sonra duvarlarda kirlenme başladı.
+  en: dirtiness   | alternatives: soiling
+  de: Verschmutzung   | alternatives: Schmutzigwerden  <- CHECK
+[kirlenme:pollution] noun · B1
+  gloss: contamination of the environment, water or air
+  definition: hava, su veya toprağın zararlı maddelerle bozulması
+  example: Fabrika atıkları nehirde ciddi kirlenmeye yol açtı.
+  en: pollution   | alternatives: contamination
+  de: Verschmutzung   | alternatives: Umweltverschmutzung  <- CHECK
+
+## WORD: kirletmek
+[kirletmek:make_dirty] verb · A2
+  gloss: to make something dirty or unclean
+  definition: bir şeyi temiz olmaktan çıkarmak
+  example: Çocuklar yeni halıyı çamurlu ayakkabılarıyla kirletti.
+  en: to dirty   | alternatives: to soil
+  de: verschmutzen   | alternatives: beschmutzen / schmutzig machen  <- CHECK
+[kirletmek:pollute] verb · B1
+  gloss: to contaminate the environment with harmful substances
+  definition: hava, su veya toprağa zararlı maddeler karıştırarak doğaya zarar vermek
+  example: Fabrikalar nehri zehirli atıklarla kirletiyor.
+  en: to pollute   | alternatives: to contaminate
+  de: verschmutzen   | alternatives: verunreinigen  <- CHECK
+
+## WORD: kirli
+[kirli:not_clean] adjective · A1
+  gloss: covered with dirt; not clean
+  definition: üzerinde toz, leke veya pislik olan
+  example: Kirli tabakları mutfakta yıkadım.
+  en: dirty   | alternatives: unclean
+  de: schmutzig   | alternatives: dreckig  <- CHECK
+[kirli:dishonest] adjective · B2
+  gloss: dishonest or unfair, of actions or dealings
+  definition: doğru ve adil olmayan, çıkar sağlamak için yapılan
+  example: Bu anlaşmada kirli oyunlar döndüğünü herkes biliyordu.
+  en: dirty   | alternatives: underhand
+  de: unfair   | alternatives: schmutzig  <- CHECK
+
+## WORD: kirlilik
+[kirlilik:pollution] noun · A2
+  gloss: harmful contamination of air, water or environment
+  definition: havanın, suyun veya çevrenin zararlı maddelerle bozulmuş durumu
+  example: Bu şehirde kirlilik her yıl artıyor.
+  en: pollution
+  de: Umweltverschmutzung   | alternatives: Verschmutzung  <- CHECK
+[kirlilik:dirtiness] noun · B1
+  gloss: the state of being dirty
+  definition: temiz olmama durumu
+  example: Mutfaktaki kirlilik misafirleri rahatsız etti.
+  en: dirtiness
+  de: Schmutz   | alternatives: Verschmutzung / Unsauberkeit  <- CHECK
+
+## WORD: kirpi
+[kirpi:hedgehog] noun · B1
+  gloss: a small animal with a spiny back
+  definition: sırtında sert ve sivri tüyleri olan küçük bir hayvan
+  example: Bahçede bir kirpi görünce sessizce uzaklaştık.
+  en: hedgehog
+  de: Igel  <- CHECK
+
+## WORD: kirpik
+[kirpik:eyelash] noun · B2
+  gloss: one of the short hairs growing on the edge of the eyelid
+  definition: göz kapağının kenarında çıkan kısa kıllardan her biri
+  example: Maskara sürerken bir kirpiğim gözüme kaçtı.
+  en: eyelash
+  de: Wimper  <- CHECK
+
+## WORD: kist
+[kist:medical_cyst] noun · C1
+  gloss: a fluid-filled sac or growth in the body
+  definition: vücudun içinde oluşan, sıvı dolu küçük kese
+  example: Doktor, kistin büyüyüp büyümediğini kontrol etti.
+  en: cyst
+  de: Zyste  <- CHECK
+
+## WORD: kitabe
+[kitabe:inscription] noun · B1
+  gloss: text carved or written on a stone or building
+  definition: taşa veya bir yapıya kazınmış yazı
+  example: Caminin girişindeki kitabeyi okumaya çalıştık.
+  en: inscription
+  de: Inschrift   | alternatives: Aufschrift  <- CHECK
+
+## WORD: kitabevi
+[kitabevi:bookshop] noun · A1
+  gloss: a shop where books are sold
+  definition: okunacak eserlerin satıldığı yer
+  example: Yeni romanı mahalledeki kitabevinden aldım.
+  en: bookstore   | alternatives: bookshop
+  de: Buchhandlung   | alternatives: Buchladen  <- CHECK
+
+## WORD: kitap
+[kitap:book_object] noun · A1
+  gloss: a set of printed pages bound together for reading
+  definition: okumak için bir araya getirilmiş basılı sayfalar
+  example: Her akşam yatmadan önce bir kitap okurum.
+  en: book
+  de: Buch  <- CHECK
+
+## WORD: kitaplık
+[kitaplık:bookcase] noun · A2
+  gloss: a piece of furniture with shelves for holding books
+  definition: basılı eserleri düzenli biçimde yerleştirmek için rafları olan mobilya
+  example: Yeni kitaplığı salondaki boş duvara koyduk.
+  en: bookcase   | alternatives: bookshelf
+  de: Bücherregal  <- CHECK
+[kitaplık:library_collection] noun · B1
+  gloss: a collection of books, or a place where books are kept
+  definition: okunmak veya araştırılmak üzere bir arada tutulan basılı eserler
+  example: Okulun kitaplığına yeni eserler eklendi.
+  en: library   | alternatives: book collection
+  de: Bibliothek   | alternatives: Bücherei / Büchersammlung  <- CHECK
+
+## WORD: kitapçı
+[kitapçı:bookshop] noun · A1
+  gloss: a shop that sells books
+  definition: basılı eserlerin satıldığı dükkân
+  example: Dün kitapçıdan bir roman aldım.
+  en: bookshop   | alternatives: bookstore
+  de: Buchhandlung   | alternatives: Buchladen  <- CHECK
+[kitapçı:bookseller] noun · B1
+  gloss: a person who sells books
+  definition: basılı yayınları insanlara satan kişi
+  example: Kitapçı bana yeni çıkan romanı önerdi.
+  en: bookseller
+  de: Buchhändler  <- CHECK
+
+## WORD: kitle
+[kitle:mass_group_of_people] noun · B1
+  gloss: a large amount or group of people or material considered together
+  definition: bir arada düşünülen çok sayıdaki insan veya madde
+  example: Kitle, meydanda sessizce bekliyordu.
+  en: mass   | alternatives: crowd
+  de: Menschenmenge   | alternatives: Masse  <- CHECK
+[kitle:audience_group] noun · B1
+  gloss: a group of people sharing an interest or addressed by media
+  definition: bir konuyla ilgilenen veya bir yayına ulaşan insan topluluğu
+  example: Bu dizinin geniş bir izleyici kitlesi var.
+  en: audience   | alternatives: following / viewership
+  de: Publikum   | alternatives: Zielgruppe  <- CHECK
+
+## WORD: kivi
+[kivi:kiwi_fruit] noun · A2
+  gloss: small brown fuzzy fruit with green flesh
+  definition: kahverengi tüylü kabuğu olan, içi yeşil küçük bir meyve
+  example: Kahvaltıda bir kivi soyup yedim.
+  en: kiwi
+  de: Kiwi  <- CHECK
+
+## WORD: kişi
+[kişi:person_individual] noun · A1
+  gloss: a human being, an individual
+  definition: bir insan, tek bir birey
+  example: Bu odada kaç kişi var?
+  en: person   | alternatives: individual
+  de: Person   | alternatives: Mensch  <- CHECK
+
+## WORD: kişilik
+[kişilik:personality_character] noun · A2
+  gloss: the qualities and character of a person
+  definition: bir insanın davranışlarını ve duygularını belirleyen özelliklerin bütünü
+  example: Kardeşimin çok güçlü bir kişiliği var.
+  en: personality   | alternatives: character
+  de: Persönlichkeit   | alternatives: Charakter  <- CHECK
+[kişilik:person_individual] noun · B2
+  gloss: a person, especially a notable or respected one
+  definition: toplumda saygı gören, tanınmış kimse
+  example: Toplantıya ülkenin önemli kişilikleri katıldı.
+  en: figure   | alternatives: personality
+  de: Persönlichkeit  <- CHECK
+[kişilik:capacity] noun · A2
+  gloss: the number of people a place or vehicle can hold
+  definition: bir yerin veya aracın alabileceği insan sayısı
+  example: Bu salon yüz elli kişilik.
+  en: capacity
+  de: Fassungsvermögen   | alternatives: Kapazität  <- CHECK
+
+## WORD: kişisel
+[kişisel:personal_private] adjective · B1
+  gloss: belonging to or relating to one particular person; private
+  definition: yalnızca sahibini ilgilendiren, başkalarına açık olmayan
+  example: Bu mektup tamamen kişisel, lütfen kimseye gösterme.
+  en: personal   | alternatives: private
+  de: persönlich   | alternatives: privat  <- CHECK
+
+## WORD: kişnemek
+[kişnemek:horse_neigh] verb · B1
+  gloss: to make the loud cry of a horse
+  definition: at gibi yüksek ve keskin bir ses çıkarmak
+  example: Ahırdaki at, sahibini görünce sevinçle kişnedi.
+  en: to neigh
+  de: wiehern  <- CHECK
+
+## WORD: kişniş
+[kişniş:coriander_plant] noun · C1
+  gloss: an aromatic herb whose leaves and seeds are used in cooking
+  definition: yemeklere tat vermek için kullanılan, hoş kokulu bir bitki
+  example: Bu çorbaya biraz kişniş ekleyince tadı çok güzelleşti.
+  en: coriander   | alternatives: cilantro
+  de: Koriander  <- CHECK
+
+## WORD: klarnet
+[klarnet:musical_instrument] noun · B1
+  gloss: a woodwind musical instrument played by blowing
+  definition: ağızla üflenerek çalınan, tahtadan yapılmış bir müzik aleti
+  example: Okul orkestrasında klarnet çalmayı öğreniyorum.
+  en: clarinet
+  de: Klarinette  <- CHECK
+
+## WORD: klasik
+[klasik:traditional_standard] adjective · A2
+  gloss: following long-established tradition or standard style
+  definition: uzun zamandır değişmeyen, alışılmış tarza uygun olan
+  example: Düğün için klasik bir elbise seçtim.
+  en: classic   | alternatives: traditional
+  de: klassisch  <- CHECK
+[klasik:typical_usual] adjective · B1
+  gloss: usual or predictable because it is familiar or conventional
+  definition: çok bilinen ve sık görülen, bu yüzden şaşırtıcı olmayan
+  example: Yine klasik bir pazartesi sabahı yaşadık.
+  en: typical   | alternatives: usual / predictable
+  de: typisch   | alternatives: klassisch  <- CHECK
+
+## WORD: klasör
+[klasör:folder_for_documents] noun · A2
+  gloss: a folded cover for holding papers or documents
+  definition: kâğıt ve belgeleri içinde saklamak için kullanılan katlanmış kapak
+  example: Belgelerim için yeni bir klasör aldım.
+  en: folder
+  de: Mappe  <- CHECK
+
+## WORD: klima
+[klima:air_conditioner] noun · A2
+  gloss: a machine that cools and dries the air in a room
+  definition: bir odanın havasını soğutan ve kuru tutan makine
+  example: Sıcakta çok bunaldık, klimayı açalım.
+  en: air conditioner
+  de: Klimaanlage   | alternatives: Klimagerät  <- CHECK
+
+## WORD: klinik
+[klinik:medical_facility] noun · B1
+  gloss: a place where patients receive medical advice or treatment
+  definition: hastaların doktordan bilgi aldığı veya tedavi gördüğü sağlık merkezi
+  example: Kontrol için bugün kliniğe erken geldim.
+  en: clinic
+  de: Klinik  <- CHECK
+[klinik:clinical_medical] adjective · B2
+  gloss: relating to the examination and treatment of patients
+  definition: hastaların muayenesi ve tedavisiyle ilgili olan
+  example: Doktor, klinik bulguları dikkatle inceledi.
+  en: clinical
+  de: klinisch  <- CHECK
+
+## WORD: klip
+[klip:music_video] noun · B1
+  gloss: a short film made to accompany a song
+  definition: bir şarkıya eşlik etmesi için hazırlanan kısa film
+  example: Yeni şarkının klibi dün akşam yayınlandı.
+  en: music video
+  de: Musikvideo  <- CHECK
+[klip:short_video_clip] noun · B1
+  gloss: a short excerpt of film or video
+  definition: bir filmden veya videodan alınan kısa bölüm
+  example: Bu klibi sınıfta birlikte izledik.
+  en: clip   | alternatives: video clip
+  de: Clip  <- CHECK
+
+## WORD: klişe
+[klişe:cliche_idea] noun · B2
+  gloss: an overused idea or phrase that is no longer original
+  definition: çok sık kullanıldığı için yeni ve özgün gelmeyen düşünce veya söz
+  example: Bu film, klişelerden uzak durmayı başarıyor.
+  en: cliché   | alternatives: platitude
+  de: Klischee   | alternatives: Gemeinplatz  <- CHECK
+[klişe:stereotyped] adjective · B2
+  gloss: overused and lacking originality, like a stereotype
+  definition: çok sık kullanıldığı için artık özgünlüğünü yitirmiş
+  example: Filmin sonu gerçekten çok klişeydi.
+  en: clichéd   | alternatives: hackneyed / trite / formulaic
+  de: klischeehaft  <- CHECK
+
+## WORD: klon
+[klon:genetic_copy] noun · B2
+  gloss: an organism or cell copied genetically from another
+  definition: başka bir canlıdan genetik olarak kopyalanan canlı
+  example: Bilim insanları bu koyunun bir klonunu üretti.
+  en: clone
+  de: Klon  <- CHECK
+
+## WORD: klonlamak
+[klonlamak:make_exact_copy] verb · B2
+  gloss: to make an exact genetic or digital copy of something
+  definition: bir şeyin tıpatıp aynısını yapmak veya üretmek
+  example: Bilim insanları bu koyunu başarıyla klonlamak istiyor.
+  en: to clone
+  de: klonen  <- CHECK
+
+## WORD: klor
+[klor:chemical_element] noun · B2
+  gloss: the chemical element used to disinfect water and in bleach
+  definition: suyu temizlemede ve çamaşır suyu yapımında kullanılan sarı-yeşil gaz
+  example: Havuzdaki klor miktarını düzenli olarak ölçüyorlar.
+  en: chlorine
+  de: Chlor  <- CHECK
+
+## WORD: klorür
+[klorür:chloride_compound] noun · B2
+  gloss: a chemical compound of chlorine with another element
+  definition: sarı-yeşil gaz hâlindeki elementle başka bir elementin oluşturduğu bileşik
+  example: Sodyum klorür, yemek tuzunun kimyasal adıdır.
+  en: chloride
+  de: Chlorid  <- CHECK
+
+## WORD: klostrofobi
+[klostrofobi:fear_of_enclosed_spaces] noun · B2
+  gloss: an extreme fear of being in small closed spaces
+  definition: küçük ve kapalı yerlerde bulunmaktan duyulan aşırı korku
+  example: Asansöre binmek istemedi çünkü klostrofobisi vardı.
+  en: claustrophobia
+  de: Klaustrophobie   | alternatives: Platzangst  <- CHECK
+
+## WORD: klozet
+[klozet:toilet_fixture] noun · A2
+  gloss: a fixed bowl with a seat used as a toilet
+  definition: tuvalet ihtiyacı için kullanılan, oturaklı sabit bir araç
+  example: Banyodaki klozetin kapağı açık kalmış.
+  en: toilet
+  de: Toilette   | alternatives: WC  <- CHECK
+
+## WORD: koala
+[koala:koala_animal] noun · B2
+  gloss: a small grey Australian animal that lives in trees
+  definition: ağaçlarda yaşayan, Avustralya'ya özgü küçük gri bir hayvan
+  example: Çocuklar hayvanat bahçesinde bir koala gördüler.
+  en: koala
+  de: Koala  <- CHECK
+
+## WORD: koalisyon
+[koalisyon:political_alliance] noun · B2
+  gloss: a government formed by two or more parties working together
+  definition: ülkeyi yönetmek için birden fazla siyasi partinin birlikte kurduğu hükümet
+  example: Seçimden sonra iki parti koalisyon kurdu.
+  en: coalition
+  de: Koalition  <- CHECK
+
+## WORD: kobalt
+[kobalt:chemical_element] noun · C1
+  gloss: a hard silver-white metal used in alloys and blue pigments
+  definition: sert, gümüşi beyaz renkli bir kimyasal element
+  example: Bu boyanın mavi rengi kobalttan geliyor.
+  en: cobalt
+  de: Kobalt  <- CHECK
+
+## WORD: kobay
+[kobay:guinea_pig_animal] noun · B2
+  gloss: a small rodent kept as a pet or used in experiments
+  definition: evde beslenen ya da araştırmalarda kullanılan küçük bir kemirgen
+  example: Çocuklar kobay için taze sebze getirdi.
+  en: guinea pig
+  de: Meerschweinchen  <- CHECK
+[kobay:test_subject] noun · B2
+  gloss: a person used as a subject for experiments or tests
+  definition: bir yöntemin etkisini görmek için üzerinde deneme yapılan kişi
+  example: Yeni ilacı denemek için kobay olmayı kabul etti.
+  en: guinea pig   | alternatives: test subject
+  de: Versuchsperson   | alternatives: Versuchskaninchen / Testperson  <- CHECK
+
+## WORD: kobra
+[kobra:cobra_snake] noun · B2
+  gloss: a large venomous snake that spreads a hood around its neck
+  definition: tehlike anında boynunun çevresindeki deriyi açan büyük ve zehirli yılan
+  example: Belgeselde kobra, aniden başını kaldırdı.
+  en: cobra
+  de: Kobra  <- CHECK
+
+## WORD: koca
+[koca:husband] noun · A1
+  gloss: a married man, the male partner in a marriage
+  definition: bir kadının evlendiği erkek
+  example: Kocam her akşam eve erken gelir.
+  en: husband
+  de: Ehemann   | alternatives: Mann  <- CHECK
+[koca:huge_large] adjective · A1
+  gloss: very big in size or amount
+  definition: çok büyük ölçüde olan
+  example: Koca bir pasta yaptık.
+  en: huge
+  de: riesig   | alternatives: gewaltig  <- CHECK
+
+## WORD: kocakarı
+[kocakarı:old_woman] noun · B2
+  gloss: an old woman, often used slightingly
+  definition: yaşı çok ilerlemiş kadın; bu söz bazen küçümsemek için kullanılır
+  example: Komşular, pazardan dönen kocakarıya yardım etti.
+  en: old woman
+  de: Alte   | alternatives: alte Frau  <- CHECK
+
+## WORD: kocaman
+[kocaman:very_large] adjective · A2
+  gloss: extremely big in size
+  definition: normalden çok daha büyük olan
+  example: Bahçede kocaman bir ağaç var.
+  en: huge   | alternatives: enormous
+  de: riesig   | alternatives: sehr groß  <- CHECK
+
+## WORD: kod
+[kod:code_system] noun · A2
+  gloss: a system of symbols or rules used to represent information
+  definition: bilgiyi göstermek için kullanılan işaretler veya kurallar sistemi
+  example: Bu kutunun üstündeki kodu okumak zor.
+  en: code
+  de: Code  <- CHECK
+
+## WORD: kodaman
+[kodaman:big_shot] noun · B2
+  gloss: an important, powerful or wealthy person
+  definition: çok güçlü, zengin ya da önemli kişi
+  example: Yemekte şehrin kodamanları da vardı.
+  en: big shot
+  de: hohes Tier   | alternatives: Bonze / VIP  <- CHECK
+
+## WORD: kodlamak
+[kodlamak:encode] verb · B1
+  gloss: to convert information into a coded or digital form
+  definition: bilgiyi özel işaretlere veya bilgisayarın anlayacağı biçime çevirmek
+  example: Güvenlik için dosyadaki bilgileri kodladık.
+  en: to encode   | alternatives: to encrypt
+  de: kodieren   | alternatives: verschlüsseln  <- CHECK
+[kodlamak:program] verb · B1
+  gloss: to write instructions for a computer in a programming language
+  definition: bilgisayarın anlayacağı biçimde komutlar hazırlamak
+  example: Bu oyunu tek başıma kodlamak istiyorum.
+  en: to code   | alternatives: to program
+  de: programmieren   | alternatives: codieren  <- CHECK
+
+## WORD: koka
+[koka:coca_plant] noun · C1
+  gloss: the South American plant whose leaves are used to make cocaine
+  definition: yaprakları uyuşturucu yapımında kullanılan Güney Amerika bitkisi
+  example: And Dağları'nda koka yetiştiren çiftçiler vardır.
+  en: coca
+  de: Koka   | alternatives: Kokastrauch / Kokapflanze  <- CHECK
+
+## WORD: kokarca
+[kokarca:skunk_animal] noun · C1
+  gloss: a small black-and-white animal that sprays a bad smell
+  definition: siyah beyaz tüylü, kendini kötü kokuyla savunan küçük bir hayvan
+  example: Bahçede bir kokarca görünce hemen içeri kaçtık.
+  en: skunk
+  de: Stinktier  <- CHECK
+
+## WORD: koklamak
+[koklamak:smell_sniff] verb · A2
+  gloss: to smell something by breathing in through the nose
+  definition: havayı burundan içeri çekerek uçucu maddeleri algılamak
+  example: Çiçekleri koklamak çok hoşuma gidiyor.
+  en: to smell   | alternatives: to sniff
+  de: riechen   | alternatives: schnuppern  <- CHECK
+
+## WORD: kokmak
+[kokmak:emit_smell] verb · B1
+  gloss: to have or give off a smell, good or bad
+  definition: havaya burunla algılanabilen bir etki yaymak
+  example: Mutfaktan taze kahve kokuyor.
+  en: to smell
+  de: riechen   | alternatives: duften  <- CHECK
+[kokmak:stink] verb · B1
+  gloss: to smell bad, to have a bad odour
+  definition: çevresine kötü bir rayiha yaymak
+  example: Çöpler birkaç gün bekleyince fena kokmaya başladı.
+  en: to stink
+  de: stinken  <- CHECK
+
+## WORD: kokpit
+[kokpit:aircraft_cockpit] noun · B2
+  gloss: the area where the pilot sits in an aircraft
+  definition: uçağı kullanan kişinin oturup uçuşu yönettiği bölüm
+  example: Pilot, kalkıştan önce kokpitte bütün göstergeleri kontrol etti.
+  en: cockpit   | alternatives: flight deck
+  de: Cockpit  <- CHECK
+
+## WORD: kokteyl
+[kokteyl:mixed_drink] noun · B2
+  gloss: an alcoholic drink made by mixing several drinks
+  definition: alkollü içkilerin karıştırılmasıyla hazırlanan içecek
+  example: Şarap tadımından sonra bize birer kokteyl ikram ettiler.
+  en: cocktail
+  de: Cocktail  <- CHECK
+[kokteyl:mixture] noun · B2
+  gloss: a mixture of different things, e.g. of medicines or foods
+  definition: farklı maddelerin bir araya getirilmesiyle oluşan karışım
+  example: Doktor ilaç kokteylini değiştirmemi önerdi.
+  en: cocktail   | alternatives: mixture
+  de: Mischung   | alternatives: Mix  <- CHECK
+
+## WORD: koku
+[koku:smell_odour] noun · A1
+  gloss: a quality perceived by the nose; a smell or odour
+  definition: burnunla fark ettiğin bir şeyin havadaki özelliği
+  example: Mutfaktan güzel bir koku geliyor.
+  en: smell   | alternatives: scent / odor
+  de: Geruch   | alternatives: Duft  <- CHECK
+
+## WORD: koku almak
+[koku almak:perceive_smell] verb · A2
+  gloss: to notice or detect something by smelling it
+  definition: burnuyla bir şeyin varlığını fark etmek
+  example: Mutfaktan gelen güzel kokuyu hemen aldım.
+  en: to smell
+  de: riechen  <- CHECK
+
+## WORD: kol
+[kol:arm_body_part] noun · A1
+  gloss: the upper limb of the body, from shoulder to hand
+  definition: omuzdan ele kadar uzanan vücut bölümü
+  example: Kolum ağrıyor, bugün ağır çanta taşımayacağım.
+  en: arm
+  de: Arm  <- CHECK
+[kol:sleeve_of_garment] noun · A2
+  gloss: the part of a garment that covers the arm
+  definition: giysinin omuzdan bileğe uzanan kumaş bölümü
+  example: Gömleğinin kolunu biraz kıvırdı.
+  en: sleeve
+  de: Ärmel  <- CHECK
+[kol:branch_of_organization] noun · B2
+  gloss: a division or branch of an organization or system
+  definition: bir kurumun belirli bir alanda çalışan alt birimi
+  example: Üniversitenin öğrenci kolu bu etkinliği düzenledi.
+  en: branch   | alternatives: division
+  de: Zweig   | alternatives: Abteilung  <- CHECK
+
+## WORD: kol saati
+[kol saati:wristwatch] noun · A2
+  gloss: a small clock worn on a strap around the wrist
+  definition: bileğe takılan, zamanı gösteren küçük araç
+  example: Babam kol saatini her gün takıyor.
+  en: watch   | alternatives: wristwatch
+  de: Armbanduhr  <- CHECK
+
+## WORD: kola
+[kola:soft_drink_cola] noun · A1
+  gloss: a sweet brown fizzy drink flavoured with cola
+  definition: kendine özgü aroması olan, koyu renkli, gazlı ve tatlı bir içecek
+  example: Yemekten sonra bir bardak kola içtim.
+  en: cola
+  de: Cola  <- CHECK
+
+## WORD: kolay
+[kolay:not_difficult] adjective · A1
+  gloss: not difficult, requiring little effort
+  definition: çaba göstermeden yapılabilen, güçlük çıkarmayan
+  example: Bu sorular çok kolay, hemen çözebilirim.
+  en: easy
+  de: einfach   | alternatives: leicht  <- CHECK
+[kolay:easily] adverb · A1
+  gloss: in an easy way, without difficulty
+  definition: zorlanmadan, fazla çaba harcamadan
+  example: Soruları bu yöntemle kolay çözdüm.
+  en: easily
+  de: leicht   | alternatives: mühelos  <- CHECK
+
+## WORD: kolayca
+[kolayca:easily] adverb · A2
+  gloss: in an easy way, without difficulty
+  definition: zorluk çekmeden, rahat bir biçimde
+  example: Bu programla ödevimi kolayca bitirdim.
+  en: easily
+  de: leicht  <- CHECK
+
+## WORD: kolaylık
+[kolaylık:ease_simplicity] noun · A2
+  gloss: the quality of being easy to do or understand
+  definition: bir işi yapmanın veya bir şeyi anlamanın zor olmama durumu
+  example: Bu sorunun kolaylığı beni şaşırttı.
+  en: ease   | alternatives: simplicity
+  de: Einfachheit   | alternatives: Leichtigkeit  <- CHECK
+[kolaylık:convenience_help] noun · B1
+  gloss: a helpful act or convenience offered to someone
+  definition: birine yapılan yardım veya sağlanan rahatlık
+  example: Taşınırken bize büyük kolaylık sağladı.
+  en: convenience   | alternatives: ease / help
+  de: Hilfe   | alternatives: Erleichterung  <- CHECK
+
+## WORD: kolaylıkla
+[kolaylıkla:easily_without_difficulty] adverb · B1
+  gloss: in an easy way, without difficulty
+  definition: güç harcamadan, çaba göstermeden yapılan bir biçimde
+  example: Bu bulmacayı kolaylıkla on dakikada çözdüm.
+  en: easily   | alternatives: with ease / effortlessly
+  de: leicht   | alternatives: problemlos  <- CHECK
+
+## WORD: kolej
+[kolej:school_college] noun · B1
+  gloss: a private secondary school, often foreign-language or religious
+  definition: özel bir kurum tarafından işletilen ortaöğretim okulu
+  example: Kardeşim bu yıl kolej sınavına girecek.
+  en: private school
+  de: Privatschule  <- CHECK
+
+## WORD: koleksiyon
+[koleksiyon:collection_set] noun · A2
+  gloss: a group of similar objects gathered and kept together
+  definition: bir araya getirilip saklanan benzer nesneler grubu
+  example: Dedem eski paralardan büyük bir koleksiyon yapmış.
+  en: collection
+  de: Sammlung  <- CHECK
+
+## WORD: kolektif
+[kolektif:shared_group] adjective · C1
+  gloss: done or shared by a group of people together
+  definition: bir grup insanın birlikte yaptığı veya paylaştığı
+  example: Bu karar, kolektif bir çalışmanın sonucuydu.
+  en: collective   | alternatives: joint
+  de: gemeinsam   | alternatives: kollektiv / gemeinschaftlich  <- CHECK
+
+## WORD: kolera
+[kolera:disease_cholera] noun · B2
+  gloss: a serious infectious disease causing severe diarrhoea
+  definition: kirli su veya yiyeceklerle bulaşan, şiddetli ishale yol açan ağır bir hastalık
+  example: Kolera salgını nedeniyle köyde temiz su dağıtıldı.
+  en: cholera
+  de: Cholera  <- CHECK
+
+## WORD: kolesterol
+[kolesterol:blood_fat] noun · B2
+  gloss: a fatty substance in the blood and body
+  definition: kanda ve vücut hücrelerinde bulunan yağ türündeki madde
+  example: Doktor, kan tahlilinde kolesterol değerimin yüksek olduğunu söyledi.
+  en: cholesterol
+  de: Cholesterin  <- CHECK
+
+## WORD: koli
+[koli:parcel_package] noun · B1
+  gloss: a package or container used for packing, carrying, or sending goods
+  definition: eşyaları içine koyup taşımaya veya göndermeye yarayan kap
+  example: Kargocu ağır koliyi kapıya bıraktı.
+  en: package   | alternatives: parcel / box
+  de: Paket   | alternatives: Karton  <- CHECK
+
+## WORD: kollamak
+[kollamak:protect_guard] verb · B2
+  gloss: to protect or guard someone or something
+  definition: birini ya da bir şeyi tehlikeden uzak tutmak
+  example: Gece boyunca çocukları dikkatle kolladı.
+  en: to guard   | alternatives: to protect / to watch over
+  de: beschützen   | alternatives: bewachen / behüten  <- CHECK
+
+## WORD: kolon
+[kolon:building_column] noun · B2
+  gloss: a vertical structural support in a building
+  definition: bir yapıyı ayakta tutan dikey destek
+  example: Bu binanın kolonları çok sağlam görünüyor.
+  en: column   | alternatives: pillar
+  de: Säule   | alternatives: Stütze  <- CHECK
+[kolon:anatomy_colon] noun · B2
+  gloss: the large intestine, part of the digestive system
+  definition: sindirim sisteminde, ince bağırsaktan sonra gelen kalın bağırsak bölümü
+  example: Doktor, kolon sağlığını korumak için düzenli kontroller önerdi.
+  en: colon
+  de: Dickdarm  <- CHECK
+
+## WORD: koloni
+[koloni:settlement_territory] noun · B1
+  gloss: a territory settled and controlled by another country
+  definition: başka bir ülkenin yönetip yerleştiği toprak parçası
+  example: Bu ada uzun yıllar bir koloni olarak yönetildi.
+  en: colony
+  de: Kolonie  <- CHECK
+
+## WORD: kolonya
+[kolonya:cologne] noun · A2
+  gloss: a light perfumed liquid used on the skin, often after shaving or washing hands
+  definition: hafif kokulu, genellikle ellere ve yüze sürülen sıvı
+  example: Misafirlere kapıda kolonya ikram ettik.
+  en: cologne   | alternatives: eau de cologne
+  de: Kölnisch Wasser   | alternatives: Eau de Cologne  <- CHECK
+
+## WORD: koltuk
+[koltuk:armchair_seat] noun · A1
+  gloss: a comfortable chair with a back and arms for one person
+  definition: arkalığı ve kolları olan, tek kişilik rahat bir oturma eşyası
+  example: Dedem her akşam koltukta oturup gazete okur.
+  en: armchair
+  de: Sessel  <- CHECK
+[koltuk:seat_in_vehicle] noun · A1
+  gloss: a seat in a bus, train, car or theatre
+  definition: otobüste, trende veya arabada oturulan yer
+  example: Otobüste boş bir koltuk buldum.
+  en: seat
+  de: Sitz  <- CHECK
+
+## WORD: kolye
+[kolye:necklace] noun · A2
+  gloss: a piece of jewellery worn around the neck
+  definition: boyuna takılan süs eşyası
+  example: Bu kolyeyi doğum günümde annemden aldım.
+  en: necklace
+  de: Halskette   | alternatives: Kette  <- CHECK
+
+## WORD: koma
+[koma:medical_coma] noun · B2
+  gloss: a deep unconscious state caused by illness or injury
+  definition: hastalık ya da yaralanma nedeniyle kişinin uzun süre uyanamadığı durum
+  example: Doktorlar hastanın komadan çıkmasını bekliyor.
+  en: coma
+  de: Koma  <- CHECK
+
+## WORD: komando
+[komando:special_forces_soldier] noun · C1
+  gloss: a soldier trained for special commando operations
+  definition: özel ve zor askerî görevler için yetiştirilmiş asker
+  example: Komandolar gece yapılan tatbikata erkenden katıldı.
+  en: commando
+  de: Kommandosoldat  <- CHECK
+
+## WORD: kombinasyon
+[kombinasyon:combination_mix] noun · B1
+  gloss: a mixture or arrangement of different things together
+  definition: farklı şeylerin bir araya gelmesiyle oluşan düzen
+  example: Bu renklerin kombinasyonu odada güzel bir hava yaratıyor.
+  en: combination   | alternatives: mix / blend
+  de: Kombination   | alternatives: Mischung / Zusammenstellung  <- CHECK
+
+## WORD: kombine
+[kombine:combined_joint] adjective · B2
+  gloss: combined, joint; formed by joining several things together
+  definition: birden fazla parçanın birlikte kullanılmasıyla oluşan
+  example: Şirket, iki hizmeti kombine bir paket hâlinde sundu.
+  en: combined   | alternatives: joint
+  de: kombiniert  <- CHECK
+[kombine:season_ticket] noun · B2
+  gloss: a season ticket or combined pass for transport or events
+  definition: belirli bir dönem boyunca birçok kez kullanılabilen bilet
+  example: Bu kombine ile bütün maçlara girebilirsin.
+  en: season ticket   | alternatives: pass
+  de: Dauerkarte   | alternatives: Saisonkarte  <- CHECK
+
+## WORD: komedi
+[komedi:comedy_genre] noun · B1
+  gloss: a funny film, play or show meant to make people laugh
+  definition: insanları güldürmek için hazırlanan eğlenceli film, oyun veya gösteri türü
+  example: Dün akşam ailece güzel bir komedi izledik.
+  en: comedy
+  de: Komödie  <- CHECK
+
+## WORD: komedyen
+[komedyen:comedian] noun · B1
+  gloss: a person who performs comedy and makes people laugh
+  definition: sahnede insanları güldüren kişi
+  example: Komedyen sahnede çok komik şakalar yaptı.
+  en: comedian
+  de: Komiker   | alternatives: Komödiant  <- CHECK
+
+## WORD: komi
+[komi:waiter_assistant] noun · B2
+  gloss: a restaurant worker who assists waiters and clears tables
+  definition: restoranda garsonlara yardım eden ve boş tabakları toplayan çalışan
+  example: Komi, müşterilere su getirirken mutfağa da uğradı.
+  en: busser   | alternatives: busboy
+  de: Servicehilfe   | alternatives: Hilfskellner / Kellnerhilfe  <- CHECK
+
+## WORD: komik
+[komik:funny_amusing] adjective · A1
+  gloss: causing laughter; amusing or humorous
+  definition: gülmeye yol açan, eğlenceli olan
+  example: Arkadaşım çok komik fıkralar anlatıyor.
+  en: funny   | alternatives: amusing / humorous
+  de: lustig   | alternatives: komisch / witzig  <- CHECK
+
+## WORD: komiser
+[komiser:police_commissioner] noun · B2
+  gloss: a police officer with supervisory rank, often heading a station or unit
+  definition: poliste belirli bir birimin başında olan üst rütbeli görevli
+  example: Komiser, olayla ilgili bütün belgeleri tek tek inceledi.
+  en: inspector   | alternatives: police inspector / commissioner
+  de: Kommissar   | alternatives: Polizeikommissar  <- CHECK
+
+## WORD: komisyon
+[komisyon:committee] noun · B1
+  gloss: a group of people appointed to discuss, investigate, or decide something
+  definition: bir konuyu incelemek veya karar vermek için seçilen kişi grubu
+  example: Okul komisyonu yeni kuralları görüşmek için toplandı.
+  en: committee
+  de: Ausschuss   | alternatives: Kommission  <- CHECK
+[komisyon:commission_fee] noun · B1
+  gloss: money paid to an agent for arranging a sale or service
+  definition: bir satış veya hizmet için aracıya ödenen para
+  example: Emlakçı, satıştan yüzde beş komisyon aldı.
+  en: commission   | alternatives: fee
+  de: Provision  <- CHECK
+
+## WORD: komite
+[komite:committee] noun · A2
+  gloss: a group of people chosen to make decisions or organize something
+  definition: bir işi planlamak ya da karar vermek için seçilen kişilerden oluşan grup
+  example: Komite toplantısı yarın saat üçte başlayacak.
+  en: committee
+  de: Komitee   | alternatives: Ausschuss  <- CHECK
+
+## WORD: komodin
+[komodin:bedside_table] noun · B2
+  gloss: small table or cabinet beside a bed
+  definition: yatak kenarında duran, üstüne eşya konan küçük dolap
+  example: Gözlüğümü komodinin üstüne bıraktım.
+  en: bedside table   | alternatives: nightstand / bedside cabinet
+  de: Nachttisch   | alternatives: Nachtkästchen  <- CHECK
+
+## WORD: kompartıman
+[kompartıman:train_compartment] noun · B1
+  gloss: a separate section of a railway carriage with its own seats
+  definition: tren vagonunda koltukları olan ayrı bölme
+  example: Biletimdeki numarayı bulup kompartımana yerleştim.
+  en: compartment
+  de: Abteil  <- CHECK
+
+## WORD: komple
+[komple:complete_whole] adjective · B2
+  gloss: whole, complete, including everything
+  definition: eksiksiz, her parçası içinde olan, tam
+  example: Komple binayı bugün temizleyeceğiz.
+  en: entire   | alternatives: whole / complete
+  de: ganz   | alternatives: komplett  <- CHECK
+
+## WORD: kompleks
+[kompleks:complex_complicated] adjective · B1
+  gloss: Made of many connected parts; difficult to understand.
+  definition: çok sayıda bağlantılı bölümden oluşan ve anlaşılması zor olan
+  example: Bu kompleks konuyu anlamak için biraz zamana ihtiyacım var.
+  en: complex   | alternatives: complicated
+  de: komplex  <- CHECK
+
+## WORD: komplikasyon
+[komplikasyon:medical_complication] noun · B2
+  gloss: an additional medical problem that arises from an illness or treatment
+  definition: bir hastalığın veya tedavinin yol açtığı yeni sağlık sorunu
+  example: Doktor, ameliyattan sonra komplikasyon riskinin düşük olduğunu söyledi.
+  en: complication
+  de: Komplikation  <- CHECK
+
+## WORD: komplike
+[komplike:complex_complicated] adjective · B2
+  gloss: consisting of many connected parts; not simple
+  definition: birçok bağlantılı bölümden oluşan ve kolay anlaşılmayan
+  example: Bu cihazın kullanımı oldukça komplike görünüyor.
+  en: complex   | alternatives: complicated
+  de: kompliziert   | alternatives: komplex  <- CHECK
+
+## WORD: komplo
+[komplo:secret_plot] noun · B2
+  gloss: a secret plan by a group to harm someone or something
+  definition: bir grubun gizlice zarar vermek için hazırladığı plan
+  example: Gazeteciler hükümete karşı bir komplo olduğunu yazdı.
+  en: conspiracy   | alternatives: plot
+  de: Verschwörung   | alternatives: Komplott  <- CHECK
+
+## WORD: kompozisyon
+[kompozisyon:written_essay] noun · A2
+  gloss: a piece of writing expressing ideas about a topic
+  definition: bir konu hakkında düşünceleri anlatan yazı
+  example: Öğretmenimiz bu hafta bir kompozisyon yazmamızı istedi.
+  en: essay   | alternatives: composition
+  de: Aufsatz   | alternatives: Essay  <- CHECK
+[kompozisyon:musical_work] noun · B2
+  gloss: a piece of music or art created by combining parts
+  definition: çeşitli seslerin veya görsel öğelerin düzenlenmesiyle ortaya çıkan sanat eseri
+  example: Bu kompozisyonu sergide görünce çok etkilendim.
+  en: composition   | alternatives: piece
+  de: Komposition  <- CHECK
+
+## WORD: kompozit
+[kompozit:composite_material] adjective · C1
+  gloss: made of two or more different materials combined
+  definition: iki veya daha çok farklı malzemenin birleşmesiyle oluşan
+  example: Bu kompozit malzeme hem hafif hem de çok dayanıklı.
+  en: composite
+  de: zusammengesetzt   | alternatives: komposit  <- CHECK
+
+## WORD: komut
+[komut:command_order] noun · B1
+  gloss: an instruction telling someone or something what to do
+  definition: birine yapması gereken şeyi bildiren kısa söz
+  example: Öğretmen bir komut verdi, çocuklar ayağa kalktı.
+  en: command   | alternatives: order / instruction
+  de: Befehl   | alternatives: Anweisung / Kommando  <- CHECK
+[komut:computing_instruction] noun · B1
+  gloss: an instruction entered into or given to a computer
+  definition: bilgisayara yapması için verilen talimat
+  example: Programı çalıştırmak için doğru komutu yazmalısın.
+  en: command   | alternatives: instruction
+  de: Befehl   | alternatives: Kommando  <- CHECK
+
+## WORD: komuta
+[komuta:military_command] noun · B1
+  gloss: authority to direct and control a military force or operation
+  definition: askerleri ve askerî harekâtı yönetme yetkisi
+  example: Operasyonun komutası deneyimli bir subaya verildi.
+  en: command
+  de: Kommando  <- CHECK
+
+## WORD: komutan
+[komutan:military_commander] noun · B1
+  gloss: an officer in charge of a military unit
+  definition: askerî bir birliğin yönetiminden sorumlu subay
+  example: Komutan sabah toplantısında yeni planı anlattı.
+  en: commander
+  de: Kommandant   | alternatives: Befehlshaber  <- CHECK
+
+## WORD: komünist
+[komünist:communist_person] noun · A2
+  gloss: a person who supports or believes in communism
+  definition: herkesin eşit yaşamasını ve malların ortak olmasını isteyen kişi
+  example: Bu kitapta bir komünist işçinin hayatı anlatılıyor.
+  en: communist
+  de: Kommunist  <- CHECK
+
+## WORD: komünizm
+[komünizm:communism] noun · B1
+  gloss: a political and economic system advocating common ownership and a classless society
+  definition: üretim araçlarının ortak olduğu ve sınıfların bulunmadığı siyasi ve ekonomik düzen
+  example: Derste komünizm hakkında kısa bir sunum yaptık.
+  en: communism
+  de: Kommunismus  <- CHECK
+
+## WORD: komşu
+[komşu:neighbor_person] noun · A1
+  gloss: a person who lives next to or near you
+  definition: evinizin yanında ya da yakınında yaşayan kişi
+  example: Komşumuz akşam bize çay içmeye geldi.
+  en: neighbor
+  de: Nachbar  <- CHECK
+[komşu:neighboring_adjacent] adjective · A1
+  gloss: located next to or near something
+  definition: hemen yanında veya çok yakınında bulunan
+  example: Komşu köyde büyük bir pazar kuruluyor.
+  en: neighboring   | alternatives: adjacent / nearby
+  de: benachbart  <- CHECK
+
+## WORD: konak
+[konak:mansion_residence] noun · B2
+  gloss: a large, grand traditional house or mansion
+  definition: eskiden varlıklı ailelerin yaşadığı büyük ve gösterişli ev
+  example: Tarihi konak şimdi müze olarak kullanılıyor.
+  en: mansion   | alternatives: stately home
+  de: Herrenhaus   | alternatives: Villa / Palais  <- CHECK
+
+## WORD: konaklamak
+[konaklamak:stay_overnight] verb · B1
+  gloss: to stay or lodge somewhere for the night
+  definition: geceyi bir yerde geçirmek için kalmak
+  example: Yol uzun olduğu için köyde konakladık.
+  en: to stay   | alternatives: to stay overnight / to lodge
+  de: übernachten   | alternatives: nächtigen  <- CHECK
+
+## WORD: kondansatör
+[kondansatör:capacitor] noun · C1
+  gloss: electronic component that stores electric charge
+  definition: elektrik yükünü depolayan devre elemanı
+  example: Teknisyen bozuk kondansatörü yenisiyle değiştirdi.
+  en: capacitor
+  de: Kondensator  <- CHECK
+
+## WORD: kondisyon
+[kondisyon:physical_fitness] noun · B1
+  gloss: the state of being physically fit and healthy
+  definition: uzun süre yorulmadan hareket edebilme ve sağlıklı olma durumu
+  example: Düzenli koşu kondisyonumu artırdı.
+  en: fitness
+  de: Kondition   | alternatives: Fitness  <- CHECK
+
+## WORD: konferans
+[konferans:lecture_talk] noun · B1
+  gloss: a formal talk given to an audience on a subject
+  definition: bir konu üzerine dinleyicilere yapılan resmi konuşma
+  example: Üniversitede çevre sorunları hakkında bir konferans dinledik.
+  en: lecture   | alternatives: talk
+  de: Vortrag   | alternatives: Referat  <- CHECK
+[konferans:organized_meeting] noun · B1
+  gloss: a large organized meeting of people to discuss a topic
+  definition: uzmanların bir konuyu tartıştığı büyük toplantı
+  example: Konferans yarın saat dokuzda başlayacak.
+  en: conference
+  de: Konferenz  <- CHECK
+
+## WORD: konfigürasyon
+[konfigürasyon:system_arrangement] noun · C1
+  gloss: the arrangement or setup of parts in a system
+  definition: bir sistemi oluşturan parçaların düzenlenme biçimi
+  example: Yeni konfigürasyon, sunucunun hızını artırdı.
+  en: configuration   | alternatives: setup / arrangement
+  de: Konfiguration   | alternatives: Anordnung  <- CHECK
+
+## WORD: konfor
+[konfor:comfort_ease] noun · B1
+  gloss: a state of physical ease and well-being
+  definition: bedenin rahat ve huzurlu olduğu durum
+  example: Bu otelde her türlü konfor düşünülmüş.
+  en: comfort   | alternatives: ease
+  de: Komfort   | alternatives: Bequemlichkeit  <- CHECK
+
+## WORD: konforlu
+[konforlu:comfortable] adjective · A2
+  gloss: providing physical comfort; pleasant to use or be in
+  definition: bedeni yormayan ve kullanırken iyi hissettiren
+  example: Uzun yolculuk için konforlu bir otobüs seçtik.
+  en: comfortable
+  de: komfortabel   | alternatives: bequem  <- CHECK
+
+## WORD: konforsuz
+[konforsuz:lacking_comfort] adjective · A2
+  gloss: not comfortable; without comfort or convenience
+  definition: rahatlık vermeyen, içinde bulunurken iyi hissettirmeyen
+  example: Bu sandalye uzun süre oturmak için çok konforsuz.
+  en: uncomfortable
+  de: unbequem  <- CHECK
+
+## WORD: kongre
+[kongre:conference] noun · B1
+  gloss: a large formal meeting of people with a shared profession or interest
+  definition: aynı konuyla ilgilenen çok sayıda kişinin katıldığı resmî toplantı
+  example: Doktorlar bu yılki kongrede yeni tedavileri tartıştı.
+  en: conference   | alternatives: convention
+  de: Kongress   | alternatives: Tagung / Konferenz  <- CHECK
+[kongre:political_assembly] noun · B2
+  gloss: a formal assembly of a political party or organization
+  definition: bir siyasi partinin üyelerinin karar almak için yaptığı resmî toplantı
+  example: Parti kongresi gelecek ay Ankara’da yapılacak.
+  en: convention   | alternatives: congress
+  de: Parteitag   | alternatives: Kongress  <- CHECK
+
+## WORD: koni
+[koni:geometric_cone] noun · B2
+  gloss: a solid or object with a circular base tapering to a point
+  definition: tabanı daire olan ve sivri bir uca doğru daralan cisim
+  example: Çocuk kumdan bir koni yapıp üstüne bayrak dikti.
+  en: cone
+  de: Kegel  <- CHECK
+
+## WORD: konik
+[konik:cone_shaped] adjective · C1
+  gloss: shaped like a cone; tapering to a point
+  definition: bir ucu sivri, öbür ucu geniş ve yuvarlak olan biçimde
+  example: Çadırın konik tepesi yağmuru hemen akıtıyor.
+  en: conical   | alternatives: cone-shaped
+  de: kegelförmig   | alternatives: konisch  <- CHECK
+
+## WORD: konmak
+[konmak:land_on_surface] verb · A2
+  gloss: to come down and settle on a surface, as a bird or plane
+  definition: havada uçarken bir yere inip durmak
+  example: Kuş, pencerenin kenarına kondu.
+  en: to land
+  de: landen   | alternatives: sich setzen / sich niederlassen  <- CHECK
+[konmak:be_placed] verb · A2
+  gloss: to be put or placed somewhere
+  definition: bir yere bırakılmak veya yerleştirilmek
+  example: Kitaplar masanın üstüne kondu.
+  en: to be placed   | alternatives: to be put
+  de: platziert werden   | alternatives: gestellt werden / gelegt werden / hingestellt werden  <- CHECK
+
+## WORD: konsantrasyon
+[konsantrasyon:mental_focus] noun · B1
+  gloss: the ability to concentrate your attention on something
+  definition: dikkati tek bir iş üzerinde toplama gücü
+  example: Sınav sırasında konsantrasyonumu kaybettim.
+  en: concentration   | alternatives: focus
+  de: Konzentration  <- CHECK
+
+## WORD: konsantre olmak
+[konsantre olmak:concentrate_focus] verb · B1
+  gloss: to focus your attention on something
+  definition: dikkatini tek bir şeye toplamak
+  example: Sınavdan önce sessiz bir odada konsantre olmam gerekiyor.
+  en: to concentrate   | alternatives: to focus
+  de: sich konzentrieren  <- CHECK
+
+## WORD: konsept
+[konsept:concept_idea] noun · B2
+  gloss: a general idea or framework behind a plan, work, or design
+  definition: bir planın veya tasarımın arkasındaki temel düşünce
+  example: Yeni serginin konseptini henüz kimseye açıklamadı.
+  en: concept   | alternatives: idea
+  de: Konzept   | alternatives: Idee  <- CHECK
+
+## WORD: konser
+[konser:music_performance] noun · A1
+  gloss: a public performance of music
+  definition: müzikçilerin seyirciler önünde müzik çaldığı etkinlik
+  example: Bu akşam arkadaşlarımla konsere gidiyoruz.
+  en: concert
+  de: Konzert  <- CHECK
+
+## WORD: konservatuvar
+[konservatuvar:conservatory_arts_school] noun · B1
+  gloss: a school for higher education and training in music, theatre, or dance
+  definition: müzik, tiyatro veya dans eğitimi veren yükseköğretim kurumu
+  example: Kardeşim gelecek yıl konservatuvara girmek istiyor.
+  en: conservatory
+  de: Konservatorium   | alternatives: Musikhochschule  <- CHECK
+
+## WORD: konserve
+[konserve:canned_food] noun · A2
+  gloss: food preserved in a sealed tin or jar
+  definition: hava almayan bir kutuya konup uzun süre saklanan yiyecek
+  example: Kilerde birkaç kutu konserve buldum.
+  en: canned food   | alternatives: canned goods
+  de: Konserve  <- CHECK
+[konserve:canned_preserved] adjective · A2
+  gloss: preserved in a tin or jar, not fresh
+  definition: bozulmadan uzun süre saklanmak için kutuya veya kavanoza konmuş
+  example: Konserve balık aldık, çünkü taze balık kalmamıştı.
+  en: canned   | alternatives: tinned
+  de: konserviert  <- CHECK
+
+## WORD: konsey
+[konsey:council_body] noun · B1
+  gloss: an official group that makes decisions or advises
+  definition: karar vermek veya öğüt vermek için toplanan resmi grup
+  example: Şehir konseyi yeni park projesini onayladı.
+  en: council
+  de: Rat   | alternatives: Ausschuss  <- CHECK
+
+## WORD: konsol
+[konsol:game_console] noun · B1
+  gloss: an electronic device for playing video games
+  definition: televizyona bağlanarak video oyunları oynamayı sağlayan elektronik cihaz
+  example: Yeni konsol için iki oyun aldım.
+  en: console   | alternatives: game console
+  de: Spielkonsole   | alternatives: Konsole  <- CHECK
+
+## WORD: konsolos
+[konsolos:consul] noun · C1
+  gloss: an official representing a country in a foreign city
+  definition: başka bir ülkede ülkesini temsil eden devlet görevlisi
+  example: Konsolosla görüşmek için randevu aldım.
+  en: consul
+  de: Konsul  <- CHECK
+
+## WORD: konsolosluk
+[konsolosluk:consulate] noun · B2
+  gloss: the office of a consul in a foreign city
+  definition: yabancı bir ülkede kendi vatandaşlarına hizmet veren resmî devlet dairesi
+  example: Bu konsolosluk bugün saat kaçta kapanıyor?
+  en: consulate
+  de: Konsulat  <- CHECK
+
+## WORD: konsorsiyum
+[konsorsiyum:business_consortium] noun · C1
+  gloss: an association of companies or organizations working together for a shared purpose
+  definition: ortak bir iş için birlikte çalışan şirketler veya kuruluşlar topluluğu
+  example: Üç şirket bu ihaleye konsorsiyum olarak girdi.
+  en: consortium
+  de: Konsortium  <- CHECK
+
+## WORD: konsül
+[konsül:diplomat_consul] noun · C1
+  gloss: a diplomat who represents their country in a foreign city
+  definition: başka bir ülkedeki şehirde kendi ülkesinin çıkarlarını koruyan diplomat
+  example: Konsül, vatandaşlarla ilgili belgeleri bugün imzaladı.
+  en: consul
+  de: Konsul  <- CHECK
+
+## WORD: kontenjan
+[kontenjan:allocated_quota] noun · C1
+  gloss: a fixed number of places or positions allocated or allowed
+  definition: bir yere alınmasına izin verilen kişi veya şey sayısı
+  example: Bu bölümün kontenjanı bu yıl doldu.
+  en: quota   | alternatives: allocation
+  de: Kontingent   | alternatives: Platzkontingent / Quote  <- CHECK
+
+## WORD: konteyner
+[konteyner:shipping_container] noun · B1
+  gloss: large metal box for transporting goods
+  definition: ticari eşyaların taşınması için kullanılan büyük metal kutu
+  example: Liman işçileri ağır konteyneri gemiye yükledi.
+  en: container
+  de: Container  <- CHECK
+
+## WORD: kontrat
+[kontrat:legal_agreement] noun · B2
+  gloss: a formal agreement between people or organizations
+  definition: iki taraf arasında yapılan resmi ve yazılı anlaşma
+  example: Yeni iş için kontrat imzalamadan önce avukata danıştı.
+  en: contract   | alternatives: agreement
+  de: Vertrag  <- CHECK
+
+## WORD: kontrol
+[kontrol:checking_verification] noun · A2
+  gloss: the act of checking or inspecting something
+  definition: bir şeyin doğru olup olmadığına bakma işi
+  example: Öğretmen defterlerin kontrolünü bugün yapacak.
+  en: check   | alternatives: inspection
+  de: Kontrolle   | alternatives: Überprüfung / Prüfung  <- CHECK
+[kontrol:being_in_charge] noun · B1
+  gloss: power or authority over a place or situation
+  definition: bir yeri ya da durumu yönetme ve karar verme yetkisi
+  example: Yeni müdür artık fabrikanın kontrolünü elinde tutuyor.
+  en: control   | alternatives: command
+  de: Kontrolle  <- CHECK
+
+## WORD: kontrol etmek
+[kontrol etmek:check_verify] verb · A2
+  gloss: to examine something to make sure it is correct or in good condition
+  definition: bir şeyin doğru ya da iyi durumda olup olmadığına bakmak
+  example: Sınavdan önce cevaplarımı bir kez daha kontrol ettim.
+  en: to check   | alternatives: to verify
+  de: überprüfen   | alternatives: kontrollieren / nachprüfen  <- CHECK
+[kontrol etmek:control_manage] verb · B1
+  gloss: to direct, regulate, or manage a person, process, or situation
+  definition: bir işin düzenli ve doğru gitmesini sağlamak
+  example: Öğretmen sınıfı kolayca kontrol ediyor.
+  en: to control   | alternatives: to manage
+  de: kontrollieren   | alternatives: beherrschen  <- CHECK
+
+## WORD: kontrolör
+[kontrolör:inspector_checker] noun · B2
+  gloss: person who checks that rules or quality standards are met
+  definition: kurallara ve kalite ölçülerine uyulup uyulmadığını inceleyen kişi
+  example: Kontrolör bugün fabrikadaki ürünleri tek tek inceledi.
+  en: inspector   | alternatives: checker
+  de: Prüfer   | alternatives: Kontrolleur / Inspektor  <- CHECK
+
+## WORD: konu
+[konu:topic_subject] noun · A1
+  gloss: a matter or subject being discussed or studied
+  definition: üzerinde durulan, tartışılan veya derslerde işlenen şey
+  example: Bugün derste yeni bir konu öğrendik.
+  en: topic   | alternatives: subject
+  de: Thema   | alternatives: Gegenstand  <- CHECK
+
+## WORD: konuk
+[konuk:visitor_guest] noun · A1
+  gloss: a person invited to one's home or to an event
+  definition: bir eve ya da etkinliğe çağrılan kişi
+  example: Bu akşam bize iki konuk gelecek.
+  en: guest   | alternatives: visitor
+  de: Gast  <- CHECK
+
+## WORD: konum
+[konum:position_location] noun · A2
+  gloss: the place where someone or something is located
+  definition: birinin ya da bir şeyin bulunduğu yer
+  example: Telefonumun konumunu haritada görebiliyorum.
+  en: location   | alternatives: position
+  de: Standort   | alternatives: Position / Lage  <- CHECK
+
+## WORD: konut
+[konut:dwelling_house] noun · B1
+  gloss: a place where people live, such as a house or apartment
+  definition: insanların yaşadığı ev veya daire
+  example: Bu bölgede konut fiyatları hızla artıyor.
+  en: housing   | alternatives: residence / dwelling
+  de: Wohnung   | alternatives: Wohnhaus  <- CHECK
+
+## WORD: konuşkan
+[konuşkan:talkative] adjective · B1
+  gloss: liking to talk a lot; fond of conversation
+  definition: başkalarıyla uzun uzun sohbet etmeyi seven
+  example: Yeni sınıf arkadaşım çok konuşkan, herkesle hemen sohbet ediyor.
+  en: talkative   | alternatives: chatty
+  de: gesprächig   | alternatives: redselig  <- CHECK
+
+## WORD: konuşlanmak
+[konuşlanmak:be_stationed] verb · B2
+  gloss: to be placed or stationed in a location, as troops or a military unit
+  definition: askerî görev yapmak üzere belirli bir yerde bulunmak
+  example: Askerler kasabanın kuzeyine konuşlandı.
+  en: to be stationed   | alternatives: to be deployed
+  de: stationiert sein   | alternatives: Stellung beziehen  <- CHECK
+
+## WORD: konuşma
+[konuşma:speech_act] noun · A1
+  gloss: the act of talking or speaking
+  definition: düşünceleri seslerle başka birine anlatma işi
+  example: Bebeklerin konuşma becerisi zamanla gelişir.
+  en: speaking   | alternatives: speech / talking
+  de: Sprechen  <- CHECK
+[konuşma:conversation] noun · A2
+  gloss: a talk or conversation between people
+  definition: iki veya daha çok kişinin karşılıklı olarak düşünce alışverişi yapması
+  example: Dün akşam komşumla uzun bir konuşma yaptık.
+  en: conversation   | alternatives: talk
+  de: Gespräch   | alternatives: Unterhaltung  <- CHECK
+[konuşma:talk_lecture] noun · B1
+  gloss: a formal talk given to an audience
+  definition: bir kişinin dinleyicilere bilgi vermek için yaptığı resmî anlatım
+  example: Konuşma saat üçte başlayacak, lütfen yerlerinizi alın.
+  en: talk   | alternatives: speech / lecture
+  de: Vortrag   | alternatives: Rede  <- CHECK
+
+## WORD: konuşmacı
+[konuşmacı:speaker_person] noun · A2
+  gloss: a person who speaks or gives a talk to an audience
+  definition: bir topluluğa bilgi veya düşünce anlatan kişi
+  example: Konuşmacı sunumdan önce mikrofonu kontrol etti.
+  en: speaker
+  de: Redner   | alternatives: Sprecher  <- CHECK
+
+## WORD: konuşmak
+[konuşmak:speak_talk] verb · A1
+  gloss: to say words, to communicate using the voice
+  definition: ses çıkararak kelimeler söylemek
+  example: Lütfen benimle yavaş konuş.
+  en: to speak   | alternatives: to talk
+  de: sprechen   | alternatives: reden  <- CHECK
+[konuşmak:talk_about_discuss] verb · A2
+  gloss: to talk about something with someone, to discuss
+  definition: bir şey hakkında başkasıyla fikir alışverişinde bulunmak
+  example: Yarınki planı akşam babamla konuşacağım.
+  en: to discuss   | alternatives: to talk about
+  de: besprechen  <- CHECK
+
+## WORD: konvoy
+[konvoy:group_of_vehicles] noun · B2
+  gloss: a group of vehicles travelling together, often under protection
+  definition: birlikte yol alan ve bazen korunan araç grubu
+  example: Yardım konvoyu köye doğru yola çıktı.
+  en: convoy
+  de: Konvoi  <- CHECK
+
+## WORD: konyak
+[konyak:cognac_brandy] noun · B2
+  gloss: a strong alcoholic drink made from distilled wine, brandy
+  definition: şaraptan damıtılarak yapılan sert bir içki türü
+  example: Kutlamada misafirlere küçük bardaklarda konyak ikram ettiler.
+  en: cognac
+  de: Cognac   | alternatives: Weinbrand  <- CHECK
+
+## WORD: konçerto
+[konçerto:musical_composition] noun · B2
+  gloss: a musical composition for solo instrument and orchestra
+  definition: bir çalgının orkestra eşliğinde öne çıktığı müzik eseri
+  example: Bu akşam keman konçertosunu canlı dinleyeceğiz.
+  en: concerto
+  de: Konzert  <- CHECK
+
+## WORD: kooperatif
+[kooperatif:housing_cooperative] noun · B2
+  gloss: an organization jointly owned by its members, e.g. for housing
+  definition: üyelerinin ortak para ve kararlarla ev sahibi olmasına yardım eden kuruluş
+  example: Kooperatiften uygun fiyatlı bir daire aldık.
+  en: cooperative   | alternatives: housing cooperative / co-op
+  de: Genossenschaft   | alternatives: Wohnungsgenossenschaft  <- CHECK
+
+## WORD: koordinasyon
+[koordinasyon:organizing_activities] noun · B2
+  gloss: the act of organizing people or activities so they work together
+  definition: insanların veya işlerin uyum içinde birlikte çalışmasını sağlama
+  example: Etkinlik için ekipler arasında iyi bir koordinasyon gerekiyor.
+  en: coordination
+  de: Koordination  <- CHECK
+
+## WORD: koordinat
+[koordinat:mathematical_coordinate] noun · B2
+  gloss: a number or set of numbers specifying a position on a map, graph, or in space
+  definition: bir noktanın harita veya grafikteki yerini belirten sayı
+  example: Öğretmen tahtaya iki koordinat yazıp noktayı bulmamızı istedi.
+  en: coordinate
+  de: Koordinate  <- CHECK
+
+## WORD: koordinatör
+[koordinatör:organizer_person] noun · B2
+  gloss: a person who organizes and manages an activity or group
+  definition: bir işi veya grubu düzenleyip yöneten görevli kişi
+  example: Proje koordinatörü toplantı saatini herkese duyurdu.
+  en: coordinator   | alternatives: organizer
+  de: Koordinator   | alternatives: Organisator  <- CHECK
+
+## WORD: koordine
+[koordine:coordinated] adjective · B2
+  gloss: organized so that parts work well together
+  definition: parçaları uyum içinde birlikte çalışacak biçimde düzenlenmiş
+  example: Ekip çok koordine çalıştığı için iş hızla bitti.
+  en: coordinated
+  de: koordiniert   | alternatives: abgestimmt  <- CHECK
+
+## WORD: koparmak
+[koparmak:detach_break_off] verb · A2
+  gloss: to pull or tear something off so it separates from what it was attached to
+  definition: bir şeyi çekerek bağlı olduğu yerden ayırmak
+  example: Bahçedeki ağaçtan bir elma kopardım.
+  en: to pick   | alternatives: to pluck / to pull off / to tear off
+  de: abreißen   | alternatives: abbrechen  <- CHECK
+
+## WORD: kopmak
+[kopmak:break_off] verb · A2
+  gloss: to come apart or detach by force; to snap
+  definition: çekilme ya da zorlanma sonucu bağlı olduğu yerden ayrılmak
+  example: Fırtınada ağacın dalı koptu.
+  en: to break off
+  de: abbrechen   | alternatives: abreißen  <- CHECK
+[kopmak:be_cut_off] verb · A2
+  gloss: to be disconnected, as a phone line or power supply
+  definition: telefon ya da internet bağlantısı aniden kesilmek
+  example: Konuşurken telefon bağlantısı aniden koptu.
+  en: to be cut off   | alternatives: to be disconnected / to drop
+  de: unterbrochen werden   | alternatives: ausfallen  <- CHECK
+
+## WORD: kopuk
+[kopuk:detached_broken_off] adjective · B2
+  gloss: separated or no longer joined to something; torn off or detached
+  definition: bir şeye bağlıyken artık ondan ayrı olan
+  example: Çerçeveden kopuk bir parça yerde duruyordu.
+  en: detached   | alternatives: broken off
+  de: abgerissen   | alternatives: losgelöst  <- CHECK
+[kopuk:disconnected_out_of_touch] adjective · B2
+  gloss: cut off from reality, society, or other people
+  definition: çevresinden, toplumdan ya da gerçeklerden ayrı kalmış olan
+  example: Uzun süre yalnız kalınca toplumdan kopuk yaşadı.
+  en: disconnected   | alternatives: cut off / isolated
+  de: abgeschnitten   | alternatives: isoliert  <- CHECK
+
+## WORD: kopya
+[kopya:duplicate_copy] noun · A1
+  gloss: a reproduction or duplicate of an original document or text
+  definition: asıl belgenin veya metnin aynısı olan başka bir örnek
+  example: Toplantı için bu belgenin bir kopyasını hazırla.
+  en: copy   | alternatives: duplicate
+  de: Kopie  <- CHECK
+[kopya:cheating_in_exam] noun · B1
+  gloss: the act of cheating in an exam by using unauthorized material
+  definition: sınavda izin verilmeyen bilgilerden yararlanarak yapılan hile
+  example: Öğretmen, sınavda kopya çeken öğrenciyi uyardı.
+  en: cheating
+  de: Spicken   | alternatives: Schummeln / Abschreiben  <- CHECK
+
+## WORD: kopyalamak
+[kopyalamak:copy_duplicate] verb · A2
+  gloss: to make a copy of text, a file, or another object
+  definition: bir belgenin veya dosyanın aynısını yeniden oluşturmak
+  example: Bu dosyayı masaüstüne kopyalamak istiyorum.
+  en: to copy
+  de: kopieren  <- CHECK
+[kopyalamak:imitate_mimic] verb · B1
+  gloss: to imitate someone's behaviour or actions
+  definition: birinin davranışlarını ya da hareketlerini ona benzeterek yapmak
+  example: Küçük kardeşim dans ederken beni kopyalıyor.
+  en: to imitate   | alternatives: to copy / to mimic
+  de: nachahmen   | alternatives: imitieren  <- CHECK
+
+## WORD: kor
+[kor:ember] noun · B2
+  gloss: a small piece of burning coal or wood
+  definition: yanan odun ya da kömürden kalan küçük, sıcak parça
+  example: Sobadaki korlar hâlâ hafifçe parlıyordu.
+  en: ember
+  de: Glut   | alternatives: Glutstück  <- CHECK
+
+## WORD: kordon
+[kordon:cord_rope] noun · B2
+  gloss: a thick cord or rope used for tying or decoration
+  definition: bağlamak ya da süslemek için kullanılan kalın ip
+  example: Paketi kordonla bağlayıp kapının önüne bıraktı.
+  en: cord   | alternatives: string / rope
+  de: Kordel   | alternatives: Schnur  <- CHECK
+[kordon:cordon_barrier] noun · B2
+  gloss: a line of police or guards blocking an area
+  definition: bir bölgeyi kapatmak için güvenlik görevlilerinin oluşturduğu engel hattı
+  example: Polis, olay yerinin çevresine kordon çekti.
+  en: cordon
+  de: Absperrung  <- CHECK
+[kordon:watch_strap] noun · B2
+  gloss: the band that fastens a watch around the wrist
+  definition: saati bilekte tutan deri ya da metal parça
+  example: Saatimin kordonu gevşedi, biraz sıkmam gerekiyor.
+  en: strap   | alternatives: watch strap / band
+  de: Uhrenarmband   | alternatives: Armband / Uhrband  <- CHECK
+[kordon:seafront_promenade] noun · B2
+  gloss: a road or walkway along the seashore
+  definition: deniz kıyısı boyunca uzanan yol veya yürüyüş alanı
+  example: Akşamları kordon boyunca yürüyüş yapmayı seviyoruz.
+  en: promenade   | alternatives: seafront
+  de: Uferpromenade   | alternatives: Strandpromenade / Promenade  <- CHECK
+
+## WORD: koreograf
+[koreograf:dance_choreographer] noun · B2
+  gloss: a person who designs and arranges dances
+  definition: dans gösterilerindeki hareketleri tasarlayıp düzenleyen kişi
+  example: Bu akşamki gösterinin koreografı genç dansçılarla çalışıyor.
+  en: choreographer
+  de: Choreograf  <- CHECK
+
+## WORD: koreografi
+[koreografi:dance_choreography] noun · B2
+  gloss: the arrangement and design of movements in a dance or performance
+  definition: bir gösterideki dans hareketlerinin sırası ve düzeni
+  example: Gösterinin koreografisi izleyicileri çok etkiledi.
+  en: choreography
+  de: Choreografie  <- CHECK
+
+## WORD: koridor
+[koridor:hallway] noun · A2
+  gloss: a long passage inside a building connecting rooms
+  definition: bir binada odaları birbirine bağlayan uzun geçiş yeri
+  example: Çocuklar teneffüste koridorda koşuyor.
+  en: corridor   | alternatives: hallway
+  de: Flur   | alternatives: Korridor / Gang  <- CHECK
+[koridor:political_corridor] noun · C1
+  gloss: a strip of land giving a country access through another
+  definition: bir ülkenin başka bir ülkenin topraklarından geçerek başka bir yere ulaşmasını sağlayan dar arazi şeridi
+  example: Anlaşma, ülkeye başka devletin arazisinden geçiş koridoru sağladı.
+  en: corridor
+  de: Korridor  <- CHECK
+
+## WORD: korkak
+[korkak:cowardly] adjective · B1
+  gloss: easily frightened; lacking courage
+  definition: tehlike veya zor durumlarda cesaret gösteremeyen
+  example: Korkak kedi, elektrik süpürgesi çalışınca koltuğun altına kaçtı.
+  en: cowardly   | alternatives: timid / fearful
+  de: ängstlich   | alternatives: feige  <- CHECK
+
+## WORD: korkmak
+[korkmak:feel_fear] verb · A2
+  gloss: to feel fear or be afraid of something
+  definition: tehlikeli veya ürkütücü bir şey karşısında kötü bir duygu hissetmek
+  example: Köpeklerden korkarım, bu yüzden uzak duruyorum.
+  en: to be afraid   | alternatives: to fear
+  de: Angst haben   | alternatives: sich fürchten / sich ängstigen  <- CHECK
+[korkmak:worry_about] verb · B1
+  gloss: to worry that something bad may happen
+  definition: kötü bir şey olacağını düşünüp endişelenmek
+  example: Sınav sonucunu öğrenmekten çok korkuyorum.
+  en: to be afraid   | alternatives: to fear
+  de: sich Sorgen machen   | alternatives: sich fürchten  <- CHECK
+
+## WORD: korkmuş
+[korkmuş:frightened] adjective · A1
+  gloss: feeling fear; having become afraid
+  definition: tehlike karşısında içi titreyen, endişe duyan
+  example: Karanlık sokakta korkmuş bir kedi gördüm.
+  en: frightened   | alternatives: scared / afraid
+  de: verängstigt   | alternatives: ängstlich / erschrocken  <- CHECK
+
+## WORD: korku
+[korku:fear_emotion] noun · A2
+  gloss: the feeling of being afraid or frightened
+  definition: tehlikeli bir şey karşısında duyulan güçlü kaygı
+  example: Gece duyduğu ses ona korku verdi.
+  en: fear
+  de: Angst   | alternatives: Furcht  <- CHECK
+
+## WORD: korku filmi
+[korku filmi:horror_film] noun · A2
+  gloss: a film intended to frighten the audience
+  definition: izleyenleri ürküten olayları anlatan sinema eseri
+  example: Dün akşam arkadaşlarımla bir korku filmi izledik.
+  en: horror film
+  de: Horrorfilm   | alternatives: Gruselfilm  <- CHECK
+
+## WORD: korkunç
+[korkunç:terrible_frightening] adjective · A1
+  gloss: very bad, frightening or shocking
+  definition: çok kötü, insanı ürküten veya şaşırtan
+  example: Gece duyduğum ses korkunçtu.
+  en: terrible   | alternatives: frightening / horrible
+  de: schrecklich   | alternatives: furchtbar  <- CHECK
+
+## WORD: korkutmak
+[korkutmak:frighten] verb · A2
+  gloss: to make someone feel fear or alarm
+  definition: birinde yoğun endişe uyandırmak
+  example: Karanlıkta aniden bağırması çocukları çok korkuttu.
+  en: to frighten   | alternatives: to scare
+  de: erschrecken  <- CHECK
+[korkutmak:intimidate] verb · B2
+  gloss: to make someone feel threatened or discouraged by pressure
+  definition: baskı kurarak birini tedirgin etmek veya cesaretini kırmak
+  example: Patron çalışanları sert sözlerle korkutuyor.
+  en: to intimidate   | alternatives: to bully
+  de: einschüchtern   | alternatives: bedrohen  <- CHECK
+
+## WORD: korkutucu
+[korkutucu:frightening] adjective · A2
+  gloss: causing fear or making someone afraid
+  definition: insanda ürperti veya endişe yaratan
+  example: Karanlık orman gece çok korkutucu görünüyordu.
+  en: frightening   | alternatives: scary
+  de: beängstigend   | alternatives: furchteinflößend / erschreckend / angsteinflößend  <- CHECK
+
+## WORD: korna
+[korna:car_horn] noun · B1
+  gloss: device on a vehicle that makes a loud warning sound
+  definition: araçlarda, çevredekileri uyarmak için ses çıkaran düzenek
+  example: Dar sokakta yürüyenlere sürücü korna çaldı.
+  en: horn
+  de: Hupe  <- CHECK
+
+## WORD: korner
+[korner:football_corner_kick] noun · B2
+  gloss: in football, a kick taken from the corner of the field
+  definition: futbolda topun saha köşesinden oyuna sokulduğu vuruş
+  example: Hakem korner kararı verdi ve oyuncular topun başına geçti.
+  en: corner   | alternatives: corner kick
+  de: Eckball  <- CHECK
+
+## WORD: korno
+[korno:horn_instrument] noun · B1
+  gloss: a brass wind instrument with a curved tube and a wide bell
+  definition: kıvrımlı metal borusu ve geniş ağzı olan, üfleyerek çalınan bir çalgı
+  example: Orkestrada korno çalan sanatçı çok yetenekliydi.
+  en: horn   | alternatives: French horn
+  de: Horn  <- CHECK
+
+## WORD: korozyon
+[korozyon:metal_corrosion] noun · C1
+  gloss: the gradual destruction of metal by chemical action, e.g. rust
+  definition: metalin kimyasal etkilerle zamanla bozulup aşınması
+  example: Deniz suyu boruların hızlı bir şekilde korozyona uğramasına yol açar.
+  en: corrosion
+  de: Korrosion   | alternatives: Rost  <- CHECK
+
+## WORD: korsan
+[korsan:pirate_sea_robber] noun · B1
+  gloss: a person who attacks and robs ships at sea
+  definition: denizde gemilere saldırıp eşyalarını çalan kişi
+  example: Bu kitapta korsanların maceraları anlatılıyor.
+  en: pirate
+  de: Pirat  <- CHECK
+[korsan:pirated] adjective · B1
+  gloss: illegally copied or distributed, especially of media or software
+  definition: bir eserin izinsiz kopyalanıp dağıtıldığını anlatan
+  example: Bu korsan film internette ücretsiz yayımlanmış.
+  en: pirated
+  de: raubkopiert   | alternatives: illegal kopiert  <- CHECK
+
+## WORD: korse
+[korse:corset] noun · C1
+  gloss: a tight garment worn around the torso to shape or support it
+  definition: gövdeyi sıkıca sararak biçim veren veya destekleyen giysi
+  example: Doktor, belini desteklemesi için ona korse önerdi.
+  en: corset
+  de: Korsett   | alternatives: Mieder  <- CHECK
+
+## WORD: kort
+[kort:sports_court] noun · B1
+  gloss: a marked area for playing tennis and similar sports
+  definition: tenis gibi oyunların oynandığı çizgilerle belirlenmiş alan
+  example: Maç saatinde herkes kortta hazır bekliyordu.
+  en: court
+  de: Platz   | alternatives: Spielfeld  <- CHECK
+
+## WORD: koru
+[koru:grove_copse] noun · B2
+  gloss: a small area of trees, a grove or copse
+  definition: ağaçların bir arada bulunduğu küçük ormanlık alan
+  example: Köyün arkasındaki koruda kuş sesleri duyuluyor.
+  en: grove   | alternatives: copse
+  de: Wäldchen   | alternatives: Hain  <- CHECK
+[koru:protected_area] noun · B2
+  gloss: a protected nature reserve or conservation area
+  definition: doğal yaşamı ve bitkileri sürdürmek için özel kurallarla ayrılmış doğa alanı
+  example: Bu koruda ateş yakmak kesinlikle yasaktır.
+  en: nature reserve   | alternatives: protected area
+  de: Naturschutzgebiet   | alternatives: Schutzgebiet  <- CHECK
+
+## WORD: korucu
+[korucu:land_or_village_guard] noun · B2
+  gloss: a person who guards forests, land, or a village
+  definition: ormanı veya köyü yangın ve hırsızlık gibi tehlikelere karşı gözetleyen görevli
+  example: Korucu, dağ yolunda yabancı bir araç görünce hemen haber verdi.
+  en: guard   | alternatives: watchman / ranger
+  de: Wächter   | alternatives: Dorfwächter  <- CHECK
+
+## WORD: koruk
+[koruk:unripe_fruit] noun · C1
+  gloss: unripe fruit, especially a sour unripe grape
+  definition: henüz olgunlaşmamış, genellikle ekşi olan meyve
+  example: Çocuklar bağdan koruk toplayıp yediler.
+  en: unripe grape
+  de: unreife Traube  <- CHECK
+
+## WORD: koruma
+[koruma:protection] noun · A2
+  gloss: the act of keeping someone or something safe from harm
+  definition: birini veya bir şeyi zarar görme tehlikesinden uzak tutma
+  example: Bu kapı çocuklara ekstra koruma sağlıyor.
+  en: protection
+  de: Schutz  <- CHECK
+[koruma:conservation] noun · B1
+  gloss: the preservation and care of nature or historical things
+  definition: doğal çevrenin ve tarihî eserlerin zarar görmeden varlığını sürdürmesini sağlama
+  example: Bu bölgede doğa koruma çalışmaları yıl boyunca sürüyor.
+  en: conservation   | alternatives: preservation
+  de: Erhaltung  <- CHECK
+
+## WORD: korumak
+[korumak:protect] verb · A2
+  gloss: to keep someone or something safe from harm or danger
+  definition: birini ya da bir şeyi zarar görmekten veya tehlikeden uzak tutmak
+  example: Kask takmak başını korumak için önemlidir.
+  en: to protect   | alternatives: to keep safe / to guard
+  de: schützen   | alternatives: bewahren  <- CHECK
+[korumak:preserve_maintain] verb · B1
+  gloss: to keep something in its existing state, not let it change
+  definition: bir şeyin değişmeden aynı kalmasını sağlamak
+  example: Bu eski bina, tarihî görünümünü koruyor.
+  en: to preserve   | alternatives: to maintain
+  de: bewahren   | alternatives: erhalten / beibehalten  <- CHECK
+
+## WORD: koruyucu
+[koruyucu:guardian_caretaker] adjective · B2
+  gloss: a person who protects or looks after someone or something
+  definition: başka birinin güvenliğini sağlayan ve onunla ilgilenen kişi
+  example: Yeni koruyucusu, onunla her gün ilgileniyor.
+  en: guardian   | alternatives: protector / caretaker
+  de: Beschützer   | alternatives: Betreuer / Vormund  <- CHECK
+
+## WORD: koskoca
+[koskoca:huge_enormous] adjective · B1
+  gloss: very big, enormous (often with a sense of awe)
+  definition: boyutu çok büyük olan, şaşkınlık uyandıracak kadar geniş
+  example: Koskoca bir fil, küçük bir fareyle oyun oynuyordu.
+  en: huge   | alternatives: enormous / massive
+  de: riesig   | alternatives: gewaltig / enorm  <- CHECK
+[koskoca:whole_entire] adjective · B1
+  gloss: the whole of something, all of it (emphasizing size or extent)
+  definition: bir şeyin tamamı, hepsi, bütünü
+  example: Koskoca günü evde tek başıma geçirdim.
+  en: whole   | alternatives: entire
+  de: ganz  <- CHECK
+
+## WORD: kot
+[kot:jeans_denim_trousers] noun · A2
+  gloss: trousers made of denim, or denim clothing generally
+  definition: genellikle mavi, kalın kumaştan yapılan pantolon
+  example: Yeni kotumu hafta sonu giydim.
+  en: jeans
+  de: Jeans   | alternatives: Jeanshose  <- CHECK
+
+## WORD: kot pantolon
+[kot pantolon:jeans] noun · A1
+  gloss: trousers made of strong cotton cloth, usually blue
+  definition: kalın pamuklu kumaştan yapılan, çoğunlukla mavi renkli bir giysi
+  example: Yeni kot pantolonumu bugün giydim.
+  en: jeans
+  de: Jeans   | alternatives: Jeanshose  <- CHECK
+
+## WORD: kota
+[kota:quota_limit] noun · B2
+  gloss: a fixed maximum amount or number allowed
+  definition: izin verilen en yüksek miktar veya sayı
+  example: Bu ay internet kotamı erken doldurdum.
+  en: quota   | alternatives: limit / allowance
+  de: Limit   | alternatives: Quote / Kontingent  <- CHECK
+
+## WORD: kova
+[kova:bucket] noun · A1
+  gloss: a container with a handle for carrying water
+  definition: su taşımak için kullanılan, sapı olan kap
+  example: Bahçeyi sulamak için kovayı suyla doldurdu.
+  en: bucket
+  de: Eimer  <- CHECK
+
+## WORD: kovalamaca
+[kovalamaca:chase_pursuit] noun · A2
+  gloss: the act of chasing or running after someone
+  definition: birinin arkasından koşup onu yakalamaya çalışma
+  example: Bahçede çocuklar arasında uzun bir kovalamaca başladı.
+  en: chase   | alternatives: pursuit
+  de: Verfolgungsjagd   | alternatives: Jagd  <- CHECK
+[kovalamaca:game_of_tag] noun · A2
+  gloss: children's game where one player chases the others
+  definition: bir kişinin diğerlerini yakalamaya çalıştığı çocuk oyunu
+  example: Bahçede arkadaşlarımla kovalamaca oynadık.
+  en: tag
+  de: Fangen   | alternatives: Fangspiel  <- CHECK
+
+## WORD: kovalamak
+[kovalamak:chase_pursue] verb · B1
+  gloss: to run after someone or something to catch them
+  definition: birinin veya bir şeyin arkasından koşup ona yetişmeye çalışmak
+  example: Köpek, bahçedeki kediyi kovaladı.
+  en: to chase   | alternatives: to pursue
+  de: jagen   | alternatives: verfolgen  <- CHECK
+[kovalamak:drive_away] verb · B2
+  gloss: to force someone or something to leave a place
+  definition: birini ya da bir şeyi bulunduğu yerden gitmeye zorlamak
+  example: Köpekleri bahçeden kovalamak zorunda kaldık.
+  en: to drive away   | alternatives: to chase away / to chase off
+  de: verjagen   | alternatives: vertreiben  <- CHECK
+
+## WORD: kovan
+[kovan:beehive] noun · B1
+  gloss: a structure where bees live and make honey
+  definition: arıların içinde yaşayıp bal yaptığı yapı
+  example: Bahçedeki kovanlardan biri boş kalmış.
+  en: beehive   | alternatives: hive
+  de: Bienenstock   | alternatives: Bienenbeute  <- CHECK
+
+## WORD: kovboy
+[kovboy:cowboy] noun · B1
+  gloss: a man who herds cattle on horseback in the American West
+  definition: Amerika'nın batısında at üstünde sığır güden erkek
+  example: Filmdeki kovboy atına atlayıp çölde ilerledi.
+  en: cowboy
+  de: Cowboy  <- CHECK
+
+## WORD: kovmak
+[kovmak:fire_from_job] verb · A2
+  gloss: to make someone leave their job
+  definition: birinin işine son vermek, çalışmasını durdurmak
+  example: Patron, işe geç kalan adamı kovdu.
+  en: to fire   | alternatives: to dismiss / to sack
+  de: entlassen  <- CHECK
+[kovmak:drive_away] verb · A2
+  gloss: to force someone or an animal to leave a place
+  definition: birinin ya da bir hayvanın bulunduğu yerden gitmesini sağlamak
+  example: Bahçedeki kedileri görünce hemen kovdum.
+  en: to chase away   | alternatives: to drive away
+  de: verjagen   | alternatives: vertreiben / wegjagen  <- CHECK
+
+## WORD: kovuşturmak
+[kovuşturmak:legal_prosecute] verb · B2
+  gloss: to carry out a criminal investigation or prosecution
+  definition: sanık hakkında mahkemede yasal işlem yürütmek
+  example: Savcı, sanığı ağır suçlardan dolayı kovuşturdu.
+  en: to prosecute
+  de: strafrechtlich verfolgen   | alternatives: verfolgen / anklagen  <- CHECK
+
+## WORD: koy
+[koy:small_bay] noun · A2
+  gloss: a small sheltered inlet along a coast
+  definition: denizin karaya doğru girdiği, dalgalardan korunaklı küçük yer
+  example: Teknemizi gece boyunca bu koyda tuttuk.
+  en: cove   | alternatives: bay
+  de: Bucht  <- CHECK
+
+## WORD: koymak
+[koymak:put_place] verb · A1
+  gloss: to put or place something somewhere
+  definition: bir şeyi bir yere bırakmak veya yerleştirmek
+  example: Anahtarları masanın üzerine koy.
+  en: to put   | alternatives: to place
+  de: legen   | alternatives: stellen / setzen  <- CHECK
+[koymak:add_ingredient] verb · A2
+  gloss: to add an ingredient to food or drink
+  definition: yemeğin ya da içeceğin içine bir malzeme eklemek
+  example: Çorbaya biraz tuz koymak gerekiyor.
+  en: to add
+  de: hinzufügen   | alternatives: zugeben / geben  <- CHECK
+[koymak:give_name] verb · A2
+  gloss: to give a name to someone or something
+  definition: bir kişiye ya da şeye ad vermek
+  example: Yeni doğan kediye Pamuk adını koyduk.
+  en: to name   | alternatives: to call
+  de: nennen  <- CHECK
+[koymak:establish_impose] verb · B2
+  gloss: to establish or impose a rule, limit, or condition
+  definition: uyulması gereken bir kuralı veya sınırı belirlemek
+  example: Yönetim, binada sessizlik saati koydu.
+  en: to set   | alternatives: to impose / to establish
+  de: festlegen   | alternatives: einführen  <- CHECK
+
+## WORD: koyu
+[koyu:dark_color] adjective · A1
+  gloss: having a deep, not light color
+  definition: rengi açık olmayan, derin tonlu
+  example: Koyu mavi bir gömlek aldım.
+  en: dark
+  de: dunkel  <- CHECK
+[koyu:thick_consistency] adjective · A2
+  gloss: having a thick, dense, not watery consistency
+  definition: sulu olmayan, yoğun ve akıcı olmayan bir kıvamı olan
+  example: Çorbayı çok kaynatınca koyu bir hâl aldı.
+  en: thick   | alternatives: dense
+  de: dick   | alternatives: dickflüssig / sämig  <- CHECK
+[koyu:intense_strong] adjective · B1
+  gloss: having a strong flavor or intense character
+  definition: tadı veya kokusu çok belirgin ve güçlü olan
+  example: Sabahları koyu bir kahve içmeyi severim.
+  en: strong   | alternatives: intense
+  de: kräftig   | alternatives: stark / intensiv  <- CHECK
+
+## WORD: koyulmak
+[koyulmak:be_put_placed] verb · A2
+  gloss: to be put or placed somewhere; to get set down
+  definition: bir yere bırakılmak veya yerleştirilmek
+  example: Kitaplar masanın üstüne koyuldu.
+  en: to be put   | alternatives: to be placed
+  de: gelegt werden   | alternatives: gestellt werden  <- CHECK
+[koyulmak:set_about_start] verb · B1
+  gloss: to set about doing something, to start an activity
+  definition: bir işi yapmaya girişmek
+  example: Herkes toplantıdan sonra temizliğe koyuldu.
+  en: to set about
+  de: sich daranmachen   | alternatives: anfangen / beginnen / loslegen  <- CHECK
+
+## WORD: koyun
+[koyun:sheep_animal] noun · A1
+  gloss: a farm animal kept for wool and meat
+  definition: yünü ve eti için beslenen, dört ayaklı evcil hayvan
+  example: Çoban sabah erkenden koyunları otlatmaya götürdü.
+  en: sheep
+  de: Schaf  <- CHECK
+
+## WORD: koz
+[koz:trump_card] noun · B1
+  gloss: a card of the suit that beats all other suits in a game
+  definition: oyunda öteki renklerden üstün sayılan kart türü
+  example: Kozu elinde tutunca oyunu kolayca kazandı.
+  en: trump
+  de: Trumpf   | alternatives: Trumpfkarte  <- CHECK
+[koz:advantage] noun · B1
+  gloss: a favorable position or advantage over others
+  definition: başkalarına göre daha iyi durumda olmayı sağlayan üstünlük
+  example: Bu işte deneyimi sayesinde elinde büyük bir koz var.
+  en: advantage   | alternatives: edge
+  de: Vorteil   | alternatives: Trumpf  <- CHECK
+
+## WORD: koza
+[koza:cocoon] noun · B2
+  gloss: the silky case a caterpillar spins around itself
+  definition: tırtılın kendini sarmak için ördüğü ipeksi kılıf
+  example: İpek böceği yaprakların arasında kozasını örüyordu.
+  en: cocoon
+  de: Kokon  <- CHECK
+
+## WORD: kozalak
+[kozalak:pine_cone] noun · B1
+  gloss: the woody cone of a pine or fir tree
+  definition: çam ve köknar gibi ağaçlarda tohumları taşıyan odunsu yapı
+  example: Ormanda yürürken yere düşmüş bir kozalak buldum.
+  en: pine cone
+  de: Zapfen   | alternatives: Tannenzapfen  <- CHECK
+
+## WORD: kozmetik
+[kozmetik:beauty_products] noun · B2
+  gloss: products used to improve or change the appearance of the face or body
+  definition: yüzün veya vücudun görünüşünü değiştirmek ya da güzelleştirmek için kullanılan ürün
+  example: Ablam her ay kozmetiğe çok para harcıyor.
+  en: cosmetics   | alternatives: makeup
+  de: Kosmetik   | alternatives: Kosmetikprodukte  <- CHECK
+[kozmetik:relating_to_beauty] adjective · B2
+  gloss: relating to cosmetics or beauty care
+  definition: güzellik ve kişisel bakım ürünleriyle ilgili
+  example: Mağazada kozmetik ürünler için yeni bir bölüm açıldı.
+  en: cosmetic   | alternatives: beauty
+  de: kosmetisch   | alternatives: Kosmetik-  <- CHECK
+
+## WORD: kozmik
+[kozmik:relating_to_cosmos] adjective · B2
+  gloss: relating to the universe or outer space
+  definition: evrenin bütünü ve uzayla ilgili olan
+  example: Bilim insanları kozmik ışınları uzun yıllardır inceliyor.
+  en: cosmic
+  de: kosmisch  <- CHECK
+
+## WORD: kozmoloji
+[kozmoloji:study_of_universe] noun · C1
+  gloss: the scientific study of the origin and structure of the universe
+  definition: evrenin nasıl oluştuğunu ve yapısını bilimsel yöntemlerle inceleyen alan
+  example: Kozmoloji dersi evrenin geçmişine farklı bir bakış sundu.
+  en: cosmology
+  de: Kosmologie  <- CHECK
+
+## WORD: kozmonot
+[kozmonot:astronaut] noun · B2
+  gloss: a person trained to travel in space
+  definition: uzayda yolculuk yapmak için eğitilmiş kişi
+  example: Kozmonot, uzay istasyonunda bir hafta boyunca deney yaptı.
+  en: cosmonaut   | alternatives: astronaut
+  de: Astronaut   | alternatives: Kosmonaut  <- CHECK
+
+## WORD: kozmopolit
+[kozmopolit:multicultural] adjective · B2
+  gloss: made up of people or influences from many countries and cultures
+  definition: çok farklı ülke ve kültürlerden insanları bir arada barındıran
+  example: Bu kozmopolit şehirde çok farklı mutfaklar bulabilirsin.
+  en: cosmopolitan   | alternatives: multicultural
+  de: multikulturell   | alternatives: kosmopolitisch  <- CHECK
+
+## WORD: koç
+[koç:coach_trainer] noun · B1
+  gloss: a person who trains a sports team or players
+  definition: bir spor takımını veya sporcuyu çalıştırıp hazırlayan kişi
+  example: Takımın yeni koçu antrenmanları çok yoğun yaptırıyor.
+  en: coach   | alternatives: trainer
+  de: Trainer   | alternatives: Coach  <- CHECK
+[koç:ram_male_sheep] noun · B1
+  gloss: an adult male sheep
+  definition: erişkin erkek koyun
+  example: Çoban, sürüdeki koçu ayrı bir yere götürdü.
+  en: ram
+  de: Widder  <- CHECK
+
+## WORD: koğuş
+[koğuş:shared_sleeping_room] noun · B1
+  gloss: a large shared room where many people sleep, such as in a hospital, prison, or barracks
+  definition: birçok kişinin aynı yerde uyuduğu büyük oda
+  example: Gece herkes koğuşta sessizce uyudu.
+  en: dormitory   | alternatives: ward
+  de: Schlafsaal  <- CHECK
+
+## WORD: koşmak
+[koşmak:run_move_fast] verb · A1
+  gloss: to move quickly on foot, faster than walking
+  definition: ayaklarla hızlı biçimde bir yere doğru ilerlemek
+  example: Çocuklar bahçede hızlıca koşuyor.
+  en: to run
+  de: rennen   | alternatives: laufen  <- CHECK
+
+## WORD: koşu
+[koşu:running_activity] noun · A2
+  gloss: the act or sport of running
+  definition: ayakları hızlı hızlı hareket ettirerek ilerleme işi
+  example: Her sabah parkta kısa bir koşu yapıyorum.
+  en: running   | alternatives: run
+  de: Laufen   | alternatives: Lauf  <- CHECK
+[koşu:race_competition] noun · A2
+  gloss: a race or running competition
+  definition: belirli bir mesafede en hızlı olmak için yapılan yarış
+  example: Okulda düzenlenen koşuya bütün sınıf katıldı.
+  en: race
+  de: Lauf   | alternatives: Rennen  <- CHECK
+
+## WORD: koşucu
+[koşucu:runner_person] noun · A2
+  gloss: a person who runs, especially in a race or as a sport
+  definition: yarışlarda veya spor için hızlı adımlarla ilerleyen kişi
+  example: Koşucu yarış başlamadan önce ısındı.
+  en: runner
+  de: Läufer  <- CHECK
+
+## WORD: koşul
+[koşul:condition_requirement] noun · B1
+  gloss: something that must be true or done for something else to happen
+  definition: bir şeyin olması için gerekli olan durum
+  example: Bu işe başvurmanın ilk koşulu diplomadır.
+  en: requirement   | alternatives: condition / prerequisite
+  de: Voraussetzung   | alternatives: Bedingung  <- CHECK
+
+## WORD: koşuşmak
+[koşuşmak:run_together] verb · B2
+  gloss: to run together in a group or hurry toward the same place
+  definition: bir grup hâlinde aynı yere doğru hızla gitmek
+  example: Alarm çalınca herkes çıkışa doğru koşuştu.
+  en: to rush   | alternatives: to flock / to run together
+  de: zusammenlaufen  <- CHECK
+[koşuşmak:bustle_about] verb · B2
+  gloss: to rush or run about busily in different directions
+  definition: bir işi yetiştirmek için farklı yönlere aceleyle gidip gelmek
+  example: Hazırlık sırasında herkes odanın içinde koşuşuyordu.
+  en: to bustle about   | alternatives: to rush about
+  de: herumwuseln   | alternatives: umherrennen / herumrennen  <- CHECK
+
+## WORD: kraker
+[kraker:cracker_biscuit] noun · A2
+  gloss: a thin, dry, crisp savoury biscuit eaten as a snack
+  definition: ince, kuru ve çıtır çıtır olan tuzlu küçük bisküvi
+  example: Çocuklar aç kalınca birer kraker yedi.
+  en: cracker
+  de: Cracker  <- CHECK
+
+## WORD: kral
+[kral:king_monarch] noun · A1
+  gloss: a male ruler of a country, a monarch
+  definition: bir ülkeyi yöneten erkek hükümdar
+  example: Kral halkıyla meydanda buluştu.
+  en: king
+  de: König  <- CHECK
+
+## WORD: kraliyet
+[kraliyet:royalty_monarchy] noun · B1
+  gloss: the royal family or the institution of a king or queen
+  definition: monarşiyle yönetilen ülkedeki hükümdar ailesi ya da yönetim biçimi
+  example: Kraliyet ailesi törene birlikte katıldı.
+  en: royalty   | alternatives: monarchy
+  de: Königshaus   | alternatives: Monarchie  <- CHECK
+
+## WORD: kraliçe
+[kraliçe:female_monarch] noun · A2
+  gloss: a woman who rules a country as its monarch
+  definition: bir ülkenin yönetimini tek başına üstlenen kadın
+  example: Halk, kraliçeyi sarayın balkonunda selamladı.
+  en: queen
+  de: Königin  <- CHECK

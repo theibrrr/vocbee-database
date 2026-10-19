@@ -1,0 +1,2141 @@
+## WORD: remedy
+[remedy:cure_treatment] noun · B1
+  gloss: a cure or treatment for an illness or problem
+  definition: a medicine or treatment that helps someone recover from an illness
+  example: The doctor suggested a simple remedy for my cough.
+  tr: çare   | alternatives: ilaç / tedavi
+  de: Heilmittel   | alternatives: Mittel  <- CHECK
+[remedy:solution] noun · B1
+  gloss: a way of solving a problem or improving a situation
+  definition: a way to deal with a problem or make a situation better
+  example: The team found a remedy for the delays in delivery.
+  tr: çözüm   | alternatives: çare
+  de: Lösung   | alternatives: Mittel / Abhilfe  <- CHECK
+
+## WORD: remember
+[remember:recall_from_memory] verb · A1
+  gloss: to bring something back to your mind
+  definition: to bring something back into your mind
+  example: I cannot remember your phone number.
+  tr: hatırlamak   | alternatives: anımsamak
+  de: sich erinnern   | alternatives: sich entsinnen  <- CHECK
+[remember:not_forget_to_do] verb · A2
+  gloss: to not forget to do something you must do
+  definition: to not forget to do something that you must do
+  example: Please remember to lock the door before you leave.
+  tr: unutmamak
+  de: daran denken   | alternatives: nicht vergessen  <- CHECK
+
+## WORD: remembrance
+[remembrance:act_of_remembering] noun · B1
+  gloss: the act of remembering and honouring someone or something
+  definition: an act that shows respect for someone or something from the past
+  example: The town held a ceremony in remembrance of its founders.
+  tr: anma
+  de: Gedenken   | alternatives: Erinnerung / Andenken  <- CHECK
+
+## WORD: remind
+[remind:make_remember] verb · A2
+  gloss: make someone remember something or think of it
+  definition: to make someone think of something they must do
+  example: Please remind me to buy milk on the way home.
+  tr: hatırlatmak
+  de: erinnern  <- CHECK
+
+## WORD: reminder
+[reminder:prompt_to_remember] noun · B1
+  gloss: something that helps you remember a person, thing, or task
+  definition: a note or sign that helps you think of someone, something, or a task
+  example: I set a reminder to pay the electricity bill.
+  tr: hatırlatıcı
+  de: Erinnerung   | alternatives: Gedächtnisstütze  <- CHECK
+
+## WORD: remnant
+[remnant:small_part_left] noun · C1
+  gloss: a small part of something that remains after the rest is gone
+  definition: a small piece still present after most of something has been used or removed
+  example: She used the remnant of fabric to patch her sleeve.
+  tr: artık   | alternatives: kalan parça / kalıntı
+  de: Rest   | alternatives: Überrest / Reststück  <- CHECK
+
+## WORD: remodel
+[remodel:renovate_building] verb · B2
+  gloss: to change the structure or design of a building or room
+  definition: to make major changes to a building or room's design
+  example: They plan to remodel the kitchen before their baby arrives.
+  tr: yenilemek   | alternatives: tadilat yapmak
+  de: umbauen   | alternatives: renovieren  <- CHECK
+
+## WORD: remorse
+[remorse:deep_regret] noun · C1
+  gloss: a strong feeling of sadness and guilt about something wrong you did
+  definition: a painful feeling of guilt after doing something wrong
+  example: He showed genuine remorse and apologized to the people he had hurt.
+  tr: pişmanlık   | alternatives: vicdan azabı
+  de: Reue   | alternatives: Gewissensbisse  <- CHECK
+
+## WORD: remote
+[remote:far_away] adjective · A2
+  gloss: far away from places where people live or work
+  definition: far away from towns and other people
+  example: They live in a remote village in the mountains.
+  tr: uzak   | alternatives: ıssız
+  de: abgelegen  <- CHECK
+[remote:distant_in_time] adjective · B2
+  gloss: very different from the present; far in the past or future
+  definition: happening a very long time ago or far in the future
+  example: Dinosaurs lived in a remote period of Earth's history.
+  tr: uzak   | alternatives: çok eski
+  de: entfernt   | alternatives: weit zurückliegend  <- CHECK
+[remote:unlikely] adjective · B2
+  gloss: very unlikely to happen; slight
+  definition: very unlikely to happen
+  example: There is only a remote chance of rain today.
+  tr: düşük   | alternatives: uzak / zayıf
+  de: gering  <- CHECK
+
+## WORD: removal
+[removal:taking_away] noun · C1
+  gloss: the act of taking something away or getting rid of it
+  definition: the act of making something no longer present or available
+  example: The council approved the removal of the old bridge.
+  tr: kaldırma
+  de: Entfernung   | alternatives: Beseitigung  <- CHECK
+[removal:dismissal_from_job] noun · B2
+  gloss: the act of forcing someone to leave their job
+  definition: the act of making someone leave a position at work
+  example: The board discussed her removal after the investigation.
+  tr: görevden alma   | alternatives: işten çıkarma
+  de: Entlassung   | alternatives: Absetzung  <- CHECK
+
+## WORD: remove
+[remove:take_away] verb · B1
+  gloss: to take something away from a place or position
+  definition: to take something away from a place or position
+  example: Please remove the books from the table before dinner.
+  tr: çıkarmak   | alternatives: kaldırmak / almak
+  de: entfernen   | alternatives: wegnehmen  <- CHECK
+[remove:take_off_clothing] verb · A2
+  gloss: to take off a piece of clothing
+  definition: to take clothing off your body
+  example: Please remove your shoes before coming inside.
+  tr: çıkarmak
+  de: ausziehen  <- CHECK
+[remove:dismiss_from_job] verb · B2
+  gloss: to dismiss someone from a job or position
+  definition: to force someone to leave their job or position
+  example: The manager was removed from his post after the scandal.
+  tr: görevden almak   | alternatives: azletmek
+  de: entlassen  <- CHECK
+
+## WORD: rename
+[rename:give_new_name] verb · B1
+  gloss: to give someone or something a new name
+  definition: to change what a person, place or thing is called
+  example: The company decided to rename the product after the survey.
+  tr: yeniden adlandırmak
+  de: umbenennen  <- CHECK
+
+## WORD: render
+[render:cause_to_be] verb · C1
+  gloss: to cause someone or something to be in a certain state
+  definition: to make someone or something enter a particular condition or state
+  example: The sudden news rendered him unable to speak.
+  tr: kılmak   | alternatives: hâle getirmek / yapmak
+  de: machen   | alternatives: versetzen  <- CHECK
+[render:provide_service] verb · C1
+  gloss: to give help, a service or a performance to someone
+  definition: to give help, a service or a performance to someone
+  example: The volunteers rendered assistance to families after the flood.
+  tr: sunmak   | alternatives: sağlamak / vermek
+  de: leisten  <- CHECK
+[render:represent] verb · C1
+  gloss: to represent or describe something in a particular way
+  definition: to show or describe something in a certain way
+  example: The painting renders the city as a place of great beauty.
+  tr: yansıtmak   | alternatives: betimlemek / tasvir etmek
+  de: darstellen   | alternatives: wiedergeben / schildern  <- CHECK
+
+## WORD: renew
+[renew:extend_validity] verb · B1
+  gloss: to make a document, agreement, or membership valid for another period
+  definition: to make a document or agreement valid for a longer time
+  example: I need to renew my passport before we travel abroad.
+  tr: yenilemek
+  de: verlängern   | alternatives: erneuern  <- CHECK
+[renew:restore_energy] verb · B1
+  gloss: to make someone or something feel fresh, strong, or active again
+  definition: to help someone feel rested, strong, and ready to act again
+  example: After lunch, a quick walk renewed his energy.
+  tr: canlandırmak   | alternatives: tazelemek
+  de: erfrischen   | alternatives: stärken / beleben / neue Kraft geben  <- CHECK
+
+## WORD: renewable
+[renewable:naturally_replenished] adjective · B2
+  gloss: able to be naturally replaced or replenished, especially as an energy source
+  definition: able to be naturally replaced after people use it
+  example: Our town plans to use renewable energy for streetlights.
+  tr: yenilenebilir
+  de: erneuerbar   | alternatives: regenerativ  <- CHECK
+
+## WORD: renovate
+[renovate:restore_building] verb · B2
+  gloss: to repair and improve an old building or room
+  definition: to make an old building or room better by fixing damaged parts
+  example: They plan to renovate the kitchen before the baby arrives.
+  tr: yenilemek   | alternatives: tadilat yapmak / onarmak
+  de: renovieren   | alternatives: sanieren / modernisieren  <- CHECK
+
+## WORD: renovation
+[renovation:repair_modernize] noun · C1
+  gloss: the work of repairing and improving an old building or room
+  definition: work done to make an older building or room better and more modern
+  example: The hotel will close for renovation during the winter.
+  tr: yenileme   | alternatives: tadilat
+  de: Renovierung   | alternatives: Sanierung  <- CHECK
+
+## WORD: renowned
+[renowned:famous_respected] adjective · C1
+  gloss: famous and admired for skill or quality
+  definition: known and admired by many people for being very good
+  example: She is a renowned expert on ancient art.
+  tr: ünlü   | alternatives: tanınmış
+  de: renommiert   | alternatives: angesehen / berühmt  <- CHECK
+
+## WORD: rent
+[rent:rent_payment] noun · A2
+  gloss: money paid regularly to use a home, land, or other property
+  definition: money you pay regularly to live in a place you do not own
+  example: We pay the rent on the first day of each month.
+  tr: kira
+  de: Miete  <- CHECK
+[rent:pay_to_use] verb · A2
+  gloss: to pay to use property that you do not own, usually temporarily
+  definition: to pay money to use a home, room, or other property for a time
+  example: We rent a small flat near the station.
+  tr: kiralamak
+  de: mieten  <- CHECK
+[rent:let_out_for_payment] verb · B1
+  gloss: to allow someone to use your property in return for payment
+  definition: to let someone use your house or land for money
+  example: They rent their old flat to a young couple.
+  tr: kiraya vermek
+  de: vermieten  <- CHECK
+
+## WORD: rental
+[rental:payment_for_use] noun · B2
+  gloss: money paid to use something for a period
+  definition: money you pay to use something for a period of time
+  example: The monthly rental for the flat includes heating and water.
+  tr: kira   | alternatives: kira bedeli
+  de: Miete  <- CHECK
+[rental:available_for_rent] adjective · B2
+  gloss: available to be rented
+  definition: available for someone to pay to use for a time
+  example: They found a rental car near the airport for the weekend.
+  tr: kiralık
+  de: Miet  <- CHECK
+
+## WORD: reopen
+[reopen:open_again_place] verb · B1
+  gloss: to open a shop, school or building again after closing
+  definition: to let people enter a shop or building again after it was closed
+  example: The museum will reopen after repairs are finished.
+  tr: yeniden açılmak   | alternatives: yeniden açmak / tekrar açılmak
+  de: wiedereröffnen   | alternatives: wieder öffnen  <- CHECK
+
+## WORD: reorganize
+[reorganize:change_structure] verb · B2
+  gloss: to change the way something is organized or arranged
+  definition: to change how the parts or people in something are set up
+  example: The manager decided to reorganize the team after the busy season.
+  tr: yeniden düzenlemek   | alternatives: yeniden organize etmek
+  de: umorganisieren   | alternatives: umstrukturieren / neu organisieren  <- CHECK
+
+## WORD: repaint
+[repaint:paint_again] noun · B2
+  gloss: an act of painting something again
+  definition: the act of adding a fresh coat of color to an already colored surface
+  example: The old walls need a repaint before winter comes.
+  tr: yeniden boyama   | alternatives: tekrar boyama
+  de: Neuanstrich  <- CHECK
+
+## WORD: repair
+[repair:fix_something] verb · A2
+  gloss: to make something broken or damaged work again
+  definition: to make something that is broken work properly again
+  example: Can you repair my bike before the weekend?
+  tr: onarmak   | alternatives: tamir etmek / düzeltmek
+  de: reparieren   | alternatives: instand setzen  <- CHECK
+[repair:act_of_fixing] noun · A2
+  gloss: work done to fix something broken or damaged
+  definition: work done to make something broken or damaged good again
+  example: The repair of our roof took two days.
+  tr: tamir   | alternatives: onarım
+  de: Reparatur   | alternatives: Instandsetzung  <- CHECK
+
+## WORD: repay
+[repay:pay_back_money] verb · B1
+  gloss: to pay money back to someone you borrowed from
+  definition: to give someone back the money you borrowed
+  example: I promised to repay her by the end of June.
+  tr: geri ödemek   | alternatives: borcunu ödemek / ödemek
+  de: zurückzahlen  <- CHECK
+[repay:return_favour] verb · B2
+  gloss: to do something good for someone in return
+  definition: to do something helpful for someone because they helped you earlier
+  example: She helped me move, so I repaid her by cooking dinner.
+  tr: karşılığını vermek   | alternatives: karşılık vermek
+  de: sich revanchieren   | alternatives: vergelten  <- CHECK
+
+## WORD: repeat
+[repeat:say_again] verb · A1
+  gloss: to say or do something again
+  definition: to say or do something one more time
+  example: Please repeat the question; I did not hear you.
+  tr: tekrarlamak   | alternatives: yinelemek
+  de: wiederholen  <- CHECK
+
+## WORD: repeatedly
+[repeatedly:repeatedly] adverb · B1
+  gloss: many times, or on several separate occasions
+  definition: many times, one after the other
+  example: She repeatedly asked him to close the door.
+  tr: tekrar tekrar   | alternatives: defalarca / sık sık
+  de: wiederholt   | alternatives: immer wieder  <- CHECK
+
+## WORD: repertoire
+[repertoire:repertoire_collection] noun · B2
+  gloss: a range of skills or works someone can use or perform
+  definition: a collection of skills or pieces someone is ready to use or perform
+  example: The band added two jazz standards to its repertoire.
+  tr: repertuvar
+  de: Repertoire  <- CHECK
+
+## WORD: repetition
+[repetition:repeating_act] noun · B2
+  gloss: the act of doing or saying something again
+  definition: the act of doing or saying the same thing again
+  example: The coach used repetition to help the team remember the play.
+  tr: tekrar   | alternatives: yineleme
+  de: Wiederholung  <- CHECK
+
+## WORD: replace
+[replace:put_instead] verb · A2
+  gloss: to put something in the place of another thing
+  definition: to put a new thing where an old one was
+  example: We need to replace the broken lamp before guests arrive.
+  tr: değiştirmek   | alternatives: yerine koymak
+  de: ersetzen   | alternatives: austauschen / auswechseln  <- CHECK
+[replace:take_over_role] verb · B1
+  gloss: to take someone’s place in a job or role
+  definition: to do someone's job or role instead of them
+  example: I will replace the team leader during her holiday.
+  tr: yerini almak   | alternatives: yerine geçmek
+  de: vertreten   | alternatives: ersetzen  <- CHECK
+
+## WORD: replacement
+[replacement:substitute_thing] noun · B2
+  gloss: a thing or person that takes the place of another
+  definition: a person or thing used instead of another
+  example: The broken handle needed a replacement before the trip.
+  tr: yedek   | alternatives: ikame / yerine geçen
+  de: Ersatz  <- CHECK
+[replacement:act_of_replacing] noun · B2
+  gloss: the act of putting someone or something in another's place
+  definition: the act of putting a new person or thing in place of another
+  example: The replacement of the old manager took place last week.
+  tr: değiştirme   | alternatives: ikame
+  de: Ersetzung   | alternatives: Austausch / Ablösung  <- CHECK
+
+## WORD: replica
+[replica:exact_copy] noun · B2
+  gloss: an exact copy of an object, often smaller
+  definition: an object made to look exactly like another, sometimes in a smaller size
+  example: The museum displayed a replica of the ancient ship.
+  tr: kopya   | alternatives: replika
+  de: Nachbildung   | alternatives: Replik / Kopie  <- CHECK
+
+## WORD: reply
+[reply:answer] verb · A2
+  gloss: to say or write something in answer to someone
+  definition: to say or write something after someone speaks or sends a message
+  example: Please reply to my email before Friday.
+  tr: yanıtlamak   | alternatives: yanıt vermek
+  de: antworten  <- CHECK
+[reply:answer_noun] noun · A2
+  gloss: something said or written as an answer
+  definition: something said or written as an answer to someone
+  example: I sent her a short reply to her message.
+  tr: cevap   | alternatives: yanıt
+  de: Antwort  <- CHECK
+
+## WORD: report
+[report:written_account] noun · A2
+  gloss: a written or spoken account giving information about something
+  definition: a written or spoken description of facts or events
+  example: She wrote a short report about the meeting for her boss.
+  tr: rapor
+  de: Bericht  <- CHECK
+[report:give_account] verb · B1
+  gloss: to tell someone about something that happened
+  definition: to tell someone about something that happened
+  example: Please report the accident to the police immediately.
+  tr: bildirmek   | alternatives: haber vermek
+  de: melden   | alternatives: berichten / mitteilen  <- CHECK
+[report:news_item] noun · B1
+  gloss: a news article or broadcast about an event
+  definition: a news story about an event, on TV or in a paper
+  example: We watched a report about the storm on the evening news.
+  tr: haber
+  de: Bericht   | alternatives: Meldung  <- CHECK
+[report:school_assessment] noun · B1
+  gloss: a written statement of a pupil's progress at school
+  definition: a teacher's written description of how a student is doing at school
+  example: We read my son's report together after school.
+  tr: karne
+  de: Zeugnis  <- CHECK
+
+## WORD: reportedly
+[reportedly:according_to_reports] adverb · C1
+  gloss: according to what people say or report
+  definition: as people say, though the information has not been confirmed
+  example: The train was reportedly delayed by bad weather.
+  tr: bildirildiğine göre   | alternatives: söylenene göre
+  de: angeblich  <- CHECK
+
+## WORD: reporter
+[reporter:news_journalist] noun · A1
+  gloss: a person who gathers news and writes or broadcasts it
+  definition: a person who tells people about news for a newspaper or TV
+  example: The reporter asked the man many questions about the fire.
+  tr: muhabir   | alternatives: gazeteci
+  de: Reporter   | alternatives: Journalist  <- CHECK
+
+## WORD: represent
+[represent:stand_for] verb · A2
+  gloss: to stand for or be a symbol of something
+  definition: to be a sign or symbol of something else
+  example: The dove on the flag represents peace.
+  tr: simgelemek   | alternatives: temsil etmek
+  de: symbolisieren   | alternatives: stehen für / darstellen  <- CHECK
+[represent:depict] verb · B1
+  gloss: to show or describe someone in a picture or story
+  definition: to show what someone looks like or what they do in a picture or story
+  example: The film represents the town's history through one family.
+  tr: yansıtmak   | alternatives: tasvir etmek / betimlemek
+  de: darstellen   | alternatives: abbilden / schildern  <- CHECK
+[represent:make_up] verb · B2
+  gloss: to form or amount to a particular part of a whole
+  definition: to form a particular part or percentage of a whole
+  example: Online orders represent nearly half of our sales this month.
+  tr: oluşturmak   | alternatives: teşkil etmek
+  de: ausmachen   | alternatives: darstellen  <- CHECK
+
+## WORD: representation
+[representation:depiction] noun · B2
+  gloss: a picture, image or description that shows something
+  definition: a picture or description that shows what something looks like
+  example: The map is a useful representation of the island's coastline.
+  tr: gösterim   | alternatives: betimleme / tasvir
+  de: Darstellung   | alternatives: Abbildung  <- CHECK
+
+## WORD: representative
+[representative:person_acting_for_group] noun · B1
+  gloss: a person chosen to speak or act for a group
+  definition: a person chosen to speak or act for a group
+  example: Each class sent one representative to the student meeting.
+  tr: temsilci
+  de: Vertreter  <- CHECK
+
+## WORD: repress
+[repress:suppress_feelings] verb · B2
+  gloss: to stop yourself from showing or feeling emotions, thoughts, or desires
+  definition: to keep emotions or thoughts inside instead of showing them
+  example: She tried to repress her anger during the meeting.
+  tr: bastırmak
+  de: unterdrücken   | alternatives: verdrängen  <- CHECK
+
+## WORD: repression
+[repression:political_suppression] noun · B2
+  gloss: the harsh use of control or force to prevent opposition
+  definition: the harsh use of force to stop people opposing a government
+  example: The new laws led to the repression of peaceful protests.
+  tr: baskı   | alternatives: bastırma
+  de: Unterdrückung   | alternatives: Repression  <- CHECK
+[repression:psychological_suppression] noun · C1
+  gloss: the unconscious blocking of painful thoughts or feelings
+  definition: an unconscious process that keeps painful thoughts or feelings out of awareness
+  example: Her therapist helped her understand the repression behind her sudden fear.
+  tr: bastırma
+  de: Verdrängung  <- CHECK
+
+## WORD: reprint
+[reprint:reprinted_edition] noun · B2
+  gloss: a new printing of a book or other published work
+  definition: a new printing of a book or other published work
+  example: The publisher released a reprint of the novel last year.
+  tr: yeniden basım   | alternatives: yeniden baskı
+  de: Nachdruck  <- CHECK
+
+## WORD: reproduce
+[reproduce:make_copy] verb · B1
+  gloss: to make a copy of something, such as a picture or sound
+  definition: to make something that looks or sounds like an original
+  example: The printer can reproduce this picture in color.
+  tr: kopyalamak   | alternatives: çoğaltmak / yeniden üretmek
+  de: kopieren   | alternatives: reproduzieren / wiedergeben  <- CHECK
+[reproduce:have_offspring] verb · B1
+  gloss: to produce young or new plants or animals
+  definition: to have young plants or animals of the same kind
+  example: Many birds reproduce in the spring when the weather gets warm.
+  tr: üremek   | alternatives: çoğalmak
+  de: sich fortpflanzen   | alternatives: sich vermehren  <- CHECK
+
+## WORD: reproduction
+[reproduction:copying_process] noun · C1
+  gloss: the act of making a copy of something
+  definition: the act of making something again in the same form as the original
+  example: The reproduction of the painting took several days.
+  tr: kopyalama   | alternatives: çoğaltma
+  de: Reproduktion   | alternatives: Vervielfältigung  <- CHECK
+[reproduction:biological_breeding] noun · B2
+  gloss: the process by which living things produce young
+  definition: the process by which living things have young
+  example: The lake's quiet shore is important for bird reproduction.
+  tr: üreme   | alternatives: çoğalma
+  de: Fortpflanzung   | alternatives: Vermehrung  <- CHECK
+
+## WORD: reproductive
+[reproductive:relating_to_reproduction] adjective · C1
+  gloss: relating to the process of producing babies or young
+  definition: connected with how people or animals have babies or young
+  example: The clinic offers reproductive health services to adults.
+  tr: üreme
+  de: reproduktiv   | alternatives: Fortpflanzungs-  <- CHECK
+
+## WORD: reprove
+[reprove:express_disapproval] verb · C1
+  gloss: to tell someone you disapprove of what they did
+  definition: to tell someone that their behavior was wrong
+  example: The manager reproved him for arriving late again.
+  tr: azarlamak   | alternatives: kınamak / paylamak
+  de: tadeln   | alternatives: zurechtweisen / rügen  <- CHECK
+
+## WORD: reptile
+[reptile:cold_blooded_animal] noun · B1
+  gloss: a cold-blooded animal such as a snake or lizard
+  definition: a cold-blooded animal with scales, like a snake or lizard
+  example: The zoo has a large reptile house with snakes and lizards.
+  tr: sürüngen
+  de: Reptil  <- CHECK
+
+## WORD: republic
+[republic:form_of_government] noun · B1
+  gloss: a country governed by elected representatives and a president
+  definition: a country governed by elected lawmakers and a chosen head of state
+  example: The republic held its first national election in June.
+  tr: cumhuriyet
+  de: Republik  <- CHECK
+
+## WORD: reputation
+[reputation:public_opinion] noun · B1
+  gloss: the opinion people generally have of someone or something
+  definition: what people generally think about a person or thing
+  example: The restaurant has a reputation for serving fresh bread.
+  tr: ün   | alternatives: itibar / nam
+  de: Ruf   | alternatives: Ansehen  <- CHECK
+
+## WORD: request
+[request:asking_for_something] noun · A2
+  gloss: the act of politely asking for something
+  definition: a polite act of asking someone for something
+  example: The hotel granted our request for a later checkout.
+  tr: istek   | alternatives: talep / rica
+  de: Bitte   | alternatives: Anfrage  <- CHECK
+[request:ask_politely] verb · B1
+  gloss: to ask for something politely or formally
+  definition: to ask for something in a polite or official way
+  example: She requested a quiet room at the hotel.
+  tr: rica etmek   | alternatives: istemek / talep etmek
+  de: bitten  <- CHECK
+
+## WORD: require
+[require:need] verb · B1
+  gloss: to need something or have it as a necessary condition
+  definition: to need something or make it necessary
+  example: This job requires good computer skills.
+  tr: gerektirmek
+  de: erfordern   | alternatives: brauchen  <- CHECK
+[require:demand_officially] verb · B2
+  gloss: to officially demand or order something
+  definition: to officially order that something must be done or provided
+  example: The new law requires all drivers to carry an identity card.
+  tr: zorunlu kılmak   | alternatives: gerektirmek / şart koşmak
+  de: vorschreiben   | alternatives: verlangen / fordern  <- CHECK
+
+## WORD: requirement
+[requirement:something_needed] noun · B1
+  gloss: something that is needed or demanded
+  definition: something that is necessary for a particular purpose
+  example: Clean water is a basic requirement for all living things.
+  tr: gereklilik   | alternatives: gereksinim / ihtiyaç
+  de: Voraussetzung   | alternatives: Erfordernis / Anforderung  <- CHECK
+[requirement:official_rule] noun · B1
+  gloss: an official rule stating what must be done
+  definition: an official rule that says what people must do
+  example: The new safety requirement applies to every worker in the factory.
+  tr: gereklilik   | alternatives: zorunluluk / şart / koşul
+  de: Vorschrift  <- CHECK
+
+## WORD: rescue
+[rescue:save_from_danger] verb · B1
+  gloss: to save someone from a dangerous or difficult situation
+  definition: to get someone out of a dangerous or bad situation
+  example: Firefighters rescued the family from the burning house.
+  tr: kurtarmak
+  de: retten   | alternatives: befreien  <- CHECK
+[rescue:act_of_saving] noun · B1
+  gloss: the act of saving someone from danger
+  definition: the act of saving someone from a dangerous situation
+  example: The rescue of the trapped miners took three whole days.
+  tr: kurtarma
+  de: Rettung   | alternatives: Befreiung  <- CHECK
+
+## WORD: research
+[research:study_investigation] noun · A2
+  gloss: careful study to discover new facts about something
+  definition: careful study to find new facts about something
+  example: She does research on plants at the university.
+  tr: araştırma   | alternatives: inceleme
+  de: Forschung   | alternatives: Untersuchung  <- CHECK
+[research:study_topic] verb · B2
+  gloss: to study something carefully to find out facts
+  definition: to study a subject carefully to discover new facts
+  example: Scientists research new ways to treat this disease.
+  tr: araştırmak   | alternatives: incelemek
+  de: erforschen   | alternatives: untersuchen  <- CHECK
+
+## WORD: researcher
+[researcher:person_who_studies] noun · B1
+  gloss: a person who studies a subject to discover new facts
+  definition: a person whose job is to study a subject and find new facts
+  example: The researcher spent two years studying the effects of sleep.
+  tr: araştırmacı
+  de: Forscher   | alternatives: Wissenschaftler  <- CHECK
+
+## WORD: resemblance
+[resemblance:similarity] noun · C1
+  gloss: the state of looking or being like something else
+  definition: the way two people or things share many features
+  example: There is a striking resemblance between the two old buildings.
+  tr: benzerlik
+  de: Ähnlichkeit  <- CHECK
+
+## WORD: resemble
+[resemble:be_similar_to] verb · B1
+  gloss: to look or be similar to someone or something
+  definition: to look or be like someone or something else
+  example: She does resemble her older sister in many ways.
+  tr: benzemek   | alternatives: andırmak
+  de: ähneln   | alternatives: gleichen  <- CHECK
+
+## WORD: resent
+[resent:feel_bitter] verb · C1
+  gloss: to feel angry or bitter about something you think is unfair
+  definition: to feel angry about something you believe is unfair
+  example: She resented being left out of the planning meeting.
+  tr: içerlemek   | alternatives: gücenmek
+  de: übel nehmen  <- CHECK
+
+## WORD: reservation
+[reservation:booking] noun · A2
+  gloss: an arrangement to keep a seat, room, or table for you
+  definition: an arrangement to keep a seat, room, or table for you
+  example: I made a reservation for two at the restaurant.
+  tr: rezervasyon   | alternatives: yer ayırtma
+  de: Reservierung   | alternatives: Buchung  <- CHECK
+[reservation:doubt] noun · B2
+  gloss: a feeling of doubt about something
+  definition: a feeling of doubt or worry about something
+  example: She accepted the offer without any reservation.
+  tr: çekince   | alternatives: tereddüt / kuşku / şüphe
+  de: Bedenken   | alternatives: Vorbehalt / Zweifel  <- CHECK
+
+## WORD: reserve
+[reserve:book_in_advance] verb · A2
+  gloss: to arrange in advance to have or use a place or service
+  definition: to arrange in advance to use a place or service
+  example: I called the restaurant to reserve a table for two.
+  tr: ayırtmak   | alternatives: rezervasyon yapmak
+  de: reservieren   | alternatives: buchen  <- CHECK
+[reserve:kept_back_supply] noun · B1
+  gloss: something kept for future use or in case it is needed
+  definition: a supply saved to use later or when something is needed
+  example: The team kept a reserve of water in the truck.
+  tr: yedek   | alternatives: stok
+  de: Vorrat   | alternatives: Reserve  <- CHECK
+[reserve:set_aside] verb · B1
+  gloss: to keep something for a particular purpose or for later
+  definition: to keep something for a special purpose or for later use
+  example: We reserve the front seats for elderly visitors.
+  tr: ayırmak   | alternatives: tahsis etmek / saklamak
+  de: reservieren   | alternatives: vorbehalten / zurücklegen  <- CHECK
+
+## WORD: reservoir
+[reservoir:water_reservoir] noun · C1
+  gloss: a lake or tank where water is stored for later use
+  definition: a large lake or container where water is kept for later use
+  example: The city's reservoir supplies drinking water to thousands of homes.
+  tr: su deposu   | alternatives: rezervuar
+  de: Wasserspeicher   | alternatives: Wasserreservoir / Stausee  <- CHECK
+[reservoir:stored_supply] noun · C1
+  gloss: a large supply of something kept for future use
+  definition: a large amount of something kept ready for when it is needed
+  example: The company has a deep reservoir of skilled workers to draw on.
+  tr: birikim   | alternatives: rezerv / kaynak / stok
+  de: Vorrat   | alternatives: Reservoir  <- CHECK
+
+## WORD: reside
+[reside:live_in_place] verb · C1
+  gloss: to live in a particular place
+  definition: to have your home in a particular place
+  example: She resides in a small town near the coast.
+  tr: yaşamak   | alternatives: ikamet etmek / oturmak
+  de: wohnen   | alternatives: leben  <- CHECK
+[reside:be_found_in] verb · C1
+  gloss: to exist or be present in something
+  definition: to exist or be present inside something
+  example: The real problem resides in the way the system works.
+  tr: bulunmak
+  de: liegen   | alternatives: stecken  <- CHECK
+
+## WORD: residence
+[residence:home] noun · B2
+  gloss: the place where someone lives, especially a formal word for home
+  definition: the place where a person lives, often used in formal situations
+  example: The mayor welcomed us to her residence for dinner.
+  tr: ikametgâh   | alternatives: konut / mesken
+  de: Wohnsitz   | alternatives: Wohnung  <- CHECK
+[residence:act_of_living] noun · B2
+  gloss: the fact of living in a particular place
+  definition: the state of staying or living in a particular place
+  example: Her residence in Paris lasted for three years.
+  tr: ikamet   | alternatives: oturma
+  de: Aufenthalt  <- CHECK
+
+## WORD: resident
+[resident:person_living_there] noun · B2
+  gloss: a person who lives in a particular place
+  definition: a person who lives in a particular town, building, or area
+  example: Each resident must show an identity card at the entrance.
+  tr: sakin   | alternatives: ikamet eden
+  de: Bewohner   | alternatives: Einwohner  <- CHECK
+[resident:living_in_place] adjective · B1
+  gloss: living in a particular place
+  definition: living in a particular place, especially permanently
+  example: Many resident families have lived in this building for years.
+  tr: oturan   | alternatives: yerleşik / ikamet eden
+  de: ansässig  <- CHECK
+
+## WORD: residential
+[residential:housing_area] adjective · B1
+  gloss: consisting of or relating to houses where people live
+  definition: relating to an area with houses where people live
+  example: They moved to a quiet residential area near the park.
+  tr: yerleşim   | alternatives: konut
+  de: Wohn-  <- CHECK
+[residential:requiring_residence] adjective · B2
+  gloss: requiring someone to live at the place where they work or study
+  definition: requiring someone to live at the place where they work or study
+  example: The new nurses must take a residential course at the hospital.
+  tr: yatılı   | alternatives: konaklamalı
+  de: mit Wohnpflicht   | alternatives: internatsmäßig  <- CHECK
+
+## WORD: residue
+[residue:remaining_substance] noun · C1
+  gloss: a small amount left after most of something has been removed or used
+  definition: a small quantity left behind after most of something is gone
+  example: The glass had a sticky residue after I rinsed it.
+  tr: kalıntı   | alternatives: artık
+  de: Rückstand   | alternatives: Rest  <- CHECK
+
+## WORD: resign
+[resign:quit_job] verb · B2
+  gloss: to officially leave a job or position
+  definition: to officially tell your employer you are leaving your job
+  example: She decided to resign after ten years with the company.
+  tr: istifa etmek
+  de: kündigen   | alternatives: zurücktreten  <- CHECK
+[resign:accept_unwillingly] verb · B2
+  gloss: to accept an unpleasant situation that cannot be changed
+  definition: to accept something unpleasant that you cannot change
+  example: We had to resign ourselves to waiting in the long queue.
+  tr: kabullenmek   | alternatives: boyun eğmek
+  de: sich abfinden  <- CHECK
+
+## WORD: resignation
+[resignation:quitting_job] noun · B2
+  gloss: the act of officially leaving a job or position
+  definition: the formal act of leaving your job or official position
+  example: She handed in her resignation after accepting another offer.
+  tr: istifa
+  de: Kündigung   | alternatives: Rücktritt  <- CHECK
+[resignation:accepting_unpleasant] noun · B2
+  gloss: calm acceptance of something unpleasant that cannot be changed
+  definition: calm acceptance of something bad you cannot change
+  example: She accepted the loss of her job with quiet resignation.
+  tr: kabulleniş   | alternatives: kabullenme / teslimiyet / boyun eğme
+  de: Resignation   | alternatives: Ergebenheit  <- CHECK
+
+## WORD: resin
+[resin:plant_substance] noun · C1
+  gloss: a sticky substance from trees, used in products like varnish
+  definition: a sticky substance produced by some trees and used to make varnish
+  example: The craftsman mixed resin with oil to protect the wooden table.
+  tr: reçine
+  de: Harz  <- CHECK
+
+## WORD: resist
+[resist:oppose_force] verb · B1
+  gloss: to oppose or withstand something trying to affect or control you
+  definition: to oppose pressure or efforts to control you
+  example: The small team resisted pressure from its manager.
+  tr: direnmek   | alternatives: karşı koymak / dayanmak
+  de: sich widersetzen   | alternatives: widerstehen / standhalten  <- CHECK
+[resist:withstand_temptation] verb · B1
+  gloss: to stop yourself from doing something you want to do
+  definition: to stop yourself from doing something you want to do
+  example: I could not resist eating the last piece of cake.
+  tr: karşı koymak   | alternatives: dayanmak
+  de: widerstehen  <- CHECK
+
+## WORD: resistance
+[resistance:opposition] noun · B2
+  gloss: refusal to accept or comply with something
+  definition: the act of refusing to accept or obey something
+  example: The new rules met with strong resistance from the workers.
+  tr: direniş   | alternatives: direnç / karşı çıkma / itiraz
+  de: Widerstand   | alternatives: Ablehnung  <- CHECK
+[resistance:physical_force] noun · B2
+  gloss: the ability of a substance to withstand force or damage
+  definition: the ability of a material to avoid damage when pressure or impact is applied
+  example: This metal has a high resistance to heat and rust.
+  tr: dayanıklılık   | alternatives: direnç
+  de: Widerstandsfähigkeit   | alternatives: Beständigkeit  <- CHECK
+
+## WORD: resistant
+[resistant:opposing_change] adjective · B2
+  gloss: not wanting to accept or be changed by something
+  definition: unwilling to accept new ideas or make changes
+  example: The committee was resistant to changing its old rules.
+  tr: dirençli
+  de: widerstrebend   | alternatives: widerwillig  <- CHECK
+[resistant:not_damaged] adjective · B2
+  gloss: not harmed or damaged by something such as water or heat
+  definition: not harmed or damaged by water, heat or other forces
+  example: This watch is resistant to water, so you can swim with it.
+  tr: dayanıklı   | alternatives: dirençli
+  de: beständig   | alternatives: widerstandsfähig  <- CHECK
+
+## WORD: resolution
+[resolution:official_decision] noun · B2
+  gloss: a formal decision made by an organization or group
+  definition: an official choice agreed on by members of an organization
+  example: The council passed a resolution supporting the new library.
+  tr: karar
+  de: Beschluss  <- CHECK
+[resolution:solving_problem] noun · B2
+  gloss: the act of solving a problem or ending a disagreement
+  definition: the act of finding an answer to a problem or disagreement
+  example: Both sides finally reached a peaceful resolution after long talks.
+  tr: çözüm   | alternatives: uzlaşma
+  de: Lösung   | alternatives: Beilegung  <- CHECK
+[resolution:image_quality] noun · B2
+  gloss: the amount of detail and clarity visible in an image or display
+  definition: how clearly an image or screen shows small details
+  example: The photographer checked the resolution before printing the landscape.
+  tr: çözünürlük
+  de: Auflösung  <- CHECK
+[resolution:firm_intention] noun · B2
+  gloss: a firm decision to do or avoid something
+  definition: a strong decision to do something or to stop doing it
+  example: She made a resolution to walk to work each day.
+  tr: karar
+  de: Vorsatz   | alternatives: Entschluss  <- CHECK
+
+## WORD: resolve
+[resolve:find_solution] verb · B1
+  gloss: to find an answer to a problem or bring a disagreement to an end
+  definition: to find an answer to a problem or end a disagreement
+  example: The team met again to resolve the payment issue.
+  tr: çözmek   | alternatives: halletmek
+  de: lösen   | alternatives: klären / beilegen  <- CHECK
+[resolve:decide_firmly] verb · B2
+  gloss: to decide firmly to do something
+  definition: to make a strong decision to do something
+  example: She resolved to finish the project before the weekend.
+  tr: karar vermek   | alternatives: azmetmek
+  de: beschließen   | alternatives: sich vornehmen / entschließen  <- CHECK
+
+## WORD: resonant
+[resonant:deep_full_sound] adjective · B2
+  gloss: producing a deep, full, rich, or echoing sound
+  definition: having a deep, clear quality that seems to fill a space
+  example: His resonant voice carried across the crowded hall.
+  tr: tok   | alternatives: yankılanan / gür
+  de: volltönend   | alternatives: sonor / klangvoll  <- CHECK
+[resonant:emotionally_meaningful] adjective · B2
+  gloss: having a strong, lasting emotional meaning or effect
+  definition: having a meaning or effect that stays with people emotionally
+  example: Her final words were resonant long after the ceremony ended.
+  tr: anlamlı   | alternatives: etkileyici
+  de: nachwirkend   | alternatives: nachhallend  <- CHECK
+
+## WORD: resort
+[resort:holiday_place] noun · B1
+  gloss: a place where people go on holiday
+  definition: a place where people go to rest and enjoy themselves
+  example: We spent two weeks at a lovely resort by the sea.
+  tr: tatil yeri
+  de: Ferienort   | alternatives: Urlaubsort  <- CHECK
+[resort:option_choice] noun · B2
+  gloss: something you do because nothing else is possible
+  definition: an action taken when all other choices have failed
+  example: As a last resort, we called the police for help.
+  tr: çare
+  de: Ausweg  <- CHECK
+
+## WORD: resource
+[resource:useful_supply] noun · B1
+  gloss: something useful that can be used to help achieve a goal
+  definition: something helpful that you can use to reach a goal
+  example: The library has many resources for learning a new language.
+  tr: kaynak   | alternatives: imkân
+  de: Ressource   | alternatives: Hilfsmittel  <- CHECK
+
+## WORD: respect
+[respect:admiration] noun · B1
+  gloss: a feeling of admiration for someone or something
+  definition: a feeling of strong approval and admiration for someone
+  example: She has great respect for her grandmother's courage.
+  tr: saygı   | alternatives: takdir
+  de: Bewunderung   | alternatives: Respekt / Achtung  <- CHECK
+[respect:admire] verb · B1
+  gloss: to admire someone or something and treat them well
+  definition: to think highly of someone and treat them well
+  example: The team respects her decisions, even when they disagree.
+  tr: saygı duymak
+  de: respektieren   | alternatives: achten  <- CHECK
+[respect:consideration] noun · B1
+  gloss: polite behaviour that shows care for other people's feelings
+  definition: polite behavior that shows you care about other people's feelings
+  example: Please show some respect for your neighbors and keep the music down.
+  tr: saygı   | alternatives: nezaket
+  de: Rücksicht   | alternatives: Respekt  <- CHECK
+
+## WORD: respectable
+[respectable:socially_respected] adjective · B1
+  gloss: considered decent and worthy of respect by other people
+  definition: thought well of by others because of good behavior or character
+  example: She built a respectable career in public service.
+  tr: saygın   | alternatives: itibarlı
+  de: angesehen   | alternatives: respektabel  <- CHECK
+[respectable:good_enough] adjective · B1
+  gloss: good enough in quality or amount
+  definition: good enough to be accepted as satisfactory
+  example: The hotel offers respectable meals at a fair price.
+  tr: tatmin edici   | alternatives: yeterli / kabul edilebilir
+  de: ordentlich   | alternatives: anständig / akzeptabel  <- CHECK
+[respectable:considerable] adjective · B2
+  gloss: fairly large or good in amount, quality, or degree
+  definition: fairly large in amount, size, or level
+  example: She earns a respectable salary at her new job.
+  tr: hatırı sayılır   | alternatives: kayda değer
+  de: beachtlich   | alternatives: anständig / beträchtlich  <- CHECK
+
+## WORD: respectably
+[respectably:in_decent_way] adverb · B2
+  gloss: in an acceptable, decent, or reasonably good way
+  definition: in a proper and good enough way
+  example: She dressed respectably for the formal dinner.
+  tr: düzgünce
+  de: anständig   | alternatives: ordentlich  <- CHECK
+[respectably:fairly_large] adverb · C1
+  gloss: to a fairly great or satisfactory degree
+  definition: to a fairly high or satisfactory degree
+  example: The new café has been doing respectably since it opened.
+  tr: oldukça iyi   | alternatives: fena değil
+  de: recht gut   | alternatives: ordentlich  <- CHECK
+
+## WORD: respected
+[respected:admired] adjective · B2
+  gloss: admired and considered important by other people
+  definition: admired and considered important by other people
+  example: She is a respected doctor in our town.
+  tr: saygın   | alternatives: itibarlı / hürmet gören
+  de: angesehen   | alternatives: respektiert  <- CHECK
+
+## WORD: respective
+[respective:each_own] adjective · C1
+  gloss: relating separately to each one of the people or things mentioned
+  definition: belonging separately to each person or thing in a group
+  example: The teams returned to their respective hotels after the match.
+  tr: kendi
+  de: jeweilig  <- CHECK
+
+## WORD: respectively
+[respectively:in_the_order_given] adverb · C1
+  gloss: in the same order as the people or things already mentioned
+  definition: in the same order as the things already listed
+  example: The first and second prizes went to Anna and Ben respectively.
+  tr: sırasıyla
+  de: beziehungsweise  <- CHECK
+
+## WORD: respiration
+[respiration:breathing_process] noun · B2
+  gloss: the process of breathing in and out
+  definition: the process of taking air into the body and letting it out
+  example: The doctor checked his respiration after the long run.
+  tr: solunum
+  de: Atmung   | alternatives: Atmen  <- CHECK
+
+## WORD: respiratory
+[respiratory:breathing_related] adjective · B2
+  gloss: relating to breathing or the organs used for breathing
+  definition: connected with the process of taking air into and out of the body
+  example: The doctor ordered a respiratory test before surgery.
+  tr: solunumla ilgili   | alternatives: solunum / solunumsal
+  de: respiratorisch   | alternatives: Atem-  <- CHECK
+
+## WORD: respond
+[respond:reply] verb · B1
+  gloss: to answer someone in speech or writing
+  definition: to say or write something back to someone
+  example: She did not respond to my message yesterday.
+  tr: yanıt vermek   | alternatives: yanıtlamak / cevap vermek
+  de: antworten   | alternatives: erwidern / reagieren  <- CHECK
+[respond:react] verb · B1
+  gloss: to respond to an event, action, or situation
+  definition: to act because something has happened
+  example: The team responded quickly when the fire alarm rang.
+  tr: tepki vermek   | alternatives: karşılık vermek
+  de: reagieren   | alternatives: antworten  <- CHECK
+
+## WORD: response
+[response:reply_reaction] noun · A2
+  gloss: an answer or reaction to something said or done
+  definition: something you say or do after someone says or does something
+  example: She sent a quick response to my question.
+  tr: yanıt   | alternatives: cevap
+  de: Antwort   | alternatives: Reaktion  <- CHECK
+[response:bodily_reaction] noun · B2
+  gloss: the body's reaction to a disease, drug, or treatment
+  definition: a change in how the body acts after illness or medical care
+  example: The doctor monitored her response to the new medicine.
+  tr: tepki   | alternatives: yanıt
+  de: Reaktion   | alternatives: Wirkung  <- CHECK
+
+## WORD: responsibility
+[responsibility:duty] noun · B1
+  gloss: a duty to take care of something or someone
+  definition: a duty to take care of something or someone
+  example: It is my responsibility to feed the dog every morning.
+  tr: sorumluluk   | alternatives: görev / yükümlülük
+  de: Verantwortung   | alternatives: Pflicht  <- CHECK
+
+## WORD: responsible
+[responsible:in_charge] adjective · B1
+  gloss: having the duty to deal with something or someone
+  definition: having the duty to take care of something or someone
+  example: She is responsible for training all the new staff.
+  tr: sorumlu   | alternatives: yetkili
+  de: verantwortlich   | alternatives: zuständig  <- CHECK
+[responsible:causing_something] adjective · B1
+  gloss: being the cause of something bad
+  definition: causing a bad event or problem to happen
+  example: Investigators found the damaged wire was responsible for the fire.
+  tr: sorumlu   | alternatives: neden olan / sebep olan
+  de: verantwortlich  <- CHECK
+[responsible:sensible] adjective · B1
+  gloss: showing good judgment and behaving in a dependable way
+  definition: behaving in a sensible and dependable way
+  example: She is very responsible and always finishes her work on time.
+  tr: sorumlu   | alternatives: sorumluluk sahibi / güvenilir
+  de: verantwortungsbewusst   | alternatives: zuverlässig  <- CHECK
+
+## WORD: rest
+[rest:relaxation] noun · B1
+  gloss: a period of relaxing or sleeping after activity
+  definition: a period when you relax or sleep after doing something tiring
+  example: After the long walk, we stopped for a rest.
+  tr: dinlenme   | alternatives: mola
+  de: Pause   | alternatives: Erholung  <- CHECK
+[rest:relax] verb · B1
+  gloss: to relax or sleep after activity
+  definition: to become calm or sleep for a while after doing something tiring
+  example: You should rest before driving home tonight.
+  tr: dinlenmek   | alternatives: istirahat etmek
+  de: sich ausruhen   | alternatives: sich erholen / ruhen  <- CHECK
+[rest:remainder] noun · B1
+  gloss: the part that is left over
+  definition: the part remaining after some has been used, taken, or dealt with
+  example: She spent half her budget and saved the rest.
+  tr: geri kalan   | alternatives: kalan
+  de: Rest   | alternatives: Übrige  <- CHECK
+[rest:place_gently] verb · B1
+  gloss: to put something down so that it is supported by a surface
+  definition: to put something carefully on a surface so it is held there
+  example: She rested her hand on the table while listening.
+  tr: dayamak   | alternatives: koymak
+  de: legen  <- CHECK
+
+## WORD: restart
+[restart:begin_again] verb · B1
+  gloss: to start something again after it has stopped
+  definition: to make something happen again after it has stopped
+  example: After the power came back, Maya restarted her computer.
+  tr: yeniden başlatmak   | alternatives: tekrar başlatmak
+  de: neu starten   | alternatives: wieder starten  <- CHECK
+
+## WORD: restaurant
+[restaurant:eating_place] noun · A1
+  gloss: a place where you buy and eat meals
+  definition: a place where you pay to sit and eat meals
+  example: We had dinner at a new restaurant last night.
+  tr: restoran   | alternatives: lokanta
+  de: Restaurant   | alternatives: Gaststätte  <- CHECK
+
+## WORD: restless
+[restless:unable_to_rest] adjective · B2
+  gloss: unable to stay still or relax because of boredom or worry
+  definition: unable to stay still or relax because of worry or boredom
+  example: The children grew restless after waiting an hour in line.
+  tr: huzursuz   | alternatives: yerinde duramayan / sabırsız
+  de: unruhig   | alternatives: ruhelos  <- CHECK
+[restless:dissatisfied] adjective · C1
+  gloss: not satisfied and wanting a change
+  definition: unhappy with the way things are and wanting something different
+  example: He grew restless with routine and began looking elsewhere.
+  tr: memnuniyetsiz   | alternatives: tatminsiz / huzursuz
+  de: unzufrieden  <- CHECK
+
+## WORD: restoration
+[restoration:repair_return] noun · C1
+  gloss: the act of bringing something back to its former good condition
+  definition: the process of repairing something so it is in good condition again
+  example: The restoration of the old bridge took two years.
+  tr: onarım   | alternatives: restorasyon
+  de: Restaurierung   | alternatives: Wiederherstellung / Instandsetzung  <- CHECK
+[restoration:bringing_back] noun · C1
+  gloss: the act of bringing back a system, right, or situation
+  definition: the act of making a system, right, or situation exist again
+  example: The restoration of voting rights changed many lives.
+  tr: geri getirme   | alternatives: iade / yeniden tesis
+  de: Wiederherstellung   | alternatives: Rückgabe / Wiedereinführung  <- CHECK
+
+## WORD: restore
+[restore:restore_condition] verb · B1
+  gloss: to bring something back to its former or proper condition
+  definition: to make something return to a good or useful state
+  example: They hope to restore the old theater before winter.
+  tr: eski hâline getirmek   | alternatives: onarmak / yenilemek
+  de: wiederherstellen   | alternatives: restaurieren / instand setzen  <- CHECK
+
+## WORD: restrain
+[restrain:hold_back_physically] verb · C1
+  gloss: to stop a person or animal from moving or acting
+  definition: to stop a person or animal from moving or acting freely
+  example: Two officers had to restrain the man until help arrived.
+  tr: zapt etmek   | alternatives: tutmak
+  de: festhalten   | alternatives: zurückhalten / bändigen  <- CHECK
+[restrain:control_emotion] verb · C1
+  gloss: to keep your feelings or reactions under control
+  definition: to prevent yourself from showing a strong feeling or reacting suddenly
+  example: She had to restrain herself from laughing during the meeting.
+  tr: kendini tutmak
+  de: sich beherrschen   | alternatives: sich zurückhalten / zügeln  <- CHECK
+[restrain:limit_something] verb · C1
+  gloss: to keep something within limits or prevent it growing
+  definition: to keep something within limits or stop it from growing too much
+  example: The new rules restrain the growth of large companies.
+  tr: sınırlamak   | alternatives: kısıtlamak / dizginlemek
+  de: begrenzen   | alternatives: einschränken  <- CHECK
+
+## WORD: restrict
+[restrict:limit_control] verb · B1
+  gloss: to limit something or keep it under control
+  definition: to keep something within a fixed limit or under control
+  example: The school restricts phone use during lessons.
+  tr: sınırlamak   | alternatives: kısıtlamak
+  de: beschränken   | alternatives: einschränken / begrenzen  <- CHECK
+
+## WORD: restriction
+[restriction:limiting_rule] noun · B2
+  gloss: an official rule that limits what you can do
+  definition: an official rule that says what people are not allowed to do
+  example: The new restriction prevents visitors from entering after dark.
+  tr: kısıtlama   | alternatives: sınırlama
+  de: Beschränkung   | alternatives: Einschränkung  <- CHECK
+
+## WORD: restroom
+[restroom:public_toilet] noun · A2
+  gloss: a room with toilets in a public place
+  definition: a place with toilets that people use in a public building
+  example: Excuse me, where is the restroom in this station?
+  tr: tuvalet   | alternatives: lavabo
+  de: Toilette   | alternatives: WC  <- CHECK
+
+## WORD: result
+[result:outcome] noun · A1
+  gloss: what happens because of something else
+  definition: what happens because of something else
+  example: The result of the game made everyone happy.
+  tr: sonuç   | alternatives: netice
+  de: Ergebnis   | alternatives: Resultat  <- CHECK
+[result:exam_score] noun · A2
+  gloss: the mark or score you get in a test
+  definition: a mark or score you get in a test
+  example: She was happy with her result in the math test.
+  tr: not   | alternatives: puan
+  de: Ergebnis   | alternatives: Note  <- CHECK
+[result:come_about] verb · B2
+  gloss: to happen or exist because of something
+  definition: to happen or exist because of something else
+  example: The accident resulted from careless driving in heavy rain.
+  tr: kaynaklanmak
+  de: resultieren aus   | alternatives: entstehen aus / sich ergeben aus  <- CHECK
+
+## WORD: resume
+[resume:continue_after_break] verb · B2
+  gloss: to start again after stopping or an interruption
+  definition: to begin doing something again after a pause or interruption
+  example: After lunch, we resumed the meeting with new questions.
+  tr: devam etmek   | alternatives: sürdürmek
+  de: fortsetzen   | alternatives: wieder aufnehmen / weiterführen  <- CHECK
+[resume:summary_document] noun · B1
+  gloss: a document summarizing education and work experience
+  definition: a short document listing your education, skills, and work history
+  example: I attached my resume when I applied for the position.
+  tr: özgeçmiş   | alternatives: cv
+  de: Lebenslauf  <- CHECK
+
+## WORD: retail
+[retail:retail_sales] noun · B1
+  gloss: the business of selling goods directly to the public, usually in small quantities
+  definition: business of selling goods directly to customers in shops
+  example: She hopes to find a job in retail this summer.
+  tr: perakende   | alternatives: perakende satış / perakendecilik
+  de: Einzelhandel  <- CHECK
+
+## WORD: retailer
+[retailer:shop_seller] noun · B2
+  gloss: a person or business that sells goods to the public
+  definition: a person or company that sells products directly to ordinary customers
+  example: The retailer extended its opening hours before the holiday weekend.
+  tr: perakendeci   | alternatives: satıcı
+  de: Einzelhändler   | alternatives: Händler  <- CHECK
+
+## WORD: retain
+[retain:keep_possession] verb · B1
+  gloss: to keep something and not lose or give it away
+  definition: to keep something and not lose or give it away
+  example: She retained ownership of the house after she moved abroad.
+  tr: elde tutmak   | alternatives: elinde tutmak
+  de: behalten  <- CHECK
+[retain:remember] verb · B2
+  gloss: to remember or keep information in your mind
+  definition: to keep facts or ideas in your mind
+  example: She can retain every detail of the story.
+  tr: akılda tutmak   | alternatives: hatırlamak
+  de: behalten   | alternatives: sich merken / im Gedächtnis behalten  <- CHECK
+
+## WORD: retard
+[retard:slow_or_delay] verb · B2
+  gloss: to slow down or delay the progress or development of something
+  definition: to make progress or development happen more slowly
+  example: Heavy rain may retard the growth of young plants.
+  tr: yavaşlatmak   | alternatives: geciktirmek
+  de: verlangsamen   | alternatives: verzögern / hemmen  <- CHECK
+
+## WORD: retell
+[retell:tell_again] verb · B1
+  gloss: to tell a story or describe events again, often in a different way
+  definition: to describe a story or events again, perhaps in new words
+  example: Could you retell what happened at the meeting yesterday?
+  tr: yeniden anlatmak   | alternatives: tekrar anlatmak
+  de: nacherzählen   | alternatives: wiedergeben  <- CHECK
+
+## WORD: retina
+[retina:eye_membrane] noun · B2
+  gloss: the light-sensitive layer at the back of the eye
+  definition: a thin layer inside the back of the eye that receives light
+  example: The doctor checked my retina during the eye exam.
+  tr: retina
+  de: Netzhaut  <- CHECK
+
+## WORD: retire
+[retire:stop_working] verb · A2
+  gloss: to stop working permanently, usually because of age
+  definition: to stop having a job permanently, often when you are older
+  example: My father plans to retire next year and travel.
+  tr: emekli olmak
+  de: in Rente gehen  <- CHECK
+[retire:withdraw_to_rest] verb · B2
+  gloss: to go away to a quiet place to rest or sleep
+  definition: to go to a quiet place for sleep or rest
+  example: After dinner, she retired to her room with a book.
+  tr: çekilmek
+  de: sich zurückziehen  <- CHECK
+
+## WORD: retired
+[retired:no_longer_working] adjective · A2
+  gloss: having stopped working permanently, usually because of age
+  definition: no longer doing a job, often because you are older
+  example: My grandfather is retired, so he spends mornings in the garden.
+  tr: emekli
+  de: im Ruhestand   | alternatives: pensioniert  <- CHECK
+[retired:withdrawn_from_use] adjective · B2
+  gloss: no longer used or available; taken out of service
+  definition: no longer used or available because it has been taken out of service
+  example: The old ferry was retired after forty years at sea.
+  tr: kullanımdan kalkmış   | alternatives: hizmet dışı bırakılmış
+  de: ausgemustert   | alternatives: außer Dienst  <- CHECK
+
+## WORD: retirement
+[retirement:leaving_work] noun · B2
+  gloss: the act of stopping work, usually because of age
+  definition: the act of permanently leaving a job, often when someone is older
+  example: They celebrated her retirement with a small dinner.
+  tr: emeklilik
+  de: Ruhestand   | alternatives: Pensionierung  <- CHECK
+
+## WORD: retreat
+[retreat:move_back] verb · B2
+  gloss: to move back or away from danger, pressure, or an opponent
+  definition: to move back or away from danger, pressure, or an opponent
+  example: The soldiers were ordered to retreat when the enemy attacked.
+  tr: geri çekilmek   | alternatives: çekilmek
+  de: sich zurückziehen   | alternatives: zurückweichen  <- CHECK
+[retreat:quiet_place] noun · B2
+  gloss: a quiet place to rest, relax, or be alone
+  definition: a quiet place where you can rest and be alone
+  example: They bought a small retreat in the mountains for weekends.
+  tr: inziva yeri   | alternatives: sığınak / dinlenme yeri
+  de: Rückzugsort   | alternatives: Refugium  <- CHECK
+
+## WORD: retrieve
+[retrieve:get_back] verb · B2
+  gloss: to get something back that was lost or taken
+  definition: to bring something back after it has been lost or taken
+  example: After searching the garden, she retrieved her lost keys.
+  tr: geri almak
+  de: zurückholen   | alternatives: zurückbekommen  <- CHECK
+[retrieve:fetch_data] verb · B2
+  gloss: to find and bring back stored information
+  definition: to find stored information and bring it back for someone to use
+  example: The search tool can retrieve old emails in seconds.
+  tr: getirmek   | alternatives: erişmek
+  de: abrufen  <- CHECK
+
+## WORD: retrospect
+[retrospect:looking_back] noun · B2
+  gloss: thinking about past events, usually in the phrase in retrospect
+  definition: the act of thinking about things that happened in the past
+  example: In retrospect, I should have studied harder for that exam.
+  tr: geçmişe bakış   | alternatives: geriye dönüp bakma
+  de: Rückblick   | alternatives: Nachhinein  <- CHECK
+
+## WORD: return
+[return:come_back] verb · A2
+  gloss: to go or come back to a place
+  definition: to go back to a place you were at before
+  example: We return home after school every day.
+  tr: dönmek   | alternatives: geri dönmek
+  de: zurückkehren   | alternatives: zurückkommen  <- CHECK
+[return:give_back] verb · A2
+  gloss: to give something back to its owner
+  definition: to give something back to the person it belongs to
+  example: Please return my book when you finish reading it.
+  tr: geri vermek   | alternatives: iade etmek
+  de: zurückgeben  <- CHECK
+[return:profit] noun · B2
+  gloss: the money you earn from an investment
+  definition: money earned from putting money into a business or project
+  example: The fund gave investors a strong return last year.
+  tr: getiri   | alternatives: kazanç / kâr
+  de: Rendite   | alternatives: Gewinn / Ertrag  <- CHECK
+[return:coming_back] noun · B1
+  gloss: the act of going or coming back to a place or person
+  definition: the act of going back to a place or person
+  example: Her return to work after the holiday was welcomed.
+  tr: dönüş   | alternatives: geri dönüş
+  de: Rückkehr  <- CHECK
+
+## WORD: reunification
+[reunification:bringing_together_again] noun · B1
+  gloss: the act of bringing people, groups, or countries together again
+  definition: the act of bringing people or groups together again after a split
+  example: The families celebrated the reunification of their country after many years.
+  tr: yeniden birleşme
+  de: Wiedervereinigung  <- CHECK
+
+## WORD: reunify
+[reunify:reunify] verb · B1
+  gloss: to bring separate people, groups, or parts together again
+  definition: to make people or groups that were apart become one group again
+  example: The agreement helped reunify the families after years apart.
+  tr: yeniden birleştirmek   | alternatives: birleştirmek
+  de: wiedervereinigen  <- CHECK
+
+## WORD: reunion
+[reunion:meeting_again] noun · A2
+  gloss: an occasion when people who have not seen each other for a long time meet
+  definition: an occasion when people meet after being apart for a long time
+  example: We had a happy reunion with our old friends last year.
+  tr: yeniden buluşma   | alternatives: kavuşma
+  de: Wiedersehen  <- CHECK
+[reunion:family_gathering] noun · B1
+  gloss: a social event where former classmates or family members come together
+  definition: an event where family or old friends meet after a long time
+  example: Our family reunion takes place every summer at my grandmother's house.
+  tr: buluşma   | alternatives: aile buluşması
+  de: Familientreffen   | alternatives: Klassentreffen  <- CHECK
+
+## WORD: reunite
+[reunite:come_together_again] verb · B1
+  gloss: to come together again after being apart
+  definition: to come together again after being apart
+  example: The two sisters will reunite after ten years apart.
+  tr: yeniden bir araya gelmek
+  de: wieder zusammenkommen   | alternatives: wiedervereinigen  <- CHECK
+[reunite:bring_together_again] verb · B1
+  gloss: to bring people together again after a separation
+  definition: to bring people together again after they have been apart
+  example: The charity helped reunite the sisters after many years.
+  tr: yeniden bir araya getirmek   | alternatives: kavuşturmak / buluşturmak
+  de: wieder zusammenführen   | alternatives: wiedervereinigen / wiedervereinen  <- CHECK
+
+## WORD: reveal
+[reveal:make_known] verb · A2
+  gloss: to make something secret or unknown known to others
+  definition: to tell people something that was secret
+  example: She did not reveal the name of the winner.
+  tr: açıklamak   | alternatives: ifşa etmek
+  de: verraten  <- CHECK
+[reveal:make_visible] verb · B1
+  gloss: to show something that was hidden from view
+  definition: to let something be seen that was hidden before
+  example: She opened the box to reveal the gift inside.
+  tr: göstermek   | alternatives: ortaya çıkarmak / açığa çıkarmak
+  de: zeigen   | alternatives: enthüllen  <- CHECK
+
+## WORD: revelation
+[revelation:surprising_disclosure] noun · B2
+  gloss: a surprising fact or information that becomes known
+  definition: a surprising fact that suddenly becomes known
+  example: The revelation about his past shocked the whole team.
+  tr: şaşırtıcı gerçek   | alternatives: şaşırtıcı bilgi / ifşaat
+  de: Enthüllung   | alternatives: Offenbarung  <- CHECK
+[revelation:divine_truth] noun · C1
+  gloss: a truth or message believed to come from God or a divine source
+  definition: a truth or message believed to come from a divine being
+  example: The prophet shared a revelation with his followers.
+  tr: vahiy
+  de: Offenbarung   | alternatives: Eingebung  <- CHECK
+
+## WORD: revenge
+[revenge:retaliation] noun · B2
+  gloss: harm done to someone who has hurt you
+  definition: something bad you do to someone who has hurt you
+  example: He waited years to take his revenge on them.
+  tr: intikam   | alternatives: öç
+  de: Rache   | alternatives: Vergeltung  <- CHECK
+
+## WORD: revenue
+[revenue:income] noun · B2
+  gloss: money that a business or government receives
+  definition: money received by a business or government, often from sales or taxes
+  example: The city used its revenue to repair the old bridge.
+  tr: gelir   | alternatives: kazanç
+  de: Einnahmen  <- CHECK
+
+## WORD: reverence
+[reverence:deep_respect] noun · B2
+  gloss: a feeling of deep respect and admiration for someone or something
+  definition: a feeling of great respect and admiration for someone or something
+  example: The students showed deep reverence for their old teacher.
+  tr: derin saygı   | alternatives: hürmet / saygı
+  de: Ehrfurcht   | alternatives: Hochachtung / Verehrung  <- CHECK
+
+## WORD: reverse
+[reverse:go_backwards] verb · B2
+  gloss: to move backwards, especially in a vehicle
+  definition: to move a vehicle backward
+  example: She reversed carefully out of the narrow driveway.
+  tr: geri gitmek   | alternatives: geri manevra yapmak
+  de: zurücksetzen   | alternatives: rückwärtsfahren  <- CHECK
+[reverse:change_decision] verb · B2
+  gloss: to change a decision, rule, or situation to have the opposite result
+  definition: to change an earlier decision so it has the opposite effect
+  example: The court reversed its ruling after new evidence appeared.
+  tr: tersine çevirmek   | alternatives: bozmak
+  de: rückgängig machen   | alternatives: umstoßen / aufheben / umkehren  <- CHECK
+
+## WORD: review
+[review:critical_review] noun · B1
+  gloss: a written opinion judging the quality of something
+  definition: writing that gives an opinion about the quality of a book, film, or product
+  example: I read a review before choosing the new phone.
+  tr: inceleme   | alternatives: değerlendirme / eleştiri
+  de: Rezension   | alternatives: Bewertung / Kritik  <- CHECK
+[review:examine_and_evaluate] verb · B2
+  gloss: to examine something carefully and judge or reconsider it
+  definition: to look at something carefully and decide if it is good
+  example: The manager will review our progress at the end of the month.
+  tr: değerlendirmek   | alternatives: gözden geçirmek / incelemek
+  de: überprüfen   | alternatives: bewerten / begutachten  <- CHECK
+[review:study_again] verb · B1
+  gloss: to study or look at information again, often for an exam
+  definition: to study information again before an exam
+  example: I need to review my notes before the test tomorrow.
+  tr: tekrar etmek   | alternatives: gözden geçirmek
+  de: wiederholen   | alternatives: durchgehen  <- CHECK
+
+## WORD: revise
+[revise:study_again] verb · B1
+  gloss: study something again to prepare for an exam
+  definition: to study something you learned before, especially before a test
+  example: I need to revise my notes before Friday’s exam.
+  tr: tekrar etmek   | alternatives: gözden geçirmek
+  de: wiederholen  <- CHECK
+[revise:change_text] verb · B1
+  gloss: change or improve a piece of writing, plan, or other thing
+  definition: to make changes to writing or a plan to make it better
+  example: I revised my report after the manager sent comments.
+  tr: gözden geçirmek   | alternatives: düzeltmek
+  de: überarbeiten   | alternatives: ändern  <- CHECK
+
+## WORD: revision
+[revision:exam_study] noun · B1
+  gloss: the act of studying again to prepare for an examination
+  definition: the act of looking again at school subjects to prepare for an exam
+  example: I do my revision after dinner each evening.
+  tr: sınava çalışma   | alternatives: sınava hazırlanma / ders çalışma
+  de: Lernen   | alternatives: Wiederholung / Prüfungsvorbereitung  <- CHECK
+[revision:editing_changes] noun · B1
+  gloss: a change or improvement made to a piece of writing or plan
+  definition: a change made to improve a written text or plan
+  example: The editor suggested one revision before we sent the report.
+  tr: değişiklik   | alternatives: düzeltme / revizyon
+  de: Änderung   | alternatives: Überarbeitung / Korrektur  <- CHECK
+
+## WORD: revival
+[revival:renewed_interest] noun · B2
+  gloss: a return to strength, activity, or popularity
+  definition: a time when something becomes popular, active, or strong again
+  example: The band's revival brought crowds back to its concerts.
+  tr: canlanma   | alternatives: diriliş
+  de: Comeback   | alternatives: Wiederbelebung / Aufschwung  <- CHECK
+[revival:bringing_back] noun · B2
+  gloss: the act of bringing something back into use or existence
+  definition: the act of making something exist or be used again
+  example: The city announced the revival of its old summer music festival.
+  tr: yeniden canlandırma   | alternatives: canlandırma
+  de: Wiederbelebung   | alternatives: Wiederaufnahme  <- CHECK
+[revival:religious_awakening] noun · B2
+  gloss: a period of renewed religious faith and activity
+  definition: a time when many people return to strong belief and take part in religious life
+  example: After the meetings, church attendance rose during the revival.
+  tr: dini canlanma   | alternatives: canlanma
+  de: Erweckung   | alternatives: religiöse Erneuerung  <- CHECK
+
+## WORD: revive
+[revive:bring_back_to_life] verb · B2
+  gloss: to bring someone back to life or consciousness
+  definition: to make someone alive or aware again
+  example: The team worked quickly to revive the man after he collapsed.
+  tr: canlandırmak   | alternatives: hayata döndürmek
+  de: wiederbeleben  <- CHECK
+[revive:make_active_again] verb · B2
+  gloss: to make something active, successful, or popular again
+  definition: to make something active, successful, or popular again
+  example: The new manager hopes to revive the company's failing sales.
+  tr: canlandırmak
+  de: wiederbeleben   | alternatives: beleben / neu beleben  <- CHECK
+[revive:regain_consciousness] verb · B2
+  gloss: to become conscious or healthy again
+  definition: to become aware again after being unconscious or very ill
+  example: After the operation, she began to revive in the recovery room.
+  tr: kendine gelmek   | alternatives: ayılmak / canlanmak
+  de: wieder zu sich kommen   | alternatives: sich erholen  <- CHECK
+
+## WORD: revolt
+[revolt:uprising] noun · C1
+  gloss: an organized, often violent attempt to overthrow a government or ruler
+  definition: a violent group attempt to remove a government or ruler
+  example: The revolt was quickly stopped by soldiers loyal to the king.
+  tr: ayaklanma   | alternatives: isyan / başkaldırı
+  de: Aufstand   | alternatives: Revolte  <- CHECK
+[revolt:rebel_against] verb · C1
+  gloss: to fight against or refuse to obey a government or authority
+  definition: to oppose those in power by fighting or refusing to follow their orders
+  example: Several soldiers revolted after the ruler canceled the election.
+  tr: başkaldırmak   | alternatives: isyan etmek / ayaklanmak
+  de: rebellieren  <- CHECK
+[revolt:cause_disgust] verb · C1
+  gloss: to make someone feel strong disgust or shock
+  definition: to make someone feel very shocked and sickened
+  example: The cruel way he treated the animals revolted everyone.
+  tr: iğrendirmek   | alternatives: tiksindirmek
+  de: abstoßen   | alternatives: anwidern / ekeln  <- CHECK
+
+## WORD: revolution
+[revolution:political_overthrow] noun · B2
+  gloss: a major change in government, often achieved by force
+  definition: a complete change of government, often by force
+  example: The people celebrated in the streets after the revolution ended.
+  tr: devrim   | alternatives: ihtilal
+  de: Revolution   | alternatives: Umsturz  <- CHECK
+[revolution:full_turn] noun · B2
+  gloss: one complete movement of an object around a point or another object
+  definition: one complete movement of an object around a central point
+  example: The planet completes one revolution around the star every year.
+  tr: devir   | alternatives: tur / dönüş
+  de: Umdrehung   | alternatives: Umlauf  <- CHECK
+
+## WORD: revolutionary
+[revolutionary:radically_new] adjective · B2
+  gloss: completely new and very different from what existed before
+  definition: so different from earlier things that it changes how people do something
+  example: The company introduced a revolutionary battery that lasts a week.
+  tr: devrim niteliğinde   | alternatives: devrimsel / çığır açan
+  de: revolutionär   | alternatives: bahnbrechend / umwälzend  <- CHECK
+[revolutionary:relating_to_revolution] adjective · B2
+  gloss: connected with a political revolution
+  definition: connected with the forceful overthrow of a government
+  example: The revolutionary leaders promised a fairer society for everyone.
+  tr: devrimci   | alternatives: ihtilalci
+  de: revolutionär  <- CHECK
+
+## WORD: revolutionize
+[revolutionize:revolutionize] verb · B2
+  gloss: to change something completely and fundamentally, often through new ideas or methods
+  definition: to change something completely by introducing new ideas or methods
+  example: The internet has revolutionized the way we share information.
+  tr: kökten değiştirmek   | alternatives: devrim yaratmak
+  de: revolutionieren   | alternatives: grundlegend verändern  <- CHECK
+
+## WORD: revolve
+[revolve:move_in_circle] verb · B2
+  gloss: to move in a circle around a centre or point
+  definition: to travel around a central point in a repeated path
+  example: The planets revolve around the sun at different speeds.
+  tr: dönmek
+  de: kreisen   | alternatives: sich drehen  <- CHECK
+
+## WORD: reward
+[reward:prize_for_merit] noun · B1
+  gloss: something given for good work, achievement, or helpful behavior
+  definition: something good you get for doing well or helping
+  example: She received a reward for finding the lost dog.
+  tr: ödül
+  de: Belohnung   | alternatives: Auszeichnung  <- CHECK
+[reward:give_prize] verb · B2
+  gloss: to give someone something for good work or effort
+  definition: to give someone a prize because they did something well
+  example: If you finish your training early, we will reward you with lunch.
+  tr: ödüllendirmek
+  de: belohnen  <- CHECK
+
+## WORD: rewrite
+[rewrite:write_again] verb · B1
+  gloss: to write something again in a different way
+  definition: to express the same ideas in a different way
+  example: The teacher asked me to rewrite my essay more clearly.
+  tr: yeniden yazmak   | alternatives: tekrar yazmak
+  de: umschreiben   | alternatives: neu schreiben  <- CHECK
+
+## WORD: rhetoric
+[rhetoric:persuasive_speech] noun · C1
+  gloss: the skill of using language to persuade or influence people
+  definition: the skill of choosing words to convince or influence an audience
+  example: Her rhetoric helped the team support the new plan.
+  tr: hitabet
+  de: Rhetorik   | alternatives: Redekunst  <- CHECK
+[rhetoric:empty_talk] noun · C1
+  gloss: impressive-sounding language that is not sincere or meaningful
+  definition: language that sounds impressive but is not sincere or meaningful
+  example: Voters are tired of empty rhetoric and want real action.
+  tr: laf kalabalığı
+  de: Worthülsen   | alternatives: Phrasen  <- CHECK
+
+## WORD: rhinoceros
+[rhinoceros:large_animal] noun · B2
+  gloss: a large thick-skinned animal with one or two horns on its nose
+  definition: a very large wild animal with thick skin and horns on its nose
+  example: We watched a rhinoceros eating grass at the zoo.
+  tr: gergedan
+  de: Nashorn  <- CHECK
+
+## WORD: rhyme
+[rhyme:words_rhyme] verb · B2
+  gloss: to have or use words with the same ending sounds
+  definition: to have or use words with matching sounds at the ends
+  example: The children rhymed “moon” with “June” in their poem.
+  tr: kafiye yapmak   | alternatives: kafiyeli olmak
+  de: reimen   | alternatives: sich reimen  <- CHECK
+
+## WORD: rhythm
+[rhythm:regular_pattern] noun · A2
+  gloss: a regular repeated pattern of sounds, movements, or events
+  definition: a regular repeated pattern of sounds or movements
+  example: The drummer kept a steady rhythm through the whole song.
+  tr: ritim   | alternatives: düzen
+  de: Rhythmus  <- CHECK
+
+## WORD: rhythmic
+[rhythmic:regular_rhythm] adjective · B2
+  gloss: having a regular repeated pattern of sounds or movements
+  definition: having a regular repeated pattern of sounds or movements
+  example: The drummer kept a steady, rhythmic beat throughout the song.
+  tr: ritmik
+  de: rhythmisch  <- CHECK
+
+## WORD: rib
+[rib:bone_in_chest] noun · B2
+  gloss: one of the curved bones around the chest
+  definition: one of the curved bones that surround the chest
+  example: He broke a rib while playing football last weekend.
+  tr: kaburga
+  de: Rippe  <- CHECK
+[rib:meat_cut] noun · B2
+  gloss: a piece of meat with a bone from an animal's chest
+  definition: a piece of meat with a bone from an animal's chest
+  example: We grilled ribs in the garden for the family dinner.
+  tr: kaburga
+  de: Rippchen   | alternatives: Rippe  <- CHECK
+
+## WORD: ribbon
+[ribbon:decorative_strip] noun · A1
+  gloss: a long narrow strip of cloth used for decoration or tying
+  definition: a long thin piece of cloth used to tie or decorate things
+  example: She tied a red ribbon around the gift box.
+  tr: kurdele   | alternatives: şerit
+  de: Band   | alternatives: Schleife  <- CHECK
+
+## WORD: rice
+[rice:grain_food] noun · A1
+  gloss: small white or brown grains eaten as food
+  definition: small grains that people cook and eat with meals
+  example: Could you serve the rice with the chicken?
+  tr: pirinç   | alternatives: pilav
+  de: Reis  <- CHECK
+
+## WORD: rich
+[rich:wealthy] adjective · A1
+  gloss: having a lot of money or valuable possessions
+  definition: having a lot of money and things
+  example: He is rich and lives in a big house.
+  tr: zengin
+  de: reich  <- CHECK
+[rich:full_intense] adjective · B1
+  gloss: strong, deep, and pleasant in flavor, color, or sound
+  definition: having a strong, deep, pleasant quality in taste, color, or sound
+  example: The soup had a rich flavor from roasted tomatoes.
+  tr: yoğun   | alternatives: zengin
+  de: kräftig   | alternatives: intensiv  <- CHECK
+
+## WORD: rid
+[rid:make_free_of] verb · B1
+  gloss: to remove something unwanted or make someone free of it
+  definition: to remove something unwanted or make someone free of it
+  example: We finally got rid of the old sofa last week.
+  tr: kurtulmak   | alternatives: elden çıkarmak
+  de: loswerden  <- CHECK
+
+## WORD: riddle
+[riddle:puzzle_question] noun · B2
+  gloss: a tricky question or puzzle you must solve
+  definition: a question with a hidden answer that takes thought to find
+  example: We spent the whole ride trying to solve the riddle.
+  tr: bilmece   | alternatives: bulmaca
+  de: Rätsel  <- CHECK
+
+## WORD: ride
+[ride:travel_on_vehicle] verb · A1
+  gloss: to sit on and control a bike, horse, or vehicle
+  definition: to sit on and control a bike or horse
+  example: My sister learned to ride a horse last summer.
+  tr: binmek
+  de: reiten   | alternatives: fahren  <- CHECK
+[ride:be_carried] verb · A1
+  gloss: to travel in a vehicle as a passenger
+  definition: to travel in a car or other vehicle without driving it
+  example: We ride the bus to school every morning.
+  tr: binmek   | alternatives: yolculuk etmek
+  de: fahren  <- CHECK
+[ride:short_journey] noun · A2
+  gloss: a short trip in a vehicle or on an animal
+  definition: a short trip in a car, bus, or on an animal
+  example: Can you give me a ride to the station?
+  tr: yolculuk
+  de: Fahrt   | alternatives: Mitfahrgelegenheit  <- CHECK
+[ride:amusement_park_attraction] noun · A2
+  gloss: a large machine at a fair that people sit on
+  definition: a large machine at a fair that moves people for fun
+  example: We went on the ride after eating our lunch.
+  tr: lunapark aleti   | alternatives: eğlence aracı / oyuncak
+  de: Fahrgeschäft   | alternatives: Attraktion  <- CHECK
+
+## WORD: rider
+[rider:person_on_horse] noun · B1
+  gloss: a person who rides a horse or bicycle
+  definition: a person who sits on and controls a horse or bicycle
+  example: The rider fell off her horse during the race.
+  tr: binici
+  de: Reiter  <- CHECK
+
+## WORD: ridge
+[ridge:narrow_top_of_hill] noun · B2
+  gloss: a long narrow raised area along the top of a hill or mountain
+  definition: a long narrow raised area along the top of a hill
+  example: We walked along the ridge and enjoyed the view below.
+  tr: sırt
+  de: Grat  <- CHECK
+[ridge:raised_line_on_surface] noun · B2
+  gloss: a long narrow raised line on a surface
+  definition: a long narrow raised line on a surface
+  example: I could feel a ridge along the edge of the metal table.
+  tr: çıkıntı   | alternatives: kabartı
+  de: Erhebung   | alternatives: Wulst  <- CHECK
+
+## WORD: ridicule
+[ridicule:mock] verb · C1
+  gloss: to make fun of someone or something in an unkind way
+  definition: to make someone seem foolish by laughing at or criticizing them unkindly
+  example: She feared colleagues would ridicule her new proposal.
+  tr: alay etmek   | alternatives: alaya almak / dalga geçmek
+  de: verspotten  <- CHECK
+[ridicule:mockery] noun · C1
+  gloss: unkind comments or behaviour that make fun of someone
+  definition: unkind words or actions that make someone seem foolish and cause others to laugh
+  example: She faced ridicule after her mistake became public.
+  tr: alay
+  de: Spott   | alternatives: Hohn  <- CHECK
+
+## WORD: ridiculous
+[ridiculous:absurd] adjective · B1
+  gloss: very silly or unreasonable; deserving to be laughed at
+  definition: so silly or unreasonable that people may laugh at it
+  example: The price was ridiculous, so we left the shop.
+  tr: gülünç   | alternatives: saçma / komik
+  de: lächerlich   | alternatives: absurd  <- CHECK
+
+## WORD: rifle
+[rifle:long_gun] noun · C1
+  gloss: a long gun fired from the shoulder
+  definition: a long weapon with a barrel that a soldier fires from the shoulder
+  example: The soldier cleaned his rifle carefully before the morning drill.
+  tr: tüfek
+  de: Gewehr  <- CHECK
+
+## WORD: rig
+[rig:equipment_setup] noun · C1
+  gloss: a set of equipment or machinery for a particular purpose
+  definition: a group of machines and tools arranged to perform a particular task
+  example: We packed the camera rig before hiking into the hills.
+  tr: düzenek   | alternatives: ekipman
+  de: Ausrüstung   | alternatives: Anlage  <- CHECK
+[rig:manipulate_dishonestly] verb · B2
+  gloss: to arrange or control something dishonestly to produce a desired result
+  definition: to arrange something in a dishonest way to get the result you want
+  example: They rigged the competition so their friend would win.
+  tr: hile karıştırmak   | alternatives: hile yapmak / ayarlamak
+  de: manipulieren  <- CHECK
+[rig:oil_platform] noun · B2
+  gloss: a large structure at sea for drilling for oil or gas
+  definition: a large structure in the sea where workers drill for oil or gas
+  example: The crew reached the rig before sunrise.
+  tr: sondaj platformu   | alternatives: petrol platformu
+  de: Bohrinsel  <- CHECK
+
+## WORD: right
+[right:correct] adjective · A1
+  gloss: correct or true; not wrong
+  definition: true, with no mistake
+  example: Your answer is right; please write it on the board.
+  tr: doğru   | alternatives: haklı
+  de: richtig   | alternatives: korrekt  <- CHECK
+[right:direction] adjective · A1
+  gloss: on or toward the side opposite to left
+  definition: on the side of your body that is not the left
+  example: The post office is on the right side of the street.
+  tr: sağ
+  de: rechts  <- CHECK
+[right:entitlement] noun · A2
+  gloss: something a person is morally or legally allowed to have
+  definition: something you are allowed to do or have by law or fairness
+  example: Everyone has a right to speak at the meeting.
+  tr: hak
+  de: Recht  <- CHECK
+[right:exactly] adverb · A2
+  gloss: exactly or directly in a particular place or position
+  definition: exactly in a place, with no distance from it
+  example: The keys are right here on the table.
+  tr: tam
+  de: genau   | alternatives: direkt  <- CHECK
+
+## WORD: righteousness
+[righteousness:moral_uprightness] noun · B2
+  gloss: the quality of being morally right and good
+  definition: the quality of always behaving in a good and moral way
+  example: She is known for her righteousness and honesty.
+  tr: doğruluk   | alternatives: dürüstlük
+  de: Rechtschaffenheit  <- CHECK
+
+## WORD: rightly
+[rightly:correctly] adverb · B2
+  gloss: in a correct or accurate way
+  definition: in a correct or accurate way
+  example: She rightly guessed that the meeting was canceled.
+  tr: doğru bir şekilde   | alternatives: doğru olarak
+  de: richtig  <- CHECK
+[rightly:justifiably] adverb · B2
+  gloss: with good reason; justly or fairly
+  definition: for a good reason and in a fair way
+  example: She was rightly upset when her flight was canceled.
+  tr: haklı olarak
+  de: zu Recht   | alternatives: berechtigterweise  <- CHECK
+
+## WORD: rigid
+[rigid:stiff_not_bending] adjective · B2
+  gloss: stiff and difficult to bend or change shape
+  definition: stiff and not able to bend easily
+  example: The rigid plastic pipe stayed straight under pressure.
+  tr: sert   | alternatives: katı
+  de: starr   | alternatives: steif / unbiegsam  <- CHECK
+[rigid:strict_inflexible] adjective · C1
+  gloss: strict and unwilling to change rules, plans, or opinions
+  definition: refusing to change your rules, plans, or opinions
+  example: Her rigid attitude made any compromise completely impossible.
+  tr: katı   | alternatives: tavizsiz
+  de: starr   | alternatives: unflexibel  <- CHECK
+
+## WORD: rim
+[rim:outer_edge] noun · B2
+  gloss: the outer edge of a round or curved object
+  definition: the curved border around the outside of something round
+  example: She wiped coffee from the rim of her cup.
+  tr: kenar   | alternatives: ağız
+  de: Rand  <- CHECK
+[rim:wheel_edge] noun · B2
+  gloss: the metal outer part of a wheel that holds the tyre
+  definition: the metal ring around a wheel that supports its tire
+  example: The mechanic checked the rim before fitting a new tire.
+  tr: jant
+  de: Felge  <- CHECK
+
+## WORD: ring
+[ring:jewellery_ring] noun · A2
+  gloss: a circular piece of jewellery worn on a finger
+  definition: a small circle of metal that you wear on your finger
+  example: She wears a gold ring on her left hand.
+  tr: yüzük
+  de: Ring  <- CHECK
+[ring:make_sound] verb · A1
+  gloss: to make a bell-like sound or cause a bell to sound
+  definition: to make a clear sound like a small bell
+  example: The doorbell will ring when she arrives.
+  tr: çalmak
+  de: klingeln   | alternatives: läuten  <- CHECK
+[ring:phone_call] verb · A1
+  gloss: to call someone on the telephone
+  definition: to telephone someone
+  example: I will ring you when I get home.
+  tr: aramak   | alternatives: telefon etmek
+  de: anrufen  <- CHECK
+[ring:circular_shape] noun · B1
+  gloss: a circular shape, band, or arrangement of people or things
+  definition: a round shape or a group of things arranged in a circle
+  example: The children sat in a ring around the teacher.
+  tr: halka   | alternatives: çember / daire
+  de: Kreis   | alternatives: Ring  <- CHECK
+
+## WORD: riot
+[riot:violent_protest] noun · C1
+  gloss: a violent disturbance caused by a crowd
+  definition: a violent disturbance caused by a crowd of people
+  example: The riot broke out after the protest turned violent.
+  tr: ayaklanma   | alternatives: isyan / kargaşa
+  de: Ausschreitung   | alternatives: Aufruhr / Krawall  <- CHECK
+
+## WORD: rip
+[rip:tear_apart] verb · B2
+  gloss: to tear something quickly or roughly
+  definition: to pull something apart quickly or roughly, often damaging it
+  example: She ripped open the package before anyone could stop her.
+  tr: yırtmak
+  de: zerreißen   | alternatives: aufreißen  <- CHECK
+
+## WORD: ripe
+[ripe:ready_to_eat] adjective · B1
+  gloss: fully grown and ready to be eaten, as fruit
+  definition: fully grown and soft or sweet enough to eat
+  example: We picked the ripe peaches and made a pie.
+  tr: olgun
+  de: reif  <- CHECK
+[ripe:opportune_time] adjective · B2
+  gloss: at the right time, suitable for doing something
+  definition: suitable for action or decision at this particular time
+  example: After months of discussion, the moment seems ripe for change.
+  tr: elverişli   | alternatives: uygun
+  de: reif   | alternatives: günstig  <- CHECK
+
+## WORD: rise
+[rise:move_upward] verb · B1
+  gloss: to move upwards or to a higher position
+  definition: to go from a lower place to a higher one
+  example: The hot air made the balloon rise above the trees.
+  tr: yükselmek
+  de: steigen   | alternatives: aufsteigen  <- CHECK
+[rise:increase] verb · B1
+  gloss: to become greater in amount, level, or value
+  definition: to become larger in number, amount, or level
+  example: Prices rise every year during the holiday season.
+  tr: artmak   | alternatives: yükselmek
+  de: steigen   | alternatives: ansteigen / zunehmen  <- CHECK
+[rise:get_up] verb · A2
+  gloss: to stand up or get out of bed
+  definition: to move from sitting or lying to a standing position
+  example: Please rise when the judge enters the room.
+  tr: ayağa kalkmak   | alternatives: kalkmak
+  de: aufstehen  <- CHECK
+
+## WORD: risk
+[risk:possible_danger] noun · B1
+  gloss: the possibility that something bad or harmful may happen
+  definition: the chance that something bad or harmful may happen
+  example: Driving too fast increases the risk of an accident.
+  tr: risk   | alternatives: tehlike
+  de: Risiko   | alternatives: Gefahr  <- CHECK
+[risk:put_in_danger] verb · B2
+  gloss: to put something valuable in danger of being lost or harmed
+  definition: to put something valuable in danger of being lost or harmed
+  example: He did not want to risk his savings on a new business.
+  tr: riske atmak   | alternatives: tehlikeye atmak
+  de: riskieren   | alternatives: aufs Spiel setzen  <- CHECK
+
+## WORD: risky
+[risky:dangerous] adjective · B2
+  gloss: involving the possibility of danger, harm, or loss
+  definition: likely to cause harm, injury, or loss
+  example: Driving there in heavy snow would be risky.
+  tr: riskli   | alternatives: tehlikeli
+  de: riskant   | alternatives: gefährlich  <- CHECK
+
+## WORD: rite
+[rite:religious_ceremony] noun · B2
+  gloss: a formal religious or social ceremony performed according to tradition
+  definition: a formal act performed as part of a religion or social tradition
+  example: The community gathered for the annual rite at the temple.
+  tr: ayin   | alternatives: tören
+  de: Zeremonie   | alternatives: Ritus / Ritual  <- CHECK
+
+## WORD: ritual
+[ritual:ceremony] noun · B2
+  gloss: a set of actions performed in a fixed order, often religious
+  definition: a formal occasion with actions done in a set order, often for religious reasons
+  example: The family gathered quietly for the evening ritual.
+  tr: tören   | alternatives: ayin / ritüel
+  de: Ritual   | alternatives: Zeremonie  <- CHECK
+[ritual:regular_habit] noun · B2
+  gloss: something done regularly in the same way
+  definition: a familiar activity someone repeats in the same way as part of daily life
+  example: Her morning ritual includes coffee before she checks her messages.
+  tr: alışkanlık   | alternatives: rutin
+  de: Routine   | alternatives: Ritual / Gewohnheit  <- CHECK
+
+## WORD: rival
+[rival:competitor] noun · B2
+  gloss: a person or thing competing with another
+  definition: a person or team trying to win the same contest as you
+  example: Our main rival scored just before halftime.
+  tr: rakip
+  de: Konkurrent   | alternatives: Rivale / Gegner  <- CHECK
+[rival:compete_with] verb · C1
+  gloss: to be as good as or better than another
+  definition: to be equal to or better than someone or something in quality or success
+  example: Few young chefs can rival her desserts.
+  tr: boy ölçüşmek   | alternatives: geçmek / denk olmak
+  de: gleichkommen   | alternatives: ebenbürtig sein / übertreffen  <- CHECK
+
+## WORD: river
+[river:flowing_water] noun · A1
+  gloss: a large natural stream of water flowing to the sea
+  definition: a large natural flow of water that moves across land
+  example: We had a picnic beside the river yesterday.
+  tr: nehir   | alternatives: ırmak
+  de: Fluss  <- CHECK
+
+## WORD: road
+[road:roadway] noun · A2
+  gloss: a prepared surface for vehicles and people to travel between places
+  definition: a hard surface that vehicles and people use to travel between places
+  example: We turned left at the next road.
+  tr: yol
+  de: Straße  <- CHECK
+[road:way_to_goal] noun · B1
+  gloss: a way or course towards achieving something
+  definition: a path of actions or choices that leads to an aim
+  example: After years of practice, music became her road to success.
+  tr: yol
+  de: Weg  <- CHECK
+
+## WORD: roadside
+[roadside:edge_of_road] noun · B1
+  gloss: the area beside a road
+  definition: the area beside a street or highway
+  example: We stopped at the roadside to check the map.
+  tr: yol kenarı
+  de: Straßenrand  <- CHECK
+
+## WORD: roar
+[roar:animal_sound] verb · B2
+  gloss: to make a loud deep sound, like a lion
+  definition: to make a very loud, deep sound like a big cat
+  example: We heard the lion roar loudly across the whole zoo.
+  tr: kükremek
+  de: brüllen  <- CHECK
+[roar:crowd_noise] verb · B2
+  gloss: to shout or laugh very loudly
+  definition: to make very loud sounds with your voice, often with other people
+  example: The crowd roared when the team scored the winning goal.
+  tr: haykırmak   | alternatives: bağırmak / tezahürat etmek
+  de: brüllen   | alternatives: johlen  <- CHECK
+[roar:engine_noise] verb · B2
+  gloss: to make a loud deep noise, as an engine does
+  definition: to make a loud deep noise, as a machine or engine does
+  example: The motorbike roared as it sped down the highway.
+  tr: gürlemek   | alternatives: kükremek
+  de: dröhnen   | alternatives: aufheulen  <- CHECK
+
+## WORD: roast
+[roast:cook_dry_heat] verb · A2
+  gloss: to cook meat or vegetables in an oven or over a fire
+  definition: to cook food in an oven or over a fire
+  example: We roast the chicken in the oven for an hour.
+  tr: kızartmak   | alternatives: fırında pişirmek
+  de: braten   | alternatives: rösten  <- CHECK
+[roast:criticize_harshly] verb · B2
+  gloss: to criticize someone strongly or make fun of them
+  definition: to criticize someone strongly, often by making jokes about them
+  example: His teammates roasted him after he missed the easy goal.
+  tr: ağır eleştirmek   | alternatives: eleştirmek
+  de: fertigmachen   | alternatives: verspotten / verreißen  <- CHECK
+[roast:roasted_food] adjective · B2
+  gloss: cooked in an oven or over a fire
+  definition: cooked in an oven or over an open fire
+  example: We had roast chicken with potatoes for Sunday lunch.
+  tr: kızarmış   | alternatives: fırında pişmiş
+  de: gebraten  <- CHECK

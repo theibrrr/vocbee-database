@@ -1,0 +1,2277 @@
+## WORD: magnezyum
+[magnezyum:chemical_element] noun · B2
+  gloss: a light silvery-white metallic chemical element
+  definition: atom numarası 12 olan, hafif ve gümüş renkli bir metal
+  example: Bu alaşımda magnezyum da kullanılmış.
+  en: magnesium
+  de: Magnesium  <- CHECK
+
+## WORD: mahal
+[mahal:place_location] noun · B1
+  gloss: a place or location, especially in the phrase 'her mahal'
+  definition: bir şeyin bulunduğu ya da yapılabildiği yer
+  example: Polis olay mahalline birkaç dakika içinde geldi.
+  en: place   | alternatives: location
+  de: Ort   | alternatives: Stelle  <- CHECK
+
+## WORD: mahalle
+[mahalle:neighborhood_district] noun · A2
+  gloss: a residential area or district of a town or city
+  definition: bir şehirde evlerin ve sokakların bulunduğu bölüm
+  example: Yeni mahallemde herkes birbirini tanıyor.
+  en: neighborhood   | alternatives: district
+  de: Stadtviertel   | alternatives: Viertel / Wohnviertel  <- CHECK
+
+## WORD: maharet
+[maharet:skill_ability] noun · B2
+  gloss: a learned ability to do something well
+  definition: bir işi ustalıkla yapabilme yeteneği
+  example: Bu yemeği bu kadar lezzetli yapmak büyük maharet ister.
+  en: skill   | alternatives: ability
+  de: Geschick   | alternatives: Fertigkeit / Können  <- CHECK
+
+## WORD: mahcup
+[mahcup:embarrassed] adjective · B1
+  gloss: feeling shy or ashamed because of something one did
+  definition: yaptığı bir şeyden dolayı utanç duyan, sıkılan
+  example: Yanlışlıkla onun sırrını söyleyince çok mahcup oldum.
+  en: embarrassed   | alternatives: ashamed
+  de: verlegen   | alternatives: beschämt  <- CHECK
+[mahcup:bashful] adjective · B1
+  gloss: shy and modest in a timid, retiring way
+  definition: insanlarla konuşurken çekingen davranan, utangaç
+  example: Mahcup çocuk soruya cevap vermedi.
+  en: bashful   | alternatives: shy / timid
+  de: schüchtern   | alternatives: verlegen / scheu  <- CHECK
+
+## WORD: mahir
+[mahir:skilled] adjective · C1
+  gloss: having great skill or ability at something
+  definition: bir işte çok yetenekli ve deneyimli olan
+  example: Bu işte mahir bir usta olduğunu herkes bilir.
+  en: skilled   | alternatives: expert / proficient
+  de: geschickt   | alternatives: fähig  <- CHECK
+
+## WORD: mahkeme
+[mahkeme:court_of_law] noun · A2
+  gloss: a legal institution where judges hear and decide cases
+  definition: hâkimlerin davaları dinleyip karar verdiği resmî yer
+  example: Dava gelecek hafta mahkemede görülecek.
+  en: court
+  de: Gericht  <- CHECK
+
+## WORD: mahkum
+[mahkum:convict_prisoner] noun · B1
+  gloss: a person sentenced to prison; a prisoner
+  definition: hapishanede cezasını çeken kişi
+  example: Mahkûm, cezaevinde ailesini her hafta arıyor.
+  en: prisoner   | alternatives: convict
+  de: Häftling   | alternatives: Gefangener  <- CHECK
+
+## WORD: mahkumiyet
+[mahkumiyet:conviction_verdict] noun · B2
+  gloss: a court's decision that someone is guilty of a crime
+  definition: bir kişinin suçlu bulunduğuna dair resmi yargı kararı
+  example: Sanığın mahkûmiyet kararı bugün açıklandı.
+  en: conviction   | alternatives: guilty verdict
+  de: Verurteilung   | alternatives: Schuldspruch  <- CHECK
+
+## WORD: mahkûm
+[mahkûm:doomed_bound] adjective · B2
+  gloss: forced or destined to suffer or undergo something unavoidable
+  definition: kaçınılmaz bir durumla karşılaşması kesin olan
+  example: Bu hızla gidersek başarısızlığa mahkûmuz.
+  en: doomed
+  de: verdammt   | alternatives: verurteilt / bestimmt  <- CHECK
+
+## WORD: mahluk
+[mahluk:creature_being] noun · B2
+  gloss: a living being, especially an animal or created creature
+  definition: hayvanlar ve başka canlılar için kullanılan genel ad
+  example: Belgeselde denizin dibinde yaşayan bir mahluk gördük.
+  en: creature   | alternatives: being
+  de: Geschöpf   | alternatives: Kreatur  <- CHECK
+
+## WORD: mahrem
+[mahrem:private_intimate] adjective · B2
+  gloss: private and not to be shared with others; intimate
+  definition: başkalarına anlatılmaması veya gösterilmemesi gereken, kişiye özel
+  example: Bu konu mahrem, lütfen kimseye anlatma.
+  en: private   | alternatives: intimate / confidential
+  de: privat   | alternatives: vertraulich / intim  <- CHECK
+
+## WORD: mahremiyet
+[mahremiyet:privacy] noun · B1
+  gloss: the state of being private and free from others' observation
+  definition: kişinin başkalarının bakışlarından uzak, kendi alanında olma durumu
+  example: Bu otel, misafirlerin mahremiyetine önem veriyor.
+  en: privacy
+  de: Privatsphäre  <- CHECK
+[mahremiyet:confidentiality] noun · B2
+  gloss: the quality of being secret or kept from public knowledge
+  definition: bilginin yalnızca ilgili kişilerce bilinmesi durumu
+  example: Bu bilgilerin mahremiyeti konusunda çalışanları uyardık.
+  en: confidentiality   | alternatives: secrecy
+  de: Vertraulichkeit   | alternatives: Geheimhaltung  <- CHECK
+
+## WORD: mahrum
+[mahrum:deprived_of] adjective · B2
+  gloss: lacking or deprived of something desirable
+  definition: istediği bir şeye sahip olmayan veya ondan yararlanamayan
+  example: Uzun süredir ailesinin desteğinden mahrum kaldı.
+  en: deprived   | alternatives: lacking
+  de: beraubt  <- CHECK
+
+## WORD: mahsul
+[mahsul:crop_harvest] noun · B1
+  gloss: plants grown by farmers and gathered as food; the yield of a harvest
+  definition: çiftçinin tarladan toplayıp yiyecek olarak kullandığı ürün
+  example: Bu yıl buğday mahsulü çok bol oldu.
+  en: crop   | alternatives: harvest
+  de: Ernte   | alternatives: Feldfrucht / Ertrag  <- CHECK
+
+## WORD: mahsur
+[mahsur:confined_trapped] adjective · B1
+  gloss: unable to leave a place; stuck or trapped somewhere
+  definition: bulunduğu yerden ayrılamayan ve dışarı çıkamayan
+  example: Yoğun kar yüzünden dağ evinde mahsur kaldık.
+  en: stranded   | alternatives: stuck / trapped
+  de: eingeschlossen  <- CHECK
+
+## WORD: mahsus
+[mahsus:on_purpose] adverb · A2
+  gloss: deliberately, intentionally
+  definition: bilerek ve isteyerek, kasıtlı olarak
+  example: Bardağı mahsus yere düşürdü.
+  en: deliberately   | alternatives: on purpose / intentionally
+  de: absichtlich   | alternatives: mit Absicht  <- CHECK
+[mahsus:special_specific] adjective · B2
+  gloss: belonging or particular to someone or something
+  definition: yalnızca bir kişiye veya bir şeye ait olan, ona özel
+  example: Bu çayın kendine mahsus kokusu mutfağı sardı.
+  en: distinctive   | alternatives: peculiar / characteristic
+  de: eigen   | alternatives: eigentümlich  <- CHECK
+
+## WORD: mahvetmek
+[mahvetmek:destroy_ruin] verb · A2
+  gloss: to destroy or ruin something completely
+  definition: bir şeyi tamamen bozup kullanılamaz hale getirmek
+  example: Şiddetli yağmur bahçedeki bütün çiçekleri mahvetti.
+  en: to ruin   | alternatives: to destroy
+  de: zerstören   | alternatives: ruinieren  <- CHECK
+[mahvetmek:spoil_ruin_plan] verb · B1
+  gloss: to spoil or ruin a situation, plan or mood
+  definition: bir işin iyi gitmesini engelleyip sonucu kötü duruma getirmek
+  example: Trafik, hafta sonu planımızı mahvetti.
+  en: to ruin   | alternatives: to spoil
+  de: verderben   | alternatives: ruinieren  <- CHECK
+
+## WORD: mahvolmak
+[mahvolmak:be_ruined] verb · B1
+  gloss: to be destroyed, spoiled or go to waste
+  definition: çok kötü duruma gelmek veya kullanılamaz hâle gelmek
+  example: Yağmurda kalan kitaplar mahvoldu.
+  en: to be ruined   | alternatives: to be destroyed / to be spoiled
+  de: ruiniert werden   | alternatives: kaputtgehen / zugrunde gehen  <- CHECK
+[mahvolmak:be_upset] verb · B1
+  gloss: to be very distressed or devastated emotionally
+  definition: çok büyük bir üzüntü yaşayıp kendini kötü hissetmek
+  example: Haberi duyunca bütün gün mahvoldum.
+  en: to be devastated
+  de: am Boden zerstört sein   | alternatives: verzweifelt sein / fertig sein  <- CHECK
+
+## WORD: mahzen
+[mahzen:cellar_storage] noun · B2
+  gloss: an underground room used for storing goods, food or wine
+  definition: yiyecek veya içecek saklamak için yer altında bulunan oda
+  example: Şarap şişelerini evin altındaki mahzene koyduk.
+  en: cellar
+  de: Keller   | alternatives: Lagerkeller / Weinkeller  <- CHECK
+[mahzen:dungeon_prison] noun · B2
+  gloss: an underground prison or vault where people are kept
+  definition: tutukluların kapatıldığı, yer altındaki karanlık hapis odası
+  example: Kral, düşmanlarını kalenin mahzenine kapattı.
+  en: dungeon
+  de: Kerker   | alternatives: Verlies  <- CHECK
+
+## WORD: mahzun
+[mahzun:sad_sorrowful] adjective · C1
+  gloss: feeling or showing quiet sadness
+  definition: içinde sessiz bir üzüntü taşıyan, hüzünlü
+  example: Eski fotoğraflara bakınca mahzun bir ifade takındı.
+  en: sad   | alternatives: sorrowful / melancholy
+  de: traurig   | alternatives: betrübt / wehmütig  <- CHECK
+
+## WORD: mahzur
+[mahzur:drawback] noun · C1
+  gloss: a disadvantage or objection to something
+  definition: bir şeyin yararını azaltan olumsuz yan veya ona karşı çıkma nedeni
+  example: Bu planın tek mahzuru, çok zaman alması.
+  en: drawback   | alternatives: disadvantage
+  de: Nachteil   | alternatives: Einwand  <- CHECK
+
+## WORD: maiyet
+[maiyet:entourage] noun · C1
+  gloss: the group of people who accompany or serve an important person
+  definition: önemli bir kişiyle birlikte gezen ve ona hizmet eden kişiler topluluğu
+  example: Vali, maiyetiyle birlikte tören alanına geldi.
+  en: entourage   | alternatives: retinue
+  de: Gefolge   | alternatives: Entourage / Begleitung  <- CHECK
+
+## WORD: majeste
+[majeste:royal_title] noun · B2
+  gloss: title used to address or refer to a king or queen
+  definition: kral ya da kraliçeye saygıyla seslenirken kullanılan unvan
+  example: Majesteleri, tören birazdan başlayacak.
+  en: Majesty
+  de: Majestät  <- CHECK
+
+## WORD: majör
+[majör:important_major] adjective · C1
+  gloss: large or important in scale or significance
+  definition: büyüklük veya önem bakımından önde gelen, önemli
+  example: Bu proje şirket için majör bir değişim anlamına geliyor.
+  en: major   | alternatives: significant / substantial
+  de: bedeutend   | alternatives: wesentlich / erheblich  <- CHECK
+
+## WORD: makale
+[makale:written_article] noun · A2
+  gloss: a piece of writing on a topic, published in a newspaper or journal
+  definition: bir konu hakkında gazete veya dergide yayımlanan metin
+  example: Bu makaleyi dün akşam gazetede okudum.
+  en: article
+  de: Artikel   | alternatives: Beitrag  <- CHECK
+
+## WORD: makam
+[makam:official_position] noun · B1
+  gloss: an official post or position of authority
+  definition: bir kurumda yetki ve sorumluluk taşıyan görev
+  example: Yeni müdür makamına pazartesi günü başladı.
+  en: position   | alternatives: post / office
+  de: Amt   | alternatives: Position  <- CHECK
+
+## WORD: makara
+[makara:spool_reel] noun · B1
+  gloss: a cylinder on which thread, wire or film is wound
+  definition: iplik veya telin sarıldığı silindir biçiminde araç
+  example: Dikiş makinesinin makarasına yeni iplik taktım.
+  en: spool   | alternatives: reel
+  de: Spule  <- CHECK
+[makara:pulley] noun · C1
+  gloss: a wheel with a grooved rim used to lift loads with a rope
+  definition: halatın geçtiği oluklu tekerlekle ağır yükleri kaldırmaya yarayan düzenek
+  example: İşçiler yükü makarayla üst kata çıkardı.
+  en: pulley
+  de: Rolle   | alternatives: Seilrolle  <- CHECK
+
+## WORD: makarna
+[makarna:pasta] noun · A2
+  gloss: Italian-style food made from flour and water, such as spaghetti
+  definition: un ve sudan yapılan, genelde haşlanarak yenen bir yemek
+  example: Akşam yemeği için makarna pişirdim.
+  en: pasta
+  de: Nudeln   | alternatives: Pasta  <- CHECK
+
+## WORD: makas
+[makas:cutting_tool] noun · A2
+  gloss: a tool with two blades used for cutting paper, cloth, hair
+  definition: kâğıt, kumaş veya saçı kesmek için kullanılan iki ağızlı araç
+  example: Bu makas kumaşı kolayca kesiyor.
+  en: scissors
+  de: Schere  <- CHECK
+[makas:gap_spread] noun · B2
+  gloss: a difference or margin between prices, rates, or amounts
+  definition: iki fiyat, oran ya da miktar arasındaki fark
+  example: Döviz makası bugün biraz daha açıldı.
+  en: spread   | alternatives: gap / margin
+  de: Spanne   | alternatives: Differenz  <- CHECK
+
+## WORD: makbul
+[makbul:acceptable_approved] adjective · B2
+  gloss: accepted, approved or considered good and valid
+  definition: uygun görülen ve kabul edilen
+  example: Komitenin önerisi üyelerin çoğu tarafından makbul sayıldı.
+  en: acceptable   | alternatives: approved / valid
+  de: akzeptabel   | alternatives: anerkannt  <- CHECK
+[makbul:favored_liked] adjective · B2
+  gloss: well-liked, favored or held in esteem by someone
+  definition: bir kişi tarafından sevilen ve değer verilen
+  example: Bu öğretmen öğrencileri arasında çok makbuldür.
+  en: well-liked   | alternatives: favored / popular
+  de: beliebt   | alternatives: geschätzt / angesehen  <- CHECK
+
+## WORD: makbuz
+[makbuz:receipt] noun · A2
+  gloss: a written proof that money or goods were received
+  definition: para veya eşyanın alındığını gösteren belge
+  example: Ödeme yaptıktan sonra makbuzu çantama koydum.
+  en: receipt
+  de: Quittung   | alternatives: Beleg  <- CHECK
+
+## WORD: maket
+[maket:scale_model] noun · B1
+  gloss: a small copy of a building or object, made to scale
+  definition: bir yapının veya nesnenin küçültülmüş örneği
+  example: Öğrenciler sınıfta bir köprü maketi yaptı.
+  en: model   | alternatives: scale model
+  de: Modell  <- CHECK
+
+## WORD: maki
+[maki:maquis_shrubland] noun · B2
+  gloss: dense scrubland of evergreen shrubs, typical of the Mediterranean
+  definition: sıcak kıyılarda, Akdeniz ikliminde görülen sık ve alçak çalılık
+  example: Yürüyüş sırasında maki içinden geçmek zorunda kaldık.
+  en: scrubland   | alternatives: maquis
+  de: Macchie  <- CHECK
+
+## WORD: makine
+[makine:device_machine] noun · A1
+  gloss: a device with moving parts that does work
+  definition: bir işi yapmak için kullanılan hareketli parçaları olan araç
+  example: Bu makine kahvemi çok hızlı hazırlıyor.
+  en: machine
+  de: Maschine   | alternatives: Gerät  <- CHECK
+
+## WORD: makinist
+[makinist:train_driver] noun · B2
+  gloss: person who drives a train or locomotive
+  definition: treni veya lokomotifi kullanan görevli
+  example: Makinist treni tam zamanında hareket ettirdi.
+  en: train driver   | alternatives: engine driver
+  de: Lokführer  <- CHECK
+
+## WORD: makro
+[makro:large_scale] adjective · C1
+  gloss: large-scale, relating to the whole rather than details
+  definition: ayrıntılar yerine genel yapıyı ele alan
+  example: Bu yaklaşım, konuyu makro düzeyde değerlendiriyor.
+  en: macro   | alternatives: large-scale
+  de: übergeordnet   | alternatives: makro / ganzheitlich  <- CHECK
+
+## WORD: maksat
+[maksat:purpose_aim] noun · A2
+  gloss: the reason or goal for which something is done
+  definition: bir işin yapılma nedeni veya ulaşılmak istenen sonuç
+  example: Bu toplantının maksadı yeni planı konuşmak.
+  en: purpose   | alternatives: aim / goal
+  de: Zweck   | alternatives: Absicht / Ziel  <- CHECK
+
+## WORD: maksimum
+[maksimum:highest_amount] adjective · A2
+  gloss: the greatest possible amount or level
+  definition: çıkılabilecek en yüksek miktarı veya düzeyi gösteren
+  example: Bu kutuya maksimum on kilo koyabilirsin.
+  en: maximum
+  de: maximal   | alternatives: höchstens  <- CHECK
+
+## WORD: makul
+[makul:reasonable_sensible] adjective · A2
+  gloss: sensible, logical and fair; showing good judgment
+  definition: akla uygun, mantıklı ve yerinde olan
+  example: Onun fikri bana çok makul geldi.
+  en: reasonable   | alternatives: sensible
+  de: vernünftig   | alternatives: sinnvoll / angemessen  <- CHECK
+[makul:acceptable_affordable] adjective · B1
+  gloss: acceptable or affordable; not too high or extreme
+  definition: kabul edilebilir ölçüde olan; çok yüksek ya da aşırı olmayan
+  example: Bu çantanın fiyatı bence oldukça makul.
+  en: reasonable   | alternatives: acceptable
+  de: angemessen   | alternatives: erschwinglich  <- CHECK
+
+## WORD: makyaj
+[makyaj:cosmetics_makeup] noun · B1
+  gloss: coloured substances applied to the face to improve appearance
+  definition: yüze sürülen renkli güzellik malzemeleri
+  example: Davete gitmeden önce yüzüne makyaj yaptı.
+  en: makeup   | alternatives: cosmetics
+  de: Make-up   | alternatives: Schminke  <- CHECK
+
+## WORD: mal
+[mal:goods_merchandise] noun · A2
+  gloss: things made or sold, especially merchandise
+  definition: satılmak için hazırlanan ürünler
+  example: Yeni mallar bugün dükkâna geldi.
+  en: goods   | alternatives: merchandise
+  de: Ware   | alternatives: Waren  <- CHECK
+[mal:owned_property] noun · B1
+  gloss: possessions or wealth owned by a person
+  definition: bir kişinin sahip olduğu para, ev, eşya gibi şeyler
+  example: Dedem malını çocuklarına bıraktı.
+  en: property   | alternatives: possessions / wealth
+  de: Besitz   | alternatives: Vermögen  <- CHECK
+
+## WORD: malik
+[malik:owner] noun · B2
+  gloss: a person who owns something; possessor
+  definition: bir şeyin sahibi olan kişi
+  example: Bu arazi, yıllardır aynı malikin elinde.
+  en: owner   | alternatives: possessor
+  de: Eigentümer   | alternatives: Besitzer  <- CHECK
+
+## WORD: maliye
+[maliye:public_finance] noun · B2
+  gloss: government revenue, spending, and financial administration
+  definition: devletin gelir ve giderlerini düzenleyen alan
+  example: Üniversitede maliye okuyup vergi uzmanı oldu.
+  en: public finance
+  de: öffentliche Finanzen   | alternatives: Finanzwesen  <- CHECK
+[maliye:finance_ministry] noun · B2
+  gloss: the government department responsible for public finances
+  definition: devletin gelir ve giderlerini yöneten resmî kurum
+  example: Maliye, bütçe teklifini gelecek hafta sunacak.
+  en: finance ministry
+  de: Finanzministerium  <- CHECK
+
+## WORD: maliyet
+[maliyet:cost_price] noun · A2
+  gloss: the amount of money needed to buy or produce something
+  definition: bir şeyi almak veya üretmek için gereken para miktarı
+  example: Bu arabanın maliyeti çok yüksek görünüyor.
+  en: cost   | alternatives: expense
+  de: Kosten  <- CHECK
+
+## WORD: malt
+[malt:malted_grain] noun · B2
+  gloss: grain germinated and dried, especially for brewing or making food
+  definition: içecek veya yiyecek yapmak için çimlendirilip kurutulmuş tahıl
+  example: Bira üretiminde arpa maltı yaygın olarak kullanılır.
+  en: malt
+  de: Malz  <- CHECK
+
+## WORD: malum
+[malum:known_well_known] adjective · B1
+  gloss: known, familiar, not unknown to people
+  definition: herkes tarafından bilinen, gizli olmayan
+  example: Bu olay artık bütün mahallede malum.
+  en: known   | alternatives: well-known / familiar
+  de: bekannt  <- CHECK
+[malum:of_course_obviously] adverb · B1
+  gloss: as is known; of course, obviously
+  definition: herkesin bildiği gibi, elbette
+  example: Malum, bu işi bugün bitiremeyiz.
+  en: of course   | alternatives: obviously / as you know
+  de: bekanntlich   | alternatives: natürlich / offensichtlich  <- CHECK
+
+## WORD: malumat
+[malumat:information] noun · C1
+  gloss: facts or knowledge about something; information
+  definition: bir konu hakkında bilinen şeyler, bilgi
+  example: Bu konuda yeterli malumat toplamadan karar vermeyin.
+  en: information   | alternatives: knowledge
+  de: Information   | alternatives: Informationen / Auskunft  <- CHECK
+
+## WORD: malzeme
+[malzeme:material_substance] noun · A2
+  gloss: substances or things used to make or build something
+  definition: bir şeyi yapmak veya kurmak için kullanılan maddeler
+  example: Evi yapmak için sağlam malzeme kullandılar.
+  en: material
+  de: Material   | alternatives: Werkstoff  <- CHECK
+[malzeme:ingredients_supplies] noun · A2
+  gloss: items needed for a task, such as cooking ingredients or equipment
+  definition: bir işi yapmak için gereken araçlar veya yemek için gereken yiyecekler
+  example: Tarif için bütün malzemeleri önceden hazırladım.
+  en: ingredients   | alternatives: supplies
+  de: Material   | alternatives: Zutaten / Ausrüstung  <- CHECK
+
+## WORD: malî
+[malî:financial] adjective · C1
+  gloss: relating to money, finance or financial matters
+  definition: parayla ve ekonomik işlerle ilgili olan
+  example: Şirketin malî durumu bu yıl oldukça iyiydi.
+  en: financial   | alternatives: fiscal
+  de: finanziell  <- CHECK
+
+## WORD: mama
+[mama:baby_food] noun · A2
+  gloss: soft food for babies; baby food
+  definition: bebeklere verilen yumuşak yiyecek
+  example: Anne bebeğe her sabah mama hazırlıyor.
+  en: baby food
+  de: Babynahrung  <- CHECK
+[mama:pet_food] noun · A2
+  gloss: food made for pets
+  definition: evcil hayvanlar için hazırlanan yiyecek
+  example: Kedime her sabah taze mama veriyorum.
+  en: pet food   | alternatives: animal food
+  de: Tierfutter   | alternatives: Futter  <- CHECK
+
+## WORD: mamut
+[mamut:extinct_elephant] noun · B1
+  gloss: a large extinct elephant with long curved tusks and shaggy hair
+  definition: uzun kıvrık dişleri ve kalın kürkü olan, artık yaşamayan büyük hayvan
+  example: Müzede mamutun büyük bir iskeletini gördük.
+  en: mammoth
+  de: Mammut  <- CHECK
+
+## WORD: mana
+[mana:meaning_sense] noun · A2
+  gloss: the meaning or sense of a word, text or action
+  definition: bir sözün veya davranışın anlattığı şey
+  example: Bu cümlenin manasını tam olarak anlayamadım.
+  en: meaning   | alternatives: sense
+  de: Bedeutung   | alternatives: Sinn  <- CHECK
+
+## WORD: manastır
+[manastır:monastery] noun · B2
+  gloss: a building where monks or nuns live and worship
+  definition: rahiplerin veya rahibelerin birlikte yaşadığı ve ibadet ettiği yapı
+  example: Gezi sırasında eski manastırı da ziyaret ettik.
+  en: monastery
+  de: Kloster  <- CHECK
+
+## WORD: manav
+[manav:greengrocer_shop] noun · A2
+  gloss: a shop that sells fresh fruit and vegetables
+  definition: taze meyve ve sebze satılan dükkân
+  example: Her cumartesi manavdan taze domates alırım.
+  en: greengrocer   | alternatives: greengrocer's
+  de: Obst- und Gemüseladen   | alternatives: Gemüseladen  <- CHECK
+[manav:greengrocer_person] noun · A2
+  gloss: a person who sells fresh fruit and vegetables
+  definition: taze meyve ve sebze satan kişi
+  example: Manav her sabah tezgâhına taze domates koyar.
+  en: greengrocer
+  de: Gemüsehändler   | alternatives: Obst- und Gemüsehändler  <- CHECK
+
+## WORD: manda
+[manda:water_buffalo] noun · B1
+  gloss: a large dark farm animal like a cow, kept for milk and work
+  definition: sütü ve gücü için beslenen, ineğe benzeyen büyük bir çiftlik hayvanı
+  example: Dedem mandaları sabah erkenden meraya götürdü.
+  en: water buffalo
+  de: Wasserbüffel  <- CHECK
+
+## WORD: mandal
+[mandal:clothes_peg] noun · A2
+  gloss: a small clip used to fasten clothes to a line
+  definition: ıslak çamaşırları ipe tutturmaya yarayan küçük araç
+  example: Mandal kalmadı, çamaşırları ipe koyamadım.
+  en: clothespin   | alternatives: clothes peg
+  de: Wäscheklammer  <- CHECK
+[mandal:latch] noun · B1
+  gloss: a small bar or catch that fastens a door or gate
+  definition: kapı veya bahçenin girişini kapalı tutan küçük metal parça
+  example: Rüzgâr kapıyı açmasın diye mandalı indirdim.
+  en: latch   | alternatives: catch
+  de: Riegel  <- CHECK
+
+## WORD: mandalina
+[mandalina:fruit_tangerine] noun · A1
+  gloss: a small orange citrus fruit with a loose skin
+  definition: kolay soyulan kabuklu, küçük ve turuncu renkli bir meyve
+  example: Beslenme çantama iki mandalina koydum.
+  en: tangerine   | alternatives: mandarin
+  de: Mandarine  <- CHECK
+
+## WORD: mandolin
+[mandolin:musical_instrument] noun · B2
+  gloss: a stringed musical instrument with a rounded body
+  definition: yuvarlak gövdeli, genellikle mızrapla çalınan küçük telli bir çalgı
+  example: Dedesinin eski mandolini hâlâ duvarda asılı duruyor.
+  en: mandolin
+  de: Mandoline  <- CHECK
+
+## WORD: mandıra
+[mandıra:dairy_farm] noun · B2
+  gloss: a farm where milk is produced and dairy products are made
+  definition: süt üretilen ve süt ürünleri yapılan çiftlik
+  example: Köydeki mandırada her sabah taze süt sağıyorlar.
+  en: dairy farm
+  de: Molkerei   | alternatives: Milchhof  <- CHECK
+
+## WORD: manevra
+[manevra:steering_maneuver] noun · B2
+  gloss: a planned movement of a vehicle, ship or aircraft
+  definition: bir aracın veya geminin yönünü değiştirmek için yapılan planlı hareket
+  example: Kaptan limana girmeden önce son bir manevra yaptı.
+  en: maneuver
+  de: Manöver   | alternatives: Fahrmanöver  <- CHECK
+[manevra:tactical_move] noun · B2
+  gloss: a clever action or move to gain an advantage
+  definition: bir avantaj elde etmek için yapılan akıllıca hamle
+  example: Rakibini şaşırtmak için son anda bir manevra yaptı.
+  en: maneuver   | alternatives: move / tactic
+  de: Schachzug   | alternatives: Manöver / Trick  <- CHECK
+
+## WORD: manga
+[manga:japanese_comic] noun · B2
+  gloss: Japanese comic book or graphic novel style
+  definition: Japonya'da ortaya çıkan, resimlerle anlatılan çizgi roman türü
+  example: Yolculukta okumak için yanıma bir manga aldım.
+  en: manga
+  de: Manga  <- CHECK
+
+## WORD: mangal
+[mangal:charcoal_grill] noun · A2
+  gloss: a portable metal grill for cooking food over charcoal
+  definition: kömürün üzerinde yiyecek pişirmek için kullanılan taşınabilir metal araç
+  example: Piknikte mangalı yakıp etleri pişirdik.
+  en: charcoal grill   | alternatives: grill
+  de: Grill   | alternatives: Holzkohlegrill  <- CHECK
+
+## WORD: mango
+[mango:fruit_mango] noun · A2
+  gloss: a sweet tropical fruit with orange flesh
+  definition: tropikal bir bölgede yetişen, turuncu renkli, tatlı bir meyve
+  example: Yazın her sabah bir mango yerim.
+  en: mango
+  de: Mango  <- CHECK
+
+## WORD: mani olmak
+[mani olmak:prevent] verb · B2
+  gloss: to stop something from happening; to hinder
+  definition: bir şeyin gerçekleşmesini engellemek veya zorlaştırmak
+  example: Yağmur, açık hava etkinliğinin yapılmasına mani oldu.
+  en: to prevent   | alternatives: to hinder / to stop
+  de: verhindern   | alternatives: hindern  <- CHECK
+
+## WORD: manikür
+[manikür:nail_care] noun · B1
+  gloss: cosmetic care and shaping of the fingernails
+  definition: el tırnaklarının kesilip düzeltilmesi ve bakımı
+  example: Düğünden önce manikür yaptırmak istiyorum.
+  en: manicure
+  de: Maniküre  <- CHECK
+
+## WORD: manipülatif
+[manipülatif:manipulative] adjective · C1
+  gloss: controlling or influencing people unfairly or cleverly
+  definition: başkalarını kendi istediği gibi davranmaya, çoğu zaman haksız yollarla yönelten
+  example: Onun manipülatif tavırları ekipte güveni azalttı.
+  en: manipulative
+  de: manipulativ  <- CHECK
+
+## WORD: manipüle etmek
+[manipüle etmek:influence_unfairly] verb · B2
+  gloss: to control or influence someone unfairly or dishonestly
+  definition: birini kendi çıkarı için kandırarak yönlendirmek
+  example: Bazı kişiler insanları korkutarak manipüle ediyor.
+  en: to manipulate
+  de: manipulieren  <- CHECK
+
+## WORD: mankafa
+[mankafa:stupid_person] adjective · B2
+  gloss: a foolish, slow-witted person; blockhead
+  definition: düşünmeden davranan ve kolayca anlayamayan kişi
+  example: Mankafa gibi davranıp bütün işi bozdu.
+  en: stupid   | alternatives: foolish / blockheaded
+  de: dumm   | alternatives: begriffsstutzig  <- CHECK
+
+## WORD: manken
+[manken:fashion_model] noun · A2
+  gloss: a person who poses or walks to show clothes
+  definition: giysileri tanıtmak için poz veren ya da yürüyen kişi
+  example: Ünlü manken derginin kapağında poz verdi.
+  en: model   | alternatives: fashion model
+  de: Model   | alternatives: Mannequin  <- CHECK
+[manken:display_dummy] noun · A2
+  gloss: a life-sized figure used to display clothing in a shop
+  definition: mağazada giysileri göstermek için kullanılan insan biçimli figür
+  example: Vitrindeki manken kırmızı bir elbise giyiyor.
+  en: mannequin
+  de: Schaufensterpuppe  <- CHECK
+
+## WORD: mantar
+[mantar:fungus_mushroom] noun · A2
+  gloss: a fungus with a stem and cap, often eaten as food
+  definition: şapkası ve sapı olan, bazı türleri yemek için kullanılan canlı
+  example: Akşam yemeği için mantar aldım.
+  en: mushroom
+  de: Pilz  <- CHECK
+[mantar:medical_fungus] noun · B1
+  gloss: a fungal infection of the skin or nails
+  definition: deride veya tırnakta oluşan bulaşıcı bir hastalık
+  example: Doktor ayağımdaki kaşıntı için mantar ilacı verdi.
+  en: fungal infection   | alternatives: fungus
+  de: Pilzinfektion   | alternatives: Pilz  <- CHECK
+
+## WORD: manto
+[manto:woman_coat] noun · B1
+  gloss: a woman's long, loose outer garment worn over other clothes
+  definition: kadınların giysilerinin üstüne giydiği uzun ve bol dış giysi
+  example: Hava soğuyunca mantosunu giyip dışarı çıktı.
+  en: coat   | alternatives: overcoat
+  de: Mantel  <- CHECK
+
+## WORD: mantı
+[mantı:turkish_dumplings] noun · B2
+  gloss: small Turkish dough parcels filled with meat, often served with yogurt
+  definition: içine kıyma konan küçük hamur parçaları; genellikle yoğurtla yenir
+  example: Akşam yemeğinde sarımsaklı yoğurtla mantı yedik.
+  en: Turkish dumplings
+  de: Manti  <- CHECK
+
+## WORD: mantık
+[mantık:logic] noun · A2
+  gloss: principles of valid reasoning or the ability to reason correctly
+  definition: doğru düşünmeyi sağlayan kurallar ve düşünme gücü
+  example: Bu soruyu çözmek için biraz mantık gerekiyor.
+  en: logic
+  de: Logik  <- CHECK
+[mantık:way_of_thinking] noun · B2
+  gloss: a particular way of thinking or reasoning
+  definition: bir kişinin düşünme ve akıl yürütme biçimi
+  example: Onun mantığıyla bu sorunu asla çözemeyiz.
+  en: way of thinking   | alternatives: logic / mindset
+  de: Denkweise   | alternatives: Denkart  <- CHECK
+[mantık:rationale] noun · B2
+  gloss: the reasoning behind an idea, action, or system
+  definition: bir düşünceyi, davranışı veya düzeni açıklayan nedenler
+  example: Bu kararın arkasındaki mantığı hâlâ anlamadım.
+  en: rationale   | alternatives: logic / reasoning
+  de: Begründung   | alternatives: Logik / Grund  <- CHECK
+
+## WORD: mantıklı
+[mantıklı:reasonable_sensible] adjective · A2
+  gloss: based on good sense and clear thinking
+  definition: iyi düşünülmüş ve akla uygun
+  example: Bu plan bana oldukça mantıklı geliyor.
+  en: reasonable   | alternatives: sensible
+  de: vernünftig   | alternatives: sinnvoll  <- CHECK
+[mantıklı:logical_consistent] adjective · B1
+  gloss: following logically; making sense as an argument
+  definition: bir düşünce dizisinde çelişki bulunmayan ve sonuçları birbirini destekleyen
+  example: Savunmasını dinleyince söyledikleri daha mantıklı geldi.
+  en: logical   | alternatives: coherent
+  de: logisch   | alternatives: schlüssig  <- CHECK
+
+## WORD: mantıksız
+[mantıksız:illogical] adjective · A2
+  gloss: not based on reason or good sense
+  definition: nedenlerle uyuşmayan, doğru bir açıklaması olmayan
+  example: Bir gün evet, ertesi gün hayır demesi mantıksız.
+  en: illogical   | alternatives: irrational
+  de: unlogisch   | alternatives: unsinnig  <- CHECK
+[mantıksız:unreasonable] adjective · B1
+  gloss: not sensible or fair; going against common sense
+  definition: akla ve sağduyuya uymayan, doğru düşünülmemiş
+  example: Bu kadar mantıksız bir karar vermesini beklemiyordum.
+  en: unreasonable
+  de: unvernünftig   | alternatives: unsinnig  <- CHECK
+
+## WORD: manuel
+[manuel:manual_not_automatic] adjective · B2
+  gloss: done or operated by hand rather than automatically
+  definition: elle yapılan veya elle çalıştırılan, kendiliğinden işlemeyen
+  example: Bu eski arabanın vitesi manuel, alışmam biraz zaman aldı.
+  en: manual
+  de: manuell  <- CHECK
+
+## WORD: manyak
+[manyak:crazy_person] adjective · B1
+  gloss: an insane or wildly eccentric person
+  definition: davranışları çok tuhaf ve akıl dışı olan kimse
+  example: Hikâyedeki manyak geceleri çatıda tek başına dans ediyordu.
+  en: crazy   | alternatives: mad
+  de: Verrückter   | alternatives: Spinner  <- CHECK
+[manyak:obsessed_enthusiast] adjective · B1
+  gloss: someone overly obsessed with or enthusiastic about something
+  definition: bir şeye gereğinden çok ilgi duyan veya bağlanan
+  example: Kardeşim kahve konusunda manyak, sürekli yeni kahveler deniyor.
+  en: obsessed   | alternatives: fanatical
+  de: besessen  <- CHECK
+
+## WORD: manyetik
+[manyetik:magnetic_property] adjective · B1
+  gloss: having the property of attracting iron; relating to magnetism
+  definition: demiri kendine çekme özelliği olan
+  example: Bu kart manyetik okuyucuda hemen çalıştı.
+  en: magnetic
+  de: magnetisch  <- CHECK
+
+## WORD: manzara
+[manzara:view_scenery] noun · A2
+  gloss: what you can see from a place; landscape or scenery
+  definition: bir yerden bakınca görülen çevre ve doğa
+  example: Bu otelin odasından güzel bir manzara görünüyor.
+  en: view   | alternatives: scenery / landscape
+  de: Aussicht   | alternatives: Landschaft  <- CHECK
+[manzara:situation_outlook] noun · B2
+  gloss: the general situation or prospect of something
+  definition: bir işin veya durumun gelecekte alacağı genel görünüm
+  example: Ekonomik manzara bu yıl pek iç açıcı değil.
+  en: outlook   | alternatives: picture
+  de: Lage   | alternatives: Aussicht  <- CHECK
+
+## WORD: manşet
+[manşet:news_headline] noun · B1
+  gloss: the title of a news story printed in large letters
+  definition: gazetede bir haberin üstüne büyük harflerle yazılan başlık
+  example: Bu haber bugün bütün gazetelerin manşetindeydi.
+  en: headline
+  de: Schlagzeile  <- CHECK
+[manşet:shirt_cuff] noun · B2
+  gloss: the band at the end of a shirt sleeve
+  definition: gömlek kolunun bilek hizasındaki uç bölümü
+  example: Gömleğinin manşetini iliklemeyi unutmuş.
+  en: cuff
+  de: Manschette  <- CHECK
+
+## WORD: marangoz
+[marangoz:carpenter] noun · B1
+  gloss: a person who makes and repairs wooden furniture and objects
+  definition: ahşaptan eşya yapan ve bozulan eşyaları onaran kişi
+  example: Marangoz, kırılan sandalyemizi kısa sürede onardı.
+  en: carpenter
+  de: Tischler   | alternatives: Schreiner  <- CHECK
+
+## WORD: maraton
+[maraton:running_race] noun · B2
+  gloss: a long running race of about 42 kilometres
+  definition: yaklaşık 42 kilometre süren uzun koşu yarışı
+  example: Maraton için aylardır düzenli antrenman yapıyor.
+  en: marathon
+  de: Marathon  <- CHECK
+
+## WORD: maraz
+[maraz:illness_disease] noun · C1
+  gloss: an illness or disease, especially a lingering one
+  definition: uzun süre devam eden, iyileşmesi zor hastalık
+  example: Yıllardır çektiği maraz onu çok yormuştu.
+  en: illness   | alternatives: ailment / disease
+  de: Krankheit   | alternatives: Leiden  <- CHECK
+
+## WORD: mareşal
+[mareşal:military_rank] noun · C1
+  gloss: the highest-ranking officer in the army; field marshal
+  definition: ordudaki en üst görev basamağındaki komutan
+  example: Mareşal, tören alanında askerleri selamladı.
+  en: field marshal   | alternatives: marshal
+  de: Marschall   | alternatives: Feldmarschall  <- CHECK
+
+## WORD: margarin
+[margarin:margarine_spread] noun · A2
+  gloss: a spread made from vegetable fats or oils, used instead of butter
+  definition: tereyağı yerine kullanılan, bitkisel yağlardan yapılan yiyecek
+  example: Kahvaltıda ekmeğime margarin sürerim.
+  en: margarine
+  de: Margarine  <- CHECK
+
+## WORD: marifet
+[marifet:skill_ability] noun · B2
+  gloss: a skill or clever ability to do something
+  definition: bir işi ustalıkla yapabilme becerisi
+  example: Bu işi çözmek gerçekten büyük bir marifet istiyor.
+  en: skill   | alternatives: ability / knack
+  de: Geschick   | alternatives: Können  <- CHECK
+[marifet:feat_accomplishment] noun · B2
+  gloss: an impressive or clever thing someone has done
+  definition: başarıyla yapılmış, hayranlık uyandıran iş
+  example: Bu kadar kısa sürede bitirmek büyük marifet.
+  en: feat   | alternatives: achievement / accomplishment
+  de: Leistung   | alternatives: Kunststück  <- CHECK
+
+## WORD: marj
+[marj:profit_margin] noun · C1
+  gloss: the difference between cost and selling price; profit margin
+  definition: bir ürünün satış fiyatı ile maliyeti arasındaki kazanç farkı
+  example: Yeni fiyatlarla kâr marjımız biraz yükseldi.
+  en: margin   | alternatives: profit margin
+  de: Gewinnspanne   | alternatives: Marge  <- CHECK
+[marj:leeway_scope] noun · C1
+  gloss: free space or freedom to act; room for manoeuvre
+  definition: bir konuda hareket etmek veya karar vermek için kalan özgürlük alanı
+  example: Bu bütçeyle harcamalarda fazla marjımız yok.
+  en: leeway   | alternatives: room / scope
+  de: Spielraum  <- CHECK
+
+## WORD: marjinal
+[marjinal:unconventional] adjective · B2
+  gloss: different from what is usual or accepted by most people
+  definition: çoğu kişinin alıştığından ve kabul ettiğinden farklı olan
+  example: Marjinal kıyafetleriyle toplantıda hemen dikkat çekti.
+  en: unconventional   | alternatives: nonconformist
+  de: unkonventionell   | alternatives: ungewöhnlich  <- CHECK
+[marjinal:outsider_person] noun · B2
+  gloss: a person who lives outside the mainstream of society
+  definition: toplumun yaygın yaşam biçimini benimsemeyen kişi
+  example: Şehirdeki marjinal, kalabalıklardan uzak yaşıyordu.
+  en: outsider
+  de: Außenseiter  <- CHECK
+
+## WORD: marka
+[marka:brand] noun · A2
+  gloss: a name or symbol identifying a product or company
+  definition: bir ürünü veya şirketi tanıtan isim ya da simge
+  example: Bu ayakkabının markası çok tanınıyor.
+  en: brand
+  de: Marke  <- CHECK
+
+## WORD: markaj
+[markaj:sports_marking] noun · C1
+  gloss: close defensive coverage of an opposing player in a sport
+  definition: rakip oyuncunun hareketlerini yakından izleyip oyun kurmasını engelleme
+  example: Savunmacı, hızlı forveti maç boyunca markajda tuttu.
+  en: marking   | alternatives: man-marking
+  de: Manndeckung   | alternatives: Deckung  <- CHECK
+
+## WORD: market
+[market:grocery_store] noun · A1
+  gloss: a shop selling food and everyday household goods
+  definition: yiyecek ve evde kullanılan günlük ürünlerin satıldığı dükkân
+  example: Akşam marketten süt ve ekmek aldım.
+  en: grocery store   | alternatives: supermarket
+  de: Supermarkt   | alternatives: Lebensmittelgeschäft / Laden  <- CHECK
+
+## WORD: marmelat
+[marmelat:fruit_jam] noun · A2
+  gloss: a sweet spread made from boiled fruit and sugar
+  definition: meyve ve şeker kaynatılarak yapılan tatlı yiyecek
+  example: Kahvaltıda ekmeğime marmelat sürdüm.
+  en: jam   | alternatives: preserve
+  de: Marmelade   | alternatives: Konfitüre  <- CHECK
+
+## WORD: martı
+[martı:seagull] noun · B1
+  gloss: a grey and white bird that lives near the sea
+  definition: deniz kıyılarında yaşayan, genellikle gri ve beyaz renkli bir kuş
+  example: Limanın yanında bir martı simidimizi kaptı.
+  en: seagull   | alternatives: gull
+  de: Möwe  <- CHECK
+
+## WORD: marul
+[marul:lettuce] noun · A1
+  gloss: a leafy green vegetable eaten in salads
+  definition: salatalarda çiğ yenebilen geniş yeşil yapraklı bir sebze
+  example: Akşam yemeğinde marul ve domates yedik.
+  en: lettuce
+  de: Salat   | alternatives: Kopfsalat  <- CHECK
+
+## WORD: maruz
+[maruz:exposed_to] adjective · B1
+  gloss: subjected to something harmful or unwanted, exposed to it
+  definition: zararlı veya istenmeyen bir şeye açık kalan, onun etkisi altında olan
+  example: Bu bölgede yaşayanlar sürekli gürültüye maruz kalıyor.
+  en: exposed to
+  de: ausgesetzt  <- CHECK
+
+## WORD: marş
+[marş:anthem] noun · B2
+  gloss: a patriotic or ceremonial song
+  definition: ülke sevgisini anlatan veya törenlerde söylenen özel şarkı
+  example: Tören başlamadan önce herkes marşı birlikte söyledi.
+  en: anthem
+  de: Hymne   | alternatives: Nationalhymne  <- CHECK
+[marş:marching_song] noun · B2
+  gloss: rhythmic music composed for marching
+  definition: askerlerin veya kalabalığın adımlarını uyumlu tutmak için çalınan ritmik müzik
+  example: Askerler marş eşliğinde cadde boyunca yürüdü.
+  en: march   | alternatives: marching song
+  de: Marschmusik   | alternatives: Marsch  <- CHECK
+
+## WORD: masa
+[masa:furniture_table] noun · A1
+  gloss: a piece of furniture with a flat top and legs
+  definition: üzerinde yemek yenilen veya eşya konan, ayakları olan mobilya
+  example: Kitaplarımı masanın üzerine bıraktım.
+  en: table
+  de: Tisch  <- CHECK
+
+## WORD: masaj
+[masaj:rubbing_the_body] noun · B2
+  gloss: rubbing and kneading the body to relax muscles
+  definition: kasları gevşetmek için vücudu ovma ve yoğurma işlemi
+  example: Sırt ağrım için haftada bir masaj yaptırıyorum.
+  en: massage
+  de: Massage  <- CHECK
+
+## WORD: masal
+[masal:fairy_tale] noun · A1
+  gloss: a traditional children's story with magic and imaginary events
+  definition: olağanüstü olayların ve sihirli kişilerin olduğu eski çocuk öyküsü
+  example: Kardeşim uyumadan önce bir masal dinlemek istedi.
+  en: fairy tale   | alternatives: fairy story
+  de: Märchen  <- CHECK
+
+## WORD: masaüstü
+[masaüstü:computer_desktop_workspace] noun · B2
+  gloss: the main screen or workspace of a computer
+  definition: bilgisayarda programların ve dosyaların göründüğü ana ekran
+  example: Dosyayı bulmak için masaüstüne bak.
+  en: desktop
+  de: Desktop  <- CHECK
+
+## WORD: masif
+[masif:solid_solid_wood] adjective · C1
+  gloss: made of solid wood, not veneer or hollow
+  definition: kaplama olmayan, içi boş olmayan tek parça ağaçtan yapılmış
+  example: Masif masa, yıllardır ailemizin yemek odasında duruyor.
+  en: solid   | alternatives: solid-wood
+  de: massiv   | alternatives: aus Massivholz  <- CHECK
+[masif:large_heavy] adjective · C1
+  gloss: large, heavy, and imposing in appearance
+  definition: iri, ağır ve heybetli görünen
+  example: Masif heykel girişteki ışığı bile kapatıyordu.
+  en: massive
+  de: massiv   | alternatives: wuchtig  <- CHECK
+
+## WORD: maskara
+[maskara:mascara_cosmetic] noun · B1
+  gloss: cosmetic for darkening and thickening the eyelashes
+  definition: kirpikleri koyulaştırıp uzun göstermek için sürülen süs malzemesi
+  example: Sabah makyaj yaparken gözlerine maskara sürdü.
+  en: mascara
+  de: Wimperntusche   | alternatives: Mascara  <- CHECK
+[maskara:ridiculous] adjective · B2
+  gloss: absurd or laughable; deserving ridicule
+  definition: gülünç ve saçma olduğu için insanı güldüren
+  example: Bu maskara duruma hepimiz çok güldük.
+  en: ridiculous   | alternatives: laughable / absurd
+  de: lächerlich   | alternatives: albern  <- CHECK
+
+## WORD: maske
+[maske:face_covering] noun · B1
+  gloss: a covering worn over the face for protection or disguise
+  definition: yüzü korumak veya kimliğini gizlemek için takılan örtü
+  example: Kalabalıkta maske takmayı tercih etti.
+  en: mask
+  de: Maske  <- CHECK
+[maske:beauty_face_pack] noun · B1
+  gloss: a cosmetic preparation applied to the face for skincare
+  definition: cildi temizlemek veya nemlendirmek için yüze sürülen kozmetik ürün
+  example: Cildim kuruyunca bu maske iyi geliyor.
+  en: face mask   | alternatives: face pack
+  de: Gesichtsmaske  <- CHECK
+
+## WORD: maskelemek
+[maskelemek:cover_with_mask] verb · B2
+  gloss: to put a mask on someone or cover with a mask
+  definition: birinin yüzüne koruyucu örtü takmak
+  example: Hemşire hastaları tek tek maskeleyip odaya aldı.
+  en: to mask
+  de: maskieren  <- CHECK
+[maskelemek:conceal_hide] verb · B2
+  gloss: to hide or disguise true feelings or intentions
+  definition: gerçek duygu veya düşünceleri belli etmemek, gizlemek
+  example: Toplantıda kızgınlığını maskeleyerek sakin bir sesle konuştu.
+  en: to mask   | alternatives: to conceal / to hide
+  de: verbergen   | alternatives: kaschieren  <- CHECK
+
+## WORD: maskot
+[maskot:mascot] noun · B2
+  gloss: a person, animal or object believed to bring good luck
+  definition: şans getirdiğine inanılan kişi, hayvan veya eşya
+  example: Sınav günü maskotumu cebimde taşıdım.
+  en: mascot
+  de: Glücksbringer   | alternatives: Maskottchen  <- CHECK
+
+## WORD: masmavi
+[masmavi:intensely_blue] adjective · A2
+  gloss: having a vivid, very deep blue color
+  definition: çok canlı ve koyu gök renginde olan
+  example: Bugün gökyüzü masmavi, pikniğe gidelim.
+  en: deep blue   | alternatives: bright blue / vivid blue
+  de: tiefblau   | alternatives: leuchtend blau  <- CHECK
+
+## WORD: masraf
+[masraf:expense_cost] noun · B1
+  gloss: money spent on something; a cost
+  definition: bir şey için verilen para miktarı
+  example: Bu ay evin masrafı beklediğimizden fazla oldu.
+  en: expense   | alternatives: cost / expenditure
+  de: Kosten   | alternatives: Ausgaben  <- CHECK
+
+## WORD: master
+[master:masters_degree] noun · B2
+  gloss: a postgraduate degree completed after a bachelor's degree
+  definition: üniversitedeki ilk eğitimi tamamladıktan sonra alınan ileri eğitim derecesi
+  example: Bu yıl master programına başvurmayı düşünüyorum.
+  en: master's degree
+  de: Master   | alternatives: Masterabschluss  <- CHECK
+
+## WORD: mastürbasyon
+[mastürbasyon:self_stimulation] noun · B2
+  gloss: sexual stimulation of one's own body, usually to orgasm
+  definition: kişinin kendi bedenini cinsel yönden uyarması
+  example: Mastürbasyon, sözlükte ayrı bir madde olarak yer alıyor.
+  en: masturbation
+  de: Masturbation   | alternatives: Selbstbefriedigung  <- CHECK
+
+## WORD: masum
+[masum:innocent] adjective · B1
+  gloss: not guilty, harmless, or without bad intentions
+  definition: suç işlememiş, kötü niyet taşımayan veya zarar vermeyen
+  example: Bu küçük şaka oldukça masum görünüyordu.
+  en: innocent   | alternatives: harmless
+  de: harmlos   | alternatives: unschuldig  <- CHECK
+
+## WORD: masumiyet
+[masumiyet:innocence] noun · B1
+  gloss: the state of being innocent, not guilty of wrongdoing
+  definition: bir suç işlememiş olma durumu
+  example: Mahkeme kararıyla masumiyeti kanıtlandı.
+  en: innocence
+  de: Unschuld  <- CHECK
+
+## WORD: mat
+[mat:dull_not_shiny] adjective · B1
+  gloss: not shiny; having a flat, non-reflective surface
+  definition: ışığı yansıtmayan, parlak görünmeyen
+  example: Yeni telefonumun arka kapağı mat.
+  en: matte
+  de: matt  <- CHECK
+
+## WORD: matara
+[matara:water_bottle] noun · A2
+  gloss: a portable container for carrying drinking water or another drink
+  definition: su veya başka bir içecek taşımak için kullanılan kap
+  example: Yürüyüşe çıkarken matarama su doldurdum.
+  en: water bottle   | alternatives: flask
+  de: Trinkflasche   | alternatives: Wasserflasche  <- CHECK
+
+## WORD: matbaa
+[matbaa:printing_house] noun · B2
+  gloss: a business or place where books and other materials are printed
+  definition: kitap ve başka basılı ürünlerin üretildiği iş yeri
+  example: Yeni kitabımız gelecek ay matbaada basılacak.
+  en: print shop   | alternatives: printing house
+  de: Druckerei  <- CHECK
+
+## WORD: matem
+[matem:mourning_grief] noun · B2
+  gloss: deep sorrow, especially after someone's death; state of mourning
+  definition: birinin ölümünden sonra yaşanan derin üzüntü ve yas dönemi
+  example: Yakınlarının ölümünden sonra evde uzun süre matem vardı.
+  en: mourning   | alternatives: grief / sorrow
+  de: Trauer   | alternatives: Kummer  <- CHECK
+
+## WORD: matematik
+[matematik:mathematics_subject] noun · A1
+  gloss: the school subject or field of numbers and shapes
+  definition: sayıları ve şekilleri inceleyen okul dersi veya bilim alanı
+  example: Matematik dersim bugün saat onda başlıyor.
+  en: math   | alternatives: mathematics
+  de: Mathematik  <- CHECK
+[matematik:mathematical] adjective · B2
+  gloss: relating to mathematics or involving mathematical methods
+  definition: sayılarla ve hesaplama yöntemleriyle ilgili
+  example: Bu matematik model, hava durumunu doğru tahmin etti.
+  en: mathematical
+  de: mathematisch  <- CHECK
+
+## WORD: materyal
+[materyal:physical_substance] noun · B1
+  gloss: substance or things used to make or build something
+  definition: bir şey yapmak için kullanılan madde veya malzeme
+  example: Öğretmen bize proje için gerekli materyalleri dağıttı.
+  en: material
+  de: Material   | alternatives: Werkstoff  <- CHECK
+
+## WORD: materyalist
+[materyalist:materialistic_person] adjective · B2
+  gloss: Concerned too much with money and possessions rather than spiritual things
+  definition: manevi değerlerden çok para ve eşyalara önem veren
+  example: İlişkilerinde sürekli pahalı hediyeler bekliyor; biraz materyalist.
+  en: materialistic
+  de: materialistisch  <- CHECK
+[materyalist:philosophical_materialism] adjective · C1
+  gloss: Relating to the view that matter is fundamental and minds depend on it
+  definition: her şeyin maddeden oluştuğunu savunan görüşle ilgili
+  example: Filozof, materyalist bir bakış açısıyla zihni açıkladı.
+  en: materialist
+  de: materialistisch  <- CHECK
+
+## WORD: matkap
+[matkap:drilling_tool] noun · B1
+  gloss: a tool or machine for making holes in materials
+  definition: sert yüzeylerde delik açmaya yarayan alet
+  example: Duvara raf takmak için matkap kullandık.
+  en: drill
+  de: Bohrmaschine   | alternatives: Bohrer  <- CHECK
+
+## WORD: matruşka
+[matruşka:nesting_doll] noun · C1
+  gloss: Russian wooden doll that opens to hold smaller dolls
+  definition: içinden daha küçük bebekler çıkan, üst üste geçen ahşap oyuncak
+  example: Vitrindeki matruşkayı açınca içinden üç bebek çıktı.
+  en: nesting doll   | alternatives: matryoshka doll
+  de: Matrjoschka  <- CHECK
+
+## WORD: maun
+[maun:mahogany_wood] noun · C1
+  gloss: a reddish-brown tropical hardwood, or an object made from it
+  definition: kırmızımsı kahverengi, sert ve değerli bir tropikal ağacın kerestesi
+  example: Salondaki maun masa dedemden kalmış.
+  en: mahogany
+  de: Mahagoni  <- CHECK
+
+## WORD: mavi
+[mavi:blue] adjective · A1
+  gloss: having the colour of a clear sky
+  definition: açık havada gökyüzünün renginde olan
+  example: Küçük kız mavi bir elbise giydi.
+  en: blue
+  de: blau  <- CHECK
+
+## WORD: maya
+[maya:yeast] noun · B1
+  gloss: a substance used to make bread rise or to ferment drinks
+  definition: hamurun kabarmasını ve bazı içeceklerin fermantasyonunu sağlayan mikroorganizma
+  example: Ekmek hamuruna biraz maya ekledim.
+  en: yeast
+  de: Hefe  <- CHECK
+[maya:origin_source] noun · B2
+  gloss: the origin or fundamental source of something
+  definition: bir şeyin ortaya çıkmasını sağlayan temel neden veya kaynak
+  example: Bu düşüncenin mayası çocukluk anılarından geliyor.
+  en: source   | alternatives: root / origin
+  de: Ursprung   | alternatives: Quelle  <- CHECK
+
+## WORD: mayalamak
+[mayalamak:ferment] verb · B2
+  gloss: to make a food or drink ferment using yeast or a starter
+  definition: bir yiyecek veya içeceğe fermantasyon başlatan canlı kültürler eklemek
+  example: Yoğurt yapmak için sütü akşamdan mayaladık.
+  en: to ferment   | alternatives: to culture
+  de: fermentieren   | alternatives: ansetzen  <- CHECK
+
+## WORD: maydanoz
+[maydanoz:parsley_herb] noun · A2
+  gloss: a green leafy herb used in cooking
+  definition: yemeklere tat ve koku vermek için kullanılan yeşil yapraklı bitki
+  example: Çorbaya biraz maydanoz ekler misin?
+  en: parsley
+  de: Petersilie  <- CHECK
+
+## WORD: maymun
+[maymun:monkey_animal] noun · A2
+  gloss: a primate animal that climbs trees
+  definition: ağaçlara tırmanan, kolları uzun bir hayvan
+  example: Hayvanat bahçesinde maymunları izledik.
+  en: monkey
+  de: Affe  <- CHECK
+
+## WORD: mayo
+[mayo:swimming_trunks] noun · A2
+  gloss: short tight garment worn by men for swimming
+  definition: denizde veya havuzda yüzerken giyilen giysi
+  example: Babam plajda şort yerine mayo giydi.
+  en: swimsuit   | alternatives: bathing suit / swimming trunks
+  de: Badehose  <- CHECK
+
+## WORD: mayonez
+[mayonez:sauce_mayonnaise] noun · A2
+  gloss: thick creamy sauce made from egg yolk and oil
+  definition: yumurta sarısı ve yağla yapılan koyu kıvamlı bir sos
+  example: Patates kızartmasının yanına biraz mayonez koydum.
+  en: mayonnaise
+  de: Mayonnaise  <- CHECK
+
+## WORD: mayın
+[mayın:explosive_device] noun · B1
+  gloss: a hidden explosive device on land or underwater
+  definition: kara ya da su altında gizlenen patlayıcı bir aygıt
+  example: Askerler yolda bir mayın buldu ve bölgeyi kapattı.
+  en: mine
+  de: Mine  <- CHECK
+
+## WORD: mazeret
+[mazeret:excuse_reason] noun · B1
+  gloss: a reason given to justify or explain a fault or absence
+  definition: bir hatayı ya da gelmemeyi açıklamak için söylenen neden
+  example: Derse gelemedim, öğretmene mazeretimi söyledim.
+  en: excuse   | alternatives: reason
+  de: Entschuldigung   | alternatives: Ausrede / Begründung  <- CHECK
+
+## WORD: mazgal
+[mazgal:drain_grate] noun · C1
+  gloss: a barred grate covering a drain or ventilation opening
+  definition: su ya da havanın geçmesi için üstü demir çubuklarla örtülü açıklık
+  example: Yağmurdan sonra sokaktaki mazgal tıkanmıştı.
+  en: drain grate   | alternatives: grate / drain cover
+  de: Abflussgitter   | alternatives: Gullyrost / Gitterrost  <- CHECK
+
+## WORD: mazi
+[mazi:past_time] noun · B2
+  gloss: the time that has gone by; the past
+  definition: şimdiden önce kalan zaman
+  example: Maziye takılmadan geleceğe bakmalıyız.
+  en: past
+  de: Vergangenheit  <- CHECK
+
+## WORD: mazlum
+[mazlum:oppressed_person] adjective · B2
+  gloss: treated cruelly or unjustly by those in power
+  definition: güç sahibi kişilerin haksız ve kötü davranışlarına maruz kalan kişi
+  example: Yardım kuruluşu, mazlum ailelere destek sağladı.
+  en: oppressed
+  de: unterdrückt  <- CHECK
+
+## WORD: mazot
+[mazot:diesel_fuel] noun · B1
+  gloss: fuel used in diesel engines, especially for vehicles
+  definition: dizel motorlarda yakıt olarak kullanılan sıvı
+  example: Kamyonun deposuna mazot doldurduk.
+  en: diesel   | alternatives: diesel fuel
+  de: Diesel   | alternatives: Dieselkraftstoff  <- CHECK
+
+## WORD: mazur
+[mazur:excused] adjective · B2
+  gloss: excused or exempt from a duty or obligation
+  definition: bir görevden veya sorumluluktan bağışık sayılan, hoş görülen
+  example: Rahatsızlığı yüzünden toplantıya katılmadığı için mazur sayıldı.
+  en: excused   | alternatives: exempt
+  de: entschuldigt   | alternatives: befreit  <- CHECK
+
+## WORD: maç
+[maç:sports_match] noun · A1
+  gloss: a game or contest between two teams or players
+  definition: iki takım ya da oyuncu arasında oynanan spor oyunu
+  example: Bu akşam televizyonda maç izleyeceğiz.
+  en: match   | alternatives: game
+  de: Spiel  <- CHECK
+
+## WORD: mağara
+[mağara:cave] noun · B1
+  gloss: a large natural hollow in a hill or under the ground
+  definition: tepe içinde veya yer altında oluşan büyük doğal boşluk
+  example: Yağmur başlayınca mağaranın içine sığındık.
+  en: cave
+  de: Höhle  <- CHECK
+
+## WORD: mağaza
+[mağaza:shop_store] noun · A1
+  gloss: a place where goods are sold to customers
+  definition: müşterilere ürün satılan yer
+  example: Yeni ayakkabıları mağazadan aldım.
+  en: store   | alternatives: shop
+  de: Geschäft   | alternatives: Laden  <- CHECK
+
+## WORD: mağdur
+[mağdur:victim_wronged] adjective · B1
+  gloss: someone who has suffered harm or injustice
+  definition: haksızlığa uğramış veya zarar görmüş olan
+  example: Bu olayda birçok kişi mağdur oldu.
+  en: victimized   | alternatives: wronged / aggrieved
+  de: geschädigt  <- CHECK
+
+## WORD: mağlubiyet
+[mağlubiyet:defeat_loss] noun · B2
+  gloss: the fact of being beaten in a game, battle or contest
+  definition: bir yarışta, oyunda veya savaşta karşı tarafın kazanması durumu
+  example: Takımımız mağlubiyet sonrası antrenmanlara ara vermedi.
+  en: defeat   | alternatives: loss
+  de: Niederlage  <- CHECK
+
+## WORD: mağlup
+[mağlup:defeated_losing] adjective · B1
+  gloss: having lost a game, match or battle
+  definition: bir oyunu, karşılaşmayı ya da savaşı kaybetmiş olan
+  example: Son dakikada gol yedik ve mağlup olduk.
+  en: defeated   | alternatives: beaten / losing
+  de: besiegt   | alternatives: geschlagen  <- CHECK
+
+## WORD: mağrur
+[mağrur:proud_haughty] adjective · B2
+  gloss: proud in an arrogant way and looking down on others
+  definition: kendini başkalarından üstün görüp onları küçümseyen
+  example: Mağrur bakışlarıyla kimseyle konuşmaya gerek duymadı.
+  en: arrogant   | alternatives: haughty
+  de: hochmütig   | alternatives: überheblich / arrogant  <- CHECK
+
+## WORD: maşa
+[maşa:tongs_utensil] noun · B2
+  gloss: a tool with two arms for picking up or holding things
+  definition: iki kolu olan ve bir şeyi tutmaya yarayan araç
+  example: Sıcak ekmeği maşa ile aldı.
+  en: tongs
+  de: Zange   | alternatives: Greifzange  <- CHECK
+[maşa:curling_iron] noun · B1
+  gloss: a heated tool for curling hair
+  definition: saçı kıvırmak için ısıtılan elektrikli araç
+  example: Maşa ile saçını kıvırınca çok güzel oldu.
+  en: curling iron
+  de: Lockenstab  <- CHECK
+
+## WORD: maşallah
+[maşallah:admiration_praise] interjection · B2
+  gloss: expresses admiration or approval, often to ward off envy
+  definition: güzel bir şeyi beğenince, nazar değmesin diye söylenen söz
+  example: Maşallah, oğlun okulda çok başarılı olmuş.
+  en: how impressive   | alternatives: well done
+  de: Maschallah  <- CHECK
+
+## WORD: meblağ
+[meblağ:amount_of_money] noun · B1
+  gloss: a sum or amount of money
+  definition: ödenen ya da alınan para miktarı
+  example: Beklediğim meblağ henüz hesabıma yatmadı.
+  en: amount   | alternatives: sum
+  de: Betrag   | alternatives: Geldbetrag / Summe  <- CHECK
+
+## WORD: mecal
+[mecal:strength_energy] noun · C1
+  gloss: physical strength or energy left to do something
+  definition: bir işi yapmaya yetecek güç ve enerji
+  example: Uzun yürüyüşten sonra konuşacak mecalim kalmadı.
+  en: strength   | alternatives: energy / stamina
+  de: Kraft   | alternatives: Energie  <- CHECK
+
+## WORD: mecaz
+[mecaz:figurative_meaning] noun · B2
+  gloss: a nonliteral or metaphorical meaning or expression
+  definition: bir sözün gerçek anlamı dışında kullanılması
+  example: Şair bu dizede kelimeyi mecaz anlamıyla kullanmış.
+  en: figurative meaning   | alternatives: metaphor
+  de: übertragene Bedeutung   | alternatives: Metapher / bildliche Bedeutung  <- CHECK
+
+## WORD: mecbur
+[mecbur:obliged] adjective · B1
+  gloss: forced or required to do something; having no choice
+  definition: bir şeyi yapmak zorunda olan, başka seçeneği olmayan
+  example: Erken kalkmaya mecburum çünkü işim uzakta.
+  en: obliged   | alternatives: forced
+  de: gezwungen   | alternatives: verpflichtet  <- CHECK
+
+## WORD: mecburen
+[mecburen:out_of_necessity] adverb · B2
+  gloss: because circumstances make it necessary, with no other choice
+  definition: başka seçenek olmadığı için, isteyerek değil zorunlu olarak
+  example: Otobüs gelmeyince mecburen eve yürüdük.
+  en: out of necessity   | alternatives: by necessity / necessarily
+  de: notgedrungen   | alternatives: zwangsläufig / gezwungenermaßen  <- CHECK
+
+## WORD: mecburi
+[mecburi:obligatory] adjective · B2
+  gloss: required by rules, circumstances, or necessity; not optional
+  definition: yapılması zorunlu olan, isteğe bağlı olmayan
+  example: Bu ders bütün öğrenciler için mecburi.
+  en: compulsory   | alternatives: mandatory / required
+  de: verpflichtend   | alternatives: obligatorisch / vorgeschrieben  <- CHECK
+
+## WORD: mecburiyet
+[mecburiyet:obligation] noun · B2
+  gloss: the state of being required or compelled to do something
+  definition: bir şeyi yapmak zorunda olma durumu
+  example: İşe erken gitme mecburiyeti yüzünden erken yatıyor.
+  en: obligation   | alternatives: necessity
+  de: Verpflichtung   | alternatives: Zwang / Notwendigkeit  <- CHECK
+
+## WORD: meclis
+[meclis:assembly_council] noun · B1
+  gloss: a formal body of people who meet to discuss and decide things
+  definition: belirli konuları görüşüp karar vermek için toplanan resmî grup
+  example: Köy meclisi yeni okul için toplandı.
+  en: council   | alternatives: assembly
+  de: Rat   | alternatives: Versammlung  <- CHECK
+[meclis:parliament] noun · B1
+  gloss: the national legislative body; the parliament
+  definition: ülkenin yasalarını yapan seçilmiş kişilerden oluşan kurum
+  example: Yeni yasa mecliste gelecek hafta görüşülecek.
+  en: parliament
+  de: Parlament  <- CHECK
+
+## WORD: mecmua
+[mecmua:magazine_periodical] noun · C1
+  gloss: a periodical publication with articles and pictures
+  definition: düzenli aralıklarla çıkan, yazı ve resimler içeren süreli yayın
+  example: Kütüphanede eski bir edebiyat mecmuası buldum.
+  en: magazine   | alternatives: periodical
+  de: Zeitschrift   | alternatives: Magazin  <- CHECK
+
+## WORD: mecra
+[mecra:channel_medium] noun · C1
+  gloss: a channel or medium through which something is communicated or distributed
+  definition: bilginin veya yayının iletildiği araç ya da ortam
+  example: Sosyal medya, haberlerin hızla yayıldığı önemli bir mecra oldu.
+  en: medium   | alternatives: channel
+  de: Kanal   | alternatives: Medium / Plattform  <- CHECK
+
+## WORD: medeniyet
+[medeniyet:civilization] noun · B1
+  gloss: an advanced society with its culture and way of life
+  definition: gelişmiş bir toplumun kültürü ve yaşam biçimi
+  example: Bu eski şehir büyük bir medeniyete ev sahipliği yapmış.
+  en: civilization
+  de: Zivilisation   | alternatives: Kultur  <- CHECK
+
+## WORD: medikal
+[medikal:medical_related_to_medicine] adjective · B2
+  gloss: relating to medicine or medical treatment
+  definition: tıpla veya hastalık tedavisiyle ilgili olan
+  example: Hastane yeni medikal cihazlar satın aldı.
+  en: medical
+  de: medizinisch  <- CHECK
+
+## WORD: meditasyon
+[meditasyon:meditation_practice] noun · B1
+  gloss: the practice of calming and focusing the mind
+  definition: zihni sakinleştirmek ve dikkati toplamak için yapılan düzenli çalışma
+  example: Her sabah on dakika meditasyon yaparak güne başlıyorum.
+  en: meditation
+  de: Meditation  <- CHECK
+
+## WORD: medrese
+[medrese:religious_school] noun · B2
+  gloss: a traditional Islamic school for religious education
+  definition: geleneksel dinî eğitim kurumu
+  example: Dedem gençliğinde bu medresede ders almış.
+  en: madrasa   | alternatives: Islamic school
+  de: Koranschule  <- CHECK
+
+## WORD: medya
+[medya:mass_media] noun · B1
+  gloss: newspapers, television, radio and internet as a whole
+  definition: gazete, televizyon, radyo ve internet gibi haber kaynaklarının tümü
+  example: Bu haber dün bütün medyada yer aldı.
+  en: media   | alternatives: mass media
+  de: Medien  <- CHECK
+
+## WORD: medyum
+[medyum:spiritual_medium] noun · B2
+  gloss: a person believed to communicate with spirits or predict the future
+  definition: ruhlarla konuştuğuna veya geleceği bildiğine inanılan kişi
+  example: Arkadaşım geleceği öğrenmek için bir medyuma gitti.
+  en: medium   | alternatives: psychic
+  de: Medium   | alternatives: Hellseher  <- CHECK
+
+## WORD: mehtap
+[mehtap:moonlight] noun · B2
+  gloss: the light of the moon at night
+  definition: gece gökyüzünden yeryüzüne ulaşan ay ışığı
+  example: Mehtapta sahil boyunca uzun süre yürüdük.
+  en: moonlight
+  de: Mondlicht   | alternatives: Mondschein  <- CHECK
+
+## WORD: mehter
+[mehter:ottoman_military_band] noun · C1
+  gloss: the traditional Ottoman military band with drums and horns
+  definition: Osmanlı askerlerine törenlerde davul ve borularla eşlik eden geleneksel müzik topluluğu
+  example: Müzede mehter konserini ilgiyle dinledik.
+  en: Ottoman military band   | alternatives: mehter band
+  de: Janitscharenkapelle   | alternatives: Mehterkapelle / Janitscharenmusik  <- CHECK
+
+## WORD: mekanik
+[mekanik:machine_related] adjective · B1
+  gloss: relating to machines or their operation
+  definition: makinelerle veya onların çalışmasıyla ilgili olan
+  example: Arabanın motorunda mekanik bir sorun var.
+  en: mechanical
+  de: mechanisch  <- CHECK
+[mekanik:automatic_habitual] adjective · B2
+  gloss: done without thought, like a machine
+  definition: düşünmeden, alışkanlıkla yapılan
+  example: Yorgunluktan sorulara mekanik cevaplar verdim.
+  en: automatic   | alternatives: mechanical
+  de: automatisch   | alternatives: mechanisch / reflexartig  <- CHECK
+[mekanik:branch_of_physics] noun · B1
+  gloss: the science of forces and motion
+  definition: kuvvetlerin cisimleri nasıl hareket ettirdiğini inceleyen fizik dalı
+  example: Mekanik dersinde kuvvet ve hareket konularını işledik.
+  en: mechanics
+  de: Mechanik  <- CHECK
+
+## WORD: mekanizma
+[mekanizma:machine_working_parts] noun · B1
+  gloss: parts that work together in a machine
+  definition: bir makinenin çalışmasını sağlayan ve birlikte hareket eden parçalar
+  example: Usta, saatin mekanizmasını dikkatle kontrol etti.
+  en: mechanism
+  de: Mechanismus  <- CHECK
+
+## WORD: mekik
+[mekik:sit_up_exercise] noun · B1
+  gloss: an exercise where you lie down and sit up repeatedly
+  definition: sırtüstü yatıp gövdeyi tekrar tekrar kaldırma hareketi
+  example: Her sabah on tane mekik çekiyorum.
+  en: sit-up   | alternatives: crunch
+  de: Sit-up  <- CHECK
+
+## WORD: mektup
+[mektup:written_letter] noun · A1
+  gloss: a written message sent to someone, usually by post
+  definition: birine gönderilen, kâğıda yazılmış haber veya mesaj
+  example: Dedem bana her ay uzun bir mektup yazar.
+  en: letter
+  de: Brief  <- CHECK
+
+## WORD: mekân
+[mekân:place_location] noun · B1
+  gloss: a place or space where something is located or happens
+  definition: bir şeyin bulunduğu ya da gerçekleştiği yer
+  example: Bu mekânda her hafta sergi açılıyor.
+  en: place   | alternatives: location
+  de: Ort   | alternatives: Platz  <- CHECK
+[mekân:venue_establishment] noun · B1
+  gloss: a venue or establishment such as a bar, café or club
+  definition: insanların yemek yediği, içecek içtiği veya eğlendiği işletme
+  example: Akşam yeni bir mekânda arkadaşlarımla buluşacağım.
+  en: venue
+  de: Lokal  <- CHECK
+
+## WORD: melankoli
+[melankoli:melancholy] noun · B2
+  gloss: a deep, lasting sadness, often without an obvious cause
+  definition: belirgin bir nedeni olmayan derin ve sürekli hüzün hali
+  example: Sonbaharın gelmesiyle içini garip bir melankoli kapladı.
+  en: melancholy   | alternatives: sadness
+  de: Melancholie   | alternatives: Schwermut  <- CHECK
+
+## WORD: melankolik
+[melankolik:melancholic] adjective · C1
+  gloss: feeling or expressing deep, often quiet sadness
+  definition: derin ve çoğu zaman sessiz bir üzüntü taşıyan
+  example: Şarkının melankolik havası herkesi sessizleştirdi.
+  en: melancholy   | alternatives: melancholic / sad
+  de: melancholisch   | alternatives: schwermütig / wehmütig  <- CHECK
+
+## WORD: melatonin
+[melatonin:sleep_hormone] noun · C1
+  gloss: a hormone that regulates sleep, also taken as a supplement
+  definition: vücudun uyku düzenini etkileyen ve takviye olarak da kullanılan bir hormon
+  example: Doktor, melatonin takviyesini akşam almamı söyledi.
+  en: melatonin
+  de: Melatonin  <- CHECK
+
+## WORD: melek
+[melek:angel] noun · A2
+  gloss: a spiritual being or messenger of God, often shown with wings
+  definition: Tanrı'nın elçisi olan, kanatlı olarak hayal edilen ruhsal varlık
+  example: Küçük kız, melek gibi kanatları olmasını istiyordu.
+  en: angel
+  de: Engel  <- CHECK
+
+## WORD: melemek
+[melemek:bleat_sheep] verb · C1
+  gloss: to make the sound of a sheep or goat
+  definition: koyun ya da keçi gibi ince ve uzayan ses çıkarmak
+  example: Kuzular akşam olunca ağılda meledi.
+  en: to bleat
+  de: blöken   | alternatives: meckern  <- CHECK
+
+## WORD: melez
+[melez:hybrid_plant_animal] adjective · B2
+  gloss: produced by crossing different species, breeds, or varieties
+  definition: farklı tür, ırk veya çeşitlerin birleştirilmesiyle ortaya çıkan
+  example: Bahçemizde melez bir kedi yaşıyor.
+  en: hybrid   | alternatives: crossbred
+  de: hybrid   | alternatives: Misch-  <- CHECK
+
+## WORD: melodi
+[melodi:tune_music] noun · A2
+  gloss: a sequence of musical notes that forms a tune
+  definition: art arda gelen ve bir ezgi oluşturan müzik notaları dizisi
+  example: Bu şarkının melodisi çok tanıdık geliyor.
+  en: melody   | alternatives: tune
+  de: Melodie  <- CHECK
+
+## WORD: melodik
+[melodik:melodious] adjective · B2
+  gloss: having a pleasant, tuneful melody; related to melody
+  definition: kulağa hoş gelen, akıcı bir ezgiye sahip olan
+  example: Bu şarkının melodik yapısı dinleyenleri hemen etkiliyor.
+  en: melodic   | alternatives: melodious
+  de: melodisch   | alternatives: wohlklingend  <- CHECK
+
+## WORD: meltem
+[meltem:gentle_breeze] noun · C1
+  gloss: a gentle seasonal breeze, especially along the coast
+  definition: özellikle kıyılarda belli mevsimlerde esen hafif rüzgâr
+  example: Akşamüstü meltem esince sahilde yürüdük.
+  en: breeze
+  de: Brise   | alternatives: leichte Brise / Seewind  <- CHECK
+
+## WORD: membran
+[membran:thin_layer] noun · C1
+  gloss: a thin layer of tissue or material covering a surface
+  definition: bir yüzeyi kaplayan ince doku ya da malzeme katmanı
+  example: Filtrenin içindeki membran zamanla tıkandı.
+  en: membrane
+  de: Membran  <- CHECK
+
+## WORD: meme
+[meme:breast_anatomy] noun · B1
+  gloss: the milk-producing organ on a woman's chest
+  definition: kadının göğsünde süt üreten organ
+  example: Doktor, düzenli meme muayenesi yaptırmamı önerdi.
+  en: breast
+  de: Brust  <- CHECK
+[meme:internet_meme] noun · B1
+  gloss: an image, video, or idea shared online, often humorously
+  definition: internette insanlar arasında yayılan, genellikle komik resim, video veya fikir
+  example: Bu meme, arkadaşlarımın arasında hızla yayıldı.
+  en: meme
+  de: Meme  <- CHECK
+
+## WORD: memeliler
+[memeliler:mammals] noun · B1
+  gloss: warm-blooded animals that feed their young with milk
+  definition: yavrularını sütle besleyen, vücudu kıllarla kaplı sıcakkanlı hayvanlar
+  example: Balinalar da memeliler grubuna giren büyük deniz canlılarıdır.
+  en: mammals
+  de: Säugetiere  <- CHECK
+
+## WORD: memleket
+[memleket:home_country] noun · B1
+  gloss: the country a person comes from or feels they belong to
+  definition: bir kişinin doğduğu ya da ait olduğunu hissettiği ülke
+  example: Yıllar sonra memleketine geri dönmeye karar verdi.
+  en: homeland   | alternatives: home country
+  de: Heimatland  <- CHECK
+[memleket:hometown] noun · A1
+  gloss: the town or region a person comes from
+  definition: bir kişinin doğduğu veya büyüdüğü şehir ya da bölge
+  example: Bayramda memleketime gidip ailemi ziyaret edeceğim.
+  en: hometown   | alternatives: home region
+  de: Heimat   | alternatives: Heimatort  <- CHECK
+[memleket:country_state] noun · B1
+  gloss: a country or nation as a political unit
+  definition: siyasi sınırları ve kendi yönetimi bulunan ülke
+  example: Memleketin ekonomisi son yıllarda çok değişti.
+  en: country   | alternatives: nation
+  de: Land   | alternatives: Staat  <- CHECK
+
+## WORD: memnun
+[memnun:pleased_satisfied] adjective · A1
+  gloss: happy or satisfied with something
+  definition: bir şeyden hoşnut olan, durumundan sevinç duyan
+  example: Yeni evimizden çok memnunuz.
+  en: pleased   | alternatives: satisfied / happy
+  de: zufrieden   | alternatives: erfreut  <- CHECK
+
+## WORD: memnuniyet
+[memnuniyet:satisfaction] noun · B1
+  gloss: the feeling of being pleased or content with something
+  definition: bir şeyden hoşnut olma ve bunu yeterli bulma duygusu
+  example: Hizmetten duyduğum memnuniyet anket sonucuna yansıdı.
+  en: satisfaction   | alternatives: contentment
+  de: Zufriedenheit   | alternatives: Befriedigung  <- CHECK
+
+## WORD: memnuniyetle
+[memnuniyetle:gladly_willingly] adverb · A2
+  gloss: in a willing and happy way, with pleasure
+  definition: isteyerek ve sevinç duyarak bir şey yapma biçiminde
+  example: Yardım teklifimi memnuniyetle kabul etti.
+  en: gladly   | alternatives: willingly / with pleasure
+  de: gern   | alternatives: gerne  <- CHECK
+
+## WORD: memur
+[memur:civil_servant] noun · A2
+  gloss: a person employed by the government or state office
+  definition: devlet dairesinde çalışan kişi
+  example: Başvuru için memura kimlik kartımı gösterdim.
+  en: civil servant
+  de: Beamter  <- CHECK
+
+## WORD: memuriyet
+[memuriyet:civil_service_post] noun · C1
+  gloss: the position or job of a civil servant
+  definition: devlet kurumunda çalışan kişiye verilen resmî iş
+  example: Yeni memuriyetine gelecek hafta başlayacak.
+  en: civil service job   | alternatives: civil service post / civil service position
+  de: Beamtenstelle   | alternatives: Beamtenposten  <- CHECK
+
+## WORD: men etmek
+[men etmek:forbid] verb · B1
+  gloss: to officially forbid or prohibit something
+  definition: resmî bir kararla bir şeyin yapılmasına izin vermemek
+  example: Yönetim, binada bu tür etkinlikleri men etti.
+  en: to ban   | alternatives: to prohibit / to forbid
+  de: verbieten   | alternatives: untersagen  <- CHECK
+
+## WORD: menajer
+[menajer:manager] noun · A2
+  gloss: a person who manages a business, team, or performer's career
+  definition: bir iş yerini, takımı ya da sanatçının işlerini yöneten kişi
+  example: Menajerimiz yarın yeni bir toplantı ayarlayacak.
+  en: manager
+  de: Manager   | alternatives: Geschäftsführer  <- CHECK
+
+## WORD: menderes
+[menderes:meander_river_bend] noun · B2
+  gloss: a winding bend or curve in a river
+  definition: bir akarsuyun kıvrılarak ilerlediği geniş dönüş
+  example: Köyün yakınındaki menderes, uzaktan güzel görünüyordu.
+  en: meander
+  de: Flussschleife   | alternatives: Flussschlinge / Mäander  <- CHECK
+
+## WORD: mendil
+[mendil:handkerchief] noun · A2
+  gloss: a small square cloth used for wiping the nose or face
+  definition: burun veya yüz silmek için kullanılan küçük kare bez
+  example: Hasta çocuğun burnunu mendille sildim.
+  en: handkerchief
+  de: Taschentuch  <- CHECK
+
+## WORD: menekşe
+[menekşe:violet_flower] noun · B1
+  gloss: a small plant with purple or blue flowers
+  definition: mor ya da mavi çiçekleri olan küçük bir bitki
+  example: Balkondaki menekşeler baharda yeniden açtı.
+  en: violet
+  de: Veilchen  <- CHECK
+[menekşe:violet_color] noun · B2
+  gloss: the purple-blue colour of this flower
+  definition: mor ile mavinin arasında kalan bir renk tonu
+  example: Bu akşam menekşe rengi bir elbise giydi.
+  en: violet   | alternatives: purple
+  de: Violett  <- CHECK
+
+## WORD: menenjit
+[menenjit:meningitis] noun · C1
+  gloss: a serious illness causing inflammation of the membranes around the brain
+  definition: beyni saran zarların iltihaplanmasıyla ortaya çıkan ciddi hastalık
+  example: Doktor, belirtiler nedeniyle menenjitten şüphelendi.
+  en: meningitis
+  de: Hirnhautentzündung   | alternatives: Meningitis  <- CHECK
+
+## WORD: menfaat
+[menfaat:personal_advantage] noun · B2
+  gloss: benefit or advantage for oneself; self-interest
+  definition: kişinin kendi yararına olan durum veya kazanç
+  example: Bu kararı kendi menfaati için destekledi.
+  en: self-interest
+  de: Eigeninteresse   | alternatives: Eigennutz / Nutzen  <- CHECK
+[menfaat:benefit_gain] noun · B2
+  gloss: a benefit, profit or useful gain from something
+  definition: bir işten elde edilen yarar veya kazanç
+  example: Bu yatırımın uzun vadede büyük menfaat sağlayacağını düşünüyoruz.
+  en: benefit   | alternatives: profit / gain / advantage
+  de: Nutzen   | alternatives: Vorteil / Gewinn  <- CHECK
+
+## WORD: menopoz
+[menopoz:menopause] noun · B2
+  gloss: the time in a woman's life when menstruation stops permanently
+  definition: kadınlarda adet kanamasının kalıcı olarak sona erdiği dönem
+  example: Menopoz döneminde bazı kadınlar sıcak basması yaşar.
+  en: menopause
+  de: Menopause   | alternatives: Wechseljahre  <- CHECK
+
+## WORD: mensup
+[mensup:belonging_to] adjective · B1
+  gloss: belonging to or a member of a group, organization or place
+  definition: bir topluluğa ya da yere bağlı olan, onun üyesi olan
+  example: Bu derneğe mensup insanlar her hafta toplanıyor.
+  en: belonging to   | alternatives: member of / affiliated with
+  de: zugehörig   | alternatives: angehörig  <- CHECK
+
+## WORD: mental
+[mental:mental_psychological] adjective · C1
+  gloss: relating to the mind or thinking
+  definition: akıl ve düşünme süreçleriyle ilgili olan
+  example: Bu çalışma mental dayanıklılığı artırmayı amaçlıyor.
+  en: mental
+  de: mental   | alternatives: geistig  <- CHECK
+
+## WORD: menteşe
+[menteşe:door_hinge] noun · B2
+  gloss: metal joint that lets a door or lid swing open
+  definition: bir kapının ya da kapağın açılıp kapanmasını sağlayan metal bağlantı parçası
+  example: Dolabın kapağı gevşek menteşeden dolayı sallanıyor.
+  en: hinge
+  de: Scharnier  <- CHECK
+
+## WORD: menzil
+[menzil:range_distance] noun · B1
+  gloss: the distance a gun, vehicle or signal can reach
+  definition: bir silahın, aracın veya sinyalin ulaşabildiği en uzak mesafe
+  example: Bu telsizin menzili dağların arkasına kadar uzanıyor.
+  en: range   | alternatives: reach
+  de: Reichweite  <- CHECK
+
+## WORD: menü
+[menü:restaurant_menu] noun · A2
+  gloss: a list of dishes and drinks served at a restaurant
+  definition: lokantada sunulan yemek ve içeceklerin listesi
+  example: Garson bize menüyü getirdi ve siparişimizi aldı.
+  en: menu
+  de: Speisekarte  <- CHECK
+
+## WORD: mera
+[mera:pasture_grassland] noun · B2
+  gloss: open grassy land where animals graze
+  definition: hayvanların otlaması için ayrılmış geniş ve açık çimenlik alan
+  example: Koyunlar sabah erkenden meraya çıktı.
+  en: pasture   | alternatives: grazing land
+  de: Weide   | alternatives: Weideland  <- CHECK
+
+## WORD: merak
+[merak:curiosity] noun · A2
+  gloss: the wish to know or learn about something
+  definition: bir şeyi öğrenmek veya anlamak isteme duygusu
+  example: Uzayla ilgili merakım her geçen gün artıyor.
+  en: curiosity
+  de: Neugier  <- CHECK
+[merak:worry_concern] noun · A2
+  gloss: a feeling of anxiety or concern about something
+  definition: kötü bir şey olabileceğini düşününce duyulan kaygı
+  example: Geç kaldığım için annem meraktan uyuyamadı.
+  en: worry   | alternatives: concern / anxiety
+  de: Sorge   | alternatives: Besorgnis  <- CHECK
+[merak:hobby_passion] noun · B1
+  gloss: a strong liking for an activity one enjoys doing
+  definition: kişinin zevk aldığı bir uğraşa duyduğu güçlü ilgi
+  example: Eski fotoğrafları biriktirmek en büyük merakıydı.
+  en: passion   | alternatives: hobby / interest
+  de: Leidenschaft   | alternatives: Hobby / Vorliebe  <- CHECK
+
+## WORD: merak etmek
+[merak etmek:wonder_curious] verb · A2
+  gloss: to wonder about something, be curious to know
+  definition: bir şeyi bilmek veya öğrenmek için istek duymak
+  example: Yeni komşularımızın nereden geldiğini çok merak ediyorum.
+  en: to wonder
+  de: sich fragen   | alternatives: neugierig sein  <- CHECK
+[merak etmek:worry_about] verb · A2
+  gloss: to worry about someone or something, be anxious
+  definition: birinin kötü durumda olabileceğini düşünüp kaygı duymak
+  example: Babam geç kalınca annem onu merak etti.
+  en: to worry about
+  de: sich Sorgen machen   | alternatives: sich sorgen  <- CHECK
+
+## WORD: meraklı
+[meraklı:curious] adjective · A1
+  gloss: eager to know or learn about something
+  definition: yeni şeyler bilmeyi çok isteyen
+  example: Küçük çocuk her şeye çok meraklı.
+  en: curious
+  de: neugierig  <- CHECK
+[meraklı:enthusiast] noun · B1
+  gloss: a person who is very interested in a particular thing
+  definition: belirli bir konuya çok ilgi duyan kişi
+  example: Fotoğraf meraklısı yeni sergiyi dün gezdi.
+  en: enthusiast   | alternatives: fan / buff
+  de: Liebhaber   | alternatives: Enthusiast  <- CHECK
+
+## WORD: meram
+[meram:wish_intention] noun · B2
+  gloss: a person's wish, desire or intention
+  definition: bir kişinin gerçekleştirmek istediği şey veya amacı
+  example: Meramını anlatmak için biraz zaman istedi.
+  en: intention   | alternatives: wish / desire
+  de: Anliegen   | alternatives: Wunsch / Absicht  <- CHECK
+
+## WORD: merasim
+[merasim:ceremony] noun · B1
+  gloss: a formal event held on a special occasion
+  definition: özel bir gün için düzenlenen resmi tören
+  example: Okulun açılış merasimine bütün veliler davetliydi.
+  en: ceremony
+  de: Feier   | alternatives: Zeremonie  <- CHECK
+
+## WORD: mercan
+[mercan:coral_marine] noun · B2
+  gloss: a marine animal with a hard skeleton, or its substance used in jewelry
+  definition: denizde yaşayan, sert iskeletli ve takıda kullanılan bir canlı
+  example: Bu kolyede küçük bir mercan var.
+  en: coral
+  de: Koralle  <- CHECK
+
+## WORD: mercek
+[mercek:lens_optical] noun · B1
+  gloss: a curved piece of glass used to focus light, as in glasses or cameras
+  definition: ışığı yönlendirerek görüntüyü netleştiren eğri cam parçası
+  example: Fotoğraf makinesinin merceğini temiz bir bezle sildi.
+  en: lens
+  de: Linse  <- CHECK
+
+## WORD: mercimek
+[mercimek:lentil] noun · A2
+  gloss: small flat dried seed of a plant, cooked in soups and dishes
+  definition: çorba ve yemeklerde kullanılan küçük, yassı ve kuru bitki tohumu
+  example: Akşam yemeğinde mercimek çorbası içtik.
+  en: lentil
+  de: Linse  <- CHECK
+
+## WORD: merdiven
+[merdiven:stairs] noun · A2
+  gloss: a set of steps used to move between floors
+  definition: bir binada katlar arasında çıkıp inmeye yarayan basamaklar
+  example: Asansör bozuk olduğu için merdivenlerden çıktık.
+  en: stairs   | alternatives: staircase
+  de: Treppe   | alternatives: Stiege  <- CHECK
+[merdiven:ladder] noun · A2
+  gloss: a portable set of steps with two long side pieces
+  definition: bir yere çıkmak için kullanılan, taşınabilir, basamaklı araç
+  example: Bahçıvan ağaca merdivenle çıktı.
+  en: ladder
+  de: Leiter  <- CHECK
+
+## WORD: merdiven basamağı
+[merdiven basamağı:stair_step] noun · A2
+  gloss: one of the surfaces you step on when climbing stairs
+  definition: katlar arasında yükselip alçalırken ayağın bastığı düz yüzeylerden biri
+  example: Islak merdiven basamağı yüzünden yavaşça ilerledik.
+  en: step   | alternatives: stair step
+  de: Treppenstufe  <- CHECK
+[merdiven basamağı:ladder_rung] noun · B1
+  gloss: one of the bars you stand on when climbing a ladder
+  definition: tırmanırken üzerine basılan, iki dikey parçayı birleştiren yatay çubuk
+  example: Çatıya çıkarken merdiven basamağı kaydı.
+  en: rung
+  de: Sprosse   | alternatives: Leitersprosse  <- CHECK
+
+## WORD: merhaba
+[merhaba:greeting_hello] interjection · A1
+  gloss: a greeting used when meeting someone
+  definition: biriyle karşılaşınca söylenen selam sözü
+  example: Kapıyı açıp gülümseyerek merhaba dedi.
+  en: hello   | alternatives: hi
+  de: hallo   | alternatives: guten Tag  <- CHECK
+
+## WORD: merhamet
+[merhamet:compassion] noun · A2
+  gloss: feeling of pity and kindness toward someone who suffers
+  definition: zor durumda olan birine karşı duyulan acıma ve iyilik isteği
+  example: Yaralı kediyi görünce merhamet gösterdi.
+  en: compassion   | alternatives: mercy
+  de: Mitgefühl   | alternatives: Mitleid  <- CHECK
+
+## WORD: merhem
+[merhem:ointment] noun · B2
+  gloss: a soft substance applied to the skin to heal or soothe
+  definition: deriye sürülen, iyileştirici veya rahatlatıcı yumuşak madde
+  example: Doktor yaraya günde iki kez merhem sürmemi söyledi.
+  en: ointment   | alternatives: salve
+  de: Salbe   | alternatives: Heilsalbe  <- CHECK
+
+## WORD: merhum
+[merhum:deceased_person] noun · B2
+  gloss: a person who has died, used respectfully after someone's name
+  definition: yaşamını yitirmiş kişi için adının önünde saygıyla kullanılan söz
+  example: Merhum dedem bu evi yıllar önce yaptırmış.
+  en: the late   | alternatives: deceased
+  de: Verstorbene  <- CHECK
+
+## WORD: meridyen
+[meridyen:line_of_longitude] noun · C1
+  gloss: an imaginary line on the earth from pole to pole
+  definition: kutuplar arasında uzanan hayali çizgi
+  example: Haritada her meridyen bir dereceyi gösterir.
+  en: meridian   | alternatives: line of longitude
+  de: Längenkreis  <- CHECK
+
+## WORD: merkez
+[merkez:center_location] noun · A2
+  gloss: the central place or main hub of an area or organization
+  definition: bir yerin veya kuruluşun en önemli ve orta bölümü
+  example: Yeni kütüphane merkeze çok yakın.
+  en: center   | alternatives: hub
+  de: Zentrum  <- CHECK
+[merkez:headquarters] noun · B1
+  gloss: the main office or base of an organization
+  definition: bir kurumun işlerini yönettiği ve çalışanlarının bulunduğu ana ofis
+  example: Yeni proje için merkezden onay bekliyoruz.
+  en: headquarters   | alternatives: head office
+  de: Zentrale   | alternatives: Hauptsitz  <- CHECK
+[merkez:administrative_center] noun · B1
+  gloss: the main city or town where regional administration is based
+  definition: bir bölgenin yönetim işlerinin yürütüldüğü ana şehir
+  example: Yeni valilik binası merkezde açıldı.
+  en: administrative center
+  de: Verwaltungssitz  <- CHECK
+
+## WORD: merkezî
+[merkezî:central_location] adjective · B2
+  gloss: located in the middle or center of something
+  definition: bir şeyin ortasında bulunan, ortada yer alan
+  example: Otobüs durağı şehrin merkezî bir noktasında bulunuyor.
+  en: central
+  de: zentral   | alternatives: mittig  <- CHECK
+[merkezî:main_principal] adjective · B2
+  gloss: most important or main
+  definition: en önemli, en başta gelen
+  example: Toplantının merkezî konusu bütçe sorunlarıydı.
+  en: main   | alternatives: principal
+  de: wichtig   | alternatives: zentral / wesentlich / hauptsächlich  <- CHECK
+[merkezî:centrally_controlled] adjective · B2
+  gloss: organized or controlled by a central authority rather than locally
+  definition: tek bir yetkili birim tarafından yönetilen, yerel olmayan
+  example: Yeni sistem merkezî bir yapıyla tüm okulları kapsıyor.
+  en: centralized
+  de: zentralisiert   | alternatives: zentral / zentral gesteuert  <- CHECK
+
+## WORD: mermer
+[mermer:marble_stone] noun · B1
+  gloss: a hard stone used for statues and buildings
+  definition: heykel ve bina yapımında kullanılan sert, doğal taş
+  example: Müzenin girişindeki mermer sütunlar çok eski.
+  en: marble
+  de: Marmor  <- CHECK
+
+## WORD: mermi
+[mermi:bullet_ammunition] noun · B1
+  gloss: a small metal projectile fired from a gun
+  definition: silahla atılan küçük metal parça
+  example: Askerler mermileri kutulara dikkatle yerleştirdi.
+  en: bullet   | alternatives: round / cartridge
+  de: Kugel   | alternatives: Geschoss  <- CHECK
+
+## WORD: mertebe
+[mertebe:rank_level] noun · C1
+  gloss: a level or rank in a hierarchy or scale
+  definition: bir düzende kişinin veya görevin bulunduğu konum
+  example: Şirkette kısa sürede üst bir mertebeye yükseldi.
+  en: rank   | alternatives: level
+  de: Stufe   | alternatives: Rang / Ebene  <- CHECK
+[mertebe:degree_extent] noun · C1
+  gloss: the degree or extent of something, including its intensity or importance
+  definition: bir şeyin yoğunluk veya önem bakımından ulaştığı düzey
+  example: Bu hata, kabul edilemeyecek bir mertebeye ulaştı.
+  en: degree   | alternatives: extent / level
+  de: Ausmaß   | alternatives: Grad / Maß  <- CHECK
+
+## WORD: mesafe
+[mesafe:distance_space] noun · A2
+  gloss: the amount of space between two places or things
+  definition: iki yer veya şey arasındaki uzaklık
+  example: Evimizle okul arasındaki mesafe çok kısa.
+  en: distance
+  de: Entfernung   | alternatives: Distanz / Abstand  <- CHECK
+
+## WORD: mesai
+[mesai:working_hours] noun · B2
+  gloss: the hours or period during which one works
+  definition: bir işte çalışmak için ayrılan belirli saatler
+  example: Mesai bitince hep birlikte ofisten çıktık.
+  en: working hours   | alternatives: work hours
+  de: Arbeitszeit   | alternatives: Dienstzeit  <- CHECK
+[mesai:overtime] noun · B2
+  gloss: extra work done beyond normal working hours
+  definition: normal çalışma saatleri bittikten sonra yapılan ek iş
+  example: Bu hafta birkaç gün mesai yapmam gerekecek.
+  en: overtime
+  de: Überstunden  <- CHECK
+
+## WORD: mesaj
+[mesaj:communication_message] noun · A1
+  gloss: a piece of information sent to someone
+  definition: birine iletilen kısa bilgi
+  example: Akşam sana bir mesaj göndereceğim.
+  en: message
+  de: Nachricht  <- CHECK
+
+## WORD: mesaj atmak
+[mesaj atmak:send_message] verb · A2
+  gloss: to send a message to someone, especially by phone or online
+  definition: telefonla ya da internet üzerinden birine kısa bir yazı göndermek
+  example: Derse geç kalacağım, sana mesaj atacağım.
+  en: to message   | alternatives: to text
+  de: schreiben   | alternatives: eine Nachricht schicken / eine Nachricht senden  <- CHECK
+
+## WORD: mesaj göndermek
+[mesaj göndermek:send_message] verb · A2
+  gloss: to send a message to someone
+  definition: birine kısa bir yazılı bilgi ulaştırmak
+  example: Akşam bana mesaj gönderir misin?
+  en: to message
+  de: Nachricht schicken   | alternatives: Nachricht senden  <- CHECK
+
+## WORD: mesajlaşmak
+[mesajlaşmak:exchange_messages] verb · A2
+  gloss: to send messages back and forth with someone
+  definition: telefonla birbirine kısa yazılar yollayarak iletişim kurmak
+  example: Akşamları arkadaşlarımla telefondan mesajlaşıyorum.
+  en: to message   | alternatives: to text / to exchange messages
+  de: Nachrichten austauschen   | alternatives: sich Nachrichten schreiben  <- CHECK
+
+## WORD: mesele
+[mesele:matter_issue] noun · A2
+  gloss: a subject or problem that is being discussed or dealt with
+  definition: üzerinde konuşulan ya da çözülmesi gereken konu
+  example: Bu meseleyi yarın hep birlikte konuşalım.
+  en: matter   | alternatives: issue
+  de: Angelegenheit   | alternatives: Thema / Sache  <- CHECK
+[mesele:problem_difficulty] noun · A2
+  gloss: a difficulty or trouble that needs to be solved
+  definition: çözüm bulmayı gerektiren zor durum
+  example: Bu mesele yüzünden planımız değişti.
+  en: problem   | alternatives: trouble / difficulty
+  de: Problem   | alternatives: Schwierigkeit  <- CHECK
+
+## WORD: mesire
+[mesire:picnic_area] noun · C1
+  gloss: a pleasant outdoor place for walks, outings, and picnics
+  definition: gezinti ve piknik için gidilen hoş, açık hava yeri
+  example: Hafta sonu ailecek ormanın yanındaki mesireye gittik.
+  en: picnic area   | alternatives: recreation area
+  de: Erholungsgebiet   | alternatives: Ausflugsort / Naherholungsgebiet  <- CHECK
+
+## WORD: mesken
+[mesken:dwelling_place] noun · B2
+  gloss: a place where someone lives; a house or home
+  definition: kişilerin yaşadığı ev ya da yer
+  example: Bu eski mesken yıllardır boş duruyor.
+  en: dwelling   | alternatives: residence / home
+  de: Wohnung   | alternatives: Wohnhaus  <- CHECK
+
+## WORD: meskun
+[meskun:inhabited] noun · C1
+  gloss: inhabited, occupied by people (of a place or building)
+  definition: içinde insanların yaşadığı, boş olmayan
+  example: Bu sokaktaki evlerin çoğu hâlâ meskûn.
+  en: inhabited   | alternatives: occupied
+  de: bewohnt  <- CHECK
+
+## WORD: meslek
+[meslek:profession] noun · A1
+  gloss: a job that needs training and is done as a career
+  definition: eğitim gerektiren ve sürekli yapılan iş
+  example: Öğretmenlik çok güzel bir meslek bence.
+  en: profession   | alternatives: occupation
+  de: Beruf  <- CHECK
+
+## WORD: mesleki
+[mesleki:professional_occupational] adjective · A2
+  gloss: relating to a person's profession or occupation
+  definition: kişinin yaptığı işle ilgili olan
+  example: Bu kurs, mesleki becerilerimi geliştirmeme yardımcı oldu.
+  en: professional   | alternatives: occupational / vocational
+  de: beruflich  <- CHECK
+
+## WORD: meslektaş
+[meslektaş:colleague] noun · B2
+  gloss: a person who works in the same profession as you
+  definition: aynı alanda çalışan başka bir kişi
+  example: Toplantıda meslektaşlarımla yeni projeyi konuştuk.
+  en: colleague
+  de: Kollege   | alternatives: Berufskollege  <- CHECK
+
+## WORD: mest
+[mest:intoxicated_ecstatic] adjective · C1
+  gloss: filled with overwhelming joy or delight, as if in a trance
+  definition: çok büyük bir sevinçle kendini unutacak duruma gelmiş
+  example: Konserden sonra herkes mest olmuştu.
+  en: ecstatic   | alternatives: elated
+  de: berauscht   | alternatives: verzückt / selig / entzückt  <- CHECK
+
+## WORD: mesul
+[mesul:responsible] adjective · C1
+  gloss: being the person who is accountable for something
+  definition: yaptığı bir işin sonucundan sorumlu olan
+  example: Bu projenin gecikmesinden kim mesul olacak?
+  en: responsible   | alternatives: accountable
+  de: verantwortlich   | alternatives: zuständig / haftbar  <- CHECK
+
+## WORD: mesut
+[mesut:happy_joyful] adjective · B2
+  gloss: happy, glad, content
+  definition: içi rahat ve sevinç dolu olan
+  example: Ailesiyle birlikte olmaktan çok mesut görünüyordu.
+  en: happy   | alternatives: content
+  de: glücklich   | alternatives: zufrieden / froh  <- CHECK
+
+## WORD: met
+[met:tide] noun · C1
+  gloss: the regular rise and fall of the sea level
+  definition: deniz suyunun belirli saatlerde kabarıp yükselmesi
+  example: Met sırasında kıyıdaki kayalar suyun altında kalıyor.
+  en: high tide   | alternatives: flood tide
+  de: Gezeiten   | alternatives: Tide  <- CHECK
+
+## WORD: metabolizma
+[metabolizma:body_metabolism] noun · B2
+  gloss: the chemical processes in a living body that use food for energy
+  definition: vücudun besinleri enerjiye çevirmesini sağlayan kimyasal süreçlerin tümü
+  example: Düzenli spor yapmak metabolizmayı hızlandırır.
+  en: metabolism
+  de: Stoffwechsel  <- CHECK
+
+## WORD: metafizik
+[metafizik:philosophy_branch] noun · B2
+  gloss: the branch of philosophy studying being and the nature of reality
+  definition: var olan şeylerin ne olduğunu ve gerçekliğin yapısını inceleyen felsefe alanı
+  example: Üniversitede metafizik üzerine seçmeli ders aldım.
+  en: metaphysics
+  de: Metaphysik  <- CHECK

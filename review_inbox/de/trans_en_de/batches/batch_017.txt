@@ -1,0 +1,2147 @@
+## WORD: flash
+[flash:brief_light] noun · B2
+  gloss: a sudden, brief burst of bright light
+  definition: a sudden, very short burst of bright light
+  example: A bright flash lit up the dark room for a second.
+  tr: parlama   | alternatives: ışık parlaması
+  de: Blitz   | alternatives: Lichtblitz  <- CHECK
+[flash:shine_briefly] verb · B2
+  gloss: to shine brightly for a very short time
+  definition: to shine brightly for a very short time
+  example: Lightning flashed across the dark sky during the storm.
+  tr: parlamak   | alternatives: ışıldamak
+  de: aufblitzen   | alternatives: aufleuchten / blitzen  <- CHECK
+[flash:camera_light] noun · B1
+  gloss: a device on a camera that produces a bright light
+  definition: a part of a camera that makes a bright light for photos
+  example: It was dark, so she turned on the flash.
+  tr: flaş
+  de: Blitz   | alternatives: Blitzlicht  <- CHECK
+[flash:show_briefly] verb · B2
+  gloss: to show something for a very short time
+  definition: to show something quickly and only for a moment
+  example: She flashed her ticket at the guard and walked in.
+  tr: göstermek
+  de: kurz zeigen   | alternatives: vorzeigen  <- CHECK
+
+## WORD: flashlight
+[flashlight:portable_light] noun · A2
+  gloss: a small electric light you carry in your hand
+  definition: a small electric light that you hold in your hand
+  example: Take a flashlight so you can see in the dark.
+  tr: el feneri
+  de: Taschenlampe  <- CHECK
+
+## WORD: flat
+[flat:apartment] noun · A1
+  gloss: a set of rooms for living in, usually on one floor
+  definition: a set of rooms to live in, usually on one floor
+  example: They live in a small flat near the station.
+  tr: daire   | alternatives: apartman dairesi
+  de: Wohnung  <- CHECK
+[flat:level_smooth] adjective · B1
+  gloss: smooth and level, without bumps or slopes
+  definition: smooth and level, with no bumps or slopes
+  example: The road is flat, so cycling there is easy.
+  tr: düz
+  de: eben   | alternatives: flach  <- CHECK
+[flat:shallow_wide] adjective · B2
+  gloss: wide but not deep or tall
+  definition: wide from side to side but not deep or tall
+  example: She arranged the fruit in a flat basket on the table.
+  tr: yayvan   | alternatives: sığ / basık
+  de: flach  <- CHECK
+[flat:deflated] adjective · B1
+  gloss: having lost air and unable to work or be used properly
+  definition: without enough air to be used properly
+  example: We couldn't play because the ball was flat.
+  tr: inmiş   | alternatives: patlak / sönmüş
+  de: platt   | alternatives: luftleer  <- CHECK
+
+## WORD: flatter
+[flatter:praise_insincerely] verb · B2
+  gloss: to praise someone, often more than they deserve, to please them
+  definition: to praise someone more than they deserve, often to please them
+  example: He flattered his boss to get a better office.
+  tr: yağ çekmek   | alternatives: dalkavukluk etmek
+  de: schmeicheln  <- CHECK
+[flatter:make_look_attractive] verb · B2
+  gloss: to make someone or something look more attractive or appealing
+  definition: to make a person or thing seem more attractive than usual
+  example: That dress really flatters her figure.
+  tr: güzel göstermek   | alternatives: daha güzel göstermek / yakışmak
+  de: schmeicheln   | alternatives: gut stehen  <- CHECK
+
+## WORD: flavor
+[flavor:taste_of_food] noun · B1
+  gloss: the particular taste that a food or drink has
+  definition: the way a food or drink tastes, such as sweet or spicy
+  example: Add more lemon if you want a stronger flavor.
+  tr: tat   | alternatives: lezzet / aroma
+  de: Geschmack   | alternatives: Aroma  <- CHECK
+[flavor:distinctive_quality] noun · B2
+  gloss: a special quality or character that something has
+  definition: a quality that makes something different and recognizable
+  example: The old building gives the street a historic flavor.
+  tr: hava   | alternatives: özellik
+  de: Charakter   | alternatives: Flair  <- CHECK
+
+## WORD: flaw
+[flaw:defect_imperfection] noun · B2
+  gloss: a fault or weakness that makes something not perfect
+  definition: a problem that makes something less good or complete
+  example: The report has one flaw: its final page is missing.
+  tr: kusur   | alternatives: eksiklik / hata
+  de: Fehler   | alternatives: Mangel  <- CHECK
+[flaw:character_weakness] noun · B2
+  gloss: a weakness in someone's character
+  definition: a weakness in the way someone behaves or thinks
+  example: His greatest flaw is that he never listens to advice.
+  tr: kusur   | alternatives: zaaf / eksiklik
+  de: Schwäche   | alternatives: Charakterschwäche  <- CHECK
+
+## WORD: flawless
+[flawless:without_imperfection] adjective · B2
+  gloss: having no mistakes, faults, or imperfections
+  definition: having no errors or weak points
+  example: Her report was flawless, so the editor approved it immediately.
+  tr: kusursuz   | alternatives: mükemmel / hatasız
+  de: fehlerlos   | alternatives: makellos / einwandfrei  <- CHECK
+
+## WORD: flax
+[flax:flax_plant] noun · B2
+  gloss: a plant grown for its seeds and fibre, used to make linen
+  definition: a plant with blue flowers, grown for its seeds and fibers used in cloth
+  example: They planted flax along the field's sunny edge.
+  tr: keten
+  de: Flachs  <- CHECK
+
+## WORD: flea
+[flea:small_insect] noun · A2
+  gloss: a small jumping insect that lives on animals and bites them
+  definition: a tiny jumping insect that lives on animals and bites them
+  example: Our dog keeps scratching because it has fleas.
+  tr: pire
+  de: Floh  <- CHECK
+
+## WORD: flee
+[flee:run_away] verb · B2
+  gloss: to leave a dangerous or unpleasant place quickly to avoid danger
+  definition: to run away quickly from a dangerous place or situation
+  example: The villagers had to flee when the river flooded.
+  tr: kaçmak
+  de: fliehen   | alternatives: flüchten  <- CHECK
+
+## WORD: fleet
+[fleet:group_of_ships_or_vehicles] noun · B2
+  gloss: a group of ships or vehicles owned or operated together
+  definition: a group of ships or vehicles managed by one company or organization
+  example: The company added three electric vans to its fleet.
+  tr: filo   | alternatives: araç filosu
+  de: Flotte   | alternatives: Fuhrpark  <- CHECK
+
+## WORD: flesh
+[flesh:body_tissue] noun · B2
+  gloss: the soft tissue of a person or animal, sometimes considered as meat
+  definition: the soft tissue beneath the skin of a person or animal
+  example: The doctor checked the cut but said the flesh was healing well.
+  tr: et   | alternatives: doku
+  de: Fleisch  <- CHECK
+[flesh:fruit_pulp] noun · B2
+  gloss: the soft part inside a fruit or vegetable
+  definition: the soft part inside a fruit or vegetable
+  example: She scooped out the flesh of the melon with a spoon.
+  tr: et
+  de: Fruchtfleisch  <- CHECK
+
+## WORD: flexibility
+[flexibility:adaptability] noun · B2
+  gloss: the ability to change or adapt to new situations
+  definition: the ability to respond well when circumstances or needs change
+  example: The job offers flexibility, so I can work from home on Fridays.
+  tr: esneklik
+  de: Flexibilität   | alternatives: Anpassungsfähigkeit  <- CHECK
+[flexibility:physical_bendiness] noun · B2
+  gloss: the quality of bending easily without breaking
+  definition: the quality of bending easily without breaking
+  example: The flexibility of the rubber band surprised everyone.
+  tr: esneklik
+  de: Biegsamkeit   | alternatives: Flexibilität  <- CHECK
+
+## WORD: flexible
+[flexible:able_to_bend] adjective · B2
+  gloss: able to bend or be bent easily without breaking
+  definition: able to change shape when bent without breaking
+  example: This flexible cable fits through the narrow gap.
+  tr: esnek   | alternatives: bükülebilir
+  de: biegsam   | alternatives: flexibel  <- CHECK
+
+## WORD: flexibly
+[flexibly:adaptably] adverb · B2
+  gloss: in a way that can change to suit new conditions
+  definition: in a way that changes easily to suit new situations
+  example: She works flexibly so she can care for her children.
+  tr: esnek bir şekilde
+  de: flexibel   | alternatives: anpassungsfähig  <- CHECK
+
+## WORD: flicker
+[flicker:unsteady_light] verb · B2
+  gloss: to shine or burn with an unsteady, changing light
+  definition: to shine with a light that keeps getting weaker and stronger
+  example: The candle began to flicker as the wind came through the window.
+  tr: titremek   | alternatives: yanıp sönmek
+  de: flackern   | alternatives: flimmern  <- CHECK
+[flicker:brief_feeling] noun · B2
+  gloss: a short, sudden feeling that appears and disappears
+  definition: a brief feeling that comes and goes quickly
+  example: She felt a flicker of doubt before signing the contract.
+  tr: anlık his   | alternatives: anlık duygu
+  de: Anflug  <- CHECK
+
+## WORD: flight
+[flight:air_travel] noun · A2
+  gloss: a journey by plane or the act of moving through the air
+  definition: a journey through the air in a plane
+  example: Our flight to Paris takes about two hours.
+  tr: uçuş
+  de: Flug   | alternatives: Flugreise  <- CHECK
+[flight:act_of_fleeing] noun · B1
+  gloss: the act of running away from danger or an enemy
+  definition: the act of escaping from danger or an enemy
+  example: Their flight began when soldiers entered the village.
+  tr: kaçış   | alternatives: firar / kaçma
+  de: Flucht  <- CHECK
+[flight:stairs_between_floors] noun · B1
+  gloss: a continuous set of stairs between floors or landings
+  definition: a set of steps connecting one floor or landing to another
+  example: We climbed a flight of stairs to reach the office.
+  tr: merdiven kolu
+  de: Treppe   | alternatives: Treppenlauf  <- CHECK
+
+## WORD: fling
+[fling:throw_forcefully] verb · C1
+  gloss: to throw something suddenly or with force
+  definition: to send an object through the air suddenly and with great force
+  example: In frustration, she flung the letter onto the desk.
+  tr: fırlatmak   | alternatives: atmak
+  de: schleudern   | alternatives: werfen  <- CHECK
+
+## WORD: flip
+[flip:turn_over] verb · B2
+  gloss: to turn something over quickly, often in the air
+  definition: to turn something over quickly, often in the air
+  example: She flipped the pancake high in the air.
+  tr: ters çevirmek   | alternatives: çevirmek
+  de: umdrehen   | alternatives: wenden  <- CHECK
+[flip:switch] verb · B2
+  gloss: to press a switch to turn something on or off
+  definition: to press a small control to make a machine or light start or stop
+  example: Could you flip the hallway light off before you leave?
+  tr: açıp kapatmak
+  de: schalten   | alternatives: einschalten / ausschalten  <- CHECK
+[flip:somersault] noun · B2
+  gloss: a quick jump or roll turning the body over
+  definition: a quick movement in which someone turns their body upside down in the air
+  example: She did a flip into the pool during practice.
+  tr: takla
+  de: Salto  <- CHECK
+
+## WORD: flirt
+[flirt:romantic_flirt] verb · B1
+  gloss: to behave playfully as if romantically or sexually attracted to someone
+  definition: to behave playfully toward someone you may find attractive
+  example: They flirted at the party but never exchanged numbers.
+  tr: flört etmek   | alternatives: cilveleşmek / kur yapmak
+  de: flirten  <- CHECK
+[flirt:person_who_flirts] noun · B2
+  gloss: a person who enjoys behaving as if romantically interested in others
+  definition: someone who enjoys acting as if they like people in a romantic way
+  example: Everyone knows he is a terrible flirt at every party.
+  tr: çapkın   | alternatives: flörtöz
+  de: Flirter   | alternatives: Flirt  <- CHECK
+
+## WORD: float
+[float:stay_on_surface] verb · B1
+  gloss: to stay or move on the surface of a liquid without sinking
+  definition: to stay on top of water or another liquid
+  example: The children watched the paper boat float down the river.
+  tr: yüzmek
+  de: treiben   | alternatives: schwimmen  <- CHECK
+[float:move_in_air] verb · B1
+  gloss: to move slowly through the air or in water
+  definition: to move slowly and lightly through air or water
+  example: A white cloud began to float across the blue sky.
+  tr: süzülmek   | alternatives: yüzmek
+  de: schweben   | alternatives: treiben  <- CHECK
+[float:floating_object] noun · B2
+  gloss: an object that floats on the surface of water
+  definition: a thing that stays on the surface of water and does not sink
+  example: The children watched a small float bob on the lake.
+  tr: şamandıra
+  de: Schwimmkörper  <- CHECK
+
+## WORD: flock
+[flock:group_of_animals] noun · B1
+  gloss: a group of birds, sheep, or similar animals
+  definition: a group of birds or sheep that stay together
+  example: A flock of sheep crossed the road in front of our car.
+  tr: sürü
+  de: Herde   | alternatives: Schwarm  <- CHECK
+[flock:group_of_people] noun · B2
+  gloss: a large group of people gathered together
+  definition: a large crowd gathered in one place
+  example: A flock of fans waited outside the stadium after the match.
+  tr: kalabalık   | alternatives: topluluk
+  de: Menschenmenge   | alternatives: Schar / Menge  <- CHECK
+
+## WORD: flood
+[flood:water_overflow] noun · A2
+  gloss: a large amount of water covering land that is usually dry
+  definition: a lot of water covering land that is usually dry
+  example: The heavy rain caused a flood in the village.
+  tr: sel   | alternatives: su baskını / taşkın
+  de: Überschwemmung   | alternatives: Hochwasser  <- CHECK
+[flood:cover_with_water] verb · B1
+  gloss: to cover an area with water
+  definition: to cover an area with water, often after heavy rain
+  example: The river rose and began to flood the lower streets.
+  tr: su basmak   | alternatives: sular altında bırakmak
+  de: überfluten   | alternatives: überschwemmen  <- CHECK
+[flood:large_quantity] noun · B1
+  gloss: a very large amount of something arriving or appearing at once
+  definition: a very large amount of something that comes or appears at one time
+  example: After the concert, we received a flood of messages.
+  tr: sel   | alternatives: akın / yağmur
+  de: Flut  <- CHECK
+[flood:arrive_in_great_number] verb · B2
+  gloss: to arrive or appear in very large numbers or amounts
+  definition: to come in very large numbers or amounts
+  example: After the announcement, messages flooded her inbox.
+  tr: akın etmek   | alternatives: yağmak / doldurmak
+  de: überfluten   | alternatives: überschwemmen  <- CHECK
+
+## WORD: flooding
+[flooding:water_overflow] noun · B1
+  gloss: the covering of land with a large amount of water
+  definition: a situation where a lot of water covers land that is usually dry
+  example: Heavy rain caused flooding in several villages near the river.
+  tr: sel   | alternatives: su baskını
+  de: Überschwemmung  <- CHECK
+
+## WORD: floor
+[floor:room_surface] noun · A1
+  gloss: the flat surface you walk on inside a room
+  definition: the flat part of a room that you walk on
+  example: Please put your bag on the floor by the door.
+  tr: zemin   | alternatives: yer
+  de: Boden  <- CHECK
+[floor:storey] noun · A2
+  gloss: one level of a building
+  definition: one level of a building, with rooms on it
+  example: My office is on the third floor of that building.
+  tr: kat
+  de: Stockwerk   | alternatives: Stock / Etage  <- CHECK
+
+## WORD: flora
+[flora:plants_of_region] noun · C1
+  gloss: the plants found in a particular area, environment, or period
+  definition: all the plants that grow in a particular place or time
+  example: The island's flora includes many rare and beautiful flowers.
+  tr: bitki örtüsü   | alternatives: flora
+  de: Flora   | alternatives: Pflanzenwelt  <- CHECK
+
+## WORD: flour
+[flour:baking_powder] noun · A2
+  gloss: fine powder made from grain, used for baking bread and cakes
+  definition: a fine white or brown powder from grain, used in cooking
+  example: He added flour to the cake mixture and stirred it.
+  tr: un
+  de: Mehl  <- CHECK
+
+## WORD: flourish
+[flourish:thrive] verb · B2
+  gloss: to grow, develop, or succeed well
+  definition: to grow strongly and do very well
+  example: With enough sunlight, these plants flourish in the garden.
+  tr: gelişmek   | alternatives: serpilmek / büyümek
+  de: gedeihen  <- CHECK
+
+## WORD: flow
+[flow:move_smoothly] verb · B1
+  gloss: to move smoothly and continuously, like water
+  definition: to move smoothly and without stopping, like a river
+  example: The river flows quietly past our small house.
+  tr: akmak
+  de: fließen  <- CHECK
+[flow:steady_movement] noun · B1
+  gloss: a continuous steady movement of liquid, people or things
+  definition: a steady, continuous movement of liquid, people or things
+  example: The flow of traffic was slow during the morning rush.
+  tr: akış
+  de: Fluss  <- CHECK
+
+## WORD: flower
+[flower:plant_bloom] noun · A1
+  gloss: the coloured part of a plant that produces seeds
+  definition: the colorful part of a plant that can make seeds
+  example: She put a flower in a glass of water.
+  tr: çiçek
+  de: Blume   | alternatives: Blüte  <- CHECK
+
+## WORD: flu
+[flu:influenza_illness] noun · A2
+  gloss: a common illness like a bad cold with fever
+  definition: an illness like a bad cold that gives you a fever
+  example: She stayed in bed for a week because of the flu.
+  tr: grip
+  de: Grippe  <- CHECK
+
+## WORD: fluency
+[fluency:language_fluency] noun · B2
+  gloss: the ability to speak or write a language smoothly and easily
+  definition: the ability to speak a language smoothly and without stopping
+  example: Her fluency in Spanish impressed everyone at the meeting.
+  tr: akıcılık   | alternatives: akıcı konuşma
+  de: Sprachgewandtheit   | alternatives: Sprachflüssigkeit  <- CHECK
+
+## WORD: fluent
+[fluent:speaking_easily] adjective · B1
+  gloss: able to speak a language easily and well
+  definition: able to speak a language easily and well
+  example: She is fluent in French and works as a translator.
+  tr: akıcı
+  de: fließend  <- CHECK
+[fluent:smooth_movement] adjective · B2
+  gloss: smooth and easy in movement or style
+  definition: moving or done in a smooth and easy way
+  example: Her fluent movements made the dance look effortless.
+  tr: akıcı   | alternatives: pürüzsüz
+  de: fließend   | alternatives: flüssig / geschmeidig  <- CHECK
+
+## WORD: fluently
+[fluently:language_ability] adverb · B1
+  gloss: in a smooth, easy way, especially in a language
+  definition: in a smooth and natural way, without needing to stop often
+  example: She speaks fluently during meetings with her French clients.
+  tr: akıcı bir şekilde
+  de: fließend   | alternatives: geläufig  <- CHECK
+
+## WORD: fluid
+[fluid:liquid_substance] adjective · B2
+  gloss: able to flow; not solid or gas
+  definition: able to flow freely, like water or oil
+  example: The mixture became fluid when it was heated.
+  tr: akışkan   | alternatives: sıvı
+  de: flüssig  <- CHECK
+[fluid:likely_to_change] adjective · B2
+  gloss: likely to change; not fixed or stable
+  definition: likely to change often and not staying the same
+  example: The situation is still fluid, so we must wait before deciding.
+  tr: değişken   | alternatives: belirsiz
+  de: veränderlich   | alternatives: dynamisch / instabil  <- CHECK
+
+## WORD: flunk
+[flunk:fail_exam] verb · B1
+  gloss: to fail an exam or a course
+  definition: to not pass a test or a class
+  example: He was afraid he would flunk the math test.
+  tr: sınavdan kalmak   | alternatives: kalmak / başarısız olmak
+  de: durchfallen   | alternatives: nicht bestehen  <- CHECK
+
+## WORD: flush
+[flush:toilet_flush] verb · A2
+  gloss: to send water through a toilet to empty or clean it
+  definition: to send water through a toilet to make it empty and clean
+  example: Please remember to flush the toilet after you use it.
+  tr: sifonu çekmek
+  de: spülen  <- CHECK
+[flush:become_red_faced] verb · B2
+  gloss: to become red in the face, often from heat or embarrassment
+  definition: to have your face become red, often because you feel embarrassed or hot
+  example: She began to flush when everyone praised her work.
+  tr: kızarmak   | alternatives: yüzü kızarmak
+  de: erröten   | alternatives: rot werden  <- CHECK
+[flush:rinse_out] verb · B2
+  gloss: to clean something by pouring water through it
+  definition: to clean the inside of something by making water flow through it
+  example: After the repair, flush the pipe with clean water.
+  tr: durulamak   | alternatives: yıkamak
+  de: durchspülen   | alternatives: spülen  <- CHECK
+
+## WORD: flute
+[flute:musical_instrument] noun · B1
+  gloss: a musical instrument played by blowing across a hole
+  definition: a long thin tube you blow across to make music
+  example: She plays the flute in our school orchestra.
+  tr: flüt
+  de: Flöte  <- CHECK
+
+## WORD: flutter
+[flutter:quick_light_movement] noun · B2
+  gloss: a quick, light, irregular movement, especially of wings or fabric
+  definition: a quick, light, uneven movement of wings or cloth
+  example: The flag gave a gentle flutter in the summer wind.
+  tr: dalgalanma   | alternatives: çırpınış / kıpırtı
+  de: Flattern  <- CHECK
+[flutter:heart_beat] noun · B2
+  gloss: a fast, irregular heartbeat, often caused by nervousness
+  definition: a rapid, uneven beating in the chest, sometimes caused by worry
+  example: Before the interview, I felt a flutter in my chest.
+  tr: çarpıntı   | alternatives: kalp çarpıntısı
+  de: Herzflattern   | alternatives: Herzklopfen / Herzstolpern  <- CHECK
+
+## WORD: fly
+[fly:move_through_air] verb · A1
+  gloss: to move through the air, especially with wings or in an aircraft
+  definition: to move through the air using wings or a machine
+  example: Birds fly south when the weather gets cold.
+  tr: uçmak
+  de: fliegen  <- CHECK
+[fly:insect] noun · A1
+  gloss: a small flying insect with two wings
+  definition: a small insect with one pair of wings
+  example: A fly landed on my sandwich at lunch.
+  tr: sinek
+  de: Fliege  <- CHECK
+
+## WORD: foam
+[foam:bubbly_mass] noun · A2
+  gloss: a mass of small bubbles on a liquid
+  definition: a group of tiny bubbles that forms on top of a liquid
+  example: After shaking the bottle, foam covered the juice.
+  tr: köpük
+  de: Schaum  <- CHECK
+[foam:soft_material] noun · B1
+  gloss: a soft light material used in mattresses and packaging
+  definition: a soft, light material used to fill beds or protect objects
+  example: Please wrap the glass in foam before putting it in the box.
+  tr: köpük   | alternatives: sünger
+  de: Schaumstoff  <- CHECK
+[foam:produce_bubbles] verb · B1
+  gloss: to produce a mass of small bubbles
+  definition: to make many tiny air pockets appear in a liquid
+  example: The soap foamed when I added water.
+  tr: köpürmek
+  de: schäumen   | alternatives: aufschäumen  <- CHECK
+
+## WORD: focus
+[focus:concentrate_attention] verb · B1
+  gloss: to give your attention to one thing
+  definition: to give all your attention to one thing
+  example: Please focus on your homework and stop talking.
+  tr: odaklanmak   | alternatives: yoğunlaşmak / konsantre olmak
+  de: sich konzentrieren   | alternatives: konzentrieren  <- CHECK
+[focus:center_of_attention] noun · B2
+  gloss: the main thing that attracts attention or interest
+  definition: the main thing that people notice or are interested in
+  example: After the match, the coach became the focus of reporters’ questions.
+  tr: odak   | alternatives: ilgi odağı
+  de: Mittelpunkt   | alternatives: Fokus  <- CHECK
+[focus:adjust_lens] verb · B1
+  gloss: to adjust a camera or image so it looks clear
+  definition: to make a camera or picture look clear and sharp
+  example: She turned the ring to focus the camera on the bird.
+  tr: odaklamak   | alternatives: netleştirmek
+  de: scharfstellen   | alternatives: fokussieren  <- CHECK
+
+## WORD: foe
+[foe:enemy_person] noun · B2
+  gloss: an enemy or opponent in a conflict
+  definition: a person who fights against or competes with someone
+  example: The two foes met again on the field.
+  tr: düşman   | alternatives: hasım / rakip
+  de: Feind   | alternatives: Gegner  <- CHECK
+
+## WORD: fog
+[fog:weather_cloud] noun · A2
+  gloss: thick cloud near the ground that makes it hard to see
+  definition: thick cloud near the ground that makes it hard to see
+  example: The fog was so thick that we could not see the road.
+  tr: sis
+  de: Nebel  <- CHECK
+
+## WORD: foggy
+[foggy:misty_weather] adjective · A2
+  gloss: full of thick mist, hard to see through
+  definition: full of thick mist that makes it hard to see
+  example: Drive slowly because it is very foggy this morning.
+  tr: sisli   | alternatives: puslu
+  de: neblig  <- CHECK
+[foggy:unclear] adjective · B1
+  gloss: not clear or easy to remember or understand
+  definition: not clear or easy to remember or understand
+  example: My memory of that evening is foggy and confused.
+  tr: bulanık   | alternatives: belirsiz / net olmayan
+  de: verschwommen   | alternatives: unklar  <- CHECK
+
+## WORD: foil
+[foil:thin_metal_sheet] noun · A2
+  gloss: very thin sheet of metal, used for wrapping food
+  definition: a very thin piece of metal used to cover food
+  example: Please wrap the sandwiches in foil before we leave.
+  tr: folyo
+  de: Alufolie   | alternatives: Folie / Metallfolie  <- CHECK
+[foil:thwart_plan] verb · C1
+  gloss: to prevent someone's plan or attempt from succeeding
+  definition: to stop someone's plan or effort from succeeding
+  example: The security team foiled the attempted break-in before anyone was hurt.
+  tr: engellemek   | alternatives: bozmak
+  de: vereiteln   | alternatives: durchkreuzen / zunichtemachen  <- CHECK
+
+## WORD: fold
+[fold:bend_over] verb · B1
+  gloss: to bend something so one part lies on another
+  definition: to bend something so that one part covers another
+  example: Please fold the map before putting it away.
+  tr: katlamak
+  de: falten   | alternatives: zusammenfalten  <- CHECK
+[fold:crease_line] noun · B1
+  gloss: a line made where something has been folded
+  definition: a mark left on paper or cloth after it has been bent
+  example: She smoothed the map, but the fold was still visible.
+  tr: kat izi   | alternatives: katlama izi
+  de: Falte   | alternatives: Knick  <- CHECK
+[fold:close_down] verb · B2
+  gloss: stop operating, especially as a business or organization
+  definition: to stop doing business and close permanently
+  example: The small bookshop folded after losing too many customers.
+  tr: kapanmak
+  de: schließen   | alternatives: den Betrieb einstellen / aufgeben / pleitegehen  <- CHECK
+
+## WORD: folder
+[folder:paper_folder] noun · A2
+  gloss: a cover or container for organizing and holding loose papers
+  definition: a cover for keeping loose papers together
+  example: Please put these forms in the blue folder.
+  tr: dosya
+  de: Mappe  <- CHECK
+[folder:computer_directory] noun · A2
+  gloss: a place on a computer where files are stored
+  definition: a place on a computer for keeping files together
+  example: Please save the photos in a new folder.
+  tr: klasör
+  de: Ordner  <- CHECK
+
+## WORD: folding
+[folding:able_to_fold] adjective · A2
+  gloss: designed to fold into a smaller shape for storage or transport
+  definition: designed to become smaller for storage or transport
+  example: We keep a folding table in the kitchen for guests.
+  tr: katlanır   | alternatives: katlanabilir
+  de: klappbar   | alternatives: zusammenklappbar  <- CHECK
+
+## WORD: folk
+[folk:people] noun · B1
+  gloss: people in general or a particular community or group
+  definition: people in general, or the people of a particular place or group
+  example: The local folk gather in the square every Sunday morning.
+  tr: halk   | alternatives: insanlar
+  de: Leute   | alternatives: Volk  <- CHECK
+[folk:traditional_music] noun · B1
+  gloss: traditional music associated with ordinary people
+  definition: traditional songs and tunes passed down among ordinary people
+  example: We danced to folk music at the village festival.
+  tr: halk müziği
+  de: Volksmusik  <- CHECK
+
+## WORD: folklore
+[folklore:traditional_stories] noun · C1
+  gloss: the traditional stories and beliefs of a community
+  definition: stories and beliefs passed down through generations within a group
+  example: The novel draws on local folklore for its setting.
+  tr: folklor   | alternatives: halk kültürü
+  de: Folklore   | alternatives: Volksüberlieferung  <- CHECK
+
+## WORD: follow
+[follow:go_behind] verb · A2
+  gloss: to go or come after someone or something
+  definition: to go after someone or something as they move
+  example: The little dog followed us through the park.
+  tr: takip etmek   | alternatives: peşinden gitmek
+  de: folgen   | alternatives: nachgehen / hinterhergehen  <- CHECK
+[follow:obey_advice] verb · A2
+  gloss: to act according to advice, rules or instructions
+  definition: to do what someone advises or what a rule or instruction says
+  example: Please follow the recipe carefully, or the cake may fail.
+  tr: uymak
+  de: befolgen  <- CHECK
+[follow:understand] verb · B1
+  gloss: to understand an explanation or story
+  definition: to understand what someone is saying or how an idea works
+  example: I couldn't follow the teacher's explanation of the new rule.
+  tr: anlamak   | alternatives: takip etmek / kavramak
+  de: verstehen   | alternatives: folgen / mitkommen / nachvollziehen  <- CHECK
+
+## WORD: follower
+[follower:supporter] noun · B2
+  gloss: a person who supports and admires someone or something
+  definition: someone who believes in and supports a person, idea, or group
+  example: He is a devoted follower of the environmental movement.
+  tr: destekçi   | alternatives: takipçi / taraftar
+  de: Anhänger   | alternatives: Unterstützer  <- CHECK
+
+## WORD: following
+[following:next_in_order] adjective · A1
+  gloss: coming after this one in time or order
+  definition: coming after this one in a list or order
+  example: Please read the following page before you answer.
+  tr: sonraki   | alternatives: bir sonraki
+  de: nächste   | alternatives: folgend  <- CHECK
+[following:after_event] preposition · B2
+  gloss: after something has happened or after a point in time
+  definition: happening at a time later than something else
+  example: Following the meeting, everyone went back to their desks.
+  tr: sonra   | alternatives: sonrasında / ardından
+  de: nach  <- CHECK
+
+## WORD: folly
+[folly:foolishness] noun · B2
+  gloss: the quality of being foolish; lack of good sense
+  definition: a lack of good judgment and careful thought
+  example: His folly became clear when the plan failed.
+  tr: akılsızlık   | alternatives: aptallık / budalalık
+  de: Torheit   | alternatives: Dummheit  <- CHECK
+[folly:foolish_act] noun · B2
+  gloss: a foolish action, idea, or costly mistake
+  definition: an unwise action or decision, often with bad results
+  example: Ignoring the warning proved a costly folly.
+  tr: aptallık   | alternatives: budalalık
+  de: Torheit   | alternatives: Dummheit  <- CHECK
+
+## WORD: fond
+[fond:liking_someone] adjective · B1
+  gloss: having warm affection or liking for someone or something
+  definition: feeling warm affection or liking for someone or something
+  example: She is very fond of her little brother.
+  tr: düşkün
+  de: gern haben   | alternatives: mögen / liebhaben  <- CHECK
+[fond:loving_memory] adjective · B1
+  gloss: remembered with pleasure and affection
+  definition: remembered as a happy and loving part of the past
+  example: We shared fond memories of our first trip together.
+  tr: hoş   | alternatives: tatlı / güzel
+  de: schön   | alternatives: liebevoll  <- CHECK
+
+## WORD: fondly
+[fondly:with_affection] adverb · B2
+  gloss: in a loving or affectionate way
+  definition: in a way that shows deep care for someone
+  example: She spoke fondly of the friends she missed.
+  tr: sevgiyle   | alternatives: şefkatle
+  de: liebevoll  <- CHECK
+[fondly:hopefully] adverb · B2
+  gloss: in a hopeful but probably mistaken way
+  definition: in a hopeful way, although the belief is probably wrong
+  example: He fondly imagined he could finish the project tonight.
+  tr: safça   | alternatives: iyimserlikle
+  de: optimistisch   | alternatives: hoffnungsvoll / in der Hoffnung  <- CHECK
+
+## WORD: fondness
+[fondness:liking_affection] noun · B1
+  gloss: a feeling of liking or love for someone or something
+  definition: a warm feeling of liking someone or something
+  example: She has a fondness for old mystery novels.
+  tr: düşkünlük   | alternatives: hoşlanma / sevgi
+  de: Vorliebe   | alternatives: Zuneigung  <- CHECK
+
+## WORD: font
+[font:typeface] noun · B1
+  gloss: a particular design or style of printed or displayed letters
+  definition: a particular design or style of letters used in printing or on screens
+  example: Please change the font to make the title easier to read.
+  tr: yazı tipi   | alternatives: font
+  de: Schriftart   | alternatives: Schrift  <- CHECK
+
+## WORD: food
+[food:things_people_eat] noun · A1
+  gloss: things that people and animals eat
+  definition: things that people or animals eat
+  example: We bought food for the picnic.
+  tr: yiyecek   | alternatives: gıda
+  de: Essen   | alternatives: Nahrung / Lebensmittel  <- CHECK
+
+## WORD: fool
+[fool:stupid_person] noun · A2
+  gloss: a person who behaves in a silly or stupid way
+  definition: a person who acts without thinking carefully or sensibly
+  example: Don't be a fool and leave your bike unlocked.
+  tr: aptal   | alternatives: budala / ahmak
+  de: Dummkopf   | alternatives: Idiot / Narr  <- CHECK
+[fool:deceive] verb · B1
+  gloss: to trick someone into believing something untrue
+  definition: to make someone believe something false by hiding the truth
+  example: He fooled me into thinking the shop was still open.
+  tr: kandırmak   | alternatives: aldatmak
+  de: täuschen   | alternatives: hinters Licht führen  <- CHECK
+
+## WORD: foolish
+[foolish:unwise] adjective · B1
+  gloss: showing a lack of good sense or judgment
+  definition: showing poor judgment or not thinking carefully
+  example: It was foolish to leave the door unlocked overnight.
+  tr: akılsızca   | alternatives: aptalca
+  de: töricht   | alternatives: unvernünftig / dumm  <- CHECK
+
+## WORD: foolishly
+[foolishly:unwisely] adverb · B2
+  gloss: in a way that shows a lack of good sense
+  definition: in a way that shows poor judgment
+  example: She foolishly left her phone on the train.
+  tr: akılsızca   | alternatives: aptalca
+  de: dummerweise   | alternatives: törichterweise / unüberlegt  <- CHECK
+
+## WORD: foot
+[foot:body_part] noun · A1
+  gloss: the part of the body at the end of the leg
+  definition: the part of your body at the end of your leg
+  example: My left foot hurts after the long walk.
+  tr: ayak
+  de: Fuß  <- CHECK
+[foot:measurement_unit] noun · A2
+  gloss: a unit of length equal to about 30 centimetres
+  definition: a measure of length equal to about 30 centimeters
+  example: The table is six feet long, so it fits here.
+  tr: fit
+  de: Fuß  <- CHECK
+[foot:bottom_part] noun · B1
+  gloss: the lowest part of something, such as a page or hill
+  definition: the lowest part of something, like a hill or page
+  example: There is a small village at the foot of the mountain.
+  tr: etek   | alternatives: dip
+  de: Fuß  <- CHECK
+
+## WORD: footage
+[footage:film_footage] noun · B2
+  gloss: film or video showing a particular event or subject
+  definition: film or video that shows a particular event or subject
+  example: The news showed footage of the flooded streets downtown.
+  tr: görüntü
+  de: Aufnahmen   | alternatives: Filmmaterial  <- CHECK
+
+## WORD: football
+[football:soccer] noun · A1
+  gloss: a game in which teams kick a ball to score goals
+  definition: a sport in which two teams of eleven players try to score goals
+  example: We play football in the park after school.
+  tr: futbol
+  de: Fußball  <- CHECK
+[football:the_ball] noun · A2
+  gloss: the ball used in this game
+  definition: the round object that players kick in a game to score goals
+  example: He kicked the football into the goal and scored.
+  tr: futbol topu
+  de: Fußball  <- CHECK
+
+## WORD: footballer
+[footballer:soccer_player] noun · A2
+  gloss: a person who plays football, especially as a job
+  definition: a person who plays soccer, especially as a job
+  example: My brother is a famous footballer in our town.
+  tr: futbolcu
+  de: Fußballspieler  <- CHECK
+
+## WORD: footnote
+[footnote:extra_note] noun · B2
+  gloss: a note at the bottom of a page giving extra information
+  definition: extra information printed at the bottom of a page
+  example: Please check the footnote before submitting your essay.
+  tr: dipnot
+  de: Fußnote  <- CHECK
+
+## WORD: footprint
+[footprint:foot_impression] noun · B1
+  gloss: a mark left by a foot or shoe on a surface
+  definition: a mark pressed into soft ground by someone walking
+  example: We followed the footprints across the wet beach.
+  tr: ayak izi
+  de: Fußabdruck   | alternatives: Spur  <- CHECK
+
+## WORD: footstep
+[footstep:sound_of_step] noun · B1
+  gloss: the sound made by a person’s foot while walking
+  definition: the sound a person makes when walking
+  example: I heard footsteps behind me on the dark street.
+  tr: ayak sesi   | alternatives: adım sesi
+  de: Schritt   | alternatives: Tritt  <- CHECK
+
+## WORD: for
+[for:intended_for] preposition · A1
+  gloss: intended for someone or used to achieve a purpose
+  definition: meant to be given to someone or used to do something
+  example: I bought this small gift for my sister.
+  tr: için
+  de: für  <- CHECK
+[for:duration] preposition · A2
+  gloss: showing the length of time something continues
+  definition: showing how long an activity or situation continues
+  example: We waited for two hours at the station.
+  tr: boyunca   | alternatives: süreyle
+  de: lang   | alternatives: für  <- CHECK
+[for:exchange_value] preposition · A2
+  gloss: in exchange for something or at a stated price
+  definition: used to show what someone pays or receives in an exchange
+  example: She bought the used bike for twenty dollars.
+  tr: karşılığında
+  de: für  <- CHECK
+[for:because] conjunction · B2
+  gloss: used to give a reason or explanation
+  definition: used to explain why something happened or is true
+  example: She stayed indoors, for the rain was getting heavier.
+  tr: çünkü   | alternatives: zira
+  de: denn   | alternatives: weil  <- CHECK
+
+## WORD: forage
+[forage:search_for_food] verb · C1
+  gloss: to search for food, especially in the wild
+  definition: to look for something to eat, especially outdoors
+  example: After the storm, the bears foraged near the river.
+  tr: yiyecek aramak   | alternatives: besin aramak
+  de: Nahrung suchen   | alternatives: nach Nahrung suchen  <- CHECK
+
+## WORD: forbid
+[forbid:order_not_to_do] verb · A2
+  gloss: to order someone not to do something
+  definition: to tell someone they must not do something
+  example: The school forbids students to use phones during lessons.
+  tr: yasaklamak
+  de: verbieten  <- CHECK
+
+## WORD: forbidden
+[forbidden:not_allowed] adjective · B1
+  gloss: not allowed by a rule, law, or person
+  definition: not allowed by a rule, law, or person
+  example: Smoking is forbidden inside all public buildings here.
+  tr: yasak
+  de: verboten   | alternatives: nicht erlaubt / untersagt  <- CHECK
+
+## WORD: force
+[force:physical_strength] noun · A2
+  gloss: physical power or strength that can move or affect something
+  definition: power in a person or thing that can move or change something
+  example: The wind hit the door with great force.
+  tr: güç   | alternatives: kuvvet / şiddet
+  de: Kraft   | alternatives: Wucht / Gewalt  <- CHECK
+[force:make_someone_do] verb · B2
+  gloss: to make someone do or accept something against their wishes
+  definition: to make someone do or accept something they do not want
+  example: The rules forced us to leave earlier than planned.
+  tr: zorlamak
+  de: zwingen   | alternatives: nötigen  <- CHECK
+[force:organized_group] noun · B1
+  gloss: an organized group of soldiers or police
+  definition: an organized group of soldiers or police officers
+  example: She joined the police force after finishing college.
+  tr: birlik   | alternatives: kuvvet / ekip
+  de: Truppe   | alternatives: Einheit  <- CHECK
+[force:push_or_move_with_strength] verb · B2
+  gloss: to use physical strength to move or open something
+  definition: to use great strength to move something that is stuck or difficult to move
+  example: He forced the window open with both hands.
+  tr: zorlamak
+  de: aufdrücken   | alternatives: mit Gewalt öffnen  <- CHECK
+
+## WORD: forcefully
+[forcefully:with_physical_force] adverb · B2
+  gloss: using physical strength or violence
+  definition: using great physical strength to make someone or something move
+  example: The wind pushed the door forcefully against the wall.
+  tr: kuvvetle   | alternatives: güçlü bir şekilde / zorla
+  de: gewaltsam   | alternatives: mit Gewalt  <- CHECK
+[forcefully:with_strong_conviction] adverb · B2
+  gloss: in a strong, determined, and convincing way
+  definition: in a strong and determined way that convinces others
+  example: She forcefully argued that the new policy would help everyone.
+  tr: kararlılıkla
+  de: nachdrücklich   | alternatives: mit Nachdruck  <- CHECK
+
+## WORD: forecast
+[forecast:prediction] noun · B1
+  gloss: a statement about what is expected to happen
+  definition: a statement saying what is likely to happen in the future
+  example: The weather forecast says it will rain tomorrow.
+  tr: tahmin   | alternatives: öngörü
+  de: Vorhersage   | alternatives: Prognose  <- CHECK
+[forecast:predict] verb · B1
+  gloss: to say what is expected to happen in the future
+  definition: to say what you think will happen in the future
+  example: Experts forecast heavy rain for the weekend.
+  tr: tahmin etmek   | alternatives: öngörmek / kestirmek
+  de: vorhersagen   | alternatives: prognostizieren  <- CHECK
+
+## WORD: forehead
+[forehead:part_of_face] noun · B1
+  gloss: the flat part of the face above the eyes
+  definition: the flat area of your face between your hair and eyes
+  example: She wiped the sweat from her forehead after running.
+  tr: alın
+  de: Stirn  <- CHECK
+
+## WORD: foreign
+[foreign:from_another_country] adjective · A1
+  gloss: belonging to or coming from a country that is not your own
+  definition: from a country that is not your own
+  example: Our school has many foreign students this year.
+  tr: yabancı
+  de: ausländisch   | alternatives: fremd  <- CHECK
+[foreign:unfamiliar] adjective · B2
+  gloss: not known or familiar to you
+  definition: strange and not known to you
+  example: The idea of working from home was foreign to her.
+  tr: yabancı   | alternatives: tanıdık olmayan / alışılmadık
+  de: fremd   | alternatives: unvertraut  <- CHECK
+
+## WORD: foreigner
+[foreigner:person_from_another_country] noun · A1
+  gloss: a person who comes from a different country
+  definition: someone who comes from or lives in a country that is not their own
+  example: The foreigner asked me where the train station was.
+  tr: yabancı
+  de: Ausländer  <- CHECK
+
+## WORD: foreman
+[foreman:work_supervisor] noun · B2
+  gloss: a worker who leads and directs a group of other workers
+  definition: a worker who leads and directs a group of other workers
+  example: The foreman told the crew to finish the wall before lunch.
+  tr: ustabaşı
+  de: Vorarbeiter  <- CHECK
+
+## WORD: foremost
+[foremost:most_important] adjective · C1
+  gloss: most important or best of its kind
+  definition: more important or better than all others of the same kind
+  example: She is the foremost expert on ancient art in the country.
+  tr: önde gelen   | alternatives: en önemli / başlıca
+  de: führend   | alternatives: bedeutendste  <- CHECK
+
+## WORD: foresee
+[foresee:predict_future] verb · B2
+  gloss: to know or expect something before it happens
+  definition: to know that something will happen before it does
+  example: Nobody could foresee how quickly the situation would change.
+  tr: öngörmek   | alternatives: tahmin etmek
+  de: vorhersehen   | alternatives: voraussehen / vorhersagen  <- CHECK
+
+## WORD: forest
+[forest:dense_trees] noun · A2
+  gloss: a large area covered with many trees
+  definition: a large area of land covered with many trees
+  example: We walked through the forest and saw many birds.
+  tr: orman
+  de: Wald  <- CHECK
+
+## WORD: forestry
+[forestry:forest_management] noun · B2
+  gloss: the science and practice of managing forests and growing trees
+  definition: the science and work of caring for and growing trees
+  example: She studied forestry and now works for a timber company.
+  tr: ormancılık
+  de: Forstwirtschaft   | alternatives: Forstwesen  <- CHECK
+
+## WORD: forever
+[forever:for_all_time] adverb · A2
+  gloss: for all time, without ever ending
+  definition: for all time, with no end
+  example: They promised to love each other forever.
+  tr: sonsuza dek   | alternatives: sonsuza kadar / ebediyen
+  de: für immer   | alternatives: ewig  <- CHECK
+[forever:very_long_time] adverb · A2
+  gloss: for a very long time, seemingly endlessly
+  definition: for a time that seems much longer than expected
+  example: The bus took forever to arrive this morning.
+  tr: çok uzun süre   | alternatives: uzun süre
+  de: ewig   | alternatives: eine Ewigkeit  <- CHECK
+
+## WORD: forge
+[forge:shape_metal] verb · C1
+  gloss: to shape metal by heating and hammering it
+  definition: to shape hot metal by hitting it with a heavy tool
+  example: The blacksmith forged a strong iron gate for the garden.
+  tr: dövmek
+  de: schmieden  <- CHECK
+[forge:build_relationship] verb · B2
+  gloss: to create or develop something, such as a relationship, over time
+  definition: to gradually create a strong connection or agreement with someone
+  example: The two teams forged a close partnership during the project.
+  tr: kurmak   | alternatives: oluşturmak / geliştirmek
+  de: schmieden   | alternatives: aufbauen / entwickeln  <- CHECK
+[forge:make_fake] verb · B2
+  gloss: to make a false or illegal copy of a document or signature
+  definition: to create a false document or signature to deceive people
+  example: The clerk noticed someone had forged her manager's signature.
+  tr: taklit etmek   | alternatives: sahtesini yapmak / sahtecilik yapmak
+  de: fälschen  <- CHECK
+
+## WORD: forget
+[forget:fail_to_remember] verb · A1
+  gloss: to be unable to remember something or do it because you did not remember
+  definition: to not remember something you need to know or do
+  example: I forgot to bring my book to class today.
+  tr: unutmak
+  de: vergessen  <- CHECK
+[forget:leave_behind] verb · A2
+  gloss: to leave something behind by accident
+  definition: to accidentally leave something somewhere instead of taking it with you
+  example: I often forget my umbrella on the bus.
+  tr: unutmak
+  de: vergessen   | alternatives: liegen lassen  <- CHECK
+
+## WORD: forgive
+[forgive:stop_blaming] verb · B1
+  gloss: to stop feeling angry with someone for something they did
+  definition: to stop feeling angry with someone because of what they did
+  example: I decided to forgive him after we talked.
+  tr: affetmek   | alternatives: bağışlamak
+  de: verzeihen   | alternatives: vergeben  <- CHECK
+[forgive:cancel_debt] verb · B2
+  gloss: to cancel a debt or obligation someone owes you
+  definition: to say someone no longer has to pay back what they owe
+  example: The bank agreed to forgive the loan after the flood.
+  tr: borcunu silmek   | alternatives: bağışlamak
+  de: erlassen  <- CHECK
+
+## WORD: forgiveness
+[forgiveness:act_of_pardoning] noun · B2
+  gloss: the act of pardoning someone who has wronged you
+  definition: the act of choosing to stop being angry at someone who hurt you
+  example: Her forgiveness helped the family move past the argument.
+  tr: bağışlama   | alternatives: affetme
+  de: Vergebung   | alternatives: Verzeihung  <- CHECK
+
+## WORD: fork
+[fork:eating_utensil] noun · A2
+  gloss: a tool with points used for eating or serving food
+  definition: a tool with several narrow points for picking up food
+  example: Could you pass me a fork for the salad?
+  tr: çatal
+  de: Gabel  <- CHECK
+[fork:branching_division] noun · B1
+  gloss: a place where a road or river divides into two parts
+  definition: a point where a road or river splits into two directions
+  example: Turn left at the fork in the road ahead.
+  tr: çatal   | alternatives: ayrım / kavşak
+  de: Gabelung   | alternatives: Abzweigung  <- CHECK
+
+## WORD: form
+[form:type_kind] noun · B1
+  gloss: a type or kind of something
+  definition: a type or kind of something
+  example: This is a very rare form of dance.
+  tr: tür   | alternatives: çeşit / biçim
+  de: Art   | alternatives: Form  <- CHECK
+[form:document_to_fill] noun · A2
+  gloss: a paper with spaces to write information in
+  definition: a document with empty spaces for you to write your details
+  example: Please fill in this form before your first appointment.
+  tr: form   | alternatives: başvuru formu
+  de: Formular   | alternatives: Vordruck  <- CHECK
+[form:create] verb · B1
+  gloss: to make or create something
+  definition: to make or create something new
+  example: The students formed a small band to play music.
+  tr: oluşturmak   | alternatives: kurmak / meydana getirmek
+  de: bilden   | alternatives: gründen / formen  <- CHECK
+
+## WORD: formal
+[formal:formal_conventional_or_not_casual] adjective · B1
+  gloss: following conventions or suitable for serious, official, or polite situations
+  definition: following accepted rules and suitable for serious or official situations
+  example: Please wear formal clothes to the interview tomorrow.
+  tr: resmî   | alternatives: ciddi
+  de: formell  <- CHECK
+
+## WORD: formally
+[formally:officially] adverb · B1
+  gloss: according to official rules or procedures
+  definition: in an official way, following accepted rules or procedures
+  example: The new law was formally approved by the government yesterday.
+  tr: resmen
+  de: offiziell   | alternatives: förmlich  <- CHECK
+[formally:in_formal_style] adverb · B1
+  gloss: in a serious, polite, or traditional style
+  definition: in a serious, polite or traditional way
+  example: The guests were formally welcomed by the head of the school.
+  tr: resmî bir şekilde   | alternatives: resmî olarak
+  de: formell   | alternatives: förmlich / feierlich  <- CHECK
+
+## WORD: format
+[format:layout_arrangement] noun · B1
+  gloss: the way something is arranged or presented
+  definition: the way something is arranged or presented
+  example: Please send the report in a different format.
+  tr: biçim   | alternatives: düzen / format
+  de: Format  <- CHECK
+[format:prepare_document] verb · B2
+  gloss: to prepare a document or disk for use
+  definition: to set up a document or storage device so it is ready to use
+  example: The software can format this file for printing.
+  tr: biçimlendirmek
+  de: formatieren  <- CHECK
+
+## WORD: formation
+[formation:process_of_forming] noun · B2
+  gloss: the process of something coming into existence or being formed
+  definition: the process of something starting to exist or take shape
+  example: The formation of new stars takes millions of years.
+  tr: oluşum   | alternatives: oluşma / meydana gelme
+  de: Entstehung   | alternatives: Bildung  <- CHECK
+[formation:arrangement] noun · B2
+  gloss: the way people or things are arranged in a group or pattern
+  definition: the particular positions of people or objects in a group
+  example: The team practiced its formation before the parade.
+  tr: düzen   | alternatives: diziliş
+  de: Aufstellung   | alternatives: Formation / Anordnung  <- CHECK
+
+## WORD: former
+[former:previous] adjective · B1
+  gloss: existing or having a position before now, but not anymore
+  definition: having a role or position in the past, but not now
+  example: The former manager now works at a school.
+  tr: eski   | alternatives: önceki
+  de: ehemalig   | alternatives: früher  <- CHECK
+[former:first_of_two] adjective · B2
+  gloss: the first of two things or people mentioned
+  definition: being the first of two things or people just mentioned
+  example: Of the two options, the former seems much better to me.
+  tr: ilki   | alternatives: birincisi
+  de: erstere  <- CHECK
+
+## WORD: formerly
+[formerly:in_the_past] adverb · B2
+  gloss: in an earlier time, but not now
+  definition: in an earlier time, but not now
+  example: This building was formerly a school, but it is now a hotel.
+  tr: eskiden   | alternatives: önceden
+  de: früher   | alternatives: ehemals / vormals  <- CHECK
+
+## WORD: formidable
+[formidable:impressive_awesome] adjective · B2
+  gloss: very impressive or powerful, causing admiration or slight fear
+  definition: very impressive or powerful, making you feel admiration or slight fear
+  example: The team faced a formidable opponent in the final match.
+  tr: heybetli   | alternatives: göz korkutucu / etkileyici
+  de: beeindruckend  <- CHECK
+[formidable:difficult_challenging] adjective · B2
+  gloss: very difficult to deal with or overcome
+  definition: very difficult to deal with or overcome
+  example: The team faced a formidable task to finish on time.
+  tr: zorlu   | alternatives: çetin / güç
+  de: gewaltig   | alternatives: anspruchsvoll  <- CHECK
+
+## WORD: formula
+[formula:mathematical_expression] noun · B1
+  gloss: symbols expressing a mathematical or scientific relationship
+  definition: a group of symbols showing how numbers or scientific facts are connected
+  example: The students used a formula to find the area of the circle.
+  tr: formül
+  de: Formel  <- CHECK
+[formula:baby_milk] noun · B2
+  gloss: a powdered milk mixture used to feed babies
+  definition: a powdered milk mixture prepared for feeding a baby
+  example: We packed extra formula for the baby’s overnight stay.
+  tr: bebek maması   | alternatives: mama
+  de: Säuglingsnahrung   | alternatives: Babynahrung  <- CHECK
+
+## WORD: formulate
+[formulate:express_clearly] verb · C1
+  gloss: to express an idea, plan, or statement clearly and precisely
+  definition: to express an idea or plan clearly and carefully in words
+  example: She formulated her plan before presenting it to the team.
+  tr: formüle etmek
+  de: formulieren  <- CHECK
+
+## WORD: forthcoming
+[forthcoming:happening_soon] adjective · B2
+  gloss: happening or expected to happen soon
+  definition: expected to happen in the near future
+  example: We discussed the forthcoming changes at the staff meeting.
+  tr: yaklaşan
+  de: bevorstehend   | alternatives: anstehend  <- CHECK
+[forthcoming:willing_to_talk] adjective · B2
+  gloss: willing to give information or help openly
+  definition: willing to share information or help in an open way
+  example: She was very forthcoming about her plans for the project.
+  tr: açık   | alternatives: açık sözlü
+  de: offen  <- CHECK
+
+## WORD: fortnight
+[fortnight:two_weeks] noun · B1
+  gloss: a period of two weeks
+  definition: a period of fourteen days
+  example: We’re going away for a fortnight in July.
+  tr: iki hafta
+  de: zwei Wochen  <- CHECK
+
+## WORD: fortress
+[fortress:fortified_building] noun · C1
+  gloss: a large, strongly protected building used to defend a place
+  definition: a large strong building built to keep enemies out
+  example: The old fortress stands on the hill above the town.
+  tr: kale   | alternatives: hisar
+  de: Festung   | alternatives: Burg  <- CHECK
+
+## WORD: fortunate
+[fortunate:lucky] adjective · B1
+  gloss: having good luck; favoured by chance
+  definition: having good luck or a good situation
+  example: We were fortunate to find seats at the busy station.
+  tr: şanslı   | alternatives: talihli
+  de: glücklich   | alternatives: vom Glück begünstigt  <- CHECK
+
+## WORD: fortunately
+[fortunately:luckily] adverb · A2
+  gloss: by good luck; it is a good thing that
+  definition: by good luck, in a way that is lucky
+  example: Fortunately, we found a seat on the crowded train.
+  tr: neyse ki   | alternatives: şans eseri
+  de: glücklicherweise   | alternatives: zum Glück  <- CHECK
+
+## WORD: fortune
+[fortune:wealth] noun · A2
+  gloss: a very large amount of money and possessions
+  definition: a very large amount of money and things you own
+  example: He made a fortune selling cars in the city.
+  tr: servet
+  de: Vermögen   | alternatives: Reichtum  <- CHECK
+[fortune:luck_chance] noun · A2
+  gloss: chance or luck, especially what happens to someone
+  definition: the things that happen to someone by chance
+  example: By good fortune, we found a taxi just in time.
+  tr: şans   | alternatives: talih
+  de: Glück   | alternatives: Zufall  <- CHECK
+
+## WORD: forty
+[forty:number_40] numeral · A1
+  gloss: the number 40
+  definition: the number after thirty-nine
+  example: There are forty chairs in the hall.
+  tr: kırk
+  de: vierzig  <- CHECK
+
+## WORD: forum
+[forum:discussion_place] noun · B2
+  gloss: a place or website where people discuss a subject
+  definition: a website or place where people share opinions on a topic
+  example: She asked for advice about her new job on an online forum.
+  tr: forum
+  de: Forum   | alternatives: Diskussionsforum  <- CHECK
+[forum:ancient_public_square] noun · C1
+  gloss: a public square in ancient Roman cities
+  definition: an open public area in the middle of an ancient Roman city
+  example: Crowds gathered in the forum to hear the speeches.
+  tr: forum
+  de: Forum  <- CHECK
+
+## WORD: forward
+[forward:direction_ahead] adverb · A2
+  gloss: towards the front or in the direction one is facing
+  definition: towards the front or in the direction you are facing
+  example: She took two steps forward and opened the door.
+  tr: ileri
+  de: vorwärts   | alternatives: nach vorn  <- CHECK
+
+## WORD: fossil
+[fossil:preserved_remains] noun · B1
+  gloss: the hardened remains of an ancient plant or animal in rock
+  definition: the hard remains of a very old plant or animal found in rock
+  example: The scientist found a fossil of a fish in the stone.
+  tr: fosil
+  de: Fossil  <- CHECK
+
+## WORD: foster
+[foster:encourage_development] verb · C1
+  gloss: to help something develop or grow
+  definition: to help an idea, skill, or feeling grow stronger over time
+  example: The school program aims to foster creativity in young students.
+  tr: geliştirmek   | alternatives: teşvik etmek / desteklemek
+  de: fördern   | alternatives: begünstigen  <- CHECK
+[foster:foster_child_care] verb · C1
+  gloss: to care for a child temporarily as part of a family
+  definition: to provide a child with a temporary home and family care
+  example: They decided to foster two siblings while their parents recovered.
+  tr: koruyucu aile olmak
+  de: Pflegekind aufnehmen   | alternatives: in Pflege nehmen  <- CHECK
+[foster:foster_family] adjective · C1
+  gloss: describing a family that temporarily cares for a child
+  definition: describing a household that looks after another person's child for a period
+  example: The foster family gave the young boy a safe and loving home.
+  tr: koruyucu
+  de: Pflege  <- CHECK
+
+## WORD: foul
+[foul:unpleasant_taste_smell] adjective · B2
+  gloss: extremely unpleasant, dirty, or bad-smelling
+  definition: having a very bad taste or smell, often dirty
+  example: The foul smell from the rubbish made everyone leave the room.
+  tr: iğrenç   | alternatives: pis
+  de: widerlich   | alternatives: ekelhaft / übelriechend  <- CHECK
+[foul:unfair_play] adjective · B2
+  gloss: not following the rules, especially in a sport
+  definition: against a game's rules, especially in a way that gives someone an unfair advantage
+  example: The referee gave him a yellow card for a foul tackle.
+  tr: kurallara aykırı   | alternatives: faul
+  de: regelwidrig   | alternatives: unfair  <- CHECK
+[foul:break_rules] verb · B2
+  gloss: to break a rule during a sports game
+  definition: to do something against the rules while playing a sport
+  example: The referee stopped play when I fouled the goalkeeper.
+  tr: faul yapmak   | alternatives: kural ihlali yapmak
+  de: foulen   | alternatives: ein Foul begehen  <- CHECK
+
+## WORD: found
+[found:establish_organization] verb · B2
+  gloss: to start an organization, company, or institution
+  definition: to start an organization, company, or institution
+  example: They decided to found a new charity to help local families.
+  tr: kurmak   | alternatives: tesis etmek / oluşturmak
+  de: gründen  <- CHECK
+
+## WORD: foundation
+[foundation:base_of_building] noun · B1
+  gloss: the solid base that supports a building
+  definition: the strong layer of concrete or stone beneath a building
+  example: Workers finished the foundation before the walls went up.
+  tr: temel
+  de: Fundament   | alternatives: Grundmauer  <- CHECK
+[foundation:basic_principle] noun · B1
+  gloss: the basic idea or principle something is based on
+  definition: the main idea or rule that something is built on
+  example: Trust is the foundation of any good friendship.
+  tr: temel   | alternatives: dayanak
+  de: Grundlage   | alternatives: Basis  <- CHECK
+[foundation:charity_organization] noun · B1
+  gloss: an organization that gives money for good causes
+  definition: a group that gives money to help people or good causes
+  example: The foundation gave money to build a new school.
+  tr: vakıf
+  de: Stiftung  <- CHECK
+[foundation:face_makeup] noun · B2
+  gloss: a skin-colored cosmetic applied to the face before other makeup
+  definition: a skin-colored cream or liquid worn on the face before other makeup
+  example: She chose a lighter foundation for the summer.
+  tr: fondöten
+  de: Foundation   | alternatives: Make-up / Grundierung  <- CHECK
+
+## WORD: founder
+[founder:person_who_establishes] noun · C1
+  gloss: a person who starts an organization or company
+  definition: a person who sets up a new company or group
+  example: The founder spoke at the company's anniversary dinner.
+  tr: kurucu
+  de: Gründer   | alternatives: Initiator  <- CHECK
+[founder:to_sink_or_fail] verb · C1
+  gloss: to sink or fail after problems prevent success
+  definition: to sink or completely fail because of serious problems
+  example: The company foundered after losing its biggest customer.
+  tr: batmak   | alternatives: çökmek
+  de: scheitern   | alternatives: untergehen  <- CHECK
+
+## WORD: fountain
+[fountain:water_feature] noun · B1
+  gloss: a structure that sends a jet of water into the air
+  definition: a structure that sprays water high into the air
+  example: We sat beside the fountain while the children played.
+  tr: fıskiye   | alternatives: çeşme
+  de: Springbrunnen   | alternatives: Brunnen  <- CHECK
+
+## WORD: four
+[four:number_4] numeral · A1
+  gloss: the number 4
+  definition: one more than three
+  example: There are four chairs around the table.
+  tr: dört
+  de: vier  <- CHECK
+
+## WORD: fourteen
+[fourteen:number_14] numeral · A1
+  gloss: the number 14
+  definition: the number that comes after thirteen
+  example: My little brother is fourteen years old today.
+  tr: on dört
+  de: vierzehn  <- CHECK
+
+## WORD: fourth
+[fourth:ordinal_number] adjective · A1
+  gloss: coming after the third in a series
+  definition: coming after the third in a series
+  example: She lives on the fourth floor of our building.
+  tr: dördüncü
+  de: vierte  <- CHECK
+[fourth:one_of_four_parts] noun · A2
+  gloss: one of four equal parts of something
+  definition: one of the equal parts when something is divided into 4
+  example: She cut the cake and gave me a fourth.
+  tr: çeyrek   | alternatives: dörtte bir
+  de: Viertel  <- CHECK
+
+## WORD: fox
+[fox:wild_animal] noun · A2
+  gloss: a wild animal like a small dog with a bushy tail
+  definition: a small wild animal with pointed ears and a thick tail
+  example: A fox crossed the road near our house.
+  tr: tilki
+  de: Fuchs  <- CHECK
+[fox:cunning_person] noun · B2
+  gloss: a clever person who deceives others
+  definition: a person who uses clever tricks to deceive others
+  example: Everyone trusted him, but he proved to be a fox.
+  tr: kurnaz   | alternatives: tilki
+  de: Fuchs   | alternatives: Schlitzohr  <- CHECK
+
+## WORD: fraction
+[fraction:numerical_part] noun · B1
+  gloss: a small part or amount of something
+  definition: a small part of a larger amount or whole
+  example: Only a fraction of the guests arrived before dinner.
+  tr: küçük bir kısım   | alternatives: kısım
+  de: Bruchteil   | alternatives: Anteil  <- CHECK
+
+## WORD: fracture
+[fracture:broken_bone] noun · B2
+  gloss: a crack or break in a bone
+  definition: a crack or break in a bone
+  example: The X-ray showed a small fracture in her wrist.
+  tr: kırık
+  de: Knochenbruch   | alternatives: Bruch / Fraktur  <- CHECK
+[fracture:break_bone] verb · B2
+  gloss: to break a bone or become broken
+  definition: to damage a bone so it splits, or to become split
+  example: She fractured her wrist while skating last winter.
+  tr: kırmak   | alternatives: çatlatmak / kırılmak
+  de: brechen  <- CHECK
+[fracture:deep_division] verb · C1
+  gloss: to divide a group or relationship into opposing parts
+  definition: to split a group or relationship into strongly opposed sides
+  example: The dispute threatened to fracture the party before the election.
+  tr: bölmek   | alternatives: parçalamak / ayrıştırmak
+  de: spalten   | alternatives: zerreißen  <- CHECK
+
+## WORD: fragile
+[fragile:easily_broken] adjective · B1
+  gloss: easily broken or damaged
+  definition: easily damaged or broken if handled roughly
+  example: Please pack these glasses carefully; they are fragile.
+  tr: kırılgan   | alternatives: hassas
+  de: zerbrechlich   | alternatives: empfindlich  <- CHECK
+[fragile:delicate_health] adjective · B2
+  gloss: weak and in delicate health
+  definition: physically weak and likely to become ill
+  example: After the long illness, he remained fragile for several months.
+  tr: bünyesi zayıf   | alternatives: hassas / narin
+  de: gebrechlich   | alternatives: schwach / kränklich  <- CHECK
+
+## WORD: fragment
+[fragment:small_piece] noun · B1
+  gloss: a small piece broken off from something larger
+  definition: a small piece that has broken off a larger object
+  example: A fragment of the cup was under the table.
+  tr: parça   | alternatives: kırık parça
+  de: Bruchstück   | alternatives: Stück / Splitter  <- CHECK
+[fragment:short_part_of_text] noun · B1
+  gloss: a short incomplete part of a text or conversation
+  definition: a short part of writing or speech that is not complete
+  example: The article included a fragment from her interview.
+  tr: parça   | alternatives: kesit / alıntı
+  de: Ausschnitt   | alternatives: Fragment  <- CHECK
+
+## WORD: fragrance
+[fragrance:pleasant_smell] noun · B2
+  gloss: a pleasant, sweet smell
+  definition: a sweet, enjoyable smell, often from flowers or perfume
+  example: The fragrance of fresh bread filled the kitchen.
+  tr: koku   | alternatives: hoş koku
+  de: Duft  <- CHECK
+
+## WORD: frame
+[frame:border_structure] noun · A2
+  gloss: a border or supporting structure that surrounds or holds something
+  definition: a border that surrounds a picture or holds something in place
+  example: The photo looks nice in its silver frame.
+  tr: çerçeve
+  de: Rahmen  <- CHECK
+[frame:express_or_present] verb · B2
+  gloss: to express or present an idea in a particular way
+  definition: to present an idea using particular words or from a certain point of view
+  example: The report frames the problem as a chance to improve.
+  tr: sunmak   | alternatives: ifade etmek
+  de: darstellen   | alternatives: formulieren / präsentieren  <- CHECK
+[frame:supporting_framework] noun · B1
+  gloss: the main structure that supports something, such as a building
+  definition: the main structure that holds a building or object together
+  example: Workers checked the steel frame before adding the walls.
+  tr: iskelet
+  de: Tragwerk   | alternatives: Rahmen / Gerüst  <- CHECK
+[frame:put_in_border] verb · B1
+  gloss: to put a picture or photograph inside a surrounding border
+  definition: to put a picture or photograph inside a border
+  example: We framed the old photograph and hung it upstairs.
+  tr: çerçevelemek
+  de: rahmen  <- CHECK
+
+## WORD: framework
+[framework:structure_of_system] noun · C1
+  gloss: a set of rules or ideas used as a basis for something
+  definition: a basic arrangement of principles that guides how something is planned or understood
+  example: The new policy provides a framework for future discussions.
+  tr: çerçeve
+  de: Rahmen   | alternatives: Grundlage  <- CHECK
+
+## WORD: franchise
+[franchise:business_license] noun · C1
+  gloss: the right to sell a company's products under its name
+  definition: permission to run a business using another company's name and products
+  example: The company granted him a franchise after months of talks.
+  tr: bayilik   | alternatives: franchise
+  de: Franchise   | alternatives: Lizenz  <- CHECK
+[franchise:media_series] noun · B2
+  gloss: a group of related films, games, or books under one brand
+  definition: a set of films, games, or books connected by the same name and story
+  example: The latest film brought new fans to the franchise.
+  tr: seri
+  de: Franchise   | alternatives: Filmreihe / Reihe  <- CHECK
+[franchise:voting_right] noun · C1
+  gloss: the right to vote in elections
+  definition: the legal right of citizens to choose their leaders in elections
+  example: The campaign promised to protect the franchise for all citizens.
+  tr: oy kullanma hakkı   | alternatives: seçme hakkı / oy hakkı
+  de: Wahlrecht  <- CHECK
+
+## WORD: frank
+[frank:honest_direct] adjective · B2
+  gloss: honest and direct in what you say
+  definition: saying what you really think in a clear, honest way
+  example: She was frank with me about my mistakes.
+  tr: açık sözlü   | alternatives: dürüst
+  de: offen   | alternatives: ehrlich / direkt  <- CHECK
+
+## WORD: frankly
+[frankly:honestly_speaking] adverb · B2
+  gloss: used to say what you really think, honestly
+  definition: used before a statement to show you are saying what you truly think
+  example: Frankly, I expected the meeting to be more useful.
+  tr: açıkçası   | alternatives: dürüst olmak gerekirse
+  de: ehrlich gesagt   | alternatives: offen gesagt  <- CHECK
+[frankly:openly] adverb · B2
+  gloss: in an open, direct and honest way
+  definition: in an open, direct and honest way
+  example: She spoke frankly about her worries with her manager.
+  tr: açıkça   | alternatives: dürüstçe
+  de: offen  <- CHECK
+
+## WORD: frantically
+[frantically:in_panic] adverb · B2
+  gloss: in a hurried, uncontrolled way because of worry or desperation
+  definition: in a wild, hurried way because of fear or worry
+  example: She searched frantically for her passport before the flight.
+  tr: telaşla   | alternatives: panik içinde / çılgınca
+  de: panisch   | alternatives: hektisch / verzweifelt  <- CHECK
+
+## WORD: fraternity
+[fraternity:student_society] noun · C1
+  gloss: a social organization of male students at a university
+  definition: a university group for male students that holds social events
+  example: He joined a fraternity during his first year at university.
+  tr: erkek öğrenci kulübü   | alternatives: erkek öğrenci derneği
+  de: Studentenverbindung  <- CHECK
+[fraternity:brotherhood] noun · C1
+  gloss: a group of people sharing a common interest or bond
+  definition: a group of people joined by shared interests or a common bond
+  example: The two writers formed a small fraternity of like-minded artists.
+  tr: topluluk   | alternatives: kardeşlik / birlik
+  de: Gemeinschaft   | alternatives: Bruderschaft  <- CHECK
+
+## WORD: fraud
+[fraud:deception_crime] noun · B2
+  gloss: the crime of deceiving people to get money
+  definition: the crime of tricking people to get their money
+  example: He was arrested for fraud after cheating many old customers.
+  tr: dolandırıcılık   | alternatives: sahtekârlık
+  de: Betrug  <- CHECK
+[fraud:impostor] noun · B2
+  gloss: a person who pretends to be someone else
+  definition: a person who lies about who they really are
+  example: The police caught the fraud who claimed to be a doctor.
+  tr: sahtekâr   | alternatives: dolandırıcı
+  de: Betrüger   | alternatives: Hochstapler  <- CHECK
+
+## WORD: freak
+[freak:odd_person] noun · C1
+  gloss: a person who is strange or unusual
+  definition: a person whose behavior or appearance seems very different from what is usual
+  example: At school, she felt like a freak for enjoying old-fashioned music.
+  tr: tuhaf tip   | alternatives: tuhaf kimse
+  de: Sonderling   | alternatives: Außenseiter  <- CHECK
+[freak:enthusiast] noun · B2
+  gloss: a person very enthusiastic about a particular thing
+  definition: a person who is extremely interested in one activity or subject
+  example: My brother is a fitness freak who runs every single morning.
+  tr: meraklı   | alternatives: tutkun
+  de: Enthusiast   | alternatives: Freak / Fanatiker  <- CHECK
+
+## WORD: free
+[free:costing_nothing] adjective · A1
+  gloss: costing no money; available without payment
+  definition: costing no money; you do not have to pay
+  example: The museum is free for children under ten.
+  tr: ücretsiz   | alternatives: bedava
+  de: kostenlos   | alternatives: gratis / umsonst  <- CHECK
+[free:unrestricted] adjective · A2
+  gloss: able to act or choose without being controlled
+  definition: able to make your own choices without someone controlling you
+  example: After leaving the strict school, she felt free to choose.
+  tr: özgür   | alternatives: serbest
+  de: frei  <- CHECK
+[free:available_not_busy] adjective · A2
+  gloss: not busy or occupied; available
+  definition: not busy or occupied; available
+  example: Are you free this evening to watch a film?
+  tr: müsait   | alternatives: boş
+  de: frei   | alternatives: verfügbar  <- CHECK
+[free:release] verb · B2
+  gloss: to let someone or something go; set loose
+  definition: to allow someone or something to leave a place or stop being controlled
+  example: The rescue team freed the trapped hikers before nightfall.
+  tr: serbest bırakmak
+  de: befreien   | alternatives: freilassen  <- CHECK
+
+## WORD: freedom
+[freedom:liberty] noun · A2
+  gloss: the state of being free to act and live as you choose
+  definition: the right to make your own choices and live your own way
+  example: The new law gave people more freedom to travel.
+  tr: özgürlük   | alternatives: serbestlik
+  de: Freiheit  <- CHECK
+
+## WORD: freely
+[freely:without_restriction] adverb · B1
+  gloss: without limits or control; as one wishes
+  definition: without limits or control, as one wishes
+  example: You can walk freely around the garden after lunch.
+  tr: serbestçe   | alternatives: özgürce
+  de: frei   | alternatives: ungehindert / nach Belieben  <- CHECK
+
+## WORD: freeway
+[freeway:major_road] noun · A2
+  gloss: a wide road for fast traffic with no stopping
+  definition: a wide road for fast traffic, where cars do not stop
+  example: We took the freeway to reach the city before noon.
+  tr: otoyol   | alternatives: otoban
+  de: Autobahn   | alternatives: Schnellstraße  <- CHECK
+
+## WORD: freeze
+[freeze:turn_to_ice] verb · A2
+  gloss: to become ice or make a liquid become ice
+  definition: to become ice, or make a liquid become ice
+  example: The pond may freeze tonight, so stay off it.
+  tr: donmak
+  de: gefrieren   | alternatives: einfrieren  <- CHECK
+[freeze:preserve_food] verb · A2
+  gloss: to keep food by storing it at a very low temperature
+  definition: to keep food good for a long time by making it very cold
+  example: We freeze extra fruit so we can eat it in winter.
+  tr: dondurmak
+  de: einfrieren  <- CHECK
+[freeze:stop_moving] verb · B1
+  gloss: to stop moving or operating suddenly, usually for a short time
+  definition: to suddenly stop moving or working for a short time
+  example: The deer froze when it heard a noise in the trees.
+  tr: donakalmak   | alternatives: hareketsiz kalmak
+  de: erstarren   | alternatives: innehalten  <- CHECK
+
+## WORD: freezer
+[freezer:frozen_food_appliance] noun · B1
+  gloss: an electric appliance that keeps food frozen
+  definition: an electric kitchen machine that keeps food very cold and hard like ice
+  example: Put the ice cream in the freezer before it melts.
+  tr: dondurucu   | alternatives: derin dondurucu
+  de: Gefrierschrank  <- CHECK
+
+## WORD: freezing
+[freezing:extremely_cold] adjective · B1
+  gloss: extremely cold
+  definition: so cold that being outside feels very uncomfortable
+  example: Take a warm coat because it's freezing outside today.
+  tr: dondurucu   | alternatives: çok soğuk
+  de: eiskalt  <- CHECK
+[freezing:below_zero] adjective · B1
+  gloss: at or below the temperature at which water turns to ice
+  definition: at zero degrees Celsius or colder
+  example: The forecast says it will be freezing tonight, so cover the plants.
+  tr: sıfırın altında
+  de: frostig  <- CHECK
+
+## WORD: freight
+[freight:cargo_goods] noun · C1
+  gloss: goods carried by ship, train, truck, or plane
+  definition: goods moved in large amounts by ship, train, truck, or plane
+  example: The train carries freight across the country every night.
+  tr: yük   | alternatives: kargo
+  de: Fracht   | alternatives: Ladung  <- CHECK
+[freight:transport_cost] noun · C1
+  gloss: the cost of transporting goods
+  definition: the money charged for moving goods from one place to another
+  example: The supplier included freight in the final invoice.
+  tr: taşıma ücreti   | alternatives: navlun / nakliye ücreti
+  de: Frachtkosten   | alternatives: Transportkosten  <- CHECK
+
+## WORD: frequency
+[frequency:rate_of_occurrence] noun · B1
+  gloss: the rate at which something happens or is repeated
+  definition: how often something happens or is repeated
+  example: The radio station increased the frequency of its weather reports.
+  tr: sıklık
+  de: Häufigkeit   | alternatives: Frequenz  <- CHECK
+
+## WORD: frequent
+[frequent:happening_often] adjective · B1
+  gloss: happening often or many times
+  definition: happening many times over a period of time
+  example: Frequent buses make it easy to travel without a car.
+  tr: sık
+  de: häufig   | alternatives: oft  <- CHECK
+
+## WORD: frequently
+[frequently:often] adverb · B1
+  gloss: many times; happening often
+  definition: many times, again and again over a period
+  example: She frequently visits her grandmother on weekends.
+  tr: sık sık   | alternatives: sıklıkla
+  de: häufig   | alternatives: oft  <- CHECK
+
+## WORD: fresh
+[fresh:recently_made] adjective · A2
+  gloss: recently made, picked, or prepared; not old or stale
+  definition: recently made, picked, or prepared, not old or stale
+  example: She bought some fresh bread from the bakery this morning.
+  tr: taze
+  de: frisch  <- CHECK
+[fresh:new_and_different] adjective · B1
+  gloss: new or different from what existed before
+  definition: different from what people have used or done before
+  example: The team tried a fresh approach to solve the problem.
+  tr: yeni   | alternatives: farklı
+  de: neu   | alternatives: frisch  <- CHECK
+[fresh:clean_and_rested] adjective · B1
+  gloss: clean, cool, or full of energy after resting
+  definition: clean, cool, or full of energy after resting
+  example: After a good night's sleep, I felt fresh again.
+  tr: dinç   | alternatives: zinde
+  de: erholt   | alternatives: erfrischt / ausgeruht  <- CHECK
+[fresh:low_salt] adjective · B1
+  gloss: containing little or no salt, especially of water
+  definition: containing little or no salt, especially of water
+  example: Some fish live in fresh water, not in the sea.
+  tr: tatlı
+  de: salzarm   | alternatives: süß / Süßwasser-  <- CHECK
+
+## WORD: freshly
+[freshly:recently] adverb · B2
+  gloss: very recently; just a short time ago
+  definition: only a very short time ago
+  example: The bread was freshly baked when we arrived at the shop.
+  tr: taze   | alternatives: yeni / az önce
+  de: frisch   | alternatives: gerade erst  <- CHECK
+
+## WORD: freshman
+[freshman:first_year_student] noun · B1
+  gloss: a student in the first year of high school or college
+  definition: a student in the first year of high school or college
+  example: The freshman got lost on his first day at college.
+  tr: birinci sınıf öğrencisi
+  de: Erstsemester   | alternatives: Studienanfänger  <- CHECK
+
+## WORD: freshwater
+[freshwater:water_without_salt] adjective · C1
+  gloss: containing little or no salt, or referring to such water
+  definition: containing little or no salt, unlike the sea
+  example: Many kinds of fish live only in freshwater lakes and rivers.
+  tr: tatlı su
+  de: Süßwasser  <- CHECK
+
+## WORD: friction
+[friction:physical_friction] noun · C1
+  gloss: resistance when two surfaces move against each other
+  definition: the force that makes it hard for surfaces to slide over each other
+  example: Oil reduces friction between the moving parts of the engine.
+  tr: sürtünme
+  de: Reibung  <- CHECK
+[friction:disagreement] noun · B2
+  gloss: tension or disagreement between people or groups
+  definition: a strained relationship caused by people having different views
+  example: There was friction between the teams during the contract talks.
+  tr: sürtüşme   | alternatives: anlaşmazlık / gerginlik
+  de: Spannungen   | alternatives: Reibung / Konflikte  <- CHECK
+
+## WORD: fridge
+[fridge:refrigerator] noun · A2
+  gloss: an appliance that keeps food and drinks cold
+  definition: a machine in the kitchen that keeps food cold
+  example: Put the milk in the fridge before it gets warm.
+  tr: buzdolabı
+  de: Kühlschrank  <- CHECK
+
+## WORD: fried
+[fried:cooked_in_oil] adjective · A2
+  gloss: cooked in hot oil or fat
+  definition: cooked in hot oil until it is brown and crisp
+  example: We ate fried chicken with rice for dinner.
+  tr: kızarmış
+  de: gebraten   | alternatives: frittiert  <- CHECK
+
+## WORD: friend
+[friend:close_person] noun · A1
+  gloss: a person you know well and like
+  definition: a person you know well and enjoy spending time with
+  example: My friend is coming over for dinner tonight.
+  tr: arkadaş   | alternatives: dost
+  de: Freund   | alternatives: Freundin  <- CHECK
+
+## WORD: friendliness
+[friendliness:kind_attitude] noun · B1
+  gloss: the quality of being kind and pleasant to others
+  definition: the quality of being kind and pleasant towards other people
+  example: Her friendliness made everyone feel welcome at the party.
+  tr: cana yakınlık   | alternatives: güler yüzlülük / samimiyet
+  de: Freundlichkeit   | alternatives: Herzlichkeit  <- CHECK
+
+## WORD: friendly
+[friendly:kind_pleasant] adjective · A2
+  gloss: kind and pleasant to other people
+  definition: kind and pleasant when dealing with other people
+  example: The friendly shop assistant helped me find the right size.
+  tr: cana yakın   | alternatives: sevecen / güler yüzlü / dostça
+  de: freundlich   | alternatives: nett  <- CHECK
+[friendly:not_hostile] adjective · B2
+  gloss: not showing hostility; on good terms with someone
+  definition: showing that you are not against someone and have peaceful relations
+  example: Despite their past disagreement, the two teams remained friendly.
+  tr: dostane   | alternatives: dostça / arkadaşça
+  de: freundlich   | alternatives: freundschaftlich  <- CHECK
+
+## WORD: friendship
+[friendship:relationship_between_friends] noun · A2
+  gloss: the relationship between people who are friends
+  definition: a close relationship between people who trust and support each other
+  example: Their friendship started when they were in primary school.
+  tr: arkadaşlık
+  de: Freundschaft  <- CHECK
+
+## WORD: frigate
+[frigate:naval_warship] noun · B2
+  gloss: a fast naval warship used for escorting other ships
+  definition: a fast military ship that protects other ships at sea
+  example: The frigate escorted the supply ships through dangerous waters.
+  tr: fırkateyn
+  de: Fregatte  <- CHECK
+
+## WORD: fright
+[fright:sudden_fear] noun · B1
+  gloss: a sudden strong feeling of fear
+  definition: a sudden strong feeling of being very afraid
+  example: She jumped back in fright when the door banged shut.
+  tr: korku   | alternatives: dehşet / ürküntü
+  de: Schreck   | alternatives: Angst  <- CHECK
+
+## WORD: frighten
+[frighten:make_afraid] verb · A2
+  gloss: to make someone feel afraid
+  definition: to make someone feel fear
+  example: The loud noise frightened the dog.
+  tr: korkutmak   | alternatives: ürkütmek
+  de: erschrecken   | alternatives: Angst machen  <- CHECK
+
+## WORD: frightened
+[frightened:feeling_afraid] adjective · A2
+  gloss: feeling afraid or scared
+  definition: feeling afraid or worried about something
+  example: She was frightened when she heard a loud noise.
+  tr: korkmuş
+  de: verängstigt   | alternatives: ängstlich / erschrocken  <- CHECK
+
+## WORD: frightening
+[frightening:scary] adjective · A2
+  gloss: making you feel afraid or scared
+  definition: making you feel that something bad may happen
+  example: The noise outside was frightening, so we stayed inside.
+  tr: korkutucu
+  de: beängstigend   | alternatives: erschreckend / furchterregend  <- CHECK
+
+## WORD: fringe
+[fringe:decorative_edge] noun · C1
+  gloss: a row of hanging threads or strips along an edge
+  definition: a decorative border of loose threads hanging from cloth or material
+  example: The scarf had a long fringe that moved gently in the wind.
+  tr: saçak
+  de: Fransen  <- CHECK
+[fringe:hair_bangs] noun · B1
+  gloss: hair cut short and hanging over the forehead
+  definition: hair that is cut short and hangs down over the forehead
+  example: She asked the hairdresser to cut her fringe a little shorter.
+  tr: kâkül   | alternatives: perçem
+  de: Pony  <- CHECK
+[fringe:outer_edge] noun · C1
+  gloss: the outer or less important edge of an area or group
+  definition: the outer edge of an area or group, often less important
+  example: These artists work on the fringe of the mainstream music scene.
+  tr: kenar   | alternatives: kıyı
+  de: Rand   | alternatives: Randbereich / Peripherie  <- CHECK
+
+## WORD: frog
+[frog:amphibian] noun · A1
+  gloss: a small green or brown animal that lives near water and jumps
+  definition: a small green or brown animal that jumps and lives near water
+  example: A frog jumped into the pond near our house.
+  tr: kurbağa
+  de: Frosch  <- CHECK
+
+## WORD: from
+[from:origin_source] preposition · A1
+  gloss: showing where something starts or the source it comes from
+  definition: showing the place or person that something comes out of
+  example: This postcard is from my cousin in Canada.
+  tr: -den   | alternatives: -dan
+  de: von  <- CHECK
+[from:starting_time] preposition · A1
+  gloss: showing when a period or activity begins
+  definition: used to show when something starts
+  example: The shop is open from nine in the morning.
+  tr: -den itibaren
+  de: ab   | alternatives: von  <- CHECK
+
+## WORD: front
+[front:forward_part] noun · A2
+  gloss: the part of something that faces forward or is most visible
+  definition: the part of something that faces forward or is most visible
+  example: There is a small scratch on the front of my phone.
+  tr: ön   | alternatives: ön taraf
+  de: Vorderseite   | alternatives: Front  <- CHECK
+[front:at_the_forward_part] adjective · A1
+  gloss: situated at or directed toward the forward part
+  definition: at the part that faces forward
+  example: Please sit in the front seat of the car.
+  tr: ön
+  de: vorn   | alternatives: vorder- / vorderer  <- CHECK
+[front:building_face] noun · A2
+  gloss: the side of a building that faces the street
+  definition: the side of a building that faces the street
+  example: They painted the front of the shop bright yellow.
+  tr: ön cephe   | alternatives: ön yüz
+  de: Fassade   | alternatives: Vorderseite  <- CHECK
+[front:war_front_line] noun · B1
+  gloss: the area where fighting is happening in a war
+  definition: the place where opposing armies are fighting
+  example: Supplies were sent to the front before winter.
+  tr: cephe   | alternatives: savaş cephesi
+  de: Front  <- CHECK
+
+## WORD: frontier
+[frontier:border_between_countries] noun · B2
+  gloss: a border between countries, often separating settled land from wilderness
+  definition: a line separating one country from another, often near wild land
+  example: We crossed the frontier after showing our passports.
+  tr: sınır   | alternatives: hudut
+  de: Grenze   | alternatives: Landesgrenze  <- CHECK
+[frontier:limit_of_knowledge] noun · B2
+  gloss: the newest or outermost area of knowledge or activity being explored
+  definition: the newest area of knowledge or activity being explored
+  example: Researchers are working at the frontier of artificial intelligence.
+  tr: sınır   | alternatives: öncü alan
+  de: Grenzbereich  <- CHECK
+
+## WORD: frost
+[frost:ice_crystals] noun · B1
+  gloss: a thin white layer of ice that forms on cold surfaces
+  definition: a thin white layer of ice on cold surfaces
+  example: The grass was covered with frost this morning.
+  tr: kırağı   | alternatives: don
+  de: Reif   | alternatives: Raureif  <- CHECK
+[frost:cold_weather] noun · B1
+  gloss: a period of weather when the temperature falls below freezing
+  definition: a period of very cold weather when temperatures are below freezing
+  example: The frost arrived early, so we covered the garden plants.
+  tr: don
+  de: Frost  <- CHECK
+
+## WORD: frown
+[frown:disapproving_expression] verb · B1
+  gloss: to draw your eyebrows together to show displeasure, anger, or worry
+  definition: to move your eyebrows down and together because you are unhappy or worried
+  example: She frowned when she saw the mess in the kitchen.
+  tr: kaşlarını çatmak
+  de: die Stirn runzeln   | alternatives: missbilligend schauen  <- CHECK
+[frown:disapproving_look] noun · B2
+  gloss: an expression with lowered eyebrows showing anger or worry
+  definition: a look that shows you are displeased or worried
+  example: She gave a frown when she saw the messy room.
+  tr: kaş çatma
+  de: Stirnrunzeln   | alternatives: finsterer Blick  <- CHECK
+
+## WORD: frozen
+[frozen:turned_to_ice] adjective · A2
+  gloss: turned to ice or kept very cold for preservation
+  definition: kept at a very low temperature and hard like ice
+  example: We bought frozen peas and fish for dinner tonight.
+  tr: dondurulmuş   | alternatives: donmuş
+  de: gefroren   | alternatives: tiefgekühlt  <- CHECK
+[frozen:unable_to_move] adjective · B1
+  gloss: unable to move or act, often because of fear or shock
+  definition: unable to move because of strong fear or surprise
+  example: She stood frozen when she saw the huge dog.
+  tr: donakalmış   | alternatives: hareketsiz / kaskatı kesilmiş
+  de: erstarrt   | alternatives: wie erstarrt  <- CHECK
+[frozen:not_changed] adjective · B2
+  gloss: kept at a fixed level and not allowed to change
+  definition: kept at the same level, with no changes permitted
+  example: The council kept the rent frozen for another year.
+  tr: sabit   | alternatives: dondurulmuş
+  de: eingefroren   | alternatives: festgeschrieben  <- CHECK
+
+## WORD: frugal
+[frugal:spending_little] adjective · B2
+  gloss: careful with money or resources; avoiding unnecessary spending
+  definition: using money or supplies wisely and not wasting them
+  example: She's frugal, so she compares prices before buying groceries.
+  tr: tutumlu
+  de: sparsam   | alternatives: wirtschaftlich  <- CHECK
+[frugal:simple_cheap] adjective · B2
+  gloss: simple and inexpensive
+  definition: plain and not costing much
+  example: We enjoyed a frugal lunch of bread and soup.
+  tr: sade   | alternatives: ucuz
+  de: einfach   | alternatives: bescheiden  <- CHECK
+
+## WORD: fruit
+[fruit:edible_produce] noun · A1
+  gloss: the sweet part of a plant that people eat
+  definition: a sweet part of a plant that people eat
+  example: She packed fruit for lunch at school.
+  tr: meyve
+  de: Obst   | alternatives: Frucht  <- CHECK
+[fruit:result_outcome] noun · B2
+  gloss: the result or reward of work or effort
+  definition: a good result that comes from hard work
+  example: Years of careful research finally bore fruit.
+  tr: meyve   | alternatives: ürün / sonuç
+  de: Frucht   | alternatives: Früchte / Ergebnis / Ertrag  <- CHECK
+
+## WORD: frustrate
+[frustrate:hinder_efforts] verb · C1
+  gloss: to prevent a plan, effort, or process from succeeding
+  definition: to stop a plan or effort from succeeding
+  example: Bad weather frustrated our plans for a picnic.
+  tr: engellemek   | alternatives: sekteye uğratmak
+  de: vereiteln   | alternatives: durchkreuzen  <- CHECK
+[frustrate:make_annoyed] verb · B2
+  gloss: to make someone feel annoyed or disappointed
+  definition: to make someone feel annoyed or disappointed
+  example: The slow internet connection frustrated everyone in the office.
+  tr: sinirlendirmek   | alternatives: hayal kırıklığına uğratmak / canını sıkmak
+  de: frustrieren   | alternatives: verärgern  <- CHECK
+
+## WORD: frustrated
+[frustrated:annoyed_impatient] adjective · B1
+  gloss: feeling annoyed or upset because you cannot do or achieve what you want
+  definition: feeling upset because something is difficult or not going as you hoped
+  example: She felt frustrated when the bus was late again.
+  tr: hayal kırıklığına uğramış   | alternatives: hüsrana uğramış / sinirli
+  de: frustriert   | alternatives: genervt / verärgert  <- CHECK

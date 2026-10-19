@@ -1,0 +1,679 @@
+## WORD: worried
+[worried:anxious] adjective · A2
+  gloss: feeling anxious or unhappy because you think about problems
+  definition: feeling anxious or unhappy about a problem
+  example: She felt worried about her exam results.
+  tr: endişeli   | alternatives: kaygılı
+  de: besorgt   | alternatives: beunruhigt / ängstlich  <- CHECK
+
+## WORD: worry
+[worry:feel_anxious] verb · A2
+  gloss: to feel anxious or troubled about something
+  definition: to feel nervous because something bad may happen
+  example: I worry about my exams when they are near.
+  tr: endişelenmek   | alternatives: kaygılanmak / merak etmek
+  de: sich sorgen   | alternatives: sich Sorgen machen / sich ängstigen  <- CHECK
+[worry:cause_anxiety] verb · B1
+  gloss: to make someone feel anxious or troubled
+  definition: to make someone feel nervous or unhappy about what may happen
+  example: The sudden drop in sales worried the shop owner.
+  tr: endişelendirmek   | alternatives: kaygılandırmak
+  de: beunruhigen  <- CHECK
+[worry:anxiety] noun · B1
+  gloss: a feeling of being anxious or troubled
+  definition: a bad feeling because you think something may go wrong
+  example: Her worry kept her awake before the test.
+  tr: endişe   | alternatives: kaygı
+  de: Sorge   | alternatives: Besorgnis / Unruhe  <- CHECK
+
+## WORD: worrying
+[worrying:causing_anxiety] adjective · B2
+  gloss: making you feel anxious or afraid
+  definition: making you feel that something bad may happen
+  example: The sudden drop in sales was worrying for everyone.
+  tr: endişe verici   | alternatives: kaygı verici
+  de: besorgniserregend   | alternatives: beunruhigend  <- CHECK
+
+## WORD: worse
+[worse:less_good] adjective · A2
+  gloss: of lower quality or in a more unpleasant condition than something else
+  definition: of lower quality or more unpleasant than something else
+  example: The weather today is worse than it was yesterday.
+  tr: daha kötü
+  de: schlechter  <- CHECK
+
+## WORD: worsen
+[worsen:make_worse] verb · B2
+  gloss: to become worse or make something worse
+  definition: to make a problem or condition more serious
+  example: Heavy rain could worsen the flooding in nearby streets.
+  tr: kötüleştirmek   | alternatives: ağırlaştırmak
+  de: verschlimmern   | alternatives: verschlechtern  <- CHECK
+
+## WORD: worship
+[worship:religious_devotion] noun · B2
+  gloss: respect and devotion shown to a god or gods
+  definition: the respect and love that people show to a god
+  example: The villagers gather here for worship every Sunday morning.
+  tr: ibadet   | alternatives: tapınma / kulluk
+  de: Anbetung   | alternatives: Gottesdienst  <- CHECK
+[worship:admiration] noun · B2
+  gloss: strong admiration for a person or thing
+  definition: a feeling of great respect and admiration for someone
+  example: Her worship of the famous singer was obvious to everyone.
+  tr: hayranlık
+  de: Bewunderung   | alternatives: Verehrung  <- CHECK
+
+## WORD: worst
+[worst:superlative_bad] adjective · A2
+  gloss: worse than all others in quality, condition, or seriousness
+  definition: of the lowest quality or in the poorest condition compared with others
+  example: That was the worst meal I've had this year.
+  tr: en kötü
+  de: schlechteste   | alternatives: schlimmste / übelste  <- CHECK
+[worst:most_severe] noun · B1
+  gloss: the most serious or unpleasant part of something
+  definition: the most serious or unpleasant part of a situation
+  example: The worst of the storm passed before midnight.
+  tr: en kötüsü   | alternatives: en kötü
+  de: Schlimmste  <- CHECK
+
+## WORD: worth
+[worth:value_in_money] adjective · B1
+  gloss: having a particular value in money
+  definition: having a particular price or value in money
+  example: This old painting is worth a lot of money.
+  tr: değerinde
+  de: wert  <- CHECK
+
+## WORD: worthless
+[worthless:no_value] adjective · B2
+  gloss: having no value or worth, especially of money
+  definition: having no value at all, especially in monetary terms
+  example: The old coins turned out to be completely worthless.
+  tr: değersiz   | alternatives: kıymetsiz
+  de: wertlos  <- CHECK
+[worthless:useless_person] adjective · B2
+  gloss: not useful or helpful; good for nothing
+  definition: not able to help or do anything useful
+  example: He felt worthless when nobody asked for his help.
+  tr: işe yaramaz   | alternatives: değersiz
+  de: nutzlos   | alternatives: wertlos  <- CHECK
+
+## WORD: worthwhile
+[worthwhile:worth_the_effort] adjective · B1
+  gloss: important or useful enough to justify the time, effort, or money spent
+  definition: useful enough to make the time or work seem reasonable
+  example: The course was worthwhile, even though it took six months.
+  tr: zahmetine değer   | alternatives: yararlı / faydalı
+  de: lohnenswert  <- CHECK
+
+## WORD: worthy
+[worthy:deserving] adjective · B1
+  gloss: deserving respect or recognition because of good qualities or actions
+  definition: good enough to earn respect or praise
+  example: She was a worthy opponent, and we enjoyed the match.
+  tr: değerli   | alternatives: saygıdeğer / layık
+  de: würdig   | alternatives: achtbar / respektabel  <- CHECK
+
+## WORD: would
+[would:hypothetical_or_polite_use] modal · A1
+  gloss: used for conditional or imagined results and polite requests or offers
+  definition: used to talk about an imagined situation or to ask politely
+  example: Would you like some tea with your cake?
+  tr: …-erdi   | alternatives: ister misiniz
+  de: würde  <- CHECK
+[would:past_habit] modal · A2
+  gloss: used for repeated actions or typical behavior in the past
+  definition: for describing actions someone did regularly in the past
+  example: Every summer, we would visit my grandparents by the sea.
+  tr: …-erdi
+  de: pflegen zu   | alternatives: früher  <- CHECK
+[would:future_from_past] modal · B1
+  gloss: used for an event that was future from a past viewpoint
+  definition: used to talk about something happening after a past moment
+  example: She said she would call me the next day.
+  tr: -eceğini   | alternatives: -ecekti
+  de: würde  <- CHECK
+
+## WORD: wound
+[wound:injury] noun · B1
+  gloss: damage to the body, especially a cut or hole
+  definition: damage to the body, especially a cut or hole
+  example: The nurse cleaned the wound on his leg carefully.
+  tr: yara
+  de: Wunde   | alternatives: Verletzung  <- CHECK
+[wound:injure] verb · B2
+  gloss: to physically harm someone, especially with a weapon
+  definition: to physically harm someone, especially with a weapon
+  example: The soldier was wounded in the leg during the battle.
+  tr: yaralamak
+  de: verletzen   | alternatives: verwunden  <- CHECK
+[wound:emotional_hurt] noun · B2
+  gloss: emotional pain or damage to feelings
+  definition: a feeling of deep sadness or hurt caused by someone's words or actions
+  example: Her unkind remark left a deep wound that took years to heal.
+  tr: yara   | alternatives: incinme
+  de: Wunde   | alternatives: Verletzung / Kränkung  <- CHECK
+
+## WORD: wrap
+[wrap:cover_around] verb · B1
+  gloss: to cover something by folding or winding material around it
+  definition: to cover something by folding or winding material around it
+  example: She used paper to wrap the gift for her friend.
+  tr: sarmak   | alternatives: kaplamak
+  de: einwickeln   | alternatives: verpacken  <- CHECK
+[wrap:covering_material] noun · B1
+  gloss: material used to cover or protect something by wrapping it
+  definition: thin material used to cover and protect food or other things
+  example: Please put the leftovers in plastic wrap before they dry out.
+  tr: ambalaj   | alternatives: streç film / sargı
+  de: Folie   | alternatives: Verpackungsmaterial  <- CHECK
+[wrap:clothing_item] noun · B2
+  gloss: a piece of clothing worn around the shoulders
+  definition: a piece of clothing worn around the shoulders
+  example: She put a warm wrap over her dress before going out.
+  tr: şal
+  de: Schultertuch   | alternatives: Stola  <- CHECK
+[wrap:rolled_sandwich] noun · B1
+  gloss: a sandwich filling rolled inside thin flatbread
+  definition: a light meal with meat or vegetables rolled in thin bread
+  example: I ordered a chicken wrap for lunch.
+  tr: dürüm
+  de: Wrap  <- CHECK
+
+## WORD: wrapping
+[wrapping:covering_material] noun · B1
+  gloss: paper or material used to cover or protect something
+  definition: paper or material used to cover or protect something
+  example: She tore off the wrapping to see what was inside.
+  tr: ambalaj   | alternatives: sargı
+  de: Verpackung  <- CHECK
+
+## WORD: wreck
+[wreck:destroyed_vehicle] noun · B2
+  gloss: a vehicle or ship that has been badly damaged
+  definition: a car, ship or plane that is badly damaged or destroyed
+  example: Divers explored the wreck of a ship on the sea floor.
+  tr: enkaz   | alternatives: batık
+  de: Wrack  <- CHECK
+
+## WORD: wrestle
+[wrestle:fight_hold] verb · B1
+  gloss: to fight by holding and pushing someone
+  definition: to fight someone by holding and pushing them
+  example: The two boys began to wrestle on the grass.
+  tr: güreşmek   | alternatives: boğuşmak
+  de: ringen   | alternatives: raufen  <- CHECK
+[wrestle:struggle_problem] verb · B2
+  gloss: to try hard to deal with a difficult problem
+  definition: to try hard to solve or manage something difficult
+  example: She wrestled with the budget late into the night.
+  tr: boğuşmak   | alternatives: uğraşmak
+  de: ringen   | alternatives: sich abmühen  <- CHECK
+
+## WORD: wrestling
+[wrestling:combat_sport] noun · B1
+  gloss: a sport in which people try to hold or throw an opponent
+  definition: a sport where two people try to control each other using holds
+  example: Wrestling is popular at my school, so I joined the team.
+  tr: güreş
+  de: Ringen  <- CHECK
+
+## WORD: wrinkle
+[wrinkle:crease] noun · B1
+  gloss: a small line or fold in skin, cloth, or paper
+  definition: a thin line in skin or on a surface, made by bending or folding
+  example: She ironed the shirt to remove a wrinkle.
+  tr: kırışıklık   | alternatives: kırışık
+  de: Falte   | alternatives: Knitterfalte  <- CHECK
+[wrinkle:complication] noun · B2
+  gloss: a small difficulty or unexpected problem in a plan
+  definition: a small unexpected problem that makes a plan harder
+  example: We hit a wrinkle when the delivery arrived late.
+  tr: aksilik   | alternatives: pürüz / sorun
+  de: Problem   | alternatives: Schwierigkeit  <- CHECK
+[wrinkle:make_creases] verb · B1
+  gloss: to form or cause small folds or lines in something
+  definition: to make small lines or folds appear in a smooth surface
+  example: Her nose wrinkled when she smelled the old cheese.
+  tr: buruşmak   | alternatives: kırıştırmak / kırışmak
+  de: runzeln   | alternatives: falten  <- CHECK
+
+## WORD: wrist
+[wrist:body_joint] noun · A2
+  gloss: the joint between the hand and the arm
+  definition: the joint where your hand joins your arm
+  example: She wears a silver watch on her left wrist.
+  tr: bilek
+  de: Handgelenk  <- CHECK
+
+## WORD: wristwatch
+[wristwatch:wristwatch] noun · A2
+  gloss: a small timepiece worn on the wrist
+  definition: a small device worn around the lower part of an arm to show the time
+  example: He looked at his wristwatch and hurried to the station.
+  tr: kol saati
+  de: Armbanduhr  <- CHECK
+
+## WORD: write
+[write:put_words_on_paper] verb · A1
+  gloss: to make letters or words on paper or a screen
+  definition: to make letters or words on paper or a screen
+  example: Please write your name at the top of the page.
+  tr: yazmak
+  de: schreiben  <- CHECK
+[write:compose_text] verb · A2
+  gloss: to create a book, song, or article
+  definition: to create a story, song, or article using words
+  example: She hopes to write a song for the school show.
+  tr: yazmak
+  de: schreiben   | alternatives: verfassen  <- CHECK
+
+## WORD: writer
+[writer:author] noun · A1
+  gloss: a person who writes books, stories or articles
+  definition: a person who makes books, stories or articles
+  example: The writer told a funny story about a cat.
+  tr: yazar
+  de: Autor   | alternatives: Schriftsteller  <- CHECK
+
+## WORD: writing
+[writing:activity_of_writing] noun · A2
+  gloss: the activity or skill of putting words on paper or screen
+  definition: the activity of putting words on paper or a screen
+  example: Her writing has improved a lot this year.
+  tr: yazma   | alternatives: yazı yazma
+  de: Schreiben  <- CHECK
+[writing:written_text] noun · A2
+  gloss: words that have been written or printed
+  definition: words on a page or screen that someone has put there
+  example: Please read the writing on this sign before entering.
+  tr: yazı   | alternatives: metin
+  de: Schrift   | alternatives: Text  <- CHECK
+[writing:author_works] noun · B2
+  gloss: the books, articles, etc. produced by an author
+  definition: the books, articles and other texts that an author produces
+  example: Her later writing explores themes of memory and loss.
+  tr: eserler   | alternatives: eser
+  de: Werk   | alternatives: Schriften  <- CHECK
+
+## WORD: written
+[written:in_text_form] adjective · B1
+  gloss: expressed in words on paper or screen, not spoken
+  definition: put down using letters and words, not spoken aloud
+  example: Please send me a written report by Friday morning.
+  tr: yazılı
+  de: schriftlich  <- CHECK
+
+## WORD: wrong
+[wrong:incorrect] adjective · A1
+  gloss: not correct or true
+  definition: not correct or true
+  example: Your answer is wrong, so please try again.
+  tr: yanlış   | alternatives: hatalı
+  de: falsch  <- CHECK
+[wrong:immoral] adjective · B1
+  gloss: morally bad or not acceptable
+  definition: not good or acceptable according to most people's moral beliefs
+  example: Stealing from a friend is simply wrong.
+  tr: yanlış   | alternatives: kötü / ahlaksız
+  de: falsch   | alternatives: unmoralisch  <- CHECK
+[wrong:incorrectly] adverb · A2
+  gloss: in a way that is not correct
+  definition: in a way that is not correct
+  example: I spelled your name wrong on the form.
+  tr: yanlış   | alternatives: yanlış bir şekilde
+  de: falsch  <- CHECK
+[wrong:not_suitable] adjective · B1
+  gloss: not suitable or appropriate for a situation
+  definition: not appropriate for a particular situation or purpose
+  example: Those shoes are wrong for a formal dinner.
+  tr: uygunsuz   | alternatives: uygun olmayan
+  de: unpassend   | alternatives: ungeeignet  <- CHECK
+
+## WORD: wrongly
+[wrongly:incorrectly] adverb · B2
+  gloss: in a way that is not correct or accurate
+  definition: in a way that contains an error or gives an inaccurate result
+  example: The report wrongly listed her birth year as 1998.
+  tr: yanlış   | alternatives: yanlış olarak / yanlışlıkla
+  de: fälschlicherweise   | alternatives: irrtümlich / falsch  <- CHECK
+[wrongly:unfairly] adverb · B2
+  gloss: in a way that is unfair or unjust
+  definition: in a way that treats someone less fairly than they deserve
+  example: He was wrongly excluded from the team because of his age.
+  tr: haksız yere   | alternatives: adaletsizce
+  de: zu Unrecht   | alternatives: ungerechterweise  <- CHECK
+
+## WORD: yacht
+[yacht:sailing_vessel] noun · B2
+  gloss: a large boat used for racing or pleasure trips
+  definition: a large boat used for racing or pleasure trips
+  example: They sailed their yacht along the coast last weekend.
+  tr: yat
+  de: Yacht   | alternatives: Segelyacht  <- CHECK
+
+## WORD: yard
+[yard:outdoor_area] noun · A1
+  gloss: an area of land around or next to a house
+  definition: an open space beside or behind a house
+  example: The children are playing in the yard.
+  tr: bahçe   | alternatives: avlu
+  de: Garten   | alternatives: Hof  <- CHECK
+[yard:unit_of_length] noun · A2
+  gloss: a unit of length equal to three feet
+  definition: a measure of length equal to three feet
+  example: Please cut two yards of blue ribbon.
+  tr: yard   | alternatives: yarda
+  de: Yard  <- CHECK
+
+## WORD: yawn
+[yawn:open_mouth_tired] verb · B1
+  gloss: open your mouth wide because you are tired or bored
+  definition: to open your mouth wide because you are tired or bored
+  example: She began to yawn during the long, boring meeting.
+  tr: esnemek
+  de: gähnen  <- CHECK
+[yawn:act_of_yawning] noun · B1
+  gloss: the act of opening your mouth when tired or bored
+  definition: an act of opening your mouth wide when you are tired
+  example: She gave a big yawn during the long meeting.
+  tr: esneme
+  de: Gähnen  <- CHECK
+
+## WORD: yeah
+[yeah:agreeing_yes] adverb · A2
+  gloss: used to say yes or agree with someone
+  definition: used to say yes or show you agree
+  example: Yeah, I would love to come with you.
+  tr: evet   | alternatives: tabii
+  de: ja  <- CHECK
+
+## WORD: year
+[year:twelve_months] noun · A1
+  gloss: a period of twelve months
+  definition: a period of twelve months
+  example: We moved to a new city last year.
+  tr: yıl   | alternatives: sene
+  de: Jahr  <- CHECK
+
+## WORD: yearn
+[yearn:long_for] verb · B2
+  gloss: to want something very much, often something absent or unattainable
+  definition: to want something very much, especially something you cannot have
+  example: After months abroad, she yearned for her family's cooking.
+  tr: özlemek   | alternatives: hasret çekmek
+  de: sich sehnen  <- CHECK
+
+## WORD: yeast
+[yeast:leavening_agent] noun · B1
+  gloss: a substance used to make bread rise and beer ferment
+  definition: a substance added to bread dough or beer to make it rise or ferment
+  example: Add the yeast to the flour, then mix in the water.
+  tr: maya
+  de: Hefe  <- CHECK
+
+## WORD: yell
+[yell:shout_loudly] verb · B1
+  gloss: to shout very loudly, often in anger or pain
+  definition: to speak very loudly, often because you are angry or hurt
+  example: She yelled at her brother for breaking her phone.
+  tr: bağırmak
+  de: schreien   | alternatives: brüllen  <- CHECK
+[yell:loud_shout] noun · B1
+  gloss: a loud shout or cry
+  definition: a loud sound made by a person, often from excitement or fear
+  example: We heard a sudden yell from the next room.
+  tr: bağırış   | alternatives: bağırma / çığlık / haykırış
+  de: Schrei   | alternatives: Ruf  <- CHECK
+
+## WORD: yellow
+[yellow:color] adjective · A1
+  gloss: having the colour of lemons or the sun
+  definition: having the color of lemons or the sun
+  example: She wore a yellow dress to the party.
+  tr: sarı
+  de: gelb  <- CHECK
+
+## WORD: yen
+[yen:japanese_currency] noun · B1
+  gloss: the unit of money used in Japan
+  definition: the main unit of money used in Japan
+  example: The ticket cost 500 yen, so I paid in cash.
+  tr: yen
+  de: Yen  <- CHECK
+
+## WORD: yes
+[yes:affirmative_answer] adverb · A1
+  gloss: used to give a positive answer or agree
+  definition: used to give a positive reply or show that you agree
+  example: Yes, I would like some tea, please.
+  tr: evet
+  de: ja  <- CHECK
+
+## WORD: yesterday
+[yesterday:the_day_before] adverb · A1
+  gloss: on the day before today
+  definition: on the day before today
+  example: I saw my friend at school yesterday.
+  tr: dün
+  de: gestern  <- CHECK
+
+## WORD: yet
+[yet:up_to_now] adverb · A1
+  gloss: up to the present time, often in questions or negative statements
+  definition: up to this moment, or until now
+  example: Have you finished your homework yet?
+  tr: henüz   | alternatives: daha
+  de: schon   | alternatives: bisher  <- CHECK
+[yet:still] adverb · B2
+  gloss: continuing now, or even more so
+  definition: even now, or continuing longer than expected
+  example: We have yet more work to finish before we leave.
+  tr: daha   | alternatives: hâlâ / henüz
+  de: noch  <- CHECK
+[yet:contrast] conjunction · B1
+  gloss: but or despite what has just been stated
+  definition: used to show a difference or surprising fact after something else
+  example: He is very old, yet he runs every morning.
+  tr: ama   | alternatives: ancak / fakat
+  de: doch   | alternatives: aber  <- CHECK
+
+## WORD: yield
+[yield:produce_result] verb · B2
+  gloss: to produce or provide something as a result
+  definition: to produce a result, crop, or amount of money
+  example: The new method yielded better results in our tests.
+  tr: sağlamak   | alternatives: vermek / üretmek
+  de: erzielen   | alternatives: erbringen / liefern  <- CHECK
+[yield:give_way] verb · B2
+  gloss: to stop resisting or give in to pressure
+  definition: to stop resisting and allow someone else to take control or pass first
+  example: The driver yielded at the crossing to let the bus pass.
+  tr: yol vermek   | alternatives: teslim olmak
+  de: nachgeben   | alternatives: Vorfahrt gewähren  <- CHECK
+[yield:amount_produced] noun · C1
+  gloss: the amount of something produced or grown
+  definition: the quantity of crops or money gained from land or an investment
+  example: The farm's yield fell after a dry summer.
+  tr: verim   | alternatives: rekolte / getiri
+  de: Ertrag   | alternatives: Ausbeute  <- CHECK
+
+## WORD: yoga
+[yoga:discipline_exercise] noun · B1
+  gloss: a system of exercises for body and mind from India
+  definition: a set of exercises from India for the body and mind
+  example: She does yoga every morning to stay calm and flexible.
+  tr: yoga
+  de: Yoga  <- CHECK
+
+## WORD: yogurt
+[yogurt:fermented_dairy] noun · A1
+  gloss: a thick sour food made from fermented milk
+  definition: a thick, slightly sour food made from milk
+  example: I eat yogurt with fruit for breakfast.
+  tr: yoğurt
+  de: Joghurt  <- CHECK
+
+## WORD: you
+[you:person_addressed] pronoun · A1
+  gloss: the person or people being spoken to
+  definition: the person or people someone is speaking to
+  example: Can you help me carry these bags?
+  tr: sen   | alternatives: siz
+  de: du   | alternatives: ihr / Sie  <- CHECK
+
+## WORD: young
+[young:not_old] adjective · A1
+  gloss: having lived or existed for only a short time
+  definition: having lived or existed for only a short time
+  example: The young boy is learning to ride a bike.
+  tr: genç
+  de: jung  <- CHECK
+[young:offspring] adjective · B2
+  gloss: used about the babies of animals
+  definition: used to refer to the baby animals of a particular parent
+  example: The bird feeds its young in the nest.
+  tr: yavru
+  de: Junge   | alternatives: Nachwuchs / Jungtiere  <- CHECK
+
+## WORD: your
+[your:belonging_to_you] determiner · A1
+  gloss: belonging to or relating to the person being spoken to
+  definition: belonging to or connected with the person being spoken to
+  example: Please put your bag under the desk.
+  tr: senin   | alternatives: sizin
+  de: dein   | alternatives: Ihr  <- CHECK
+[your:general_people] determiner · B1
+  gloss: belonging to people in general, not a specific person
+  definition: belonging to people in general, not one particular person
+  example: Eating too much sugar is bad for your teeth.
+  tr: insanın   | alternatives: kişinin
+  de: sein  <- CHECK
+
+## WORD: yours
+[yours:belonging_to_you] pronoun · A1
+  gloss: the thing or things belonging to you
+  definition: belonging to the person I am speaking to
+  example: This book is yours, so please take it home.
+  tr: seninki   | alternatives: senin
+  de: deins  <- CHECK
+
+## WORD: yourself
+[yourself:reflexive_you] pronoun · A1
+  gloss: the reflexive form of 'you', used when you do something to yourself
+  definition: the person you do something to when you are also the person doing it
+  example: Be careful not to hurt yourself with that sharp knife.
+  tr: kendini
+  de: dich   | alternatives: sich  <- CHECK
+[yourself:you_personally] pronoun · A2
+  gloss: used to emphasize that you personally, and not someone else
+  definition: by the person being spoken to, not by someone else
+  example: Did you make this cake yourself?
+  tr: kendin
+  de: selbst  <- CHECK
+
+## WORD: youth
+[youth:young_period] noun · A2
+  gloss: the time of life when someone is young
+  definition: the time in a person's life before they become an adult
+  example: She spent her youth living near the sea.
+  tr: gençlik
+  de: Jugend   | alternatives: Jugendzeit  <- CHECK
+[youth:young_person] noun · B2
+  gloss: a young person, especially a teenager
+  definition: a person who is still young, especially someone in their teens
+  example: A local youth helped us carry the heavy boxes.
+  tr: genç   | alternatives: delikanlı
+  de: Jugendlicher  <- CHECK
+[youth:young_people_group] noun · B1
+  gloss: young people considered as a group
+  definition: young people considered together as a group
+  example: The youth of today care about the environment.
+  tr: gençler   | alternatives: gençlik
+  de: Jugend   | alternatives: junge Leute  <- CHECK
+
+## WORD: youthful
+[youthful:young_in_appearance] adjective · B2
+  gloss: having the qualities or appearance of a young person
+  definition: having the appearance or features of a young person
+  example: Her youthful face made everyone think she was still in her twenties.
+  tr: genç görünümlü   | alternatives: genç
+  de: jugendlich   | alternatives: jung  <- CHECK
+
+## WORD: yummy
+[yummy:tasty] adjective · A2
+  gloss: tasting very good; delicious
+  definition: having a very pleasant flavor
+  example: The children said the soup was yummy and asked for more.
+  tr: lezzetli   | alternatives: nefis
+  de: lecker   | alternatives: köstlich / schmackhaft  <- CHECK
+
+## WORD: zebra
+[zebra:striped_animal] noun · A2
+  gloss: an African wild horse with black and white stripes
+  definition: an African animal like a horse with black and white stripes
+  example: We saw a zebra drinking water at the zoo.
+  tr: zebra
+  de: Zebra  <- CHECK
+
+## WORD: zero
+[zero:number_nought] numeral · A1
+  gloss: the number 0; nothing at all
+  definition: the number that means there is none
+  example: If you take five from five, you get zero.
+  tr: sıfır
+  de: null  <- CHECK
+[zero:lowest_point] noun · B1
+  gloss: the lowest point on a scale or measurement
+  definition: the bottom point on a scale, used as its starting place
+  example: The thermometer fell to zero during the night.
+  tr: sıfır   | alternatives: sıfır noktası
+  de: Null   | alternatives: Nullpunkt  <- CHECK
+
+## WORD: zip
+[zip:fastener] noun · A2
+  gloss: a device for fastening clothes, with two rows of teeth
+  definition: a thing on clothes that joins two rows of teeth together
+  example: The zip on my jacket is broken, so it stays open.
+  tr: fermuar
+  de: Reißverschluss  <- CHECK
+
+## WORD: zombie
+[zombie:undead_creature] noun · B1
+  gloss: a dead body that has come back to life
+  definition: a dead person brought back to life in stories or films
+  example: The zombie appeared in the old horror film last night.
+  tr: zombi
+  de: Zombie   | alternatives: Untoter  <- CHECK
+[zombie:lifeless_person] noun · B2
+  gloss: a person who seems to have no energy or life
+  definition: a person who looks very tired and moves without much energy
+  example: After the night shift, I felt like a zombie at breakfast.
+  tr: zombi   | alternatives: canlı cenaze / bitkin
+  de: Zombie  <- CHECK
+
+## WORD: zone
+[zone:area_region] noun · A2
+  gloss: an area or region with a particular purpose or feature
+  definition: an area with a particular purpose or special feature
+  example: Cars cannot enter the quiet zone near the school.
+  tr: bölge   | alternatives: alan
+  de: Zone   | alternatives: Bereich / Gebiet  <- CHECK
+
+## WORD: zoo
+[zoo:animal_park] noun · A1
+  gloss: a place where wild animals are kept for people to see
+  definition: a place where wild animals live so people can see them
+  example: The children loved watching the lions at the zoo.
+  tr: hayvanat bahçesi
+  de: Zoo  <- CHECK
+
+## WORD: zoom
+[zoom:image_magnification] noun · B2
+  gloss: the adjustment that makes an image appear closer or farther away
+  definition: a setting that makes a picture look nearer or farther away
+  example: Use the zoom to frame the distant mountains.
+  tr: yakınlaştırma   | alternatives: zum
+  de: Zoom  <- CHECK

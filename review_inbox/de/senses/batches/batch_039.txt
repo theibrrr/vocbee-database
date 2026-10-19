@@ -1,0 +1,1139 @@
+## WORD: Wurst
+[Wurst:sausage] noun · A2 · game · gender f
+  gloss: a food made of minced meat in a long thin casing
+  definition: ein Lebensmittel aus fein gehacktem Fleisch in einer langen Hülle
+  example: Zum Frühstück esse ich gern eine Wurst mit Brot.
+  en: sausage
+  tr: sosis   | alternatives: sucuk
+
+## WORD: Wurzel
+[Wurzel:plant_root] noun · A2 · game · gender f
+  gloss: the part of a plant that grows underground and absorbs water
+  definition: der Teil einer Pflanze, der unter der Erde wächst und Wasser aufnimmt
+  example: Die Wurzel meiner Tomatenpflanze ist schon sehr lang.
+  en: root
+  tr: kök
+
+## WORD: Wut
+[Wut:anger_rage] noun · B1 · game · gender f
+  gloss: a strong feeling of being very angry
+  definition: ein starkes Gefühl, das entsteht, wenn man sich sehr ärgert
+  example: Nach der ungerechten Entscheidung konnte sie ihre Wut kaum verbergen.
+  en: anger   | alternatives: rage
+  tr: öfke   | alternatives: kızgınlık
+
+## WORD: Wächter
+[Wächter:guard_person] noun · B2 · game · gender m
+  gloss: a person who watches over and protects a place or people
+  definition: eine Person, die auf einen Ort oder Menschen aufpasst und sie vor Gefahr schützt
+  example: Der Wächter kontrolliert nachts den Eingang zum Museum.
+  en: guard   | alternatives: watchman
+  tr: bekçi
+
+## WORD: Wähler
+[Wähler:voter_elector] noun · B2 · game · gender m
+  gloss: a person who votes in an election
+  definition: eine Person, die bei einer Abstimmung ihre Stimme abgibt
+  example: Viele Wähler entscheiden sich erst kurz vor der Wahl.
+  en: voter   | alternatives: elector
+  tr: seçmen
+
+## WORD: Währung
+[Währung:currency_system] noun · B1 · game · gender f
+  gloss: the money system used in a country
+  definition: das Geld, das in einem Land offiziell benutzt wird
+  example: In vielen Ländern Europas gilt heute dieselbe Währung.
+  en: currency
+  tr: para birimi   | alternatives: döviz
+
+## WORD: Wärme
+[Wärme:physical_heat] noun · B1 · game · gender f
+  gloss: the quality or condition of being warm
+  definition: ein Zustand mit einer höheren Temperatur, den man auf der Haut spürt
+  example: Nach dem langen Spaziergang tat mir die Wärme im Haus gut.
+  en: warmth   | alternatives: heat
+  tr: sıcaklık   | alternatives: ısı
+
+## WORD: Wäsche
+[Wäsche:laundry_clothes] noun · A2 · game · gender f
+  gloss: clothes and linen that need washing or have been washed
+  definition: Kleidung und Tücher, die noch nicht sauber sind oder bereits gereinigt wurden
+  example: Am Wochenende bringe ich meine Wäsche in den Keller.
+  en: laundry
+  tr: çamaşır
+[Wäsche:underwear] noun · B1 · game · gender f
+  gloss: clothing worn next to the skin, especially under other clothes
+  definition: Kleidungsstücke, die man direkt auf der Haut unter anderen Sachen trägt
+  example: Ich packe für die Reise noch frische Wäsche in den Koffer.
+  en: underwear
+  tr: iç çamaşırı
+
+## WORD: Wörterbuch   (too long/short for the puzzle wheel)
+[Wörterbuch:dictionary] noun · A1 · no-game · gender n
+  gloss: a book or digital resource that explains or translates words
+  definition: ein Buch oder digitales Hilfsmittel, das Bedeutungen oder Übersetzungen zeigt
+  example: Ich suche das neue Wort im Wörterbuch.
+  en: dictionary
+  tr: sözlük
+
+## WORD: Würde
+[Würde:dignity] noun · B2 · game · gender f
+  gloss: the quality of deserving respect; human worth
+  definition: der besondere Wert eines Menschen, der Achtung verdient
+  example: Die Verfassung schützt die Würde jedes Menschen.
+  en: dignity
+  tr: onur   | alternatives: haysiyet
+
+## WORD: Würfel
+[Würfel:dice_cube] noun · B1 · game · gender m
+  gloss: a small cube with numbered sides used in games
+  definition: ein kleiner Gegenstand mit sechs Seiten und Zahlen, den man beim Spielen wirft
+  example: Wirf den Würfel und ziehe deine Figur weiter.
+  en: dice   | alternatives: die
+  tr: zar
+[Würfel:cube_shape] noun · B1 · game · gender m
+  gloss: a solid shape with six equal square sides
+  definition: ein Körper mit sechs gleich großen quadratischen Seitenflächen
+  example: In der Matheaufgabe soll ich einen Würfel zeichnen.
+  en: cube
+  tr: küp
+
+## WORD: Würstchen   (too long/short for the puzzle wheel)
+[Würstchen:small_sausage] noun · A2 · no-game · gender n
+  gloss: a small thin sausage, often served hot
+  definition: eine kleine, dünne Speise aus Fleisch, die man oft warm isst
+  example: Am Imbiss bestelle ich ein Würstchen mit Brot.
+  en: sausage
+  tr: sosis
+
+## WORD: Wüste
+[Wüste:desert_landscape] noun · A2 · game · gender f
+  gloss: a large dry area of land with little rain or plants
+  definition: ein großes, trockenes Gebiet mit wenig Regen und wenigen Pflanzen
+  example: Im Urlaub haben wir Kamele in der Wüste gesehen.
+  en: desert
+  tr: çöl
+
+## WORD: Yard
+[Yard:length_unit] noun · B2 · game · gender m
+  gloss: a unit of length equal to 0.9144 metres
+  definition: eine Maßeinheit für Länge, die 0,9144 Meter entspricht
+  example: Der Stoff wird in Yards verkauft.
+  en: yard
+  tr: yard   | alternatives: yarda
+
+## WORD: Yen
+[Yen:japanese_currency] noun · B2 · game · gender m
+  gloss: the unit of money used in Japan
+  definition: die Währungseinheit, mit der man in Japan bezahlt
+  example: Vor der Reise nach Tokio tauschte er Euro in Yen um.
+  en: yen
+  tr: yen
+
+## WORD: Yoga
+[Yoga:yoga_practice] noun · B1 · game · gender n
+  gloss: a system of exercises and meditation for body and mind
+  definition: eine Übungspraxis mit Körperhaltungen und ruhigem Atmen für Körper und Geist
+  example: Sie macht jeden Morgen vor der Arbeit eine halbe Stunde Yoga.
+  en: yoga
+  tr: yoga
+
+## WORD: Zahl
+[Zahl:number] noun · A1 · game · gender f
+  gloss: a value or symbol used for counting or measuring
+  definition: ein Zeichen oder Wert für eine Menge oder Größe
+  example: Welche Zahl soll ich in dieses Feld schreiben?
+  en: number
+  tr: sayı
+
+## WORD: Zahlung
+[Zahlung:payment_money] noun · B1 · game · gender f
+  gloss: the act of paying money, or an amount paid
+  definition: das Geben von Geld für eine Ware oder eine Leistung
+  example: Die Zahlung muss bis Ende des Monats auf dem Konto sein.
+  en: payment
+  tr: ödeme
+
+## WORD: Zahn
+[Zahn:tooth_in_mouth] noun · A1 · game · gender m
+  gloss: one of the hard white parts in the mouth used for biting
+  definition: ein harter, weißer Teil im Mund, mit dem man Essen beißt
+  example: Mein Zahn tut seit gestern beim Essen weh.
+  en: tooth
+  tr: diş
+
+## WORD: Zahnarzt   (too long/short for the puzzle wheel)
+[Zahnarzt:dentist] noun · A2 · no-game · gender m
+  gloss: a doctor who treats teeth
+  definition: eine medizinische Fachperson, die Erkrankungen an den Zähnen behandelt
+  example: Ich habe morgen um zehn Uhr einen Termin beim Zahnarzt.
+  en: dentist
+  tr: dişçi   | alternatives: diş hekimi
+
+## WORD: Zahnbürste   (too long/short for the puzzle wheel)
+[Zahnbürste:toothbrush] noun · A1 · no-game · gender f
+  gloss: a small brush used for cleaning your teeth
+  definition: ein kleines Gerät mit Borsten zur Mundpflege
+  example: Meine Zahnbürste ist alt, deshalb kaufe ich morgen eine neue.
+  en: toothbrush
+  tr: diş fırçası
+
+## WORD: Zahnpasta   (too long/short for the puzzle wheel)
+[Zahnpasta:toothpaste] noun · A1 · no-game · gender f
+  gloss: a paste used for cleaning the teeth
+  definition: eine Creme, mit der man sich die Zähne putzt
+  example: Ich habe meine Zahnpasta im Hotel vergessen.
+  en: toothpaste
+  tr: diş macunu
+
+## WORD: Zar
+[Zar:russian_ruler] noun · B2 · game · gender m
+  gloss: a male ruler or emperor of Russia before the 1917 revolution
+  definition: ein männlicher Herrscher über Russland vor der Revolution von 1917
+  example: Der letzte Zar von Russland wurde 1917 gestürzt.
+  en: tsar   | alternatives: czar
+  tr: çar
+
+## WORD: Zauber
+[Zauber:magic_spell] noun · B1 · game · gender m
+  gloss: magical power or an enchanted spell
+  definition: eine geheimnisvolle Kraft, die im Märchen Dinge möglich macht
+  example: Die Hexe sprach einen Zauber und der Prinz wurde ein Frosch.
+  en: spell
+  tr: büyü   | alternatives: sihir
+[Zauber:charm_appeal] noun · B2 · game · gender m
+  gloss: a fascinating, attractive quality that draws people
+  definition: eine besondere Ausstrahlung, die Menschen fasziniert und anzieht
+  example: Trotz der vielen Besucher hat das Dorf seinen Zauber bewahrt.
+  en: charm   | alternatives: magic
+  tr: cazibe   | alternatives: büyü / çekicilik
+
+## WORD: Zauberei   (too long/short for the puzzle wheel)
+[Zauberei:magic_sorcery] noun · B2 · no-game · gender f
+  gloss: the use of supernatural powers to make things happen
+  definition: der Einsatz übernatürlicher Kräfte, um Dinge geschehen zu lassen
+  example: Im Märchen rettet die Prinzessin den Prinzen mit ihrer Zauberei.
+  en: magic   | alternatives: sorcery
+  tr: büyücülük   | alternatives: büyü
+[Zauberei:conjuring_trick] noun · B2 · no-game · gender f
+  gloss: the performance of tricks that seem magical
+  definition: Vorführung von Tricks, bei denen Dinge scheinbar auf unerklärliche Weise geschehen
+  example: Bei der Feier zeigte die Künstlerin eine beeindruckende Zauberei.
+  en: conjuring   | alternatives: magic
+  tr: sihirbazlık   | alternatives: illüzyon
+
+## WORD: Zauberer   (too long/short for the puzzle wheel)
+[Zauberer:magician_sorcerer] noun · B1 · no-game · gender m
+  gloss: a person who performs magic or has magical powers
+  definition: eine Person, die mit geheimen Kräften Dinge verändern kann
+  example: Im Theater ließ der Zauberer eine Münze verschwinden.
+  en: magician   | alternatives: wizard
+  tr: sihirbaz   | alternatives: büyücü
+
+## WORD: Zaun
+[Zaun:fence_barrier] noun · A2 · game · gender m
+  gloss: a barrier of wood or wire around a garden or field
+  definition: eine Grenze aus Holz oder Draht um einen Garten
+  example: Der Hund kann nicht über den hohen Zaun springen.
+  en: fence
+  tr: çit   | alternatives: parmaklık
+
+## WORD: Zebra
+[Zebra:striped_animal] noun · A2 · game · gender n
+  gloss: an African wild animal like a horse with black and white stripes
+  definition: ein afrikanisches Wildtier, das wie ein Pferd aussieht und schwarze und weiße Streifen hat
+  example: Im Zoo sahen wir ein Zebra neben den Giraffen.
+  en: zebra
+  tr: zebra
+[Zebra:pedestrian_crossing] noun · A2 · game · gender n
+  gloss: a road crossing marked with broad white stripes
+  definition: eine Stelle auf der Straße mit breiten weißen Streifen, wo man sicher hinübergeht
+  example: Bitte überquere die Straße nur am Zebra!
+  en: zebra crossing   | alternatives: crosswalk / pedestrian crossing
+  tr: yaya geçidi
+
+## WORD: Zeche
+[Zeche:restaurant_bill] noun · B2 · game · gender f
+  gloss: the bill for food, drinks, or services
+  definition: die Summe, die man für Essen, Getränke oder eine Dienstleistung bezahlen muss
+  example: Nach dem Essen bat sie den Kellner um die Zeche.
+  en: bill   | alternatives: check / tab
+  tr: hesap
+[Zeche:coal_mine] noun · C1 · game · gender f
+  gloss: a mine where coal or ore is extracted
+  definition: ein Bergwerk, in dem Kohle aus der Erde geholt wird
+  example: Viele Männer arbeiteten früher unter Tage in der Zeche.
+  en: mine
+  tr: maden ocağı
+
+## WORD: Zeh
+[Zeh:toe] noun · A2 · game · gender m
+  gloss: one of the small digits at the end of the foot
+  definition: einer der fünf kleinen Körperteile am Ende des Fußes
+  example: Nach dem langen Lauf tut mir der Zeh weh.
+  en: toe
+  tr: ayak parmağı
+
+## WORD: Zehe
+[Zehe:toe_digit] noun · A2 · game · gender f
+  gloss: one of the small parts at the end of the foot
+  definition: ein kleiner Teil am Ende des Fußes
+  example: Nach dem langen Lauf tut mir eine Zehe weh.
+  en: toe
+  tr: ayak parmağı   | alternatives: parmak
+[Zehe:garlic_clove] noun · B1 · game · gender f
+  gloss: one of the small sections of a garlic bulb
+  definition: eines der kleinen Stücke, aus denen eine Knoblauchzwiebel besteht
+  example: Für das Rezept brauche ich nur eine einzige Zehe Knoblauch.
+  en: clove
+  tr: diş
+
+## WORD: Zehennagel   (too long/short for the puzzle wheel)
+[Zehennagel:toenail] noun · B2 · no-game · gender m
+  gloss: the hard nail on a toe
+  definition: harte Platte, die die Haut an den Enden der Füße schützt
+  example: Mein Zehennagel ist nach dem Wandern eingerissen.
+  en: toenail
+  tr: ayak tırnağı
+
+## WORD: Zehntel
+[Zehntel:one_tenth_fraction] noun · B1 · game · gender n
+  gloss: one of ten equal parts of something
+  definition: ein einzelner gleich großer Teil einer in 10 Stücke geteilten Menge
+  example: Ein Zehntel der Gäste kam erst nach acht Uhr.
+  en: tenth
+  tr: onda bir
+
+## WORD: Zeichen
+[Zeichen:sign_indication] noun · A2 · game · gender n
+  gloss: something that shows, represents, or conveys information about something else
+  definition: etwas, das auf eine Sache oder Situation aufmerksam macht
+  example: Die dunklen Wolken sind ein Zeichen für Regen.
+  en: sign   | alternatives: indication
+  tr: işaret   | alternatives: belirti
+[Zeichen:written_character] noun · A2 · game · gender n
+  gloss: a written or printed letter, numeral, or other symbol
+  definition: ein einzelner Buchstabe, eine Zahl oder ein anderes gedrucktes Symbol
+  example: Auf der Tastatur finde ich dieses Zeichen nicht.
+  en: character   | alternatives: symbol
+  tr: karakter   | alternatives: işaret / sembol
+
+## WORD: Zeichensetzung   (too long/short for the puzzle wheel)
+[Zeichensetzung:punctuation] noun · B2 · no-game · gender f
+  gloss: the use of marks like commas and periods in writing
+  definition: die Verwendung von Punkten, Kommas und ähnlichen Markierungen im Text
+  example: Bei deinem Aufsatz musst du unbedingt auf die Zeichensetzung achten.
+  en: punctuation
+  tr: noktalama   | alternatives: noktalama işaretleri
+
+## WORD: Zeichentrickfilm   (too long/short for the puzzle wheel)
+[Zeichentrickfilm:animated_cartoon_film] noun · B2 · no-game · gender m
+  gloss: a film made from drawings or animation rather than live actors
+  definition: ein Film, dessen Figuren animiert sind und nicht von echten Schauspielern dargestellt werden
+  example: Als Kind habe ich jeden Sonntag einen Zeichentrickfilm im Fernsehen gesehen.
+  en: cartoon   | alternatives: animated film
+  tr: çizgi film
+
+## WORD: Zeichner   (too long/short for the puzzle wheel)
+[Zeichner:person_who_draws] noun · C1 · no-game · gender m
+  gloss: a person who draws pictures or designs
+  definition: eine Person, die Bilder oder Entwürfe mit dem Stift anfertigt
+  example: Der Zeichner arbeitet seit Jahren an einem Comic über Tiere.
+  en: artist   | alternatives: illustrator / draftsman
+  tr: çizer
+
+## WORD: Zeichnung   (too long/short for the puzzle wheel)
+[Zeichnung:drawing_picture] noun · A2 · no-game · gender f
+  gloss: a picture made with a pencil or pen
+  definition: ein Bild, das man mit einem Stift auf Papier macht
+  example: Meine kleine Schwester hat eine Zeichnung von unserem Hund gemacht.
+  en: drawing
+  tr: çizim   | alternatives: resim
+[Zeichnung:technical_diagram] noun · B1 · no-game · gender f
+  gloss: a technical plan or diagram of how something is built
+  definition: eine genaue Darstellung, die zeigt, wie etwas gebaut werden soll
+  example: Der Techniker prüft die Zeichnung, bevor die Bauarbeiten beginnen.
+  en: drawing   | alternatives: technical drawing / plan
+  tr: çizim   | alternatives: teknik çizim / plan
+
+## WORD: Zeigefinger   (too long/short for the puzzle wheel)
+[Zeigefinger:index_finger] noun · B2 · no-game · gender m
+  gloss: the finger next to the thumb, used for pointing
+  definition: einer der fünf beweglichen Teile der Hand, direkt neben dem Daumen
+  example: Mit dem Zeigefinger wies sie auf den freien Platz.
+  en: index finger   | alternatives: forefinger
+  tr: işaret parmağı
+
+## WORD: Zeiger
+[Zeiger:clock_hand] noun · B1 · game · gender m
+  gloss: a moving pointer showing a time or value on a clock or instrument
+  definition: beweglicher schmaler Teil einer Uhr, der auf eine Zahl weist
+  example: Der kurze Zeiger steht schon fast auf der Zwölf.
+  en: hand   | alternatives: pointer
+  tr: ibre   | alternatives: akrep
+
+## WORD: Zeile
+[Zeile:line_of_text] noun · A1 · game · gender f
+  gloss: a horizontal series of words in writing or print
+  definition: eine Reihe von Wörtern, die in einem Text nebeneinanderstehen
+  example: Bitte lies die erste Zeile auf der Seite laut vor.
+  en: line
+  tr: satır
+[Zeile:row_of_data] noun · A2 · game · gender f
+  gloss: a horizontal row in a table or spreadsheet
+  definition: eine waagerechte Reihe in einer Tabelle
+  example: Trag deine Zahlen bitte in die nächste Zeile ein.
+  en: row
+  tr: satır
+
+## WORD: Zeit
+[Zeit:time_duration] noun · A1 · game · gender f
+  gloss: the passing of moments or a period in which something happens
+  definition: die Abfolge von Momenten, in der etwas geschieht
+  example: Die Zeit im Zug geht schnell vorbei.
+  en: time
+  tr: zaman   | alternatives: süre
+
+## WORD: Zeitalter   (too long/short for the puzzle wheel)
+[Zeitalter:historical_era] noun · B1 · no-game · gender n
+  gloss: a long period of history with a particular character
+  definition: ein langer Abschnitt der Geschichte mit bestimmten Merkmalen
+  example: Mit dem Internet begann ein neues Zeitalter.
+  en: era   | alternatives: age
+  tr: çağ   | alternatives: devir / dönem
+
+## WORD: Zeitgeist   (too long/short for the puzzle wheel)
+[Zeitgeist:spirit_of_the_times] noun · C1 · no-game · gender m
+  gloss: the characteristic mood, ideas, and attitudes of a particular period
+  definition: die typischen Ideen und Gefühle einer bestimmten Epoche
+  example: Dieser Roman trifft genau den Zeitgeist der zwanziger Jahre.
+  en: zeitgeist
+  tr: zamanın ruhu   | alternatives: çağın ruhu
+
+## WORD: Zeitgenosse   (too long/short for the puzzle wheel)
+[Zeitgenosse:contemporary_person] noun · B1 · no-game · gender m
+  gloss: a person living in the same period as someone else
+  definition: eine Person, die in derselben Epoche wie jemand anderes lebt
+  example: Mein Großvater und sein Zeitgenosse erlebten beide den Krieg als Kinder.
+  en: contemporary
+  tr: çağdaş   | alternatives: akran
+
+## WORD: Zeitlang   (too long/short for the puzzle wheel)
+[Zeitlang:period_of_time] noun · B1 · no-game · gender f
+  gloss: a period of time, usually not very long
+  definition: ein Abschnitt von einiger Dauer, oft nicht sehr lang
+  example: Nach einer Zeitlang ging sie wieder nach Hause.
+  en: while
+  tr: bir süre   | alternatives: süre / bir müddet
+
+## WORD: Zeitplan   (too long/short for the puzzle wheel)
+[Zeitplan:schedule_timetable] noun · B1 · no-game · gender m
+  gloss: a plan of times when things should happen
+  definition: eine Übersicht, die festlegt, wann verschiedene Dinge stattfinden sollen
+  example: Der Zeitplan für die Reise hängt neben der Tür.
+  en: schedule   | alternatives: timetable
+  tr: program
+
+## WORD: Zeitpunkt   (too long/short for the puzzle wheel)
+[Zeitpunkt:point_in_time] noun · B1 · no-game · gender m
+  gloss: a particular moment when something happens
+  definition: ein bestimmter Moment, in dem etwas geschieht
+  example: Der Zeitpunkt für unser Treffen passt mir leider nicht.
+  en: time   | alternatives: point in time / moment
+  tr: zaman   | alternatives: an / vakit
+
+## WORD: Zeitraum   (too long/short for the puzzle wheel)
+[Zeitraum:period_of_time] noun · A2 · no-game · gender m
+  gloss: a length or span of time
+  definition: eine bestimmte Dauer zwischen einem Anfang und einem Ende
+  example: Für die Anmeldung gilt ein Zeitraum von zwei Wochen.
+  en: period   | alternatives: span
+  tr: süre
+
+## WORD: Zeitschrift   (too long/short for the puzzle wheel)
+[Zeitschrift:magazine_periodical] noun · A1 · no-game · gender f
+  gloss: a regularly published magazine with articles on various topics
+  definition: ein Heft mit Texten und Bildern, das regelmäßig erscheint
+  example: Im Wartezimmer lese ich oft eine Zeitschrift.
+  en: magazine   | alternatives: periodical
+  tr: dergi
+
+## WORD: Zeitung
+[Zeitung:newspaper_publication] noun · A1 · game · gender f
+  gloss: a printed publication with news, printed daily or weekly
+  definition: ein gedrucktes Heft mit Nachrichten, das jeden Tag oder jede Woche erscheint
+  example: Mein Vater liest morgens die Zeitung beim Frühstück.
+  en: newspaper
+  tr: gazete
+
+## WORD: Zeitungsartikel   (too long/short for the puzzle wheel)
+[Zeitungsartikel:newspaper_article] noun · B1 · no-game · gender m
+  gloss: a written piece published in a newspaper
+  definition: ein geschriebener Beitrag, der in einer gedruckten Ausgabe erscheint
+  example: Ich habe gestern einen interessanten Zeitungsartikel über den Verkehr gelesen.
+  en: newspaper article
+  tr: gazete yazısı   | alternatives: gazete makalesi
+
+## WORD: Zelle
+[Zelle:biological_cell] noun · B1 · game · gender f
+  gloss: the smallest unit of a living organism
+  definition: die kleinste Einheit, aus der ein Lebewesen besteht
+  example: Unter dem Mikroskop kann man die Zellen der Pflanze gut erkennen.
+  en: cell
+  tr: hücre
+
+## WORD: Zelt
+[Zelt:tent_shelter] noun · A2 · game · gender n
+  gloss: a portable shelter of cloth supported by poles
+  definition: eine leichte Unterkunft aus Stoff, die man mit Stangen draußen aufbaut
+  example: Wir schlafen heute Nacht im Zelt am See.
+  en: tent
+  tr: çadır
+
+## WORD: Zement
+[Zement:cement_material] noun · B1 · game · gender m
+  gloss: a powder mixed with water to bind building materials
+  definition: ein graues Pulver, das mit Wasser hart wird und beim Bauen klebt
+  example: Der Arbeiter mischt Zement mit Wasser und Sand.
+  en: cement
+  tr: çimento
+
+## WORD: Zensur
+[Zensur:official_suppression] noun · B2 · game · gender f
+  gloss: official control and banning of books, media or information
+  definition: staatliche Kontrolle, die Texte oder Informationen verbietet oder verändert
+  example: Viele Autorinnen protestierten gegen die Zensur ihrer Bücher.
+  en: censorship
+  tr: sansür
+
+## WORD: Zentimeter   (too long/short for the puzzle wheel)
+[Zentimeter:unit_of_length] noun · A2 · no-game · gender m
+  gloss: a unit of length equal to one hundredth of a metre
+  definition: eine Längeneinheit, die 0,01 m entspricht
+  example: Der Bleistift ist etwa fünfzehn Zentimeter lang.
+  en: centimeter   | alternatives: centimetre
+  tr: santimetre
+
+## WORD: Zentralbank   (too long/short for the puzzle wheel)
+[Zentralbank:central_bank] noun · C1 · no-game · gender f
+  gloss: the national bank that controls a country's money supply
+  definition: staatliche Einrichtung, die die Geldmenge eines Landes steuert
+  example: Die Zentralbank hat heute die Zinsen erneut erhöht.
+  en: central bank
+  tr: merkez bankası
+
+## WORD: Zentrum
+[Zentrum:city_center] noun · A2 · game · gender n
+  gloss: the central part of a town, region, or organization
+  definition: der mittlere Teil einer Stadt, in dem viele Geschäfte und wichtige Orte liegen
+  example: Am Samstag treffen wir uns im Zentrum vor dem Café.
+  en: center
+  tr: merkez   | alternatives: şehir merkezi
+
+## WORD: Zeremonie   (too long/short for the puzzle wheel)
+[Zeremonie:formal_ceremony] noun · B1 · no-game · gender f
+  gloss: a formal event with a set of traditional actions
+  definition: eine feierliche Veranstaltung mit festen, überlieferten Abläufen
+  example: Die Hochzeit war eine schöne Zeremonie im kleinen Kreis.
+  en: ceremony
+  tr: tören
+
+## WORD: Zerfall
+[Zerfall:disintegration_decline] noun · C1 · game · gender m
+  gloss: the process of breaking apart or gradually deteriorating
+  definition: das allmähliche Auseinanderbrechen oder Schlechterwerden eines Ganzen
+  example: Der Zerfall des alten Gebäudes wurde lange nicht bemerkt.
+  en: decay   | alternatives: disintegration
+  tr: dağılma   | alternatives: çöküş / çürüme
+
+## WORD: Zerstörung   (too long/short for the puzzle wheel)
+[Zerstörung:destruction] noun · B1 · no-game · gender f
+  gloss: the act of destroying something or the state of being destroyed
+  definition: das starke Beschädigen oder völlige Kaputtmachen von etwas
+  example: Nach dem Sturm sahen wir die Zerstörung im Dorf.
+  en: destruction
+  tr: yıkım   | alternatives: tahribat
+
+## WORD: Zettel
+[Zettel:slip_of_paper] noun · A2 · game · gender m
+  gloss: a small piece of paper with writing or information on it
+  definition: ein kleines Stück Papier mit einer kurzen Nachricht oder wichtigen Angaben
+  example: Ich habe dir einen Zettel auf den Tisch gelegt.
+  en: note   | alternatives: piece of paper
+  tr: not
+
+## WORD: Zeug
+[Zeug:stuff_things] noun · A2 · game · gender n
+  gloss: things in general, often of unknown or unimportant kind
+  definition: Dinge, die man nicht genau kennt oder nicht wichtig findet
+  example: Räum bitte dein Zeug vom Tisch, wir wollen essen.
+  en: stuff   | alternatives: things
+  tr: eşya
+
+## WORD: Zeuge
+[Zeuge:court_witness] noun · B2 · game · gender m
+  gloss: a person who gives evidence in a court or to police
+  definition: eine Person, die vor Gericht oder bei der Polizei über etwas berichtet
+  example: Der Zeuge musste vor Gericht die Wahrheit sagen.
+  en: witness
+  tr: tanık   | alternatives: şahit
+
+## WORD: Zeugnis
+[Zeugnis:school_report] noun · B1 · game · gender n
+  gloss: an official document showing a pupil's grades at school
+  definition: ein offizielles Papier mit den Noten eines Kindes in der Schule
+  example: Am Freitag bekommen wir unser Zeugnis vor den Ferien.
+  en: report card   | alternatives: school report
+  tr: karne
+[Zeugnis:certificate_reference] noun · B1 · game · gender n
+  gloss: an official written statement of someone's work or conduct
+  definition: ein offizielles Schreiben über die Leistung oder das Verhalten einer Person
+  example: Mein alter Chef hat mir ein gutes Zeugnis ausgestellt.
+  en: reference
+  tr: referans   | alternatives: referans mektubu
+
+## WORD: Ziege
+[Ziege:goat_animal] noun · A2 · game · gender f
+  gloss: a farm animal with horns that gives milk
+  definition: ein Nutztier mit Hörnern, das Milch gibt und auf Bauernhöfen lebt
+  example: Auf der Weide hinter dem Haus steht eine weiße Ziege.
+  en: goat
+  tr: keçi
+
+## WORD: Ziegel
+[Ziegel:brick_building_block] noun · B1 · game · gender m
+  gloss: a rectangular block of baked clay used for building
+  definition: ein rechteckiger Stein aus gebranntem Ton zum Bauen von Häusern
+  example: Die Mauer besteht aus vielen roten Ziegeln.
+  en: brick
+  tr: tuğla
+[Ziegel:roof_tile] noun · B1 · game · gender m
+  gloss: a flat piece of baked clay used to cover roofs
+  definition: ein flaches Stück aus gebranntem Ton, das man auf Dächer legt
+  example: Nach dem Sturm lag ein Ziegel im Garten.
+  en: roof tile   | alternatives: tile
+  tr: kiremit
+
+## WORD: Ziegelstein   (too long/short for the puzzle wheel)
+[Ziegelstein:brick_block] noun · A2 · no-game · gender m
+  gloss: a rectangular block of baked clay used for building
+  definition: ein rechteckiger, harter Block aus gebranntem Ton zum Bauen
+  example: Für die neue Mauer brauchen wir noch viele Ziegelsteine.
+  en: brick
+  tr: tuğla
+
+## WORD: Ziel
+[Ziel:aim_goal] noun · A1 · game · gender n
+  gloss: something you want to achieve; an aim or objective
+  definition: etwas, das man erreichen oder bekommen möchte
+  example: Mein Ziel ist es, dieses Jahr besser Deutsch zu sprechen.
+  en: goal   | alternatives: aim / objective
+  tr: amaç   | alternatives: hedef
+[Ziel:destination_endpoint] noun · A2 · game · gender n
+  gloss: the place where a journey or route ends
+  definition: der Ort, an dem eine Reise endet
+  example: Nach drei Stunden kamen wir endlich am Ziel an.
+  en: destination
+  tr: varış yeri   | alternatives: varış noktası
+
+## WORD: Zielscheibe   (too long/short for the puzzle wheel)
+[Zielscheibe:target_for_shooting] noun · B2 · no-game · gender f
+  gloss: a marked surface aimed at in shooting or throwing practice
+  definition: eine markierte Fläche, auf die man beim Üben mit Waffen oder Pfeilen schießt
+  example: Beim Training traf sie die Zielscheibe mehrmals genau in der Mitte.
+  en: target
+  tr: hedef tahtası   | alternatives: hedef
+
+## WORD: Zielsetzung   (too long/short for the puzzle wheel)
+[Zielsetzung:objective_aim] noun · C1 · no-game · gender f
+  gloss: a goal or aim someone sets, or the act of defining such goals
+  definition: ein angestrebtes Ergebnis oder das Festlegen solcher Ergebnisse
+  example: Die klare Zielsetzung half dem Team, die Aufgabe rechtzeitig zu beenden.
+  en: objective   | alternatives: goal / aim
+  tr: hedef   | alternatives: amaç
+
+## WORD: Ziffer
+[Ziffer:numeral_digit] noun · B1 · game · gender f
+  gloss: a single symbol used to write a number, e.g. 0–9
+  definition: ein einzelnes Zeichen, mit dem man Zahlen schreibt, zum Beispiel 0 bis 9
+  example: Auf dem Display steht die Ziffer 7 ganz groß.
+  en: digit
+  tr: rakam
+
+## WORD: Zigarette   (too long/short for the puzzle wheel)
+[Zigarette:cigarette] noun · A2 · no-game · gender f
+  gloss: a small tube of tobacco rolled in paper for smoking
+  definition: ein kleiner Stab aus Tabak in Papier, den man raucht
+  example: Er raucht nach dem Essen eine Zigarette auf dem Balkon.
+  en: cigarette
+  tr: sigara
+
+## WORD: Zigarre
+[Zigarre:cigar] noun · B2 · no-game · gender f
+  gloss: a roll of dried tobacco leaves for smoking
+  definition: eine Rolle aus getrockneten Tabakblättern, die man raucht
+  example: Nach dem Essen rauchte er draußen eine Zigarre.
+  en: cigar
+  tr: puro
+
+## WORD: Zimmer
+[Zimmer:room_in_building] noun · A1 · game · gender n
+  gloss: a space with walls inside a building, such as a bedroom
+  definition: ein Raum mit Wänden in einem Haus oder einer Wohnung
+  example: Mein Zimmer ist klein, aber sehr gemütlich.
+  en: room
+  tr: oda
+
+## WORD: Zimmermann   (too long/short for the puzzle wheel)
+[Zimmermann:carpenter] noun · B1 · no-game · gender m
+  gloss: a person who builds and repairs wooden structures
+  definition: eine Person, die Häuser und Dächer aus Holz baut oder repariert
+  example: Der Zimmermann repariert heute das Dach unseres Hauses.
+  en: carpenter
+  tr: marangoz
+
+## WORD: Zimt
+[Zimt:spice_cinnamon] noun · A2 · game · gender m
+  gloss: a sweet brown spice made from tree bark
+  definition: ein braunes, süßes Gewürz aus der Rinde eines Baumes
+  example: Ich gebe etwas Zimt in den Apfelkuchen.
+  en: cinnamon
+  tr: tarçın
+
+## WORD: Zins
+[Zins:interest_rate] noun · A2 · game · gender m
+  gloss: Money paid for borrowing money or earned on savings.
+  definition: Geld, das man für geliehenes oder gespartes Geld bezahlt oder bekommt
+  example: Nach fünf Jahren bekam sie Zinsen auf ihr Sparkonto.
+  en: interest
+  tr: faiz
+
+## WORD: Zinssatz   (too long/short for the puzzle wheel)
+[Zinssatz:interest_rate] noun · B2 · no-game · gender m
+  gloss: the percentage charged or paid for borrowed money
+  definition: der Prozentsatz, den man für geliehenes Geld bezahlen muss
+  example: Wegen des hohen Zinssatzes kann ich mir kein Haus kaufen.
+  en: interest rate
+  tr: faiz oranı
+
+## WORD: Zirkel
+[Zirkel:drawing_compass] noun · B1 · game · gender m
+  gloss: a tool with two legs for drawing circles or measuring distances
+  definition: ein Werkzeug mit zwei beweglichen Schenkeln zum Zeichnen von Kreisen
+  example: Mit dem Zirkel zeichne ich im Kunstunterricht einen großen Kreis.
+  en: compass
+  tr: pergel
+[Zirkel:social_circle] noun · C1 · game · gender m
+  gloss: a small group of people sharing an interest or meeting regularly
+  definition: eine kleine Gruppe von Personen mit gemeinsamen Interessen
+  example: In ihrem literarischen Zirkel treffen sich die Mitglieder jeden Monat.
+  en: circle   | alternatives: group
+  tr: çevre   | alternatives: grup / topluluk
+
+## WORD: Zirkus
+[Zirkus:circus_show] noun · B1 · game · gender m
+  gloss: a travelling show with clowns, acrobats and animals
+  definition: eine reisende Show mit Clowns, Akrobaten und Tieren
+  example: Am Wochenende gehen wir mit den Kindern in den Zirkus.
+  en: circus
+  tr: sirk
+[Zirkus:noise_commotion] noun · B2 · game · gender m
+  gloss: a lot of noise and confused activity
+  definition: lautes, unruhiges Durcheinander, bei dem viele Menschen gleichzeitig etwas tun
+  example: Vor dem Konzert war im Eingangsbereich ein riesiger Zirkus.
+  en: commotion   | alternatives: fuss
+  tr: curcuna   | alternatives: kargaşa / gürültü patırtı
+
+## WORD: Zitat
+[Zitat:quotation] noun · B2 · game · gender n
+  gloss: words repeated from a spoken or written source
+  definition: genau wiedergegebene Worte aus einem gesprochenen oder geschriebenen Text
+  example: Im Vortrag begann sie mit einem kurzen Zitat aus dem Roman.
+  en: quotation   | alternatives: quote
+  tr: alıntı
+
+## WORD: Zitrone
+[Zitrone:lemon_fruit] noun · A1 · game · gender f
+  gloss: a yellow sour citrus fruit
+  definition: eine gelbe, saure Frucht, die man oft für Getränke benutzt
+  example: Für den Tee schneide ich eine Zitrone in Scheiben.
+  en: lemon
+  tr: limon
+
+## WORD: Zivilisation   (too long/short for the puzzle wheel)
+[Zivilisation:civilization] noun · B1 · no-game · gender f
+  gloss: an advanced human society, including its culture and social organization
+  definition: eine hoch entwickelte Gesellschaft mit eigener Kultur und Ordnung
+  example: Die alten Ägypter bauten eine beeindruckende Zivilisation auf.
+  en: civilization
+  tr: uygarlık   | alternatives: medeniyet
+
+## WORD: Zivilist   (too long/short for the puzzle wheel)
+[Zivilist:civilian_person] noun · B2 · no-game · gender m
+  gloss: a person who is not a member of the military or police
+  definition: eine Person, die weder dem Militär noch der Polizei angehört
+  example: Bei dem Unfall wurde zum Glück kein Zivilist verletzt.
+  en: civilian
+  tr: sivil
+
+## WORD: Zoll
+[Zoll:customs_authority] noun · B1 · game · gender m
+  gloss: the office or authority that controls goods crossing a border
+  definition: eine Behörde, die Waren an der Grenze kontrolliert
+  example: Am Flughafen mussten wir unseren Koffer beim Zoll öffnen.
+  en: customs
+  tr: gümrük
+[Zoll:unit_of_length] noun · B1 · game · gender m
+  gloss: a unit of length equal to about 2.5 centimetres
+  definition: eine Maßeinheit für Längen, etwa so lang wie zweieinhalb Zentimeter
+  example: Der Bildschirm hat eine Größe von 32 Zoll.
+  en: inch
+  tr: inç
+[Zoll:customs_duty] noun · B2 · game · gender m
+  gloss: a tax paid on goods brought into a country
+  definition: eine Abgabe auf Waren, die aus einem anderen Land eingeführt werden
+  example: Für den importierten Wein musste sie am Flughafen Zoll zahlen.
+  en: duty   | alternatives: customs duty
+  tr: gümrük vergisi
+
+## WORD: Zombie
+[Zombie:undead_creature] noun · B1 · game · gender m
+  gloss: a fictional undead creature that moves and attacks the living
+  definition: eine erfundene, untote Gestalt, die Menschen angreift
+  example: Im Film laufen die Toten als Zombies durch die Stadt.
+  en: zombie
+  tr: zombi
+
+## WORD: Zone
+[Zone:area_region] noun · A2 · game · gender f
+  gloss: an area distinguished by particular features, boundaries, or purpose
+  definition: ein Gebiet mit bestimmten Grenzen oder einer besonderen Aufgabe
+  example: In dieser Zone dürfen Autos nur langsam fahren.
+  en: zone   | alternatives: area / region
+  tr: bölge   | alternatives: alan
+
+## WORD: Zoo
+[Zoo:animal_park] noun · A2 · game · gender m
+  gloss: a place where wild animals are kept for people to visit
+  definition: ein Ort, an dem wilde Tiere leben und den man besuchen kann
+  example: Am Wochenende fahren wir mit den Kindern in den Zoo.
+  en: zoo
+  tr: hayvanat bahçesi
+
+## WORD: Zorn
+[Zorn:anger_rage] noun · B1 · game · gender m
+  gloss: a strong feeling of being very angry
+  definition: ein sehr starkes Gefühl der Wut
+  example: Vor Zorn konnte er kaum sprechen.
+  en: anger   | alternatives: rage
+  tr: öfke   | alternatives: hiddet
+
+## WORD: Zubereitung   (too long/short for the puzzle wheel)
+[Zubereitung:food_preparation] noun · B2 · no-game · gender f
+  gloss: the process or method of preparing something, especially food
+  definition: der Vorgang, bei dem aus Zutaten ein Gericht entsteht
+  example: Die Zubereitung des Abendessens dauert heute nur zwanzig Minuten.
+  en: preparation
+  tr: hazırlama   | alternatives: hazırlık
+
+## WORD: Zucker
+[Zucker:sweetener_sugar] noun · A1 · game · gender m
+  gloss: the sweet white substance used in food and drinks
+  definition: eine süße weiße Zutat für Essen und Getränke
+  example: Möchtest du Zucker in deinen Tee?
+  en: sugar
+  tr: şeker
+
+## WORD: Zufall
+[Zufall:chance_coincidence] noun · B1 · game · gender m
+  gloss: something that happens by chance, without being planned or expected
+  definition: ein Ereignis, das ohne Plan und unerwartet geschieht
+  example: Es war Zufall, dass wir uns im Zug trafen.
+  en: coincidence   | alternatives: chance
+  tr: tesadüf   | alternatives: rastlantı
+
+## WORD: Zuflucht   (too long/short for the puzzle wheel)
+[Zuflucht:refuge_shelter] noun · B1 · no-game · gender f
+  gloss: a place or person giving protection from danger
+  definition: ein Ort oder Mensch, der Schutz vor Gefahr bietet
+  example: Nach dem Streit fand sie Zuflucht bei ihrer besten Freundin.
+  en: refuge   | alternatives: shelter
+  tr: sığınak
+
+## WORD: Zufriedenheit   (too long/short for the puzzle wheel)
+[Zufriedenheit:contentment_satisfaction] noun · B1 · no-game · gender f
+  gloss: the feeling of being happy and satisfied with something
+  definition: das gute Gefühl, mit etwas ganz einverstanden und glücklich zu sein
+  example: Nach dem Erfolg strahlte sie vor Zufriedenheit.
+  en: satisfaction   | alternatives: contentment
+  tr: memnuniyet   | alternatives: tatmin
+
+## WORD: Zug
+[Zug:train_railway] noun · A1 · game · gender m
+  gloss: a railway vehicle or connected group of railway cars
+  definition: ein Fahrzeug auf Schienen, das viele Menschen befördert
+  example: Der Zug nach Berlin hat heute zwanzig Minuten Verspätung.
+  en: train
+  tr: tren
+[Zug:draught_air] noun · B1 · game · gender m
+  gloss: a current of air moving through a room
+  definition: bewegte Luft, die durch eine Öffnung in einen Raum kommt
+  example: Sitz nicht im Zug, sonst erkältest du dich noch.
+  en: draft   | alternatives: draught
+  tr: cereyan
+[Zug:game_move] noun · B1 · game · gender m
+  gloss: a turn or action made in a board game
+  definition: eine einzelne Aktion, die man bei einem Brettspiel der Reihe nach macht
+  example: Nach deinem Zug darf ich endlich meine Figur bewegen.
+  en: move   | alternatives: turn
+  tr: hamle   | alternatives: sıra
+
+## WORD: Zugang
+[Zugang:access] noun · B1 · game · gender m
+  gloss: the right or ability to enter, reach, or use something
+  definition: die Erlaubnis oder Möglichkeit, an einen Ort oder zu etwas zu kommen
+  example: Ohne Passwort habe ich keinen Zugang zu diesem Computer.
+  en: access
+  tr: erişim
+[Zugang:entrance_way] noun · B1 · game · gender m
+  gloss: a way or opening through which one enters
+  definition: eine Stelle, durch die man in ein Gebäude oder einen Raum hineingeht
+  example: Der Zugang zum Museum ist auf der anderen Seite.
+  en: entrance
+  tr: giriş
+
+## WORD: Zugehörigkeit   (too long/short for the puzzle wheel)
+[Zugehörigkeit:belonging_membership] noun · B2 · no-game · gender f
+  gloss: the feeling or fact of being part of a group
+  definition: der Zustand oder das Gefühl, zu einer Gruppe zu zählen
+  example: Im neuen Verein fand sie schnell ein Gefühl der Zugehörigkeit.
+  en: belonging   | alternatives: membership
+  tr: aidiyet
+
+## WORD: Zugeständnis   (too long/short for the puzzle wheel)
+[Zugeständnis:concession] noun · B2 · no-game · gender n
+  gloss: something you agree to give or allow to end a dispute
+  definition: etwas, das man der anderen Seite erlaubt, damit ein Streit endet
+  example: Nach langen Gesprächen machte die Firma ein kleines Zugeständnis.
+  en: concession
+  tr: taviz   | alternatives: ödün
+
+## WORD: Zugriff
+[Zugriff:access_to_resource] noun · B2 · game · gender m
+  gloss: the ability or right to use or reach something, e.g. data
+  definition: die Möglichkeit oder das Recht, etwas zu benutzen oder zu erreichen
+  example: Nur wenige Mitarbeitende haben Zugriff auf diese Daten.
+  en: access
+  tr: erişim
+
+## WORD: Zuhörer
+[Zuhörer:listener_audience] noun · B2 · game · gender m
+  gloss: a person who listens to someone speaking or performing
+  definition: eine Person, die einer Rede oder Aufführung aufmerksam folgt
+  example: Die Zuhörer klatschten lange nach dem Ende des Konzerts.
+  en: listener   | alternatives: audience member
+  tr: dinleyici
+
+## WORD: Zukunft
+[Zukunft:future_time] noun · A1 · game · gender f
+  gloss: the time that will come after the present
+  definition: die Zeit, die nach dem Jetzt kommt
+  example: In der Zukunft möchte ich ein Haus am Meer haben.
+  en: future
+  tr: gelecek
+
+## WORD: Zulassung   (too long/short for the puzzle wheel)
+[Zulassung:official_permit] noun · B2 · no-game · gender f
+  gloss: official permission for something to be used or done
+  definition: offizielle Erlaubnis, etwas zu benutzen oder zu tun
+  example: Ohne die Zulassung der Behörde darf das Auto nicht fahren.
+  en: approval   | alternatives: authorization / permit
+  tr: izin   | alternatives: ruhsat / onay
+[Zulassung:university_admission] noun · B2 · no-game · gender f
+  gloss: acceptance to study at a university or enter a course or competition
+  definition: die Erlaubnis, an einer Hochschule zu studieren oder an einem Wettbewerb teilzunehmen
+  example: Nach dem Gespräch erhielt sie die Zulassung zum Studium.
+  en: admission   | alternatives: acceptance
+  tr: kabul
+
+## WORD: Zunahme
+[Zunahme:increase_growth] noun · B1 · game · gender f
+  gloss: the act of becoming larger in amount or number
+  definition: das Größerwerden einer Menge oder Anzahl
+  example: Die Zunahme der Besucher überraschte das Museum.
+  en: increase   | alternatives: growth / rise
+  tr: artış   | alternatives: çoğalma
+
+## WORD: Zuneigung   (too long/short for the puzzle wheel)
+[Zuneigung:affection_liking] noun · B1 · no-game · gender f
+  gloss: a feeling of fondness or liking for someone
+  definition: ein warmes Gefühl, weil man eine Person sehr gern hat
+  example: Sie zeigte ihre Zuneigung, indem sie ihm oft half.
+  en: affection   | alternatives: fondness / liking
+  tr: sevgi   | alternatives: yakınlık
+
+## WORD: Zunge
+[Zunge:body_part_tongue] noun · B1 · game · gender f
+  gloss: the soft organ in the mouth used for tasting and speaking
+  definition: ein beweglicher Teil im Mund, mit dem man schmeckt und Laute bildet
+  example: Nach dem Essen brannte meine Zunge noch ein wenig.
+  en: tongue
+  tr: dil
+
+## WORD: Zurückhaltung   (too long/short for the puzzle wheel)
+[Zurückhaltung:restraint_reserve] noun · C1 · no-game · gender f
+  gloss: the quality of holding back and not showing feelings or opinions
+  definition: die Eigenschaft, Gefühle oder Meinungen nicht offen zu zeigen
+  example: Bei dem Treffen zeigte sie große Zurückhaltung und sagte fast nichts.
+  en: reserve   | alternatives: restraint
+  tr: çekingenlik
+[Zurückhaltung:moderation_restraint] noun · C1 · no-game · gender f
+  gloss: the act of limiting or keeping something under control
+  definition: das bewusste Begrenzen von etwas, damit es nicht zu viel wird
+  example: Bei den Ausgaben zeigte die Regierung diesmal große Zurückhaltung.
+  en: restraint   | alternatives: moderation
+  tr: ölçülülük   | alternatives: itidal
+
+## WORD: Zusage
+[Zusage:acceptance_agreement] noun · B2 · game · gender f
+  gloss: an affirmative answer to an offer, invitation or application
+  definition: eine positive Antwort auf ein Angebot, eine Einladung oder eine Bewerbung
+  example: Nach dem Gespräch erhielt sie endlich die Zusage für die Stelle.
+  en: acceptance   | alternatives: approval / confirmation
+  tr: kabul   | alternatives: olumlu yanıt / onay
+[Zusage:promise_commitment] noun · B2 · game · gender f
+  gloss: a firm promise or assurance to do something
+  definition: eine verbindliche Erklärung, etwas Bestimmtes zu tun
+  example: Mit seiner Zusage übernahm er die Verantwortung für das Projekt.
+  en: promise   | alternatives: commitment / assurance
+  tr: söz   | alternatives: taahhüt
+
+## WORD: Zusammenarbeit   (too long/short for the puzzle wheel)
+[Zusammenarbeit:cooperation] noun · B1 · no-game · gender f
+  gloss: the act of working together with others toward a shared goal
+  definition: das koordinierte Handeln mehrerer Personen für ein gemeinsames Ziel
+  example: Die Zusammenarbeit mit dem neuen Team klappt sehr gut.
+  en: cooperation   | alternatives: collaboration
+  tr: işbirliği   | alternatives: iş birliği / ortak çalışma
+
+## WORD: Zusammenbruch   (too long/short for the puzzle wheel)
+[Zusammenbruch:collapse_failure] noun · B1 · no-game · gender m
+  gloss: a sudden failure or falling apart of a structure, system, economy, or plan
+  definition: das plötzliche Scheitern eines Systems, einer Wirtschaft oder eines Plans
+  example: Der Zusammenbruch des alten Systems kam für alle sehr überraschend.
+  en: collapse   | alternatives: breakdown
+  tr: çöküş   | alternatives: çökme / yıkılma
+[Zusammenbruch:physical_collapse] noun · B1 · no-game · gender m
+  gloss: a sudden loss of physical health or strength
+  definition: wenn der Körper plötzlich keine Kraft mehr hat
+  example: Nach dem langen Lauf hatte er einen völligen Zusammenbruch.
+  en: collapse
+  tr: bitkin düşme   | alternatives: çöküş
+[Zusammenbruch:mental_breakdown] noun · B2 · no-game · gender m
+  gloss: a sudden loss of mental or emotional ability to cope
+  definition: plötzlicher Verlust der seelischen Kraft, mit einer schwierigen Lage umzugehen
+  example: Nach dem Tod seines Vaters hatte er einen schweren Zusammenbruch.
+  en: breakdown
+  tr: sinir krizi   | alternatives: çöküntü
+
+## WORD: Zusammenfassung   (too long/short for the puzzle wheel)
+[Zusammenfassung:summary_overview] noun · B1 · no-game · gender f
+  gloss: a short text giving the main points of something
+  definition: kurzer Text mit den wichtigsten Punkten eines Buches, Films oder Gesprächs
+  example: Vor der Prüfung lese ich noch einmal die Zusammenfassung des Kapitels.
+  en: summary   | alternatives: overview
+  tr: özet
+
+## WORD: Zusammenhang   (too long/short for the puzzle wheel)
+[Zusammenhang:connection_relationship] noun · B1 · no-game · gender m
+  gloss: a link or relationship between people, things, or events
+  definition: eine Verbindung oder Beziehung zwischen Dingen, Personen oder Ereignissen
+  example: Zwischen Stress und Schlafmangel gibt es oft einen klaren Zusammenhang.
+  en: connection   | alternatives: link / relationship
+  tr: bağlantı   | alternatives: ilişki
+[Zusammenhang:context] noun · B2 · no-game · gender m
+  gloss: surrounding circumstances that help explain something
+  definition: die Umstände, in denen etwas geschieht und die helfen, es zu verstehen
+  example: Ohne den Zusammenhang klingt seine Aussage ganz anders.
+  en: context
+  tr: bağlam   | alternatives: kontekst
+
+## WORD: Zusammenkunft   (too long/short for the puzzle wheel)
+[Zusammenkunft:meeting_gathering] noun · B2 · no-game · gender f
+  gloss: an organized meeting or gathering of people
+  definition: ein geplantes Treffen mehrerer Menschen zu einem bestimmten Anlass
+  example: Bei der Zusammenkunft wurden die nächsten Schritte besprochen.
+  en: meeting   | alternatives: gathering
+  tr: toplantı   | alternatives: buluşma
+
+## WORD: Zusammensetzung   (too long/short for the puzzle wheel)
+[Zusammensetzung:combination_composition] noun · B1 · no-game · gender f
+  gloss: the way parts are put together to form a whole; a mixture
+  definition: Art, aus welchen Teilen oder Stoffen etwas besteht
+  example: Die genaue Zusammensetzung des Tees steht auf der Packung.
+  en: composition   | alternatives: makeup
+  tr: bileşim
+[Zusammensetzung:compound_word] noun · B1 · no-game · gender f
+  gloss: a word formed by joining two or more words
+  definition: ein Wort, das aus zwei oder mehr Wörtern gebildet wird
+  example: „Haustür“ ist eine Zusammensetzung aus zwei Wörtern.
+  en: compound   | alternatives: compound word
+  tr: bileşik kelime   | alternatives: birleşik kelime / bileşik sözcük
+
+## WORD: Zusammenstoß   (too long/short for the puzzle wheel)
+[Zusammenstoß:collision_crash] noun · B2 · no-game · gender m
+  gloss: an impact when vehicles or other objects hit each other
+  definition: ein heftiger Aufprall, wenn Fahrzeuge oder andere Dinge aufeinandertreffen
+  example: Nach dem Zusammenstoß standen beide Autos quer auf der Straße.
+  en: collision   | alternatives: crash
+  tr: çarpışma   | alternatives: kaza
+[Zusammenstoß:conflict_clash] noun · B2 · no-game · gender m
+  gloss: a hostile confrontation or serious disagreement between people or groups
+  definition: eine feindliche Begegnung, bei der zwei Seiten heftig streiten
+  example: Bei der Demo kam es zu einem Zusammenstoß zwischen den Gruppen.
+  en: clash   | alternatives: confrontation / conflict
+  tr: çatışma
+
+## WORD: Zusammentreffen   (too long/short for the puzzle wheel)
+[Zusammentreffen:meeting_encounter] noun · C1 · no-game · gender n
+  gloss: an occasion when people meet or come together
+  definition: eine Gelegenheit, bei der mehrere Menschen an einem Ort zusammenkommen
+  example: Beim jährlichen Zusammentreffen tauschten die Fachleute ihre neuesten Ergebnisse aus.
+  en: meeting   | alternatives: gathering
+  tr: buluşma   | alternatives: toplantı
+[Zusammentreffen:coincidence_simultaneous] noun · C1 · no-game · gender n
+  gloss: when two events happen at the same time
+  definition: das gleichzeitige Eintreten von zwei Ereignissen
+  example: Ein solches Zusammentreffen hatte ich bei meiner Arbeit noch nie erlebt.
+  en: coincidence
+  tr: çakışma   | alternatives: rastlantı / tesadüf / eşzamanlılık
+
+## WORD: Zusatz
+[Zusatz:addition_supplement] noun · B2 · game · gender m
+  gloss: something added to something else to complete or improve it
+  definition: etwas, das man zu etwas hinzufügt, um es zu ergänzen oder zu verbessern
+  example: Der Bericht enthält einen kurzen Zusatz mit wichtigen Informationen.
+  en: addition   | alternatives: supplement
+  tr: ek   | alternatives: ilave
+[Zusatz:additive_substance] noun · B2 · game · gender m
+  gloss: a substance added to food or products, often in small amounts
+  definition: ein Stoff, der Lebensmitteln oder Produkten in kleiner Menge beigefügt wird
+  example: Auf der Verpackung stehen alle verwendeten Zusätze.
+  en: additive   | alternatives: additive substance
+  tr: katkı maddesi   | alternatives: katkı
+
+## WORD: Zuschauer   (too long/short for the puzzle wheel)
+[Zuschauer:spectator_viewer] noun · B1 · no-game · gender m
+  gloss: a person who watches an event, show or game
+  definition: eine Person, die sich ein Ereignis, eine Show oder ein Spiel ansieht
+  example: Die Zuschauer im Stadion jubelten laut, als das Tor fiel.
+  en: spectator   | alternatives: viewer
+  tr: seyirci   | alternatives: izleyici
+
+## WORD: Zuschreibung   (too long/short for the puzzle wheel)
+[Zuschreibung:attribution_ascription] noun · C1 · no-game · gender f
+  gloss: the act of crediting something to a person or cause
+  definition: die Verbindung einer Handlung oder Eigenschaft mit einer Person oder Ursache
+  example: Diese Zuschreibung an den Autor ist nicht gut belegt.
+  en: attribution   | alternatives: ascription
+  tr: atıf

@@ -1,0 +1,2265 @@
+## WORD: okuma
+[okuma:act_of_reading] noun · A1
+  gloss: the act or habit of reading written text
+  definition: yazılı bir metne bakıp anlamını anlama işi
+  example: Her akşam kitap okuma saatimiz var.
+  en: reading
+  de: Lesen   | alternatives: Lektüre  <- CHECK
+
+## WORD: okuma kitabı
+[okuma kitabı:reading_practice_book] noun · A2
+  gloss: a book used for reading practice or assigned reading
+  definition: öğrencilerin metinler üzerinde dil alıştırmaları yaptığı basılı kaynak
+  example: Bu dönem sınıfta yeni bir okuma kitabı kullanacağız.
+  en: reader   | alternatives: reading book
+  de: Lesebuch   | alternatives: Lektüre  <- CHECK
+
+## WORD: okumak
+[okumak:read_text] verb · A1
+  gloss: to look at and understand written words
+  definition: yazılı sözcükleri inceleyerek anlamak
+  example: Akşamları kitap okumak bana iyi geliyor.
+  en: to read
+  de: lesen  <- CHECK
+[okumak:study_education] verb · A2
+  gloss: to study at a school or university
+  definition: bir okulda ya da üniversitede eğitim almak
+  example: Ablam bu yıl üniversitede tıp okuyor.
+  en: to study
+  de: studieren  <- CHECK
+
+## WORD: okunaklı
+[okunaklı:legible] adjective · B2
+  gloss: clear enough to be read easily
+  definition: harfleri kolayca ayırt edilebilen, rahatça anlaşılabilen
+  example: Lütfen formu okunaklı bir şekilde doldur.
+  en: legible   | alternatives: readable
+  de: leserlich  <- CHECK
+
+## WORD: okunaksız
+[okunaksız:illegible] adjective · C1
+  gloss: handwriting or text that is too unclear to read
+  definition: harfleri seçilemeyen, güçlükle ayırt edilen, çok kötü yazılmış
+  example: Doktorun verdiği reçete o kadar okunaksızdı ki eczacı anlamadı.
+  en: illegible   | alternatives: unreadable
+  de: unleserlich  <- CHECK
+
+## WORD: okur
+[okur:reader_person] noun · A2
+  gloss: a person who reads, especially books or a newspaper
+  definition: kitap veya gazete gibi metinleri takip eden kişi
+  example: Bu dergi genç okurlar için hazırlanmış.
+  en: reader
+  de: Leser  <- CHECK
+
+## WORD: okuryazar
+[okuryazar:literate] adjective · B2
+  gloss: able to read and write
+  definition: harfleri tanıyıp metinleri anlayabilen ve düşüncelerini kâğıda aktarabilen
+  example: Bu kursla daha çok kişi okuryazar oldu.
+  en: literate
+  de: alphabetisiert   | alternatives: lese- und schreibkundig  <- CHECK
+
+## WORD: okutman
+[okutman:university_lecturer] noun · B2
+  gloss: a teacher who gives lessons at a university
+  definition: üniversitede ders veren öğretim görevlisi
+  example: Okutman, sınav sorularını öğrencilere dağıttı.
+  en: lecturer   | alternatives: instructor
+  de: Dozent  <- CHECK
+
+## WORD: okuyucu
+[okuyucu:person_who_reads] noun · A2
+  gloss: a person who reads books, texts, or other written material
+  definition: kitapları, gazeteleri veya başka yazılı metinleri takip eden kişi
+  example: Bu derginin okuyucuları her ay mektup gönderiyor.
+  en: reader
+  de: Leser  <- CHECK
+
+## WORD: okyanus
+[okyanus:ocean] noun · B1
+  gloss: a very large area of salt water between continents
+  definition: kıtaların arasında bulunan çok geniş tuzlu su alanı
+  example: Yaz tatilinde okyanusta yüzmek istiyorum.
+  en: ocean
+  de: Ozean   | alternatives: Weltmeer  <- CHECK
+
+## WORD: okşamak
+[okşamak:stroke_caress] verb · B1
+  gloss: to touch or stroke someone or something gently
+  definition: sevgiyle, nazikçe elini birinin ya da bir şeyin üzerinde gezdirmek
+  example: Çocuk, kediyi usulca okşadı.
+  en: to stroke   | alternatives: to pet / to caress
+  de: streicheln   | alternatives: liebkosen  <- CHECK
+
+## WORD: olanak
+[olanak:possibility] noun · A2
+  gloss: the chance that something can happen or be done
+  definition: bir şeyin gerçekleşme veya yapılma ihtimali
+  example: Bu işin kısa sürede bitme olanağı var.
+  en: possibility   | alternatives: chance
+  de: Möglichkeit   | alternatives: Chance  <- CHECK
+[olanak:opportunity] noun · A2
+  gloss: a chance or suitable occasion to do something
+  definition: bir işi yapmak için uygun zaman veya durum
+  example: Bu yaz yeni bir dil öğrenme olanağı buldum.
+  en: opportunity   | alternatives: chance
+  de: Gelegenheit   | alternatives: Möglichkeit / Chance  <- CHECK
+[olanak:means_resources] noun · B2
+  gloss: available means, resources, or facilities for doing something
+  definition: bir işi yapmak için kullanılabilen araçlar, imkânlar ve destek
+  example: Okul, öğrencilere ücretsiz yemek olanağı sunuyor.
+  en: facility   | alternatives: means
+  de: Mittel   | alternatives: Ressourcen  <- CHECK
+
+## WORD: olanaksız
+[olanaksız:impossible] adjective · A2
+  gloss: not possible; unable to happen or be done
+  definition: yapılması ya da gerçekleşmesi mümkün olmayan
+  example: Bu kadar kısa sürede yetişmek olanaksız görünüyor.
+  en: impossible
+  de: unmöglich  <- CHECK
+
+## WORD: olarak
+[olarak:as_in_role] adverb · A1
+  gloss: in the capacity or role of; used after a noun
+  definition: bir kişinin görevini veya durumunu belirtmek için kullanılan söz
+  example: Öğretmen olarak çocuklara her gün yeni şeyler öğretiyorum.
+  en: as
+  de: als  <- CHECK
+
+## WORD: olası
+[olası:possible_likely] adjective · A2
+  gloss: that may happen or be true; probable
+  definition: gerçekleşmesi veya doğru olması mümkün olan
+  example: Yarın yağmur yağması olası görünüyor.
+  en: likely   | alternatives: possible / probable
+  de: wahrscheinlich   | alternatives: möglich  <- CHECK
+
+## WORD: olasılık
+[olasılık:probability_likelihood] noun · A2
+  gloss: the chance that something will happen
+  definition: bir şeyin gerçekleşme ihtimali, gerçekleşme şansı
+  example: Yağmur yağma olasılığı bugün çok yüksek.
+  en: chance   | alternatives: likelihood / probability
+  de: Wahrscheinlichkeit  <- CHECK
+[olasılık:possibility] noun · B1
+  gloss: something that may happen or may be true
+  definition: gerçekleşebilecek veya doğru çıkabilecek durum
+  example: Yarın yağmur yağması hâlâ bir olasılık.
+  en: possibility
+  de: Möglichkeit  <- CHECK
+
+## WORD: olay
+[olay:event_occurrence] noun · A1
+  gloss: something that happens, an incident or occurrence
+  definition: meydana gelen, yaşanan bir şey
+  example: Dün okulda çok ilginç bir olay yaşandı.
+  en: event   | alternatives: incident / occurrence
+  de: Ereignis   | alternatives: Vorfall  <- CHECK
+[olay:case_matter] noun · B1
+  gloss: an affair or matter being discussed or investigated
+  definition: konuşulan veya araştırılan konu
+  example: Bu olay hakkında henüz karar vermedik.
+  en: matter   | alternatives: case
+  de: Angelegenheit   | alternatives: Fall / Sache  <- CHECK
+
+## WORD: olay yeri
+[olay yeri:scene_of_incident] noun · A2
+  gloss: the place where something happened, especially a crime
+  definition: bir suçun gerçekleştiği alan
+  example: Polis olay yeri çevresini dikkatle inceledi.
+  en: scene   | alternatives: crime scene
+  de: Tatort  <- CHECK
+
+## WORD: olağan
+[olağan:usual_normal] adjective · A2
+  gloss: happening or existing as usual; not unusual
+  definition: her zamanki gibi olan, şaşırtıcı olmayan
+  example: Bugün olağan bir gün gibi başladı.
+  en: usual   | alternatives: ordinary / normal
+  de: normal   | alternatives: gewöhnlich / üblich  <- CHECK
+
+## WORD: olağandışı
+[olağandışı:unusual] noun · B2
+  gloss: not normal or ordinary; exceptional
+  definition: her zamanki gibi olmayan, alışılmamış ve beklenmedik
+  example: Bu kadar olağandışı bir durumla daha önce karşılaşmadım.
+  en: unusual
+  de: ungewöhnlich   | alternatives: außergewöhnlich  <- CHECK
+
+## WORD: olağanüstü
+[olağanüstü:extraordinary] adjective · B1
+  gloss: very unusual or far beyond what is ordinary
+  definition: alışılmışın çok dışında olan, şaşırtıcı derecede farklı
+  example: Dağın zirvesindeki manzara gerçekten olağanüstüydü.
+  en: extraordinary   | alternatives: remarkable / exceptional
+  de: außergewöhnlich   | alternatives: außerordentlich / ungewöhnlich  <- CHECK
+
+## WORD: oldukça
+[oldukça:fairly_quite] adverb · A2
+  gloss: to a fairly high degree; quite, rather
+  definition: çok denecek kadar, ancak en yüksek düzeyde değil
+  example: Yeni evimiz oldukça geniş ve aydınlık.
+  en: quite   | alternatives: fairly / rather
+  de: ziemlich   | alternatives: recht / ganz  <- CHECK
+
+## WORD: olgu
+[olgu:fact_reality] noun · B1
+  gloss: something that is true or actually exists; a fact
+  definition: gerçek olduğu bilinen durum veya bilgi
+  example: Bu olgu araştırmanın sonucunu değiştirdi.
+  en: fact   | alternatives: reality
+  de: Tatsache  <- CHECK
+[olgu:phenomenon] noun · B2
+  gloss: an observable event or occurrence studied in science
+  definition: bilimsel araştırmalarda incelenen, gözlenebilen olay veya durum
+  example: Bu olgu, araştırmacıların ilgisini çekti.
+  en: phenomenon
+  de: Phänomen   | alternatives: Erscheinung  <- CHECK
+
+## WORD: olgun
+[olgun:mature_person] adjective · B1
+  gloss: behaving in a sensible, adult way
+  definition: duygularını kontrol eden ve akıllıca davranan
+  example: Bu konuda oldukça olgun davrandı.
+  en: mature   | alternatives: grown-up
+  de: reif   | alternatives: erwachsen / vernünftig  <- CHECK
+[olgun:ripe_fruit] adjective · A2
+  gloss: fully grown and ready to eat, of fruit
+  definition: yenebilecek duruma gelmiş, tam büyümüş meyve için kullanılan
+  example: Pazardan olgun şeftaliler aldım.
+  en: ripe
+  de: reif  <- CHECK
+
+## WORD: olimpik
+[olimpik:related_to_olympics] adjective · B2
+  gloss: relating to the Olympic Games
+  definition: uluslararası çok branşlı spor etkinliğiyle ilgili olan
+  example: Sporcu, olimpik branşta yıllarca çalıştı.
+  en: Olympic
+  de: olympisch  <- CHECK
+
+## WORD: olmadan
+[olmadan:without] preposition · A2
+  gloss: not having something; in the absence of something
+  definition: bir şey bulunmadığında
+  example: Kahve olmadan güne başlayamam.
+  en: without
+  de: ohne  <- CHECK
+
+## WORD: olmak
+[olmak:be_copula] verb · A1
+  gloss: to be something, used to link subject and description
+  definition: bir kişinin ya da şeyin özelliğini veya durumunu belirtmek
+  example: Yarın hava güneşli olacak.
+  en: to be
+  de: sein  <- CHECK
+[olmak:become] verb · A1
+  gloss: to change into a state or become something
+  definition: öncekinden farklı bir duruma geçmek
+  example: Hava akşama doğru soğuk oldu.
+  en: to become
+  de: werden  <- CHECK
+[olmak:happen] verb · A2
+  gloss: to happen or occur (of events)
+  definition: bir olay biçiminde gerçekleşmek
+  example: Düğün gelecek hafta olacak.
+  en: to happen   | alternatives: to take place
+  de: stattfinden   | alternatives: geschehen  <- CHECK
+[olmak:cost] verb · A2
+  gloss: to have a particular price or cost
+  definition: fiyatı belirli bir miktar para tutmak
+  example: Bu bilet hafta sonu yüz lira oluyor.
+  en: to cost
+  de: kosten  <- CHECK
+
+## WORD: olmaz
+[olmaz:impossible_unacceptable] adjective · A2
+  gloss: not possible or not acceptable; used to refuse or say no
+  definition: gerçekleşmesi ya da kabul edilmesi mümkün görülmeyen
+  example: Bu kadar kısa sürede işi bitirmek olmaz.
+  en: impossible
+  de: unmöglich   | alternatives: geht nicht  <- CHECK
+
+## WORD: olta
+[olta:fishing_line] noun · B1
+  gloss: a line with a hook used for catching fish
+  definition: balık yakalamak için ucuna kanca takılan ince ip
+  example: Babam göl kenarında oltasını suya attı.
+  en: fishing line   | alternatives: line
+  de: Angelschnur   | alternatives: Angel  <- CHECK
+
+## WORD: oluk
+[oluk:roof_gutter] noun · B2
+  gloss: A channel that carries rainwater or other flowing water away.
+  definition: çatıdan akan yağmur suyunu toplayıp uzaklaştıran kanal
+  example: Yağmur yağınca su oluktan aşağı hızla akıyor.
+  en: gutter
+  de: Dachrinne   | alternatives: Regenrinne  <- CHECK
+
+## WORD: olumlu
+[olumlu:positive_favorable] adjective · B1
+  gloss: expressing approval or giving a good result; favorable
+  definition: iyi sonuç veren veya beğeni bildiren
+  example: Öğretmenim çalışmam hakkında olumlu bir yorum yaptı.
+  en: positive   | alternatives: favorable
+  de: positiv   | alternatives: günstig  <- CHECK
+[olumlu:affirmative] adjective · B1
+  gloss: stating agreement or yes, as opposed to negative
+  definition: onay veya kabul bildiren, evet anlamı taşıyan
+  example: Sorulara hep olumlu cevap verdi.
+  en: affirmative   | alternatives: positive
+  de: bejahend   | alternatives: zustimmend  <- CHECK
+
+## WORD: olumsuz
+[olumsuz:negative_unfavorable] adjective · A2
+  gloss: bad, unfavorable, or having an adverse result or effect
+  definition: iyi olmayan, kötü sonuç veren veya istenmeyen
+  example: Kötü hava, tatilimizi olumsuz etkiledi.
+  en: negative   | alternatives: unfavorable / adverse
+  de: negativ   | alternatives: ungünstig / nachteilig  <- CHECK
+
+## WORD: olumsuzluk
+[olumsuzluk:negativity] noun · B1
+  gloss: the quality or condition of being negative or unfavourable
+  definition: kötü ya da istenmeyen bir durum olma hali
+  example: Bu olumsuzluk bütün planlarımızı bozdu.
+  en: setback   | alternatives: adversity / negativity
+  de: Negativität  <- CHECK
+[olumsuzluk:grammatical_negation] noun · B1
+  gloss: the expression or state of a sentence or word being negated
+  definition: bir eylemin yapılmadığını veya bir durumun bulunmadığını anlatan dil bilgisi özelliği
+  example: Bu cümlede olumsuzluk eki yanlış kullanılmış.
+  en: negation
+  de: Verneinung   | alternatives: Negation  <- CHECK
+
+## WORD: olur
+[olur:okay_agreed] adjective · B1
+  gloss: acceptable or suitable; used to agree that something is okay
+  definition: bir şeyin kabul edilebilir veya uygun olduğunu belirten onay sözü
+  example: Toplantı yarın saat onda olsun, olur mu?
+  en: okay   | alternatives: fine
+  de: in Ordnung   | alternatives: okay / einverstanden  <- CHECK
+[olur:possible_likely] adjective · B1
+  gloss: that may happen; possible
+  definition: gerçekleşme ihtimali bulunan
+  example: Böyle bir şey olur mu, bilmiyorum.
+  en: possible   | alternatives: likely
+  de: möglich   | alternatives: denkbar  <- CHECK
+
+## WORD: oluşmak
+[oluşmak:come_into_being] verb · A2
+  gloss: to come into being, be formed or arise
+  definition: ortaya çıkmak, var hâle gelmek veya belirmek
+  example: Yeni bir fikir toplantıda kendiliğinden oluştu.
+  en: to form   | alternatives: to emerge
+  de: entstehen   | alternatives: sich bilden  <- CHECK
+[oluşmak:be_composed_of] verb · B1
+  gloss: to be made up or consist of something
+  definition: birçok parçadan veya unsurdan meydana gelmek
+  example: Bu takım farklı ülkelerden gelen oyunculardan oluşuyor.
+  en: to consist of
+  de: bestehen aus   | alternatives: sich zusammensetzen aus  <- CHECK
+[oluşmak:occur] verb · B1
+  gloss: to happen or arise, especially of an event or problem
+  definition: ortaya çıkmak, baş göstermek, yaşanmaya başlamak
+  example: Dün akşam yolda küçük bir sorun oluştu.
+  en: to occur   | alternatives: to arise / to happen
+  de: auftreten   | alternatives: entstehen  <- CHECK
+
+## WORD: oluşturmak
+[oluşturmak:create_form] verb · A2
+  gloss: to make or bring something into existence
+  definition: yeni bir şey ortaya çıkarmak veya meydana getirmek
+  example: Yeni bir kulüp oluşturmak için toplandık.
+  en: to create   | alternatives: to form / to establish
+  de: schaffen   | alternatives: bilden / gründen / erstellen  <- CHECK
+[oluşturmak:constitute_make_up] verb · B2
+  gloss: to be the parts that form a whole
+  definition: bir bütünü meydana getiren parçalar arasında yer almak
+  example: Bu üç mahalle ilçenin merkezini oluşturuyor.
+  en: to make up   | alternatives: to constitute / to form
+  de: bilden  <- CHECK
+
+## WORD: oluşum
+[oluşum:formation_process] noun · B2
+  gloss: the process by which something forms or develops
+  definition: bir şeyin zaman içinde ortaya çıkıp gelişme süreci
+  example: Bu oluşum milyonlarca yıl önce başladı.
+  en: formation   | alternatives: development
+  de: Entstehung   | alternatives: Bildung  <- CHECK
+
+## WORD: omlet
+[omlet:egg_dish] noun · A1
+  gloss: a dish of beaten eggs cooked in a pan
+  definition: çırpılmış yumurtanın tavada pişirilmesiyle yapılan yemek
+  example: Kahvaltıda peynirli omlet yemeyi çok severim.
+  en: omelet   | alternatives: omelette
+  de: Omelett  <- CHECK
+
+## WORD: omnivor
+[omnivor:omnivore_animal] noun · C1
+  gloss: an animal that eats both plants and meat
+  definition: hem bitkileri hem de hayvan etini yiyen hayvan
+  example: Ayıların omnivor olduğunu belgeselde öğrendik.
+  en: omnivore
+  de: Allesfresser   | alternatives: Omnivore  <- CHECK
+
+## WORD: omurga
+[omurga:spine_backbone] noun · B1
+  gloss: the row of bones along the back of a person or animal
+  definition: sırt boyunca uzanan, gövdeyi taşıyan kemik dizisi
+  example: Ağır çanta taşımak omurgaya zarar verebilir.
+  en: spine   | alternatives: backbone
+  de: Wirbelsäule   | alternatives: Rückgrat  <- CHECK
+[omurga:main_support] noun · B2
+  gloss: the central part that supports or holds something together
+  definition: bir yapının ayakta kalmasını ve parçalarının bir arada durmasını sağlayan temel bölüm
+  example: Bu eski evin omurgası hâlâ sağlam duruyor.
+  en: backbone   | alternatives: framework / skeleton
+  de: Grundgerüst   | alternatives: Rückgrat / Tragwerk  <- CHECK
+
+## WORD: omurgalılar
+[omurgalılar:vertebrates] noun · C1
+  gloss: animals that have a backbone, such as fish, birds and mammals
+  definition: vücudunda sırt boyunca uzanan kemik ya da kıkırdak destek yapısı bulunan hayvanlar grubu
+  example: Balıklar, kuşlar ve memeliler omurgalılar grubuna girer.
+  en: vertebrates
+  de: Wirbeltiere  <- CHECK
+
+## WORD: omurgasızlar
+[omurgasızlar:invertebrates] noun · C1
+  gloss: animals without a backbone, such as insects or worms
+  definition: vücutlarında sırt boyunca uzanan kemik dizisi bulunmayan hayvanlar
+  example: Müze salonunda omurgasızlar için ayrı bir bölüm var.
+  en: invertebrates
+  de: Wirbellose  <- CHECK
+
+## WORD: omurilik
+[omurilik:spinal_cord] noun · B2
+  gloss: the long bundle of nerves inside the spine
+  definition: sırt boyunca uzanan uzun sinir dokusu
+  example: Doktor, omurilikteki hasarın yürümeyi etkileyebileceğini söyledi.
+  en: spinal cord
+  de: Rückenmark  <- CHECK
+
+## WORD: omuz
+[omuz:shoulder_body_part] noun · A1
+  gloss: the body part between the neck and the arm
+  definition: boynun iki yanında, kolla gövdenin birleştiği yer
+  example: Çantamı sol omzumda taşıyorum.
+  en: shoulder
+  de: Schulter  <- CHECK
+
+## WORD: on
+[on:number_ten] numeral · A1
+  gloss: the number 10
+  definition: dokuzdan sonra gelen sayı
+  example: Sepette on elma var.
+  en: ten
+  de: zehn  <- CHECK
+
+## WORD: on altı
+[on altı:number_sixteen] numeral · A1
+  gloss: the number 16
+  definition: 15 ile 17 arasındaki sayı
+  example: Bugün saat on altıda eve geleceğim.
+  en: sixteen
+  de: sechzehn  <- CHECK
+
+## WORD: on beş
+[on beş:number_fifteen] numeral · A1
+  gloss: the number 15
+  definition: 14'ten sonra gelen, 16'dan önceki sayı
+  example: Sınıfta on beş öğrenci var.
+  en: fifteen
+  de: fünfzehn  <- CHECK
+
+## WORD: on bir
+[on bir:number_eleven] numeral · A1
+  gloss: the number 11
+  definition: 10'dan sonraki tam sayı
+  example: Sınıfta on bir öğrenci var.
+  en: eleven
+  de: elf  <- CHECK
+
+## WORD: on dokuz
+[on dokuz:number_nineteen] numeral · A1
+  gloss: the number 19
+  definition: 18'den sonra, 20'den önce gelen sayı
+  example: Otobüs saat on dokuzda hareket ediyor.
+  en: nineteen
+  de: neunzehn  <- CHECK
+
+## WORD: on dört
+[on dört:number_fourteen] numeral · A1
+  gloss: the number 14
+  definition: 13'ten sonra, 15'ten önce gelen sayı
+  example: Sınıfımızda on dört öğrenci var.
+  en: fourteen
+  de: vierzehn  <- CHECK
+
+## WORD: on iki
+[on iki:number_twelve] numeral · A1
+  gloss: the number 12
+  definition: bir düzineyi gösteren sayı
+  example: Toplantı saat on ikide başlayacak.
+  en: twelve
+  de: zwölf  <- CHECK
+
+## WORD: on sekiz
+[on sekiz:number_eighteen] numeral · A1
+  gloss: the number 18
+  definition: 17'den sonra, 19'dan önce gelen sayı
+  example: Abim gelecek ay on sekiz yaşına girecek.
+  en: eighteen
+  de: achtzehn  <- CHECK
+
+## WORD: on yedi
+[on yedi:number_seventeen] numeral · A1
+  gloss: the number 17
+  definition: 16'dan sonra, 18'den önce gelen sayı
+  example: Sınıfımızda on yedi öğrenci var.
+  en: seventeen
+  de: siebzehn  <- CHECK
+
+## WORD: on üç
+[on üç:number_thirteen] numeral · A1
+  gloss: the number 13
+  definition: bir düzineye bir eklenince bulunan sayı
+  example: Sınıfta bugün on üç öğrenci vardı.
+  en: thirteen
+  de: dreizehn  <- CHECK
+
+## WORD: ona
+[ona:to_that_person] pronoun · A1
+  gloss: to him, to her, or to that thing
+  definition: daha önce sözü edilen kişi ya da şey için kullanılan biçim
+  example: Bu kitabı ona yarın vereceğim.
+  en: to him/her/it
+  de: ihm   | alternatives: ihr  <- CHECK
+
+## WORD: onarmak
+[onarmak:repair_fix] verb · A2
+  gloss: to repair something broken or damaged so it works again
+  definition: bozuk veya zarar görmüş bir şeyi yeniden çalışır duruma getirmek
+  example: Babam bozulan bisikletimi hafta sonu onardı.
+  en: to fix   | alternatives: to repair
+  de: reparieren   | alternatives: instand setzen  <- CHECK
+
+## WORD: onarım
+[onarım:repair_act] noun · A2
+  gloss: the act of fixing something broken or damaged
+  definition: bozuk veya zarar görmüş bir şeyi yeniden kullanılabilir duruma getirme işi
+  example: Arabanın onarımı birkaç gün sürecek.
+  en: repair   | alternatives: fixing
+  de: Reparatur   | alternatives: Instandsetzung  <- CHECK
+
+## WORD: onay
+[onay:approval] noun · B1
+  gloss: official or formal agreement to something
+  definition: bir öneri veya işlem için verilen resmî izin ya da kabul
+  example: Müdürün onayını bekliyoruz, o yüzden henüz başlamadık.
+  en: approval   | alternatives: consent / authorization
+  de: Genehmigung   | alternatives: Zustimmung  <- CHECK
+[onay:confirmation] noun · B1
+  gloss: act of confirming that something is correct or accepted
+  definition: bir şeyin doğru ya da kabul edilebilir olduğunu söyleme
+  example: Rezervasyon onayı birkaç dakika içinde e-postayla geldi.
+  en: confirmation
+  de: Bestätigung  <- CHECK
+
+## WORD: onaylamak
+[onaylamak:approve_confirm] verb · A2
+  gloss: to say that something is acceptable or to give official agreement
+  definition: bir şeyin uygun olduğunu söylemek veya resmî izin vermek
+  example: Müdür yeni planı hemen onayladı.
+  en: to approve   | alternatives: to endorse
+  de: genehmigen   | alternatives: zustimmen / billigen  <- CHECK
+
+## WORD: onkoloji
+[onkoloji:cancer_medicine] noun · C1
+  gloss: the branch of medicine dealing with cancer
+  definition: kanser hastalıklarıyla ilgilenen tıp dalı
+  example: Doktoru onkoloji bölümüne sevk etti.
+  en: oncology
+  de: Onkologie  <- CHECK
+
+## WORD: onlar
+[onlar:they_pronoun] pronoun · A1
+  gloss: the third person plural subject pronoun: they
+  definition: konuşan ve dinleyen dışında kalan birden çok kişiyi anlatan söz
+  example: Onlar bugün bizimle parka gelecek.
+  en: they
+  de: sie  <- CHECK
+
+## WORD: onlarca
+[onlarca:dozens] adjective · B1
+  gloss: approximately several tens of people or things
+  definition: yaklaşık olarak yirmi ile yüz arasında bir sayıda olan
+  example: Onlarca insan konser için sıraya girdi.
+  en: dozens of
+  de: Dutzende   | alternatives: zig  <- CHECK
+
+## WORD: onların
+[onların:their] pronoun · A1
+  gloss: belonging to them; the genitive form of 'onlar'
+  definition: o kişilerin sahip olduğu şeyi belirten söz
+  example: Onların evi bizim evimize çok yakın.
+  en: their
+  de: ihr  <- CHECK
+
+## WORD: onlarınki
+[onlarınki:theirs] pronoun · A2
+  gloss: the one belonging to them; that of theirs
+  definition: başka kişilere ait olan şey
+  example: Bizim araba eski, onlarınki daha yeni.
+  en: theirs
+  de: ihrer  <- CHECK
+
+## WORD: ons
+[ons:ounce] noun · C1
+  gloss: a unit of weight, especially the troy ounce used for precious metals
+  definition: değerli madenlerin tartımında kullanılan, yaklaşık otuz bir gramlık ağırlık birimi
+  example: Kuyumcu altını ons cinsinden hesaplayarak fiyat verdi.
+  en: ounce
+  de: Unze   | alternatives: Feinunze  <- CHECK
+
+## WORD: onu
+[onu:that_one_accusative] pronoun · A1
+  gloss: that thing or person, as the object of a verb
+  definition: daha önce adı geçen kişiyi veya eşyayı
+  example: Onu yarın okulda göreceğim.
+  en: him   | alternatives: her / it
+  de: ihn/sie/es  <- CHECK
+
+## WORD: onun
+[onun:his_her_its] pronoun · A1
+  gloss: belonging to him, her, or it; possessive form of 'o'
+  definition: bir kişiye ya da şeye ait olduğunu bildiren söz
+  example: Onun çantası masanın yanında duruyor.
+  en: his/her/its   | alternatives: his / her / its
+  de: sein   | alternatives: ihr  <- CHECK
+[onun:of_that_person] pronoun · A1
+  gloss: of him, of her, of it; genitive form of 'o'
+  definition: sözü edilen kişiye ya da şeye ait olanı belirten söz
+  example: Onun evi okula çok yakın.
+  en: his   | alternatives: her / its
+  de: sein   | alternatives: ihr / dessen / deren  <- CHECK
+
+## WORD: onun yerine
+[onun yerine:instead_of_it] adverb · A2
+  gloss: in place of that thing or person; as an alternative
+  definition: aynı şeyi kullanmayıp başka bir seçeneği tercih ederek
+  example: Çay kalmamış, onun yerine kahve içelim.
+  en: instead   | alternatives: in its place
+  de: stattdessen  <- CHECK
+
+## WORD: onuncu
+[onuncu:ordinal_tenth] numeral · A2
+  gloss: the one in position number ten
+  definition: bir sırada dokuzuncudan sonra gelen
+  example: Yarışta onuncu olan sporcu madalya alamadı.
+  en: tenth
+  de: zehnte  <- CHECK
+
+## WORD: onunki
+[onunki:his_hers_its] pronoun · A1
+  gloss: the one belonging to him, her, or it
+  definition: başka bir kişiye veya şeye ait olan şey
+  example: Benim kalemim kırmızı, onunki mavi.
+  en: his/hers/its
+  de: seiner/ihrer  <- CHECK
+
+## WORD: onur
+[onur:self_respect_pride] noun · A2
+  gloss: a feeling of self-respect or satisfaction in one's worth or achievements
+  definition: kişinin kendine duyduğu saygı ve değer duygusu
+  example: Kazandığı ödülle onur duydu.
+  en: honor   | alternatives: pride / self-respect / dignity
+  de: Stolz   | alternatives: Selbstachtung  <- CHECK
+
+## WORD: onurlanmak
+[onurlanmak:feel_honored] verb · B1
+  gloss: to feel honored or proud because of recognition or respect
+  definition: başkalarının saygı ve takdiri karşısında gurur duymak
+  example: Ödülü alınca kendimi çok onurlanmış hissettim.
+  en: to feel honored   | alternatives: to feel proud
+  de: sich geehrt fühlen  <- CHECK
+
+## WORD: opak
+[opak:not_transparent] adjective · B2
+  gloss: not able to be seen through; not transparent
+  definition: arkasındaki şeylerin görülmesine izin vermeyen, ışığı geçirmeyen
+  example: Bu opak cam sayesinde içerisi dışarıdan görünmüyor.
+  en: opaque
+  de: undurchsichtig   | alternatives: opak  <- CHECK
+
+## WORD: opera
+[opera:musical_drama] noun · A2
+  gloss: a dramatic work set to music and performed by singers
+  definition: söylenerek oynanan müzikli tiyatro eseri
+  example: Bu akşam arkadaşlarımla birlikte bir opera izleyeceğiz.
+  en: opera
+  de: Oper  <- CHECK
+[opera:opera_house] noun · B1
+  gloss: the building where operas are performed
+  definition: orkestra eşliğinde söylenen müzikli eserlerin sahnelendiği bina
+  example: Bu akşam operada bir gösteri izleyeceğiz.
+  en: opera house
+  de: Opernhaus   | alternatives: Oper  <- CHECK
+
+## WORD: operasyon
+[operasyon:medical_surgery] noun · B1
+  gloss: a medical procedure performed by a surgeon
+  definition: bir doktorun hastalığı tedavi etmek için yaptığı cerrahi işlem
+  example: Operasyondan sonra birkaç gün dinlenmesi gerekti.
+  en: operation   | alternatives: surgery
+  de: Operation  <- CHECK
+[operasyon:military_police_action] noun · B1
+  gloss: an organized military or police action
+  definition: asker veya polisin düzenlediği planlı ve geniş çaplı eylem
+  example: Polis sabah erken saatlerde geniş bir operasyon başlattı.
+  en: operation
+  de: Einsatz   | alternatives: Operation / Aktion  <- CHECK
+
+## WORD: operatör
+[operatör:machine_operator] noun · B2
+  gloss: a person who operates machinery or equipment
+  definition: makineyi çalıştırıp kullanan görevli kişi
+  example: Fabrikadaki operatör makineyi durdurup arızayı kontrol etti.
+  en: operator
+  de: Maschinenbediener   | alternatives: Maschinenführer / Bediener  <- CHECK
+[operatör:telecom_company] noun · B2
+  gloss: a company providing telephone or network services
+  definition: telefon veya internet hizmeti sunan şirket
+  example: Operatörüm bu ay yeni bir paket sundu.
+  en: carrier
+  de: Anbieter   | alternatives: Netzbetreiber / Mobilfunkanbieter  <- CHECK
+
+## WORD: operet
+[operet:light_opera] noun · C1
+  gloss: a light comic opera with music, singing, and spoken dialogue
+  definition: müzik, şarkı ve konuşmaların bir arada olduğu hafif, güldürücü sahne eseri
+  example: Akşam tiyatroda eğlenceli bir operet izledik.
+  en: operetta
+  de: Operette  <- CHECK
+
+## WORD: opsiyon
+[opsiyon:choice_option] noun · B2
+  gloss: a choice or possibility among alternatives
+  definition: birkaç seçenek arasından tercih edilebilecek olan şey
+  example: Bu iş için iki farklı opsiyon var.
+  en: option
+  de: Option   | alternatives: Möglichkeit / Wahlmöglichkeit  <- CHECK
+
+## WORD: optik
+[optik:relating_to_light_or_sight] adjective · B2
+  gloss: relating to light, sight, or the use of lenses
+  definition: ışıkla, görmeyle veya merceklerin kullanımıyla ilgili
+  example: Optik sensör, ışık değişimini hemen algıladı.
+  en: optical
+  de: optisch  <- CHECK
+[optik:eyeglasses_store] noun · B1
+  gloss: a shop that sells eyeglasses and contact lenses
+  definition: gözlük ve kontakt lens satılan mağaza
+  example: Yeni gözlüğüm için optiğe uğradım.
+  en: optical store   | alternatives: optician's / optical shop
+  de: Optiker   | alternatives: Brillengeschäft  <- CHECK
+[optik:optics_science] noun · B2
+  gloss: the branch of physics dealing with light and vision
+  definition: fizikte ışığı ve görmeyi inceleyen bilim dalı
+  example: Üniversitede optik dersini çok sevdi.
+  en: optics
+  de: Optik  <- CHECK
+
+## WORD: ora
+[ora:there_place] noun · A1
+  gloss: that place, the place over there
+  definition: konuşan kişiden uzakta olan yer
+  example: Orası çok kalabalık, biraz daha ileri gidelim.
+  en: there   | alternatives: that place
+  de: dort   | alternatives: da / Ort  <- CHECK
+
+## WORD: oracıkta
+[oracıkta:right_there] adverb · B2
+  gloss: in that very spot, right there
+  definition: belirtilen yerin tam içinde, başka bir yerde değil
+  example: Anahtarları oracıkta bulunca rahatladım.
+  en: right there
+  de: genau dort  <- CHECK
+
+## WORD: orada
+[orada:in_that_place] adverb · A1
+  gloss: in or at that place, not here
+  definition: konuşulan yerin uzağında olan bir yerde
+  example: Kitabım orada, masanın üstünde duruyor.
+  en: there
+  de: dort   | alternatives: da  <- CHECK
+
+## WORD: orak
+[orak:sickle_tool] noun · B2
+  gloss: a curved blade with a handle, used for cutting grass or crops
+  definition: ekin ve ot hasadında kullanılan, kısa saplı, eğri ağızlı tarım aracı
+  example: Makine bozulunca dedem tarlada orak kullandı.
+  en: sickle
+  de: Sichel  <- CHECK
+
+## WORD: oral
+[oral:spoken_not_written] adjective · B2
+  gloss: spoken rather than written; relating to the mouth or speech
+  definition: konuşma yoluyla yapılan, yazılı olmayan
+  example: Bu derste oral sunum yapmamız gerekiyor.
+  en: oral   | alternatives: spoken
+  de: mündlich  <- CHECK
+
+## WORD: oran
+[oran:proportion_ratio] noun · A2
+  gloss: the relationship in size or amount between two things
+  definition: iki şeyin miktarı arasındaki ilişki
+  example: Bu sınıfta kızların erkeklere oranı yüksek.
+  en: ratio   | alternatives: proportion
+  de: Verhältnis  <- CHECK
+[oran:rate_percentage] noun · B1
+  gloss: a rate or percentage, often of increase or change
+  definition: bir miktarın başka bir miktara göre yüzde olarak gösterilen değeri
+  example: Bu ay fiyat artış oranı yüzde beşi geçti.
+  en: rate   | alternatives: percentage
+  de: Rate   | alternatives: Quote / Prozentsatz  <- CHECK
+
+## WORD: orangutan
+[orangutan:orangutan] noun · C1
+  gloss: a large reddish-haired ape native to Southeast Asia
+  definition: Asya'nın güneydoğusundaki ormanlarda yaşayan, kızıl tüylü iri bir maymun türü
+  example: Orangutanlar ağaçların arasında yavaşça hareket ediyordu.
+  en: orangutan
+  de: Orang-Utan  <- CHECK
+
+## WORD: ordu
+[ordu:military_force] noun · A2
+  gloss: a large organized military force of a country
+  definition: bir ülkenin silahlı güçlerinin bütünü
+  example: Ordu sınır bölgesine asker gönderdi.
+  en: army
+  de: Armee   | alternatives: Heer / Streitkräfte  <- CHECK
+
+## WORD: org
+[org:pipe_organ] noun · B1
+  gloss: a large keyboard musical instrument with pipes
+  definition: tuşlara basınca içindeki borulardan ses çıkan büyük müzik aleti
+  example: Konser salonundaki org çok güzel ses veriyor.
+  en: organ   | alternatives: pipe organ
+  de: Orgel  <- CHECK
+
+## WORD: organ
+[organ:body_part] noun · B1
+  gloss: a part of the body with a particular function, e.g. the heart
+  definition: vücutta belirli bir işi yapan bölüm
+  example: Doktor, kalbin en önemli organ olduğunu söyledi.
+  en: organ
+  de: Organ  <- CHECK
+
+## WORD: organik
+[organik:organic_farming] adjective · B1
+  gloss: grown or produced without artificial chemicals
+  definition: yapay kimyasal madde kullanılmadan yetiştirilen veya üretilen
+  example: Marketten organik sebze ve meyve almaya çalışıyorum.
+  en: organic
+  de: biologisch   | alternatives: ökologisch  <- CHECK
+[organik:of_living_organisms] adjective · B2
+  gloss: relating to living things or their body parts
+  definition: yaşayan varlıklarla veya vücutlarının bölümleriyle ilgili
+  example: Biyoloji kitabında organik yapılar ayrıntılı anlatılıyor.
+  en: organic   | alternatives: biological
+  de: organisch  <- CHECK
+
+## WORD: organizasyon
+[organizasyon:organization_process] noun · A2
+  gloss: the planning and systematic arranging of people, activities, or events
+  definition: insanları ve işleri belirli bir düzene göre planlama
+  example: Organizasyon için herkes görevini önceden öğrendi.
+  en: organization
+  de: Organisation   | alternatives: Planung  <- CHECK
+[organizasyon:organized_event] noun · A2
+  gloss: a planned event, such as a concert, conference, or celebration
+  definition: insanların katıldığı, önceden hazırlanan özel etkinlik
+  example: Bu akşamki organizasyon için bilet aldım.
+  en: event
+  de: Veranstaltung   | alternatives: Event  <- CHECK
+
+## WORD: organizatör
+[organizatör:event_organizer] noun · B2
+  gloss: a person who arranges an event or activity
+  definition: bir etkinliğin hazırlıklarını yapan ve işleyişini sağlayan kişi
+  example: Organizatör toplantı için salonu önceden ayırdı.
+  en: organizer
+  de: Organisator   | alternatives: Veranstalter  <- CHECK
+
+## WORD: organize
+[organize:organized] adjective · A2
+  gloss: arranged or planned in an orderly way
+  definition: önceden planlanıp belirli bir sıraya konmuş
+  example: Etkinlik oldukça organize bir şekilde ilerledi.
+  en: organized   | alternatives: well-organized / orderly
+  de: organisiert   | alternatives: geordnet  <- CHECK
+
+## WORD: organize etmek
+[organize etmek:arrange_event] verb · A2
+  gloss: to plan and arrange an event or activity
+  definition: bir etkinliğin nasıl yapılacağını planlamak ve hazırlamak
+  example: Doğum günü için küçük bir parti organize etmek istiyoruz.
+  en: to organize   | alternatives: to arrange
+  de: organisieren   | alternatives: veranstalten  <- CHECK
+[organize etmek:put_in_order] verb · A2
+  gloss: to arrange things in a neat or ordered way
+  definition: bir şeyleri düzenli ve tertipli bir duruma getirmek
+  example: Toplantıdan önce masadaki belgeleri organize ettim.
+  en: to organize   | alternatives: to arrange
+  de: ordnen   | alternatives: sortieren  <- CHECK
+
+## WORD: organizma
+[organizma:living_organism] noun · B1
+  gloss: a living being, such as an animal, plant or bacterium
+  definition: yaşamını sürdüren hayvan, bitki veya mikroskobik varlık
+  example: Her organizma çevresine uyum sağlamaya çalışır.
+  en: organism
+  de: Organismus   | alternatives: Lebewesen  <- CHECK
+
+## WORD: orgazm
+[orgazm:sexual_climax] noun · C1
+  gloss: the climax of sexual excitement
+  definition: cinsel heyecanın ulaştığı en yüksek nokta
+  example: Orgazm konusu bilimsel toplantıda ele alındı.
+  en: orgasm
+  de: Orgasmus  <- CHECK
+
+## WORD: origami
+[origami:paper_folding_art] noun · B2
+  gloss: the Japanese art of folding paper into shapes
+  definition: kâğıdı katlayarak çeşitli şekiller yapma sanatı
+  example: Kızım origami ile kuş ve çiçek yapmayı öğrendi.
+  en: origami
+  de: Origami  <- CHECK
+
+## WORD: orijinal
+[orijinal:not_copy] adjective · A2
+  gloss: existing from the beginning; not a copy
+  definition: başkasından alınmamış, ilk kez yapılmış
+  example: Bu tablonun orijinal olduğunu müzeden öğrendik.
+  en: original
+  de: original   | alternatives: echt  <- CHECK
+
+## WORD: orkestra
+[orkestra:music_ensemble] noun · B1
+  gloss: a group of musicians who perform together, usually with instruments
+  definition: birlikte müzik çalan, genellikle çalgı kullanan sanatçı topluluğu
+  example: Konserde orkestra çok güzel bir parça çaldı.
+  en: orchestra
+  de: Orchester  <- CHECK
+
+## WORD: orkide
+[orkide:orchid_flower] noun · B2
+  gloss: a colourful flower with an unusual shape, often grown indoors
+  definition: evde de yetiştirilen, farklı biçimli renkli bir çiçek
+  example: Salondaki orkide bu yıl yeniden çiçek açtı.
+  en: orchid
+  de: Orchidee  <- CHECK
+
+## WORD: orkinos
+[orkinos:tuna_fish] noun · B1
+  gloss: a large sea fish eaten as food; tuna
+  definition: denizde yaşayan, eti yemek olarak kullanılan büyük bir balık
+  example: Marketten akşam yemeği için orkinos aldım.
+  en: tuna
+  de: Thunfisch  <- CHECK
+
+## WORD: orman
+[orman:forest] noun · A2
+  gloss: a large area covered with trees
+  definition: çok sayıda ağacın bulunduğu geniş doğal alan
+  example: Hafta sonu ormanda uzun bir yürüyüş yaptık.
+  en: forest
+  de: Wald  <- CHECK
+
+## WORD: ornitorenk
+[ornitorenk:platypus] noun · C1
+  gloss: a small Australian mammal with a duck-like bill that lays eggs
+  definition: ördek gagalı, yumurtlayan, Avustralya'da yaşayan küçük bir memeli
+  example: Ornitorenk suda yüzerken gagasıyla yiyecek arar.
+  en: platypus
+  de: Schnabeltier  <- CHECK
+
+## WORD: orta
+[orta:middle_center] noun · A1
+  gloss: the central part or point of something
+  definition: bir şeyin iki yanı arasındaki eşit uzaklıktaki bölüm
+  example: Masanın ortasına bir tabak koydum.
+  en: middle   | alternatives: center
+  de: Mitte   | alternatives: Zentrum / Mittelpunkt  <- CHECK
+[orta:medium_average] adjective · A1
+  gloss: neither large nor small; of an average level, size, or quality
+  definition: ne büyük ne küçük olan, normal seviyede
+  example: Bu gömlek orta boy, bana tam olur.
+  en: medium   | alternatives: average
+  de: mittel   | alternatives: durchschnittlich / mittelgroß  <- CHECK
+
+## WORD: ortak
+[ortak:shared_common] adjective · A2
+  gloss: belonging to or used by more than one person
+  definition: birden çok kişiye ait olan veya onlar tarafından kullanılan
+  example: Bu iki öğrenci ortak masada ders çalışıyor.
+  en: shared   | alternatives: common
+  de: gemeinsam   | alternatives: geteilt  <- CHECK
+[ortak:partner_associate] noun · A2
+  gloss: a person who shares an activity or business with another
+  definition: bir işi veya etkinliği başka biriyle birlikte yapan kişi
+  example: İş ortağımla her sabah toplantı yaparız.
+  en: partner   | alternatives: associate
+  de: Partner  <- CHECK
+
+## WORD: ortaklaşa
+[ortaklaşa:jointly] adverb · B2
+  gloss: together with others; in a shared way
+  definition: birkaç kişi veya grup tarafından birlikte yapılan biçimde
+  example: Bahçeyi ortaklaşa temizleyip hafta sonu dinlendik.
+  en: together   | alternatives: jointly / collectively
+  de: gemeinsam   | alternatives: zusammen / gemeinschaftlich  <- CHECK
+
+## WORD: ortaklık
+[ortaklık:business_partnership] noun · B2
+  gloss: a business relationship between people who share ownership
+  definition: iki veya daha fazla kişinin bir işi birlikte yürütmek için kurduğu birlik
+  example: Kardeşimle küçük bir kafe için ortaklık kurduk.
+  en: partnership   | alternatives: business partnership
+  de: Partnerschaft   | alternatives: Geschäftspartnerschaft  <- CHECK
+
+## WORD: ortalama
+[ortalama:average_typical] adjective · A2
+  gloss: typical or usual in amount or level
+  definition: çoğu durumda görülen, alışılmış düzeyde olan
+  example: Ortalama bir aile bu masrafı karşılayabilir.
+  en: average   | alternatives: typical
+  de: durchschnittlich   | alternatives: normal  <- CHECK
+[ortalama:mathematical_mean] noun · A2
+  gloss: the mathematical mean of a set of numbers
+  definition: birkaç sayının toplamının sayı adedine bölünmesiyle bulunan değer
+  example: Sınav notlarının ortalaması seksenin üzerinde çıktı.
+  en: average   | alternatives: mean
+  de: Durchschnitt   | alternatives: Mittelwert  <- CHECK
+
+## WORD: ortalamak
+[ortalamak:bring_to_middle] verb · B2
+  gloss: to place or bring something to the middle position
+  definition: bir şeyi iki yanındaki yerlere eşit uzaklıkta olacak biçimde koymak
+  example: Tabloyu duvara asarken iyice ortaladım.
+  en: to center
+  de: zentrieren   | alternatives: mittig ausrichten  <- CHECK
+
+## WORD: ortam
+[ortam:environment_surroundings] noun · B1
+  gloss: the conditions or surroundings in which people live or things happen
+  definition: bir şeyin içinde bulunduğu şartlar ve çevre
+  example: Bu odanın sessiz ortamı ders çalışmak için ideal.
+  en: environment   | alternatives: setting / surroundings
+  de: Umgebung   | alternatives: Umfeld  <- CHECK
+[ortam:social_setting] noun · B1
+  gloss: the social atmosphere or company of people around you
+  definition: bir yerdeki insanların oluşturduğu sosyal hava
+  example: Bu ortamda herkes kendini rahat hissediyor.
+  en: atmosphere   | alternatives: social setting / environment / company
+  de: Umfeld   | alternatives: Atmosphäre / Gesellschaft  <- CHECK
+
+## WORD: ortanca
+[ortanca:middle_child] noun · B1
+  gloss: the child between the eldest and the youngest
+  definition: en büyük ve en küçük kardeşin arasındaki çocuk
+  example: Ailenin ortancası her zaman kardeşlerine göz kulak olur.
+  en: middle child
+  de: mittleres Kind   | alternatives: Sandwichkind  <- CHECK
+[ortanca:hydrangea] noun · B2
+  gloss: a garden shrub with large clusters of flowers
+  definition: büyük çiçek kümeleri açan, bahçelerde yetiştirilen bir çalı
+  example: Ortancalar bu yıl bahçede erkenden çiçek açtı.
+  en: hydrangea
+  de: Hortensie  <- CHECK
+[ortanca:medium_size_or_level] adjective · B2
+  gloss: of intermediate size or level, neither small nor large
+  definition: ne küçük ne büyük, ikisinin arasında bir ölçüde olan
+  example: Bu mağazada ortanca boy bir valiz var.
+  en: medium
+  de: mittel   | alternatives: mittelgroß  <- CHECK
+[ortanca:middle_in_sequence] adjective · B2
+  gloss: in the middle of a sequence or between two others
+  definition: bir sıra içindeki iki uçtan birine değil, arada bulunan
+  example: Ortanca kızları bu yıl üniversiteye başladı.
+  en: middle
+  de: mittlere  <- CHECK
+
+## WORD: ortaokul
+[ortaokul:middle_school] noun · A2
+  gloss: school for children after primary school, before high school
+  definition: ilkokuldan sonra, liseden önce çocukların eğitim gördüğü yer
+  example: Kardeşim gelecek yıl ortaokula başlayacak.
+  en: middle school   | alternatives: junior high school
+  de: Mittelschule   | alternatives: Sekundarschule  <- CHECK
+
+## WORD: ortaöğrenim
+[ortaöğrenim:secondary_education] noun · C1
+  gloss: education at middle and high school level
+  definition: ilkokuldan sonra üniversiteye kadar süren eğitim dönemi
+  example: Ortaöğrenim boyunca her gün okula otobüsle gitti.
+  en: secondary education
+  de: Sekundarstufe   | alternatives: Sekundarschulbildung  <- CHECK
+
+## WORD: ortaöğretim
+[ortaöğretim:secondary_education] noun · B2
+  gloss: education after primary school, at middle and high school level
+  definition: üniversiteden önce gelen, lise düzeyindeki eğitim dönemi
+  example: Kardeşim bu yıl ortaöğretime başlıyor.
+  en: secondary education
+  de: Sekundarstufe  <- CHECK
+
+## WORD: ortodonti
+[ortodonti:dental_specialty] noun · C1
+  gloss: branch of dentistry dealing with straightening teeth
+  definition: dişlerin düzgün sıralanmasıyla ilgilenen diş hekimliği dalı
+  example: Dişleri çarpık olduğu için ortodonti bölümüne gitti.
+  en: orthodontics
+  de: Kieferorthopädie   | alternatives: Orthodontie  <- CHECK
+
+## WORD: oruç
+[oruç:religious_fasting] noun · B1
+  gloss: abstaining from food and drink for religious reasons, especially in Ramadan
+  definition: dinî bir nedenle belirli süre yemek ve içmekten uzak durma
+  example: Bu yıl oruç tutarken sahura erken kalktım.
+  en: fast   | alternatives: fasting
+  de: Fasten  <- CHECK
+
+## WORD: oryantal
+[oryantal:eastern_oriental] adjective · C1
+  gloss: relating to the East or Eastern cultures
+  definition: doğu ülkelerine ve kültürlerine ait olan
+  example: Salonda oryantal müzikler çalıyordu.
+  en: Eastern   | alternatives: oriental
+  de: orientalisch  <- CHECK
+[oryantal:belly_dancer] noun · B2
+  gloss: a belly dancer, especially in a nightclub or restaurant
+  definition: eğlence yerlerinde göbek dansı yapan kadın dansçı
+  example: Restorandaki oryantal konukları eğlendirdi.
+  en: belly dancer   | alternatives: oriental dancer
+  de: Bauchtänzerin  <- CHECK
+
+## WORD: osurmak
+[osurmak:pass_gas] verb · B2
+  gloss: to release gas from the bowels
+  definition: bağırsaklardaki gazı vücuttan çıkarmak
+  example: Köpek uyurken birden osurdu.
+  en: to fart
+  de: furzen   | alternatives: pupsen  <- CHECK
+
+## WORD: ot
+[ot:grass_plant] noun · A1
+  gloss: grass or other small plants, especially wild or edible ones
+  definition: toprakta kendiliğinden yetişen küçük yeşil bitki
+  example: Koyunlar bahçedeki otları yedi.
+  en: grass   | alternatives: herb
+  de: Gras   | alternatives: Kraut  <- CHECK
+[ot:weed] noun · A2
+  gloss: an unwanted wild plant growing where it is not wanted
+  definition: bahçede veya tarlada istenmeyen yerde kendi kendine çıkan bitki
+  example: Bahçedeki otları temizlemek için eldiven giydim.
+  en: weed
+  de: Unkraut  <- CHECK
+
+## WORD: otantik
+[otantik:genuine_authentic] adjective · B2
+  gloss: real and genuine, not a copy or fake
+  definition: gerçek olan, sahte veya kopya olmayan
+  example: Bu dükkânda sadece otantik el yapımı ürünler satılıyor.
+  en: authentic   | alternatives: genuine
+  de: echt   | alternatives: authentisch  <- CHECK
+
+## WORD: otel
+[otel:hotel] noun · A1
+  gloss: a place where travelers pay to stay
+  definition: yolcuların para ödeyip kaldığı yer
+  example: Tatilde üç gün bir otelde kaldık.
+  en: hotel
+  de: Hotel  <- CHECK
+
+## WORD: otistik
+[otistik:autistic] adjective · B2
+  gloss: relating to or affected by autism
+  definition: iletişim ve sosyal ilişkilerde güçlük yaratan gelişimsel bir durumu olan
+  example: Otistik çocuklar için sessiz bir sınıf hazırladık.
+  en: autistic
+  de: autistisch  <- CHECK
+
+## WORD: otizm
+[otizm:autism_condition] noun · B2
+  gloss: a developmental condition affecting communication and social interaction
+  definition: iletişim ve sosyal ilişkilerde güçlük yaratan gelişimsel bir durum
+  example: Otizm konusunda ailelere destek veren dernekler var.
+  en: autism
+  de: Autismus  <- CHECK
+
+## WORD: otlak
+[otlak:pasture_grassland] noun · B2
+  gloss: open grassy land where animals graze
+  definition: hayvanların beslendiği açık, çimenli arazi
+  example: Koyunları sabah erkenden otlağa götürdük.
+  en: pasture   | alternatives: grazing land
+  de: Weide   | alternatives: Weideland  <- CHECK
+
+## WORD: otlamak
+[otlamak:graze_eat_grass] verb · B1
+  gloss: Of animals, to feed on grass or other plants in a field
+  definition: çayırda çimen ve başka bitkileri yiyerek beslenmek
+  example: Koyunlar sabah erkenden tepede otluyordu.
+  en: to graze
+  de: weiden   | alternatives: grasen  <- CHECK
+
+## WORD: oto
+[oto:car_automobile] noun · B2
+  gloss: a road vehicle with four wheels and an engine
+  definition: motorla çalışan, dört tekerlekli kara taşıtı
+  example: Yeni otomuzu hafta sonu şehir dışına çıkarmayı planlıyoruz.
+  en: car
+  de: Auto   | alternatives: Wagen / Pkw  <- CHECK
+
+## WORD: otoban
+[otoban:highway_motorway] noun · A2
+  gloss: a wide fast road for long-distance travel between cities
+  definition: şehirler arasında uzun yolculuklar için kullanılan geniş ve hızlı yol
+  example: Tatile giderken otobanda çok trafik vardı.
+  en: highway   | alternatives: motorway / freeway
+  de: Autobahn  <- CHECK
+
+## WORD: otobiyografi
+[otobiyografi:autobiography] noun · B2
+  gloss: the story of a person's life written by that person
+  definition: bir kişinin kendi yaşamını anlattığı kitap
+  example: Ünlü yazarın otobiyografisini bir solukta okudum.
+  en: autobiography
+  de: Autobiografie   | alternatives: Autobiographie  <- CHECK
+
+## WORD: otobiyografik
+[otobiyografik:autobiographical] adjective · B2
+  gloss: relating to the story of one's own life
+  definition: bir kişinin kendi hayatını anlattığı eserle ilgili
+  example: Yönetmenin otobiyografik romanı kısa sürede çok sattı.
+  en: autobiographical
+  de: autobiografisch  <- CHECK
+
+## WORD: otobüs
+[otobüs:bus_vehicle] noun · A1
+  gloss: a large road vehicle that carries many passengers
+  definition: çok sayıda yolcu taşıyan büyük kara taşıtı
+  example: Her sabah okula otobüsle gidiyorum.
+  en: bus
+  de: Bus  <- CHECK
+
+## WORD: otogar
+[otogar:bus_station] noun · A2
+  gloss: a large station where long-distance buses arrive and depart
+  definition: şehirler arası otobüslerin yolcu alıp bıraktığı büyük yer
+  example: Otobüsümüz akşam saat sekizde otogardan kalkacak.
+  en: bus station   | alternatives: bus terminal
+  de: Busbahnhof  <- CHECK
+
+## WORD: otomasyon
+[otomasyon:automation_process] noun · C1
+  gloss: the use of machines and computers to do work without people
+  definition: işlerin insan eli değmeden makine ve bilgisayarlarla yapılması
+  example: Fabrikada otomasyon sayesinde üretim çok hızlandı.
+  en: automation
+  de: Automatisierung  <- CHECK
+
+## WORD: otomat
+[otomat:vending_machine] noun · B1
+  gloss: machine that sells goods automatically after payment
+  definition: para atınca istenen ürünü kendiliğinden veren makine
+  example: Trenden önce otomattan bir şişe su aldım.
+  en: vending machine
+  de: Automat   | alternatives: Verkaufsautomat  <- CHECK
+
+## WORD: otomatik
+[otomatik:automatic_self_operating] adjective · A2
+  gloss: working by itself without human control
+  definition: insan eli değmeden kendi kendine çalışan
+  example: Mağazanın kapısı insan yaklaşınca otomatik açılıyor.
+  en: automatic
+  de: automatisch  <- CHECK
+
+## WORD: otomatik olarak
+[otomatik olarak:automatically] adverb · A2
+  gloss: in an automatic way, without human control
+  definition: insan eli değmeden, kendi kendine çalışan bir biçimde
+  example: Kapı otomatik olarak kapanıyor.
+  en: automatically
+  de: automatisch  <- CHECK
+
+## WORD: otomobil
+[otomobil:car_vehicle] noun · A1
+  gloss: a road vehicle with an engine, usually for a few passengers
+  definition: motorla çalışan, birkaç kişi taşıyan kara aracı
+  example: Babam yeni bir otomobil satın aldı.
+  en: car   | alternatives: automobile
+  de: Auto   | alternatives: Wagen  <- CHECK
+
+## WORD: otomotiv
+[otomotiv:automotive_industry] noun · B2
+  gloss: the automotive industry; the business of making motor vehicles
+  definition: motorlu taşıtların üretildiği ve satıldığı iş alanı
+  example: Otomotiv, ülke ekonomisine önemli katkı sağlıyor.
+  en: automotive industry
+  de: Automobilindustrie   | alternatives: Autoindustrie  <- CHECK
+
+## WORD: otonom
+[otonom:self_governing] adjective · C1
+  gloss: self-governing, having its own government or independence
+  definition: başka bir yere bağlı olmadan kendi kurallarını koyabilen
+  example: Bu bölge otonom olduğu için kendi yasalarını çıkarıyor.
+  en: autonomous   | alternatives: self-governing
+  de: autonom  <- CHECK
+
+## WORD: otopark
+[otopark:parking_lot] noun · B1
+  gloss: an area or building where cars can be parked
+  definition: arabaların bırakıldığı açık alan veya bina
+  example: Akşamları bu otoparkta yer bulmak zor oluyor.
+  en: parking lot   | alternatives: car park
+  de: Parkplatz   | alternatives: Parkhaus  <- CHECK
+
+## WORD: otopsi
+[otopsi:autopsy] noun · B1
+  gloss: medical examination of a dead body to find the cause of death
+  definition: ölüm nedenini belirlemek için cesedin incelenmesi
+  example: Aile, otopsi raporunun çıkmasını sabırsızlıkla bekliyordu.
+  en: autopsy
+  de: Obduktion   | alternatives: Autopsie  <- CHECK
+
+## WORD: otorite
+[otorite:power_authority] noun · B1
+  gloss: the power or right to give orders and make decisions
+  definition: emir verme ve karar alma hakkı
+  example: Müdür okulda tam otorite sahibi bir kişidir.
+  en: authority   | alternatives: power
+  de: Autorität   | alternatives: Befugnis / Macht  <- CHECK
+
+## WORD: otoriter
+[otoriter:authoritarian] adjective · B2
+  gloss: demanding strict obedience, not allowing freedom
+  definition: itaat isteyen ve özgürlük tanımayan, sıkı kurallarla yöneten
+  example: Otoriter bir yönetici altında çalışmak çok zor.
+  en: authoritarian
+  de: autoritär  <- CHECK
+
+## WORD: otostop
+[otostop:hitchhiking] noun · B2
+  gloss: the practice of getting free rides in passing vehicles
+  definition: yoldan geçen araçlarla ücretsiz yolculuk yapma yöntemi
+  example: Dağ yolunda otostop çekerek kasabaya ulaştık.
+  en: hitchhiking
+  de: Trampen  <- CHECK
+
+## WORD: otoyol
+[otoyol:highway_motorway] noun · A2
+  gloss: a wide fast road for long-distance travel between cities
+  definition: şehirler arasında uzun yolculuklar için kullanılan geniş ve hızlı yol
+  example: Tatile gitmek için sabah erkenden otoyola çıktık.
+  en: highway   | alternatives: motorway
+  de: Autobahn  <- CHECK
+
+## WORD: oturak
+[oturak:seat_stool] noun · B2
+  gloss: a small seat or stool without a back
+  definition: arkalığı olmayan küçük bir sandalye türü
+  example: Çocuk oturağın üstünde sessizce bekliyordu.
+  en: stool   | alternatives: seat
+  de: Hocker  <- CHECK
+
+## WORD: oturmak
+[oturmak:sit] verb · A1
+  gloss: to rest with your body supported by a seat or surface
+  definition: bir sandalyede veya başka bir yüzeyde, bedeni desteklenmiş durumda bulunmak
+  example: Misafirler bahçede sandalyelerde oturuyor.
+  en: to sit
+  de: sitzen  <- CHECK
+[oturmak:live_reside] verb · A1
+  gloss: to live or have your home in a particular place
+  definition: bir yerde yaşamak, evi orada olmak
+  example: Biz artık şehir merkezinde oturuyoruz.
+  en: to live   | alternatives: to reside
+  de: wohnen   | alternatives: leben  <- CHECK
+[oturmak:fit_be_suitable] verb · A2
+  gloss: to fit someone or be the right size for them
+  definition: bir giysinin ölçüsü birine uygun gelmek
+  example: Bu ceket üzerime tam oturdu, çok rahat.
+  en: to fit   | alternatives: to suit
+  de: passen  <- CHECK
+
+## WORD: oturum
+[oturum:meeting_session] noun · B1
+  gloss: a formal meeting or sitting of a body, court or parliament
+  definition: bir kurulun veya mahkemenin resmî olarak bir araya gelip çalıştığı zaman dilimi
+  example: Mahkemenin bugünkü oturumu saat dokuzda başlayacak.
+  en: session   | alternatives: sitting
+  de: Sitzung  <- CHECK
+
+## WORD: otuz
+[otuz:number_thirty] numeral · A1
+  gloss: the number 30
+  definition: yirmi dokuzdan sonra gelen sayı
+  example: Bu otobüs otuz dakika sonra geliyor.
+  en: thirty
+  de: dreißig  <- CHECK
+
+## WORD: otuzuncu
+[otuzuncu:thirtieth] numeral · A2
+  gloss: the one in position number thirty
+  definition: bir sırada yirmi dokuzdan sonra gelen yeri bildiren
+  example: Yarışmada otuzuncu sırada bitirdim.
+  en: thirtieth
+  de: dreißigste  <- CHECK
+
+## WORD: ova
+[ova:flat_plain] noun · B2
+  gloss: a broad, mostly flat area of land
+  definition: geniş ve çoğunlukla düz bir toprak parçası
+  example: Buğdaylar ovada güneş altında hızla büyüdü.
+  en: plain
+  de: Ebene   | alternatives: Flachland  <- CHECK
+
+## WORD: oval
+[oval:egg_shaped] adjective · B2
+  gloss: shaped like an egg, with rounded ends
+  definition: yumurta biçiminde, iki ucu yuvarlak ve ortası geniş
+  example: Yeni masamız için oval bir ayna aldık.
+  en: oval
+  de: oval   | alternatives: eiförmig  <- CHECK
+
+## WORD: ovalamak
+[ovalamak:rub_massage] verb · B1
+  gloss: to rub or massage something with circular movements
+  definition: bir şeyi daireler çizerek bastırıp elini üzerinde gezdirmek
+  example: Kremi cildine iyice ovalayarak sür.
+  en: to rub   | alternatives: to massage
+  de: reiben   | alternatives: massieren / einreiben / einmassieren  <- CHECK
+
+## WORD: ovmak
+[ovmak:rub_massage] verb · A2
+  gloss: to rub or massage a surface or body part with the hand
+  definition: bir yüzeye veya vücudun bir yerine eli sürterek baskı yapmak
+  example: Annem akşamları sırtımı hafifçe ovar.
+  en: to rub   | alternatives: to massage
+  de: reiben   | alternatives: massieren  <- CHECK
+
+## WORD: ovuşturmak
+[ovuşturmak:rub_together] verb · B2
+  gloss: to rub two things or hands together
+  definition: iki şeyi birbirine bastırıp ileri geri hareket ettirmek
+  example: Ellerini ovuşturup sobanın yanında bekledi.
+  en: to rub   | alternatives: to rub together
+  de: reiben   | alternatives: aneinanderreiben  <- CHECK
+
+## WORD: oy
+[oy:vote_ballot] noun · A2
+  gloss: a choice expressed in an election or meeting
+  definition: bir seçimde ya da toplantıda desteklenen kişi veya seçenek için verilen karar
+  example: Toplantıda bu öneri için oy kullandım.
+  en: vote   | alternatives: ballot
+  de: Stimme   | alternatives: Wahlstimme / Votum  <- CHECK
+[oy:exclamation] interjection · A2
+  gloss: an exclamation expressing pain, sorrow, or surprise
+  definition: acı, üzüntü ya da şaşkınlık belirten bir ünlem
+  example: Oy, ayağıma bastın, çok acıdı!
+  en: oh   | alternatives: ouch
+  de: Au   | alternatives: ach / Oh  <- CHECK
+
+## WORD: oyalamak
+[oyalamak:delay_stall] verb · B2
+  gloss: to make someone wait or slow something down on purpose
+  definition: bir işi bilerek geç yapmak veya birini bekletmek
+  example: Beni oyalama, toplantıya geç kalıyoruz.
+  en: to stall   | alternatives: to delay / to hold up
+  de: hinhalten   | alternatives: aufhalten  <- CHECK
+[oyalamak:amuse_entertain] verb · B2
+  gloss: to keep someone amused or occupied for a while
+  definition: birini bir süre meşgul edip eğlendirmek
+  example: Çocuğu oyalamak için ona birkaç bulmaca verdim.
+  en: to entertain   | alternatives: to amuse
+  de: beschäftigen   | alternatives: unterhalten  <- CHECK
+
+## WORD: oybirliği
+[oybirliği:unanimity] noun · C1
+  gloss: complete agreement of all people involved in a decision
+  definition: karara katılan herkesin aynı görüşte olması
+  example: Öneri, kurulda oybirliğiyle kabul edildi.
+  en: unanimity   | alternatives: unanimous agreement
+  de: Einstimmigkeit   | alternatives: Einmütigkeit  <- CHECK
+
+## WORD: oylamak
+[oylamak:vote] verb · A2
+  gloss: to decide or choose something by voting
+  definition: bir öneri için herkesin seçimini alarak karar vermek
+  example: Meclis yeni yasayı yarın oylayacak.
+  en: to vote on
+  de: abstimmen   | alternatives: wählen  <- CHECK
+
+## WORD: oymak
+[oymak:carve_hollow] verb · B2
+  gloss: to cut or hollow out wood, stone etc. into a shape
+  definition: sert bir maddeyi kesip içini boşaltarak biçim vermek
+  example: Dedem tahta parçasından küçük bir kuş oydu.
+  en: to carve
+  de: schnitzen   | alternatives: aushöhlen  <- CHECK
+[oymak:tribe] noun · B2
+  gloss: a group of people sharing a common ancestor or leader
+  definition: ortak bir atadan geldiğine ya da aynı öndere bağlı olduğuna inanılan topluluk
+  example: Bu oymak, her yıl aynı yerde buluşur.
+  en: tribe
+  de: Stamm   | alternatives: Volksstamm  <- CHECK
+
+## WORD: oynak
+[oynak:playful_frivolous] adjective · B1
+  gloss: playful, lively, or not serious in behaviour
+  definition: davranışları ciddi olmayan, şakacı ve hareketli
+  example: Küçük kardeşim çok oynak bir çocuk, hep şaka yapar.
+  en: playful   | alternatives: mischievous
+  de: verspielt  <- CHECK
+[oynak:changeable] adjective · B2
+  gloss: changing or fluctuating frequently; not stable
+  definition: sık sık değişen, bir türlü aynı kalmayan
+  example: Bu bölgede hava çok oynak, sabah güneşliyken öğlen yağmur başlıyor.
+  en: changeable   | alternatives: variable
+  de: wechselhaft   | alternatives: unbeständig  <- CHECK
+[oynak:loose_unstable] adjective · B1
+  gloss: not firmly fixed; wobbly or loose
+  definition: yerine sıkıca bağlı olmadığı için hareket eden
+  example: Bu sandalye biraz oynak, dikkatli otur.
+  en: wobbly   | alternatives: loose
+  de: wackelig   | alternatives: locker  <- CHECK
+[oynak:lively] adjective · B1
+  gloss: lively and rhythmic, especially of music or dancing
+  definition: insana dans etme isteği veren, canlı ve ritimli
+  example: Düğünde oynak bir müzik çalmaya başladı.
+  en: lively   | alternatives: upbeat
+  de: schwungvoll   | alternatives: lebhaft / mitreißend  <- CHECK
+
+## WORD: oynamak
+[oynamak:play_game] verb · A1
+  gloss: take part in a game or sport for fun or competition
+  definition: eğlenmek ya da yarışmak için kurallı bir etkinliğe veya spora katılmak
+  example: Akşam parkta arkadaşlarımla futbol oynayacağım.
+  en: to play
+  de: spielen  <- CHECK
+[oynamak:perform_act] verb · B1
+  gloss: perform a role in a play, film, or other production
+  definition: bir tiyatro veya filmde bir karakteri canlandırmak
+  example: Bu filmde çok ünlü bir kahramanı oynuyor.
+  en: to play   | alternatives: to act
+  de: spielen   | alternatives: darstellen  <- CHECK
+[oynamak:dance] verb · A2
+  gloss: move rhythmically to music, especially in a folk dance
+  definition: müzik eşliğinde ritimli adımlar atmak
+  example: Düğünde herkes halk oyunları oynadı.
+  en: to dance
+  de: tanzen  <- CHECK
+[oynamak:move_wiggle] verb · B1
+  gloss: move or shake slightly, especially a part of the body
+  definition: yerinde sabit durmayıp hafifçe kımıldamak
+  example: Ön dişim birkaç gündür oynuyor.
+  en: to wobble   | alternatives: to move / to be loose
+  de: wackeln  <- CHECK
+
+## WORD: oynatıcı
+[oynatıcı:media_player] noun · A2
+  gloss: device or program that plays audio or video
+  definition: ses veya görüntü kayıtlarını çalıştıran cihaz ya da program
+  example: Bu videoyu açmak için başka bir oynatıcı kullanmalısın.
+  en: player   | alternatives: media player
+  de: Player   | alternatives: Media-Player  <- CHECK
+
+## WORD: oynaşmak
+[oynaşmak:play_together] verb · C1
+  gloss: to play together, frolic, romp about
+  definition: birlikte neşeyle hareket edip eğlenmek
+  example: Çocuklar bahçede saatlerce oynaştı.
+  en: to frolic   | alternatives: to romp / to play together
+  de: spielen   | alternatives: herumtollen  <- CHECK
+
+## WORD: oysa
+[oysa:whereas_but] conjunction · A2
+  gloss: used to contrast: but in fact, while on the contrary
+  definition: iki durum arasındaki karşıtlığı göstermek için kullanılan bağlaç
+  example: Herkes dışarı çıktı, oysa ben evde kalmak istedim.
+  en: whereas   | alternatives: but
+  de: aber   | alternatives: während / wohingegen  <- CHECK
+
+## WORD: oysaki
+[oysaki:whereas_but] conjunction · B2
+  gloss: used to contrast with what was expected; but in fact
+  definition: beklenenin tersine bir durumu anlatmak için kullanılan bağlaç
+  example: Herkes onu başarılı sanıyordu, oysaki sınavı geçemedi.
+  en: whereas   | alternatives: when in fact
+  de: dabei  <- CHECK
+
+## WORD: oyuk
+[oyuk:hollow_cavity] noun · B2
+  gloss: a hollow space or cavity in something solid
+  definition: sert bir şeyin içinde kalan boşluk veya çukur bölüm
+  example: Ağacın gövdesindeki oyukta küçük bir kuş yaşıyordu.
+  en: hollow   | alternatives: cavity
+  de: Höhlung   | alternatives: Höhle / Hohlraum  <- CHECK
+[oyuk:pit_hole] noun · B2
+  gloss: a small pit or hole in the ground or a surface
+  definition: toprakta ya da bir yüzeyde bulunan küçük çukur
+  example: Yağmurdan sonra yolda derin bir oyuk oluştu.
+  en: hole   | alternatives: pit / depression
+  de: Loch   | alternatives: Vertiefung / Grube  <- CHECK
+
+## WORD: oyun
+[oyun:game] noun · A1
+  gloss: an activity with rules, played for fun or competition
+  definition: eğlenmek veya yarışmak için kurallarla yapılan etkinlik
+  example: Çocuklar bahçede saklambaç oyunu oynuyor.
+  en: game
+  de: Spiel  <- CHECK
+[oyun:theatrical_play] noun · B1
+  gloss: a story performed by actors on stage
+  definition: sahnede sanatçılar tarafından canlandırılan hikâye
+  example: Bu akşam tiyatroda yeni bir oyun izledik.
+  en: play
+  de: Theaterstück   | alternatives: Stück / Schauspiel  <- CHECK
+
+## WORD: oyunbozan
+[oyunbozan:spoilsport] adjective · B2
+  gloss: person who ruins others' fun or refuses to join in
+  definition: başkalarının keyifli zamanını engelleyen veya etkinliğe katılmayı reddeden kişi
+  example: Oyunbozan çocuk gezimize katılmak istemedi.
+  en: spoilsport   | alternatives: killjoy
+  de: Spielverderber   | alternatives: Spaßbremse  <- CHECK
+
+## WORD: oyuncak
+[oyuncak:toy_plaything] noun · A1
+  gloss: an object children play with
+  definition: çocukların eğlenmek için kullandığı nesne
+  example: Küçük kardeşim yeni oyuncağıyla saatlerce oynadı.
+  en: toy
+  de: Spielzeug  <- CHECK
+
+## WORD: oyuncak bebek
+[oyuncak bebek:doll_toy] noun · A1
+  gloss: a toy shaped like a small person, usually a girl
+  definition: çocukların eğlenmek için kullandığı, küçük bir insan biçimindeki eşya
+  example: Kardeşim oyuncak bebeğine yeni bir elbise dikti.
+  en: doll
+  de: Puppe  <- CHECK
+
+## WORD: oyuncu
+[oyuncu:player_participant] noun · A2
+  gloss: a person who takes part in a game or sport
+  definition: bir yarışmaya veya spora katılan kişi
+  example: Takımdaki her oyuncu sahaya çıkmaya hazır.
+  en: player
+  de: Spieler  <- CHECK
+[oyuncu:actor_performer] noun · A2
+  gloss: a person who acts in films, plays or TV
+  definition: film, dizi veya tiyatroda rol yapan kişi
+  example: Bu filmdeki oyuncu çok başarılıydı.
+  en: actor   | alternatives: performer
+  de: Schauspieler   | alternatives: Darsteller  <- CHECK
+
+## WORD: ozan
+[ozan:poet_bard] noun · B1
+  gloss: a traditional or folk poet, often a wandering minstrel
+  definition: halk şiiri söyleyen, saz çalan gezgin şair
+  example: Köy düğününde yaşlı bir ozan türkü söyledi.
+  en: bard   | alternatives: folk poet / minstrel
+  de: Barde  <- CHECK
+
+## WORD: ozon
+[ozon:ozone_gas] noun · B2
+  gloss: a form of oxygen with a sharp smell, in the atmosphere
+  definition: atmosferde bulunan, keskin kokulu bir oksijen türü
+  example: Ozon, atmosferin üst katmanlarında Güneş'ten gelen zararlı ışınları tutar.
+  en: ozone
+  de: Ozon  <- CHECK
+
+## WORD: oğlak
+[oğlak:young_goat] noun · B2
+  gloss: a young goat; a baby goat
+  definition: keçi yavrusu
+  example: Oğlak annesinin peşinden ağıla girdi.
+  en: kid   | alternatives: young goat
+  de: Zicklein  <- CHECK
+[oğlak:zodiac_capricorn] noun · B2
+  gloss: the zodiac sign Capricorn
+  definition: yirmi iki Aralık ile on dokuz Ocak arasında doğanların astrolojik burcu
+  example: Oğlak burcuyum, bu yüzden kışın doğdum.
+  en: Capricorn
+  de: Steinbock  <- CHECK
+
+## WORD: oğlan
+[oğlan:boy_child] noun · A1
+  gloss: a male child or young male person
+  definition: kız değil, erkek olan çocuk
+  example: Oğlan okuldan sonra futbol oynuyor.
+  en: boy
+  de: Junge  <- CHECK
+
+## WORD: oğul
+[oğul:son] noun · A1
+  gloss: a person's male child
+  definition: bir kişinin erkek çocuğu
+  example: Oğlum her akşam annesine yardım eder.
+  en: son
+  de: Sohn  <- CHECK
+
+## WORD: pabuç
+[pabuç:shoe_footwear] noun · B1
+  gloss: a light shoe worn on the foot
+  definition: ayağa giyilen, yürürken ayağı koruyan hafif eşya
+  example: Yağmurda yeni pabuçlarım hemen ıslandı.
+  en: shoe   | alternatives: footwear
+  de: Schuh  <- CHECK
+
+## WORD: padişah
+[padişah:sultan_ruler] noun · B1
+  gloss: the ruler of an Ottoman-style empire; a sultan
+  definition: bir imparatorluğu yöneten en yüksek yetkili kişi
+  example: Eski sarayda padişahın tahtı hâlâ duruyor.
+  en: sultan
+  de: Sultan  <- CHECK
+
+## WORD: pagan
+[pagan:non_christian_heathen] adjective · C1
+  gloss: relating to old polytheistic religions, not Christian, Jewish or Muslim
+  definition: Hristiyanlık, Yahudilik veya İslam dışındaki eski çok tanrılı inançlarla ilgili olan
+  example: Müzede pagan döneminden kalma küçük heykeller gördük.
+  en: pagan
+  de: heidnisch  <- CHECK
+
+## WORD: pagoda
+[pagoda:asian_temple_tower] noun · C1
+  gloss: a tall multi-tiered tower used as a temple in East Asia
+  definition: bazı Asya ülkelerinde tapınak olarak kullanılan, kat kat yükselen kule
+  example: Gezginler, tapınağın bahçesindeki eski pagodayı hayranlıkla izledi.
+  en: pagoda
+  de: Pagode  <- CHECK
+
+## WORD: paha
+[paha:price_value] noun · A2
+  gloss: the amount of money something costs or is worth
+  definition: bir şeyin satılırken ödenen para miktarı
+  example: Bu eski arabanın pahası çok yüksek.
+  en: price   | alternatives: cost
+  de: Preis  <- CHECK
+[paha:worth_value] noun · B2
+  gloss: the importance or value of something
+  definition: bir şeyin insanlar için taşıdığı önem
+  example: Onun desteği benim için paha biçilemez.
+  en: value   | alternatives: importance / worth
+  de: Wert   | alternatives: Bedeutung  <- CHECK
+
+## WORD: pahalı
+[pahalı:expensive] adjective · A1
+  gloss: costing a lot of money
+  definition: satın almak için çok para gerektiren
+  example: Bu restoranda yemekler çok pahalı.
+  en: expensive   | alternatives: costly
+  de: teuer  <- CHECK
+
+## WORD: pak
+[pak:clean_pure] adjective · C1
+  gloss: clean, pure, free from dirt
+  definition: kir ve lekeden arınmış, tertemiz durumda olan
+  example: Beyaz gömleği ütüleyip pak bir hâlde dolaba koydu.
+  en: clean   | alternatives: pure
+  de: sauber   | alternatives: rein  <- CHECK
+
+## WORD: paket
+[paket:parcel_package] noun · A2
+  gloss: something wrapped or boxed for sending or carrying
+  definition: içine eşya konup taşımak veya göndermek için sarılan ya da kutuya konan şey
+  example: Kargodan gelen paketi akşam açtım.
+  en: package   | alternatives: parcel
+  de: Paket   | alternatives: Päckchen  <- CHECK
+[paket:packet_of_goods] noun · A2
+  gloss: a small sealed container of a product sold in shops
+  definition: içinde bir ürün satılan küçük, kapalı ambalaj
+  example: Markette bir paket bisküvi aldım.
+  en: packet   | alternatives: pack
+  de: Packung   | alternatives: Paket  <- CHECK
+
+## WORD: paketlemek
+[paketlemek:wrap_package] verb · A2
+  gloss: to put something into a package for storage or delivery
+  definition: bir şeyi saklamak ya da göndermek için bir kutuya veya kâğıda koymak
+  example: Yarın göndermek için kitapları paketledim.
+  en: to pack   | alternatives: to package / to wrap
+  de: verpacken   | alternatives: packen / einpacken  <- CHECK
+
+## WORD: pakt
+[pakt:agreement_alliance] noun · B2
+  gloss: a formal agreement or alliance between states or groups
+  definition: devletler veya gruplar arasında yapılan resmi anlaşma
+  example: İki ülke arasında savunma konusunda bir pakt imzalandı.
+  en: pact   | alternatives: treaty
+  de: Pakt   | alternatives: Bündnis / Abkommen  <- CHECK
+
+## WORD: pala
+[pala:curved_sword] noun · B2
+  gloss: a broad, curved sword, especially a scimitar
+  definition: geniş, eğri ağızlı ve kesici bir silah
+  example: Müzedeki pala camlı bir vitrinde sergileniyor.
+  en: scimitar   | alternatives: saber
+  de: Säbel  <- CHECK
+
+## WORD: palamut
+[palamut:fish_bonito] noun · B2
+  gloss: a small tuna fish eaten as food
+  definition: eti sıkça yenilen, denizde yaşayan bir balık türü
+  example: Akşam yemeğinde palamut pişireceğiz.
+  en: bonito
+  de: Bonito   | alternatives: Pelamide  <- CHECK
+
+## WORD: paleografi
+[paleografi:study_of_old_writing] noun · C1
+  gloss: the study of ancient handwriting and old scripts
+  definition: geçmiş dönemlere ait el yazılarını ve harf biçimlerini inceleyen bilim dalı
+  example: Bu dönem paleografi dersine kayıt oldum.
+  en: paleography
+  de: Paläografie   | alternatives: Paläographie  <- CHECK
+
+## WORD: palet
+[palet:painter_palette] noun · B2
+  gloss: a flat board on which an artist mixes paint
+  definition: ressamın boyaları karıştırıp üzerine dizdiği düz tahta
+  example: Ressam, mavi ile sarıyı palet üzerinde karıştırdı.
+  en: palette
+  de: Palette  <- CHECK
+[palet:shipping_pallet] noun · B2
+  gloss: a flat platform for stacking, storing, and moving goods
+  definition: eşyaları üst üste koyup taşımaya yarayan düz ahşap taban
+  example: Depodaki kutuları forkliftle palette taşıdılar.
+  en: pallet
+  de: Palette  <- CHECK
+[palet:swimming_fin] noun · B2
+  gloss: a fin worn on the foot for swimming or diving
+  definition: yüzerken veya dalarken ayağa takılan geniş yüzgeç
+  example: Antrenör yüzerken palet takmamı önerdi.
+  en: flipper   | alternatives: swim fin / fin
+  de: Schwimmflosse   | alternatives: Flosse  <- CHECK
+
+## WORD: palmiye
+[palmiye:palm_tree] noun · B1
+  gloss: a tall tropical tree with a long trunk and large fan-shaped leaves
+  definition: sıcak ülkelerde yetişen, uzun gövdeli ve geniş yapraklı bir ağaç
+  example: Sahildeki palmiye ağacının gölgesinde dinlendik.
+  en: palm tree
+  de: Palme  <- CHECK
+
+## WORD: palto
+[palto:coat_garment] noun · A1
+  gloss: a warm outer garment worn over other clothes
+  definition: soğukta giyilen kalın dış giysi
+  example: Paltonu giy, dışarısı çok soğuk.
+  en: coat
+  de: Mantel  <- CHECK
+
+## WORD: palyaço
+[palyaço:clown_performer] noun · A2
+  gloss: a comic performer with funny clothes and makeup, in a circus
+  definition: sirkte seyircileri güldüren, renkli giysili ve boyalı yüzlü gösterici
+  example: Çocuklar sirkteki palyaçoya çok güldü.
+  en: clown
+  de: Clown  <- CHECK
+
+## WORD: pamuk
+[pamuk:cotton_material] noun · A2
+  gloss: the soft plant fibres used to make cloth and other products
+  definition: yumuşak kumaşların ve bazı ürünlerin yapımında kullanılan bitki lifleri
+  example: Bu gömlek pamuktan yapılmış.
+  en: cotton
+  de: Baumwolle  <- CHECK
+
+## WORD: panayır
+[panayır:fair_festival] noun · B2
+  gloss: a large outdoor fair with stalls, rides and entertainment
+  definition: eğlence yerleri ve satıcı tezgâhları olan büyük açık hava şenliği
+  example: Her sonbahar kasabamızda büyük bir panayır kurulur.
+  en: fair
+  de: Jahrmarkt   | alternatives: Volksfest  <- CHECK
+
+## WORD: pancar
+[pancar:beetroot] noun · B2
+  gloss: the round red root vegetable eaten cooked or in salads
+  definition: kırmızı renkli, yuvarlak bir kök sebze
+  example: Salataya haşlanmış pancar doğradım.
+  en: beetroot   | alternatives: beet
+  de: Rote Bete   | alternatives: Rote Rübe  <- CHECK
+[pancar:sugar_beet] noun · B2
+  gloss: the large pale root grown to make sugar
+  definition: şeker üretmek için yetiştirilen iri ve açık renkli bir kök bitkisi
+  example: Fabrika, bölgedeki çiftçilerden pancar satın alıyor.
+  en: sugar beet
+  de: Zuckerrübe  <- CHECK
+
+## WORD: panda
+[panda:animal_bear] noun · B1
+  gloss: a large black-and-white bear from China that eats bamboo
+  definition: Çin’de yaşayan, bambu yiyen büyük siyah beyaz ayı türü
+  example: Hayvanat bahçesindeki panda bütün gün bambu yedi.
+  en: panda
+  de: Panda  <- CHECK
+
+## WORD: pandemi
+[pandemi:pandemic_outbreak] noun · B1
+  gloss: a disease outbreak spreading across countries or continents
+  definition: bir hastalığın birçok ülkeye veya kıtaya yayıldığı durum
+  example: Pandemi sırasında okullar bir süre kapandı.
+  en: pandemic
+  de: Pandemie  <- CHECK
+
+## WORD: panel
+[panel:discussion_group] noun · B2
+  gloss: a group of people chosen to discuss, judge, or advise
+  definition: bir konuyu tartışmak için seçilmiş uzman kişiler topluluğu
+  example: Panelde üç uzman çevre sorunlarını tartıştı.
+  en: panel
+  de: Gremium   | alternatives: Podium / Diskussionsrunde  <- CHECK
+[panel:flat_board_surface] noun · B2
+  gloss: a flat section forming part of a wall, door, or machine
+  definition: duvarın, kapının veya makinenin bir bölümünü oluşturan düz yüzey
+  example: Usta, kırık paneli dikkatlice değiştirdi.
+  en: panel   | alternatives: board
+  de: Paneel   | alternatives: Platte  <- CHECK
+
+## WORD: panik
+[panik:sudden_fear] noun · A2
+  gloss: a sudden strong feeling of fear that makes you act without thinking
+  definition: ansızın gelen çok güçlü korku hissi
+  example: Yangın alarmını duyunca herkes paniğe kapıldı.
+  en: panic
+  de: Panik  <- CHECK
+
+## WORD: paniklemek
+[paniklemek:panic] verb · B2
+  gloss: to suddenly feel frightened and lose control
+  definition: birden korkup ne yapacağını bilememek
+  example: Sınav başlayınca panikledi ve soruları okuyamadı.
+  en: to panic
+  de: in Panik geraten   | alternatives: panisch werden  <- CHECK
+
+## WORD: panjur
+[panjur:window_shutter] noun · B2
+  gloss: a hinged or sliding cover for a window, usually made of slats
+  definition: pencerenin dışına takılan, açılıp kapanan tahta veya metal örtü
+  example: Yazın güneşi engellemek için panjuru indirdik.
+  en: shutter   | alternatives: window shutter
+  de: Rollladen   | alternatives: Fensterladen / Jalousie  <- CHECK
+
+## WORD: pankart
+[pankart:banner_sign] noun · B1
+  gloss: a large sign or banner with a slogan, carried or displayed in public
+  definition: üzerinde kısa bir mesaj bulunan, kalabalık yerlerde taşınan veya asılan büyük yazı
+  example: Gösteride herkes pankart taşıyordu.
+  en: banner   | alternatives: placard / sign
+  de: Transparent   | alternatives: Banner / Plakat  <- CHECK
+
+## WORD: pankreas
+[pankreas:pancreas_organ] noun · C1
+  gloss: organ that produces digestive juices and insulin
+  definition: sindirime yardımcı sıvılar ve kan şekerini düzenleyen insülin üreten organ
+  example: Doktor, test sonuçlarını pankreasın durumuna göre değerlendirdi.
+  en: pancreas
+  de: Bauchspeicheldrüse  <- CHECK
+
+## WORD: pano
+[pano:notice_board] noun · B1
+  gloss: a board on a wall for putting up notices or pictures
+  definition: üzerine duyuru veya resim asılan düz yüzey
+  example: Öğretmen yeni listeyi koridordaki panoya astı.
+  en: noticeboard   | alternatives: bulletin board
+  de: Pinnwand   | alternatives: Anschlagtafel  <- CHECK
+[pano:display_screen] noun · B2
+  gloss: a flat panel or screen showing information or images
+  definition: bilgilerin veya görüntülerin gösterildiği düz ve geniş ekran
+  example: Görevli, güncel uçuş bilgilerini panoda gösterdi.
+  en: display   | alternatives: screen / display screen
+  de: Bildschirm   | alternatives: Anzeigetafel / Display  <- CHECK
+
+## WORD: pansiyon
+[pansiyon:guesthouse] noun · B1
+  gloss: a small, simple hotel or boarding house
+  definition: yolcuların para ödeyerek kısa süre kaldığı küçük ve sade konaklama yeri
+  example: Tatil boyunca sahile yakın bir pansiyonda kaldık.
+  en: guesthouse   | alternatives: boarding house
+  de: Pension   | alternatives: Gästehaus  <- CHECK
+
+## WORD: panter
+[panter:big_cat_panther] noun · B2
+  gloss: a large wild cat, especially a leopard or black panther
+  definition: leopar veya kara kürklü türüyle bilinen iri, yırtıcı yaban kedisi
+  example: Hayvanat bahçesindeki panter bütün gün uyudu.
+  en: panther
+  de: Panther  <- CHECK
+
+## WORD: pantolon
+[pantolon:trousers] noun · A1
+  gloss: a piece of clothing covering the legs, worn from waist down
+  definition: belden aşağısını örten, iki bacağı olan giysi
+  example: Bugün mavi pantolon giymek istiyorum.
+  en: trousers   | alternatives: pants
+  de: Hose  <- CHECK
+
+## WORD: panzehir
+[panzehir:antidote] noun · B2
+  gloss: a substance that counteracts a poison
+  definition: zehrin zararlı etkisini azaltan veya yok eden madde
+  example: Doktor, hastaya hemen panzehir verdi.
+  en: antidote
+  de: Gegengift   | alternatives: Antidot  <- CHECK
+
+## WORD: papa
+[papa:pope] noun · A2
+  gloss: the head of the Roman Catholic Church
+  definition: Katolik Kilisesi'nin en üst düzey din görevlisi
+  example: Papa, Vatikan'da önemli bir toplantıya katıldı.
+  en: pope
+  de: Papst  <- CHECK
+
+## WORD: papatya
+[papatya:daisy_flower] noun · B1
+  gloss: a small white flower with a yellow center
+  definition: sarı ortası ve beyaz yaprakları olan küçük bir çiçek
+  example: Bahçeden birkaç papatya toplayıp vazoya koydu.
+  en: daisy
+  de: Gänseblümchen   | alternatives: Margerite  <- CHECK
+
+## WORD: papaz
+[papaz:christian_priest] noun · A2
+  gloss: a Christian clergyman who leads a church
+  definition: Hristiyanların ibadet ettiği yerde törenleri yöneten din görevlisi
+  example: Papaz pazar günü kilisede ayin yaptı.
+  en: priest   | alternatives: clergyman
+  de: Priester   | alternatives: Pfarrer / Geistlicher  <- CHECK
+[papaz:playing_card_king] noun · A2
+  gloss: the king in a deck of playing cards
+  definition: iskambil destesindeki en yüksek değerdeki kartlardan biri
+  example: Papaz gelince oyunda sıra bana geçti.
+  en: king
+  de: König  <- CHECK
+
+## WORD: papağan
+[papağan:bird_parrot] noun · B1
+  gloss: a colourful tropical bird that can mimic human speech
+  definition: tropik bölgelerde yaşayan, parlak renkli ve insan seslerini taklit edebilen kuş
+  example: Papağan, sahibinin söylediği kelimeleri tekrarladı.
+  en: parrot
+  de: Papagei  <- CHECK
+
+## WORD: papirüs
+[papirüs:writing_material] noun · C1
+  gloss: ancient paper made from the papyrus plant
+  definition: eski çağlarda üzerine yazı yazılan, bir bitkiden yapılan ince malzeme
+  example: Müzede eski bir papirüs gördük.
+  en: papyrus
+  de: Papyrus  <- CHECK
+
+## WORD: papyon
+[papyon:bow_tie] noun · B2
+  gloss: a necktie tied in a bow, worn with formal clothes
+  definition: resmî kıyafetle boyna takılan, fiyonk biçiminde kısa kravat
+  example: Düğün için siyah bir papyon seçti.
+  en: bow tie
+  de: Fliege  <- CHECK
+
+## WORD: para
+[para:money] noun · A1
+  gloss: coins and notes used to buy things
+  definition: bir şey satın almak için kullanılan madeni ve kâğıt değerler
+  example: Bu kitabı almak için yeterli param var.
+  en: money
+  de: Geld  <- CHECK
+
+## WORD: para kazanmak
+[para kazanmak:earn_money] verb · A2
+  gloss: to get money by working or doing business
+  definition: çalışarak veya iş yaparak gelir elde etmek
+  example: Babam yeni işinde iyi para kazanıyor.
+  en: to earn money   | alternatives: to make money
+  de: Geld verdienen   | alternatives: verdienen  <- CHECK
+
+## WORD: para üstü
+[para üstü:change_money] noun · A2
+  gloss: money given back when you pay more than the price
+  definition: fiyatından fazla ödeme yapınca geri verilen miktar
+  example: Satıcı bana iki lira para üstü verdi.
+  en: change
+  de: Rückgeld   | alternatives: Wechselgeld  <- CHECK
+
+## WORD: parafin
+[parafin:paraffin_wax] noun · B2
+  gloss: a waxy petroleum product used in candles and coatings
+  definition: mum ve kaplama yapımında kullanılan, petrolden elde edilen bir tür yumuşak madde
+  example: Mum yapmak için eritilmiş parafin kullandık.
+  en: paraffin wax   | alternatives: paraffin
+  de: Paraffin  <- CHECK
+
+## WORD: paragraf
+[paragraf:text_section] noun · A2
+  gloss: a section of a written text made of several sentences
+  definition: bir yazının birkaç cümleden oluşan bölümü
+  example: Öğretmen bu paragrafı sesli okumamızı istedi.
+  en: paragraph
+  de: Absatz  <- CHECK
+
+## WORD: paragöz
+[paragöz:greedy_for_money] adjective · B2
+  gloss: excessively eager to get or keep money
+  definition: kazancını artırmaya ve elindekini vermemeye aşırı istekli
+  example: Ortak masrafları paylaşmak istemeyince paragöz olduğunu düşündüm.
+  en: money-grubbing   | alternatives: greedy
+  de: geldgierig   | alternatives: habgierig / geizig  <- CHECK
+
+## WORD: paralel
+[paralel:parallel_line] adjective · B1
+  gloss: extending in the same direction and remaining equally distant
+  definition: aynı yönde ilerleyen ve aralarındaki uzaklık değişmeyen
+  example: Bu iki paralel çizgi hiç kesişmiyor.
+  en: parallel
+  de: parallel  <- CHECK
+[paralel:similar_analogous] adjective · B1
+  gloss: similar in nature or happening at the same time
+  definition: özellikleri birbirine benzeyen veya aynı zamanda gerçekleşen
+  example: İki ülkede paralel gelişmeler yaşandı.
+  en: parallel   | alternatives: similar / analogous / corresponding
+  de: parallel   | alternatives: ähnlich / vergleichbar  <- CHECK
+
+## WORD: paralelkenar
+[paralelkenar:parallelogram] noun · C1
+  gloss: a four-sided flat shape with opposite sides parallel and equal
+  definition: karşılıklı kenarları birbirine eşit ve koşut olan dört kenarlı şekil
+  example: Öğretmen tahtaya büyük bir paralelkenar çizdi.
+  en: parallelogram
+  de: Parallelogramm  <- CHECK
+
+## WORD: parametre
+[parametre:parameter] noun · C1
+  gloss: a factor or variable that defines or shapes a system or situation
+  definition: bir durumu veya sistemi belirleyen ölçü ya da değişken
+  example: Bu deneyde sıcaklık en önemli parametre olarak kabul edildi.
+  en: parameter
+  de: Parameter  <- CHECK
+
+## WORD: paramparça etmek
+[paramparça etmek:smash_to_pieces] verb · B2
+  gloss: to break something into many small pieces
+  definition: bir şeyi vurarak ya da kırarak un ufak hâle getirmek
+  example: Çocuklar eski vazoyu yere atıp paramparça etti.
+  en: to smash   | alternatives: to shatter
+  de: zertrümmern  <- CHECK
+
+## WORD: paranoya
+[paranoya:mental_condition] noun · C1
+  gloss: a mental state of unreasonable suspicion and distrust of others
+  definition: başkalarına karşı aşırı ve yersiz güvensizlik duyma durumu
+  example: Ünlü olduktan sonra ciddi bir paranoyaya kapıldı.
+  en: paranoia
+  de: Paranoia  <- CHECK
+
+## WORD: paranoyak
+[paranoyak:paranoid_suspicious] adjective · B1
+  gloss: unreasonably suspicious, believing others intend harm
+  definition: başkalarının kendisine zarar vermek istediğini gereksiz yere düşünen
+  example: Son zamanlarda çok paranoyak davranıyor, herkesten şüpheleniyor.
+  en: paranoid
+  de: paranoid   | alternatives: misstrauisch  <- CHECK
+
+## WORD: parantez
+[parantez:parenthesis_punctuation] noun · B2
+  gloss: either of a pair of curved marks enclosing additional information
+  definition: cümlede ek bilgiyi çevreleyen iki eğri işaretten her biri
+  example: Bu kelimenin anlamını parantez içinde açıkladım.
+  en: parenthesis
+  de: Klammer   | alternatives: runde Klammer  <- CHECK
+
+## WORD: paravan
+[paravan:folding_screen] noun · B1
+  gloss: a movable screen used to divide a room or hide something
+  definition: bir yeri bölmek veya bir şeyi gizlemek için kullanılan taşınabilir perde
+  example: Odayı ikiye ayırmak için köşeye bir paravan koyduk.
+  en: folding screen   | alternatives: screen / room divider
+  de: Paravent   | alternatives: Raumteiler  <- CHECK
+[paravan:sham_front] adjective · B2
+  gloss: used as a cover to hide a real purpose or activity
+  definition: gerçek amacı gizlemek için kullanılan
+  example: Şirket, zararlarını paravan bir şirket üzerinden sakladı.
+  en: front   | alternatives: cover / dummy
+  de: vorgeschoben  <- CHECK
+
+## WORD: parazit
+[parazit:organism_parasite] noun · B1
+  gloss: an organism that lives on or inside another organism and feeds from it
+  definition: başka bir canlının üzerinde ya da içinde yaşayıp ondan beslenen canlı
+  example: Bu hastalık suda yaşayan bir parazitten bulaşıyor.
+  en: parasite
+  de: Parasit  <- CHECK
+
+## WORD: paraşüt
+[paraşüt:parachute] noun · B1
+  gloss: a device that opens like a canopy to slow a falling person or object
+  definition: yüksekten düşen kişi ya da eşyayı yavaşlatan, açılınca genişleyen araç
+  example: Eğitmen, atlayıştan önce paraşütü dikkatle kontrol etti.
+  en: parachute
+  de: Fallschirm  <- CHECK
+
+## WORD: pardon
+[pardon:excuse_me] noun · A2
+  gloss: a word said to apologize or to ask someone to repeat
+  definition: özür dilemek veya söyleneni tekrar istemek için söylenen söz
+  example: Pardon, biraz daha yavaş konuşabilir misiniz?
+  en: excuse me   | alternatives: sorry / pardon
+  de: Entschuldigung  <- CHECK
+
+## WORD: parfüm
+[parfüm:fragrance_product] noun · A2
+  gloss: a liquid with a pleasant smell, worn on the skin
+  definition: güzel kokması için cilde sürülen sıvı
+  example: Dışarı çıkmadan önce biraz parfüm sürdü.
+  en: perfume
+  de: Parfüm   | alternatives: Duft  <- CHECK
+
+## WORD: park
+[park:public_garden] noun · A1
+  gloss: public green area with trees and paths for recreation
+  definition: insanların dinlenip yürüyebildiği ağaçlı yeşil alan
+  example: Çocuklarla hafta sonu parkta yürüdük.
+  en: park
+  de: Park  <- CHECK
+[park:car_parking_area] noun · A2
+  gloss: area where cars may be left
+  definition: araçların bırakılması için ayrılmış yer
+  example: Bu sokakta uygun park yeri bulamadım.
+  en: parking area   | alternatives: parking lot / car park / parking
+  de: Parkplatz  <- CHECK
+
+## WORD: park etmek
+[park etmek:park_vehicle] verb · A2
+  gloss: to leave a vehicle in a place for a time
+  definition: bir aracı bir yerde bir süre bırakmak
+  example: Arabayı okulun önüne park ettim.
+  en: to park
+  de: parken  <- CHECK
+
+## WORD: parke
+[parke:flooring_parquet] noun · B2
+  gloss: wooden flooring made of fitted boards or tiles
+  definition: birbirine geçen ahşap levhalardan oluşan yer döşemesi
+  example: Salonun parkesi çok eski olduğu için değiştirdik.
+  en: parquet   | alternatives: parquet flooring
+  de: Parkett  <- CHECK

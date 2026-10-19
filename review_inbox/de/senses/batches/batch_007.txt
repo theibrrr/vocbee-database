@@ -1,0 +1,1151 @@
+## WORD: Boxer
+[Boxer:fighter_sport] noun · B2 · game · gender m
+  gloss: a person who fights as a sport, especially in boxing
+  definition: ein Sportler, der nach festen Regeln mit den Fäusten gegen einen Gegner kämpft
+  example: Der Boxer trainiert jeden Morgen vor dem nächsten Wettkampf.
+  en: boxer
+  tr: boksör
+[Boxer:dog_breed] noun · B2 · game · gender m
+  gloss: a medium-sized dog breed with a short face
+  definition: eine mittelgroße Hunderasse mit kurzem Gesicht
+  example: Der Boxer wartet geduldig vor der Haustür.
+  en: boxer
+  tr: boksör
+
+## WORD: Branche
+[Branche:industry_sector] noun · B1 · game · gender f
+  gloss: a particular area of business or industry
+  definition: ein Bereich der Wirtschaft, in dem ähnliche Unternehmen tätig sind
+  example: In dieser Branche arbeiten viele Menschen mit Holz.
+  en: industry   | alternatives: sector
+  tr: sektör   | alternatives: iş kolu
+
+## WORD: Brand
+[Brand:fire_blaze] noun · B1 · game · gender m
+  gloss: a large destructive fire
+  definition: ein großes Feuer, das viel zerstört
+  example: Der Brand zerstörte mehrere Häuser am Waldrand.
+  en: fire   | alternatives: blaze
+  tr: yangın
+
+## WORD: Brandwunde   (too long/short for the puzzle wheel)
+[Brandwunde:burn_wound] noun · B2 · no-game · gender f
+  gloss: an injury to the skin caused by heat or fire
+  definition: eine Verletzung der Haut, die durch Hitze oder Feuer entsteht
+  example: Nach dem Unfall am Grill hatte er eine schmerzhafte Brandwunde am Arm.
+  en: burn   | alternatives: burn wound
+  tr: yanık   | alternatives: yanık yarası
+
+## WORD: Brasilianer   (too long/short for the puzzle wheel)
+[Brasilianer:person_from_brazil] noun · A2 · no-game · gender m
+  gloss: a person from Brazil
+  definition: eine Person mit der Staatsangehörigkeit des größten Landes Südamerikas
+  example: Mein Nachbar ist Brasilianer und spricht Portugiesisch.
+  en: Brazilian
+  tr: Brezilyalı
+
+## WORD: Braten
+[Braten:roast_meat] noun · B2 · game · gender m
+  gloss: a piece of meat cooked in an oven
+  definition: ein großes Stück Fleisch, das im Backofen langsam zubereitet wurde
+  example: Zum Sonntagsessen gab es einen Braten mit Kartoffeln.
+  en: roast   | alternatives: joint
+  tr: rosto
+[Braten:frying_process] noun · B2 · game · gender n
+  gloss: the process of cooking food in a pan with heat
+  definition: das Garen von Lebensmitteln in einer Pfanne mit heißem Fett
+  example: Beim Braten sollte die Pfanne nicht zu voll sein.
+  en: frying
+  tr: kızartma
+
+## WORD: Brauch
+[Brauch:custom_tradition] noun · A2 · game · gender m
+  gloss: a traditional way of doing something in a community
+  definition: eine alte Gewohnheit, die viele Menschen in einer Gruppe teilen
+  example: Bei uns ist es ein Brauch, an Weihnachten zusammen zu singen.
+  en: custom   | alternatives: tradition
+  tr: gelenek
+
+## WORD: Brauerei   (too long/short for the puzzle wheel)
+[Brauerei:brewery] noun · B2 · no-game · gender f
+  gloss: a factory or company where beer is made
+  definition: ein Betrieb, in dem Bier hergestellt wird
+  example: Die kleine Brauerei am Stadtrand bietet auch Führungen an.
+  en: brewery
+  tr: bira fabrikası
+
+## WORD: Braut
+[Braut:bride_woman] noun · A2 · game · gender f
+  gloss: a woman who is getting married or has just married
+  definition: eine Frau, die bald heiratet oder gerade geheiratet hat
+  example: Die Braut trägt bei der Feier ein weißes Kleid.
+  en: bride
+  tr: gelin
+
+## WORD: Brei
+[Brei:thick_mush] noun · A2 · game · gender m
+  gloss: a soft, thick food made by cooking or mashing ingredients
+  definition: weiches, dickes Essen aus gekochten oder zerdrückten Zutaten
+  example: Für das Baby koche ich heute einen Brei aus Äpfeln.
+  en: mush   | alternatives: porridge
+  tr: püre
+
+## WORD: Bremse
+[Bremse:vehicle_brake] noun · A2 · game · gender f
+  gloss: a device that slows or stops a vehicle
+  definition: eine Vorrichtung, mit der man ein Fahrzeug langsamer macht oder anhält
+  example: Die Bremse an meinem Fahrrad funktioniert heute nicht richtig.
+  en: brake
+  tr: fren
+
+## WORD: Brennstoff   (too long/short for the puzzle wheel)
+[Brennstoff:fuel_material] noun · B1 · no-game · gender m
+  gloss: a material burned to produce heat or energy
+  definition: ein Material, das bei einer chemischen Reaktion Wärme oder Energie freisetzt
+  example: Holz und Kohle waren früher wichtige Brennstoffe für die Industrie.
+  en: fuel
+  tr: yakıt   | alternatives: yakacak
+
+## WORD: Brett
+[Brett:flat_piece_of_wood] noun · A2 · game · gender n
+  gloss: a flat piece of wood or similar material
+  definition: eine flache, feste Platte aus Holz oder ähnlichem Material
+  example: Wir schneiden das Gemüse auf einem sauberen Brett.
+  en: board
+  tr: tahta   | alternatives: levha
+[Brett:shelf_board] noun · B1 · game · gender n
+  gloss: a shelf or board fixed to a wall
+  definition: eine waagerechte Fläche an der Wand, auf die man Dinge stellt
+  example: Die Bücher stehen auf dem Brett über dem Schreibtisch.
+  en: shelf
+  tr: raf
+
+## WORD: Bridge
+[Bridge:card_game] noun · C1 · game · gender n
+  gloss: a card game played by four people in two partnerships
+  definition: ein Kartenspiel für vier Personen, die in zwei Teams gegeneinander spielen
+  example: Am Freitag treffen wir uns wieder zum Bridge.
+  en: bridge
+  tr: briç
+
+## WORD: Brief
+[Brief:letter_message] noun · A1 · game · gender m
+  gloss: a written message sent to someone by post
+  definition: ein Text auf Papier, den man per Post an jemanden schickt
+  example: Ich schreibe meiner Oma jeden Monat einen Brief.
+  en: letter
+  tr: mektup
+
+## WORD: Brieffreund   (too long/short for the puzzle wheel)
+[Brieffreund:pen_pal] noun · B2 · no-game · gender m
+  gloss: a person you exchange letters with, often in another country
+  definition: eine Person, mit der man regelmäßig auf dem Postweg schreibt, oft aus einem anderen Land
+  example: Mein Brieffreund aus Spanien hat mir gestern eine Karte geschickt.
+  en: pen pal
+  tr: mektup arkadaşı
+
+## WORD: Briefkasten   (too long/short for the puzzle wheel)
+[Briefkasten:mailbox_letterbox] noun · A2 · no-game · gender m
+  gloss: a box where mail is delivered or posted
+  definition: ein Behälter am Haus, in den der Zusteller Sendungen legt
+  example: Der Briefkasten ist heute schon voller Rechnungen.
+  en: mailbox
+  tr: posta kutusu
+
+## WORD: Briefmarke   (too long/short for the puzzle wheel)
+[Briefmarke:postage_stamp] noun · A2 · no-game · gender f
+  gloss: a small piece of paper stuck on a letter to pay for postage
+  definition: kleines Papierstück, das zur Bezahlung des Portos auf eine Postsendung geklebt wird
+  example: Am Schalter kaufe ich eine Briefmarke für die Postkarte.
+  en: stamp   | alternatives: postage stamp
+  tr: pul   | alternatives: posta pulu
+
+## WORD: Brieftasche   (too long/short for the puzzle wheel)
+[Brieftasche:wallet] noun · A2 · no-game · gender f
+  gloss: a small flat case for carrying money and cards
+  definition: ein kleines, flaches Etui, in dem man Geld und Karten trägt
+  example: Ich habe meine Brieftasche heute zu Hause vergessen.
+  en: wallet
+  tr: cüzdan
+
+## WORD: Briefumschlag   (too long/short for the puzzle wheel)
+[Briefumschlag:envelope_for_letters] noun · A2 · no-game · gender m
+  gloss: a paper cover for sending letters or documents
+  definition: eine flache Papiertasche, in die man Schriftstücke für die Post legt
+  example: Bitte steck die Rechnung in den Briefumschlag.
+  en: envelope
+  tr: zarf
+
+## WORD: Briefwechsel   (too long/short for the puzzle wheel)
+[Briefwechsel:correspondence_letters] noun · C1 · no-game · gender m
+  gloss: the exchange of letters between two people or groups
+  definition: gegenseitiger Austausch schriftlicher Nachrichten auf dem Postweg zwischen Personen oder Gruppen
+  example: Der Briefwechsel zwischen den beiden Wissenschaftlern dauerte viele Jahre.
+  en: correspondence   | alternatives: exchange of letters
+  tr: mektuplaşma   | alternatives: yazışma
+
+## WORD: Brille
+[Brille:eyeglasses] noun · A1 · game · gender f
+  gloss: a pair of lenses worn on the face to help you see
+  definition: zwei Gläser in einem Gestell, die man auf der Nase trägt, um besser zu sehen
+  example: Ohne meine Brille kann ich die Schrift nicht lesen.
+  en: glasses   | alternatives: eyeglasses
+  tr: gözlük
+
+## WORD: Brise
+[Brise:light_breeze] noun · B2 · game · gender f
+  gloss: a light gentle wind
+  definition: ein schwacher, angenehmer Wind
+  example: Am Meer wehte eine kühle Brise durch die Haare.
+  en: breeze
+  tr: esinti
+
+## WORD: Brite
+[Brite:british_person] noun · B1 · game · gender m
+  gloss: a person from Britain
+  definition: eine Person aus England, Schottland oder Wales
+  example: Der Brite arbeitet seit drei Jahren in unserer Firma.
+  en: Briton
+  tr: İngiliz   | alternatives: Britanyalı
+
+## WORD: Brokkoli   (too long/short for the puzzle wheel)
+[Brokkoli:vegetable_broccoli] noun · A2 · no-game · gender m
+  gloss: a green vegetable with a thick stalk and small flower heads
+  definition: ein grünes Gemüse mit einem dicken Stiel und vielen kleinen Köpfen
+  example: Heute gibt es Brokkoli mit Reis zum Abendessen.
+  en: broccoli
+  tr: brokoli
+
+## WORD: Bronze
+[Bronze:metal_alloy] noun · B1 · game · gender f
+  gloss: a brown metal made of copper and tin
+  definition: eine braune Metallmischung aus Kupfer und Zinn
+  example: Die alte Statue im Park ist aus Bronze gemacht.
+  en: bronze
+  tr: bronz
+
+## WORD: Broschüre   (too long/short for the puzzle wheel)
+[Broschüre:brochure_booklet] noun · B2 · no-game · gender f
+  gloss: a small printed booklet providing information or pictures
+  definition: ein dünnes gedrucktes Heft mit Informationen oder Bildern
+  example: Am Eingang liegen kostenlose Broschüren über die Ausstellung.
+  en: brochure   | alternatives: booklet / pamphlet
+  tr: broşür
+
+## WORD: Brot
+[Brot:bread_food] noun · A1 · game · gender n
+  gloss: a baked food made from flour and water
+  definition: ein gebackenes Lebensmittel aus Mehl und Wasser
+  example: Zum Frühstück esse ich gern Brot mit Käse.
+  en: bread
+  tr: ekmek
+
+## WORD: Bruch
+[Bruch:fracture_break] noun · B1 · game · gender m
+  gloss: a crack or breaking of something hard, especially a bone
+  definition: eine Stelle, an der ein harter Gegenstand oder Knochen durch einen Riss beschädigt ist
+  example: Nach dem Sturz zeigte das Röntgenbild einen Bruch im Arm.
+  en: fracture   | alternatives: break
+  tr: kırık
+[Bruch:breach_violation] noun · B2 · game · gender m
+  gloss: the breaking of a rule, promise or agreement
+  definition: das Nicht-Einhalten einer Regel, eines Versprechens oder einer Abmachung
+  example: Der Bruch seines Versprechens hat alle enttäuscht.
+  en: breach   | alternatives: violation
+  tr: ihlal   | alternatives: bozma
+[Bruch:mathematical_fraction] noun · B1 · game · gender m
+  gloss: a number representing part of a whole, written with numerator and denominator
+  definition: eine Zahl, die einen Teil eines Ganzen mit Zähler und Nenner angibt
+  example: In der Mathestunde rechnen wir heute mit einem Bruch.
+  en: fraction
+  tr: kesir
+
+## WORD: Bruder
+[Bruder:male_sibling] noun · A1 · game · gender m
+  gloss: a boy or man who has the same parents as you
+  definition: ein Junge oder Mann, der dieselben Eltern wie du hat
+  example: Mein Bruder spielt nach der Schule oft mit mir Fußball.
+  en: brother
+  tr: kardeş   | alternatives: erkek kardeş
+
+## WORD: Brunnen
+[Brunnen:water_well] noun · A2 · game · gender m
+  gloss: a structure or hole in the ground for getting water
+  definition: eine tiefe Stelle im Boden, aus der man Wasser holt
+  example: Im Dorf holen viele Menschen Wasser aus dem Brunnen.
+  en: well
+  tr: kuyu
+[Brunnen:fountain] noun · A2 · game · gender m
+  gloss: a decorative structure that sends water into the air
+  definition: eine Anlage, bei der Wasser nach oben spritzt und wieder herunterfällt
+  example: Auf dem Marktplatz steht ein schöner Brunnen mit Wasser.
+  en: fountain
+  tr: fıskiye   | alternatives: çeşme
+
+## WORD: Brust
+[Brust:chest_body_part] noun · A2 · game · gender f
+  gloss: the front part of the body between neck and stomach
+  definition: der vordere Teil des Körpers zwischen Hals und Bauch
+  example: Nach dem Laufen spürt er ein Stechen in der Brust.
+  en: chest
+  tr: göğüs
+[Brust:female_breast] noun · B1 · game · gender f
+  gloss: the milk-producing organ on a woman's chest
+  definition: das milchgebende Organ auf dem Oberkörper einer Frau
+  example: Die Mutter gibt ihrem Baby die Brust.
+  en: breast
+  tr: meme
+
+## WORD: Bräutigam   (too long/short for the puzzle wheel)
+[Bräutigam:groom_wedding] noun · B2 · no-game · gender m
+  gloss: a man who is getting married
+  definition: mann, der bei einer Hochzeit eine Frau heiratet
+  example: Der Bräutigam wartete nervös vor dem Standesamt.
+  en: groom
+  tr: damat
+
+## WORD: Brötchen   (too long/short for the puzzle wheel)
+[Brötchen:bread_roll] noun · A2 · no-game · gender n
+  gloss: a small round bread baked as an individual portion
+  definition: ein kleines rundes Gebäck, das man oft zum Frühstück isst
+  example: Zum Frühstück esse ich gern ein Brötchen mit Käse.
+  en: roll   | alternatives: bread roll
+  tr: küçük ekmek   | alternatives: sandviç ekmeği
+
+## WORD: Brücke
+[Brücke:bridge_structure] noun · A1 · game · gender f
+  gloss: a structure built over a river or road so people can cross
+  definition: ein Bauwerk über einem Fluss oder einer Straße, über das man gehen oder fahren kann
+  example: Wir gehen über die Brücke zum Park.
+  en: bridge
+  tr: köprü
+
+## WORD: Bube
+[Bube:boy_young_male] noun · C1 · game · gender m
+  gloss: a boy or young male, now somewhat old-fashioned
+  definition: ein Junge oder junger Mann, heute eher altmodisch gesagt
+  example: Der alte Mann erzählte, als Bube habe er oft im Wald gespielt.
+  en: boy
+  tr: oğlan   | alternatives: erkek çocuk
+[Bube:jack_card] noun · C1 · game · gender m
+  gloss: the playing card between ten and queen
+  definition: eine Spielkarte mit einem Wert zwischen der Zehn und der Dame
+  example: Beim Skat hatte ich zwei Buben auf der Hand.
+  en: jack
+  tr: vale
+
+## WORD: Buch
+[Buch:book_reading] noun · A1 · game · gender n
+  gloss: a set of printed pages bound together for reading
+  definition: gedruckte Seiten, die zusammengebunden sind und die man lesen kann
+  example: Abends lese ich gern ein Buch im Bett.
+  en: book
+  tr: kitap
+
+## WORD: Buche
+[Buche:beech_tree] noun · B2 · game · gender f
+  gloss: a large tree with smooth grey bark and edible nuts
+  definition: ein großer Baum mit glatter grauer Rinde und essbaren Früchten
+  example: Im Herbst färbt sich die Buche neben dem Weg golden.
+  en: beech
+  tr: kayın   | alternatives: kayın ağacı
+
+## WORD: Buchhandlung   (too long/short for the puzzle wheel)
+[Buchhandlung:bookshop] noun · B1 · no-game · gender f
+  gloss: a shop where books are sold
+  definition: ein Geschäft, in dem man gedruckte Werke zum Lesen kaufen kann
+  example: Ich habe das neue Wörterbuch in der Buchhandlung am Markt gekauft.
+  en: bookshop   | alternatives: bookstore
+  tr: kitapçı   | alternatives: kitabevi
+
+## WORD: Buchladen   (too long/short for the puzzle wheel)
+[Buchladen:bookshop] noun · A2 · no-game · gender m
+  gloss: a shop where books are sold
+  definition: ein Geschäft, in dem man gedruckte Werke zum Lesen kaufen kann
+  example: Ich gehe heute in den Buchladen und kaufe einen Roman.
+  en: bookshop   | alternatives: bookstore
+  tr: kitapçı   | alternatives: kitabevi
+
+## WORD: Buchstabe   (too long/short for the puzzle wheel)
+[Buchstabe:letter_of_alphabet] noun · A1 · no-game · gender m
+  gloss: a symbol of the alphabet used to write words
+  definition: ein Zeichen, mit dem man Wörter schreibt
+  example: Der erste Buchstabe meines Namens ist ein M.
+  en: letter
+  tr: harf
+
+## WORD: Bucht
+[Bucht:bay] noun · A2 · game · gender f
+  gloss: a part of the sea partly surrounded by land
+  definition: ein Teil des Meeres, der teilweise von Land umgeben ist
+  example: In dieser Bucht kann man sehr gut schwimmen.
+  en: bay
+  tr: koy
+
+## WORD: Buddhismus   (too long/short for the puzzle wheel)
+[Buddhismus:buddhism_religion] noun · B2 · no-game · gender m
+  gloss: a religion and philosophy founded in India
+  definition: eine in Indien entstandene Religion und Lehre über den Weg zu innerer Ruhe
+  example: Im Buddhismus spielen Mitgefühl und Meditation eine wichtige Rolle.
+  en: Buddhism
+  tr: Budizm
+
+## WORD: Bude
+[Bude:small_shop_stall] noun · B2 · game · gender f
+  gloss: a small shop or stall where goods are sold
+  definition: ein kleiner Verkaufsplatz, an dem Waren angeboten werden
+  example: An der Bude am Strand kauften wir kalte Getränke.
+  en: stall   | alternatives: kiosk
+  tr: büfe
+
+## WORD: Budget
+[Budget:financial_plan] noun · B1 · game · gender n
+  gloss: a plan of how much money is available and how it will be spent
+  definition: ein Plan, der zeigt, wie viel Geld man hat und wofür man es ausgibt
+  example: Für unseren Urlaub haben wir ein kleines Budget festgelegt.
+  en: budget
+  tr: bütçe
+
+## WORD: Bug
+[Bug:software_error] noun · B2 · game · gender m
+  gloss: a fault or error in a computer program
+  definition: ein Fehler in einem Programm, der dafür sorgt, dass es nicht richtig funktioniert
+  example: Nach dem letzten Update entdeckt das Team einen Bug.
+  en: bug   | alternatives: glitch
+  tr: yazılım hatası   | alternatives: hata
+[Bug:ship_front] noun · C1 · game · gender m
+  gloss: the front part of a ship or boat
+  definition: der vordere Teil eines Schiffes oder Bootes
+  example: Die Matrosen standen am Bug und beobachteten das Ufer.
+  en: bow   | alternatives: prow
+  tr: pruva
+
+## WORD: Bulle
+[Bulle:male_cattle] noun · B1 · game · gender m
+  gloss: an adult male of cattle
+  definition: ein erwachsenes männliches Rind
+  example: Der Bulle auf der Weide ist sehr groß und stark.
+  en: bull
+  tr: boğa
+
+## WORD: Bund
+[Bund:federation_union] noun · B2 · game · gender m
+  gloss: a political union or federation of states, groups, or people
+  definition: eine politische Gemeinschaft mehrerer Länder oder Gruppen mit gemeinsamen Regeln
+  example: Der Bund vertritt die gemeinsamen Interessen seiner Mitgliedstaaten.
+  en: federation   | alternatives: union
+  tr: federasyon   | alternatives: birlik
+[Bund:bunch_bundle] noun · B1 · game · gender m
+  gloss: a group of things tied or held together
+  definition: mehrere Dinge, die mit einer Schnur fest aneinander befestigt sind
+  example: Er legte einen Bund frischer Radieschen in den Korb.
+  en: bunch   | alternatives: bundle
+  tr: demet
+
+## WORD: Bundeskanzler   (too long/short for the puzzle wheel)
+[Bundeskanzler:head_of_government] noun · B2 · no-game · gender m
+  gloss: the head of the national government in Germany or Austria
+  definition: politisch verantwortlicher Leiter der nationalen Regierung in Deutschland oder Österreich
+  example: Der Bundeskanzler stellte heute seinen neuen Regierungsplan vor.
+  en: chancellor
+  tr: başbakan
+
+## WORD: Bundesland   (too long/short for the puzzle wheel)
+[Bundesland:federal_state] noun · B1 · no-game · gender n
+  gloss: a state that is part of a federal country like Germany or Austria
+  definition: ein Teil eines Staates mit eigener Regierung, zum Beispiel Bayern oder Tirol
+  example: Berlin ist ein Bundesland, aber auch eine große Stadt.
+  en: federal state   | alternatives: state
+  tr: eyalet   | alternatives: federal eyalet
+
+## WORD: Bundespräsident   (too long/short for the puzzle wheel)
+[Bundespräsident:federal_president] noun · B2 · no-game · gender m
+  gloss: the head of state of Germany
+  definition: das Staatsoberhaupt Deutschlands
+  example: Der Bundespräsident hält jedes Jahr eine Rede zum Tag der Einheit.
+  en: Federal President   | alternatives: president
+  tr: cumhurbaşkanı
+
+## WORD: Bundesregierung   (too long/short for the puzzle wheel)
+[Bundesregierung:federal_government] noun · B2 · no-game · gender f
+  gloss: the national government of Germany or another federal country
+  definition: die Gruppe der Ministerinnen und Minister, die ein ganzes Land politisch leitet
+  example: Die Bundesregierung stellte gestern ihren neuen Haushaltsplan vor.
+  en: federal government
+  tr: federal hükümet
+
+## WORD: Bundesrepublik   (too long/short for the puzzle wheel)
+[Bundesrepublik:federal_republic] noun · B1 · no-game · gender f
+  gloss: a republic made up of states with shared federal government
+  definition: ein Staat, in dem mehrere Länder eine gemeinsame Regierung haben
+  example: Seit meiner Kindheit lebe ich in der Bundesrepublik.
+  en: federal republic
+  tr: federal cumhuriyet
+
+## WORD: Bundesstaat   (too long/short for the puzzle wheel)
+[Bundesstaat:federal_state] noun · B1 · no-game · gender m
+  gloss: a state that is part of a federal country
+  definition: ein Teilgebiet eines Landes mit eigener Regierung und eigenen Gesetzen
+  example: Kalifornien ist ein bekannter Bundesstaat in den USA.
+  en: state   | alternatives: federal state
+  tr: eyalet
+[Bundesstaat:federation] noun · B2 · no-game · gender m
+  gloss: a country made up of states with a central government
+  definition: ein Land, das aus mehreren Teilen mit einer gemeinsamen Regierung besteht
+  example: Deutschland ist ein Bundesstaat mit sechzehn einzelnen Ländern.
+  en: federation
+  tr: federal devlet   | alternatives: federasyon
+
+## WORD: Bundestag   (too long/short for the puzzle wheel)
+[Bundestag:federal_parliament] noun · B1 · no-game · gender m
+  gloss: Germany's national parliament, elected to represent the people
+  definition: das gewählte Parlament der Bundesrepublik Deutschland
+  example: Bei der Wahl entscheiden die Bürger, wer im Bundestag sitzt.
+  en: Bundestag
+  tr: Federal Meclis
+
+## WORD: Bundeswehr   (too long/short for the puzzle wheel)
+[Bundeswehr:german_armed_forces] noun · B2 · no-game · gender f
+  gloss: the armed forces of Germany
+  definition: die Streitkräfte der Bundesrepublik Deutschland
+  example: Nach der Schule möchte er zur Bundeswehr gehen.
+  en: German armed forces   | alternatives: Bundeswehr
+  tr: Alman ordusu   | alternatives: Alman silahlı kuvvetleri
+
+## WORD: Burg
+[Burg:castle_fortress] noun · A2 · game · gender f
+  gloss: a large fortified building, often on a hill, from the Middle Ages
+  definition: ein großes, stark befestigtes Gebäude aus dem Mittelalter, oft auf einem Berg
+  example: Im Urlaub besichtigen wir eine alte Burg.
+  en: castle   | alternatives: fortress
+  tr: kale
+
+## WORD: Burger
+[Burger:hamburger_sandwich] noun · A2 · game · gender m
+  gloss: a sandwich consisting of a bun, patty, and toppings
+  definition: ein rundes Brötchen mit gebratenem Fleisch und Salat oder Käse
+  example: Nach dem Kino teilen wir uns einen Burger.
+  en: burger   | alternatives: hamburger
+  tr: hamburger   | alternatives: burger
+
+## WORD: Bursche
+[Bursche:young_man] noun · B2 · game · gender m
+  gloss: a boy or young man, often used casually
+  definition: ein Junge oder junger Mann, oft umgangssprachlich verwendet
+  example: Der Bursche da drüben hat meinen Platz genommen.
+  en: guy   | alternatives: boy / lad
+  tr: delikanlı
+
+## WORD: Bus
+[Bus:bus_vehicle] noun · A1 · game · gender m
+  gloss: a large road vehicle that carries many passengers
+  definition: ein großes Fahrzeug, das viele Leute auf der Straße mitnimmt
+  example: Ich fahre jeden Morgen mit dem Bus zur Arbeit.
+  en: bus
+  tr: otobüs
+
+## WORD: Busch
+[Busch:shrub_bush] noun · A2 · game · gender m
+  gloss: a small low woody plant with many branches
+  definition: eine niedrige Pflanze mit vielen holzigen Ästen
+  example: Im Garten versteckt sich die Katze unter dem Busch.
+  en: bush   | alternatives: shrub
+  tr: çalı
+
+## WORD: Busen
+[Busen:bosom_chest] noun · B1 · game · gender m
+  gloss: the chest or breast area, especially a woman's breasts
+  definition: der vordere Bereich des Oberkörpers, besonders bei einer Frau
+  example: Das Kleid liegt eng am Busen an.
+  en: breast   | alternatives: bosom / bust
+  tr: göğüs
+
+## WORD: Busfahrer   (too long/short for the puzzle wheel)
+[Busfahrer:bus_driver] noun · A2 · no-game · gender m
+  gloss: a person whose job is to drive a bus
+  definition: eine Person, die beruflich einen Bus lenkt
+  example: Der Busfahrer wartet noch auf die letzten Fahrgäste.
+  en: bus driver
+  tr: otobüs şoförü   | alternatives: şoför
+
+## WORD: Bushaltestelle   (too long/short for the puzzle wheel)
+[Bushaltestelle:bus_stop] noun · A2 · no-game · gender f
+  gloss: a place where a bus regularly stops to pick up passengers
+  definition: ein Ort an der Straße, an dem Menschen auf den Bus warten
+  example: An der Bushaltestelle warten schon viele Menschen.
+  en: bus stop
+  tr: otobüs durağı   | alternatives: durak
+
+## WORD: Butter
+[Butter:dairy_spread] noun · A1 · game · gender f
+  gloss: a soft yellow dairy fat used for spreading or cooking
+  definition: ein weiches, gelbes Lebensmittel aus Milch, das man aufs Brot streicht
+  example: Ich streiche mir morgens gern Butter aufs Brot.
+  en: butter
+  tr: tereyağı
+
+## WORD: Bäcker
+[Bäcker:baker_person] noun · A2 · game · gender m
+  gloss: a person who makes and sells bread and cakes
+  definition: eine Person, die Brot und Kuchen herstellt und verkauft
+  example: Der Bäcker macht jeden Morgen frische Brötchen für uns.
+  en: baker
+  tr: fırıncı
+
+## WORD: Bäckerei   (too long/short for the puzzle wheel)
+[Bäckerei:bakery_shop] noun · A2 · no-game · gender f
+  gloss: a shop where bread and cakes are made and sold
+  definition: ein Geschäft, in dem Brot und Kuchen zubereitet und verkauft werden
+  example: Ich hole mir jeden Morgen frische Brötchen aus der Bäckerei.
+  en: bakery
+  tr: fırın
+
+## WORD: Bär
+[Bär:bear_animal] noun · A2 · game · gender m
+  gloss: a large strong wild animal with thick fur
+  definition: ein großes, starkes Wildtier mit dickem Fell
+  example: Im Wald haben wir einen Bären mit seinen Jungen gesehen.
+  en: bear
+  tr: ayı
+
+## WORD: Börse
+[Börse:stock_exchange] noun · B2 · game · gender f
+  gloss: a place where stocks and shares are bought and sold
+  definition: ein Ort, an dem Aktien und Wertpapiere gehandelt werden
+  example: Die Kurse an der Börse sind heute stark gefallen.
+  en: stock exchange   | alternatives: stock market
+  tr: borsa
+
+## WORD: Bücherei   (too long/short for the puzzle wheel)
+[Bücherei:library] noun · B1 · no-game · gender f
+  gloss: a place where books are kept and can be borrowed
+  definition: ein Ort, an dem man Medien ausleihen und vor Ort lesen kann
+  example: In der Bücherei kann man Romane und Zeitschriften kostenlos ausleihen.
+  en: library
+  tr: kütüphane
+
+## WORD: Bücherregal   (too long/short for the puzzle wheel)
+[Bücherregal:bookshelf_furniture] noun · A2 · no-game · gender n
+  gloss: a piece of furniture with shelves for storing books
+  definition: ein Möbelstück mit mehreren Flächen, auf denen man Lesestoff aufbewahrt
+  example: Stell die neuen Romane bitte ins Bücherregal im Wohnzimmer.
+  en: bookshelf   | alternatives: bookcase
+  tr: kitaplık
+
+## WORD: Bügeleisen   (too long/short for the puzzle wheel)
+[Bügeleisen:clothes_iron] noun · A2 · no-game · gender n
+  gloss: an appliance used to press and smooth clothes with heat
+  definition: ein elektrisches Gerät, das Kleidung mit Hitze glatt macht
+  example: Ich muss mein Hemd noch mit dem Bügeleisen glätten.
+  en: iron
+  tr: ütü
+
+## WORD: Bühne
+[Bühne:stage_theatre] noun · A1 · game · gender f
+  gloss: a raised platform where actors or musicians perform
+  definition: eine erhöhte Fläche, auf der Künstler vor Publikum auftreten
+  example: Die Schauspieler stehen jetzt auf der Bühne.
+  en: stage
+  tr: sahne
+
+## WORD: Bündel
+[Bündel:bundle_bunch] noun · B2 · game · gender n
+  gloss: several things tied or gathered together
+  definition: mehrere Dinge, die zusammengebunden oder zusammengelegt sind
+  example: Er trug ein Bündel alter Zeitungen unter dem Arm.
+  en: bundle   | alternatives: bunch
+  tr: demet
+
+## WORD: Bündnis
+[Bündnis:alliance_pact] noun · B2 · game · gender n
+  gloss: an agreement between groups or countries to work together
+  definition: eine Vereinbarung zwischen Gruppen oder Ländern, gemeinsam zu handeln
+  example: Die beiden Parteien schlossen ein Bündnis für die nächste Wahl.
+  en: alliance   | alternatives: pact
+  tr: ittifak   | alternatives: birlik
+
+## WORD: Bürger
+[Bürger:citizen] noun · A2 · game · gender m
+  gloss: a person who legally belongs to a country or state
+  definition: eine Person, die rechtlich zu einem Staat gehört
+  example: Als Bürger darfst du bei der Wahl deine Stimme abgeben.
+  en: citizen
+  tr: vatandaş
+
+## WORD: Bürgerkrieg   (too long/short for the puzzle wheel)
+[Bürgerkrieg:civil_war] noun · B1 · no-game · gender m
+  gloss: a war between groups within the same country
+  definition: ein bewaffneter Konflikt zwischen Gruppen im selben Staat
+  example: Viele Familien flohen damals vor dem Bürgerkrieg ins Ausland.
+  en: civil war
+  tr: iç savaş
+
+## WORD: Bürgermeister   (too long/short for the puzzle wheel)
+[Bürgermeister:town_mayor] noun · B1 · no-game · gender m
+  gloss: the elected head of a town or city government
+  definition: die gewählte Person, die eine Stadt oder Gemeinde leitet
+  example: Der Bürgermeister begrüßt heute die neuen Bewohner.
+  en: mayor
+  tr: belediye başkanı
+
+## WORD: Bürgersteig   (too long/short for the puzzle wheel)
+[Bürgersteig:pavement_sidewalk] noun · A2 · no-game · gender m
+  gloss: the raised path beside a road for people walking
+  definition: ein Weg neben der Straße, auf dem Menschen zu Fuß gehen
+  example: Auf dem Bürgersteig warten wir, bis die Ampel grün wird.
+  en: sidewalk   | alternatives: pavement
+  tr: kaldırım
+
+## WORD: Büro
+[Büro:office] noun · A1 · game · gender n
+  gloss: a room or building where people do administrative or professional work
+  definition: ein Raum, in dem Menschen am Schreibtisch arbeiten
+  example: Mein Vater arbeitet heute den ganzen Tag im Büro.
+  en: office
+  tr: ofis   | alternatives: büro
+
+## WORD: Bürokratie   (too long/short for the puzzle wheel)
+[Bürokratie:administrative_system] noun · B2 · no-game · gender f
+  gloss: the system of official rules and administration in organizations or government
+  definition: viele Regeln und Behörden, die Entscheidungen langsam und kompliziert machen
+  example: Die Bürokratie in unserem Amt macht jede Genehmigung sehr kompliziert.
+  en: bureaucracy
+  tr: bürokrasi
+
+## WORD: Bürste
+[Bürste:brush_tool] noun · A2 · game · gender f
+  gloss: a tool with bristles for cleaning, grooming or painting
+  definition: ein Werkzeug mit vielen kurzen Haaren zum Putzen oder Kämmen
+  example: Nimm bitte die Bürste und mach deine Schuhe sauber.
+  en: brush
+  tr: fırça
+
+## WORD: Büstenhalter   (too long/short for the puzzle wheel)
+[Büstenhalter:bra_underwear] noun · B2 · no-game · gender m
+  gloss: an undergarment worn by women to support the breasts
+  definition: ein Kleidungsstück für Frauen, das die Brust stützt und unter Kleidung getragen wird
+  example: Für den Sport trägt sie einen bequemen Büstenhalter.
+  en: bra
+  tr: sütyen
+
+## WORD: Cafeteria   (too long/short for the puzzle wheel)
+[Cafeteria:self_service_cafeteria] noun · B2 · no-game · gender f
+  gloss: a self-service restaurant serving simple meals and drinks
+  definition: ein Ort, an dem man einfache Speisen und Getränke selbst auswählt und bezahlt
+  example: In der Cafeteria holen wir uns mittags etwas Warmes.
+  en: cafeteria   | alternatives: canteen
+  tr: kafeterya   | alternatives: kantin
+
+## WORD: Camping
+[Camping:camping_activity] noun · A2 · game · gender n
+  gloss: the activity of staying outdoors in a tent or camper
+  definition: eine Reiseart, bei der man draußen in einem Zelt oder Wohnmobil übernachtet
+  example: Im Sommer machen wir mit unseren Freunden Camping am See.
+  en: camping
+  tr: kamp
+
+## WORD: Campingplatz   (too long/short for the puzzle wheel)
+[Campingplatz:campsite] noun · B1 · no-game · gender m
+  gloss: an area where people can stay in tents or caravans
+  definition: ein Gelände, auf dem Menschen in Zelten oder Wohnwagen übernachten können
+  example: Im Sommer fahren wir mit dem Wohnwagen an den Campingplatz.
+  en: campsite   | alternatives: campground
+  tr: kamp alanı   | alternatives: kamp yeri
+
+## WORD: Campus
+[Campus:university_grounds] noun · B1 · game · gender m
+  gloss: the grounds and buildings of a university or college
+  definition: das Gelände und die Gebäude einer Hochschule
+  example: Nach der Vorlesung treffen wir uns vor der Bibliothek auf dem Campus.
+  en: campus
+  tr: kampüs
+
+## WORD: Cent
+[Cent:coin_unit] noun · A2 · game · gender m
+  gloss: a small unit of money equal to one hundredth of a euro
+  definition: ein kleiner Geldbetrag, der einem Hundertstel eines Euros entspricht
+  example: Das Brot kostet 80 Cent, und ich habe nur einen Euro.
+  en: cent
+  tr: sent
+
+## WORD: Center
+[Center:middle_point] noun · B1 · game · gender m
+  gloss: the middle point or part of something
+  definition: der mittlere Punkt oder Bereich von etwas
+  example: Der rote Punkt liegt genau im Center des Kreises.
+  en: center   | alternatives: middle
+  tr: merkez   | alternatives: orta
+
+## WORD: Champagner   (too long/short for the puzzle wheel)
+[Champagner:sparkling_wine] noun · B1 · no-game · gender m
+  gloss: a sparkling white wine from the Champagne region
+  definition: weißer Schaumwein aus einem französischen Weinbaugebiet nordöstlich von Paris
+  example: Zum Geburtstag haben wir eine Flasche Champagner geöffnet.
+  en: champagne
+  tr: şampanya
+
+## WORD: Chance
+[Chance:opportunity] noun · A1 · game · gender f
+  gloss: a favorable situation that makes something possible
+  definition: eine gute Gelegenheit, etwas zu schaffen oder zu bekommen
+  example: Diese Stelle ist eine große Chance für mich.
+  en: opportunity   | alternatives: chance
+  tr: fırsat   | alternatives: olanak
+
+## WORD: Chaos
+[Chaos:disorder_confusion] noun · B1 · game · gender n
+  gloss: a state of complete disorder and confusion
+  definition: ein Zustand, in dem alles durcheinander ist und niemand mehr durchblickt
+  example: Nach der Party herrschte in der Küche ein großes Chaos.
+  en: chaos   | alternatives: disorder
+  tr: kaos   | alternatives: kargaşa
+
+## WORD: Charakter   (too long/short for the puzzle wheel)
+[Charakter:personality_character] noun · A2 · no-game · gender m
+  gloss: the qualities that make up a person's nature
+  definition: die Art, wie ein Mensch denkt, fühlt und sich verhält
+  example: Sie hat einen starken Charakter und sagt offen ihre Meinung.
+  en: character   | alternatives: personality
+  tr: karakter   | alternatives: kişilik
+[Charakter:fictional_person] noun · B1 · no-game · gender m
+  gloss: a person in a story, film or play
+  definition: eine Person, die in einer Geschichte oder einem Film vorkommt
+  example: Der Hauptdarsteller spielt einen lustigen Charakter in diesem Film.
+  en: character
+  tr: karakter
+
+## WORD: Charme
+[Charme:personal_charm] noun · B1 · game · gender m
+  gloss: an attractive quality that makes people like someone
+  definition: eine besondere Ausstrahlung, die andere Menschen anzieht und sympathisch finden
+  example: Mit seinem freundlichen Charme gewinnt er schnell neue Freunde.
+  en: charm
+  tr: çekicilik   | alternatives: cazibe
+
+## WORD: Chauffeur   (too long/short for the puzzle wheel)
+[Chauffeur:professional_driver] noun · B2 · no-game · gender m
+  gloss: a person employed to drive a car for someone else
+  definition: eine Person, die beruflich für jemand anderen ein Auto fährt
+  example: Der Chauffeur holt den Geschäftsmann jeden Morgen pünktlich ab.
+  en: chauffeur   | alternatives: driver
+  tr: şoför
+
+## WORD: Chef
+[Chef:boss] noun · A2 · game · gender m
+  gloss: the person in charge of a company, department, or employees
+  definition: Person, die bei der Arbeit für andere verantwortlich ist
+  example: Unser Chef spricht heute mit allen Mitarbeitern.
+  en: boss   | alternatives: manager
+  tr: patron   | alternatives: amir
+
+## WORD: Chefin
+[Chefin:female_boss] noun · B2 · game · gender f
+  gloss: a woman who leads or manages a company or team
+  definition: eine Frau, die in einem Betrieb oder Team die Entscheidungen trifft
+  example: Unsere Chefin lädt das Team morgen zum Mittagessen ein.
+  en: boss   | alternatives: manager
+  tr: patron   | alternatives: müdür / yönetici
+
+## WORD: Chefredakteur   (too long/short for the puzzle wheel)
+[Chefredakteur:editor_in_chief] noun · C1 · no-game · gender m
+  gloss: the person in charge of a newspaper or magazine
+  definition: Person, die bei einer Zeitung oder Zeitschrift die letzte Entscheidung über Inhalte trifft
+  example: Der Chefredakteur bespricht die Titelseite mit dem Team.
+  en: editor-in-chief   | alternatives: chief editor
+  tr: genel yayın yönetmeni
+
+## WORD: Chemie
+[Chemie:science_subject] noun · B1 · game · gender f
+  gloss: the science that studies substances and how they react
+  definition: Naturwissenschaft, die Stoffe und ihre Veränderungen untersucht
+  example: In der Schule mochte ich Chemie besonders gern.
+  en: chemistry
+  tr: kimya
+
+## WORD: Chemikalie   (too long/short for the puzzle wheel)
+[Chemikalie:chemical_substance] noun · B2 · no-game · gender f
+  gloss: a substance produced or used in chemistry
+  definition: ein Stoff, der bei bestimmten Vorgängen entsteht oder verwendet wird
+  example: Diese Chemikalie darf man nicht ins Abwasser gießen.
+  en: chemical   | alternatives: chemical substance
+  tr: kimyasal madde   | alternatives: kimyasal
+
+## WORD: Chemiker   (too long/short for the puzzle wheel)
+[Chemiker:chemistry_scientist] noun · B1 · no-game · gender m
+  gloss: a person who studies or works with chemistry
+  definition: eine Person, die sich beruflich mit Stoffen und ihren Reaktionen beschäftigt
+  example: Der Chemiker arbeitet jeden Tag in seinem Labor an neuen Versuchen.
+  en: chemist
+  tr: kimyager
+
+## WORD: Chili
+[Chili:chili_pepper] noun · B2 · game · gender m
+  gloss: a small hot pepper used to flavour food
+  definition: eine kleine, scharfe Frucht, die man zum Würzen von Speisen verwendet
+  example: Ich gebe nur wenig Chili in die Suppe.
+  en: chili   | alternatives: chili pepper
+  tr: acı biber
+[Chili:chili_dish] noun · B2 · game · gender n
+  gloss: a spicy stew made with beans, meat and chili peppers
+  definition: ein scharfes Gericht mit Bohnen, Fleisch und kleinen roten Schoten
+  example: Zum Abendessen kocht mein Vater heute ein scharfes Chili.
+  en: chili   | alternatives: chili con carne
+  tr: acılı fasulye yemeği
+
+## WORD: Chinese
+[Chinese:chinese_language] noun · B1 · game · gender n
+  gloss: the language spoken in China
+  definition: eine Sprache Ostasiens mit zahlreichen regionalen Varianten
+  example: Meine Kollegin lernt seit einem Jahr Chinese.
+  en: Chinese
+  tr: Çince
+
+## WORD: Chinesisch   (too long/short for the puzzle wheel)
+[Chinesisch:chinese_language] noun · B1 · no-game · gender n
+  gloss: the language spoken in China
+  definition: eine Sprache mit vielen Tönen, die in Ostasien gesprochen wird
+  example: An der Universität lernt sie seit zwei Jahren Chinesisch.
+  en: Chinese
+  tr: Çince
+
+## WORD: Chip
+[Chip:electronic_component] noun · B1 · game · gender m
+  gloss: a small electronic component containing an integrated circuit
+  definition: ein kleines elektronisches Bauteil mit einem integrierten Schaltkreis
+  example: Der Chip speichert die Daten auf meiner Bankkarte.
+  en: chip
+  tr: çip
+[Chip:potato_crisp] noun · A2 · game · gender m
+  gloss: a thin fried potato slice eaten as a snack
+  definition: eine dünne, frittierte Kartoffelscheibe, die man als Snack isst
+  example: Zum Film esse ich gern Chips aus der Tüte.
+  en: potato chip   | alternatives: crisp
+  tr: cips
+
+## WORD: Chirurg
+[Chirurg:medical_surgeon] noun · B1 · game · gender m
+  gloss: a doctor who performs operations on patients
+  definition: ein Arzt, der Krankheiten durch Eingriffe am Körper behandelt
+  example: Der Chirurg erklärte mir den Ablauf vor dem Eingriff.
+  en: surgeon
+  tr: cerrah
+
+## WORD: Chor
+[Chor:singing_group] noun · B1 · game · gender m
+  gloss: a group of people who sing together
+  definition: eine Gruppe von Menschen, die gemeinsam singt
+  example: Am Freitag tritt unser Chor in der Kirche auf.
+  en: choir   | alternatives: chorus
+  tr: koro
+[Chor:part_of_song] noun · B2 · game · gender m
+  gloss: the part of a song that is repeated after each verse
+  definition: der Teil eines Liedes, der nach jeder Strophe wiederholt wird
+  example: Der Chor dieses Liedes geht mir einfach nicht aus dem Kopf.
+  en: chorus
+  tr: nakarat
+
+## WORD: Christ
+[Christ:christ_jesus] noun · A2 · game · gender m
+  gloss: the title of Jesus as the Messiah and saviour
+  definition: Titel für Jesus als den von Gott versprochenen Retter
+  example: Christ wurde in Bethlehem geboren.
+  en: Christ
+  tr: Mesih
+
+## WORD: Christentum   (too long/short for the puzzle wheel)
+[Christentum:christian_religion] noun · B1 · no-game · gender n
+  gloss: the religion based on the teachings of Jesus Christ
+  definition: eine Religion, die sich an den Lehren von Jesus orientiert
+  example: Das Christentum ist in vielen Ländern weit verbreitet.
+  en: Christianity
+  tr: Hristiyanlık
+
+## WORD: Christus   (too long/short for the puzzle wheel)
+[Christus:christ_religious_figure] noun · B1 · no-game · gender m
+  gloss: the title of Jesus as the Messiah in Christianity
+  definition: der Titel für Jesus als den von Gott gesandten Retter
+  example: In der Kirche sprechen die Gläubigen oft über Christus.
+  en: Christ
+  tr: Mesih
+
+## WORD: Chronik
+[Chronik:historical_record] noun · B2 · game · gender f
+  gloss: a written account of events in the order they happened
+  definition: eine schriftliche Darstellung wichtiger Ereignisse in zeitlicher Reihenfolge
+  example: Im Stadtarchiv fand ich eine Chronik aus dem Mittelalter.
+  en: chronicle
+  tr: kronik   | alternatives: tarihçe
+
+## WORD: Clown
+[Clown:circus_performer] noun · B1 · game · gender m
+  gloss: a funny performer in a circus with painted face
+  definition: eine Person im Zirkus mit bunt bemaltem Gesicht, die die Leute zum Lachen bringt
+  example: Die Kinder lachten laut, als der Clown in die Manege kam.
+  en: clown
+  tr: palyaço
+[Clown:foolish_person] noun · B2 · game · gender m
+  gloss: a person who behaves in a silly way
+  definition: jemand, der sich albern und nicht ernst benimmt
+  example: Mit seiner lauten Art macht er sich vor allen zum Clown.
+  en: fool   | alternatives: idiot
+  tr: soytarı
+
+## WORD: Club
+[Club:social_organization] noun · B1 · game · gender m
+  gloss: an organized group of people with a shared interest or activity
+  definition: eine Gruppe von Menschen, die gemeinsam ein Hobby oder Interesse haben
+  example: Er ist seit letztem Jahr Mitglied in einem Club für Schachspieler.
+  en: club   | alternatives: association / society
+  tr: kulüp
+[Club:nightclub_venue] noun · A2 · game · gender m
+  gloss: a place where people dance, listen to music, and drink at night
+  definition: ein Lokal, in dem man nachts tanzt und Musik hört
+  example: Am Samstag gehen wir mit Freunden in einen Club.
+  en: club   | alternatives: nightclub
+  tr: gece kulübü   | alternatives: kulüp
+
+## WORD: Coach
+[Coach:sports_trainer] noun · B1 · game · gender m
+  gloss: a person who trains a sports team or athlete
+  definition: eine Person, die eine Sportmannschaft oder einen Sportler trainiert
+  example: Unser Coach hat heute ein neues Training geplant.
+  en: coach   | alternatives: trainer
+  tr: antrenör
+[Coach:personal_advisor] noun · B2 · game · gender m
+  gloss: a professional who trains, advises, and supports someone
+  definition: eine Fachperson, die jemanden beruflich oder persönlich begleitet und unterstützt
+  example: Mein Coach hilft mir, meine Ziele klarer zu formulieren.
+  en: coach
+  tr: koç   | alternatives: danışman
+
+## WORD: Code
+[Code:secret_code] noun · A2 · game · gender m
+  gloss: a system of symbols used to hide or represent information
+  definition: eine Folge von Zeichen, mit der man eine Nachricht geheim schreibt
+  example: Ohne den Code konnte sie den Brief nicht lesen.
+  en: code   | alternatives: cipher
+  tr: şifre   | alternatives: kod
+
+## WORD: Cola
+[Cola:cola_drink] noun · A1 · game · gender f
+  gloss: a sweet dark fizzy soft drink
+  definition: ein süßes, dunkles Getränk mit Kohlensäure
+  example: Im Sommer trinke ich gern eine kalte Cola.
+  en: cola
+  tr: kola
+
+## WORD: College
+[College:higher_education_institution] noun · B1 · game · gender n
+  gloss: an institution providing higher education
+  definition: eine Einrichtung, an der man nach der Schule studieren kann
+  example: Meine Schwester besucht ein College in den USA.
+  en: college   | alternatives: university
+  tr: üniversite   | alternatives: yüksekokul
+
+## WORD: Comic
+[Comic:comic_book] noun · A2 · game · gender m
+  gloss: a magazine or book with stories told in pictures
+  definition: ein Heft mit Geschichten, die in Bildern erzählt werden
+  example: Mein Sohn liest jeden Abend einen Comic im Bett.
+  en: comic   | alternatives: comic book
+  tr: çizgi roman
+
+## WORD: Computer   (too long/short for the puzzle wheel)
+[Computer:computer_machine] noun · A1 · no-game · gender m
+  gloss: an electronic machine for storing and processing information
+  definition: ein elektronisches Gerät, mit dem man Informationen speichern und bearbeiten kann
+  example: Ich mache meine Hausaufgaben heute am Computer.
+  en: computer
+  tr: bilgisayar
+
+## WORD: Computerspiel   (too long/short for the puzzle wheel)
+[Computerspiel:video_game] noun · B1 · no-game · gender n
+  gloss: a game played on a computer or console
+  definition: ein Programm, mit dem man am Bildschirm spielt
+  example: Mein Sohn sitzt abends oft stundenlang vor dem Computerspiel.
+  en: video game   | alternatives: computer game
+  tr: bilgisayar oyunu   | alternatives: video oyunu
+
+## WORD: Cookie
+[Cookie:browser_cookie] noun · B2 · game · gender m
+  gloss: a small file stored by a website in a browser
+  definition: kleine Datei, die eine Webseite im Browser speichert
+  example: Ich lösche die Cookies, damit die Seite meine Daten vergisst.
+  en: cookie
+  tr: çerez
+[Cookie:biscuit_sweet] noun · A2 · game · gender m
+  gloss: a small flat sweet baked biscuit
+  definition: ein kleines, flaches Gebäck, das oft süß ist
+  example: Zum Kaffee esse ich gern einen Cookie.
+  en: cookie   | alternatives: biscuit
+  tr: kurabiye
+
+## WORD: Couch
+[Couch:sofa_furniture] noun · A2 · game · gender f
+  gloss: a long upholstered seat for several people
+  definition: ein langes, weiches Möbelstück, auf dem mehrere Personen sitzen können
+  example: Am Abend sitzen wir oft zusammen auf der Couch.
+  en: sofa   | alternatives: couch
+  tr: kanepe
+
+## WORD: Cousin
+[Cousin:male_cousin] noun · A2 · game · gender m
+  gloss: the son of your aunt or uncle
+  definition: der Sohn von Tante oder Onkel
+  example: Mein Cousin kommt am Samstag zu Besuch.
+  en: cousin
+  tr: kuzen
+
+## WORD: Cousine
+[Cousine:female_cousin] noun · A2 · game · gender f
+  gloss: the daughter of your aunt or uncle
+  definition: die Tochter von der Schwester oder dem Bruder eines Elternteils
+  example: Meine Cousine kommt am Wochenende zu Besuch.
+  en: cousin
+  tr: kuzen
+
+## WORD: Creme
+[Creme:cream_lotion] noun · A2 · game · gender f
+  gloss: a thick soft substance put on the skin to care for it
+  definition: eine weiche Masse, die man auf die Haut reibt, damit sie gepflegt bleibt
+  example: Nach dem Duschen benutze ich Creme für meine Hände.
+  en: cream   | alternatives: lotion
+  tr: krem
+
+## WORD: Cricket
+[Cricket:sport_game] noun · B2 · game · gender n
+  gloss: a team game played with a bat and ball
+  definition: ein Mannschaftsspiel, bei dem man mit einem Schläger einen Ball schlägt
+  example: In England schauen viele Leute im Sommer Cricket im Fernsehen.
+  en: cricket
+  tr: kriket
+
+## WORD: Curry
+[Curry:curry_dish] noun · B1 · game · gender n
+  gloss: a dish cooked with a spicy sauce or seasoned with spices
+  definition: ein Gericht mit einer würzigen Sauce, oft mit Fleisch oder Gemüse
+  example: Zum Abendessen koche ich heute ein scharfes Curry mit Reis.
+  en: curry
+  tr: köri
+[Curry:curry_powder] noun · B2 · game · gender n
+  gloss: a yellow mixture of spices used in cooking
+  definition: eine gelbe Mischung aus Gewürzen, die man zum Kochen verwendet
+  example: Für die Suppe gebe ich noch etwas Curry hinzu.
+  en: curry powder   | alternatives: curry
+  tr: köri
+
+## WORD: Dach
+[Dach:roof_of_building] noun · A2 · game · gender n
+  gloss: the covering on top of a building or house
+  definition: die obere Abdeckung eines Hauses, die vor Regen und Schnee schützt
+  example: Bei dem starken Sturm ist ein Teil vom Dach kaputtgegangen.
+  en: roof
+  tr: çatı
+
+## WORD: Dachboden   (too long/short for the puzzle wheel)
+[Dachboden:attic_loft] noun · B1 · no-game · gender m
+  gloss: the space or room just under the roof of a house
+  definition: ein Raum ganz oben im Haus, direkt unter den schrägen Flächen
+  example: Im Winter lagere ich die alten Koffer auf dem Dachboden.
+  en: attic   | alternatives: loft
+  tr: tavan arası   | alternatives: çatı katı

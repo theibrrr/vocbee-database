@@ -1,0 +1,2263 @@
+## WORD: bel
+[bel:waist_body_part] noun · B1
+  gloss: the middle part of the body, between the chest and the hips
+  definition: göğüs ile kalçalar arasında kalan vücut bölümü
+  example: Bu pantolon belimden biraz sıkıyor.
+  en: waist
+  de: Taille  <- CHECK
+[bel:back_of_body] noun · B1
+  gloss: the back or lower spine area of a person or animal
+  definition: insan veya hayvan gövdesinin arka tarafındaki omurga bölgesi
+  example: Ağır çantayı taşıyınca belim çok ağrıdı.
+  en: lower back   | alternatives: back
+  de: Rücken   | alternatives: Kreuz  <- CHECK
+[bel:spade] noun · B2
+  gloss: a long-handled tool used for digging and turning soil
+  definition: toprağı kazıp çevirmek için kullanılan uzun saplı araç
+  example: Bahçedeki toprağı bel ile biraz gevşettim.
+  en: spade   | alternatives: shovel
+  de: Spaten  <- CHECK
+
+## WORD: belde
+[belde:small_town] noun · B1
+  gloss: a small town or settlement, smaller than a city
+  definition: şehirden küçük, insanların yaşadığı yer
+  example: Yaz tatilinde bu beldeye sık sık gideriz.
+  en: town   | alternatives: small town / settlement
+  de: Kleinstadt   | alternatives: Ortschaft  <- CHECK
+
+## WORD: belediye
+[belediye:municipality] noun · A2
+  gloss: the local government of a city or town
+  definition: bir şehrin veya kasabanın yerel yönetimi
+  example: Belediye yeni parkın açılışını bugün yaptı.
+  en: municipality   | alternatives: local government
+  de: Stadtverwaltung   | alternatives: Gemeindeverwaltung  <- CHECK
+
+## WORD: beleş
+[beleş:free_of_charge] adjective · B2
+  gloss: costing nothing; given without payment
+  definition: hiç para ödemeden elde edilen, ücretsiz olan
+  example: Konser biletlerini beleş bulunca hemen aldık.
+  en: free   | alternatives: free of charge
+  de: kostenlos   | alternatives: gratis / umsonst  <- CHECK
+
+## WORD: belge
+[belge:document] noun · B1
+  gloss: an official paper or file that gives information or proof
+  definition: bilgi veren veya bir şeyi kanıtlayan resmî kâğıt ya da dosya
+  example: Başvuru için gerekli belgeleri bugün teslim ettim.
+  en: document
+  de: Dokument   | alternatives: Unterlage  <- CHECK
+
+## WORD: belgelemek
+[belgelemek:document_record] verb · B2
+  gloss: to record or prove something with documents or evidence
+  definition: bir olayın gerçek olduğunu kanıtlarla gösterip kayda geçirmek
+  example: Şirket, bütün harcamalarını faturalarla belgeledi.
+  en: to document   | alternatives: to record
+  de: belegen   | alternatives: dokumentieren  <- CHECK
+
+## WORD: belgesel
+[belgesel:documentary_film] noun · B1
+  gloss: a factual film or programme about real people, events, or subjects
+  definition: gerçek kişiler, olaylar veya konular hakkında bilgi veren film ya da program
+  example: Akşam doğa hakkında bir belgesel izledik.
+  en: documentary
+  de: Dokumentarfilm   | alternatives: Dokumentation  <- CHECK
+
+## WORD: belirgin
+[belirgin:clear_noticeable] adjective · B1
+  gloss: easy to see, recognize, or notice
+  definition: kolayca görülebilen veya fark edilebilen
+  example: Yeni saç kesimi yüzünde belirgin bir değişiklik yarattı.
+  en: noticeable   | alternatives: distinct
+  de: deutlich   | alternatives: auffällig / erkennbar  <- CHECK
+
+## WORD: belirlemek
+[belirlemek:determine_or_establish] verb · A2
+  gloss: to find out or establish what something is
+  definition: bir şeyin ne olduğunu bulmak veya karar vermek
+  example: Toplantının saatini bugün belirlemeliyiz.
+  en: to determine   | alternatives: to establish / to set
+  de: festlegen   | alternatives: bestimmen  <- CHECK
+
+## WORD: belirli
+[belirli:specific_certain] adjective · A2
+  gloss: particular, clearly defined and not general
+  definition: sınırları veya özellikleri açıkça tanımlanmış, genel olmayan
+  example: Her gün belirli bir saatte ders çalışırım.
+  en: specific   | alternatives: particular
+  de: bestimmt   | alternatives: festgelegt / konkret  <- CHECK
+
+## WORD: belirmek
+[belirmek:become_visible] verb · A2
+  gloss: to come into view, appear
+  definition: daha önce görünmeyen bir şey göz önüne çıkmak
+  example: Sis dağılınca uzakta bir ev belirdi.
+  en: to appear
+  de: erscheinen   | alternatives: auftauchen / sichtbar werden  <- CHECK
+[belirmek:become_clear] verb · B1
+  gloss: to become clear or evident
+  definition: anlaşılır ve kesin bir duruma gelmek
+  example: Raporu okuyunca gerçek neden belirdi.
+  en: to become clear   | alternatives: to emerge / to become apparent
+  de: deutlich werden   | alternatives: sich zeigen / klar werden  <- CHECK
+
+## WORD: belirsiz
+[belirsiz:unclear_indefinite] adjective · B1
+  gloss: not clearly known, decided, or defined
+  definition: açıkça bilinmeyen veya henüz karara bağlanmamış
+  example: Tatil planımız hâlâ belirsiz, yarın konuşalım.
+  en: uncertain   | alternatives: unclear / undecided
+  de: unklar   | alternatives: ungewiss / unbestimmt  <- CHECK
+
+## WORD: belirti
+[belirti:symptom] noun · B1
+  gloss: a sign of an illness or change in someone's condition
+  definition: bir hastalığın ya da sağlık durumundaki değişikliğin göstergesi
+  example: Bu belirti birkaç gündür devam ediyor.
+  en: symptom
+  de: Symptom   | alternatives: Anzeichen  <- CHECK
+[belirti:sign_evidence] noun · B2
+  gloss: an indication or piece of evidence of a condition, problem, or fact
+  definition: bir durumun, sorunun ya da gerçeğin var olduğunu gösteren işaret veya kanıt
+  example: Bu küçük hata, sistemdeki sorunun belirtisi olabilir.
+  en: sign   | alternatives: indication / evidence
+  de: Anzeichen   | alternatives: Hinweis  <- CHECK
+
+## WORD: belirtmek
+[belirtmek:state_express] verb · A2
+  gloss: to state, express, or mention something
+  definition: bir şeyi sözle açıkça söylemek
+  example: Öğretmen, sınav tarihini belirtti.
+  en: to state   | alternatives: to mention / to express
+  de: angeben   | alternatives: nennen / erwähnen  <- CHECK
+
+## WORD: belki
+[belki:perhaps] adverb · A1
+  gloss: used to say something may or may not happen or be true
+  definition: bir şeyin olmasının veya doğru olmasının kesin olmadığını anlatan söz
+  example: Belki yarın parka gideriz.
+  en: maybe   | alternatives: perhaps
+  de: vielleicht   | alternatives: möglicherweise  <- CHECK
+
+## WORD: bellek
+[bellek:memory_ability] noun · A2
+  gloss: the ability to store and recall information
+  definition: bilgileri akılda tutup sonra hatırlama yeteneği
+  example: Dedemin belleği hâlâ çok güçlü.
+  en: memory
+  de: Gedächtnis  <- CHECK
+
+## WORD: bellemek
+[bellemek:memorize] verb · B2
+  gloss: to learn something by heart so you can remember it
+  definition: bir bilgiyi ezberleyerek aklında tutmak
+  example: Sınavdan önce bütün formülleri bellemem gerekiyor.
+  en: to memorize
+  de: auswendig lernen   | alternatives: einprägen  <- CHECK
+
+## WORD: belli
+[belli:known_certain] adjective · A2
+  gloss: known, clear, not in doubt
+  definition: doğru olduğu kesin olarak bilinen
+  example: Sonuçlar yarın belli olacak.
+  en: known   | alternatives: certain / clear
+  de: bekannt   | alternatives: sicher  <- CHECK
+[belli:clear_obvious] adjective · A2
+  gloss: easy to see, understand, or recognize; evident
+  definition: kolayca görülen veya anlaşılan, açık
+  example: Yorgun olduğu yüzünden çok belli.
+  en: obvious   | alternatives: clear / evident
+  de: offensichtlich   | alternatives: deutlich / erkennbar  <- CHECK
+[belli:specific] adjective · B1
+  gloss: particular or specified, but not named or described exactly
+  definition: adı söylenmeyen ama belirli olan, herhangi bir değil
+  example: Toplantı belli bir saatte başlayacak, herkes hazır olsun.
+  en: certain   | alternatives: particular / specific
+  de: bestimmt   | alternatives: festgelegt / gewiss  <- CHECK
+
+## WORD: bembeyaz
+[bembeyaz:pure_white] adjective · A2
+  gloss: intensely or completely white in color
+  definition: tamamen kar renginde olan
+  example: Dağların tepesi karla bembeyaz oldu.
+  en: pure white   | alternatives: snow-white / bright white
+  de: schneeweiß   | alternatives: blütenweiß  <- CHECK
+
+## WORD: bemol
+[bemol:flat_sign_music] noun · C1
+  gloss: a musical sign that lowers a note by a semitone
+  definition: bir notayı yarım ses pesleştiren müzik işareti
+  example: Bu parçanın başında si bemol var.
+  en: flat
+  de: Erniedrigungszeichen  <- CHECK
+
+## WORD: ben
+[ben:first_person_singular] pronoun · A1
+  gloss: the person speaking; equivalent to “I”
+  definition: konuşurken kendisinden söz eden kişi için kullanılan zamir
+  example: Bugün ben okula erken geldim.
+  en: I
+  de: ich  <- CHECK
+[ben:skin_mole] noun · A2
+  gloss: a small dark spot on the skin
+  definition: ciltte görülen küçük, koyu renkli leke
+  example: Sırtımdaki ben yıllardır aynı boyutta kaldı.
+  en: mole
+  de: Muttermal   | alternatives: Leberfleck  <- CHECK
+
+## WORD: bencil
+[bencil:selfish] adjective · B1
+  gloss: thinking only of oneself, not caring about others
+  definition: yalnızca kendini düşünen, başkalarını önemsemeyen
+  example: Bencil davranıp bütün pastayı tek başına yedi.
+  en: selfish
+  de: egoistisch   | alternatives: selbstsüchtig  <- CHECK
+
+## WORD: benek
+[benek:spot_mark] noun · B1
+  gloss: a small round mark or dot of a different colour
+  definition: farklı renkte küçük ve yuvarlak bir iz
+  example: Bu kuşun kanatlarında siyah benekler var.
+  en: spot   | alternatives: dot
+  de: Fleck   | alternatives: Punkt / Tupfen  <- CHECK
+
+## WORD: benimki
+[benimki:mine_possessive] pronoun · A2
+  gloss: the one belonging to me; my own
+  definition: sahibi konuşan kişi olan şey
+  example: Herkes çantasını aldı, benimki hâlâ burada.
+  en: mine
+  de: meiner  <- CHECK
+
+## WORD: benimsemek
+[benimsemek:adopt_accept] verb · B1
+  gloss: to accept an idea, habit or method as your own
+  definition: bir düşünceyi, alışkanlığı ya da yöntemi kendine ait kabul etmek
+  example: Yeni çalışma yöntemini kısa sürede benimsedi.
+  en: to adopt   | alternatives: to embrace / to take up
+  de: übernehmen   | alternatives: annehmen  <- CHECK
+
+## WORD: beniz
+[beniz:face_complexion] noun · B2
+  gloss: the colour and appearance of a person's face
+  definition: yüzün aldığı renk ve genel görünüş
+  example: Korkunca benzi birden sarardı.
+  en: complexion
+  de: Gesichtsfarbe   | alternatives: Teint  <- CHECK
+
+## WORD: benlik
+[benlik:self_identity] noun · B1
+  gloss: a person's sense of their own identity and individuality
+  definition: kişinin kendini tanıma ve başkalarından farklı görme biçimi
+  example: Uzun süre yalnız kalmak, benliğini yeniden keşfetmesini sağladı.
+  en: sense of self   | alternatives: self / identity
+  de: Identität   | alternatives: Selbst  <- CHECK
+[benlik:ego_pride] noun · B2
+  gloss: an excessive sense of one's own importance
+  definition: kişinin kendini herkesten daha önemli görme duygusu
+  example: Benliği yüzünden arkadaşlarının önerilerini dinlemiyor.
+  en: ego   | alternatives: conceit / self-importance
+  de: Ego   | alternatives: Selbstüberschätzung / Hochmut  <- CHECK
+
+## WORD: benmerkezci
+[benmerkezci:self_centered] adjective · C1
+  gloss: thinking only of oneself; self-centred
+  definition: başkalarının isteklerini önemsemeyip yalnızca kendi çıkarlarını düşünen
+  example: Arkadaşları, sürekli kendi sorunlarından söz ettiği için ona benmerkezci diyor.
+  en: self-centered   | alternatives: egocentric
+  de: egozentrisch   | alternatives: selbstbezogen / egoistisch  <- CHECK
+
+## WORD: benzemek
+[benzemek:resemble] verb · A2
+  gloss: to look or be similar to someone or something
+  definition: bir kişi ya da şeyle görünüşü veya özellikleri yakın olmak
+  example: Küçük kardeşim babama çok benziyor.
+  en: to look like   | alternatives: to resemble / to be like
+  de: ähneln   | alternatives: gleichen  <- CHECK
+
+## WORD: benzer
+[benzer:similar] adjective · A2
+  gloss: resembling something else, alike
+  definition: başka bir şeye çok yakın olan, ondan çok farklı olmayan
+  example: Geçen hafta ben de benzer bir çanta aldım.
+  en: similar   | alternatives: alike
+  de: ähnlich   | alternatives: gleichartig / vergleichbar  <- CHECK
+
+## WORD: benzeri
+[benzeri:similar_like] adjective · B1
+  gloss: similar to, of the same kind as
+  definition: başka bir şeyle ortak özellikleri olan
+  example: Bu mağazada benzeri ürünler de satılıyor.
+  en: similar   | alternatives: like
+  de: ähnlich   | alternatives: vergleichbar / gleichartig  <- CHECK
+[benzeri:counterpart] noun · B1
+  gloss: a person or thing like another; an equivalent
+  definition: başka bir kişi ya da şeyle aynı özellikleri taşıyan şey
+  example: Bu ilacın benzeri eczanelerde daha ucuz satılıyor.
+  en: equivalent   | alternatives: counterpart
+  de: Gegenstück   | alternatives: Äquivalent  <- CHECK
+
+## WORD: benzin
+[benzin:fuel_gasoline] noun · A2
+  gloss: liquid fuel used in cars and engines
+  definition: araba ve motorların çalışması için kullanılan sıvı yakıt
+  example: Yola çıkmadan önce arabaya benzin aldık.
+  en: gasoline   | alternatives: gas / petrol
+  de: Benzin  <- CHECK
+
+## WORD: beraat etmek
+[beraat etmek:acquitted] verb · B1
+  gloss: to be declared not guilty by a court
+  definition: mahkeme kararıyla suçlu olmadığına karar verilmek
+  example: Uzun süren davanın sonunda beraat etti.
+  en: to be acquitted
+  de: freigesprochen werden  <- CHECK
+
+## WORD: beraber
+[beraber:together] adverb · A1
+  gloss: in company with each other; jointly
+  definition: başkalarıyla birlikte, aynı yerde ve zamanda
+  example: Akşam yemeğini beraber yiyelim.
+  en: together
+  de: zusammen   | alternatives: gemeinsam  <- CHECK
+[beraber:with_alongside] preposition · A1
+  gloss: in the company of; along with someone
+  definition: bir kişiyle aynı yerde ve onun yanında bulunarak
+  example: Kardeşimle beraber parka gittik.
+  en: with   | alternatives: along with
+  de: mit   | alternatives: zusammen  <- CHECK
+
+## WORD: beraberce
+[beraberce:together] adverb · B1
+  gloss: in company with each other; jointly
+  definition: birkaç kişi veya şey bir arada, birlikte
+  example: Bu işi beraberce bitirmemiz gerekiyor.
+  en: together   | alternatives: jointly
+  de: gemeinsam   | alternatives: zusammen  <- CHECK
+
+## WORD: beraberlik
+[beraberlik:togetherness] noun · B1
+  gloss: the state of being together or united
+  definition: bir arada bulunma ya da birlik içinde olma durumu
+  example: Ailemle geçirdiğim her an bana büyük bir beraberlik duygusu veriyor.
+  en: togetherness   | alternatives: unity
+  de: Zusammengehörigkeit  <- CHECK
+[beraberlik:draw_tie] noun · A2
+  gloss: a result in which neither side wins
+  definition: iki tarafın da kazanamadığı sonuç
+  example: Maç beraberlikle sonuçlandı ve herkes üzgündü.
+  en: draw   | alternatives: tie
+  de: Unentschieden   | alternatives: Remis  <- CHECK
+
+## WORD: berat
+[berat:official_certificate] noun · B2
+  gloss: an official document or certificate granting a right or privilege
+  definition: bir kişiye özel bir hak veya ayrıcalık verildiğini gösteren resmî belge
+  example: Bu berat, ona vakıf yöneticiliği hakkı tanıyor.
+  en: charter   | alternatives: patent / certificate
+  de: Urkunde   | alternatives: Verleihungsurkunde  <- CHECK
+
+## WORD: berbat
+[berbat:very_bad] adjective · A1
+  gloss: extremely bad or unpleasant
+  definition: çok kötü, hiç hoş olmayan
+  example: Dün hava çok berbattı, hep evde kaldık.
+  en: terrible   | alternatives: awful / horrible
+  de: schrecklich   | alternatives: furchtbar  <- CHECK
+
+## WORD: berber
+[berber:barber] noun · A2
+  gloss: a person whose job is cutting men's hair
+  definition: erkeklerin saçını kesen kişi
+  example: Berber saçımı çok kısa kesti.
+  en: barber
+  de: Friseur   | alternatives: Herrenfriseur  <- CHECK
+[berber:barbershop] noun · A2
+  gloss: the shop where a barber works
+  definition: insanların saçlarını kestirmek için gittiği dükkân
+  example: Mahalledeki berber bugün çok kalabalık.
+  en: barbershop
+  de: Friseursalon  <- CHECK
+
+## WORD: bere
+[bere:bruise] noun · B1
+  gloss: a dark mark and swelling caused by a blow
+  definition: bir darbe sonucu deride oluşan koyu renkli iz ve şişlik
+  example: Düştükten sonra bacağımda büyük bir bere oluştu.
+  en: bruise
+  de: Bluterguss   | alternatives: Hämatom / blauer Fleck / Prellung  <- CHECK
+
+## WORD: bereket
+[bereket:abundance] noun · B1
+  gloss: plenty; a large amount of something good
+  definition: bir yerde ya da bir şeyde bulunan çok miktarda iyi ürün
+  example: Bu yıl tarladaki bereket hepimizi sevindirdi.
+  en: abundance   | alternatives: plenty
+  de: Fülle   | alternatives: Überfluss / Reichtum  <- CHECK
+[bereket:blessing] noun · B1
+  gloss: a good thing that brings luck or benefit
+  definition: şans ve yarar getiren iyi bir şey
+  example: Bu yağmur çiftçiler için büyük bir bereket oldu.
+  en: blessing   | alternatives: boon
+  de: Segen   | alternatives: Glück  <- CHECK
+
+## WORD: beri
+[beri:since_time] preposition · A2
+  gloss: from a past time until now; used with ablative
+  definition: geçmişteki bir zamandan başlayarak bugüne kadar
+  example: Üç yıldan beri aynı evde yaşıyoruz.
+  en: since   | alternatives: for
+  de: seit  <- CHECK
+
+## WORD: berrak
+[berrak:clear_transparent] adjective · A2
+  gloss: clear and transparent, as of water, glass or air
+  definition: içinden kolayca görülen, bulanık olmayan
+  example: Dağ gölünün berrak suyunda balıkları gördük.
+  en: clear   | alternatives: transparent
+  de: klar   | alternatives: durchsichtig / transparent  <- CHECK
+
+## WORD: bertaraf
+[bertaraf:eliminated_removed] adjective · B2
+  gloss: done away with; removed or eliminated
+  definition: ortadan kaldırılmış, yok edilmiş veya giderilmiş olan
+  example: Bu sorun uygun bir planla kolayca bertaraf edildi.
+  en: eliminated   | alternatives: removed
+  de: beseitigt   | alternatives: ausgeräumt  <- CHECK
+
+## WORD: besbelli
+[besbelli:obvious_clear] adjective · B1
+  gloss: very clear, easy to see or understand
+  definition: kolayca anlaşılan, açık ve apaçık olan
+  example: Yorgun olduğu besbelli, gözleri hiç açılmıyor.
+  en: obvious   | alternatives: clear
+  de: offensichtlich   | alternatives: eindeutig  <- CHECK
+[besbelli:obviously_certainly] adverb · B1
+  gloss: used to say something is clearly true
+  definition: herkesin kolayca anlayacağı biçimde, kesin olarak
+  example: Besbelli, bu akşam yine yağmur yağacak.
+  en: obviously   | alternatives: clearly
+  de: offensichtlich   | alternatives: offenbar  <- CHECK
+
+## WORD: besin
+[besin:nutrient_food] noun · B1
+  gloss: substance that living things eat to grow and stay healthy
+  definition: canlıların büyümek ve sağlıklı kalmak için yediği madde
+  example: Sebze ve meyveler vücudumuz için önemli besin kaynaklarıdır.
+  en: nutrient   | alternatives: food
+  de: Nährstoff   | alternatives: Nahrung  <- CHECK
+
+## WORD: beslemek
+[beslemek:feed_nourish] verb · A2
+  gloss: to give food to a person or animal
+  definition: birine ya da bir hayvana yiyecek vermek
+  example: Her sabah kedimizi sütle besliyoruz.
+  en: to feed
+  de: füttern   | alternatives: ernähren  <- CHECK
+[beslemek:harbor_feeling] verb · B2
+  gloss: to have a feeling or thought in your mind
+  definition: bir duyguyu veya düşünceyi içinde taşımak, hissetmek
+  example: Yıllardır kalbinde ona karşı büyük bir sevgi besliyor.
+  en: to harbor   | alternatives: to hold
+  de: hegen  <- CHECK
+[beslemek:support_financially] verb · B1
+  gloss: to provide for someone's needs, keep them financially
+  definition: birinin geçimini sağlamak, ihtiyaçlarını karşılamak
+  example: Yıllardır ailesini tek başına besliyor.
+  en: to support   | alternatives: to provide for
+  de: ernähren   | alternatives: versorgen  <- CHECK
+
+## WORD: beslenme
+[beslenme:nutrition] noun · A2
+  gloss: the process of eating and getting food for health
+  definition: sağlıklı kalmak için yiyecekleri düzenli ve uygun biçimde tüketme işi
+  example: Doktor, sağlıklı beslenme konusunda bize bilgi verdi.
+  en: nutrition
+  de: Ernährung  <- CHECK
+[beslenme:feeding_supply] noun · A2
+  gloss: the act of providing food or being fed
+  definition: birine yiyecek sağlama veya yiyecek alma işi
+  example: Okul, çocuklara her gün beslenme hizmeti veriyor.
+  en: feeding
+  de: Verpflegung   | alternatives: Ernährung  <- CHECK
+
+## WORD: beste
+[beste:musical_composition] noun · B1
+  gloss: a piece of music, a musical composition
+  definition: notalarla oluşturulan müzik eseri
+  example: Bu akşam yeni bir beste dinleyeceğiz.
+  en: composition   | alternatives: piece of music
+  de: Komposition   | alternatives: Musikstück  <- CHECK
+
+## WORD: besteci
+[besteci:composer] noun · A2
+  gloss: a person who writes music
+  definition: şarkı ve müzik parçalarını oluşturan kişi
+  example: Bu besteci yeni film için güzel müzikler hazırladı.
+  en: composer
+  de: Komponist  <- CHECK
+
+## WORD: bestelemek
+[bestelemek:compose_music] verb · B1
+  gloss: to write or create a piece of music
+  definition: notaları bir araya getirerek yeni bir müzik eseri yaratmak
+  example: Dedem bu şarkıyı gençken bestelemiş.
+  en: to compose   | alternatives: to write
+  de: komponieren  <- CHECK
+
+## WORD: beta
+[beta:second_letter_greek] noun · B2
+  gloss: the second letter of the Greek alphabet
+  definition: alfadan sonra gelen Yunan harfi
+  example: Yunanca alıştırmasında beta harfini tanımaya çalıştık.
+  en: beta
+  de: Beta  <- CHECK
+
+## WORD: beter
+[beter:worse] adjective · B1
+  gloss: of poorer quality or condition than something else
+  definition: başka bir şeyden daha düşük kalitede ya da daha kötü durumda olan
+  example: Bu telefonun durumu eskisinden beter.
+  en: worse
+  de: schlechter  <- CHECK
+
+## WORD: betimleme
+[betimleme:description] noun · B1
+  gloss: the act of describing something in words
+  definition: bir şeyi sözlerle anlatma işi
+  example: Sınavda betimleme yaparken heyecanlandım.
+  en: description   | alternatives: depiction
+  de: Beschreibung   | alternatives: Schilderung  <- CHECK
+
+## WORD: betimlemek
+[betimlemek:describe] verb · B1
+  gloss: to say or write what someone or something is like
+  definition: bir şeyin neye benzediğini sözle veya yazıyla anlatmak
+  example: Yazar, köydeki yaşamı kitabında çok güzel betimlemiş.
+  en: to describe
+  de: beschreiben   | alternatives: schildern  <- CHECK
+[betimlemek:depict] verb · B2
+  gloss: to show or represent something in a picture or work of art
+  definition: bir şeyi resim veya sanat yoluyla göstermek
+  example: Ressam, tabloda eski bir köyü betimliyor.
+  en: to depict   | alternatives: to portray / to represent
+  de: darstellen   | alternatives: abbilden  <- CHECK
+
+## WORD: beton
+[beton:concrete_material] noun · B1
+  gloss: A hard building material made from cement, sand, water, and gravel
+  definition: çimento, kum, su ve çakılla yapılan sert yapı malzemesi
+  example: İşçiler bahçeye yeni bir beton yol döktü.
+  en: concrete
+  de: Beton  <- CHECK
+
+## WORD: betonarme
+[betonarme:made_of_reinforced_concrete] adjective · B2
+  gloss: built or made of reinforced concrete
+  definition: çelik çubuklarla güçlendirilmiş yapı malzemesinden yapılmış
+  example: Depremden sonra betonarme binalar daha güvenli kabul edildi.
+  en: reinforced concrete
+  de: aus Stahlbeton   | alternatives: stahlbetoniert  <- CHECK
+
+## WORD: bey
+[bey:polite_title] noun · A1
+  gloss: A polite title or form of address for a man, often after his name.
+  definition: bir erkeğe saygıyla seslenirken kullanılan unvan
+  example: Ahmet bey, toplantı saat kaçta başlıyor?
+  en: Mr.
+  de: Herr  <- CHECK
+[bey:ruler_or_official] noun · B2
+  gloss: A historical title for a Turkish ruler or high-ranking official.
+  definition: geçmişte bir bölgeyi yöneten ya da önemli görev taşıyan kişiye verilen unvan
+  example: Bey, ordusuyla birlikte şehre doğru ilerledi.
+  en: lord   | alternatives: bey / chieftain
+  de: Bey   | alternatives: Herrscher / Fürst  <- CHECK
+
+## WORD: beyan
+[beyan:formal_declaration] noun · B2
+  gloss: a formal statement declaring information, an opinion, or an intention
+  definition: bir konuda resmi olarak yazılı veya sözlü açıklama
+  example: Memur, vergi beyanını imzalamamı istedi.
+  en: declaration   | alternatives: statement
+  de: Erklärung   | alternatives: Aussage  <- CHECK
+
+## WORD: beyanname
+[beyanname:tax_declaration] noun · C1
+  gloss: an official written statement of income or goods for tax purposes
+  definition: vergi için gelir ve malları resmî kuruma bildiren yazılı belge
+  example: Muhasebeci, beyannameyi bugün vergi dairesine gönderdi.
+  en: tax return
+  de: Steuererklärung  <- CHECK
+
+## WORD: beyaz
+[beyaz:color_white] adjective · A1
+  gloss: of the colour of milk or snow
+  definition: süt veya kar renginde olan
+  example: Kışın dağların tepesi beyaz olur.
+  en: white
+  de: weiß  <- CHECK
+
+## WORD: beyazımsı
+[beyazımsı:whitish] adjective · B2
+  gloss: somewhat white, tending towards white
+  definition: süt rengine yakın ama tam o renkte olmayan
+  example: Bu taşın yüzeyi beyazımsı görünüyor.
+  en: whitish
+  de: weißlich  <- CHECK
+
+## WORD: beyefendi
+[beyefendi:polite_address_man] noun · A2
+  gloss: A respectful way to address or refer to a man; sir.
+  definition: bir erkeğe saygıyla seslenirken kullanılan söz
+  example: Beyefendi, çayınızı nasıl alırsınız?
+  en: sir
+  de: Herr   | alternatives: mein Herr  <- CHECK
+[beyefendi:gentleman] noun · A2
+  gloss: A polite, respectable, and well-mannered man.
+  definition: nazik ve saygılı davranan erkek
+  example: Komşumuz herkese yardım eden bir beyefendi.
+  en: gentleman
+  de: Gentleman  <- CHECK
+[beyefendi:polite] adjective · B1
+  gloss: Polite, courteous, and well-mannered.
+  definition: davranışları saygılı ve kibar olan
+  example: Toplantıda beyefendi müdürümüz herkesi dikkatle dinledi.
+  en: polite   | alternatives: courteous / gentlemanly / well-mannered
+  de: höflich   | alternatives: zuvorkommend  <- CHECK
+
+## WORD: beygir
+[beygir:horse] noun · B1
+  gloss: a large animal used for riding or pulling loads
+  definition: binmek veya yük taşımak için kullanılan büyük, güçlü bir hayvan
+  example: Çiftçi, yükü beygirle pazara götürdü.
+  en: horse
+  de: Pferd  <- CHECK
+
+## WORD: beyhude
+[beyhude:futile] adjective · B2
+  gloss: useless or unlikely to achieve the desired result
+  definition: istenen sonuca ulaşma ihtimali olmayan
+  example: Bu kadar kısa sürede çözüm aramak beyhude bir çaba.
+  en: futile   | alternatives: pointless / useless
+  de: vergeblich   | alternatives: zwecklos / nutzlos  <- CHECK
+[beyhude:in_vain_adverb] adverb · B2
+  gloss: done without success or purpose
+  definition: sonuç alamadan veya bir amaç olmadan yapılan biçimde
+  example: Beyhude uğraştık, kapı bir türlü açılmadı.
+  en: in vain
+  de: vergeblich   | alternatives: umsonst / erfolglos  <- CHECK
+
+## WORD: beyin
+[beyin:brain_organ] noun · A1
+  gloss: the organ inside the head that controls thought and movement
+  definition: kafanın içinde düşünmeyi ve hareketi yöneten organ
+  example: Doktor, beynin görüntüsünü ekranda gösterdi.
+  en: brain
+  de: Gehirn  <- CHECK
+[beyin:intelligent_person] noun · B2
+  gloss: a very intelligent person, the mind behind something
+  definition: bir işi ya da planı yöneten çok akıllı kişi
+  example: Bu projenin arkasındaki beyin hâlâ bilinmiyor.
+  en: brains   | alternatives: mastermind
+  de: Kopf   | alternatives: Gehirn  <- CHECK
+
+## WORD: beyit
+[beyit:verse_couplet] noun · C1
+  gloss: a pair of lines forming a unit in a poem
+  definition: şiirde anlam bütünlüğü olan iki dize
+  example: Şair bu beyitte aşkını çok güzel anlatmış.
+  en: couplet   | alternatives: distich
+  de: Verspaar   | alternatives: Zweizeiler  <- CHECK
+
+## WORD: beyzbol
+[beyzbol:baseball_sport] noun · B1
+  gloss: a bat-and-ball sport played between two teams
+  definition: iki takımın topa sopayla vurup sayı kazanmaya çalıştığı spor
+  example: Okuldan sonra arkadaşlarımla beyzbol oynuyoruz.
+  en: baseball
+  de: Baseball  <- CHECK
+
+## WORD: beyzbol sopası
+[beyzbol sopası:baseball_bat] noun · B1
+  gloss: a wooden or metal stick used to hit the ball in baseball
+  definition: oyunda topa vurmak için kullanılan uzun tahta ya da metal araç
+  example: Oyuncu yeni bir beyzbol sopası aldı.
+  en: baseball bat
+  de: Baseballschläger  <- CHECK
+
+## WORD: bez
+[bez:cloth_fabric] noun · A2
+  gloss: a piece of cloth or fabric used for wiping or covering
+  definition: silmek veya bir şeyi örtmek için kullanılan kumaş parçası
+  example: Masayı temizlemek için kuru bir bez aldım.
+  en: cloth   | alternatives: rag
+  de: Tuch   | alternatives: Lappen  <- CHECK
+[bez:gland_body_part] noun · B2
+  gloss: an organ in the body that produces substances, e.g. a gland
+  definition: vücutta hormon veya başka maddeler üreten organ
+  example: Doktor, tiroit bezimin düzenli çalıştığını söyledi.
+  en: gland
+  de: Drüse  <- CHECK
+
+## WORD: bezeli
+[bezeli:decorated_with] adjective · C1
+  gloss: adorned or decorated with something
+  definition: üzerinde süs ya da desen bulunan
+  example: Salonun duvarları ince işlemelerle bezeli görünüyordu.
+  en: adorned   | alternatives: decorated
+  de: verziert   | alternatives: geschmückt  <- CHECK
+
+## WORD: bezelye
+[bezelye:pea] noun · A1
+  gloss: a small round green seed eaten as a vegetable
+  definition: yemeklerde kullanılan küçük, yuvarlak ve yeşil sebze tanesi
+  example: Akşam yemeğine bezelye de ekledim.
+  en: pea
+  de: Erbse  <- CHECK
+
+## WORD: bezemek
+[bezemek:decorate] verb · B2
+  gloss: to add ornaments or patterns to make something look nicer
+  definition: bir şeyi süsleyerek daha güzel göstermek
+  example: Öğrenciler sınıfın duvarlarını renkli resimlerle bezemiş.
+  en: to decorate   | alternatives: to adorn
+  de: schmücken   | alternatives: verzieren  <- CHECK
+
+## WORD: bezgin
+[bezgin:weary_discouraged] adjective · B2
+  gloss: tired and discouraged, lacking interest or energy
+  definition: isteği ve enerjisi azalmış, umudu kırılmış
+  example: Uzun toplantıdan sonra herkes bezgin görünüyordu.
+  en: weary
+  de: lustlos   | alternatives: mutlos / entmutigt / erschöpft  <- CHECK
+
+## WORD: beğeni
+[beğeni:liking_approval] noun · B1
+  gloss: a feeling of liking or approving something
+  definition: bir şeyi güzel veya iyi bulma duygusu
+  example: Yeni şarkı dinleyicilerden büyük beğeni topladı.
+  en: appreciation   | alternatives: approval / liking
+  de: Zustimmung   | alternatives: Gefallen / Anerkennung  <- CHECK
+[beğeni:social_media_like] noun · B1
+  gloss: a 'like' on social media
+  definition: sosyal medyada bir paylaşımı onayladığını gösteren işaret
+  example: Fotoğrafıma çok sayıda beğeni geldi.
+  en: like
+  de: Like  <- CHECK
+
+## WORD: beğenmek
+[beğenmek:like_approve] verb · A2
+  gloss: to like or consider someone or something good
+  definition: birini ya da bir şeyi güzel veya iyi bulmak
+  example: Yeni öğretmenimizi herkes çok beğendi.
+  en: to like   | alternatives: to approve of
+  de: mögen   | alternatives: gut finden / gefallen  <- CHECK
+
+## WORD: beş
+[beş:number_five] numeral · A1
+  gloss: the number 5
+  definition: dörtten sonra gelen sayı
+  example: Masada beş kitap var.
+  en: five
+  de: fünf  <- CHECK
+
+## WORD: beşer
+[beşer:five_each] numeral · B2
+  gloss: five each, five apiece
+  definition: kişi başına bir elin parmak sayısı kadar olacak biçimde
+  example: Herkese beşer elma dağıttılar.
+  en: five each   | alternatives: five apiece
+  de: je fünf   | alternatives: fünf pro Person  <- CHECK
+
+## WORD: beşik
+[beşik:baby_cradle] noun · A2
+  gloss: a small bed for a baby that can rock
+  definition: bebeğin uyuduğu, sallanabilen küçük yatak
+  example: Bebeği uyutmak için beşiği yavaşça salladı.
+  en: cradle   | alternatives: crib
+  de: Wiege  <- CHECK
+
+## WORD: beşinci
+[beşinci:ordinal_fifth] numeral · A1
+  gloss: coming after the fourth; the number 5 in order
+  definition: dördün ardından gelen sıra numarası
+  example: Sınıfta beşinci sırada oturuyorum.
+  en: fifth
+  de: fünfte  <- CHECK
+
+## WORD: biber
+[biber:pepper_vegetable] noun · A2
+  gloss: a hollow red or green vegetable with a mild or spicy taste
+  definition: içi boş, kırmızı veya yeşil olabilen, tadı acı ya da hafif bir sebze
+  example: Salataya biraz biber doğradım.
+  en: pepper   | alternatives: bell pepper
+  de: Paprika  <- CHECK
+[biber:black_pepper_spice] noun · A2
+  gloss: the hot spice made from dried ground peppercorns
+  definition: yemeklere tat ve acılık vermek için kullanılan, kurutulmuş küçük tanelerden yapılan baharat
+  example: Çorbaya biraz biber ekler misin?
+  en: pepper   | alternatives: black pepper
+  de: Pfeffer  <- CHECK
+
+## WORD: biberon
+[biberon:baby_bottle] noun · A2
+  gloss: a bottle with a teat for feeding a baby
+  definition: bebeğe süt vermek için kullanılan, ucunda emzik bulunan kap
+  example: Bebek gece biberonunu bitirdi.
+  en: baby bottle
+  de: Babyflasche  <- CHECK
+
+## WORD: bidon
+[bidon:liquid_container] noun · B2
+  gloss: a large container for storing or carrying liquids
+  definition: sıvıları saklamak veya taşımak için kullanılan büyük kap
+  example: Bahçedeki bidonu suyla doldurduk.
+  en: canister   | alternatives: container / can / drum
+  de: Kanister   | alternatives: Fass  <- CHECK
+
+## WORD: biftek
+[biftek:beefsteak] noun · A2
+  gloss: a slice of beef cooked as a meal
+  definition: yemek için pişirilen ince dana eti dilimi
+  example: Akşam yemeğinde biftek yedik.
+  en: steak
+  de: Steak   | alternatives: Beefsteak  <- CHECK
+
+## WORD: bikini
+[bikini:two_piece_swimsuit] noun · B2
+  gloss: a woman's two-piece swimming suit
+  definition: denizde yüzerken giyilen, üst ve alt parçadan oluşan kadın giysisi
+  example: Tatilde havuzda bikiniyle yüzmeyi seviyor.
+  en: bikini
+  de: Bikini  <- CHECK
+
+## WORD: bilahare
+[bilahare:later_afterwards] adverb · C1
+  gloss: at a later time; afterwards
+  definition: şimdiki zamandan sonra gelen bir vakitte, daha sonra
+  example: Toplantı çok uzadı, bilahare devam ederiz.
+  en: later   | alternatives: afterwards
+  de: später   | alternatives: danach / anschließend  <- CHECK
+
+## WORD: bilakis
+[bilakis:on_the_contrary] adverb · B2
+  gloss: used to state the opposite of what was just said
+  definition: söylenenin tam tersini belirtmek için kullanılan bir söz
+  example: Hava soğuk değildi, bilakis çok sıcaktı.
+  en: on the contrary   | alternatives: quite the opposite / rather
+  de: im Gegenteil   | alternatives: vielmehr  <- CHECK
+
+## WORD: bilanço
+[bilanço:financial_balance_sheet] noun · C1
+  gloss: a statement summarizing an organization's assets, liabilities, and financial position
+  definition: bir kuruluşun varlıklarını, borçlarını ve mali durumunu gösteren çizelge
+  example: Şirketin yıllık bilançosunu muhasebeci hazırladı.
+  en: balance sheet
+  de: Bilanz  <- CHECK
+[bilanço:assessment_of_situation] noun · B2
+  gloss: an overall evaluation of a situation, results, or events
+  definition: bir durumun, sonuçların veya olayların genel değerlendirmesi
+  example: Toplantıda yılın bilançosunu birlikte değerlendirdik.
+  en: assessment   | alternatives: review / evaluation
+  de: Bilanz   | alternatives: Bestandsaufnahme  <- CHECK
+
+## WORD: bilardo
+[bilardo:billiards_game] noun · A2
+  gloss: a table game played with balls and a cue
+  definition: özel bir masada toplar ve uzun bir sopa ile oynanan oyun
+  example: Akşam arkadaşlarımla bilardo oynadık.
+  en: billiards   | alternatives: pool
+  de: Billard  <- CHECK
+
+## WORD: bildirge
+[bildirge:formal_declaration] noun · C1
+  gloss: an official written statement of principles, intentions, or decisions
+  definition: bir kurumun ya da topluluğun ilke, amaç veya kararlarını resmen duyuran metin
+  example: Kurul, toplantı sonunda ortak bildirge yayımladı.
+  en: declaration   | alternatives: statement / manifesto
+  de: Erklärung   | alternatives: Deklaration  <- CHECK
+
+## WORD: bildiri
+[bildiri:announcement_statement] noun · B1
+  gloss: an official written statement or announcement made public
+  definition: bir kurumun halka duyurduğu resmî yazılı açıklama
+  example: Belediye yeni kararı bildiriyle duyurdu.
+  en: statement   | alternatives: announcement / declaration
+  de: Bekanntmachung   | alternatives: Erklärung / Mitteilung  <- CHECK
+[bildiri:conference_paper] noun · B2
+  gloss: a paper or talk presented at an academic conference
+  definition: bilimsel bir toplantıda sunulan araştırma yazısı veya konuşma
+  example: Bildirisini yarınki bilimsel toplantıda sunacak.
+  en: paper   | alternatives: conference paper / presentation
+  de: Konferenzbeitrag   | alternatives: Vortrag  <- CHECK
+
+## WORD: bildirim
+[bildirim:notification] noun · B1
+  gloss: an official or formal notice informing someone of something
+  definition: bir konuda bilgi vermek için gönderilen resmî yazı
+  example: Başvurumla ilgili bildirim bugün posta kutuma geldi.
+  en: notification   | alternatives: notice
+  de: Benachrichtigung   | alternatives: Mitteilung  <- CHECK
+
+## WORD: bildirmek
+[bildirmek:report_inform] verb · A2
+  gloss: to tell someone officially or formally about something
+  definition: bir durumu yetkili birine resmî yoldan söylemek
+  example: Kayıp cüzdanımı karakola bildirdim.
+  en: to report   | alternatives: to inform
+  de: melden   | alternatives: mitteilen  <- CHECK
+
+## WORD: bile
+[bile:even_emphasis] adverb · A2
+  gloss: used to emphasize something surprising or extreme: even
+  definition: beklenmedik veya şaşırtıcı bir durumu vurgulamak için kullanılan söz
+  example: Küçük çocuk bile bu soruyu çözdü.
+  en: even
+  de: sogar   | alternatives: selbst  <- CHECK
+[bile:although] conjunction · B1
+  gloss: used after a conditional clause to mean despite that
+  definition: bir durum gerçekleşse de sonucun değişmediğini anlatan söz
+  example: Yağmur yağsa bile dışarı çıkacağız.
+  en: even if   | alternatives: although
+  de: selbst wenn   | alternatives: auch wenn  <- CHECK
+
+## WORD: bilek
+[bilek:wrist] noun · A2
+  gloss: the joint between the hand and the arm
+  definition: elin kolla birleştiği eklem yeri
+  example: Bileğim ağrıdığı için saatimi çıkardım.
+  en: wrist
+  de: Handgelenk  <- CHECK
+
+## WORD: bileklik
+[bileklik:wristband] noun · B1
+  gloss: a band or bracelet worn around the wrist
+  definition: kolun el ile birleştiği yere takılan şerit
+  example: Konserde girişte herkese renkli bir bileklik taktılar.
+  en: wristband   | alternatives: bracelet
+  de: Armband  <- CHECK
+
+## WORD: bilet
+[bilet:ticket] noun · A1
+  gloss: a document allowing travel or entry to an event
+  definition: yolculuk veya bir etkinlik için izin veren belge
+  example: Konser için iki bilet aldım.
+  en: ticket
+  de: Ticket   | alternatives: Eintrittskarte / Fahrkarte  <- CHECK
+
+## WORD: bilezik
+[bilezik:jewelry_bracelet] noun · B1
+  gloss: a band or chain worn around the wrist as jewelry
+  definition: süs olarak kolun bileğe yakın kısmına takılan halka
+  example: Doğum günümde annem bana altın bir bilezik aldı.
+  en: bracelet
+  de: Armband   | alternatives: Armreif  <- CHECK
+
+## WORD: bileşen
+[bileşen:component_part] noun · B1
+  gloss: one of the parts that together make up a whole
+  definition: bir bütünü oluşturan parçalardan her biri
+  example: Bu makinenin her bileşeni ayrı ayrı test edildi.
+  en: component   | alternatives: part / element
+  de: Bestandteil   | alternatives: Komponente  <- CHECK
+
+## WORD: bileşik
+[bileşik:compound_combined] adjective · B1
+  gloss: made up of two or more parts or elements joined together
+  definition: iki ya da daha fazla parçanın birleşmesiyle oluşan
+  example: Bu bileşik madde suda kolayca çözünür.
+  en: compound   | alternatives: composite / combined
+  de: zusammengesetzt  <- CHECK
+
+## WORD: bileşim
+[bileşim:composition_mixture] noun · B1
+  gloss: the way parts are combined to form a whole; a mixture
+  definition: bir bütünü oluşturan parçaların bir araya gelme biçimi
+  example: Bu toprağın bileşiminde kum ve kil var.
+  en: composition   | alternatives: mixture / makeup
+  de: Zusammensetzung   | alternatives: Mischung  <- CHECK
+
+## WORD: bilge
+[bilge:wise_person] adjective · B2
+  gloss: a wise, knowledgeable person
+  definition: çok şey öğrenmiş, deneyimli ve akıllıca düşünen kimse
+  example: Köyün en yaşlı adamı gerçek bir bilge gibi konuştu.
+  en: sage   | alternatives: wise person
+  de: Weiser  <- CHECK
+
+## WORD: bilgi
+[bilgi:knowledge_information] noun · A1
+  gloss: facts or information that someone knows or has learned
+  definition: bir konu hakkında edinilen gerçekler ve haberler
+  example: Bu konuda daha fazla bilgi istiyorum.
+  en: information   | alternatives: facts
+  de: Information   | alternatives: Wissen  <- CHECK
+[bilgi:knowledge_learning] noun · A2
+  gloss: the understanding and learning a person has acquired
+  definition: öğrenme ve deneyimle kazanılan anlama düzeyi
+  example: Bu konuda bilgim az, biraz daha çalışmalıyım.
+  en: knowledge
+  de: Wissen   | alternatives: Kenntnisse  <- CHECK
+
+## WORD: bilgin
+[bilgin:learned_person] noun · B1
+  gloss: a person who knows a lot, a scholar or expert
+  definition: bir alanda uzmanlaşmış, çok okumuş ve araştırma yapan kişi
+  example: Ünlü bilgin, eski metinler hakkında bir konferans verdi.
+  en: scholar   | alternatives: expert
+  de: Gelehrter   | alternatives: Wissenschaftler  <- CHECK
+
+## WORD: bilgisayar
+[bilgisayar:computer_device] noun · A1
+  gloss: an electronic machine for storing and processing data
+  definition: verileri saklayan ve işleyen elektronik makine
+  example: Ödevimi bitirmek için bilgisayarı açtım.
+  en: computer
+  de: Computer   | alternatives: Rechner  <- CHECK
+
+## WORD: bilhassa
+[bilhassa:especially] adverb · B1
+  gloss: more than others; particularly
+  definition: diğerlerinden daha çok, ayrı bir önem vererek
+  example: Bilhassa hafta sonları burada çok kalabalık oluyor.
+  en: especially   | alternatives: particularly
+  de: besonders   | alternatives: vor allem / insbesondere  <- CHECK
+
+## WORD: bilim
+[bilim:science] noun · B1
+  gloss: the systematic study of the physical and natural world
+  definition: evreni ve doğayı deney ve gözlemle inceleyen düzenli çalışma alanı
+  example: Kızım üniversitede bilim alanında eğitim almak istiyor.
+  en: science
+  de: Wissenschaft  <- CHECK
+
+## WORD: bilim insanı
+[bilim insanı:scientist] noun · A2
+  gloss: a person who studies or works in science
+  definition: sistemli araştırma ve deneylerle yeni şeyler keşfeden kişi
+  example: Bu bilim insanı yeni bir şey buldu.
+  en: scientist
+  de: Wissenschaftler   | alternatives: Forscher  <- CHECK
+
+## WORD: bilimkurgu
+[bilimkurgu:science_fiction] noun · B1
+  gloss: a genre of stories about future science and technology
+  definition: gelecekteki teknoloji ve buluşları anlatan hayal ürünü hikâye türü
+  example: Bu yaz gelecek hakkında bir bilimkurgu romanı okudum.
+  en: science fiction
+  de: Science-Fiction  <- CHECK
+
+## WORD: bilimsel
+[bilimsel:scientific] adjective · A2
+  gloss: relating to science or based on scientific methods
+  definition: deney ve araştırma yollarını kullanan veya bunlara dayanan
+  example: Bu konuda bilimsel bir araştırma yapıyoruz.
+  en: scientific
+  de: wissenschaftlich  <- CHECK
+
+## WORD: bilinmeyen
+[bilinmeyen:unknown_not_known] adjective · A2
+  gloss: not known; that people do not know
+  definition: kişilerce tanınmayan, daha önce karşılaşılmamış
+  example: Bu adada hâlâ bilinmeyen birçok bitki türü var.
+  en: unknown
+  de: unbekannt  <- CHECK
+
+## WORD: bilinç
+[bilinç:consciousness_awareness] noun · B1
+  gloss: the state of being awake and aware of oneself and surroundings
+  definition: kişinin kendisinin ve çevresinin farkında olduğu uyanık olma durumu
+  example: Kazadan sonra bilinci yavaş yavaş yerine geldi.
+  en: consciousness   | alternatives: awareness
+  de: Bewusstsein  <- CHECK
+[bilinç:awareness_understanding] noun · B1
+  gloss: knowledge or understanding of a particular issue or fact
+  definition: bir konuyu anlama ve farkında olma durumu
+  example: Çevre sorunları konusunda bilinç arttı.
+  en: awareness   | alternatives: understanding
+  de: Bewusstsein   | alternatives: Verständnis  <- CHECK
+
+## WORD: bilinçlenmek
+[bilinçlenmek:become_conscious] verb · B2
+  gloss: to become aware or conscious of something
+  definition: bir konunun önemini kavramaya başlamak
+  example: Zamanla çevre sorunları konusunda bilinçlendi.
+  en: to become aware   | alternatives: to become conscious
+  de: sich bewusst werden  <- CHECK
+
+## WORD: bilirkişi
+[bilirkişi:expert_witness] noun · C1
+  gloss: a specialist appointed by a court to give expert opinion
+  definition: mahkemenin bir konuda görüşüne başvurduğu uzman kişi
+  example: Mahkeme, kaza yerini incelemek için bir bilirkişi görevlendirdi.
+  en: expert witness
+  de: Sachverständiger   | alternatives: Gutachter  <- CHECK
+
+## WORD: bilişim
+[bilişim:information_technology] noun · B2
+  gloss: the field of computing and information technology
+  definition: verilerin elektronik makinelerle işlenmesi ve iletilmesiyle ilgili çalışma alanı
+  example: Bilişim sektöründe çalışmak için yeni beceriler öğreniyor.
+  en: information technology   | alternatives: IT / computing
+  de: IT   | alternatives: Informationstechnik / Informatik  <- CHECK
+
+## WORD: bilişsel
+[bilişsel:cognitive] adjective · B2
+  gloss: relating to thinking, knowing and mental processes
+  definition: düşünme, öğrenme, algılama ve anlama süreçleriyle ilgili
+  example: Bu oyun çocukların bilişsel gelişimini destekliyor.
+  en: cognitive   | alternatives: mental
+  de: kognitiv   | alternatives: geistig  <- CHECK
+
+## WORD: billur
+[billur:crystal_glass] noun · C1
+  gloss: clear glass or a crystal object made of it
+  definition: ışığı geçiren, çok berrak ve parlak cam ya da bundan yapılmış eşya
+  example: Salondaki vitrinde annemin billur vazosu duruyor.
+  en: crystal
+  de: Kristall   | alternatives: Kristallglas  <- CHECK
+[billur:clear_transparent] adjective · C1
+  gloss: clear and transparent like crystal
+  definition: ışığı geçiren, içinden görülebilecek kadar temiz ve berrak
+  example: Billur suların kıyısında saatlerce oturduk.
+  en: crystal-clear
+  de: klar   | alternatives: kristallklar  <- CHECK
+
+## WORD: bilmece
+[bilmece:riddle_puzzle] noun · B1
+  gloss: a question or puzzle with a clever or tricky answer
+  definition: eğlence için sorulan, yanıtı düşündürücü bir soru
+  example: Dedem bize her akşam yeni bir bilmece sorar.
+  en: riddle
+  de: Rätsel  <- CHECK
+[bilmece:mystery_enigma] noun · B2
+  gloss: something puzzling or difficult to understand
+  definition: anlaşılması çok zor olan, kafa karıştıran durum
+  example: Bu olayın nasıl gerçekleştiği hâlâ bir bilmece.
+  en: mystery   | alternatives: enigma / puzzle
+  de: Rätsel   | alternatives: Geheimnis / Mysterium  <- CHECK
+
+## WORD: bilmek
+[bilmek:know_fact] verb · A1
+  gloss: to have knowledge or information about something
+  definition: bir konudaki gerçekleri aklında tutmak
+  example: Saatin kaç olduğunu biliyor musun?
+  en: to know
+  de: wissen  <- CHECK
+[bilmek:know_person_place] verb · A1
+  gloss: to be acquainted with a person or familiar with a place
+  definition: bir kişiyi tanımak veya bir yerde daha önce bulunmak
+  example: Bu mahalleyi iyi biliyor musun?
+  en: to know
+  de: kennen  <- CHECK
+[bilmek:know_how_to] verb · A1
+  gloss: to be able to do something; to have a skill
+  definition: bir işi yapabilme becerisine sahip olmak
+  example: Küçük kardeşim artık bisiklet sürmeyi biliyor.
+  en: to know how to   | alternatives: can
+  de: können  <- CHECK
+
+## WORD: bilye
+[bilye:marble_ball] noun · B1
+  gloss: a small glass ball used in children's games
+  definition: çocukların oyun oynarken yuvarladığı küçük cam top
+  example: Bahçede bilyeleriyle oynayan çocukları gördüm.
+  en: marble
+  de: Murmel  <- CHECK
+
+## WORD: bin
+[bin:number_thousand] numeral · A2
+  gloss: the number 1000
+  definition: dokuz yüz doksan dokuzdan sonra gelen sayı
+  example: Bu telefonun fiyatı bin lira.
+  en: thousand
+  de: tausend  <- CHECK
+
+## WORD: bina
+[bina:building_structure] noun · A1
+  gloss: a structure with walls and a roof, such as a house or office
+  definition: insanların içinde yaşadığı veya çalıştığı, duvarları ve çatısı olan yapı
+  example: Yeni binada büyük bir kütüphane var.
+  en: building
+  de: Gebäude   | alternatives: Bau  <- CHECK
+
+## WORD: binbaşı
+[binbaşı:military_rank_major] noun · B2
+  gloss: a military officer rank above captain
+  definition: orduda yarbaydan bir alt derecedeki subay rütbesi
+  example: Binbaşı, sabahki toplantıda yeni planı anlattı.
+  en: major
+  de: Major  <- CHECK
+
+## WORD: biner
+[biner:distributive_thousand] numeral · B1
+  gloss: one thousand for each person or item
+  definition: her birine ayrı ayrı on kez yüz tane düşecek biçimde
+  example: Her öğrenciye biner lira harçlık verdiler.
+  en: a thousand each   | alternatives: one thousand each
+  de: je tausend   | alternatives: jeweils tausend  <- CHECK
+
+## WORD: bininci
+[bininci:ordinal_thousandth] numeral · C1
+  gloss: the one that comes in position number one thousand
+  definition: sıralamada dokuz yüz doksan dokuzuncudan sonra gelen
+  example: Yarışı bininci sırada tamamladı ama yine de mutluydu.
+  en: thousandth
+  de: tausendste  <- CHECK
+
+## WORD: binlerce
+[binlerce:thousands_of] adjective · B1
+  gloss: a very large number, amounting to thousands
+  definition: sayısı dört basamaklı sayılara ulaşan
+  example: Konsere binlerce kişi geldi.
+  en: thousands of
+  de: tausende  <- CHECK
+
+## WORD: binmek
+[binmek:ride_mount] verb · A1
+  gloss: to get on and ride a horse, bicycle or vehicle
+  definition: bir atın, bisikletin veya aracın üzerinde yol almak
+  example: Hafta sonu bisiklete binmek için parka gidiyoruz.
+  en: to ride
+  de: fahren   | alternatives: reiten  <- CHECK
+[binmek:board_vehicle] verb · A1
+  gloss: to get onto a bus, train, plane or ship
+  definition: bir araca girip yolculuk etmeye başlamak
+  example: Her sabah otobüse binip işe giderim.
+  en: to board   | alternatives: to get on
+  de: einsteigen  <- CHECK
+
+## WORD: binyıl
+[binyıl:thousand_years] noun · C1
+  gloss: a period of one thousand years; millennium
+  definition: on asırlık uzun zaman dilimi
+  example: Bu yapı, önceki binyıldan günümüze ulaşmış.
+  en: millennium   | alternatives: thousand years
+  de: Jahrtausend  <- CHECK
+
+## WORD: bipolar
+[bipolar:mood_disorder] adjective · B2
+  gloss: relating to a mental condition involving extreme mood changes
+  definition: aşırı duygu değişimleriyle seyreden bir ruhsal rahatsızlıkla ilgili
+  example: Doktor ona bipolar bozukluk teşhisi koydu.
+  en: bipolar
+  de: bipolar  <- CHECK
+
+## WORD: bir
+[bir:indefinite_article_a] determiner · A1
+  gloss: one, a/an, used before a singular noun
+  definition: belirsiz tek varlığı anlatan ve addan önce gelen söz
+  example: Masada bir kitap var.
+  en: a   | alternatives: an / one
+  de: ein  <- CHECK
+[bir:number_one] numeral · A1
+  gloss: the number 1
+  definition: sıfırdan sonra gelen sayı
+  example: Bu sorunun cevabı bir.
+  en: one
+  de: eins  <- CHECK
+[bir:some_a_certain] adjective · A1
+  gloss: a certain, some particular (person or thing)
+  definition: adı belirtilmeyen, ancak kastedilen kişi ya da şey
+  example: Bir komşu bu paketi sana bıraktı.
+  en: a   | alternatives: some / a certain
+  de: bestimmt   | alternatives: ein  <- CHECK
+
+## WORD: bir araya gelmek
+[bir araya gelmek:come_together] verb · A2
+  gloss: to gather or meet in one place
+  definition: aynı yerde buluşmak
+  example: Arkadaşlar akşam parkta bir araya gelecek.
+  en: to gather   | alternatives: to meet
+  de: zusammenkommen   | alternatives: sich treffen  <- CHECK
+[bir araya gelmek:combine_form] verb · B2
+  gloss: to combine or join to form something
+  definition: başka parçalarla karışıp tek bütün oluşturmak
+  example: Bu malzemeler pişince bir araya gelerek güzel bir sos oluşturuyor.
+  en: to combine   | alternatives: to merge
+  de: sich verbinden   | alternatives: sich vereinen / zusammenkommen  <- CHECK
+
+## WORD: bir araya getirmek
+[bir araya getirmek:bring_together] verb · A2
+  gloss: to gather people or things into one place or group
+  definition: insanları veya eşyaları aynı yerde ya da grupta toplamak
+  example: Öğretmen herkesi sınıfta bir araya getirdi.
+  en: to gather   | alternatives: to bring together
+  de: zusammenbringen   | alternatives: versammeln / zusammenführen  <- CHECK
+[bir araya getirmek:assemble_join] verb · B1
+  gloss: to put parts together to form something whole
+  definition: parçaları birleştirerek bütün bir şey oluşturmak
+  example: Çocuklar parçaları bir araya getirip büyük bir kule yaptı.
+  en: to assemble   | alternatives: to put together
+  de: zusammenbauen   | alternatives: zusammensetzen / zusammenfügen  <- CHECK
+
+## WORD: bir daha
+[bir daha:again_once_more] adverb · A1
+  gloss: one more time; on another occasion
+  definition: aynı şeyi ikinci kez ya da başka bir zamanda yapmak için kullanılır
+  example: Bu filmi hafta sonu bir daha izleyelim.
+  en: again   | alternatives: once more
+  de: noch einmal   | alternatives: wieder  <- CHECK
+[bir daha:never_again] adverb · A2
+  gloss: in negative sentences: not ever again; no more
+  definition: olumsuz cümlelerde artık hiçbir zaman anlamında kullanılan söz
+  example: Bu hatayı bir daha yapmayacağım, söz veriyorum.
+  en: again   | alternatives: anymore
+  de: nie wieder   | alternatives: nicht noch einmal  <- CHECK
+
+## WORD: bir gün
+[bir gün:one_day_some_day] adverb · A2
+  gloss: at some unspecified time in the future; someday
+  definition: gelecekte belirsiz bir zamanda
+  example: Bir gün dünyanın her yerini gezmek istiyorum.
+  en: someday   | alternatives: one day
+  de: eines Tages   | alternatives: irgendwann  <- CHECK
+
+## WORD: bir kere
+[bir kere:once_one_time] adverb · A1
+  gloss: one time, on a single occasion
+  definition: tek bir kez, bir defa
+  example: Bu filmi bir kere izledim, çok güzeldi.
+  en: once   | alternatives: one time
+  de: einmal  <- CHECK
+[bir kere:firstly_for_one] adverb · A2
+  gloss: first of all, to begin with (in an argument)
+  definition: tartışmada ilk noktayı belirtirken kullanılır
+  example: Bir kere, bu konuda herkesin fikrini dinlemeliyiz.
+  en: first of all   | alternatives: to begin with
+  de: erstens  <- CHECK
+
+## WORD: bir kez
+[bir kez:one_time] adverb · A1
+  gloss: on a single occasion; one time
+  definition: tek bir defa, bir kere
+  example: Bu filmi daha önce bir kez izledim.
+  en: once   | alternatives: one time
+  de: einmal  <- CHECK
+
+## WORD: bir kısmı
+[bir kısmı:part_portion] noun · A1
+  gloss: a portion of a whole or group; some of it or them
+  definition: bir bütünün ya da topluluğun bir bölümü
+  example: Öğrencilerin bir kısmı bugün okula gelmedi.
+  en: some
+  de: Teil   | alternatives: ein Teil / einige  <- CHECK
+
+## WORD: bir miktar
+[bir miktar:some_amount] determiner · A1
+  gloss: an unspecified amount of something
+  definition: ne kadar olduğu belli olmayan bir bölüm
+  example: Çorbaya bir miktar tuz ekler misin?
+  en: some
+  de: etwas   | alternatives: eine gewisse Menge  <- CHECK
+[bir miktar:a_bit] adverb · B1
+  gloss: to a small degree; slightly
+  definition: az bir ölçüde, birazcık
+  example: Fiyatlar bu yıl bir miktar arttı.
+  en: slightly   | alternatives: a little
+  de: etwas   | alternatives: ein wenig  <- CHECK
+
+## WORD: bir sonraki
+[bir sonraki:next_one] adjective · A1
+  gloss: the one that comes immediately after this one
+  definition: mevcut olanın hemen ardından gelen
+  example: Bir sonraki otobüs ne zaman kalkıyor?
+  en: next
+  de: nächste  <- CHECK
+
+## WORD: bir süre
+[bir süre:for_a_while] adverb · A2
+  gloss: for an unspecified period of time
+  definition: ne kadar olduğu tam bilinmeyen bir zaman boyunca
+  example: Bir süre burada bekleyebilir misin?
+  en: for a while
+  de: eine Weile   | alternatives: eine Zeit lang  <- CHECK
+
+## WORD: bir tane daha
+[bir tane daha:one_more] pronoun · A1
+  gloss: an additional one of the same thing
+  definition: aynı türden istenen ek parça
+  example: Bu kurabiyeden bir tane daha alabilir miyim?
+  en: another one   | alternatives: one more
+  de: noch eins  <- CHECK
+
+## WORD: bir yerde
+[bir yerde:somewhere] adverb · A2
+  gloss: in or at an unspecified place
+  definition: belirli olmayan bir konumda
+  example: Anahtarlarımı bir yerde bıraktım ama bulamıyorum.
+  en: somewhere
+  de: irgendwo  <- CHECK
+
+## WORD: bir ölçüde
+[bir ölçüde:to_some_extent] adverb · B1
+  gloss: partly, to a certain degree
+  definition: tamamen değil, belirli bir orana kadar
+  example: Bu konuda bir ölçüde haklısın ama herkes aynı fikirde değil.
+  en: to some extent   | alternatives: partly / somewhat
+  de: in gewissem Maße   | alternatives: gewissermaßen / teilweise  <- CHECK
+
+## WORD: bir şey
+[bir şey:something_unspecified] pronoun · A1
+  gloss: an unspecified thing or matter
+  definition: adı belirtilmeyen bir nesne veya konu
+  example: Masada sana göstermek istediğim bir şey var.
+  en: something
+  de: etwas  <- CHECK
+
+## WORD: bira
+[bira:beer_drink] noun · A2
+  gloss: an alcoholic drink made from grain, usually yellow and fizzy
+  definition: tahıldan yapılan, genelde sarı ve köpüklü alkollü bir içecek
+  example: Maçtan sonra arkadaşlarımla birer bira içtik.
+  en: beer
+  de: Bier  <- CHECK
+
+## WORD: birader
+[birader:brother] noun · B1
+  gloss: a male sibling
+  definition: anne ya da babası ortak olan erkek kardeş
+  example: Biraderim benden iki yaş büyük.
+  en: brother
+  de: Bruder  <- CHECK
+
+## WORD: birahane
+[birahane:beer_hall] noun · B1
+  gloss: a place where beer is served and drunk
+  definition: alkollü içeceklerin satıldığı ve içildiği yer
+  example: Akşam arkadaşlarıyla birahanede yemek yedi.
+  en: beer hall   | alternatives: pub
+  de: Bierkneipe   | alternatives: Bierlokal  <- CHECK
+
+## WORD: biraz
+[biraz:small_amount] adverb · A1
+  gloss: a small amount; a little
+  definition: küçük miktarda, pek fazla olmayan
+  example: Çorbaya biraz tuz ekleyebilir misin?
+  en: a little   | alternatives: a bit
+  de: etwas   | alternatives: ein bisschen / ein wenig  <- CHECK
+[biraz:short_time] adverb · A1
+  gloss: for a short time; a moment
+  definition: çok uzun olmayan bir zaman boyunca
+  example: Biraz burada bekle, hemen geliyorum.
+  en: for a while   | alternatives: a little while / a moment
+  de: kurz  <- CHECK
+
+## WORD: birazcık
+[birazcık:small_amount] adverb · A2
+  gloss: a very small amount; just a little
+  definition: çok küçük miktarda, pek fazla olmayan
+  example: Çorbaya birazcık tuz ekledim.
+  en: a little   | alternatives: a little bit
+  de: ein bisschen   | alternatives: ein wenig / etwas  <- CHECK
+
+## WORD: birazdan
+[birazdan:soon] adverb · A2
+  gloss: in a short while from now; very soon
+  definition: çok kısa bir süre sonra
+  example: Birazdan otobüs gelecek, hazır ol.
+  en: soon
+  de: gleich   | alternatives: bald  <- CHECK
+
+## WORD: birbiri
+[birbiri:each_other] pronoun · A1
+  gloss: each other, one another; used for mutual actions
+  definition: iki kişinin karşılıklı olarak diğerini anlatan söz
+  example: Çocuklar parkta birbiriyle konuşuyor.
+  en: each other   | alternatives: one another
+  de: einander  <- CHECK
+
+## WORD: birden
+[birden:suddenly] adverb · A2
+  gloss: all at once, without warning
+  definition: beklenmedik bir anda, ani olarak
+  example: Birden yağmur başladı ve herkes kaçtı.
+  en: suddenly
+  de: plötzlich  <- CHECK
+[birden:at_once_together] adverb · B1
+  gloss: all at the same time, in one go
+  definition: hepsi aynı zamanda ve tek seferde
+  example: Öğrenciler hep birden ayağa kalktı.
+  en: all at once   | alternatives: together
+  de: gleichzeitig   | alternatives: auf einmal / zugleich / alle zusammen  <- CHECK
+
+## WORD: birdenbire
+[birdenbire:suddenly] adverb · B1
+  gloss: happening quickly and without warning
+  definition: hiç beklenmeden, çok kısa sürede
+  example: Kapı birdenbire açıldı ve herkes sustu.
+  en: suddenly
+  de: plötzlich   | alternatives: auf einmal  <- CHECK
+
+## WORD: birebir
+[birebir:one_to_one] adjective · B2
+  gloss: matching exactly, one for each; corresponding exactly
+  definition: öge başına tek karşılık düşen, tam denk
+  example: Öğretmen her öğrenciyle birebir ders yapıyor.
+  en: one-to-one   | alternatives: corresponding
+  de: eins zu eins  <- CHECK
+[birebir:identical_exact] adjective · B2
+  gloss: exactly the same, identical in every detail
+  definition: her ayrıntısıyla tamamen aynı olan
+  example: Bu tablo, orijinalin birebir kopyası.
+  en: identical   | alternatives: exactly the same
+  de: identisch   | alternatives: genau gleich  <- CHECK
+
+## WORD: birer
+[birer:one_each] numeral · A2
+  gloss: one each, one apiece
+  definition: her kişiye veya gruba bir tane düşecek şekilde
+  example: Herkes masadan birer elma aldı.
+  en: one each   | alternatives: one apiece
+  de: je ein   | alternatives: jeweils ein  <- CHECK
+
+## WORD: birey
+[birey:individual_person] noun · B1
+  gloss: a single person, considered separately from a group
+  definition: topluluktan ayrı olarak düşünülen tek bir kişi
+  example: Her birey kendi kararlarını kendisi vermelidir.
+  en: individual   | alternatives: person
+  de: Individuum   | alternatives: Einzelperson  <- CHECK
+
+## WORD: bireysel
+[bireysel:individual_personal] adjective · B1
+  gloss: relating to a single person rather than a group
+  definition: tek bir kişiye ait olan veya onunla ilgili
+  example: Bu bireysel çalışma herkese uygun değil.
+  en: individual   | alternatives: personal
+  de: individuell   | alternatives: persönlich  <- CHECK
+
+## WORD: biri
+[biri:someone] pronoun · A1
+  gloss: an unspecified person; a person you do not name
+  definition: kim olduğu bilinmeyen veya adı söylenmeyen bir kişi
+  example: Kapıda biri seni bekliyor.
+  en: someone   | alternatives: somebody
+  de: jemand  <- CHECK
+[biri:one_of_them] pronoun · A1
+  gloss: one particular person or thing from a known group
+  definition: bilinen bir topluluktan tek bir kişi ya da şey
+  example: Bu kalemlerden biri senin olsun.
+  en: one
+  de: einer  <- CHECK
+
+## WORD: biricik
+[biricik:unique_only_one] adjective · B2
+  gloss: the only one, uniquely cherished and very precious
+  definition: benzeri olmayan ve çok değerli görülen
+  example: Bu kolye ailemizin biricik hatırası.
+  en: one and only   | alternatives: only / unique
+  de: einzig  <- CHECK
+[biricik:darling_beloved] adjective · B2
+  gloss: very dear or beloved, especially of a person
+  definition: çok sevilen ve kişi için büyük değer taşıyan
+  example: Biricik kızım, seni her zaman özlüyorum.
+  en: darling   | alternatives: beloved
+  de: lieb   | alternatives: geliebt / teuer  <- CHECK
+
+## WORD: birikim
+[birikim:savings_money] noun · A2
+  gloss: money saved up over time
+  definition: gelecekte kullanmak için zamanla ayrılan para
+  example: Birikimimle yeni bir bilgisayar aldım.
+  en: savings
+  de: Ersparnisse   | alternatives: Erspartes / Rücklagen  <- CHECK
+[birikim:accumulation] noun · B1
+  gloss: something gathered or built up over time, such as knowledge or experience
+  definition: zamanla toplanan bilgi, deneyim veya malzeme
+  example: Yıllar içinde edindiği birikim ona çok yardımcı oldu.
+  en: accumulation   | alternatives: experience
+  de: Erfahrungsschatz  <- CHECK
+
+## WORD: birikinti
+[birikinti:accumulation] noun · B1
+  gloss: a mass of something that has collected or piled up
+  definition: zamanla toplanıp yığılan şeylerin oluşturduğu kütle
+  example: Yağmurdan sonra bahçede su birikintisi oluştu.
+  en: accumulation
+  de: Ansammlung   | alternatives: Anhäufung  <- CHECK
+[birikinti:sediment_deposit] noun · B2
+  gloss: material such as sand or mud left behind by water
+  definition: suyun taşıyıp bir yerde bıraktığı kum veya çamur
+  example: Yağmurdan sonra derenin dibinde birikinti oluştu.
+  en: sediment   | alternatives: deposit
+  de: Ablagerung   | alternatives: Sediment  <- CHECK
+
+## WORD: birikmek
+[birikmek:accumulate_gather] verb · B1
+  gloss: to collect or pile up over time in one place
+  definition: zamanla bir yerde çok sayıda olmak
+  example: Yağmurdan sonra bahçede su birikti.
+  en: to accumulate   | alternatives: to collect / to build up
+  de: sich ansammeln  <- CHECK
+
+## WORD: biriktirmek
+[biriktirmek:accumulate_money] verb · A2
+  gloss: to save money or things gradually over time
+  definition: ileride kullanmak için para ya da eşyayı zamanla azar azar saklamak
+  example: Kardeşim yeni telefonu için her hafta para biriktiriyor.
+  en: to save   | alternatives: to save up
+  de: sparen   | alternatives: zurücklegen  <- CHECK
+
+## WORD: birileri
+[birileri:some_people] pronoun · A2
+  gloss: some people, certain unspecified persons
+  definition: kim olduğu belirtilmeyen bazı kişiler
+  example: Kapıda birileri seni sordu.
+  en: some people   | alternatives: someone / somebody
+  de: einige Leute   | alternatives: ein paar Leute  <- CHECK
+
+## WORD: birim
+[birim:unit_measure] noun · A2
+  gloss: a standard amount or quantity used for measuring
+  definition: bir şeyi ölçmek için kullanılan standart miktar
+  example: Bu tarifte birim olarak bardak kullanılıyor.
+  en: unit
+  de: Maßeinheit   | alternatives: Einheit  <- CHECK
+[birim:organizational_unit] noun · B1
+  gloss: a part or division of an organization or system
+  definition: kuruluş ya da sistem içindeki belirli işleri yürüten alt bölüm
+  example: Şirketin satış birimi yeni bir müdür arıyor.
+  en: division   | alternatives: unit / department
+  de: Abteilung   | alternatives: Einheit  <- CHECK
+
+## WORD: birinci
+[birinci:ordinal_first] numeral · A2
+  gloss: coming before all others in order or rank
+  definition: bir sırada ya da yarışta herkesten önce gelen
+  example: Takımımız ligi bu yıl birinci bitirdi.
+  en: first
+  de: erste  <- CHECK
+
+## WORD: birincil
+[birincil:primary_main] adjective · B2
+  gloss: most important or main; first in rank or importance
+  definition: en önemli veya en başta gelen
+  example: Sağlık, mutlu bir yaşamın birincil koşuludur.
+  en: primary   | alternatives: main / principal
+  de: primär   | alternatives: wichtigste / vorrangig  <- CHECK
+
+## WORD: birisi
+[birisi:someone] pronoun · A1
+  gloss: an unspecified person; some person
+  definition: kim olduğu söylenmeyen herhangi bir kişi
+  example: Birisi kapıyı çaldı, hemen bakar mısın?
+  en: someone   | alternatives: somebody
+  de: jemand  <- CHECK
+[birisi:one_of_them] pronoun · A2
+  gloss: one particular person among a known group
+  definition: bilinen bir topluluktan belirli tek bir kişi
+  example: Bu öğrencilerden birisi sınavda çok yüksek not aldı.
+  en: one   | alternatives: one of them
+  de: einer   | alternatives: einer von ihnen  <- CHECK
+
+## WORD: birkaç
+[birkaç:small_number_of] determiner · A2
+  gloss: a small number of things or people, more than two
+  definition: ikiden fazla ama çok olmayan sayıda
+  example: Birkaç arkadaşım hafta sonu bize gelecek.
+  en: a few   | alternatives: several
+  de: einige   | alternatives: ein paar / mehrere  <- CHECK
+
+## WORD: birkaçı
+[birkaçı:a_few_of_them] pronoun · A2
+  gloss: a small number of a previously mentioned group
+  definition: daha önce sözü edilen bir grubun az sayıdaki üyesi
+  example: Elmaların birkaçı çantaya sığmadı.
+  en: a few   | alternatives: some of them
+  de: einige   | alternatives: einige davon  <- CHECK
+
+## WORD: birleşim
+[birleşim:combination] noun · B1
+  gloss: the act or result of joining things together
+  definition: iki ya da daha fazla şeyin bir araya gelmesi
+  example: Bu renklerin birleşimi odaya sıcaklık kattı.
+  en: combination
+  de: Kombination   | alternatives: Verbindung / Zusammensetzung  <- CHECK
+
+## WORD: birleşmek
+[birleşmek:unite] verb · B1
+  gloss: to join or combine and form one group or whole
+  definition: tek bir grup ya da bütün olmak için bir araya gelmek
+  example: İki küçük dernek geçen yıl birleşti.
+  en: to unite   | alternatives: to merge / to combine
+  de: sich zusammenschließen   | alternatives: sich vereinigen  <- CHECK
+
+## WORD: birlik
+[birlik:unity_togetherness] noun · A2
+  gloss: the state of being united or acting together as one
+  definition: insanların ortak amaç için aynı yönde davranma durumu
+  example: Zor günlerde birlik bize güç verdi.
+  en: unity   | alternatives: solidarity / togetherness
+  de: Einigkeit   | alternatives: Einheit / Zusammenhalt  <- CHECK
+[birlik:association_organization] noun · B1
+  gloss: an organized group or association of people
+  definition: belirli bir amaç doğrultusunda oluşturulan kişi topluluğu
+  example: Mahalledeki esnaf bir birlik kurup sorunları çözmeye çalışıyor.
+  en: association   | alternatives: union
+  de: Verband   | alternatives: Vereinigung  <- CHECK
+
+## WORD: birlikte
+[birlikte:together] adverb · A1
+  gloss: with each other, in company; doing something with someone
+  definition: başka biriyle aynı yerde veya aynı işi yaparak
+  example: Akşam yemeğini ailemle birlikte yedik.
+  en: together
+  de: zusammen   | alternatives: gemeinsam  <- CHECK
+[birlikte:along_with] preposition · A1
+  gloss: in addition to, at the same time as; used as 'birlikte' with a noun
+  definition: bir şeyle aynı zamanda veya onunla beraber
+  example: Lütfen kitabı kalemle birlikte getir.
+  en: along with   | alternatives: with
+  de: mit   | alternatives: zusammen mit / samt  <- CHECK
+
+## WORD: birliktelik
+[birliktelik:togetherness_union] noun · B1
+  gloss: the state of being together or united with others
+  definition: insanların aynı amaç çevresinde bir arada bulunma durumu
+  example: Takım ruhu ve birliktelik sayesinde zor maçı kazandık.
+  en: togetherness   | alternatives: unity
+  de: Zusammenhalt   | alternatives: Gemeinschaft / Verbundenheit  <- CHECK
+[birliktelik:relationship_partnership] noun · B1
+  gloss: a romantic or close relationship between people
+  definition: iki kişi arasında sevgiye dayanan yakın ilişki
+  example: Uzun bir birliktelikten sonra evlenmeye karar verdiler.
+  en: relationship   | alternatives: partnership
+  de: Beziehung   | alternatives: Partnerschaft  <- CHECK
+
+## WORD: birtakım
+[birtakım:some_certain] determiner · B1
+  gloss: some, a number of (unspecified things or people)
+  definition: sayısı veya türü kesin olmayan birkaç
+  example: Birtakım sorunlar yüzünden toplantı ertelendi.
+  en: some   | alternatives: certain / a number of
+  de: einige   | alternatives: manche  <- CHECK
+
+## WORD: birçok
+[birçok:many_a_lot] determiner · A1
+  gloss: a large number of things or people
+  definition: sayıca fazla olan, çok sayıda
+  example: Bu şehirde birçok park ve bahçe var.
+  en: many   | alternatives: a lot of
+  de: viele  <- CHECK
+
+## WORD: birçoğu
+[birçoğu:many_of_them] pronoun · A2
+  gloss: many of a group already mentioned
+  definition: daha önce sözü edilen topluluktan çok sayıda kişi veya şey
+  example: Öğrencilerin birçoğu sınava çalıştı.
+  en: many of them   | alternatives: many
+  de: viele   | alternatives: viele davon  <- CHECK
+
+## WORD: biseksüel
+[biseksüel:bisexual] adjective · B2
+  gloss: attracted to both men and women
+  definition: hem kadınlara hem erkeklere ilgi duyan
+  example: Biseksüel olduğunu arkadaşlarına açıkça söyledi.
+  en: bisexual
+  de: bisexuell  <- CHECK
+
+## WORD: bisiklet
+[bisiklet:bicycle] noun · A1
+  gloss: a vehicle with two wheels that you ride by pedalling
+  definition: iki tekerleği olan, pedalları çevirerek kullanılan araç
+  example: Okula her gün bisikletle gidiyorum.
+  en: bicycle   | alternatives: bike
+  de: Fahrrad   | alternatives: Rad  <- CHECK
+
+## WORD: bisiklet sürmek
+[bisiklet sürmek:ride_bicycle] verb · A2
+  gloss: to ride a bicycle
+  definition: pedallı iki tekerlekli bir araç üzerinde ilerlemek
+  example: Hafta sonu bisiklet sürmek istiyorum.
+  en: to ride a bike   | alternatives: to cycle
+  de: Fahrrad fahren   | alternatives: Rad fahren  <- CHECK
+
+## WORD: bisiklete binmek
+[bisiklete binmek:ride_bicycle] verb · A2
+  gloss: to ride a bicycle
+  definition: iki tekerlekli bir araçla pedal çevirerek yol almak
+  example: Her sabah işe bisiklete binerek gidiyorum.
+  en: to ride a bicycle   | alternatives: to cycle
+  de: Fahrrad fahren   | alternatives: Rad fahren  <- CHECK
+
+## WORD: bisikletçilik
+[bisikletçilik:cycling_sport] noun · A2
+  gloss: the activity or sport of riding a bicycle
+  definition: iki tekerlekli bir araçla yapılan spor
+  example: Bu yıl bisikletçilik kulübüne üye oldum.
+  en: cycling   | alternatives: bicycling
+  de: Radsport   | alternatives: Radfahren  <- CHECK
+
+## WORD: bisküvi
+[bisküvi:biscuit_cookie] noun · A1
+  gloss: a small flat sweet baked cake or cookie
+  definition: küçük, yassı ve tatlı bir tür kurabiye
+  example: Çayın yanında birkaç bisküvi yedik.
+  en: biscuit   | alternatives: cookie
+  de: Keks   | alternatives: Plätzchen  <- CHECK
+
+## WORD: bit
+[bit:louse_insect] noun · A2
+  gloss: a tiny insect that lives on hair or skin and bites
+  definition: saçta veya deride yaşayan, ısıran çok küçük bir böcek
+  example: Çocuğun saçında bit olduğunu fark ettik.
+  en: louse
+  de: Laus  <- CHECK
+
+## WORD: bitap
+[bitap:tired_exhausted] adjective · B2
+  gloss: very tired, worn out, exhausted
+  definition: çok yorgun, gücü tükenmiş, dinlenmeye ihtiyacı olan
+  example: Bütün gün çalıştıktan sonra bitap düşmüştü.
+  en: exhausted   | alternatives: worn out
+  de: erschöpft  <- CHECK
+
+## WORD: bitik
+[bitik:exhausted] adjective · B2
+  gloss: extremely tired, worn out
+  definition: çok yorulmuş, gücü kalmamış
+  example: Uzun yürüyüşten sonra eve bitik döndüm.
+  en: exhausted   | alternatives: worn out
+  de: erschöpft   | alternatives: ausgelaugt  <- CHECK
+
+## WORD: bitim
+[bitim:end_completion] noun · B1
+  gloss: the end or completion of something, such as a period or task
+  definition: bir işin veya dönemin tamamlandığı son nokta
+  example: Dönemin bitiminde notlarımızı kontrol ettik.
+  en: end   | alternatives: completion
+  de: Ende   | alternatives: Abschluss / Beendigung  <- CHECK
+
+## WORD: bitirmek
+[bitirmek:finish_complete] verb · A1
+  gloss: to bring something to an end; to complete it
+  definition: bir işi ya da etkinliği sonuna kadar yapıp tamamlamak
+  example: Ödevimi akşam yemeğinden önce bitirdim.
+  en: to finish   | alternatives: to complete
+  de: beenden   | alternatives: fertigstellen / abschließen  <- CHECK
+[bitirmek:consume_use_up] verb · A2
+  gloss: to use up or consume something completely
+  definition: bir şeyin tamamını kullanmak veya yemek
+  example: Yolculukta bütün suyu bitirdik.
+  en: to use up
+  de: aufbrauchen   | alternatives: verbrauchen  <- CHECK
+
+## WORD: bitiş
+[bitiş:end_ending] noun · A1
+  gloss: the point at which something stops or comes to an end
+  definition: bir şeyin artık sürmediği en son nokta
+  example: Filmin bitiş saatini merak ediyorum.
+  en: end   | alternatives: ending
+  de: Ende   | alternatives: Schluss  <- CHECK
+
+## WORD: bitişik
+[bitişik:adjacent_touching] adjective · A2
+  gloss: touching each other, next to each other with no gap
+  definition: aralarında boşluk olmayan, birbirine değen
+  example: İki masa bitişik duruyor, aralarından geçemeyiz.
+  en: touching   | alternatives: adjoining / adjacent
+  de: aneinanderliegend   | alternatives: aneinanderstoßend  <- CHECK
+
+## WORD: bitki
+[bitki:plant_organism] noun · A2
+  gloss: a living thing that grows in soil, like a tree, flower or grass
+  definition: toprakta yetişen, kökü ve yaprakları olan canlı varlık
+  example: Balkondaki bitkilerime her sabah su veriyorum.
+  en: plant
+  de: Pflanze  <- CHECK
+
+## WORD: bitkin
+[bitkin:exhausted] adjective · B1
+  gloss: extremely tired, having no energy left
+  definition: çok yorgun olan, hiç enerjisi kalmamış
+  example: Bütün gün çalıştıktan sonra çok bitkin görünüyordun.
+  en: exhausted   | alternatives: worn out
+  de: erschöpft   | alternatives: ausgelaugt  <- CHECK
+
+## WORD: bitkisel
+[bitkisel:plant_based] adjective · B1
+  gloss: made from or relating to plants
+  definition: ağaç, çiçek ve otlardan elde edilen veya bunlarla ilgili olan
+  example: Bu ürünün içinde bitkisel yağlar var.
+  en: plant-based   | alternatives: botanical / herbal / vegetable
+  de: pflanzlich  <- CHECK
+
+## WORD: bitmek
+[bitmek:come_to_an_end] verb · A2
+  gloss: to finish, to come to an end
+  definition: tamamlanıp sona ermek
+  example: Film saat onda bitiyor, eve geç kalacağız.
+  en: to end   | alternatives: to finish
+  de: enden   | alternatives: aufhören  <- CHECK
+[bitmek:be_used_up] verb · A2
+  gloss: to run out, to be used up or exhausted
+  definition: eldeki şeylerin tümü kullanıldıktan sonra kalmamak
+  example: Yolculukta suyumuz bitince market aradık.
+  en: to run out
+  de: ausgehen   | alternatives: aufgebraucht sein  <- CHECK
+[bitmek:be_exhausted] verb · B1
+  gloss: to be extremely tired, worn out
+  definition: çok yorulup güçsüz kalmak
+  example: Uzun yürüyüşten sonra tamamen bittim.
+  en: to be exhausted
+  de: erschöpft sein  <- CHECK
+
+## WORD: biyografi
+[biyografi:life_story] noun · B1
+  gloss: the written story of a person's life
+  definition: bir kişinin yaşamını anlatan yazılı eser
+  example: Ünlü sanatçının biyografisini kütüphaneden aldım.
+  en: biography
+  de: Biografie   | alternatives: Lebensbeschreibung  <- CHECK
+
+## WORD: biyografik
+[biyografik:biographical] adjective · C1
+  gloss: relating to a written account of someone's life
+  definition: bir kişinin yaşamını anlatan yazıyla ilgili olan
+  example: Yönetmen, ünlü şairin hayatını biyografik bir filmle anlattı.
+  en: biographical
+  de: biografisch  <- CHECK
+
+## WORD: biyokimya
+[biyokimya:science_of_biochemistry] noun · B2
+  gloss: the scientific study of chemical processes in living things
+  definition: canlıların içinde gerçekleşen madde değişimlerini inceleyen bilim dalı
+  example: Üniversitede biyokimya dersini bu dönem alıyorum.
+  en: biochemistry
+  de: Biochemie  <- CHECK
+
+## WORD: biyolog
+[biyolog:biologist] noun · B2
+  gloss: a person who studies living things
+  definition: canlıların yapısını ve yaşamını araştıran kişi
+  example: Biyolog, ormandaki bitkilerden örnekler topladı.
+  en: biologist
+  de: Biologe   | alternatives: Biologin  <- CHECK
+
+## WORD: biyoloji
+[biyoloji:science_of_life] noun · B1
+  gloss: the scientific study of living things
+  definition: canlıları ve yaşamı inceleyen bilim dalı
+  example: Bu dönem biyoloji dersinde hücreleri öğreneceğiz.
+  en: biology
+  de: Biologie  <- CHECK
+
+## WORD: biyolojik
+[biyolojik:relating_to_biology] adjective · B2
+  gloss: relating to living things or the science of biology
+  definition: canlıları veya onların özelliklerini inceleyen bilimle ilgili
+  example: Bu biyolojik araştırma yeni sonuçlar ortaya koydu.
+  en: biological
+  de: biologisch  <- CHECK
+
+## WORD: biyometrik
+[biyometrik:biometric] noun · B2
+  gloss: relating to the measurement of physical features for identification
+  definition: kişiyi parmak izi veya yüz özellikleriyle tanımaya dayanan
+  example: Girişte biyometrik kontrol için parmağımı okuttum.
+  en: biometric
+  de: biometrisch  <- CHECK
+
+## WORD: biyopsi
+[biyopsi:tissue_sample] noun · C1
+  gloss: removal of a small piece of tissue for medical examination
+  definition: inceleme için vücuttan küçük bir doku parçası alma işlemi
+  example: Doktor, sonuçları beklerken biyopsi yapılmasını önerdi.
+  en: biopsy
+  de: Biopsie  <- CHECK
+
+## WORD: biyoteknoloji
+[biyoteknoloji:biotechnology] noun · B2
+  gloss: the use of living organisms in industry and medicine
+  definition: canlıları kullanarak sanayi ve sağlık alanlarında yeni ürünler geliştirme yöntemi
+  example: Biyoteknoloji sayesinde bazı ilaçlar daha hızlı üretilebiliyor.
+  en: biotechnology
+  de: Biotechnologie  <- CHECK
+
+## WORD: biz
+[biz:we_pronoun] pronoun · A1
+  gloss: the speaker together with other people; we
+  definition: konuşan kişiyle birlikte olan kişiler
+  example: Biz bugün okuldan sonra parka gideceğiz.
+  en: we
+  de: wir  <- CHECK
+
+## WORD: bizimki
+[bizimki:ours] pronoun · B1
+  gloss: the one belonging to us; our one
+  definition: konuşan kişiyle yanındakilere ait olan şey ya da kişi
+  example: Bu şemsiye bizimki, sen diğerini al.
+  en: ours
+  de: unser   | alternatives: unserer  <- CHECK
+
+## WORD: bizon
+[bizon:bison_animal] noun · B2
+  gloss: a large wild ox with a humped back, found in North America or Europe
+  definition: kambur sırtlı, iri yapılı ve yabani bir sığır türü
+  example: Belgeselde bizon sürüsü geniş otlaklarda ilerliyordu.
+  en: bison
+  de: Bison  <- CHECK
+
+## WORD: bizzat
+[bizzat:personally_oneself] adverb · B1
+  gloss: done by the person himself or herself, in person
+  definition: bir işi başkasına bırakmadan kendisi yaparak
+  example: Müdür, sorunu çözmek için bizzat geldi.
+  en: personally   | alternatives: in person
+  de: persönlich   | alternatives: selbst / höchstpersönlich  <- CHECK
+
+## WORD: biçim
+[biçim:form_shape] noun · A2
+  gloss: the shape, form, or arrangement of something
+  definition: bir şeyin dış görünüşü, nasıl göründüğü
+  example: Bu masanın biçimi çok güzel.
+  en: shape   | alternatives: form
+  de: Form   | alternatives: Gestalt  <- CHECK
+[biçim:style_manner] noun · B1
+  gloss: the way something is done; its style or manner
+  definition: bir işin yapılış tarzı veya yolu
+  example: Bu soruyu çözmenin daha kolay bir biçimi var.
+  en: way   | alternatives: manner
+  de: Art   | alternatives: Art und Weise / Weise / Methode  <- CHECK
+[biçim:presentation_format] noun · B2
+  gloss: the format or style in which something is presented
+  definition: bir içeriğin sunulurken seçilen yazılı, görsel ya da dijital türü
+  example: Başvuruyu çevrim içi biçimde tamamladım.
+  en: format   | alternatives: form
+  de: Format   | alternatives: Form  <- CHECK
+
+## WORD: biçmek
+[biçmek:cut_harvest] verb · A2
+  gloss: to cut and gather crops or grass
+  definition: olgunlaşan ekinleri tarladan keserek toplamak
+  example: Dedem yazın tarladaki buğdayı biçer.
+  en: to harvest   | alternatives: to reap
+  de: ernten   | alternatives: mähen  <- CHECK
+[biçmek:cut_shape] verb · B1
+  gloss: to cut cloth or other material into a desired shape
+  definition: kumaşı istenen şekle göre kesmek
+  example: Terzi elbise için kumaşı dikkatle biçti.
+  en: to cut   | alternatives: to cut out
+  de: zuschneiden   | alternatives: schneiden  <- CHECK
+
+## WORD: blog
+[blog:website_journal] noun · B1
+  gloss: a website with regularly updated personal posts or articles
+  definition: kişinin düzenli olarak yazı paylaştığı internet sitesi
+  example: Her hafta bloguma yeni bir tarif ekliyorum.
+  en: blog
+  de: Blog   | alternatives: Weblog  <- CHECK
+
+## WORD: blok
+[blok:building_block] noun · A2
+  gloss: a large multi-storey building, especially of flats
+  definition: çok katlı, büyük bir yapı
+  example: Yeni evimiz şehir merkezindeki bir blokta.
+  en: block
+  de: Wohnblock   | alternatives: Mehrfamilienhaus  <- CHECK
+[blok:political_group] noun · B2
+  gloss: a group of countries or parties acting together
+  definition: ortak bir amaç için birlikte hareket eden ülkeler veya partiler topluluğu
+  example: Seçimden sonra iki parti yeni bir blok kurdu.
+  en: bloc   | alternatives: alliance / coalition
+  de: Block   | alternatives: Bündnis  <- CHECK
+
+## WORD: bloke etmek
+[bloke etmek:obstruct] verb · B2
+  gloss: to block a passage, route, or access
+  definition: bir yolun veya geçişin kullanılmasını engellemek
+  example: Kaza nedeniyle ana yolu saatlerce bloke ettiler.
+  en: to block   | alternatives: to obstruct
+  de: blockieren   | alternatives: sperren  <- CHECK
+[bloke etmek:freeze_funds] verb · B2
+  gloss: to freeze a bank account or prevent money from being used
+  definition: bir hesaptaki paranın kullanılmasını geçici olarak engellemek
+  example: Banka, şüpheli işlemden sonra hesabımı bloke etti.
+  en: to freeze   | alternatives: to block
+  de: sperren   | alternatives: blockieren  <- CHECK
+
+## WORD: bluz
+[bluz:blouse] noun · A2
+  gloss: a light shirt worn by women
+  definition: kadınların giydiği ince ve hafif üst giysisi
+  example: Bugün beyaz bluzumu ve siyah eteğimi giydim.
+  en: blouse
+  de: Bluse  <- CHECK
+
+## WORD: blöf
+[blöf:deception_bluff] noun · B1
+  gloss: a false claim or show of confidence meant to deceive others
+  definition: başkalarını kandırmak için söylenen yalan veya gösterilen sahte cesaret
+  example: Rakibinin blöf yaptığını hemen anladı.
+  en: bluff
+  de: Bluff   | alternatives: Täuschung  <- CHECK
+
+## WORD: bobin
+[bobin:spool_of_thread] noun · C1
+  gloss: a cylinder or reel on which thread or wire is wound
+  definition: iplik veya ince teli çevresine sarıp düzenli tutmaya yarayan silindir
+  example: Dikişe başlamadan önce bobini makineye yerleştirdim.
+  en: spool   | alternatives: bobbin
+  de: Spule  <- CHECK
+
+## WORD: bocalamak
+[bocalamak:be_confused] verb · B2
+  gloss: to be confused or unsure about what to do
+  definition: ne yapacağını bilemeyip kararsız kalmak
+  example: Yeni görevinde ilk günlerde biraz bocaladı.
+  en: to flounder
+  de: unsicher sein   | alternatives: verunsichert sein  <- CHECK
+
+## WORD: bodrum
+[bodrum:basement_floor] noun · B1
+  gloss: the lowest floor of a building, below ground level
+  definition: bir binanın yer altında kalan en alt katı
+  example: Eski eşyaları bodruma taşıdık.
+  en: basement
+  de: Keller   | alternatives: Untergeschoss  <- CHECK
+
+## WORD: bodur
+[bodur:short_stunted] adjective · B2
+  gloss: short in height, not growing to normal size (person, plant or animal)
+  definition: normal boyuna ulaşmamış, kısa kalmış
+  example: Bahçedeki bodur ağaç bu yıl meyve vermedi.
+  en: stunted   | alternatives: dwarf / undersized
+  de: kleinwüchsig   | alternatives: zwergwüchsig  <- CHECK
+
+## WORD: bohem
+[bohem:unconventional_lifestyle] adjective · C1
+  gloss: living in an unconventional, artistic, free-spirited way
+  definition: sanatla iç içe, alışılmış kurallara bağlı kalmadan özgür yaşayan
+  example: Evi eski tablolar ve renkli kumaşlarla doluydu; çok bohem görünüyordu.
+  en: bohemian
+  de: bohem   | alternatives: bohemisch / unkonventionell  <- CHECK
+
+## WORD: bohça
+[bohça:bundle_cloth] noun · B2
+  gloss: a square cloth used to wrap and carry things
+  definition: eşyaları sarmak ve taşımak için kullanılan kare biçiminde bez
+  example: Eşyalarını bir bohçaya sarıp yola çıktı.
+  en: cloth bundle   | alternatives: bundle
+  de: Tuch  <- CHECK
+[bohça:trousseau] noun · C1
+  gloss: clothes and linens collected for a bride's marriage
+  definition: evlenen bir kız için toplanan çamaşır ve giysiler
+  example: Annesi kızının bohçasını yıllar önce hazırlamıştı.
+  en: trousseau
+  de: Aussteuer   | alternatives: Brautausstattung  <- CHECK
+
+## WORD: bok
+[bok:excrement] noun · B1
+  gloss: solid waste from the body; dung
+  definition: vücudun sindirimden sonra dışarı attığı katı atık
+  example: Köpek yürüyüşte bokunu çimenlere bıraktı.
+  en: shit   | alternatives: poop
+  de: Kot   | alternatives: Scheiße  <- CHECK
+
+## WORD: boks
+[boks:sport_boxing] noun · B1
+  gloss: the combat sport of fighting with the fists
+  definition: iki kişinin özel eldivenlerle yumruk attığı spor
+  example: Kardeşim okuldan sonra boks yapıyor.
+  en: boxing
+  de: Boxen  <- CHECK
+
+## WORD: boksör
+[boksör:boxer_fighter] noun · A2
+  gloss: a person who fights as a sport with gloved fists
+  definition: yumruk dövüşü sporu yapan kişi
+  example: Boksör ringde rakibini yendi.
+  en: boxer
+  de: Boxer  <- CHECK
+
+## WORD: bol
+[bol:abundant] adjective · A2
+  gloss: existing in large quantities; more than enough
+  definition: çok sayıda bulunan ve ihtiyaçtan fazla olan
+  example: Bu yıl bahçemizde elma çok bol.
+  en: abundant   | alternatives: plentiful
+  de: reichlich   | alternatives: üppig  <- CHECK
+[bol:loose_fitting] adjective · A2
+  gloss: wide and not tight when worn
+  definition: vücuda sıkıca oturmayan, geniş ve rahat olan
+  example: Bu bol pantolonla rahatça hareket ediyorum.
+  en: loose   | alternatives: baggy
+  de: weit   | alternatives: locker  <- CHECK
+
+## WORD: bol miktar
+[bol miktar:large_amount] noun · A2
+  gloss: a large quantity or plenty of something
+  definition: bir şeyden çok sayıda ya da çok ölçüde bulunma durumu
+  example: Markette bol miktarda ekmek vardı.
+  en: plenty   | alternatives: abundance / large amount
+  de: große Menge   | alternatives: Menge / Fülle  <- CHECK
+
+## WORD: bolca
+[bolca:plentiful] adjective · B2
+  gloss: existing in large amounts; abundant
+  definition: miktarı çok fazla olan, sıkça bulunan
+  example: Bahçemizde bolca meyve ağacı var.
+  en: plentiful   | alternatives: abundant
+  de: reichlich   | alternatives: zahlreich  <- CHECK
+[bolca:generously] adverb · B2
+  gloss: in large amounts; generously
+  definition: çok miktarda, cömertçe
+  example: Misafirlere bolca yemek ikram ettik.
+  en: generously
+  de: reichlich   | alternatives: großzügig  <- CHECK
+
+## WORD: bomba
+[bomba:explosive_device] noun · B1
+  gloss: a device that explodes and causes damage
+  definition: patlayınca çevresine zarar veren patlayıcı araç
+  example: Polis, eski binada bir bomba buldu.
+  en: bomb
+  de: Bombe  <- CHECK
+[bomba:surprising_news] noun · B2
+  gloss: a piece of shocking or unexpected news
+  definition: herkesi çok şaşırtan beklenmedik haber
+  example: Bu haber adeta bir bomba gibi düştü.
+  en: bombshell   | alternatives: shock
+  de: Bombe  <- CHECK
+
+## WORD: bombalamak
+[bombalamak:attack_with_bombs] verb · B1
+  gloss: to attack a place or object with bombs
+  definition: bir yere patlayıcı madde atarak saldırmak
+  example: Uçaklar gece boyunca şehri bombaladı.
+  en: to bomb
+  de: bombardieren   | alternatives: bomben  <- CHECK
+
+## WORD: bombardıman
+[bombardıman:military_bombing] noun · B2
+  gloss: attack with bombs dropped from aircraft or fired from artillery
+  definition: uçaklardan bırakılan veya toplardan atılan bombalarla yapılan saldırı
+  example: Savaş sırasında şehir yoğun bir bombardıman altında kaldı.
+  en: bombardment   | alternatives: bombing
+  de: Bombardierung   | alternatives: Bombardement  <- CHECK
+[bombardıman:figurative_barrage] noun · B2
+  gloss: heavy stream of questions, criticism or information
+  definition: birine art arda yöneltilen çok sayıda soru, eleştiri veya bilgi
+  example: Toplantıda gazetecilerin soru bombardımanına tutuldu.
+  en: barrage   | alternatives: volley
+  de: Flut   | alternatives: Bombardement  <- CHECK
+
+## WORD: bomboş
+[bomboş:completely_empty] adjective · B2
+  gloss: entirely empty, with nothing or no one inside
+  definition: içinde hiç kimse ya da hiçbir şey olmayan, tümüyle ıssız
+  example: Salona girdiğimizde her yer bomboştu.
+  en: completely empty   | alternatives: totally empty
+  de: leer   | alternatives: völlig leer  <- CHECK
+
+## WORD: boncuk
+[boncuk:small_bead] noun · B1
+  gloss: a small round piece of glass, wood etc. with a hole, used for jewellery
+  definition: takı yapmak için kullanılan, delikli küçük yuvarlak parça
+  example: Kızıma renkli boncuklardan bir kolye yaptım.
+  en: bead
+  de: Perle   | alternatives: Glasperle  <- CHECK

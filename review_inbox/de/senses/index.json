@@ -1,0 +1,476 @@
+[
+ {
+  "batch": "batch_001",
+  "senses": 150,
+  "first": "Aal",
+  "last": "Altstadt"
+ },
+ {
+  "batch": "batch_002",
+  "senses": 150,
+  "first": "Aluminium",
+  "last": "Apfelbaum"
+ },
+ {
+  "batch": "batch_003",
+  "senses": 150,
+  "first": "Aphorismus",
+  "last": "Ausbreitung"
+ },
+ {
+  "batch": "batch_004",
+  "senses": 150,
+  "first": "Ausbruch",
+  "last": "Baumwolle"
+ },
+ {
+  "batch": "batch_005",
+  "senses": 149,
+  "first": "Bausatz",
+  "last": "Besichtigung"
+ },
+ {
+  "batch": "batch_006",
+  "senses": 149,
+  "first": "Besitz",
+  "last": "Box"
+ },
+ {
+  "batch": "batch_007",
+  "senses": 149,
+  "first": "Boxer",
+  "last": "Dachboden"
+ },
+ {
+  "batch": "batch_008",
+  "senses": 149,
+  "first": "Dame",
+  "last": "Dunkelheit"
+ },
+ {
+  "batch": "batch_009",
+  "senses": 150,
+  "first": "Durchbruch",
+  "last": "Endspiel"
+ },
+ {
+  "batch": "batch_010",
+  "senses": 150,
+  "first": "Endung",
+  "last": "Experiment"
+ },
+ {
+  "batch": "batch_011",
+  "senses": 150,
+  "first": "Experte",
+  "last": "Flotte"
+ },
+ {
+  "batch": "batch_012",
+  "senses": 150,
+  "first": "Fluch",
+  "last": "Galaxie"
+ },
+ {
+  "batch": "batch_013",
+  "senses": 150,
+  "first": "Galerie",
+  "last": "Geschirrspüler"
+ },
+ {
+  "batch": "batch_014",
+  "senses": 150,
+  "first": "Geschlecht",
+  "last": "Großstadt"
+ },
+ {
+  "batch": "batch_015",
+  "senses": 150,
+  "first": "Großteil",
+  "last": "Hemd"
+ },
+ {
+  "batch": "batch_016",
+  "senses": 150,
+  "first": "Henker",
+  "last": "Inhalt"
+ },
+ {
+  "batch": "batch_017",
+  "senses": 150,
+  "first": "Initiale",
+  "last": "Karpfen"
+ },
+ {
+  "batch": "batch_018",
+  "senses": 150,
+  "first": "Karren",
+  "last": "Komma"
+ },
+ {
+  "batch": "batch_019",
+  "senses": 150,
+  "first": "Kommandant",
+  "last": "Kurfürst"
+ },
+ {
+  "batch": "batch_020",
+  "senses": 150,
+  "first": "Kurs",
+  "last": "Lenkrad"
+ },
+ {
+  "batch": "batch_021",
+  "senses": 149,
+  "first": "Lenz",
+  "last": "Maschinenbau"
+ },
+ {
+  "batch": "batch_022",
+  "senses": 150,
+  "first": "Maske",
+  "last": "Mittelschule"
+ },
+ {
+  "batch": "batch_023",
+  "senses": 150,
+  "first": "Mitternacht",
+  "last": "Nazi"
+ },
+ {
+  "batch": "batch_024",
+  "senses": 150,
+  "first": "Nebel",
+  "last": "Parade"
+ },
+ {
+  "batch": "batch_025",
+  "senses": 150,
+  "first": "Paradies",
+  "last": "Population"
+ },
+ {
+  "batch": "batch_026",
+  "senses": 150,
+  "first": "Portal",
+  "last": "Queen"
+ },
+ {
+  "batch": "batch_027",
+  "senses": 150,
+  "first": "Quell",
+  "last": "Rentner"
+ },
+ {
+  "batch": "batch_028",
+  "senses": 150,
+  "first": "Reparatur",
+  "last": "Saxophon"
+ },
+ {
+  "batch": "batch_029",
+  "senses": 150,
+  "first": "Schach",
+  "last": "Schrott"
+ },
+ {
+  "batch": "batch_030",
+  "senses": 150,
+  "first": "Schublade",
+  "last": "Sieger"
+ },
+ {
+  "batch": "batch_031",
+  "senses": 150,
+  "first": "Signal",
+  "last": "Sprung"
+ },
+ {
+  "batch": "batch_032",
+  "senses": 150,
+  "first": "Spur",
+  "last": "Stroh"
+ },
+ {
+  "batch": "batch_033",
+  "senses": 149,
+  "first": "Strohhalm",
+  "last": "Teig"
+ },
+ {
+  "batch": "batch_034",
+  "senses": 149,
+  "first": "Teil",
+  "last": "Tunnel"
+ },
+ {
+  "batch": "batch_035",
+  "senses": 150,
+  "first": "Turm",
+  "last": "Veranstalter"
+ },
+ {
+  "batch": "batch_036",
+  "senses": 150,
+  "first": "Veranstaltung",
+  "last": "Verwirrung"
+ },
+ {
+  "batch": "batch_037",
+  "senses": 150,
+  "first": "Verzehr",
+  "last": "Ware"
+ },
+ {
+  "batch": "batch_038",
+  "senses": 150,
+  "first": "Warnung",
+  "last": "Wurm"
+ },
+ {
+  "batch": "batch_039",
+  "senses": 150,
+  "first": "Wurst",
+  "last": "Zuschreibung"
+ },
+ {
+  "batch": "batch_040",
+  "senses": 150,
+  "first": "Zustand",
+  "last": "abtreten"
+ },
+ {
+  "batch": "batch_041",
+  "senses": 150,
+  "first": "abwarten",
+  "last": "anhaben"
+ },
+ {
+  "batch": "batch_042",
+  "senses": 149,
+  "first": "anhalten",
+  "last": "aufdecken"
+ },
+ {
+  "batch": "batch_043",
+  "senses": 147,
+  "first": "aufeinander",
+  "last": "ausgeben"
+ },
+ {
+  "batch": "batch_044",
+  "senses": 150,
+  "first": "ausgehen",
+  "last": "bannen"
+ },
+ {
+  "batch": "batch_045",
+  "senses": 150,
+  "first": "bar",
+  "last": "belasten"
+ },
+ {
+  "batch": "batch_046",
+  "senses": 149,
+  "first": "beleben",
+  "last": "besuchen"
+ },
+ {
+  "batch": "batch_047",
+  "senses": 150,
+  "first": "beteiligen",
+  "last": "brennend"
+ },
+ {
+  "batch": "batch_048",
+  "senses": 150,
+  "first": "bringen",
+  "last": "diagnostizieren"
+ },
+ {
+  "batch": "batch_049",
+  "senses": 150,
+  "first": "dicht",
+  "last": "eigen"
+ },
+ {
+  "batch": "batch_050",
+  "senses": 150,
+  "first": "eigenartig",
+  "last": "einwandfrei"
+ },
+ {
+  "batch": "batch_051",
+  "senses": 150,
+  "first": "einweihen",
+  "last": "erfolgreich"
+ },
+ {
+  "batch": "batch_052",
+  "senses": 149,
+  "first": "erforderlich",
+  "last": "erwidern"
+ },
+ {
+  "batch": "batch_053",
+  "senses": 150,
+  "first": "erwischen",
+  "last": "flüchtig"
+ },
+ {
+  "batch": "batch_054",
+  "senses": 150,
+  "first": "flüssig",
+  "last": "gegeneinander"
+ },
+ {
+  "batch": "batch_055",
+  "senses": 150,
+  "first": "gegenseitig",
+  "last": "glänzen"
+ },
+ {
+  "batch": "batch_056",
+  "senses": 150,
+  "first": "glänzend",
+  "last": "herein"
+ },
+ {
+  "batch": "batch_057",
+  "senses": 150,
+  "first": "hereinkommen",
+  "last": "im Ausland"
+ },
+ {
+  "batch": "batch_058",
+  "senses": 150,
+  "first": "im Grunde",
+  "last": "kaputtgehen"
+ },
+ {
+  "batch": "batch_059",
+  "senses": 150,
+  "first": "karg",
+  "last": "kreativ"
+ },
+ {
+  "batch": "batch_060",
+  "senses": 149,
+  "first": "kreieren",
+  "last": "liefern"
+ },
+ {
+  "batch": "batch_061",
+  "senses": 150,
+  "first": "liegen",
+  "last": "mitbringen"
+ },
+ {
+  "batch": "batch_062",
+  "senses": 150,
+  "first": "miteinander",
+  "last": "nervös"
+ },
+ {
+  "batch": "batch_063",
+  "senses": 150,
+  "first": "nett",
+  "last": "pfeifen"
+ },
+ {
+  "batch": "batch_064",
+  "senses": 150,
+  "first": "pflanzlich",
+  "last": "reell"
+ },
+ {
+  "batch": "batch_065",
+  "senses": 150,
+  "first": "reflektieren",
+  "last": "schaden"
+ },
+ {
+  "batch": "batch_066",
+  "senses": 150,
+  "first": "schaffen",
+  "last": "schärfen"
+ },
+ {
+  "batch": "batch_067",
+  "senses": 150,
+  "first": "schätzen",
+  "last": "souverän"
+ },
+ {
+  "batch": "batch_068",
+  "senses": 149,
+  "first": "sowas",
+  "last": "streichen"
+ },
+ {
+  "batch": "batch_069",
+  "senses": 150,
+  "first": "streifen",
+  "last": "tropfen"
+ },
+ {
+  "batch": "batch_070",
+  "senses": 149,
+  "first": "tropisch",
+  "last": "unklar"
+ },
+ {
+  "batch": "batch_071",
+  "senses": 150,
+  "first": "unmenschlich",
+  "last": "verdienen"
+ },
+ {
+  "batch": "batch_072",
+  "senses": 150,
+  "first": "verdoppeln",
+  "last": "verschließen"
+ },
+ {
+  "batch": "batch_073",
+  "senses": 150,
+  "first": "verschlossen",
+  "last": "vom"
+ },
+ {
+  "batch": "batch_074",
+  "senses": 149,
+  "first": "von",
+  "last": "wegwerfen"
+ },
+ {
+  "batch": "batch_075",
+  "senses": 150,
+  "first": "wegziehen",
+  "last": "wollen"
+ },
+ {
+  "batch": "batch_076",
+  "senses": 150,
+  "first": "womit",
+  "last": "zurechtkommen"
+ },
+ {
+  "batch": "batch_077",
+  "senses": 149,
+  "first": "zurzeit",
+  "last": "Übelkeit"
+ },
+ {
+  "batch": "batch_078",
+  "senses": 149,
+  "first": "Überarbeitung",
+  "last": "überzeugt"
+ },
+ {
+  "batch": "batch_079",
+  "senses": 11,
+  "first": "überziehen",
+  "last": "üppig"
+ }
+]

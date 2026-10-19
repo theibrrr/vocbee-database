@@ -1,0 +1,2227 @@
+## WORD: kahverengi
+[kahverengi:brown_color] adjective · A1
+  gloss: having the color of coffee, chocolate, or earth
+  definition: çikolata veya toprak renginde olan
+  example: Kışın kahverengi bir mont giyerim.
+  en: brown
+  de: braun  <- CHECK
+
+## WORD: kaide
+[kaide:rule_principle] noun · B1
+  gloss: a rule or principle that guides behavior or practice
+  definition: davranışları veya işleri yönlendiren temel düşünce
+  example: Bu kaideye göre herkes sıraya girmeli.
+  en: rule   | alternatives: principle
+  de: Regel   | alternatives: Grundsatz / Prinzip  <- CHECK
+
+## WORD: kaka
+[kaka:feces_childish] noun · A2
+  gloss: solid waste from the body; a childish word for poop
+  definition: vücuttan tuvalete atılan katı atık
+  example: Küçük çocuk tuvalette kaka yaptı.
+  en: poop   | alternatives: poo
+  de: Kacka  <- CHECK
+
+## WORD: kakao
+[kakao:cocoa_powder] noun · B1
+  gloss: brown powder from cacao beans, used in food and drinks
+  definition: çikolata ve bazı içecekler yapmak için kullanılan kahverengi toz
+  example: Kek hamuruna iki kaşık kakao ekledim.
+  en: cocoa   | alternatives: cocoa powder
+  de: Kakaopulver   | alternatives: Kakao  <- CHECK
+[kakao:cocoa_drink] noun · B1
+  gloss: a hot drink made from cocoa powder and milk
+  definition: sütle karıştırılıp sıcak içilen kahverengi tozlu içecek
+  example: Soğuk havada bir fincan kakao içtim.
+  en: hot chocolate   | alternatives: cocoa
+  de: Kakao  <- CHECK
+
+## WORD: kakmak
+[kakmak:push_in_force] verb · B2
+  gloss: to force something into a place, push in
+  definition: bir şeyi sertçe iterek dar bir yere sokmak
+  example: Çiviyi duvara dikkatlice kakmamız gerekti.
+  en: to drive in   | alternatives: to drive / to push in / to hammer in
+  de: einschlagen   | alternatives: hineindrücken  <- CHECK
+[kakmak:foist_on] verb · C1
+  gloss: to impose or pass something unwanted onto someone
+  definition: istenmeyen bir şeyi birine zorla vermek
+  example: Bozuk malları müşterilere kakmaya çalışıyorlar.
+  en: to foist   | alternatives: to palm off
+  de: andrehen   | alternatives: aufdrängen  <- CHECK
+
+## WORD: kaktüs
+[kaktüs:cactus_plant] noun · B1
+  gloss: a plant with thick stems and spines that grows in dry places
+  definition: sıcak ve kurak yerlerde yetişen, dikenli bir bitki
+  example: Balkondaki kaktüse bu yaz hiç su vermedim.
+  en: cactus
+  de: Kaktus  <- CHECK
+
+## WORD: kala
+[kala:time_before] preposition · B2
+  gloss: used after a time to say how long remains before an event
+  definition: bir olayın gerçekleşmesine ne kadar zaman olduğunu bildiren söz
+  example: Toplantıya on dakika kala herkes salona geçti.
+  en: before
+  de: vor   | alternatives: bis  <- CHECK
+
+## WORD: kalabalık
+[kalabalık:crowd] noun · A2
+  gloss: a large group of people gathered together
+  definition: bir arada toplanmış çok sayıda insan
+  example: Konserden sonra kalabalık yavaşça dağıldı.
+  en: crowd
+  de: Menschenmenge   | alternatives: Menge / Menschenmasse  <- CHECK
+[kalabalık:crowded] adjective · A2
+  gloss: full of many people; having too many people
+  definition: çok sayıda insanın bir arada bulunduğu
+  example: Otobüs sabah saatlerinde çok kalabalık oluyor.
+  en: crowded   | alternatives: packed / busy
+  de: überfüllt   | alternatives: voll / gedrängt  <- CHECK
+
+## WORD: kalamar
+[kalamar:squid_animal] noun · B2
+  gloss: a sea animal with a long soft body and tentacles
+  definition: denizde yaşayan, uzun ve yumuşak gövdeli, çok kollu bir hayvan
+  example: Balıkçı bu sabah ağında birkaç kalamar buldu.
+  en: squid
+  de: Tintenfisch   | alternatives: Kalmar  <- CHECK
+
+## WORD: kalan
+[kalan:remaining] adjective · A2
+  gloss: left over; that which is left
+  definition: bir bölümü kullanıldıktan sonra elde olan
+  example: Yemekten sonra kalan pilavı buzdolabına koy.
+  en: remaining   | alternatives: leftover
+  de: übrig   | alternatives: restlich / verbleibend  <- CHECK
+[kalan:remainder] noun · A2
+  gloss: the rest; what is left over
+  definition: bir kısmı alındıktan sonra geride bulunan bölüm
+  example: Pastayı böldük, kalanı buzdolabına koyduk.
+  en: rest   | alternatives: remainder
+  de: Rest  <- CHECK
+
+## WORD: kalas
+[kalas:thick_plank] noun · C1
+  gloss: a thick, heavy piece of timber or board
+  definition: yapı işlerinde kullanılan kalın ve ağır tahta parçası
+  example: İşçiler, kapıyı taşımak için kalası kullandı.
+  en: plank
+  de: Balken   | alternatives: Bohle  <- CHECK
+
+## WORD: kalay
+[kalay:metal_tin] noun · B1
+  gloss: a soft silvery metal used to coat other metals
+  definition: gümüşi renkli, yumuşak bir metal; başka metalleri kaplamada kullanılır
+  example: Bakır tencereyi kalay ile kapladılar.
+  en: tin
+  de: Zinn  <- CHECK
+
+## WORD: kaldıraç
+[kaldıraç:lever_tool] noun · C1
+  gloss: a bar used to lift or move something heavy
+  definition: ağır bir şeyi kaldırmak veya hareket ettirmek için kullanılan uzun, sert araç
+  example: İşçiler ağır taşı kaldıraçla yerinden oynattı.
+  en: lever
+  de: Hebel  <- CHECK
+
+## WORD: kaldırmak
+[kaldırmak:lift_raise] verb · A2
+  gloss: to move something upward or raise it from a surface
+  definition: bir şeyi bulunduğu yerden daha yüksek bir yere taşımak
+  example: Bu kutuyu biraz kaldır, lütfen.
+  en: to lift   | alternatives: to raise
+  de: heben   | alternatives: hochheben / anheben  <- CHECK
+[kaldırmak:remove_take_away] verb · A2
+  gloss: to take something away from where it is
+  definition: bir şeyi bulunduğu yerden alıp başka yere götürmek
+  example: Masada duran boş bardakları mutfağa kaldırdım.
+  en: to remove   | alternatives: to take away
+  de: wegräumen   | alternatives: wegnehmen / entfernen  <- CHECK
+[kaldırmak:abolish_cancel] verb · B1
+  gloss: to end or cancel a rule, event, or practice
+  definition: bir kuralı, etkinliği veya uygulamayı sona erdirmek
+  example: Belediye bu yıl yasağı kaldırdı.
+  en: to end   | alternatives: to abolish / to cancel / to lift
+  de: aufheben   | alternatives: abschaffen  <- CHECK
+
+## WORD: kaldırım
+[kaldırım:pavement_sidewalk] noun · A2
+  gloss: the raised path beside a road for pedestrians
+  definition: yayaların yol kenarında yürüdüğü yükseltilmiş bölüm
+  example: Bisikletini kaldırıma bırakma, yolu kapatıyor.
+  en: sidewalk   | alternatives: pavement
+  de: Bürgersteig   | alternatives: Gehweg  <- CHECK
+
+## WORD: kale
+[kale:fortress_castle] noun · A2
+  gloss: a large strong building or fortified place from the past
+  definition: eski zamanlarda savunma için yapılmış büyük ve sağlam yapı
+  example: Turistler eski kalenin duvarlarını hayranlıkla gezdi.
+  en: castle   | alternatives: fortress
+  de: Burg   | alternatives: Festung  <- CHECK
+[kale:goal_sports] noun · A2
+  gloss: the structure or point scored in football and similar games
+  definition: futbolda topun geçirilmesiyle sayı kazanılan, direklerle çevrili yer
+  example: Oyuncu topu kaleye doğru gönderdi.
+  en: goal
+  de: Tor  <- CHECK
+
+## WORD: kaleci
+[kaleci:goalkeeper] noun · B1
+  gloss: the player who defends the goal in football and similar sports
+  definition: futbol ve benzeri oyunlarda rakip takımın topu kaleye sokmasını önleyen oyuncu
+  example: Kaleci son dakikada iki önemli şutu kurtardı.
+  en: goalkeeper
+  de: Torwart   | alternatives: Torhüter  <- CHECK
+
+## WORD: kalem
+[kalem:writing_implement] noun · A1
+  gloss: a pen or pencil used for writing or drawing
+  definition: yazı yazmak için kullanılan ince, uzun araç
+  example: Ödevimi mavi kalemle yazdım.
+  en: pen   | alternatives: pencil
+  de: Stift  <- CHECK
+[kalem:item_entry] noun · B2
+  gloss: a single item in a list or account
+  definition: bir listede ya da hesapta ayrı olarak gösterilen konu veya gider
+  example: Faturadaki her kalemi tek tek kontrol ettim.
+  en: item   | alternatives: entry / line item
+  de: Posten   | alternatives: Position / Eintrag  <- CHECK
+
+## WORD: kalender
+[kalender:unpretentious_person] noun · B2
+  gloss: a relaxed, easygoing person who does not put on airs
+  definition: gösteriş yapmayan, rahat ve alçakgönüllü kimse
+  example: Kalender biri olduğu için herkes onu çok sever.
+  en: easygoing person   | alternatives: unpretentious person
+  de: unkomplizierter Mensch   | alternatives: bescheidener Mensch  <- CHECK
+
+## WORD: kalibre
+[kalibre:quality_level] noun · C1
+  gloss: the level of quality or ability of a person or thing
+  definition: bir kişinin ya da şeyin başarı ve beceri bakımından ulaştığı düzey
+  example: Bu kalibrede bir uzmanla çalışmak büyük şans.
+  en: caliber   | alternatives: quality / standard
+  de: Kaliber   | alternatives: Format / Niveau  <- CHECK
+
+## WORD: kalifiye
+[kalifiye:qualified_skilled] adjective · B2
+  gloss: having the training or skills needed for a job
+  definition: bir işi yapmak için gerekli eğitim ve becerilere sahip
+  example: Şirket, bu pozisyon için kalifiye çalışanlar arıyor.
+  en: qualified   | alternatives: skilled
+  de: qualifiziert   | alternatives: fachkundig  <- CHECK
+
+## WORD: kalite
+[kalite:quality_standard] noun · A2
+  gloss: how good or bad something is; its standard of excellence
+  definition: bir şeyin ne kadar iyi ya da kötü olduğu
+  example: Bu mağazadaki ürünlerin kalitesi çok yüksek.
+  en: quality
+  de: Qualität  <- CHECK
+
+## WORD: kalkan
+[kalkan:shield] noun · B2
+  gloss: a protective piece of armour held to block blows
+  definition: vücudu darbelerden korumak için elde tutulan sert koruyucu parça
+  example: Savaşçı, gelen okları kalkanıyla engelledi.
+  en: shield
+  de: Schild  <- CHECK
+
+## WORD: kalker
+[kalker:limestone] noun · C1
+  gloss: a hard rock formed mainly of calcium carbonate
+  definition: kalsiyum karbonattan oluşan sert bir kayaç türü
+  example: Bu dağların büyük bölümü kalkerden oluşuyor.
+  en: limestone
+  de: Kalkstein  <- CHECK
+
+## WORD: kalkmak
+[kalkmak:get_up_from_sitting] verb · A2
+  gloss: to rise from a sitting or lying position
+  definition: oturur ya da yatar durumdan ayağa geçmek
+  example: Bir süre oturduktan sonra yerinden kalktı.
+  en: to get up   | alternatives: to rise
+  de: aufstehen   | alternatives: sich erheben  <- CHECK
+[kalkmak:depart_leave] verb · A2
+  gloss: to leave or set off on a journey
+  definition: bir yere gitmek için bulunduğu yerden ayrılmak
+  example: Otobüsümüz saat sekizde İstanbul'a kalkıyor.
+  en: to leave   | alternatives: to depart / to set off
+  de: abfahren   | alternatives: losfahren  <- CHECK
+[kalkmak:be_abolished] verb · B2
+  gloss: for a ban, rule, or restriction to end
+  definition: yürürlükten çıkmak, artık geçerli olmamak
+  example: Yeni düzenlemeyle gece yasağı kalktı.
+  en: to be lifted   | alternatives: to be abolished / to be removed
+  de: aufgehoben werden   | alternatives: wegfallen / entfallen  <- CHECK
+
+## WORD: kalkık
+[kalkık:raised_upright] adjective · C1
+  gloss: lifted or standing up rather than flat or down
+  definition: yukarı doğru kaldırılmış veya dik durumda olan
+  example: Rüzgârda bayrağın bir köşesi kalkık kaldı.
+  en: raised
+  de: hochstehend   | alternatives: aufgerichtet  <- CHECK
+
+## WORD: kalkınmak
+[kalkınmak:develop_economically] verb · B1
+  gloss: to grow and improve economically or socially
+  definition: ekonomik ve sosyal açıdan ilerlemek, güçlenmek
+  example: Ülkemiz son yıllarda hızla kalkınmak için çok çalışıyor.
+  en: to develop   | alternatives: to prosper
+  de: sich entwickeln  <- CHECK
+
+## WORD: kalleş
+[kalleş:treacherous_person] adjective · C1
+  gloss: deceitful and disloyal; betraying someone who trusts you
+  definition: güvenen birine ihanet eden, sinsi ve güvenilmez
+  example: Onun kalleş biri olduğunu çok geç anladık.
+  en: treacherous   | alternatives: deceitful / disloyal
+  de: hinterhältig   | alternatives: verräterisch / treulos  <- CHECK
+
+## WORD: kalmak
+[kalmak:stay_remain] verb · A1
+  gloss: to stay or remain in a place
+  definition: bir yerde ayrılmadan durmak veya devam etmek
+  example: Bu akşam evde kalmak istiyorum, dışarı çıkmayalım.
+  en: to stay   | alternatives: to remain
+  de: bleiben  <- CHECK
+[kalmak:be_left_over] verb · A2
+  gloss: to be left over or remaining in quantity
+  definition: bir şeyin kullanıldıktan sonra artan kısmı olmak
+  example: Yemekten sonra biraz pilav kaldı.
+  en: to be left   | alternatives: to remain
+  de: übrig bleiben   | alternatives: übrig sein  <- CHECK
+[kalmak:stay_overnight] verb · A2
+  gloss: to spend the night somewhere as a guest
+  definition: başkasının evinde geceyi geçirmek
+  example: Bu gece kuzenimde kalacağım.
+  en: to stay   | alternatives: to stay over
+  de: übernachten  <- CHECK
+[kalmak:be_late_delayed] verb · B1
+  gloss: to be delayed or fall behind schedule
+  definition: beklenen zamanda değil, daha sonra olmak
+  example: Nerede kaldın, seni bir saattir bekliyorum.
+  en: to be late   | alternatives: to be delayed
+  de: sich verspäten  <- CHECK
+
+## WORD: kalori
+[kalori:energy_unit] noun · B1
+  gloss: unit of energy in food and drink
+  definition: yiyecek ve içeceklerdeki enerji miktarını ölçen birim
+  example: Bu yemekte kaç kalori olduğunu bilmiyorum.
+  en: calorie
+  de: Kalorie  <- CHECK
+
+## WORD: kalorifer
+[kalorifer:heating_system] noun · B2
+  gloss: a system that heats a building, usually using radiators
+  definition: bir binanın içini ısıtan, genellikle borularla çalışan düzenek
+  example: Kış gelmeden kalorifer için bakım yaptırmalıyız.
+  en: central heating   | alternatives: heating / heating system
+  de: Heizung   | alternatives: Zentralheizung  <- CHECK
+[kalorifer:radiator] noun · B2
+  gloss: a metal device that gives off heat in a room
+  definition: bir odayı ısıtan, genellikle metalden yapılmış araç
+  example: Kışın odamızı kalorifer ısıtıyor, bu yüzden üşümüyoruz.
+  en: radiator
+  de: Heizkörper   | alternatives: Radiator  <- CHECK
+
+## WORD: kalp
+[kalp:heart_organ] noun · A1
+  gloss: the organ in the chest that pumps blood
+  definition: göğüste bulunan ve kanı vücuda gönderen organ
+  example: Doktor kalbimi dikkatle dinledi.
+  en: heart
+  de: Herz  <- CHECK
+
+## WORD: kalpak
+[kalpak:fur_hat] noun · C1
+  gloss: a tall brimless hat, often of fur or felt
+  definition: başın üstünü örten, yüksek ve kenarsız, çoğu zaman kürk veya keçeden yapılan eşya
+  example: Soğukta dedem eski kalpağını takardı.
+  en: fur hat
+  de: Pelzmütze  <- CHECK
+
+## WORD: kalsiyum
+[kalsiyum:chemical_element] noun · B1
+  gloss: a chemical element found in bones, teeth and chalk
+  definition: kemiklerde, dişlerde ve tebeşirde bulunan kimyasal bir element
+  example: Süt içmek kemikler için gerekli kalsiyumu sağlar.
+  en: calcium
+  de: Kalzium  <- CHECK
+
+## WORD: kalyon
+[kalyon:sailing_ship] noun · C1
+  gloss: a large old sailing ship with several masts and guns
+  definition: geçmişte kullanılan, çok direkli ve toplu büyük yelkenli gemi
+  example: Müzede eski bir kalyonun maketini gördük.
+  en: galleon
+  de: Galeone   | alternatives: Segelschiff  <- CHECK
+
+## WORD: kalça
+[kalça:hip_body_part] noun · A2
+  gloss: the part of the body between the waist and the top of the leg
+  definition: bel ile bacağın üst kısmı arasındaki eklem yeri
+  example: Uzun yürüyüşten sonra kalçam ağrıdı.
+  en: hip
+  de: Hüfte  <- CHECK
+[kalça:buttocks] noun · A2
+  gloss: the two rounded parts of the body you sit on
+  definition: otururken üzerine ağırlık verilen, vücudun arka tarafındaki iki yuvarlak bölüm
+  example: Uzun süre oturunca kalçam ağrıyor.
+  en: bottom   | alternatives: buttocks / rear
+  de: Gesäß   | alternatives: Po / Hintern  <- CHECK
+
+## WORD: kalın
+[kalın:thick_wide] adjective · A1
+  gloss: having a large distance between two opposite sides; not thin
+  definition: iki yüzü arasında çok mesafe olan, ince olmayan
+  example: Kışın kalın bir battaniye altında uyurum.
+  en: thick
+  de: dick  <- CHECK
+[kalın:coarse_voice] adjective · B1
+  gloss: of a voice or sound: low, deep and rough
+  definition: alçak ve derin tonda olan (ses için)
+  example: Telefonda kalın bir sesle konuştu.
+  en: deep   | alternatives: low
+  de: tief   | alternatives: rau / dunkel  <- CHECK
+
+## WORD: kalıntı
+[kalıntı:archaeological_ruins] noun · B1
+  gloss: ancient objects or structures remaining from past civilizations
+  definition: eski uygarlıklardan bugüne ulaşan yapı veya eşya parçaları
+  example: Gezi sırasında kalıntıları dikkatle inceledik.
+  en: ruins   | alternatives: remains / relics
+  de: Ruine   | alternatives: Überrest / Relikt  <- CHECK
+[kalıntı:leftover_remains] noun · B1
+  gloss: what remains after something has been used, disappeared, or destroyed
+  definition: bir şey kullanıldıktan, bittikten veya yok edildikten sonra artan parça ya da miktar
+  example: Bu kabın dibinde kahve kalıntısı var.
+  en: residue   | alternatives: remains / remnant
+  de: Rückstand   | alternatives: Rest  <- CHECK
+
+## WORD: kalıp
+[kalıp:mold_shape] noun · B1
+  gloss: a hollow form used to shape or cast something
+  definition: içine sıvı madde dökülerek bir şeye biçim verilen boş kap
+  example: Çikolatayı kalıba döküp buzdolabında beklettik.
+  en: mold
+  de: Form  <- CHECK
+[kalıp:pattern_template] noun · B1
+  gloss: a model or pattern used as a guide for making something
+  definition: bir şeyi yaparken örnek alınan biçim veya model
+  example: Terzi elbiseyi bu kalıba göre kesecek.
+  en: pattern   | alternatives: template
+  de: Schnittmuster   | alternatives: Muster / Vorlage  <- CHECK
+[kalıp:stereotyped] adjective · B2
+  gloss: following a fixed, conventional pattern rather than being original
+  definition: alışılmış bir düşünce veya anlatım biçimini özgünlük katmadan izleyen
+  example: Filmdeki kalıp karakterler bana hiç inandırıcı gelmedi.
+  en: stereotyped   | alternatives: formulaic / conventional
+  de: klischeehaft   | alternatives: stereotyp  <- CHECK
+
+## WORD: kalıtsal
+[kalıtsal:hereditary_genetic] adjective · B1
+  gloss: passed from parents to children through genes
+  definition: anne ve babadan çocuklara genler yoluyla geçen
+  example: Doktor, hastalığın kalıtsal olabileceğini söyledi.
+  en: hereditary   | alternatives: inherited / genetic
+  de: erblich   | alternatives: genetisch bedingt  <- CHECK
+
+## WORD: kalıtım
+[kalıtım:heredity] noun · B2
+  gloss: the passing of traits from parents to children
+  definition: özelliklerin anne ve babadan çocuklara geçmesi
+  example: Bu hastalığın ortaya çıkmasında kalıtım önemli bir rol oynar.
+  en: heredity   | alternatives: inheritance
+  de: Vererbung   | alternatives: Erblichkeit  <- CHECK
+
+## WORD: kama
+[kama:dagger] noun · C1
+  gloss: a short knife with a pointed blade
+  definition: ucu sivri, kısa ve keskin bir tür bıçak
+  example: Kemerdeki kama, avcının en güvenilir aletiydi.
+  en: dagger
+  de: Dolch  <- CHECK
+
+## WORD: kamara
+[kamara:ship_cabin] noun · B1
+  gloss: a room on a ship for passengers or crew
+  definition: gemide yolcuların veya mürettebatın kaldığı küçük oda
+  example: Fırtına sırasında kamarada uyuyamadım.
+  en: cabin
+  de: Kajüte   | alternatives: Kabine  <- CHECK
+
+## WORD: kamaşmak
+[kamaşmak:eyes_dazzled] verb · B1
+  gloss: For the eyes or vision to be overwhelmed by bright light.
+  definition: çok parlak ışık yüzünden gözleri rahat görememek
+  example: Güneşe bakınca gözlerim kamaşıyor.
+  en: to be dazzled
+  de: blenden   | alternatives: geblendet werden  <- CHECK
+[kamaşmak:teeth_tingle] verb · B2
+  gloss: For teeth to feel unpleasantly sensitive after sour or cold food.
+  definition: ekşi veya soğuk yiyeceklerden sonra dişlerde rahatsızlık veren bir duygu hissetmek
+  example: Limon yiyince dişlerim kamaşıyor.
+  en: to tingle
+  de: empfindlich werden   | alternatives: empfindlich sein / ziehen  <- CHECK
+
+## WORD: kambur
+[kambur:hump_on_back] noun · B2
+  gloss: a rounded lump or curve on a person's back
+  definition: sırtın bir bölümünde görülen yuvarlak çıkıntı
+  example: Doktor, sırtındaki kamburu dikkatle muayene etti.
+  en: hump   | alternatives: hunch
+  de: Buckel   | alternatives: Höcker  <- CHECK
+[kambur:hunchbacked] adjective · B2
+  gloss: having a curved, hunched back
+  definition: sırtı öne doğru eğilmiş ve yuvarlak bir biçim almış olan
+  example: Uzun süre masada oturunca kambur durmaya başladı.
+  en: hunched   | alternatives: hunchbacked / stooped
+  de: bucklig   | alternatives: gebeugt  <- CHECK
+[kambur:hunchbacked_person] noun · B2
+  gloss: a person with a curved, hunched back
+  definition: sırtı eğri olan kişi
+  example: Kambur, sırtındaki ağrı yüzünden zor yürüyordu.
+  en: hunchback
+  de: Bucklige  <- CHECK
+
+## WORD: kamera
+[kamera:camera_device] noun · A1
+  gloss: a device for taking photographs or recording video
+  definition: görüntü veya fotoğraf çekmeye yarayan alet
+  example: Tatilde her yeri kamerayla çektik.
+  en: camera
+  de: Kamera   | alternatives: Fotoapparat  <- CHECK
+
+## WORD: kameraman
+[kameraman:camera_operator] noun · B2
+  gloss: person who operates a camera, especially for film or TV
+  definition: film veya televizyon çekimlerinde görüntü alan görevli
+  example: Kameraman sahneyi yakından çekmek için yaklaştı.
+  en: cameraperson   | alternatives: cameraman / camera operator
+  de: Kameramann  <- CHECK
+
+## WORD: kamikaze
+[kamikaze:suicide_attack_pilot] noun · C1
+  gloss: a pilot or attacker who deliberately sacrifices their life in an attack
+  definition: kendi hayatını bilerek feda ederek saldırı yapan kişi
+  example: Tarih kitabı, savaş sırasında görev yapan kamikazelerden bahsediyordu.
+  en: kamikaze   | alternatives: suicide attacker
+  de: Kamikaze   | alternatives: Kamikaze-Pilot  <- CHECK
+
+## WORD: kamp
+[kamp:outdoor_camp] noun · A1
+  gloss: a temporary outdoor place where people stay, especially in tents
+  definition: insanların bir süre çadır kurup kaldığı açık alan
+  example: Bu gece kamp kurup burada kalacağız.
+  en: camp   | alternatives: campsite
+  de: Lager   | alternatives: Camp / Zeltlager  <- CHECK
+[kamp:holiday_camp] noun · A2
+  gloss: an organized holiday place for children or groups
+  definition: çocukların veya grupların tatilde birlikte etkinlik yaptığı düzenli yer
+  example: Yaz tatilinde üç gün kampa gideceğiz.
+  en: camp
+  de: Ferienlager   | alternatives: Camp  <- CHECK
+
+## WORD: kamp kurmak
+[kamp kurmak:set_up_camp] verb · A2
+  gloss: to set up a tent and stay outdoors for a while
+  definition: çadır açıp bir süre açık havada kalmak
+  example: Hafta sonu göl kenarında kamp kurduk.
+  en: to camp
+  de: zelten   | alternatives: ein Lager aufschlagen / campen  <- CHECK
+
+## WORD: kamp yapma
+[kamp yapma:camping_activity] noun · A2
+  gloss: the activity of staying outdoors in a tent
+  definition: çadırda, açık havada bir süre kalma etkinliği
+  example: Bu yaz ailecek dağda kamp yapmayı planlıyoruz.
+  en: camping
+  de: Campen   | alternatives: Camping  <- CHECK
+
+## WORD: kamp yapmak
+[kamp yapmak:camp_outdoors] verb · A2
+  gloss: to stay outdoors in a tent for a period of time
+  definition: bir süre çadırda, açık havada kalmak
+  example: Hafta sonu gölde kamp yapmak istiyoruz.
+  en: to camp   | alternatives: to go camping
+  de: zelten   | alternatives: campen  <- CHECK
+
+## WORD: kampanya
+[kampanya:marketing_campaign] noun · A2
+  gloss: organized promotional activity to sell or advertise something
+  definition: bir ürünü tanıtıp daha çok kişiye ulaştırmak için yapılan planlı çalışma
+  example: Şirket, yeni içeceği için büyük bir kampanya başlattı.
+  en: campaign
+  de: Kampagne   | alternatives: Werbekampagne  <- CHECK
+[kampanya:special_offer] noun · A2
+  gloss: a promotion offering products or services at reduced prices
+  definition: bir ürünü ya da hizmeti daha düşük fiyatla sunan özel fırsat
+  example: Bu kampanya sayesinde ayakkabıları yarı fiyatına aldım.
+  en: sale   | alternatives: special offer / deal
+  de: Sonderangebot   | alternatives: Angebot / Aktion / Rabattaktion  <- CHECK
+
+## WORD: kampçılık
+[kampçılık:camping_activity] noun · A2
+  gloss: the activity of staying outdoors in a tent or shelter
+  definition: çadırda veya başka bir yerde açık havada gece geçirme etkinliği
+  example: Yaz tatilinde kampçılık yapmak istiyoruz.
+  en: camping
+  de: Camping  <- CHECK
+
+## WORD: kampüs
+[kampüs:university_campus] noun · A2
+  gloss: the grounds and buildings of a university or college
+  definition: üniversiteye ait dersliklerin ve diğer binaların bulunduğu alan
+  example: Derslerden sonra kampüste arkadaşlarımla buluştum.
+  en: campus
+  de: Campus  <- CHECK
+
+## WORD: kamu
+[kamu:public_community] noun · A2
+  gloss: the public, society as a whole; the general community
+  definition: bir ülkedeki bütün insanlar, toplumun tamamı
+  example: Bu park kamuya açık bir alandır.
+  en: public   | alternatives: community / society
+  de: Allgemeinheit   | alternatives: Öffentlichkeit  <- CHECK
+
+## WORD: kamufle
+[kamufle:camouflaged] adjective · B2
+  gloss: hidden or disguised so as to blend in with the surroundings
+  definition: çevresiyle aynı görünecek biçimde gizlenmiş
+  example: Askerler ormanda kamufle araçlarla ilerliyordu.
+  en: camouflaged
+  de: getarnt  <- CHECK
+
+## WORD: kamyon
+[kamyon:truck_vehicle] noun · A1
+  gloss: a large road vehicle for carrying goods
+  definition: yük taşımak için kullanılan büyük araç
+  example: Kamyon sabah erkenden depoya geldi.
+  en: truck
+  de: Lastwagen   | alternatives: Lkw  <- CHECK
+
+## WORD: kamyonet
+[kamyonet:small_truck] noun · A2
+  gloss: a small motor vehicle for carrying goods
+  definition: yük taşımak için kullanılan küçük motorlu araç
+  example: Kamyonetle mobilyaları yeni eve taşıdık.
+  en: pickup truck   | alternatives: small truck / van
+  de: Lieferwagen   | alternatives: Transporter / Kleintransporter  <- CHECK
+
+## WORD: kamçı
+[kamçı:whip] noun · C1
+  gloss: a long cord or leather strip used for striking
+  definition: hayvanları ya da insanları vurmak için kullanılan uzun deri şerit
+  example: Atı kamçıyla hızlandırmaya çalıştı.
+  en: whip
+  de: Peitsche  <- CHECK
+
+## WORD: kamış
+[kamış:reed_plant] noun · B2
+  gloss: tall hollow grass growing near water
+  definition: su kenarlarında yetişen, uzun ve içi boş gövdeli bir bitki
+  example: Göletin kenarında kamışlar rüzgârla birlikte sallanıyordu.
+  en: reed
+  de: Schilf  <- CHECK
+[kamış:drinking_straw] noun · B2
+  gloss: thin tube used for drinking
+  definition: içeceği ağıza çekmek için kullanılan ince, içi boş boru
+  example: Limonatamı kamışla içmeyi tercih ediyorum.
+  en: straw
+  de: Strohhalm   | alternatives: Trinkhalm  <- CHECK
+
+## WORD: kan
+[kan:blood_fluid] noun · A2
+  gloss: the red liquid that flows in the body
+  definition: vücutta dolaşan kırmızı sıvı
+  example: Doktor, kan tahlili için örnek aldı.
+  en: blood
+  de: Blut  <- CHECK
+[kan:lineage_descent] noun · B2
+  gloss: family origin or ancestry; stock
+  definition: bir kişinin ailesinden ve atalarından gelen köken
+  example: Bu ailede herkes sanatçı; kanında var galiba.
+  en: blood   | alternatives: ancestry / lineage
+  de: Blut   | alternatives: Abstammung / Herkunft  <- CHECK
+
+## WORD: kanaat
+[kanaat:opinion_belief] noun · B1
+  gloss: an opinion or belief that someone holds
+  definition: bir konu hakkında kişinin doğru olduğuna inandığı düşünce
+  example: Bu konuda kanaatim henüz değişmedi.
+  en: opinion   | alternatives: view / belief
+  de: Meinung   | alternatives: Ansicht / Überzeugung  <- CHECK
+[kanaat:contentment_satisfaction] noun · B2
+  gloss: a feeling of being satisfied with what one has
+  definition: sahip olduklarıyla yetinip daha fazlasını istememe duygusu
+  example: Maddi sıkıntılara rağmen kanaatini korumaya çalıştı.
+  en: contentment   | alternatives: satisfaction
+  de: Zufriedenheit   | alternatives: Genügsamkeit  <- CHECK
+
+## WORD: kanal
+[kanal:tv_channel] noun · A2
+  gloss: a television or radio station
+  definition: televizyon veya radyoda yayın yapan kuruluş
+  example: Bu akşam hangi kanalda maç var?
+  en: channel
+  de: Sender   | alternatives: Kanal  <- CHECK
+[kanal:waterway] noun · B1
+  gloss: an artificial or natural watercourse for boats or irrigation
+  definition: gemilerin veya suyun geçmesi için yapılmış ya da doğal olarak oluşmuş su yolu
+  example: Kayıkçı bizi dar bir kanaldan geçirdi.
+  en: canal   | alternatives: waterway
+  de: Kanal  <- CHECK
+
+## WORD: kanalizasyon
+[kanalizasyon:sewer_system] noun · B2
+  gloss: the system of underground pipes that carries away waste water
+  definition: atık suyu evlerden uzaklaştıran yer altı boru ağı
+  example: Yoğun yağmurdan sonra kanalizasyon taştı.
+  en: sewer system   | alternatives: sewerage
+  de: Kanalisation   | alternatives: Abwassersystem  <- CHECK
+
+## WORD: kanamak
+[kanamak:bleed] verb · B1
+  gloss: to lose blood from the body
+  definition: yara ya da çizikten dışarı kırmızı sıvı akmak
+  example: Düşünce dizim biraz kanadı.
+  en: to bleed
+  de: bluten  <- CHECK
+
+## WORD: kanape
+[kanape:sofa_couch] noun · B2
+  gloss: a long soft seat for several people to sit on
+  definition: birkaç kişinin birlikte oturabildiği uzun ve yumuşak ev eşyası
+  example: Akşamları kanapede birlikte film izleriz.
+  en: sofa   | alternatives: couch
+  de: Sofa   | alternatives: Couch  <- CHECK
+
+## WORD: kanarya
+[kanarya:canary_bird] noun · B2
+  gloss: a small yellow songbird often kept as a pet
+  definition: sarı tüylü, güzel ötüşlü, kafeste beslenen küçük bir kuş
+  example: Kafesteki kanarya sabahın erken saatlerinde ötmeye başladı.
+  en: canary
+  de: Kanarienvogel  <- CHECK
+
+## WORD: kanat
+[kanat:bird_wing] noun · B1
+  gloss: a body part used for flying, especially on a bird or insect
+  definition: kuşların ve bazı böceklerin havada ilerlemesini sağlayan vücut bölümü
+  example: Yaralı kuş, kanadını dikkatle açtı.
+  en: wing
+  de: Flügel  <- CHECK
+
+## WORD: kanca
+[kanca:hook_for_hanging] noun · B1
+  gloss: a curved piece of metal for hanging or catching things
+  definition: bir şeyi asmaya veya yakalamaya yarayan eğri metal parça
+  example: Montumu duvardaki kancaya astım.
+  en: hook
+  de: Haken  <- CHECK
+
+## WORD: kandil
+[kandil:islamic_holy_night] noun · B1
+  gloss: a holy night in the Islamic calendar observed with prayers and celebrations
+  definition: dinî takvimde dua ve kutlamalarla geçirilen kutsal gece
+  example: Kandilde bütün aile birlikte dua etti.
+  en: holy night
+  de: islamische Festnacht   | alternatives: heilige Nacht  <- CHECK
+[kandil:oil_lamp] noun · B2
+  gloss: a lamp that burns oil, traditionally used for lighting
+  definition: yağ yakarak ışık veren aydınlatma aracı
+  example: Elektrikler kesilince eski kandili yakıp masaya koyduk.
+  en: oil lamp
+  de: Öllampe  <- CHECK
+
+## WORD: kanepe
+[kanepe:sofa_furniture] noun · A1
+  gloss: a long upholstered seat for several people
+  definition: birkaç kişinin oturabildiği, yumuşak ve uzun oturma eşyası
+  example: Misafirler salondaki kanepeye oturdu.
+  en: sofa   | alternatives: couch
+  de: Sofa   | alternatives: Couch  <- CHECK
+
+## WORD: kangren
+[kangren:gangrene] noun · C1
+  gloss: death of body tissue caused by lack of blood supply
+  definition: kanın bir bölgeye ulaşmaması yüzünden dokuların ölmesi durumu
+  example: Doktor, kangren riskini azaltmak için tedaviye başladı.
+  en: gangrene
+  de: Gangrän   | alternatives: Wundbrand  <- CHECK
+
+## WORD: kanguru
+[kanguru:marsupial_animal] noun · B2
+  gloss: an Australian animal that carries its young in a pouch
+  definition: Avustralya'da yaşayan, yavrusunu karnındaki kesede taşıyan bir hayvan
+  example: Hayvanat bahçesinde kanguru yavrusu annesinin kesesinden başını çıkardı.
+  en: kangaroo
+  de: Känguru  <- CHECK
+[kanguru:baby_carrier] noun · B1
+  gloss: a pouch worn on the body to carry a baby
+  definition: bebeği vücuda bağlayarak taşımaya yarayan kumaş taşıma aracı
+  example: Bebeği kanguruyla parka götürdük.
+  en: baby carrier
+  de: Babytrage  <- CHECK
+
+## WORD: kanka
+[kanka:close_friend] noun · B1
+  gloss: a very close friend, used as an informal address
+  definition: çok yakın arkadaşlara samimi biçimde seslenirken kullanılan söz
+  example: Kanka, akşam bizimle sinemaya gelir misin?
+  en: buddy   | alternatives: mate / pal
+  de: Kumpel   | alternatives: Freund  <- CHECK
+
+## WORD: kano
+[kano:canoe] noun · B1
+  gloss: a small, narrow boat propelled with a paddle
+  definition: kürekle ilerletilen küçük ve dar tekne
+  example: Yazın gölde kano kiralayıp geziyoruz.
+  en: canoe
+  de: Kanu  <- CHECK
+
+## WORD: kanser
+[kanser:disease_cancer] noun · B1
+  gloss: a serious disease in which abnormal cells grow uncontrollably
+  definition: hücrelerin kontrolsüz çoğalmasıyla oluşan ciddi bir hastalık
+  example: Hastanede kanser tedavisi için randevu aldım.
+  en: cancer
+  de: Krebs  <- CHECK
+
+## WORD: kanserojen
+[kanserojen:cancer_causing] adjective · C1
+  gloss: causing or able to cause cancer
+  definition: vücutta hücrelerin kontrolsüz biçimde çoğalmasına neden olabilen
+  example: Ürünün üzerinde kanserojen madde içerdiği yazıyor.
+  en: carcinogenic
+  de: krebserregend  <- CHECK
+
+## WORD: kantar
+[kantar:weighing_scale] noun · B2
+  gloss: a device or large balance for weighing goods
+  definition: ağır eşyaların ağırlığını ölçmeye yarayan büyük araç
+  example: Çiftçi, buğday çuvallarını kantarın üzerine koydu.
+  en: scale   | alternatives: weighing scale
+  de: Waage  <- CHECK
+
+## WORD: kantin
+[kantin:canteen] noun · B1
+  gloss: a place in a school or workplace where people buy and eat food
+  definition: okulda veya iş yerinde yiyecek ve içecek alıp tüketilen yer
+  example: Öğle arasında kantinden tost aldım.
+  en: cafeteria   | alternatives: canteen
+  de: Kantine  <- CHECK
+
+## WORD: kanton
+[kanton:administrative_district] noun · C1
+  gloss: a regional administrative division, especially in Switzerland
+  definition: bir ülkenin yönetim açısından ayrıldığı bölgelerden biri
+  example: İsviçre'de her kantonun kendi yönetimi vardır.
+  en: canton
+  de: Kanton  <- CHECK
+
+## WORD: kanun
+[kanun:law] noun · A2
+  gloss: a rule or set of rules made by an authority
+  definition: bir toplumda uyulması gereken resmi kurallar bütünü
+  example: Trafik kanunlarına herkes uymak zorundadır.
+  en: law
+  de: Gesetz   | alternatives: Recht  <- CHECK
+
+## WORD: kanunen
+[kanunen:by_law] adverb · B1
+  gloss: according to the law; legally
+  definition: yasaların belirlediği kurallara göre
+  example: Bu belgeyi kanunen saklamamız gerekiyor.
+  en: legally   | alternatives: by law
+  de: gesetzlich   | alternatives: von Gesetzes wegen / rechtlich  <- CHECK
+
+## WORD: kanyon
+[kanyon:deep_valley] noun · B2
+  gloss: a deep narrow valley with steep sides, often with a river
+  definition: iki yanı dik yamaçlarla çevrili, derin ve dar vadi
+  example: Nehir boyunca uzanan kanyon, yürüyüşçüleri etkiledi.
+  en: canyon   | alternatives: gorge
+  de: Schlucht   | alternatives: Canyon  <- CHECK
+
+## WORD: kanı
+[kanı:opinion_belief] noun · B1
+  gloss: a person's view or belief about something
+  definition: bir konu hakkında kişinin düşüncesi veya inancı
+  example: Bu konudaki kanımı toplantıda açıkça söyledim.
+  en: opinion   | alternatives: view / belief
+  de: Meinung   | alternatives: Ansicht  <- CHECK
+
+## WORD: kanıt
+[kanıt:evidence_proof] noun · A2
+  gloss: something that shows or proves that a fact is true
+  definition: bir bilginin doğru olduğunu gösteren şey
+  example: Polis, olay yerinde önemli bir kanıt buldu.
+  en: evidence   | alternatives: proof
+  de: Beweis   | alternatives: Beleg  <- CHECK
+
+## WORD: kanıtlamak
+[kanıtlamak:prove_demonstrate] verb · B1
+  gloss: to show that something is true with evidence
+  definition: bir şeyin doğru olduğunu bilgi ve belgelerle göstermek
+  example: Deney sonuçları, tahminimizin doğru olduğunu kanıtladı.
+  en: to prove   | alternatives: to demonstrate
+  de: beweisen   | alternatives: belegen / nachweisen  <- CHECK
+
+## WORD: kaos
+[kaos:disorder_confusion] noun · B1
+  gloss: a state of complete disorder and confusion
+  definition: her şeyin karışık ve düzensiz olduğu durum
+  example: Trafik kazasından sonra yollarda büyük bir kaos vardı.
+  en: chaos   | alternatives: disorder
+  de: Chaos   | alternatives: Durcheinander  <- CHECK
+
+## WORD: kaotik
+[kaotik:chaotic_disorderly] adjective · B2
+  gloss: in a state of complete disorder and confusion
+  definition: tamamen düzensiz ve karışık durumda olan
+  example: Trafik kazasından sonra yol kaotik bir hâl aldı.
+  en: chaotic   | alternatives: disorderly
+  de: chaotisch   | alternatives: durcheinander  <- CHECK
+
+## WORD: kap
+[kap:container_vessel] noun · A1
+  gloss: a container such as a pot, jar or tin for holding things
+  definition: içine bir şey koymaya yarayan nesne
+  example: Suyu büyük kaba boşalttık.
+  en: container   | alternatives: vessel
+  de: Behälter   | alternatives: Gefäß  <- CHECK
+
+## WORD: kapak
+[kapak:lid_cover] noun · A1
+  gloss: a lid or cover for a container, pot or box
+  definition: bir kabın üstünü örten parça
+  example: Tencere kaynayınca kapağı açtım.
+  en: lid   | alternatives: cover
+  de: Deckel  <- CHECK
+[kapak:book_cover] noun · A1
+  gloss: the front cover or binding of a book or magazine
+  definition: kitabın veya derginin dış yüzünü koruyan bölüm
+  example: Kitabın kapağında güzel bir resim var.
+  en: cover
+  de: Umschlag   | alternatives: Buchumschlag / Einband  <- CHECK
+
+## WORD: kapalı
+[kapalı:closed_not_open] adjective · A1
+  gloss: not open; shut (door, shop, window)
+  definition: açık olmayan, içeri girilemeyen ya da kullanılamayan
+  example: Dükkân kapalı, başka bir yere gidelim.
+  en: closed   | alternatives: shut
+  de: geschlossen   | alternatives: zu  <- CHECK
+[kapalı:covered_enclosed] adjective · B1
+  gloss: covered or enclosed, not exposed to the outside
+  definition: dışarıdan gelen hava ve etkilerden korunmuş, üstü veya çevresi örtülü
+  example: Yağmur başlayınca çocuklar kapalı alana geçti.
+  en: enclosed   | alternatives: covered / indoor
+  de: überdacht  <- CHECK
+[kapalı:overcast] adjective · A2
+  gloss: describing a sky or weather covered with clouds
+  definition: gökyüzü bulutlarla örtülü olan
+  example: Bugün hava kapalı, şemsiyeni yanına al.
+  en: overcast   | alternatives: cloudy
+  de: bewölkt   | alternatives: bedeckt  <- CHECK
+
+## WORD: kapamak
+[kapamak:close_shut] verb · A1
+  gloss: to shut an opening, door, container, or business
+  definition: açık olan bir yeri örtüp geçişi durdurmak
+  example: Lütfen çıkarken kapıyı kapa.
+  en: to close   | alternatives: to shut
+  de: schließen   | alternatives: zumachen  <- CHECK
+[kapamak:turn_off_device] verb · A1
+  gloss: to switch off a device, light, or machine
+  definition: bir cihazın, ışığın ya da makinenin çalışmasını durdurmak
+  example: Odadan çıkarken ışığı kapa.
+  en: to turn off   | alternatives: to switch off
+  de: ausschalten   | alternatives: ausmachen  <- CHECK
+[kapamak:cover_container] verb · A2
+  gloss: to put something over a surface, opening, or container
+  definition: bir yüzeyin ya da kabın üstünü başka bir şeyle örtmek
+  example: Kâsenin üstünü temiz bir bezle kapadım.
+  en: to cover
+  de: abdecken   | alternatives: bedecken / zudecken  <- CHECK
+
+## WORD: kapan
+[kapan:trap_device] noun · A2
+  gloss: a device used to catch or hold an animal
+  definition: hayvanları yakalamaya veya bir yerde tutmaya yarayan araç
+  example: Çiftçi, tarladaki kapanı sabah kontrol etti.
+  en: trap
+  de: Falle  <- CHECK
+
+## WORD: kapanmak
+[kapanmak:close_shut] verb · A2
+  gloss: to become closed or shut, as a door, shop or lid
+  definition: açık olan bir şey artık açık durumda olmamak
+  example: Hava kararınca dükkânlar erken kapanıyor.
+  en: to close   | alternatives: to shut
+  de: schließen   | alternatives: zumachen  <- CHECK
+[kapanmak:be_covered] verb · B2
+  gloss: to be covered or enveloped by something
+  definition: üzerine gelen bir şey yüzünden görünmez duruma gelmek
+  example: Dağların tepesi kısa sürede sisle kapandı.
+  en: to be covered   | alternatives: to be enveloped
+  de: bedeckt werden   | alternatives: sich einhüllen  <- CHECK
+
+## WORD: kapanık
+[kapanık:introverted] adjective · B2
+  gloss: reserved, withdrawn, not outgoing in character
+  definition: insanlarla kolayca iletişim kurmayan, içine dönük ve sessiz yapıda olan
+  example: Kapanık bir çocuk olduğu için partide kimseyle konuşmadı.
+  en: introverted   | alternatives: withdrawn / reserved
+  de: verschlossen   | alternatives: zurückhaltend / introvertiert  <- CHECK
+[kapanık:overcast] adjective · B1
+  gloss: of weather: cloudy, overcast, without sun
+  definition: güneşin görünmediği, gökyüzünün bulutlarla dolu olduğu hava
+  example: Bugün hava kapanık, şemsiyeni yanına al.
+  en: overcast   | alternatives: cloudy
+  de: bedeckt   | alternatives: bewölkt / trüb  <- CHECK
+
+## WORD: kapasite
+[kapasite:capacity_ability] noun · B1
+  gloss: the ability or power to do or produce something
+  definition: bir işi yapma veya bir ürün ortaya çıkarma gücü
+  example: Bu makine yüksek kapasiteyle çalışıyor.
+  en: capacity   | alternatives: capability
+  de: Kapazität   | alternatives: Leistungsfähigkeit  <- CHECK
+
+## WORD: kapatmak
+[kapatmak:close_shut] verb · A1
+  gloss: to shut something such as a door, window or lid
+  definition: bir kapı ya da pencereyi açık olmayacak duruma getirmek
+  example: Lütfen kapıyı sessizce kapat.
+  en: to close   | alternatives: to shut
+  de: schließen   | alternatives: zumachen  <- CHECK
+[kapatmak:turn_off] verb · A1
+  gloss: to switch off a device, light or machine
+  definition: bir cihazın çalışmasını durdurmak
+  example: Lütfen odadan çıkarken ışığı kapat.
+  en: to turn off   | alternatives: to switch off
+  de: ausschalten   | alternatives: abschalten  <- CHECK
+[kapatmak:cover_lid] verb · A2
+  gloss: to put a lid or cover on a container
+  definition: bir kabın ağzını uygun bir parçayla örtmek
+  example: Peyniri koyduktan sonra kabın üstünü kapat.
+  en: to cover
+  de: abdecken   | alternatives: zudecken / verschließen  <- CHECK
+[kapatmak:confine_detain] verb · B1
+  gloss: to confine someone or an animal in a place
+  definition: birini veya bir hayvanı bir yere hapsetmek
+  example: Köpeği gece boyunca bahçedeki kulübeye kapattılar.
+  en: to lock up   | alternatives: to confine
+  de: einsperren   | alternatives: einschließen  <- CHECK
+
+## WORD: kapitalist
+[kapitalist:capitalist_person] noun · B2
+  gloss: a person who owns capital or supports capitalism
+  definition: sermaye sahibi olan ya da bu düzene inanan kimse
+  example: Fabrikanın sahibi zengin bir kapitalist olarak tanınıyor.
+  en: capitalist
+  de: Kapitalist  <- CHECK
+
+## WORD: kapitalizm
+[kapitalizm:economic_system] noun · B1
+  gloss: economic system based on private ownership and free markets
+  definition: üretim araçlarının kişilere ait olduğu ve alışverişin serbest olduğu ekonomik düzen
+  example: Üniversitede kapitalizm üzerine bir sunum hazırladık.
+  en: capitalism
+  de: Kapitalismus  <- CHECK
+
+## WORD: kaplama
+[kaplama:coating_layer] noun · B2
+  gloss: a layer of material covering a surface
+  definition: bir yüzeyi örten ince malzeme katmanı
+  example: Bu mobilyanın ahşap kaplaması zamanla çizilmiş.
+  en: coating   | alternatives: veneer
+  de: Beschichtung   | alternatives: Überzug / Belag  <- CHECK
+[kaplama:covered_with_layer] adjective · B2
+  gloss: covered or faced with a layer of material
+  definition: yüzeyi başka bir malzemeyle örtülmüş olan
+  example: Kaplama dolap kapağı kolayca çizildi.
+  en: coated
+  de: beschichtet  <- CHECK
+
+## WORD: kaplamak
+[kaplamak:cover_surface] verb · B1
+  gloss: to form a layer over or conceal a surface
+  definition: bir yüzeyin üstünü bir maddeyle örtmek
+  example: Bu sos tavuğun her yanını kapladı.
+  en: to cover   | alternatives: to coat
+  de: bedecken   | alternatives: überziehen  <- CHECK
+[kaplamak:occupy_area] verb · B1
+  gloss: to extend across or take up an area
+  definition: bir yerin geniş bir bölümünde bulunmak
+  example: Yeni park, mahallenin büyük bölümünü kaplıyor.
+  en: to cover   | alternatives: to take up
+  de: einnehmen   | alternatives: bedecken  <- CHECK
+
+## WORD: kaplan
+[kaplan:tiger_animal] noun · A1
+  gloss: a large wild cat with orange fur and black stripes
+  definition: turuncu tüylü ve siyah çizgili büyük yabani kedi
+  example: Hayvanat bahçesinde büyük bir kaplan gördük.
+  en: tiger
+  de: Tiger  <- CHECK
+
+## WORD: kaplumbağa
+[kaplumbağa:turtle_tortoise] noun · A2
+  gloss: a slow animal with a hard shell on its back
+  definition: sırtında sert bir kabuğu olan, yavaş hareket eden hayvan
+  example: Bahçede küçük bir kaplumbağa gördük.
+  en: turtle   | alternatives: tortoise
+  de: Schildkröte  <- CHECK
+
+## WORD: kaplıca
+[kaplıca:hot_spring_spa] noun · B2
+  gloss: a place with natural hot water used for bathing and health
+  definition: yer altından sıcak çıkan suyla yıkanmak ve dinlenmek için gidilen yer
+  example: Hafta sonu kaplıcada birkaç gün dinlendik.
+  en: spa   | alternatives: thermal spa / hot spring
+  de: Thermalbad   | alternatives: Heilbad / Therme  <- CHECK
+
+## WORD: kapmak
+[kapmak:snatch_grab] verb · A2
+  gloss: to take something quickly and suddenly with your hand
+  definition: bir şeyi eliyle hızlıca ve aniden almak
+  example: Çocuk masadan son kurabiyeyi kaptı.
+  en: to grab   | alternatives: to snatch
+  de: schnappen   | alternatives: greifen  <- CHECK
+[kapmak:catch_disease] verb · A2
+  gloss: to get an illness or infection from someone or something
+  definition: birinden ya da bir şeyden hastalık almak
+  example: Bu kış okulda herkes grip kaptı.
+  en: to catch   | alternatives: to get
+  de: sich anstecken  <- CHECK
+[kapmak:understand_grasp] verb · B2
+  gloss: to understand an idea or meaning quickly
+  definition: bir fikri ya da söyleneni kısa sürede anlamak
+  example: Konuyu hemen kaptı, sonra soruları çözdü.
+  en: to grasp   | alternatives: to get
+  de: begreifen   | alternatives: erfassen / verstehen  <- CHECK
+
+## WORD: kapsam
+[kapsam:scope_extent] noun · B1
+  gloss: the range or extent that something covers
+  definition: bir işin, konunun veya planın içine aldığı alanın genişliği
+  example: Bu projenin kapsamı çok geniş ve herkesi ilgilendiriyor.
+  en: scope   | alternatives: range / extent
+  de: Umfang  <- CHECK
+
+## WORD: kapsamak
+[kapsamak:include_encompass] verb · B1
+  gloss: to include or extend across a range of people, subjects, or areas
+  definition: birden fazla kişi, konu veya alanı içine almak
+  example: Bu kurs farklı yaş gruplarını kapsıyor.
+  en: to cover   | alternatives: to include / to encompass
+  de: umfassen   | alternatives: einschließen / abdecken  <- CHECK
+
+## WORD: kapsül
+[kapsül:medicine_capsule] noun · B1
+  gloss: a small container of medicine that you swallow whole
+  definition: içinde toz ilaç bulunan, bütün olarak yutulan küçük kap
+  example: Doktor bana günde iki kapsül almamı söyledi.
+  en: capsule
+  de: Kapsel  <- CHECK
+
+## WORD: kaptan
+[kaptan:ship_or_aircraft_captain] noun · A2
+  gloss: the person in command of a ship or aircraft
+  definition: gemide veya uçakta en yetkili kişi
+  example: Kaptan, yolculara hava durumu hakkında bilgi verdi.
+  en: captain
+  de: Kapitän  <- CHECK
+
+## WORD: kaput
+[kaput:car_hood] noun · B2
+  gloss: the hinged body panel covering a car’s engine
+  definition: arabanın motorunu örten ve açılıp kapanabilen ön gövde parçası
+  example: Usta, motora bakmak için kaputu açtı.
+  en: hood   | alternatives: bonnet
+  de: Motorhaube  <- CHECK
+
+## WORD: kapüşon
+[kapüşon:hood_clothing] noun · B1
+  gloss: a covering for the head attached to a coat, jacket, or sweatshirt
+  definition: montun veya ceketin arkasına bağlı, başı örten parça
+  example: Yağmur başlayınca kapüşonumu başıma geçirdim.
+  en: hood
+  de: Kapuze  <- CHECK
+
+## WORD: kapı
+[kapı:door] noun · A1
+  gloss: the movable panel you open to enter a room or building
+  definition: bir odaya veya binaya girmek için açılan hareketli parça
+  example: Lütfen kapıyı yavaşça kapat.
+  en: door
+  de: Tür  <- CHECK
+[kapı:doorway_opening] noun · A1
+  gloss: the opening in a wall where a door is fitted
+  definition: duvarda içeri girip çıkmak için bırakılan boşluk
+  example: Çocuk kapıdan içeri girip masaya oturdu.
+  en: doorway
+  de: Türöffnung   | alternatives: Tür  <- CHECK
+
+## WORD: kapı aralığı
+[kapı aralığı:door_gap] noun · A2
+  gloss: the narrow opening between a door and its frame
+  definition: kapalı bir giriş kanadıyla kasası arasındaki dar boşluk
+  example: İnce ışık kapı aralığından içeri süzülüyordu.
+  en: door gap
+  de: Türspalt  <- CHECK
+
+## WORD: kapı zili
+[kapı zili:doorbell] noun · A1
+  gloss: a device at a door that rings to signal a visitor
+  definition: dışarıdaki birinin geldiğini haber veren küçük sesli araç
+  example: Kapı zili çalınca hemen aşağı indim.
+  en: doorbell
+  de: Klingel   | alternatives: Türklingel  <- CHECK
+
+## WORD: kapıcı
+[kapıcı:doorkeeper_janitor] noun · B1
+  gloss: person who looks after a building and its entrance
+  definition: bir binanın temizliği ve bakımıyla ilgilenen görevli kişi
+  example: Kapıcı her sabah merdivenleri temizliyor.
+  en: caretaker   | alternatives: janitor
+  de: Hausmeister  <- CHECK
+
+## WORD: kapıyı çalmak
+[kapıyı çalmak:knock_on_door] verb · A2
+  gloss: to knock on a door to announce your presence
+  definition: içeridekilere geldiğini bildirmek için girişte ses çıkarmak
+  example: Odaya girmeden önce kapıyı çalmalısın.
+  en: to knock
+  de: anklopfen   | alternatives: klopfen  <- CHECK
+
+## WORD: kar
+[kar:snow] noun · A1
+  gloss: frozen white flakes that fall from the sky in winter
+  definition: kışın gökten beyaz taneler halinde yağan donmuş su
+  example: Dün gece çok kar yağdı, yollar kapandı.
+  en: snow
+  de: Schnee  <- CHECK
+[kar:profit] noun · B1
+  gloss: money gained from a business or transaction
+  definition: bir işten veya alışverişten elde edilen para
+  example: Bu satıştan iyi bir kâr elde ettik.
+  en: profit   | alternatives: gain
+  de: Gewinn   | alternatives: Profit  <- CHECK
+
+## WORD: kar yağmak
+[kar yağmak:snow_fall] verb · A2
+  gloss: for snow to fall from the sky
+  definition: gökyüzünden yere küçük beyaz buz taneleri düşmek
+  example: Gece boyunca kar yağdı, yollar kapandı.
+  en: to snow
+  de: schneien  <- CHECK
+
+## WORD: kara
+[kara:color_black] adjective · A1
+  gloss: of the darkest colour, like night
+  definition: gece gibi, en koyu renkte olan
+  example: Kara bir kedi bahçede uyuyor.
+  en: black
+  de: schwarz  <- CHECK
+[kara:land_dry] noun · A2
+  gloss: land as opposed to sea; dry land
+  definition: denizden farklı olarak üzerinde yaşanan toprak parçası
+  example: Gemi uzun bir yolculuktan sonra karaya yaklaştı.
+  en: land   | alternatives: dry land
+  de: Land  <- CHECK
+
+## WORD: kara tahta
+[kara tahta:blackboard] noun · A2
+  gloss: a dark board used for writing on with chalk, especially in a classroom
+  definition: sınıfta tebeşirle üzerine yazı yazılan koyu renkli geniş levha
+  example: Öğretmen sorunun cevabını kara tahtaya yazdı.
+  en: blackboard   | alternatives: chalkboard
+  de: Tafel   | alternatives: Schultafel  <- CHECK
+
+## WORD: karabiber
+[karabiber:black_pepper_spice] noun · A1
+  gloss: black pepper, the ground spice used for seasoning
+  definition: yemeklere tat vermek için kullanılan siyah renkli baharat
+  example: Çorbama biraz karabiber ekler misin?
+  en: black pepper
+  de: Pfeffer   | alternatives: schwarzer Pfeffer  <- CHECK
+
+## WORD: karaborsa
+[karaborsa:black_market] noun · B2
+  gloss: illegal trade in goods that are scarce or controlled
+  definition: bulunması zor veya satışı denetlenen ürünlerin yasa dışı biçimde alınıp satılması
+  example: Bazı kişiler kıt ilaçları karaborsada satıyor.
+  en: black market
+  de: Schwarzmarkt  <- CHECK
+
+## WORD: karaciğer
+[karaciğer:liver_organ] noun · B1
+  gloss: the large organ in the body that cleans the blood
+  definition: kanın içindeki zararlı maddeleri temizlemeye yardım eden büyük iç organ
+  example: Doktor, kan tahlilinden sonra karaciğerimi kontrol etti.
+  en: liver
+  de: Leber  <- CHECK
+
+## WORD: karakol
+[karakol:police_station] noun · A2
+  gloss: a local office where police work and people report crimes
+  definition: polislerin çalıştığı ve suçların bildirildiği küçük yerel bina
+  example: Kayıp cüzdanım için en yakın karakola gittim.
+  en: police station
+  de: Polizeiwache   | alternatives: Polizeistation  <- CHECK
+[karakol:military_outpost] noun · B2
+  gloss: a small post where soldiers or guards are stationed
+  definition: askerlerin veya nöbetçilerin görev yaptığı küçük birlik noktası
+  example: Sınır boyunca her tepede bir karakol vardı.
+  en: outpost   | alternatives: post
+  de: Außenposten   | alternatives: Wachposten / Posten  <- CHECK
+
+## WORD: karakter
+[karakter:personality] noun · A2
+  gloss: the qualities and nature of a person's character
+  definition: bir kişinin davranışlarını ve doğasını belirleyen özellikler
+  example: Onun karakteri çok sakin ve sabırlı.
+  en: character   | alternatives: personality
+  de: Charakter   | alternatives: Persönlichkeit  <- CHECK
+[karakter:fictional_person] noun · B1
+  gloss: a person represented in a story, play, or film
+  definition: bir kitapta, oyunda veya filmde yer alan kişi
+  example: Bu karakter filmin sonunda herkesi şaşırttı.
+  en: character
+  de: Figur   | alternatives: Charakter  <- CHECK
+
+## WORD: karakteristik
+[karakteristik:typical_quality] adjective · B2
+  gloss: typical of someone or something and helping to identify it
+  definition: bir kişiyi veya şeyi diğerlerinden ayıran, ona özgü olan
+  example: Bu yörenin karakteristik bir kokusu var.
+  en: characteristic   | alternatives: typical / distinctive
+  de: charakteristisch   | alternatives: typisch / kennzeichnend  <- CHECK
+[karakteristik:distinctive_feature] noun · B2
+  gloss: a typical feature or quality of someone or something
+  definition: bir kişiyi veya şeyi diğerlerinden ayıran belirgin özellik
+  example: Bu bölgenin en önemli karakteristiği sıcak iklimidir.
+  en: characteristic   | alternatives: feature / trait
+  de: Merkmal   | alternatives: Charakteristikum / Kennzeichen  <- CHECK
+
+## WORD: karakterize etmek
+[karakterize etmek:be_characteristic_of] verb · B2
+  gloss: to be a typical feature of something or someone
+  definition: bir şeyin ayırt edici özelliği olmak
+  example: Bu bölgeyi sıcak iklim ve uzun yazlar karakterize eder.
+  en: to characterize   | alternatives: to typify
+  de: kennzeichnen   | alternatives: charakterisieren  <- CHECK
+
+## WORD: karalamak
+[karalamak:scribble] verb · B2
+  gloss: to write or draw something quickly and carelessly
+  definition: bir şeyi hızlı ve özensiz biçimde yazmak veya çizmek
+  example: Toplantıda defterimin kenarına küçük şekiller karaladım.
+  en: to scribble
+  de: kritzeln  <- CHECK
+[karalamak:cross_out] verb · B2
+  gloss: to strike out written text with a line
+  definition: yazılı bir metnin üzerine çizgi çekerek onu geçersiz kılmak
+  example: Yanlış yazdığım cümleyi kalemle karaladım.
+  en: to cross out   | alternatives: to strike out
+  de: durchstreichen   | alternatives: streichen  <- CHECK
+[karalamak:slander] verb · B2
+  gloss: to speak badly of someone, damage their reputation
+  definition: bir kişi hakkında kötü şeyler söyleyerek onun saygınlığına zarar vermek
+  example: Rakipleri seçim öncesinde onu karalamaya çalıştı.
+  en: to slander   | alternatives: to smear / to defame
+  de: verleumden   | alternatives: verunglimpfen / schlechtmachen  <- CHECK
+
+## WORD: karamel
+[karamel:caramel_candy] noun · A2
+  gloss: a sweet made by heating sugar, often chewy
+  definition: şekerin eritilip soğutulmasıyla yapılan tatlı bir yiyecek
+  example: Çocuklar karamel yemeyi çok sever.
+  en: caramel   | alternatives: toffee
+  de: Karamell   | alternatives: Karamellbonbon  <- CHECK
+
+## WORD: karamsar
+[karamsar:pessimistic] adjective · B2
+  gloss: expecting bad things to happen; tending to see the negative side
+  definition: her şeyin kötü olacağını düşünen, olumsuz yönleri gören
+  example: Bu kadar karamsar olma, işler düzelecek.
+  en: pessimistic   | alternatives: negative / gloomy
+  de: pessimistisch   | alternatives: negativ  <- CHECK
+
+## WORD: karanfil
+[karanfil:flower_carnation] noun · B1
+  gloss: a fragrant flower with pink or red petals
+  definition: pembe veya kırmızı yaprakları olan güzel kokulu bir çiçek
+  example: Bahçedeki karanfiller bu akşam çok güzel kokuyor.
+  en: carnation
+  de: Nelke  <- CHECK
+[karanfil:spice_clove] noun · B2
+  gloss: a dried aromatic spice bud used in cooking
+  definition: yemeklere koku ve tat vermek için kullanılan kurutulmuş tomurcuk
+  example: Karanfili pilava ekleyince güzel bir koku yayıldı.
+  en: clove
+  de: Gewürznelke  <- CHECK
+
+## WORD: karanlık
+[karanlık:dark_lacking_light] adjective · A1
+  gloss: with little or no light
+  definition: ışığı olmayan veya çok az ışık alan
+  example: Akşam olunca sokak çok karanlık oldu.
+  en: dark
+  de: dunkel  <- CHECK
+[karanlık:darkness] noun · A1
+  gloss: the absence of light
+  definition: ışığın olmadığı durum
+  example: Işıklar kapandı, oda karanlıkta kaldı.
+  en: darkness
+  de: Dunkelheit  <- CHECK
+
+## WORD: karantina
+[karantina:medical_isolation] noun · B2
+  gloss: period of isolation to prevent spread of disease
+  definition: hastalık yayılmasın diye bir süre ayrı tutulma durumu
+  example: Yurt dışından dönen yolcular on gün karantinada kaldı.
+  en: quarantine   | alternatives: isolation
+  de: Quarantäne  <- CHECK
+
+## WORD: karaoke
+[karaoke:karaoke_singing] noun · B2
+  gloss: entertainment in which people sing popular songs to recorded backing music
+  definition: önceden kaydedilmiş müzik eşliğinde sevilen şarkıları söyleme eğlencesi
+  example: Akşam arkadaşlarla karaoke yapıp çok eğlendik.
+  en: karaoke
+  de: Karaoke  <- CHECK
+
+## WORD: karar
+[karar:decision] noun · A2
+  gloss: a choice or judgment made after thinking
+  definition: bir konuyu düşündükten sonra seçilen yol
+  example: Uzun süre düşündüm ve sonunda karar verdim.
+  en: decision
+  de: Entscheidung  <- CHECK
+[karar:official_ruling] noun · B2
+  gloss: an official judgment or ruling made by a court or authority
+  definition: mahkeme veya yetkili kurumun bir konu için verdiği resmî hüküm
+  example: Mahkemenin kararı bugün taraflara bildirildi.
+  en: ruling   | alternatives: decision / judgment
+  de: Entscheidung   | alternatives: Urteil / Beschluss  <- CHECK
+
+## WORD: karar vermek
+[karar vermek:make_decision] verb · A2
+  gloss: to decide or make a choice after thinking
+  definition: birçok seçenek arasından birini seçmek
+  example: Hangi otobüse bineceğimize birlikte karar verdik.
+  en: to decide
+  de: sich entscheiden   | alternatives: entscheiden  <- CHECK
+
+## WORD: kararlaştırmak
+[kararlaştırmak:decide_agree] verb · A2
+  gloss: to decide or agree on something after discussion
+  definition: bir konuda konuşup ortak bir sonuca varmak
+  example: Toplantı gününü birlikte kararlaştırdık.
+  en: to decide   | alternatives: to agree on / to settle on
+  de: vereinbaren   | alternatives: beschließen / festlegen  <- CHECK
+
+## WORD: kararname
+[kararname:official_decree] noun · B2
+  gloss: an official written order or decision issued by a government or authority
+  definition: devletin veya yetkili kurumun duyurduğu, uyulması gereken resmî metin
+  example: Yeni kararname dün resmî gazetede yayımlandı.
+  en: decree
+  de: Erlass   | alternatives: Dekret / Verordnung  <- CHECK
+
+## WORD: kararsız
+[kararsız:undecided] adjective · B2
+  gloss: unable to make a decision; not sure what to do
+  definition: ne yapacağını bilmeyen, bir türlü seçim yapamayan
+  example: Hangi üniversiteye gideceği konusunda hâlâ kararsız.
+  en: undecided   | alternatives: indecisive
+  de: unentschlossen   | alternatives: unschlüssig  <- CHECK
+[kararsız:unstable] adjective · B2
+  gloss: not steady or settled; likely to change
+  definition: sürekli değişen, bir türlü yerine oturmayan
+  example: Hava bu aralar çok kararsız, bir açıyor bir kapatıyor.
+  en: changeable   | alternatives: unstable / unsettled
+  de: unbeständig   | alternatives: wechselhaft  <- CHECK
+
+## WORD: karatavuk
+[karatavuk:blackbird] noun · C1
+  gloss: a common black songbird with an orange beak
+  definition: genellikle siyah tüylü, turuncu gagalı bir ötücü kuş
+  example: Sabah bahçedeki karatavuk yine güzel ötüyordu.
+  en: blackbird
+  de: Amsel  <- CHECK
+
+## WORD: karate
+[karate:martial_art] noun · B1
+  gloss: a Japanese martial art using punches and kicks
+  definition: yumruk ve tekmelerle yapılan bir Japon savunma sporu
+  example: Kardeşim üç yıldır karate öğreniyor.
+  en: karate
+  de: Karate  <- CHECK
+
+## WORD: karavan
+[karavan:towed_trailer] noun · B2
+  gloss: a trailer pulled by a car for living in on holiday
+  definition: tatilde içinde yaşamak için arabaya takılan araç
+  example: Bu yaz karavanla güney sahillerine gittik.
+  en: caravan   | alternatives: trailer
+  de: Wohnwagen  <- CHECK
+
+## WORD: karbon
+[karbon:chemical_element] noun · B2
+  gloss: the chemical element with symbol C, found in coal and all living things
+  definition: canlı varlıklarda ve kömürde bulunan, simgesi C olan element
+  example: Elmas, karbon elementinin özel bir biçimidir.
+  en: carbon
+  de: Kohlenstoff  <- CHECK
+
+## WORD: karbonat
+[karbonat:baking_soda] noun · B1
+  gloss: white powder used in cooking and baking to make dough rise
+  definition: hamurun kabarması için yemeklere katılan beyaz toz
+  example: Kek yaparken hamura biraz karbonat ekledim.
+  en: baking soda   | alternatives: bicarbonate of soda
+  de: Natron  <- CHECK
+
+## WORD: karbondioksit
+[karbondioksit:carbon_dioxide] noun · B2
+  gloss: a colourless gas produced by burning and breathing
+  definition: canlıların solunumla verdiği, yanmada oluşan renksiz gaz
+  example: Bitkiler havadaki karbondioksiti kullanarak besin üretir.
+  en: carbon dioxide
+  de: Kohlendioxid   | alternatives: Kohlenstoffdioxid  <- CHECK
+
+## WORD: karbonhidrat
+[karbonhidrat:nutrient_carbohydrate] noun · B2
+  gloss: a nutrient such as sugar or starch that gives the body energy
+  definition: vücuda enerji veren şeker ve nişasta gibi besin maddesi
+  example: Sporcular maçtan önce bol karbonhidrat tüketmeye dikkat eder.
+  en: carbohydrate   | alternatives: carb
+  de: Kohlenhydrat  <- CHECK
+
+## WORD: kardeş
+[kardeş:sibling] noun · A1
+  gloss: a brother or sister
+  definition: anne veya babası aynı olan erkek ya da kız çocuk
+  example: Kardeşimle her gün aynı odada oynarım.
+  en: sibling
+  de: Geschwister  <- CHECK
+
+## WORD: kardinal
+[kardinal:church_official] noun · B2
+  gloss: a high-ranking official of the Catholic Church
+  definition: üst düzey bir Katolik Kilisesi din görevlisi
+  example: Papa yeni bir kardinal atadığını duyurdu.
+  en: cardinal
+  de: Kardinal  <- CHECK
+
+## WORD: kardiyolog
+[kardiyolog:cardiologist] noun · C1
+  gloss: a doctor specializing in the heart and cardiovascular system
+  definition: kalp ve damar hastalıklarıyla ilgilenen uzman hekim
+  example: Doktorum beni bir kardiyologa yönlendirdi.
+  en: cardiologist
+  de: Kardiologe   | alternatives: Herzspezialist  <- CHECK
+
+## WORD: kardiyoloji
+[kardiyoloji:medical_specialty_heart] noun · C1
+  gloss: the branch of medicine dealing with the heart
+  definition: kalp ve damar hastalıklarıyla ilgilenen tıp dalı
+  example: Doktorum beni kardiyoloji bölümüne yönlendirdi.
+  en: cardiology
+  de: Kardiologie  <- CHECK
+
+## WORD: kardiyovasküler
+[kardiyovasküler:cardiovascular] adjective · C1
+  gloss: relating to the heart and blood vessels
+  definition: kalp ve kan damarlarıyla ilgili olan
+  example: Doktor, kardiyovasküler hastalıklar için düzenli kontrol önerdi.
+  en: cardiovascular
+  de: kardiovaskulär  <- CHECK
+
+## WORD: kare
+[kare:square_shape] noun · A2
+  gloss: a shape with four equal sides and four right angles
+  definition: dört kenarı eşit, dört açısı dik olan şekil
+  example: Çocuk kâğıda büyük bir kare çizdi.
+  en: square
+  de: Quadrat  <- CHECK
+
+## WORD: karekök
+[karekök:square_root] noun · B2
+  gloss: a number that, multiplied by itself, gives a given number
+  definition: kendisiyle çarpıldığında verilen sayıyı veren sayı
+  example: Bu sayının karekökünü hesap makinesiyle buldum.
+  en: square root
+  de: Quadratwurzel  <- CHECK
+
+## WORD: karga
+[karga:bird_crow] noun · B1
+  gloss: a large black bird with a harsh call
+  definition: iri, siyah tüylü ve sert ses çıkaran bir kuş
+  example: Bahçedeki ağaçta bir karga ötüyordu.
+  en: crow
+  de: Krähe   | alternatives: Rabe  <- CHECK
+
+## WORD: kargaşa
+[kargaşa:confusion_disorder] noun · B1
+  gloss: a state of disorder, confusion and noisy disturbance
+  definition: düzenin bozulduğu, insanların ne yapacağını bilemediği ve çok ses çıkan durum
+  example: Koridordaki kargaşa yüzünden dersi duyamadık.
+  en: chaos   | alternatives: commotion
+  de: Durcheinander   | alternatives: Chaos / Tumult  <- CHECK
+[kargaşa:turmoil_unrest] noun · B2
+  gloss: social or political unrest and disturbance
+  definition: toplumda huzursuzluk ve karışıklık yaratan gergin durum
+  example: Ülkedeki kargaşa yüzünden birçok insan evini terk etti.
+  en: unrest   | alternatives: turmoil
+  de: Unruhen   | alternatives: Aufruhr  <- CHECK
+
+## WORD: kargo
+[kargo:freight_shipment] noun · A2
+  gloss: goods sent by a transport company; the shipment itself
+  definition: bir taşıma şirketinin gönderdiği eşya veya paket
+  example: Kargom dün geldi ama evde yoktum.
+  en: parcel   | alternatives: package / shipment
+  de: Sendung   | alternatives: Paket  <- CHECK
+[kargo:delivery_service] noun · A2
+  gloss: the courier or parcel delivery service
+  definition: paketleri bir yerden başka bir yere götüren taşıma hizmeti
+  example: Bu paketi hangi kargoyla gönderdin?
+  en: courier   | alternatives: delivery service
+  de: Paketdienst   | alternatives: Kurier  <- CHECK
+
+## WORD: karides
+[karides:shrimp_crustacean] noun · B1
+  gloss: a small sea creature with a long body and many legs, eaten as food
+  definition: denizde yaşayan, uzun gövdeli, çok bacaklı küçük bir canlı
+  example: Akşam yemeğinde ızgara karides yedik.
+  en: shrimp   | alternatives: prawn
+  de: Garnele   | alternatives: Shrimp  <- CHECK
+
+## WORD: karikatür
+[karikatür:caricature] noun · B1
+  gloss: a humorous drawing that exaggerates a person’s features or situation
+  definition: bir kişinin veya olayın özelliklerini abartarak gülünç biçimde gösteren çizim
+  example: Gazetedeki karikatür hepimizi çok güldürdü.
+  en: caricature   | alternatives: cartoon
+  de: Karikatur  <- CHECK
+
+## WORD: karikatürist
+[karikatürist:cartoonist] noun · B2
+  gloss: a person who draws cartoons or satirical drawings
+  definition: güldürücü veya eleştirel resimler çizen kişi
+  example: Karikatürist, toplantıda olanları hızlıca çizdi.
+  en: cartoonist
+  de: Karikaturist   | alternatives: Cartoonist  <- CHECK
+
+## WORD: kariyer
+[kariyer:professional_career] noun · B1
+  gloss: a person's working life or professional progress
+  definition: bir kişinin iş hayatı boyunca ilerlemesi ve gelişmesi
+  example: Kariyerine küçük bir şirkette başladı.
+  en: career
+  de: Karriere  <- CHECK
+
+## WORD: karizma
+[karizma:personal_charm] noun · B2
+  gloss: a strong attractive quality that makes people admire someone
+  definition: bir kişiyi çekici ve etkileyici gösteren güçlü bir özellik
+  example: Yeni müdürün karizması herkesi hemen etkiledi.
+  en: charisma   | alternatives: magnetism
+  de: Ausstrahlung   | alternatives: Charisma  <- CHECK
+
+## WORD: karizmatik
+[karizmatik:charismatic] adjective · B1
+  gloss: having a compelling personal charm that attracts and influences others
+  definition: insanları kolayca etkileyen güçlü ve çekici bir kişiliği olan
+  example: Yeni müdür çok karizmatik biri, herkes onu dinliyor.
+  en: charismatic
+  de: charismatisch  <- CHECK
+
+## WORD: karlı
+[karlı:snowy] adjective · A1
+  gloss: covered with snow
+  definition: üzeri gökten yağan beyaz buz taneleriyle kaplı olan
+  example: Karlı yolda yürümek çok zor.
+  en: snowy
+  de: verschneit   | alternatives: schneebedeckt  <- CHECK
+[karlı:profitable] adjective · B1
+  gloss: bringing profit or financial gain
+  definition: harcanandan daha fazla para getiren
+  example: Bu yatırım geçen yıl çok karlı oldu.
+  en: profitable   | alternatives: lucrative
+  de: rentabel   | alternatives: profitabel  <- CHECK
+
+## WORD: karma
+[karma:mixed_combined] adjective · B2
+  gloss: mixed together, made of different elements combined
+  definition: farklı türden öğeleri bir arada bulunduran
+  example: Festivalde karma bir müzik programı dinledik.
+  en: mixed   | alternatives: combined
+  de: gemischt  <- CHECK
+[karma:mixture_blend] noun · B2
+  gloss: a mixture or blend of different things
+  definition: farklı türdeki şeylerin bir araya gelmesiyle oluşan bütün
+  example: Bu çayın içinde hoş bir meyve karması var.
+  en: blend   | alternatives: mix / mixture
+  de: Mischung   | alternatives: Mix / Gemisch  <- CHECK
+[karma:religious_karma] noun · B2
+  gloss: the spiritual principle that actions shape future outcomes
+  definition: yapılan işlerin geleceği ve sonraki yaşamı etkilediğine inanılan ruhsal ilke
+  example: Bazı inanışlara göre iyi davranışlar olumlu karma yaratır.
+  en: karma
+  de: Karma  <- CHECK
+
+## WORD: karmakarışık
+[karmakarışık:very_messy] adjective · B2
+  gloss: in a state of complete disorder or confusion
+  definition: eşyaların her yerde olduğu ve hiçbir şeyin yerinde durmadığı
+  example: Odaya girdiğimde bütün eşyalar karmakarışıktı.
+  en: chaotic   | alternatives: messy / jumbled
+  de: chaotisch   | alternatives: durcheinander / völlig durcheinander  <- CHECK
+[karmakarışık:confused_mind] adjective · B2
+  gloss: mentally confused, unable to think clearly
+  definition: ne düşüneceğini bilemeyecek kadar şaşkın ve kararsız
+  example: Sınavdan önce kafam karmakarışıktı.
+  en: confused   | alternatives: muddled / mixed-up
+  de: verwirrt   | alternatives: durcheinander / konfus  <- CHECK
+
+## WORD: karmaşa
+[karmaşa:confusion_disorder] noun · B1
+  gloss: a state of disorder, confusion or mess
+  definition: düzenin bozulduğu, işlerin anlaşılması zor hâle geldiği durum
+  example: Toplantı başlayınca herkes aynı anda konuştu ve karmaşa çıktı.
+  en: chaos   | alternatives: confusion / disorder
+  de: Durcheinander   | alternatives: Chaos / Verwirrung  <- CHECK
+
+## WORD: karmaşık
+[karmaşık:complicated] adjective · B1
+  gloss: difficult to understand because it has many parts
+  definition: anlaması zor olacak kadar çok parçası olan
+  example: Bu sorunun çözümü oldukça karmaşık görünüyor.
+  en: complicated   | alternatives: complex
+  de: kompliziert  <- CHECK
+[karmaşık:mixed_together] adjective · B2
+  gloss: consisting of things mixed or jumbled together
+  definition: farklı türdeki şeylerin bir araya gelip birbirine karıştığı
+  example: Çekmecedeki kablolar karmaşık bir yığın oluşturmuş.
+  en: jumbled   | alternatives: tangled
+  de: durcheinander   | alternatives: vermischt / ungeordnet  <- CHECK
+
+## WORD: karnabahar
+[karnabahar:cauliflower] noun · A2
+  gloss: a vegetable with a large white head of tightly packed florets
+  definition: beyaz, yuvarlak başı yenen bir sebze
+  example: Annem fırında karnabahar pişirdi.
+  en: cauliflower
+  de: Blumenkohl  <- CHECK
+
+## WORD: karnaval
+[karnaval:festival_celebration] noun · B2
+  gloss: a public festival with music, parades and costumes
+  definition: müzik, geçit töreni ve kostümlerle kutlanan halk şenliği
+  example: Her yıl şubat ayında şehirde büyük bir karnaval düzenlenir.
+  en: carnival   | alternatives: festival
+  de: Karneval   | alternatives: Fasching  <- CHECK
+
+## WORD: karne
+[karne:school_report] noun · B1
+  gloss: official school document showing a pupil's grades
+  definition: öğrencinin derslerdeki başarı notlarını gösteren resmî belge
+  example: Karnemi alınca ailemle birlikte sevincimi paylaştım.
+  en: report card   | alternatives: school report
+  de: Zeugnis  <- CHECK
+
+## WORD: karnıyarık
+[karnıyarık:stuffed_eggplant_dish] noun · A2
+  gloss: baked eggplant split and stuffed with minced meat
+  definition: ortası açılıp kıymalı harçla doldurulan ve fırında pişirilen patlıcan yemeği
+  example: Annem akşam yemeği için karnıyarık yaptı.
+  en: stuffed eggplant   | alternatives: stuffed aubergine
+  de: gefüllte Aubergine  <- CHECK
+
+## WORD: karo
+[karo:tile_square] noun · B1
+  gloss: a square tile used for floors or walls
+  definition: yerlere veya duvarlara döşenen kare biçimli sert parça
+  example: Banyo zeminine mavi karo döşediler.
+  en: tile
+  de: Fliese  <- CHECK
+[karo:card_suit_diamonds] noun · B1
+  gloss: the diamond suit in playing cards
+  definition: iskambil destesindeki kırmızı, baklava biçimli işaret
+  example: Bu elde karo çıkarsa oyunu kazanırım.
+  en: diamonds
+  de: Karo  <- CHECK
+
+## WORD: karpuz
+[karpuz:watermelon] noun · A1
+  gloss: large round fruit with green skin and red juicy flesh
+  definition: yeşil kabuğu olan, içi kırmızı ve çok sulu büyük bir meyve
+  example: Yazın sıcak günlerde soğuk karpuz çok güzel olur.
+  en: watermelon
+  de: Wassermelone  <- CHECK
+
+## WORD: kart
+[kart:playing_card] noun · A1
+  gloss: one of a set of cards used for games
+  definition: oyunlarda kullanılan, üzerinde sayı veya resim bulunan küçük ve ince parça
+  example: Oyunda son kartı ben çektim.
+  en: card
+  de: Spielkarte   | alternatives: Karte  <- CHECK
+
+## WORD: kartal
+[kartal:eagle_bird] noun · B1
+  gloss: a large bird of prey with a hooked beak and sharp claws
+  definition: kancalı gagası ve güçlü pençeleri olan büyük bir yırtıcı kuş
+  example: Kartal yüksek kayalıkların üzerinde yuva yaptı.
+  en: eagle
+  de: Adler  <- CHECK
+
+## WORD: karton
+[karton:cardboard_material] noun · B1
+  gloss: thick stiff paper used for boxes and packaging
+  definition: kutu ve ambalaj yapımında kullanılan kalın, sert kâğıt
+  example: Bu kartondan sağlam bir dosya yapabiliriz.
+  en: cardboard
+  de: Pappe   | alternatives: Karton  <- CHECK
+[karton:cardboard_box] noun · B1
+  gloss: a box or container made of cardboard
+  definition: eşya taşımak veya saklamak için kullanılan kalın mukavva kap
+  example: Eski kitapları kartonlara koyup depoya taşıdık.
+  en: cardboard box   | alternatives: carton
+  de: Karton   | alternatives: Pappkarton  <- CHECK
+
+## WORD: kartopu
+[kartopu:snowball] noun · B1
+  gloss: a ball made by packing snow together
+  definition: soğuk havada yere düşen beyaz tanecikleri sıkarak yapılan yuvarlak şey
+  example: Çocuklar bahçede birbirlerine kartopu attı.
+  en: snowball
+  de: Schneeball  <- CHECK
+
+## WORD: kartpostal
+[kartpostal:postcard] noun · A2
+  gloss: a card with a picture sent by mail without an envelope
+  definition: posta yoluyla zarfsız gönderilen, üzerinde resim bulunan kâğıt
+  example: Büyükanneme tatil yerinden bir kartpostal gönderdim.
+  en: postcard
+  de: Postkarte  <- CHECK
+
+## WORD: kartuş
+[kartuş:printer_ink_cartridge] noun · B2
+  gloss: a replaceable container of ink or toner for a printer
+  definition: yazıcıya takılan, mürekkep veya toz boya içeren değiştirilebilir kap
+  example: Yazıcının kartuşu bitince raporu çıkaramadım.
+  en: cartridge   | alternatives: printer cartridge
+  de: Patrone   | alternatives: Druckerpatrone / Tonerkartusche  <- CHECK
+
+## WORD: kartvizit
+[kartvizit:business_card] noun · B2
+  gloss: a small card with a person's name and contact details
+  definition: bir kişinin adı ve iletişim bilgilerinin yazılı olduğu küçük karton
+  example: Toplantıda yeni tanıştığım kişiye kartvizitimi uzattım.
+  en: business card
+  de: Visitenkarte  <- CHECK
+
+## WORD: karyola
+[karyola:bed_frame] noun · B2
+  gloss: the frame of a bed that holds the mattress
+  definition: yatak şiltesinin üzerine konduğu ahşap veya metal iskelet
+  example: Eski karyolayı söküp yerine yenisini kurduk.
+  en: bed frame
+  de: Bettgestell  <- CHECK
+
+## WORD: karı
+[karı:wife] noun · A1
+  gloss: a married woman, especially in relation to her husband
+  definition: bir erkekle evli olan kadın
+  example: Karım bu akşam yemek yapacak.
+  en: wife
+  de: Ehefrau   | alternatives: Frau  <- CHECK
+
+## WORD: karın
+[karın:abdomen_belly] noun · A2
+  gloss: the front part of the body below the chest
+  definition: göğsün altında, belin üstünde bulunan vücudun ön bölümü
+  example: Doktor karnımı dikkatlice muayene etti.
+  en: stomach   | alternatives: belly / abdomen
+  de: Bauch   | alternatives: Unterleib  <- CHECK
+
+## WORD: karınca
+[karınca:ant_insect] noun · A2
+  gloss: a small insect that lives in large groups
+  definition: toprak altında kalabalık gruplar halinde yaşayan küçük bir böcek
+  example: Bahçedeki şeker parçasının üstünde bir karınca gördüm.
+  en: ant
+  de: Ameise  <- CHECK
+
+## WORD: karıncalanmak
+[karıncalanmak:tingle_numb] verb · B1
+  gloss: to feel a prickling sensation, as when a limb goes numb
+  definition: bir organda iğne batıyor gibi hafif bir his duymak
+  example: Bacaklarım uzun süre hareketsiz kalınca karıncalandı.
+  en: to tingle   | alternatives: to go numb
+  de: kribbeln  <- CHECK
+
+## WORD: karışmak
+[karışmak:interfere_meddle] verb · B1
+  gloss: to get involved in something that is not your business
+  definition: başkalarının özel işlerine izinsiz olarak müdahale etmek
+  example: Lütfen aile meselelerimize karışma.
+  en: to interfere   | alternatives: to meddle
+  de: sich einmischen  <- CHECK
+[karışmak:get_mixed_together] verb · A2
+  gloss: to become mixed or blended with something else
+  definition: başka bir şeyin içine girerek ondan ayrı görünmez duruma gelmek
+  example: Yağmur suyu toprağa karıştı.
+  en: to mix   | alternatives: to blend
+  de: sich vermischen   | alternatives: sich mischen  <- CHECK
+[karışmak:be_confused] verb · B1
+  gloss: to become confused or disordered in the mind
+  definition: düşünceleri dağılıp ne yapacağını bilemez duruma gelmek
+  example: Bu kadar çok soru duyunca kafam karıştı.
+  en: to get confused   | alternatives: to become confused
+  de: durcheinanderkommen   | alternatives: verwirrt werden  <- CHECK
+[karışmak:be_involved] verb · B1
+  gloss: to take part in an event or activity
+  definition: bir etkinliğe katılıp onun içinde bulunmak
+  example: Çocuklar bahçedeki oyuna hemen karıştı.
+  en: to join in   | alternatives: to take part
+  de: mitmachen   | alternatives: sich beteiligen / teilnehmen  <- CHECK
+
+## WORD: karıştırmak
+[karıştırmak:mix_together] verb · A2
+  gloss: to combine or stir things together
+  definition: iki veya daha fazla şeyi bir kapta birlikte hareket ettirmek
+  example: Hamuru iyice karıştırmak gerekiyor.
+  en: to mix   | alternatives: to stir
+  de: mischen   | alternatives: vermischen / verrühren  <- CHECK
+[karıştırmak:confuse_mistake] verb · B1
+  gloss: to mistake one person or thing for another
+  definition: bir kişiyi ya da şeyi başka biri veya şey sanmak
+  example: Öğretmen bugün beni kardeşimle karıştırdı.
+  en: to confuse   | alternatives: to mix up / to mistake for
+  de: verwechseln  <- CHECK
+[karıştırmak:disturb_disrupt] verb · B1
+  gloss: to disturb or upset the order or calm of something
+  definition: bir şeyin düzenini veya huzurunu bozmak
+  example: Kimse toplantının düzenini karıştırmak istemedi.
+  en: to disrupt   | alternatives: to disturb
+  de: stören   | alternatives: durcheinanderbringen / beunruhigen  <- CHECK
+[karıştırmak:search_through] verb · B1
+  gloss: to look through belongings to find something
+  definition: bir şeyi bulmak amacıyla eşyaları gelişigüzel aramak
+  example: Anahtarı bulamayınca çekmeceleri karıştırmak zorunda kaldım.
+  en: to rummage through   | alternatives: to search through
+  de: durchsuchen   | alternatives: durchwühlen / durchstöbern  <- CHECK
+
+## WORD: karışık
+[karışık:mixed_varied] adjective · B1
+  gloss: consisting of different things mixed together
+  definition: içinde farklı türden şeyler bulunan
+  example: Salataya karışık sebzeler ekledim.
+  en: mixed   | alternatives: varied
+  de: gemischt   | alternatives: verschieden  <- CHECK
+[karışık:complicated_confusing] adjective · B1
+  gloss: not simple; difficult to understand or deal with
+  definition: anlaması veya çözmesi kolay olmayan
+  example: Bu sorunun çözümü oldukça karışık görünüyor.
+  en: complicated   | alternatives: confusing / complex
+  de: kompliziert   | alternatives: schwierig  <- CHECK
+[karışık:disordered] adjective · B1
+  gloss: not arranged neatly or systematically
+  definition: düzenli olmayan, birbirine girmiş
+  example: Odası her zaman karışık, hiçbir şey yerinde değil.
+  en: messy   | alternatives: untidy
+  de: unordentlich   | alternatives: chaotisch  <- CHECK
+
+## WORD: karışım
+[karışım:mixture_combination] noun · B1
+  gloss: a combination of different things or substances mixed together
+  definition: birkaç farklı şeyin bir araya getirilmesiyle oluşan bütün
+  example: Bu karışımı kekin üzerine dökebilirsin.
+  en: mixture   | alternatives: blend / mix
+  de: Mischung  <- CHECK
+
+## WORD: karşı
+[karşı:opposite_facing] adjective · A2
+  gloss: located opposite or facing something across a space
+  definition: bir şeyin tam öbür tarafında bulunan
+  example: Eczane, okulun karşı tarafında kalıyor.
+  en: opposite
+  de: gegenüberliegend   | alternatives: gegenüber  <- CHECK
+[karşı:against_opposing] preposition · A2
+  gloss: opposing or contrary to someone or something
+  definition: birine veya bir şeye zıt olan, onunla aynı fikirde olmayan
+  example: Takımımız bu akşam güçlü bir rakibe karşı oynuyor.
+  en: against
+  de: gegen  <- CHECK
+[karşı:in_return_or_exchange] preposition · B1
+  gloss: in return for or in response to someone or something
+  definition: bir eyleme yanıt olarak yapılan veya verilen şeyi belirten
+  example: Yardımına karşı ona teşekkür ettim.
+  en: in return for   | alternatives: in response to
+  de: für   | alternatives: als Dank für / im Gegenzug für  <- CHECK
+
+## WORD: karşı çıkmak
+[karşı çıkmak:oppose] verb · A2
+  gloss: to be against something and say so; to object
+  definition: bir şeyin doğru olmadığını söyleyip kabul etmemek
+  example: Herkes susarken o, bu karara karşı çıktı.
+  en: to oppose   | alternatives: to object
+  de: widersprechen  <- CHECK
+
+## WORD: karşılamak
+[karşılamak:greet_welcome] verb · A1
+  gloss: to greet or welcome someone arriving
+  definition: gelen birine selam vermek veya hoş geldin demek
+  example: Misafirleri kapıda güler yüzle karşıladık.
+  en: to welcome   | alternatives: to greet
+  de: begrüßen   | alternatives: empfangen  <- CHECK
+[karşılamak:satisfy_need] verb · B1
+  gloss: to meet a need, requirement, demand, or expectation
+  definition: bir ihtiyaca ya da isteğe yeterli çözüm sunmak
+  example: Bu program öğrencilerin farklı ihtiyaçlarını karşılıyor.
+  en: to meet   | alternatives: to satisfy
+  de: erfüllen   | alternatives: befriedigen  <- CHECK
+[karşılamak:cover_cost] verb · B1
+  gloss: to pay or provide enough to cover a cost
+  definition: bir masrafı ödemek için gereken parayı sağlamak
+  example: Bu burs, yol masraflarımı karşılıyor.
+  en: to cover   | alternatives: to pay for
+  de: decken   | alternatives: tragen  <- CHECK
+
+## WORD: karşılaşma
+[karşılaşma:sports_match] noun · A2
+  gloss: a game or contest between two teams or players
+  definition: iki takım ya da oyuncu arasında yapılan spor yarışması
+  example: Karşılaşma saat üçte başlayacak.
+  en: match   | alternatives: game / contest
+  de: Spiel   | alternatives: Begegnung / Wettkampf  <- CHECK
+[karşılaşma:encounter_meeting] noun · B1
+  gloss: an occasion of meeting someone or something
+  definition: iki kişinin ya da şeyin aynı yerde bir araya gelmesi
+  example: Dünkü karşılaşma hepimizi çok şaşırttı.
+  en: encounter   | alternatives: meeting
+  de: Begegnung   | alternatives: Zusammentreffen / Treffen  <- CHECK
+
+## WORD: karşılaşmak
+[karşılaşmak:meet_encounter] verb · A1
+  gloss: to meet someone or come across something by chance
+  definition: birini ya da bir şeyi beklemeden görmek
+  example: Dün yolda eski bir arkadaşımla karşılaştım.
+  en: to come across   | alternatives: to run into / to encounter
+  de: begegnen   | alternatives: treffen  <- CHECK
+[karşılaşmak:face_difficulty] verb · B1
+  gloss: to come up against a problem or difficult situation
+  definition: bir sorunla veya zor bir durumla yüz yüze gelmek
+  example: Yeni işimde beklenmedik zorluklarla karşılaştım.
+  en: to encounter   | alternatives: to face
+  de: vor etwas stehen  <- CHECK
+[karşılaşmak:compete_against] verb · B1
+  gloss: to play or compete against another person or team
+  definition: bir rakiple oyun veya müsabaka yapmak
+  example: Finalde geçen yılın şampiyonuyla karşılaşacağız.
+  en: to play against   | alternatives: to face / to compete against
+  de: gegen jemanden antreten   | alternatives: antreten  <- CHECK
+
+## WORD: karşılaştırma
+[karşılaştırma:comparison] noun · A2
+  gloss: the act of comparing things to see similarities or differences
+  definition: iki ya da daha çok şeyin benzer ve farklı yanlarını bulma işi
+  example: Ödevde iki şiir arasında karşılaştırma yapacağız.
+  en: comparison
+  de: Vergleich   | alternatives: Gegenüberstellung  <- CHECK
+
+## WORD: karşılaştırmak
+[karşılaştırmak:compare] verb · A2
+  gloss: to examine two or more things to see how they differ
+  definition: iki veya daha fazla şeyin farklarını görmek için onlara birlikte bakmak
+  example: İki telefonun fiyatlarını karşılaştırmak istiyorum.
+  en: to compare
+  de: vergleichen  <- CHECK
+
+## WORD: karşılık
+[karşılık:response] noun · A2
+  gloss: an answer or reaction to something said or done
+  definition: bir söze ya da davranışa verilen cevap veya tepki
+  example: Soruma hiç karşılık vermedi ve odadan çıktı.
+  en: response   | alternatives: reply / reaction
+  de: Antwort   | alternatives: Reaktion  <- CHECK
+[karşılık:equivalent] noun · B1
+  gloss: a word, thing, or amount that corresponds to another
+  definition: başka bir sözcük, şey veya miktarla aynı anlamı ya da değeri taşıyan öğe
+  example: Bu ölçü biriminin karşılığı üç santimetredir.
+  en: equivalent   | alternatives: counterpart
+  de: Entsprechung   | alternatives: Äquivalent  <- CHECK
+
+## WORD: karşın
+[karşın:despite] preposition · B1
+  gloss: in spite of; notwithstanding (used with dative)
+  definition: bir şeyin tersine olarak, engel olmasına rağmen
+  example: Yağmura karşın maç saatinde sahada hazırdık.
+  en: despite   | alternatives: in spite of / notwithstanding
+  de: trotz  <- CHECK
+
+## WORD: karşısında
+[karşısında:opposite_facing] preposition · A2
+  gloss: in front of or facing someone or something
+  definition: birinin ya da bir şeyin ön tarafında, ona dönük olarak
+  example: Kafe, okulun karşısında bulunuyor.
+  en: opposite   | alternatives: across from
+  de: gegenüber  <- CHECK
+[karşısında:in_comparison_with] preposition · B1
+  gloss: compared with or in relation to something
+  definition: bir şeyle kıyaslandığında ya da ona göre
+  example: Bu sonuç, önceki yılların sonuçları karşısında oldukça başarılı.
+  en: compared with   | alternatives: in comparison with / relative to
+  de: im Vergleich zu   | alternatives: verglichen mit  <- CHECK
+[karşısında:in_the_face_of] preposition · B2
+  gloss: in the presence of or confronted with a situation
+  definition: bir durum yaşanırken onun etkisi altında
+  example: Bu zor durum karşısında ne yapacağımı bilemedim.
+  en: in the face of   | alternatives: faced with
+  de: angesichts  <- CHECK
+
+## WORD: karşıt
+[karşıt:opposite_contrasting] adjective · B1
+  gloss: completely different from something; contrary
+  definition: bir şeyle tamamen farklı olan, ona ters düşen
+  example: İki konuda karşıt görüşlerimiz var.
+  en: opposite   | alternatives: opposing / contrary / contrasting
+  de: entgegengesetzt   | alternatives: gegensätzlich  <- CHECK
+
+## WORD: karşıtlık
+[karşıtlık:opposition_contrast] noun · B1
+  gloss: the state of being opposite or contrary; contrast
+  definition: iki şeyin birbirine zıt olma durumu
+  example: Konuşmada karşıtlık hemen fark ediliyordu.
+  en: contrast   | alternatives: opposition
+  de: Gegensatz   | alternatives: Kontrast  <- CHECK
+
+## WORD: karşıya
+[karşıya:to_the_other_side] adverb · A1
+  gloss: to the opposite side, across to the other side
+  definition: bir şeyin öbür tarafına doğru
+  example: Kayıkla karşıya geçmek yarım saat sürdü.
+  en: across
+  de: hinüber  <- CHECK
+
+## WORD: karşıya geçmek
+[karşıya geçmek:cross_to_other_side] verb · A2
+  gloss: to go across to the other side of something
+  definition: bir şeyin öbür tarafına ulaşmak
+  example: Trafik lambası kırmızıyken karşıya geçmek tehlikelidir.
+  en: to cross
+  de: überqueren   | alternatives: hinübergehen  <- CHECK
+
+## WORD: kas
+[kas:muscle] noun · B1
+  gloss: body tissue that produces movement
+  definition: vücutta hareketi sağlayan et parçası
+  example: Ağır çantayı kaldırınca kolumdaki kas ağrıdı.
+  en: muscle
+  de: Muskel  <- CHECK
+
+## WORD: kasa
+[kasa:cash_register] noun · A2
+  gloss: a machine or counter where payments are handled
+  definition: alışverişte parayı ödediğimiz yer veya makine
+  example: Kasada uzun bir kuyruk vardı, çok bekledik.
+  en: cash register   | alternatives: checkout
+  de: Kasse  <- CHECK
+[kasa:safe] noun · A2
+  gloss: a strong locked container for storing money or valuables
+  definition: para ve değerli eşyaları korumak için kullanılan kilitli, sağlam kutu
+  example: Belgeleri ve takıları kasada saklıyorlar.
+  en: safe
+  de: Safe   | alternatives: Tresor  <- CHECK
+[kasa:crate] noun · B1
+  gloss: a box used to store or transport goods
+  definition: eşyaları koymak veya taşımak için kullanılan büyük kutu
+  example: Pazardan aldığımız meyveleri boş kasaya yerleştirdik.
+  en: crate   | alternatives: box
+  de: Kiste  <- CHECK
+
+## WORD: kasaba
+[kasaba:small_town] noun · A1
+  gloss: a small town, smaller than a city
+  definition: şehirden küçük, sakin bir yerleşim yeri
+  example: Dedem küçük bir kasabada yaşıyor.
+  en: town
+  de: Kleinstadt  <- CHECK
+
+## WORD: kasap
+[kasap:butcher] noun · A2
+  gloss: a person who prepares and sells meat
+  definition: hayvan etini kesip satan kişi
+  example: Kasap bize taze kuzu eti verdi.
+  en: butcher
+  de: Metzger   | alternatives: Fleischer  <- CHECK
+[kasap:butcher_shop] noun · A2
+  gloss: a shop where meat is sold
+  definition: et satılan dükkân
+  example: Her cumartesi kasapları gezip taze et alırız.
+  en: butcher shop   | alternatives: butcher's
+  de: Metzgerei   | alternatives: Fleischerei  <- CHECK
+
+## WORD: kase
+[kase:bowl_dish] noun · A1
+  gloss: a round deep dish used for serving food
+  definition: yemek koymak için kullanılan yuvarlak ve derin kap
+  example: Masadaki kaseye meyve koydum.
+  en: bowl   | alternatives: dish
+  de: Schüssel   | alternatives: Schale  <- CHECK
+
+## WORD: kaset
+[kaset:audio_cassette] noun · A2
+  gloss: a cassette for recording or playing sound
+  definition: içinde ses kaydetmeye veya dinlemeye yarayan manyetik bant bulunan küçük kutu
+  example: Eski şarkıları bu kasetten dinlemeyi seviyorum.
+  en: cassette
+  de: Kassette  <- CHECK
+
+## WORD: kaside
+[kaside:panegyric_poem] noun · C1
+  gloss: a long formal poem praising a person or God, especially in classical Turkish poetry
+  definition: bir kişiyi ya da Tanrı’yı öven, klasik Türk edebiyatında yazılan uzun ve ölçülü şiir
+  example: Şair, hükümdar için bir kaside kaleme aldı.
+  en: panegyric   | alternatives: ode
+  de: Lobgedicht   | alternatives: Preisgedicht / Panegyrikus  <- CHECK
+
+## WORD: kasiyer
+[kasiyer:cashier] noun · A2
+  gloss: person who takes payments in a shop or bank
+  definition: bir mağazada ya da bankada müşterilerden para alan kişi
+  example: Kasiyer alışverişimin ücretini aldı.
+  en: cashier
+  de: Kassierer   | alternatives: Kassiererin  <- CHECK
+
+## WORD: kask
+[kask:protective_helmet] noun · B1
+  gloss: hard protective head covering worn for safety
+  definition: başını darbelerden korumak için takılan sert başlık
+  example: Bisiklete binmeden önce kaskını takmayı unutma.
+  en: helmet
+  de: Helm  <- CHECK
+
+## WORD: kasket
+[kasket:peaked_cap] noun · A2
+  gloss: a soft hat with a short peak at the front
+  definition: önünde kısa bir siperliği olan yumuşak başlık
+  example: Dedem bahçede hep eski kasketini takar.
+  en: cap   | alternatives: peaked cap
+  de: Schiebermütze   | alternatives: Schirmmütze / Kappe  <- CHECK

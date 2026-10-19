@@ -1,0 +1,2171 @@
+## WORD: heart
+[heart:body_organ] noun · A1
+  gloss: the organ in your chest that pumps blood
+  definition: the organ in your chest that pumps blood around your body
+  example: The doctor listened to my chest to check my heart.
+  tr: kalp
+  de: Herz  <- CHECK
+[heart:feelings_emotions] noun · A2
+  gloss: the place where your feelings and emotions are
+  definition: the part of you connected with love, sadness, and other feelings
+  example: Her kind words touched my heart during a difficult week.
+  tr: kalp   | alternatives: yürek
+  de: Herz  <- CHECK
+[heart:central_part] noun · B1
+  gloss: the middle or most important part of something
+  definition: the middle or most important part of something
+  example: The old library stands at the heart of the town.
+  tr: merkez   | alternatives: orta / öz
+  de: Mittelpunkt   | alternatives: Kern / Zentrum  <- CHECK
+
+## WORD: heartbreaking
+[heartbreaking:causing_great_sadness] adjective · B2
+  gloss: causing great sadness or emotional pain
+  definition: making someone feel extremely unhappy or emotionally hurt
+  example: The ending of the film was heartbreaking for everyone.
+  tr: yürek burkan   | alternatives: yürek parçalayıcı
+  de: herzzerreißend   | alternatives: erschütternd  <- CHECK
+
+## WORD: heartbroken
+[heartbroken:grief_stricken] adjective · B1
+  gloss: extremely sad because of a lost love or disappointment
+  definition: extremely sad because someone you love has left you or something important has failed
+  example: She felt heartbroken when she read his final letter.
+  tr: kalbi kırık   | alternatives: yıkılmış / perişan
+  de: untröstlich  <- CHECK
+
+## WORD: heartwarming
+[heartwarming:emotionally_touching] adjective · B2
+  gloss: making you feel happy and full of warm emotion
+  definition: making you feel happy and deeply moved
+  example: Their reunion was a heartwarming moment for everyone.
+  tr: iç ısıtan   | alternatives: duygulandırıcı / yürek ısıtan
+  de: herzerwärmend   | alternatives: rührend  <- CHECK
+
+## WORD: hearty
+[hearty:warm_friendly] adjective · B1
+  gloss: warm, friendly and enthusiastic
+  definition: showing kindness and real enthusiasm toward other people
+  example: She gave us a hearty welcome when we arrived.
+  tr: içten   | alternatives: samimi
+  de: herzlich   | alternatives: warm  <- CHECK
+[hearty:substantial_food] adjective · B1
+  gloss: large and satisfying, especially describing food
+  definition: large and filling, especially when describing a meal
+  example: We enjoyed a hearty breakfast before the long hike.
+  tr: doyurucu   | alternatives: bol
+  de: kräftig   | alternatives: reichhaltig / deftig  <- CHECK
+
+## WORD: heat
+[heat:high_temperature] noun · A2
+  gloss: the quality of being hot; high temperature
+  definition: the condition of being very warm or hot
+  example: The heat made it hard to sleep last night.
+  tr: sıcaklık   | alternatives: ısı
+  de: Hitze   | alternatives: Wärme  <- CHECK
+[heat:make_warm] verb · B1
+  gloss: to make something warm or hot
+  definition: to make something become warm or hot
+  example: Please heat the soup for a few minutes.
+  tr: ısıtmak
+  de: erwärmen   | alternatives: aufwärmen / erhitzen  <- CHECK
+
+## WORD: heater
+[heater:warming_device] noun · A2
+  gloss: a device that makes a room or water warm
+  definition: a machine that raises the temperature of a room or water
+  example: We turned on the heater before the guests arrived.
+  tr: ısıtıcı
+  de: Heizung   | alternatives: Heizgerät  <- CHECK
+
+## WORD: heath
+[heath:open_heathland] noun · C1
+  gloss: open land covered with grasses, heather, and low shrubs
+  definition: open, uncultivated land covered with grass, low bushes and small shrubs
+  example: We walked for miles across the heath in the strong wind.
+  tr: fundalık
+  de: Heide   | alternatives: Heideland  <- CHECK
+
+## WORD: heather
+[heather:heather_plant] noun · C1
+  gloss: a low wild shrub with small leaves and pink or purple flowers
+  definition: a small wild bush with tiny leaves and pink or purple flowers
+  example: The hills were covered in purple heather in late summer.
+  tr: funda
+  de: Heidekraut   | alternatives: Heide  <- CHECK
+
+## WORD: heating
+[heating:warming_system] noun · A2
+  gloss: a system or equipment that warms a building
+  definition: equipment that makes rooms comfortable during cold weather
+  example: We turned on the heating before guests arrived.
+  tr: kalorifer   | alternatives: ısıtma sistemi / ısıtma
+  de: Heizung  <- CHECK
+[heating:warming_process] noun · B1
+  gloss: the process of making something warm or hot
+  definition: the process of making something's temperature higher
+  example: The heating of the water took several minutes.
+  tr: ısıtma
+  de: Erwärmung   | alternatives: Erwärmen  <- CHECK
+
+## WORD: heaven
+[heaven:paradise_after_death] noun · B1
+  gloss: the place where good people go after death, in many religions
+  definition: the place where good people are believed to live after they die
+  example: She believes her grandmother is in heaven now.
+  tr: cennet
+  de: Himmel   | alternatives: Paradies  <- CHECK
+[heaven:great_pleasure] noun · B1
+  gloss: a very pleasant or happy situation or experience
+  definition: a situation or experience that feels extremely pleasant
+  example: After the long hike, a hot shower was heaven.
+  tr: cennet
+  de: Paradies   | alternatives: Himmel / Genuss / Wonne  <- CHECK
+
+## WORD: heavenly
+[heavenly:divine] adjective · B1
+  gloss: belonging to or coming from heaven or God
+  definition: coming from or belonging to the home of God
+  example: They believed the voice was a heavenly message from God.
+  tr: ilahî   | alternatives: kutsal
+  de: himmlisch  <- CHECK
+[heavenly:delightful] adjective · B1
+  gloss: extremely pleasant or beautiful
+  definition: extremely pleasant or beautiful
+  example: The garden smelled heavenly after the summer rain.
+  tr: harika   | alternatives: muhteşem
+  de: herrlich   | alternatives: himmlisch  <- CHECK
+
+## WORD: heavily
+[heavily:to_a_great_degree] adverb · A2
+  gloss: to a great degree; very much
+  definition: by a very large amount or to a strong degree
+  example: It rained heavily during our walk home.
+  tr: çok   | alternatives: fazlasıyla
+  de: stark   | alternatives: sehr / heftig  <- CHECK
+[heavily:with_great_weight] adverb · B1
+  gloss: in a heavy way; with a lot of weight
+  definition: in a way that shows a lot of weight
+  example: He sat down heavily on the old wooden chair.
+  tr: ağır bir şekilde   | alternatives: bütün ağırlığıyla
+  de: schwer  <- CHECK
+
+## WORD: heavy
+[heavy:weighing_a_lot] adjective · A1
+  gloss: weighing a lot; difficult to lift or carry
+  definition: weighing a lot and not easy to lift or carry
+  example: This box is too heavy for me to lift.
+  tr: ağır
+  de: schwer  <- CHECK
+[heavy:large_in_amount] adjective · A2
+  gloss: large in amount, force, or degree
+  definition: great in size, amount, or strength
+  example: The heavy rain stopped all the games outside.
+  tr: şiddetli   | alternatives: yoğun / ağır
+  de: stark   | alternatives: heftig  <- CHECK
+[heavy:demanding_difficult] adjective · B1
+  gloss: needing much effort or energy; difficult
+  definition: needing a lot of effort, energy, or hard work
+  example: We had a heavy workload, but we finished everything together.
+  tr: ağır   | alternatives: yorucu / zorlu
+  de: anstrengend   | alternatives: belastend  <- CHECK
+[heavy:serious_mood] adjective · B2
+  gloss: serious or sad rather than light and cheerful
+  definition: having a serious or sad feeling, not a cheerful one
+  example: The film's heavy mood stayed with me all evening.
+  tr: kasvetli   | alternatives: ağır / ciddi
+  de: schwer   | alternatives: ernst / bedrückend  <- CHECK
+
+## WORD: hedge
+[hedge:bush_row] noun · B2
+  gloss: a row of bushes forming a boundary
+  definition: a line of small trees or bushes that marks an edge
+  example: The gardener trimmed the hedge along the garden path.
+  tr: çit
+  de: Hecke  <- CHECK
+[hedge:risk_protection] noun · B2
+  gloss: something that protects against loss or financial risk
+  definition: something that protects you from losing money or taking a risk
+  example: Buying gold can act as a hedge against rising prices.
+  tr: korunma aracı   | alternatives: korunma / güvence
+  de: Absicherung   | alternatives: Schutz  <- CHECK
+
+## WORD: hedgehog
+[hedgehog:spiny_mammal] noun · B1
+  gloss: a small mammal covered with sharp spines that rolls into a ball for protection
+  definition: a small animal with sharp points on its back that rolls up when scared
+  example: We saw a hedgehog in the garden looking for food.
+  tr: kirpi
+  de: Igel  <- CHECK
+
+## WORD: heel
+[heel:back_of_foot] noun · B1
+  gloss: the back part of the foot below the ankle
+  definition: the back part of your foot, below the ankle
+  example: My new boots hurt my heel when I walk.
+  tr: topuk
+  de: Ferse  <- CHECK
+[heel:shoe_part] noun · A2
+  gloss: the raised part under the back of a shoe
+  definition: the raised part under the back of a shoe
+  example: The heel on my left shoe is loose.
+  tr: topuk
+  de: Absatz  <- CHECK
+
+## WORD: height
+[height:tallness] noun · B1
+  gloss: how tall a person or thing is
+  definition: how high someone or something is from bottom to top
+  example: Please write your height on the form before the appointment.
+  tr: boy   | alternatives: yükseklik
+  de: Größe  <- CHECK
+[height:peak] noun · B2
+  gloss: the highest point or most intense moment of something
+  definition: the point when something reaches its greatest strength or activity
+  example: At the height of the festival, every street was crowded.
+  tr: zirve   | alternatives: doruk
+  de: Höhepunkt  <- CHECK
+
+## WORD: heir
+[heir:inheritor] noun · C1
+  gloss: a person who will receive money or property when someone dies
+  definition: a person legally entitled to receive someone's money or property after their death
+  example: The will named her eldest son as the sole heir.
+  tr: mirasçı
+  de: Erbe   | alternatives: Erbin  <- CHECK
+[heir:successor] noun · C1
+  gloss: a person who takes over a title or position from another
+  definition: a person who will take over someone’s title or position
+  example: She was named heir to the family’s traditional leadership role.
+  tr: halef   | alternatives: ardıl
+  de: Nachfolger   | alternatives: Erbe  <- CHECK
+
+## WORD: helicopter
+[helicopter:aircraft] noun · B2
+  gloss: an aircraft with spinning blades on top that can hover
+  definition: an aircraft with spinning blades on top that can stay in one place
+  example: The helicopter landed on the roof of the hospital.
+  tr: helikopter
+  de: Hubschrauber   | alternatives: Helikopter  <- CHECK
+
+## WORD: hell
+[hell:place_of_damnation] noun · B2
+  gloss: a place of punishment after death in some religions
+  definition: a place where some religions say bad people are punished after death
+  example: Many old stories describe hell as a place of fire.
+  tr: cehennem
+  de: Hölle  <- CHECK
+
+## WORD: hello
+[hello:greeting] noun · A1
+  gloss: a word used when you meet someone or answer the phone
+  definition: a word you say when you meet someone
+  example: She smiled and said hello to me at the door.
+  tr: merhaba
+  de: Hallo  <- CHECK
+
+## WORD: helmet
+[helmet:protective_head_covering] noun · B1
+  gloss: a hard covering worn on the head for protection
+  definition: a hard covering worn on the head to keep it safe
+  example: You must wear a helmet when you ride a motorbike.
+  tr: kask   | alternatives: miğfer
+  de: Helm  <- CHECK
+
+## WORD: help
+[help:assist] verb · A1
+  gloss: to make it easier for someone to do something
+  definition: to do something that makes it easier for someone to do something
+  example: Can you help me carry these heavy bags upstairs?
+  tr: yardım etmek   | alternatives: yardımcı olmak
+  de: helfen  <- CHECK
+[help:assistance] noun · A2
+  gloss: the act of helping someone, or the support given
+  definition: support given to someone who needs it
+  example: Can you give me some help with these bags?
+  tr: yardım
+  de: Hilfe  <- CHECK
+
+## WORD: helper
+[helper:person_who_helps] noun · B2
+  gloss: a person who helps someone do something
+  definition: a person who gives someone support with a task
+  example: The event helper showed guests where to find their seats.
+  tr: yardımcı
+  de: Helfer  <- CHECK
+
+## WORD: helpful
+[helpful:giving_assistance] adjective · A2
+  gloss: giving useful help or making things easier for someone
+  definition: making it easier for someone to do something
+  example: The guide was helpful when we got lost.
+  tr: yardımcı   | alternatives: faydalı
+  de: hilfreich  <- CHECK
+
+## WORD: helpless
+[helpless:unable_to_act] adjective · B1
+  gloss: unable to do anything to help yourself or change a situation
+  definition: unable to improve a bad situation or take useful action
+  example: I felt helpless when the car broke down miles from home.
+  tr: çaresiz   | alternatives: aciz
+  de: hilflos   | alternatives: machtlos  <- CHECK
+
+## WORD: hemisphere
+[hemisphere:half_sphere] noun · C1
+  gloss: one of two halves of a sphere, especially Earth or the brain
+  definition: one of two equal curved halves of a round object, such as Earth
+  example: The storm moved across the southern hemisphere overnight.
+  tr: yarımküre
+  de: Hemisphäre   | alternatives: Halbkugel  <- CHECK
+
+## WORD: hemp
+[hemp:plant_fiber] noun · B2
+  gloss: a plant grown for its strong fibre and seeds
+  definition: a tall plant grown for its strong fibers and its seeds
+  example: Farmers in this region grow hemp to make strong rope.
+  tr: kenevir
+  de: Hanf  <- CHECK
+
+## WORD: hen
+[hen:female_chicken] noun · A2
+  gloss: an adult female chicken kept for its eggs
+  definition: an adult female chicken kept on a farm for its eggs
+  example: The hen laid three eggs in the nest today.
+  tr: tavuk
+  de: Henne  <- CHECK
+
+## WORD: hence
+[hence:for_this_reason] adverb · C1
+  gloss: for this reason; as a result of what was just said
+  definition: because of what was just stated
+  example: The roads were flooded; hence, the meeting was moved online.
+  tr: dolayısıyla   | alternatives: bu nedenle / bu yüzden
+  de: daher   | alternatives: deshalb / folglich  <- CHECK
+
+## WORD: her
+[her:belonging_to_female] determiner · A1
+  gloss: belonging to or relating to a female person or animal
+  definition: belonging to or connected with a female person or animal
+  example: She lost her keys somewhere in the house.
+  tr: onun
+  de: ihr  <- CHECK
+[her:female_person_object] pronoun · A1
+  gloss: the female person or thing already mentioned
+  definition: the female person or thing that was mentioned before
+  example: I found my sister outside and gave her my coat.
+  tr: onu   | alternatives: ona
+  de: sie  <- CHECK
+
+## WORD: herb
+[herb:culinary_herb] noun · B2
+  gloss: a plant used to flavour food, as medicine, or for its pleasant smell
+  definition: a plant used to add flavor to food or make medicine
+  example: She added fresh herbs to the soup for extra flavor.
+  tr: ot
+  de: Kräuter   | alternatives: Kraut  <- CHECK
+
+## WORD: herd
+[herd:group_of_animals] noun · B1
+  gloss: a group of animals living or moving together
+  definition: a group of large animals that live or move together
+  example: A herd of cows crossed the road, so we waited.
+  tr: sürü
+  de: Herde  <- CHECK
+[herd:crowd_of_people] noun · B2
+  gloss: a large group of people who follow or gather together
+  definition: a large group of people moving or gathering together
+  example: A herd of fans waited outside the concert hall.
+  tr: kalabalık   | alternatives: sürü
+  de: Menschenmenge   | alternatives: Herde / Schar / Menge  <- CHECK
+
+## WORD: here
+[here:this_place] adverb · A1
+  gloss: in, at, or to this place, where the speaker is
+  definition: in, at, or to this place where I am now
+  example: Please come here and sit next to me.
+  tr: buraya
+  de: hier  <- CHECK
+
+## WORD: heritage
+[heritage:cultural_tradition] noun · B2
+  gloss: traditions, culture and history passed down from earlier generations
+  definition: the customs, beliefs, and stories that a community receives from the past
+  example: The festival celebrates our heritage with music and traditional food.
+  tr: miras   | alternatives: kültürel miras
+  de: kulturelles Erbe   | alternatives: Kulturerbe / Erbe / Tradition  <- CHECK
+
+## WORD: hero
+[hero:brave_person] noun · A2
+  gloss: a person admired for brave or good actions
+  definition: someone admired for doing brave or very good things
+  example: The hero ran into the house to save the child.
+  tr: kahraman   | alternatives: yiğit
+  de: Held   | alternatives: Heldin  <- CHECK
+[hero:main_character] noun · A2
+  gloss: the main character in a story or film
+  definition: the most important person in a book, play or film
+  example: The hero of the story saves a lost child.
+  tr: başkahraman   | alternatives: kahraman
+  de: Hauptfigur   | alternatives: Held / Protagonist  <- CHECK
+
+## WORD: heroin
+[heroin:opioid_drug] noun · C1
+  gloss: an illegal, highly addictive drug made from morphine
+  definition: a very addictive illegal drug made from morphine
+  example: Police found heroin hidden in the car's back seat.
+  tr: eroin
+  de: Heroin  <- CHECK
+
+## WORD: hers
+[hers:belonging_to_her] pronoun · A1
+  gloss: belonging to her; the one that is hers
+  definition: owned by a particular woman or girl
+  example: That blue bag is hers, not mine.
+  tr: onunki   | alternatives: onun
+  de: ihr(e)   | alternatives: ihre / ihrer  <- CHECK
+
+## WORD: herself
+[herself:reflexive_own] pronoun · A2
+  gloss: used when a woman or girl does something to herself
+  definition: a woman or girl who receives an action from that same person
+  example: She taught herself to play the piano during summer.
+  tr: kendini
+  de: sich  <- CHECK
+[herself:emphatic_own] pronoun · A2
+  gloss: used to emphasize that a female person does something personally
+  definition: used to show that a woman does something personally, not through another person
+  example: She herself prepared dinner for the whole family.
+  tr: bizzat kendisi   | alternatives: kendisi
+  de: selbst   | alternatives: persönlich  <- CHECK
+
+## WORD: hesitant
+[hesitant:hesitant_about_acting] adjective · B2
+  gloss: slow to act or speak because of uncertainty or unwillingness
+  definition: not sure or willing to do something, and taking time to decide
+  example: She was hesitant to answer when the manager asked.
+  tr: tereddütlü   | alternatives: kararsız
+  de: zögerlich   | alternatives: zögernd  <- CHECK
+
+## WORD: hesitate
+[hesitate:pause_before_acting] verb · B1
+  gloss: to pause before acting or speaking because you feel uncertain
+  definition: to wait before doing something because you are not sure
+  example: She did not hesitate and jumped into the cold water.
+  tr: tereddüt etmek   | alternatives: duraksamak / çekinmek
+  de: zögern   | alternatives: zaudern  <- CHECK
+
+## WORD: hesitation
+[hesitation:uncertainty_pause] noun · B2
+  gloss: a pause or delay because you are unsure
+  definition: a short pause before acting or speaking because you are unsure
+  example: After a brief hesitation, she accepted the invitation.
+  tr: tereddüt   | alternatives: duraksama
+  de: Zögern  <- CHECK
+
+## WORD: hey
+[hey:greeting] interjection · A2
+  gloss: used to greet someone or get their attention
+  definition: a casual word used when meeting someone
+  example: Hey, are you coming to the café with us?
+  tr: selam   | alternatives: hey / merhaba
+  de: Hallo   | alternatives: Hey  <- CHECK
+[hey:get_attention] interjection · A2
+  gloss: used to attract someone’s attention or begin speaking informally
+  definition: used to make someone notice you before you speak
+  example: Hey, could you help me carry these bags?
+  tr: hey   | alternatives: bak
+  de: Hey   | alternatives: Hallo  <- CHECK
+
+## WORD: hi
+[hi:greeting] interjection · A1
+  gloss: a friendly word used when you meet someone
+  definition: a friendly word you say when you meet someone
+  example: Hi, are you coming to the party tonight?
+  tr: merhaba   | alternatives: selam
+  de: hallo   | alternatives: hi  <- CHECK
+
+## WORD: hidden
+[hidden:not_visible] adjective · B1
+  gloss: not able to be seen or found
+  definition: not able to be seen or found
+  example: The keys were hidden under a pile of books.
+  tr: gizli   | alternatives: saklı
+  de: versteckt   | alternatives: verborgen  <- CHECK
+[hidden:secret] adjective · B1
+  gloss: kept secret from other people
+  definition: kept secret from other people
+  example: They kept the plan hidden until the party.
+  tr: gizli   | alternatives: saklı
+  de: geheim  <- CHECK
+
+## WORD: hide
+[hide:conceal] verb · A1
+  gloss: to put something where it cannot be seen or found
+  definition: to put something in a place where others cannot see it
+  example: She hides the key under a flowerpot.
+  tr: saklamak   | alternatives: gizlemek
+  de: verstecken  <- CHECK
+[hide:go_unseen] verb · A1
+  gloss: to go to a place so that people cannot see you
+  definition: to go somewhere so that nobody can see you
+  example: The children hide behind the sofa when we play games.
+  tr: saklanmak
+  de: sich verstecken  <- CHECK
+
+## WORD: hierarchy
+[hierarchy:ranking_system] noun · C1
+  gloss: a system in which people or things are ranked by importance
+  definition: an arrangement that places people or things in levels of importance
+  example: In this hierarchy, senior researchers chose the project leaders.
+  tr: hiyerarşi   | alternatives: sıralama düzeni
+  de: Hierarchie   | alternatives: Rangordnung  <- CHECK
+[hierarchy:ruling_body] noun · C1
+  gloss: the group of people who control an organization
+  definition: the group of senior people who make decisions and direct an organization
+  example: The hierarchy approved the new policy after a long meeting.
+  tr: yönetim   | alternatives: idare
+  de: Führung   | alternatives: Leitung / Führungsebene  <- CHECK
+
+## WORD: high
+[high:tall_or_elevated] adjective · A1
+  gloss: measuring a long distance from bottom to top
+  definition: measuring a long distance from the bottom to the top
+  example: The walls are high, so we cannot see over them.
+  tr: yüksek
+  de: hoch  <- CHECK
+[high:at_great_height] adverb · A2
+  gloss: at or to a great distance above the ground
+  definition: at or to a great distance above the ground
+  example: The kite flew high above the trees.
+  tr: yükseğe   | alternatives: yüksekte
+  de: hoch  <- CHECK
+
+## WORD: highlight
+[highlight:emphasize] verb · B1
+  gloss: to draw attention to something; to make it stand out
+  definition: to make something seem especially important
+  example: The report highlights the risks of driving in fog.
+  tr: vurgulamak   | alternatives: öne çıkarmak / dikkat çekmek
+  de: hervorheben   | alternatives: betonen / unterstreichen  <- CHECK
+[highlight:best_part] noun · B2
+  gloss: the most interesting or important part of something
+  definition: the most interesting or exciting part of an event or period
+  example: The highlight of our trip was seeing the waterfall.
+  tr: en güzel kısım   | alternatives: en önemli nokta
+  de: Höhepunkt   | alternatives: Highlight  <- CHECK
+[highlight:mark_text] verb · A2
+  gloss: to mark words on paper with a bright colour
+  definition: to mark words on a page with bright color
+  example: Please highlight the new words in your book.
+  tr: işaretlemek   | alternatives: fosforlu kalemle işaretlemek
+  de: markieren   | alternatives: hervorheben  <- CHECK
+
+## WORD: highly
+[highly:very_much] adverb · B1
+  gloss: to a great degree; very
+  definition: to a very great degree
+  example: The new safety rules are highly effective.
+  tr: son derece   | alternatives: oldukça
+  de: sehr   | alternatives: äußerst / in hohem Maße  <- CHECK
+
+## WORD: highway
+[highway:highway] noun · A2
+  gloss: a wide, important road for fast travel between places
+  definition: a wide road built for fast travel between towns
+  example: We drove along the highway for three hours.
+  tr: otoyol
+  de: Autobahn   | alternatives: Schnellstraße  <- CHECK
+
+## WORD: hijack
+[hijack:seize_vehicle] verb · B2
+  gloss: take control of a vehicle or plane by force
+  definition: to take control of a vehicle or aircraft using force
+  example: The news said armed men hijacked a bus yesterday.
+  tr: kaçırmak   | alternatives: zorla ele geçirmek
+  de: entführen   | alternatives: kapern  <- CHECK
+[hijack:seizure_act] noun · B2
+  gloss: the act of illegally taking control of a vehicle
+  definition: the illegal act of taking control of a vehicle by force
+  example: The hijack delayed our flight for several hours.
+  tr: kaçırma   | alternatives: araç kaçırma
+  de: Entführung  <- CHECK
+
+## WORD: hike
+[hike:long_walk] noun · A2
+  gloss: a long walk in the countryside
+  definition: a long walk in the countryside for pleasure
+  example: We went for a hike in the hills last Sunday.
+  tr: doğa yürüyüşü   | alternatives: yürüyüş
+  de: Wanderung  <- CHECK
+[hike:price_increase] noun · B1
+  gloss: a large increase in prices, taxes or wages
+  definition: a large rise in prices, taxes or pay
+  example: The recent hike in bus fares upset many commuters.
+  tr: artış   | alternatives: zam
+  de: Erhöhung   | alternatives: Anstieg  <- CHECK
+
+## WORD: hiking
+[hiking:walking_activity] noun · A2
+  gloss: the activity of taking long walks in the countryside for pleasure
+  definition: the activity of taking long walks in natural areas for pleasure
+  example: We went hiking after breakfast and returned before sunset.
+  tr: doğa yürüyüşü   | alternatives: yürüyüş
+  de: Wandern   | alternatives: Wanderung  <- CHECK
+
+## WORD: hilarious
+[hilarious:very_funny] adjective · B2
+  gloss: extremely funny; making you laugh a lot
+  definition: causing people to laugh very much
+  example: The comedian's hilarious story kept us awake all night.
+  tr: çok komik   | alternatives: kahkahalara boğan
+  de: urkomisch   | alternatives: sehr lustig  <- CHECK
+
+## WORD: hill
+[hill:raised_land] noun · A1
+  gloss: an area of land higher than the ground around it
+  definition: an area of land that rises above the land around it
+  example: We had a picnic on the hill yesterday.
+  tr: tepe
+  de: Hügel  <- CHECK
+[hill:slope] noun · A2
+  gloss: a slope or incline, especially on a road
+  definition: a place where the ground goes up at an angle
+  example: The car slowed down as it climbed the steep hill.
+  tr: yokuş   | alternatives: rampa / eğim
+  de: Steigung   | alternatives: Anstieg  <- CHECK
+
+## WORD: him
+[him:male_person_object] pronoun · A1
+  gloss: the male person mentioned earlier, as an object
+  definition: the boy or man that an action is done to
+  example: I saw him at the bus stop yesterday.
+  tr: onu
+  de: ihn  <- CHECK
+
+## WORD: himself
+[himself:reflexive_male] pronoun · A2
+  gloss: used when a man or boy does something to himself
+  definition: the male person who does an action and is also affected by it
+  example: He cut himself while chopping vegetables.
+  tr: kendini   | alternatives: kendi kendini
+  de: sich  <- CHECK
+[himself:emphatic_male] pronoun · A2
+  gloss: used to emphasize that a particular man does something
+  definition: the man personally, rather than someone else
+  example: The manager himself checked every room before we left.
+  tr: bizzat kendisi   | alternatives: kendisi
+  de: selbst  <- CHECK
+
+## WORD: hinder
+[hinder:obstruct] verb · C1
+  gloss: to make it difficult for something to happen or progress
+  definition: to make an action or process harder to complete
+  example: Heavy traffic can hinder our plans to reach the coast.
+  tr: engellemek   | alternatives: aksatmak
+  de: behindern   | alternatives: erschweren  <- CHECK
+
+## WORD: hinge
+[hinge:door_joint] noun · B1
+  gloss: a metal piece that joins a door or lid and lets it open
+  definition: a metal part that joins a door or lid and lets it swing open
+  example: The old gate was hanging by a single rusty hinge.
+  tr: menteşe
+  de: Scharnier  <- CHECK
+[hinge:depend_on] verb · B2
+  gloss: to depend on something; to be decided by it
+  definition: to depend on something or be decided by it
+  example: The whole plan hinges on whether we get enough money.
+  tr: bağlı olmak   | alternatives: dayanmak
+  de: abhängen  <- CHECK
+
+## WORD: hint
+[hint:clue] noun · B1
+  gloss: a small piece of information that helps you guess something
+  definition: a small piece of information that helps you guess something
+  example: The first letter of the answer is a useful hint.
+  tr: ipucu
+  de: Hinweis   | alternatives: Tipp  <- CHECK
+[hint:suggest_indirectly] verb · B2
+  gloss: to suggest something without saying it directly
+  definition: to make someone think something is true without saying it clearly
+  example: She hinted that the meeting might be canceled tomorrow.
+  tr: ima etmek   | alternatives: üstü kapalı söylemek
+  de: andeuten   | alternatives: anklingen lassen / durchblicken lassen  <- CHECK
+[hint:small_amount] noun · B2
+  gloss: a very small amount of something
+  definition: a very small quantity of something
+  example: There was a hint of lemon in the sauce.
+  tr: eser   | alternatives: iz / azıcık
+  de: Spur   | alternatives: Hauch  <- CHECK
+
+## WORD: hip
+[hip:body_joint] noun · B1
+  gloss: the part of the body where the leg joins the pelvis
+  definition: the joint at the side of your body where your leg begins
+  example: She felt pain in her hip after the long walk.
+  tr: kalça
+  de: Hüfte  <- CHECK
+
+## WORD: hiphop
+[hiphop:subculture] noun · B2
+  gloss: the culture of rap music, graffiti, breakdancing and street fashion
+  definition: a youth culture with rap, graffiti, breakdancing and street fashion
+  example: Local teenagers found community through hiphop dance events.
+  tr: hip hop kültürü
+  de: Hip-Hop   | alternatives: Hip-Hop-Kultur  <- CHECK
+
+## WORD: hire
+[hire:pay_to_use] verb · B1
+  gloss: to pay money to use something for a short time
+  definition: to pay money to use something for a short time
+  example: We decided to hire a car for our weekend trip.
+  tr: kiralamak
+  de: mieten  <- CHECK
+[hire:employ] verb · B1
+  gloss: to give someone a paid job
+  definition: to give someone a job and pay them for their work
+  example: The company decided to hire two new engineers.
+  tr: işe almak
+  de: einstellen   | alternatives: anstellen / beschäftigen  <- CHECK
+
+## WORD: his
+[his:belonging_to_him] determiner · A1
+  gloss: belonging to or associated with a male person or animal
+  definition: belonging to a man or boy
+  example: The boy left his bag by the door.
+  tr: onun
+  de: sein  <- CHECK
+[his:that_thing_of_his] pronoun · A1
+  gloss: the thing that belongs to him
+  definition: the one that belongs to a male person
+  example: This book is not mine; it is his.
+  tr: onunki   | alternatives: onun
+  de: seins  <- CHECK
+
+## WORD: historian
+[historian:studies_past] noun · B1
+  gloss: a person who studies or writes about the past
+  definition: a person who researches and writes about events from earlier times
+  example: The historian found old letters in the town archive.
+  tr: tarihçi
+  de: Historiker   | alternatives: Geschichtswissenschaftler  <- CHECK
+
+## WORD: historic
+[historic:important_in_history] adjective · B1
+  gloss: important in history; likely to be remembered
+  definition: important because it changed what happened later
+  example: The agreement was historic and changed life for many people.
+  tr: tarihî
+  de: historisch   | alternatives: geschichtsträchtig  <- CHECK
+
+## WORD: historical
+[historical:related_to_past] adjective · B1
+  gloss: connected with the past or with the study of the past
+  definition: connected with things that happened a long time ago
+  example: We visited a historical castle during our trip to England.
+  tr: tarihî
+  de: historisch   | alternatives: geschichtlich  <- CHECK
+
+## WORD: historically
+[historically:in_past] adverb · C1
+  gloss: in or connected with the past, over a long time
+  definition: in or connected with the past, over a long period
+  example: Historically, this region has always been a center of trade.
+  tr: tarihsel olarak   | alternatives: tarih boyunca
+  de: historisch   | alternatives: historisch gesehen / geschichtlich  <- CHECK
+
+## WORD: history
+[history:past_events] noun · A1
+  gloss: events of the past, or the study of them
+  definition: everything that happened in the past, or the study of it
+  example: We learn about history at school every week.
+  tr: tarih
+  de: Geschichte  <- CHECK
+[history:personal_record] noun · B1
+  gloss: the record of someone's past actions or background
+  definition: information about a person's past actions or life
+  example: The doctor asked about my family history.
+  tr: geçmiş   | alternatives: öykü
+  de: Vorgeschichte  <- CHECK
+
+## WORD: hit
+[hit:strike] verb · A2
+  gloss: to strike someone or something with force
+  definition: to make forceful contact with someone or something using your hand or an object
+  example: He hit the drum to start the song.
+  tr: vurmak
+  de: schlagen   | alternatives: treffen  <- CHECK
+[hit:collision] verb · A2
+  gloss: to crash into something while moving
+  definition: to move quickly into something and touch it hard
+  example: The ball flew over the wall and hit a car.
+  tr: çarpmak
+  de: aufprallen   | alternatives: treffen / stoßen  <- CHECK
+[hit:popular_success] noun · B1
+  gloss: a thing or person that is very popular or successful
+  definition: a person or thing that is very popular or successful
+  example: Her new song became a big hit last summer.
+  tr: hit   | alternatives: başarı
+  de: Hit   | alternatives: Erfolg / Renner  <- CHECK
+[hit:reach_level] verb · B1
+  gloss: to reach a particular number, level, age, or place
+  definition: to reach a certain amount, age, or point
+  example: Sales finally hit one million dollars last month.
+  tr: ulaşmak   | alternatives: varmak
+  de: erreichen  <- CHECK
+
+## WORD: hobby
+[hobby:leisure_activity] noun · A1
+  gloss: an activity you enjoy doing in your free time
+  definition: an activity you enjoy doing in your free time
+  example: My favorite hobby is taking photos of birds.
+  tr: hobi   | alternatives: uğraş
+  de: Hobby   | alternatives: Freizeitbeschäftigung / Steckenpferd  <- CHECK
+
+## WORD: hockey
+[hockey:team_sport] noun · A2
+  gloss: a team game played with sticks and a ball or puck
+  definition: a team game where players use sticks to hit a ball or hard disk
+  example: We play hockey after school on the frozen rink.
+  tr: hokey
+  de: Hockey  <- CHECK
+
+## WORD: hold
+[hold:grasp_in_hands] verb · A2
+  gloss: to have something in your hands or arms
+  definition: to keep something firmly in your hand or arms
+  example: She held the baby gently in her arms.
+  tr: tutmak
+  de: halten  <- CHECK
+[hold:contain_capacity] verb · A2
+  gloss: to be able to contain a certain amount
+  definition: to have enough room for a particular amount or number
+  example: This bottle holds two liters of water.
+  tr: almak   | alternatives: kapasitesi olmak
+  de: fassen  <- CHECK
+[hold:organize_event] verb · B1
+  gloss: to organize and carry out a meeting or other event
+  definition: to arrange and have a meeting, party, or other event
+  example: The school will hold its annual meeting next Friday.
+  tr: düzenlemek   | alternatives: yapmak / gerçekleştirmek
+  de: abhalten   | alternatives: veranstalten  <- CHECK
+[hold:cargo_space] noun · B2
+  gloss: enclosed space in a ship or aircraft for storing cargo
+  definition: an enclosed area in a ship or plane where goods are stored
+  example: The crew loaded the boxes into the ship's hold before departure.
+  tr: ambar
+  de: Laderaum   | alternatives: Frachtraum  <- CHECK
+
+## WORD: holder
+[holder:container] noun · B1
+  gloss: an object designed to contain, hold, or support something
+  definition: an object used to keep something in place or carry it
+  example: She put the candle in a glass holder.
+  tr: tutacak   | alternatives: tutucu / kap
+  de: Halter   | alternatives: Halterung / Behälter  <- CHECK
+[holder:person_owning] noun · B2
+  gloss: a person who owns or possesses something
+  definition: a person who owns or has the legal rights to something
+  example: The holder of this ticket may enter through the north gate.
+  tr: sahip   | alternatives: hamil
+  de: Inhaber   | alternatives: Besitzer  <- CHECK
+
+## WORD: hole
+[hole:opening_gap] noun · A1
+  gloss: an opening or empty space in something
+  definition: an empty space or opening in something
+  example: There is a hole in my sock.
+  tr: delik
+  de: Loch  <- CHECK
+[hole:animal_burrow] noun · A2
+  gloss: the home of a small animal dug in the ground
+  definition: a place under the ground where a small animal lives
+  example: The rabbit disappeared into its hole when we came near.
+  tr: yuva   | alternatives: in
+  de: Bau   | alternatives: Höhle  <- CHECK
+
+## WORD: holiday
+[holiday:time_off] noun · A1
+  gloss: a period when you do not work or study, often for travel or rest
+  definition: a time when you rest and do not work or study
+  example: We are going on holiday to the beach next week.
+  tr: tatil   | alternatives: izin
+  de: Urlaub   | alternatives: Ferien  <- CHECK
+[holiday:public_celebration_day] noun · A2
+  gloss: an official day when people celebrate or remember an important event
+  definition: an official day when people celebrate or remember something important
+  example: The shops are closed because today is a public holiday.
+  tr: resmî tatil   | alternatives: tatil
+  de: Feiertag  <- CHECK
+
+## WORD: hollow
+[hollow:empty_inside] adjective · B2
+  gloss: having an empty space inside, not solid
+  definition: having an empty space inside rather than being solid
+  example: The hollow tree trunk provided shelter for small animals.
+  tr: içi boş   | alternatives: oyuk
+  de: hohl  <- CHECK
+[hollow:without_meaning] adjective · B2
+  gloss: without real meaning, value or sincerity
+  definition: lacking real meaning, worth, or honest feeling
+  example: His apology sounded hollow after he ignored her calls.
+  tr: içi boş   | alternatives: samimiyetsiz
+  de: hohl   | alternatives: leer  <- CHECK
+
+## WORD: holocaust
+[holocaust:the_nazi_genocide] noun · B2
+  gloss: the Nazi killing of Jews and others in World War II
+  definition: the mass murder of Jewish people and others by Nazi Germany during World War II
+  example: Our history class studied the Holocaust last week.
+  tr: Holokost   | alternatives: soykırım
+  de: Holocaust  <- CHECK
+
+## WORD: holy
+[holy:sacred] adjective · B1
+  gloss: connected with God or religion; sacred
+  definition: connected with God or religious worship
+  example: They visited the holy site during their trip.
+  tr: kutsal
+  de: heilig   | alternatives: sakral  <- CHECK
+[holy:devout] adjective · B2
+  gloss: living a religious and morally good life
+  definition: living a deeply religious life and always trying to do good
+  example: The old monk was a holy man who helped everyone.
+  tr: dindar   | alternatives: sofu / takva sahibi
+  de: fromm   | alternatives: gottesfürchtig  <- CHECK
+
+## WORD: home
+[home:place_where_you_live] noun · A1
+  gloss: the place where you live
+  definition: the place where you live
+  example: We painted the front door of our home.
+  tr: ev
+  de: Zuhause   | alternatives: Heim  <- CHECK
+[home:toward_ones_residence] adverb · A2
+  gloss: to or at the place where you live
+  definition: back to your own place after being somewhere else
+  example: We got home late after the concert.
+  tr: eve
+  de: nach Hause   | alternatives: heim  <- CHECK
+
+## WORD: homeland
+[homeland:native_country] noun · B2
+  gloss: the country where a person was born or belongs
+  definition: the country where someone was born or feels they belong
+  example: After years abroad, she returned to her homeland for a visit.
+  tr: memleket   | alternatives: vatan
+  de: Heimatland   | alternatives: Heimat  <- CHECK
+[homeland:ethnic_homeland] noun · C1
+  gloss: an area historically associated with a particular people
+  definition: an area long linked to a particular group of people
+  example: The community still considers the mountain valley its ancestral homeland.
+  tr: anavatan   | alternatives: yurt
+  de: Heimatland   | alternatives: Stammland  <- CHECK
+
+## WORD: homeless
+[homeless:without_home] adjective · B1
+  gloss: having no place to live
+  definition: having no place to live and sleep
+  example: The city opened a center for homeless people last winter.
+  tr: evsiz
+  de: obdachlos  <- CHECK
+
+## WORD: homemade
+[homemade:made_at_home] adjective · B1
+  gloss: made at home, not bought from a shop or factory
+  definition: prepared in someone's house, not bought from a store or factory
+  example: She brought homemade cookies to the office meeting.
+  tr: ev yapımı
+  de: selbstgemacht   | alternatives: hausgemacht  <- CHECK
+
+## WORD: hometown
+[hometown:place_where_raised] noun · A1
+  gloss: the town where you were born or grew up
+  definition: the town where you were born or spent your childhood
+  example: I visit my hometown every summer.
+  tr: memleket
+  de: Heimatstadt  <- CHECK
+
+## WORD: homeward
+[homeward:toward_home] adjective · B2
+  gloss: directed or going towards home
+  definition: going or directed towards the place where you live
+  example: The homeward journey took longer because of heavy traffic.
+  tr: eve doğru   | alternatives: eve dönüş
+  de: heimwärts   | alternatives: nach Hause  <- CHECK
+
+## WORD: homework
+[homework:school_homework] noun · A1
+  gloss: school work that students are expected to complete outside class
+  definition: school tasks students are expected to do after lessons
+  example: I finished my homework before dinner.
+  tr: ödev
+  de: Hausaufgaben  <- CHECK
+
+## WORD: homicide
+[homicide:killing_of_person] noun · C1
+  gloss: the crime of killing a person
+  definition: a serious crime in which one person causes another's death
+  example: Police are investigating the homicide reported near the station.
+  tr: cinayet
+  de: Tötungsdelikt   | alternatives: Totschlag  <- CHECK
+
+## WORD: homosexual
+[homosexual:attracted_to_same_sex] adjective · C1
+  gloss: sexually or romantically attracted to people of the same sex
+  definition: romantically or sexually attracted to people of the same sex
+  example: The novel tells the story of a homosexual man in the 1950s.
+  tr: eşcinsel   | alternatives: homoseksüel
+  de: homosexuell  <- CHECK
+
+## WORD: homosexuality
+[homosexuality:same_sex_attraction] noun · C1
+  gloss: sexual attraction between people of the same sex
+  definition: a romantic or physical interest in people of one's own sex
+  example: The report discusses homosexuality in several different cultures.
+  tr: eşcinsellik
+  de: Homosexualität  <- CHECK
+
+## WORD: honest
+[honest:truthful] adjective · B1
+  gloss: telling the truth and not deceiving people
+  definition: not lying or hiding the truth from others
+  example: She was honest about breaking the vase.
+  tr: dürüst   | alternatives: doğru sözlü / açık sözlü
+  de: ehrlich   | alternatives: aufrichtig / wahrheitsgemäß  <- CHECK
+[honest:sincere] adjective · B2
+  gloss: genuine and sincere, not pretending
+  definition: showing your real feelings rather than pretending
+  example: Her honest enthusiasm made the whole team smile.
+  tr: içten   | alternatives: samimi
+  de: aufrichtig   | alternatives: ehrlich / echt  <- CHECK
+
+## WORD: honestly
+[honestly:truthfully] adverb · B1
+  gloss: in a truthful, sincere way; really
+  definition: in a way that is true and sincere
+  example: I honestly told her that I had lost the money.
+  tr: dürüstçe
+  de: ehrlich   | alternatives: aufrichtig  <- CHECK
+[honestly:emphasis_truth] adverb · B1
+  gloss: used to stress that a statement is true
+  definition: used to say that what you are saying is true
+  example: I honestly do not know where your keys are.
+  tr: gerçekten
+  de: wirklich   | alternatives: ehrlich  <- CHECK
+
+## WORD: honesty
+[honesty:truthfulness] noun · B1
+  gloss: the quality of being truthful and not deceiving people
+  definition: telling what is true and not trying to mislead people
+  example: Her honesty helped the team solve the problem.
+  tr: dürüstlük   | alternatives: doğruluk
+  de: Ehrlichkeit   | alternatives: Aufrichtigkeit  <- CHECK
+
+## WORD: honey
+[honey:sweet_food] noun · A2
+  gloss: a sweet sticky food made by bees
+  definition: a sweet sticky food that bees make
+  example: She put honey in her tea instead of sugar.
+  tr: bal
+  de: Honig  <- CHECK
+[honey:term_of_endearment] noun · B1
+  gloss: a loving name you call someone you love
+  definition: a loving name used when speaking to someone close to you
+  example: Honey, could you help me carry these bags?
+  tr: canım   | alternatives: tatlım / sevgilim
+  de: Schatz   | alternatives: Liebling / Süße  <- CHECK
+
+## WORD: honeymoon
+[honeymoon:holiday_after_wedding] noun · B1
+  gloss: a holiday taken by a couple just after their wedding
+  definition: a holiday taken by a couple right after they get married
+  example: They spent their honeymoon on a quiet island in Greece.
+  tr: balayı
+  de: Flitterwochen  <- CHECK
+
+## WORD: honor
+[honor:respect_esteem] noun · A2
+  gloss: great respect, admiration, or special recognition given to someone
+  definition: great respect, or a special award given to show it
+  example: She felt proud when the town gave her this honor.
+  tr: onur   | alternatives: şeref
+  de: Ehre   | alternatives: Anerkennung  <- CHECK
+[honor:show_respect] verb · B2
+  gloss: to show respect for or give recognition to someone or something
+  definition: to show deep respect for someone or recognize their achievements
+  example: The school will honor her at Friday’s assembly.
+  tr: onurlandırmak   | alternatives: saygı göstermek
+  de: ehren   | alternatives: würdigen  <- CHECK
+[honor:moral_integrity] noun · B1
+  gloss: strong moral principles and good behaviour
+  definition: the quality of always doing what is right and good
+  example: She acted with honor and told the truth about the money.
+  tr: onur   | alternatives: şeref
+  de: Integrität   | alternatives: Anstand / Ehre  <- CHECK
+[honor:fulfill] verb · B2
+  gloss: to do what an agreement or promise requires
+  definition: to do what you have agreed or promised to do
+  example: The company agreed to honor the refund policy.
+  tr: yerine getirmek   | alternatives: uygulamak / riayet etmek
+  de: einhalten   | alternatives: erfüllen / befolgen  <- CHECK
+
+## WORD: honorable
+[honorable:morally_good] adjective · B2
+  gloss: deserving respect because you act morally and honestly
+  definition: acting fairly and truthfully in a way that earns people's respect
+  example: She made an honorable choice, even when nobody was watching.
+  tr: dürüst   | alternatives: onurlu / şerefli
+  de: ehrenhaft   | alternatives: anständig  <- CHECK
+[honorable:worthy_of_respect] adjective · B2
+  gloss: deserving honour or recognition for an achievement
+  definition: deserving respect or praise because of something you have achieved
+  example: She retired after a long and honorable career as a nurse.
+  tr: takdire değer   | alternatives: övgüye değer / takdire şayan
+  de: ehrenvoll   | alternatives: verdienstvoll  <- CHECK
+
+## WORD: hood
+[hood:head_covering] noun · B1
+  gloss: a part of a coat or jacket that covers the head
+  definition: a piece of clothing attached to a coat that goes over your head
+  example: I pulled my hood up when the rain started.
+  tr: kapüşon
+  de: Kapuze  <- CHECK
+[hood:car_engine_cover] noun · B2
+  gloss: the metal cover over a car's engine
+  definition: the hinged metal part at the front of a car that covers its engine
+  example: Smoke rose when she lifted the hood to check the engine.
+  tr: kaput
+  de: Motorhaube  <- CHECK
+
+## WORD: hook
+[hook:curved_hook] noun · A2
+  gloss: a curved object used to catch or hang things
+  definition: a curved piece of metal or plastic for hanging or catching things
+  example: She hung her coat on the hook by the door.
+  tr: kanca
+  de: Haken  <- CHECK
+[hook:catch_or_attach_with_hook] verb · B1
+  gloss: to catch or fasten something using a hook
+  definition: to catch or fasten something using a curved piece of metal
+  example: He hooked the rope onto the back of the truck.
+  tr: takmak   | alternatives: kancayla takmak
+  de: einhaken  <- CHECK
+[hook:attract_attention] verb · B2
+  gloss: to attract and hold someone's interest or attention
+  definition: to make someone interested enough to keep watching, reading, or listening
+  example: The opening scene hooked viewers from the very first minute.
+  tr: cezbetmek   | alternatives: ilgisini çekmek / sarmak
+  de: fesseln   | alternatives: packen  <- CHECK
+
+## WORD: hop
+[hop:jump_on_one_leg] noun · B1
+  gloss: a short jump, especially on one leg
+  definition: a brief leap, often made using just one leg
+  example: He lost his balance during the final hop.
+  tr: sıçrayış   | alternatives: sıçrama
+  de: Hüpfer   | alternatives: Sprung  <- CHECK
+[hop:beer_plant] noun · B2
+  gloss: a plant whose flowers are used to flavor beer
+  definition: a climbing plant whose flowers give beer its bitter taste
+  example: Farmers in this region grow hops for the local brewery.
+  tr: şerbetçiotu
+  de: Hopfen  <- CHECK
+
+## WORD: hope
+[hope:feeling_of_expectation] noun · A1
+  gloss: the feeling that something good will happen
+  definition: a good feeling that something nice will happen
+  example: I have hope that my team will win.
+  tr: umut   | alternatives: ümit
+  de: Hoffnung  <- CHECK
+[hope:wish_for_future] verb · B1
+  gloss: to want and expect something good to happen
+  definition: to want something good to happen and think it may happen
+  example: I hope the weather stays sunny for our picnic.
+  tr: ummak
+  de: hoffen  <- CHECK
+
+## WORD: hopeful
+[hopeful:optimistic] adjective · B1
+  gloss: believing that something good will happen
+  definition: feeling that a good result will happen
+  example: She remains hopeful about finding a new job soon.
+  tr: umutlu   | alternatives: iyimser
+  de: hoffnungsvoll   | alternatives: optimistisch / zuversichtlich  <- CHECK
+[hopeful:promising] adjective · B2
+  gloss: showing signs of future success
+  definition: showing signs that success or good results may come
+  example: The first sales figures look hopeful, so we may expand.
+  tr: umut verici   | alternatives: ümit verici
+  de: vielversprechend  <- CHECK
+
+## WORD: hopefully
+[hopefully:it_is_hoped] adverb · B1
+  gloss: used to say that you hope something will happen
+  definition: used to say that you want something good to happen and think it may happen
+  example: Hopefully, the rain will stop before we leave.
+  tr: umarım   | alternatives: inşallah
+  de: hoffentlich  <- CHECK
+[hopefully:in_hopeful_way] adverb · B2
+  gloss: in a way that shows hope
+  definition: in a positive way, expecting a good result
+  example: He looked hopefully at the clear skies before the picnic.
+  tr: umutla
+  de: hoffnungsvoll  <- CHECK
+
+## WORD: hopeless
+[hopeless:without_hope] adjective · B1
+  gloss: feeling no hope; having no hope for the future
+  definition: feeling that nothing good will ever happen
+  example: After losing his job, he felt completely hopeless about the future.
+  tr: umutsuz   | alternatives: ümitsiz
+  de: hoffnungslos  <- CHECK
+[hopeless:impossible_to_solve] adjective · B1
+  gloss: impossible to solve, improve, or deal with
+  definition: impossible to solve, improve, or deal with
+  example: The city's traffic problem seems hopeless without new ideas.
+  tr: çözümsüz   | alternatives: umutsuz
+  de: aussichtslos   | alternatives: unlösbar  <- CHECK
+[hopeless:very_bad] adjective · B1
+  gloss: extremely bad or of very low quality
+  definition: extremely bad or of very low quality
+  example: The food at that cheap restaurant was hopeless.
+  tr: berbat
+  de: miserabel   | alternatives: schrecklich  <- CHECK
+
+## WORD: horizon
+[horizon:horizon_line] noun · B1
+  gloss: the line where the earth or sea seems to meet the sky
+  definition: the far line where land or sea appears to touch the sky
+  example: We watched the sun disappear below the horizon.
+  tr: ufuk   | alternatives: ufuk çizgisi
+  de: Horizont  <- CHECK
+
+## WORD: horizontal
+[horizontal:flat_sideways] adjective · B1
+  gloss: flat and going from side to side, not up and down
+  definition: level and extending from one side to the other, not upward
+  example: Draw a horizontal line across the top of the page.
+  tr: yatay
+  de: waagerecht   | alternatives: horizontal  <- CHECK
+
+## WORD: hormone
+[hormone:body_chemical] noun · C1
+  gloss: a chemical in the body that controls growth and other functions
+  definition: a substance made by the body that sends messages and affects how organs work
+  example: The doctor checked my hormone levels after the test.
+  tr: hormon
+  de: Hormon  <- CHECK
+
+## WORD: horn
+[horn:animal_head_part] noun · B1
+  gloss: a hard pointed growth on the head of some animals
+  definition: a hard pointed growth on the head of some animals
+  example: The bull lowered its head and showed its sharp horns.
+  tr: boynuz
+  de: Horn  <- CHECK
+[horn:car_sound_device] noun · A2
+  gloss: a device on a vehicle that makes a loud warning sound
+  definition: a vehicle part that makes a loud sound to warn people
+  example: The driver sounded the horn to warn the cyclist.
+  tr: korna
+  de: Hupe  <- CHECK
+[horn:musical_instrument] noun · B1
+  gloss: a brass musical instrument played by blowing into it
+  definition: a brass instrument played by blowing into it
+  example: She plays the horn in the school orchestra.
+  tr: korno
+  de: Horn   | alternatives: Blasinstrument  <- CHECK
+
+## WORD: horrible
+[horrible:very_unpleasant] adjective · B1
+  gloss: extremely unpleasant or bad
+  definition: extremely unpleasant or very bad
+  example: The traffic was horrible, so we arrived late.
+  tr: berbat   | alternatives: korkunç / çok kötü
+  de: schrecklich   | alternatives: furchtbar  <- CHECK
+[horrible:causing_fear] adjective · B2
+  gloss: shocking and frightening
+  definition: so shocking and frightening that it makes you feel afraid
+  example: The horrible scream in the dark made everyone run away.
+  tr: korkunç   | alternatives: ürkütücü / dehşet verici
+  de: schrecklich   | alternatives: entsetzlich  <- CHECK
+
+## WORD: horrify
+[horrify:cause_fear] verb · B1
+  gloss: to make someone feel very shocked and frightened
+  definition: to make someone feel very shocked and frightened
+  example: The terrible news about the accident horrified everyone in the town.
+  tr: dehşete düşürmek   | alternatives: korkutmak
+  de: entsetzen   | alternatives: erschrecken / schockieren  <- CHECK
+
+## WORD: horror
+[horror:fear_genre] noun · B2
+  gloss: a strong feeling of fear or shock
+  definition: a feeling of great fear or shock
+  example: She watched in horror as the fire spread.
+  tr: dehşet   | alternatives: korku
+  de: Entsetzen   | alternatives: Schrecken / Grauen  <- CHECK
+[horror:film_genre] noun · A2
+  gloss: a film or story meant to frighten people
+  definition: a film or story that makes people feel very afraid
+  example: My brother loves horror, but I prefer comedies.
+  tr: korku   | alternatives: korku filmi
+  de: Horror   | alternatives: Horrorfilm  <- CHECK
+
+## WORD: horse
+[horse:animal] noun · A1
+  gloss: a large animal that people ride
+  definition: a big animal with four legs that people ride
+  example: She rides her horse every morning before school.
+  tr: at
+  de: Pferd  <- CHECK
+
+## WORD: horseback
+[horseback:on_horse] noun · B1
+  gloss: on the back of a horse
+  definition: riding while seated on an animal’s back
+  example: They explored the ranch on horseback all afternoon.
+  tr: at sırtında   | alternatives: at üstünde
+  de: zu Pferd  <- CHECK
+
+## WORD: hose
+[hose:water_pipe] noun · A2
+  gloss: a long flexible tube used to carry water
+  definition: a long soft tube that carries water
+  example: Dad used the hose to water the garden.
+  tr: hortum
+  de: Schlauch  <- CHECK
+[hose:spray_with_water] verb · B1
+  gloss: to wash or spray something with a hose
+  definition: to wash something by sending water over it from a long tube
+  example: After the game, I hosed the muddy boots in the yard.
+  tr: hortumla yıkamak   | alternatives: hortumla sulamak
+  de: abspritzen  <- CHECK
+
+## WORD: hospice
+[hospice:palliative_care_facility] noun · B2
+  gloss: a place caring for people nearing the end of life
+  definition: a place where dying people are cared for in comfort
+  example: Her grandfather spent his final weeks in a hospice.
+  tr: palyatif bakım merkezi   | alternatives: hospis
+  de: Hospiz  <- CHECK
+
+## WORD: hospitable
+[hospitable:welcoming_guests] adjective · B2
+  gloss: friendly and generous to guests or visitors
+  definition: friendly and generous to people who visit your home
+  example: They were hospitable, offering us tea after the long journey.
+  tr: misafirperver
+  de: gastfreundlich  <- CHECK
+[hospitable:favorable_conditions] adjective · B2
+  gloss: pleasant and suitable for living or growing
+  definition: having conditions that are pleasant and good for living or growing
+  example: The warm, wet climate is hospitable to many kinds of plants.
+  tr: elverişli   | alternatives: uygun
+  de: lebensfreundlich   | alternatives: günstig  <- CHECK
+
+## WORD: hospital
+[hospital:medical_building] noun · A1
+  gloss: a place where sick or injured people receive medical care
+  definition: a place where doctors and nurses care for sick people
+  example: My sister works as a nurse in a big hospital.
+  tr: hastane
+  de: Krankenhaus   | alternatives: Klinik  <- CHECK
+
+## WORD: hospitality
+[hospitality:welcoming_guests] noun · B2
+  gloss: friendly treatment of guests or visitors
+  definition: friendly and generous treatment of guests or visitors
+  example: Thank you for your hospitality during our stay in your city.
+  tr: konukseverlik   | alternatives: misafirperverlik
+  de: Gastfreundschaft  <- CHECK
+[hospitality:hotel_industry] noun · B2
+  gloss: the business of hotels, restaurants and tourism
+  definition: the business of providing places to stay, meals, and travel services
+  example: She hopes to build a career in hospitality after college.
+  tr: konaklama sektörü   | alternatives: konaklama
+  de: Gastgewerbe   | alternatives: Hotellerie  <- CHECK
+
+## WORD: hospitalize
+[hospitalize:admit_to_hospital] verb · B2
+  gloss: to send someone to a hospital for treatment
+  definition: to send someone to a medical center for care
+  example: The doctors had to hospitalize him after the accident.
+  tr: hastaneye yatırmak   | alternatives: hastaneye kaldırmak
+  de: ins Krankenhaus einweisen   | alternatives: einweisen  <- CHECK
+
+## WORD: host
+[host:person_receiving_guests] noun · A2
+  gloss: a person who invites guests or organizes an event
+  definition: a person who welcomes visitors or arranges a party or event
+  example: Our host showed us where to sit at dinner.
+  tr: ev sahibi
+  de: Gastgeber   | alternatives: Gastgeberin  <- CHECK
+[host:tv_presenter] noun · A2
+  gloss: a person who presents a television or radio program
+  definition: a person who introduces a television or radio show
+  example: The host welcomed the guests and started the show.
+  tr: sunucu
+  de: Moderator  <- CHECK
+[host:organism] noun · B2
+  gloss: a plant or animal that a parasite lives on
+  definition: a plant or animal on which another living thing feeds and lives
+  example: The parasite cannot survive long without a suitable host.
+  tr: konak   | alternatives: konakçı
+  de: Wirt  <- CHECK
+
+## WORD: hostage
+[hostage:captive_person] noun · B2
+  gloss: a person held prisoner until demands are met
+  definition: a prisoner kept until certain demands are agreed to
+  example: The bank robbers kept a guard as a hostage for two hours.
+  tr: rehine   | alternatives: tutsak
+  de: Geisel  <- CHECK
+
+## WORD: hostel
+[hostel:cheap_lodging] noun · B1
+  gloss: a cheap place for travellers to stay, often sharing rooms and facilities
+  definition: a cheap place where travelers sleep, often sharing rooms
+  example: We stayed in a hostel near the station for two nights.
+  tr: hostel   | alternatives: pansiyon
+  de: Herberge   | alternatives: Jugendherberge  <- CHECK
+[hostel:student_residence] noun · B1
+  gloss: a building where students live during their studies
+  definition: a building where students live while they are studying
+  example: She moved into the hostel near her university last month.
+  tr: öğrenci yurdu   | alternatives: yurt
+  de: Studentenwohnheim   | alternatives: Wohnheim  <- CHECK
+
+## WORD: hostile
+[hostile:unfriendly] adjective · C1
+  gloss: unfriendly and showing opposition or dislike
+  definition: showing dislike for someone through angry or cold behavior
+  example: The exchange became hostile after the manager rejected their offer.
+  tr: düşmanca
+  de: feindselig   | alternatives: unfreundlich / ablehnend  <- CHECK
+[hostile:opposed_to_idea] adjective · C1
+  gloss: strongly opposed to an idea or plan
+  definition: strongly against a proposed idea or plan
+  example: Several members were hostile to the proposal during the meeting.
+  tr: karşı
+  de: ablehnend  <- CHECK
+[hostile:harsh_conditions] adjective · C1
+  gloss: difficult and unpleasant to live in or deal with
+  definition: extremely difficult and unpleasant to live in or deal with
+  example: The explorers struggled through the hostile desert for many days.
+  tr: çetin   | alternatives: zorlu / elverişsiz
+  de: unwirtlich   | alternatives: feindlich / lebensfeindlich  <- CHECK
+
+## WORD: hostility
+[hostility:unfriendly_feeling] noun · C1
+  gloss: unfriendly or angry feelings towards someone
+  definition: strong unfriendly or angry feelings towards another person
+  example: There was open hostility between the two neighbors after the argument.
+  tr: düşmanlık   | alternatives: husumet
+  de: Feindseligkeit  <- CHECK
+[hostility:acts_of_war] noun · C1
+  gloss: acts of fighting or war between enemies
+  definition: acts of fighting between opposing countries or groups
+  example: The ceasefire ended months of hostility along the border.
+  tr: çatışma   | alternatives: savaş
+  de: Feindseligkeiten   | alternatives: Kampfhandlungen  <- CHECK
+
+## WORD: hot
+[hot:high_temperature] adjective · A1
+  gloss: having a high temperature; not cold
+  definition: having a high temperature; very warm
+  example: The soup is hot, so let it cool.
+  tr: sıcak
+  de: heiß   | alternatives: warm  <- CHECK
+[hot:spicy] adjective · A2
+  gloss: having a strong, burning taste from spices
+  definition: having a strong, burning taste because of spices
+  example: This curry is too hot for me to eat.
+  tr: acı   | alternatives: yakıcı
+  de: scharf  <- CHECK
+[hot:popular_current] adjective · B2
+  gloss: currently popular, exciting, or attracting a lot of interest
+  definition: currently attracting a lot of attention or interest
+  example: This new app is hot among college students.
+  tr: popüler   | alternatives: gözde / moda
+  de: angesagt   | alternatives: beliebt / gefragt  <- CHECK
+
+## WORD: hotel
+[hotel:hotel_accommodation] noun · A1
+  gloss: a place where travelers pay to stay overnight
+  definition: a building where you pay to sleep when you travel
+  example: We stayed in a small hotel near the beach.
+  tr: otel
+  de: Hotel  <- CHECK
+
+## WORD: hour
+[hour:sixty_minutes] noun · A1
+  gloss: a period of sixty minutes
+  definition: a period of time that lasts sixty minutes
+  example: The film lasted for one hour and thirty minutes.
+  tr: saat
+  de: Stunde  <- CHECK
+[hour:point_in_time] noun · B1
+  gloss: a particular point or period of time
+  definition: a particular time of day when something happens
+  example: Who would call me at this hour of the night?
+  tr: saat   | alternatives: vakit / zaman
+  de: Zeit   | alternatives: Zeitpunkt  <- CHECK
+
+## WORD: hourly
+[hourly:every_hour] adjective · B2
+  gloss: happening once every hour
+  definition: happening at sixty-minute intervals
+  example: The hourly train leaves just after noon.
+  tr: saatte bir   | alternatives: her saat / saatlik
+  de: stündlich  <- CHECK
+[hourly:paid_per_hour] adjective · B2
+  gloss: calculated or paid by the hour
+  definition: paid according to the time spent working
+  example: The café offers hourly pay to its weekend staff.
+  tr: saatlik   | alternatives: saat başı
+  de: stundenweise   | alternatives: auf Stundenbasis / pro Stunde  <- CHECK
+
+## WORD: house
+[house:building_home] noun · A1
+  gloss: a building where people live
+  definition: a building where people live
+  example: We moved into a new house last week.
+  tr: ev
+  de: Haus  <- CHECK
+[house:legislative_body] noun · B1
+  gloss: a group of people who meet to make laws
+  definition: a group of elected people who discuss and pass laws
+  example: The House voted on the new education bill yesterday.
+  tr: meclis   | alternatives: parlamento
+  de: Parlament   | alternatives: Kammer  <- CHECK
+[house:family_lineage] noun · B2
+  gloss: a family, especially one with a royal or noble history
+  definition: a family with a shared history, especially one with royal or noble ancestors
+  example: The royal house ruled the region for several centuries.
+  tr: hanedan   | alternatives: sülale
+  de: Haus   | alternatives: Geschlecht / Dynastie  <- CHECK
+
+## WORD: household
+[household:people_in_home] noun · B1
+  gloss: all the people living together in one house
+  definition: all the people who live together in one home
+  example: Our household eats dinner together most evenings.
+  tr: hane halkı   | alternatives: hane / ev halkı
+  de: Haushalt  <- CHECK
+
+## WORD: housekeeper
+[housekeeper:domestic_worker] noun · B2
+  gloss: a person employed to clean and look after a house or hotel
+  definition: a person paid to clean and care for a home or hotel
+  example: The housekeeper will prepare our room before we arrive.
+  tr: temizlik görevlisi   | alternatives: hizmetçi
+  de: Haushälterin  <- CHECK
+
+## WORD: housewife
+[housewife:homemaker] noun · B2
+  gloss: a married woman whose main work is caring for her home and family
+  definition: a married woman who mainly cares for her family and manages daily tasks at home
+  example: She became a housewife after her second child was born.
+  tr: ev kadını   | alternatives: ev hanımı
+  de: Hausfrau  <- CHECK
+
+## WORD: housework
+[housework:domestic_chores] noun · B1
+  gloss: the cleaning, cooking and other jobs done in a home
+  definition: the cleaning, cooking and other jobs done in a home
+  example: We share the housework so neither of us gets too tired.
+  tr: ev işleri   | alternatives: ev işi
+  de: Hausarbeit  <- CHECK
+
+## WORD: housing
+[housing:accommodation] noun · B2
+  gloss: houses and other places where people live, considered collectively
+  definition: buildings where people live, seen as a group
+  example: The city needs more affordable housing for young families.
+  tr: konut   | alternatives: barınma
+  de: Wohnraum   | alternatives: Wohnungen / Unterkünfte  <- CHECK
+
+## WORD: hover
+[hover:float_in_air] verb · B2
+  gloss: to remain in the air without moving much, or float just above something
+  definition: to stay in the air without moving much, or float just above something
+  example: The helicopter hovered above the crowd for several minutes.
+  tr: havada asılı kalmak   | alternatives: süzülmek / havada durmak
+  de: schweben  <- CHECK
+[hover:wait_nearby] verb · B2
+  gloss: to stay close to someone or something, often waiting or watching
+  definition: to remain close to someone or something, often while waiting or watching
+  example: Several reporters hovered near the entrance after the meeting.
+  tr: etrafında dolanmak   | alternatives: dolanmak
+  de: herumstehen   | alternatives: sich herumdrücken / sich aufhalten  <- CHECK
+[hover:remain_near_level] verb · B2
+  gloss: to stay near a particular amount, level, or value
+  definition: to stay close to a certain number or level
+  example: Prices have hovered around fifty dollars all month.
+  tr: seyretmek
+  de: liegen   | alternatives: schwanken / sich bewegen  <- CHECK
+
+## WORD: how
+[how:in_what_way] adverb · A1
+  gloss: in what way or manner; by what means
+  definition: in what way or by what means
+  example: How do you make this soup taste so good?
+  tr: nasıl
+  de: wie  <- CHECK
+[how:degree_extent] adverb · A1
+  gloss: used before adjectives to ask about or show degree
+  definition: used before an adjective to ask about the degree of something
+  example: How tall is your brother now?
+  tr: ne kadar
+  de: wie  <- CHECK
+
+## WORD: however
+[however:nevertheless] adverb · A2
+  gloss: despite what has just been said; but
+  definition: used to add a fact that is surprising after what you said
+  example: It was raining; however, we still went for a walk.
+  tr: yine de   | alternatives: ancak
+  de: trotzdem   | alternatives: jedoch / dennoch  <- CHECK
+[however:in_whatever_way] adverb · B2
+  gloss: in whatever way or to whatever degree
+  definition: in any way at all, no matter how
+  example: However you cook the fish, it will taste good.
+  tr: nasıl ...-sa
+  de: wie auch immer   | alternatives: egal wie  <- CHECK
+
+## WORD: howl
+[howl:long_loud_cry] verb · B1
+  gloss: to make a long, loud cry, as an animal or person may
+  definition: to make a long, loud sound like a cry
+  example: We heard the dog howl during the storm last night.
+  tr: ulumak
+  de: heulen   | alternatives: jaulen  <- CHECK
+[howl:loud_cry_sound] noun · B1
+  gloss: a long, loud cry made by an animal or person
+  definition: a long, loud sound made by an animal or person
+  example: We heard a howl outside during the storm.
+  tr: uluma
+  de: Heulen   | alternatives: Geheul  <- CHECK
+[howl:cry_or_laugh_loudly] verb · B2
+  gloss: to shout, cry, or laugh very loudly
+  definition: to make a very loud sound while crying or laughing
+  example: The audience howled when the comedian slipped onstage.
+  tr: kahkaha atmak   | alternatives: kahkahalarla gülmek
+  de: brüllen   | alternatives: johlen  <- CHECK
+
+## WORD: hub
+[hub:central_hub] noun · B2
+  gloss: a central place where activity, transport, or connections come together
+  definition: a central place where people, vehicles, or activities come together
+  example: The airport is a major hub for flights across Asia.
+  tr: merkez
+  de: Drehkreuz   | alternatives: Zentrum / Knotenpunkt  <- CHECK
+[hub:device_connecting] noun · C1
+  gloss: a device that connects several computers or cables together
+  definition: a device that lets several computers or cables connect to one another
+  example: The technician plugged the network cables into the hub.
+  tr: dağıtıcı   | alternatives: hub
+  de: Hub   | alternatives: Verteiler  <- CHECK
+
+## WORD: hug
+[hug:embrace] verb · A2
+  gloss: to put your arms around someone to show affection
+  definition: to put your arms around someone to show love or care
+  example: She hugged her friend before saying goodbye.
+  tr: sarılmak
+  de: umarmen  <- CHECK
+[hug:embrace_noun] noun · A2
+  gloss: an act of putting your arms around someone
+  definition: a way of showing affection by holding someone close in your arms
+  example: She gave her brother a hug before he left.
+  tr: sarılma   | alternatives: kucaklama
+  de: Umarmung  <- CHECK
+
+## WORD: huge
+[huge:very_large] adjective · B1
+  gloss: extremely large in size or amount
+  definition: extremely large in size or amount
+  example: They live in a huge house with ten bedrooms.
+  tr: kocaman   | alternatives: devasa / çok büyük
+  de: riesig   | alternatives: gewaltig  <- CHECK
+[huge:very_great] adjective · B1
+  gloss: extremely great in importance or degree
+  definition: extremely important or strong in effect or degree
+  example: The new law had a huge effect on local businesses.
+  tr: büyük   | alternatives: muazzam
+  de: enorm   | alternatives: gewaltig / riesig  <- CHECK
+
+## WORD: hugely
+[hugely:very_much] adverb · B2
+  gloss: to a very great degree; extremely
+  definition: by a very large amount or to a great extent
+  example: The new policy hugely improved safety at work.
+  tr: büyük ölçüde   | alternatives: son derece
+  de: enorm   | alternatives: sehr  <- CHECK
+
+## WORD: hull
+[hull:ship_body] noun · C1
+  gloss: the main body of a ship or boat
+  definition: the outer body of a ship or boat, which keeps water out
+  example: The divers found several shells stuck to the hull.
+  tr: gövde   | alternatives: gemi gövdesi / tekne gövdesi
+  de: Rumpf  <- CHECK
+
+## WORD: hum
+[hum:hum_a_tune] verb · B1
+  gloss: to sing a tune with closed lips, without words
+  definition: to sing a melody with your lips closed and no words
+  example: She hummed softly while washing the dishes.
+  tr: mırıldanmak
+  de: summen   | alternatives: brummen  <- CHECK
+[hum:make_a_low_continuous_sound] verb · B1
+  gloss: to make a low, steady continuous sound
+  definition: to make a quiet, steady sound that continues
+  example: The old fridge hummed all night in the kitchen.
+  tr: uğuldamak   | alternatives: vızıldamak
+  de: brummen   | alternatives: summen  <- CHECK
+
+## WORD: human
+[human:person] noun · B1
+  gloss: a person, especially as a member of the species
+  definition: a person, not an animal or a machine
+  example: Every human needs food, water, and shelter to survive.
+  tr: insan
+  de: Mensch  <- CHECK
+[human:relating_to_people] adjective · A2
+  gloss: relating to or typical of people
+  definition: relating to people rather than animals or machines
+  example: The human body needs water and food to stay alive.
+  tr: insan
+  de: menschlich  <- CHECK
+
+## WORD: humane
+[humane:compassionate] adjective · B2
+  gloss: showing kindness and care towards people or animals
+  definition: showing kindness and care towards people or animals
+  example: The humane treatment of farm animals matters to many shoppers.
+  tr: insancıl   | alternatives: merhametli / şefkatli
+  de: human   | alternatives: barmherzig  <- CHECK
+
+## WORD: humanist
+[humanist:humanism_advocate] noun · B2
+  gloss: a person who values human welfare, reason, and human potential
+  definition: a person who values reason, people's well-being, and what people can achieve
+  example: As a humanist, she believes education can improve everyone's life.
+  tr: hümanist
+  de: Humanist  <- CHECK
+
+## WORD: humanitarian
+[humanitarian:caring_for_people] adjective · C1
+  gloss: concerned with helping people who are suffering
+  definition: wanting to help people who are suffering and in need
+  example: The group sends humanitarian aid to families after the earthquake.
+  tr: insani   | alternatives: insancıl
+  de: humanitär  <- CHECK
+[humanitarian:aid_worker] noun · C1
+  gloss: a person who works to help people in need
+  definition: a person who provides practical support to people in crisis
+  example: The humanitarian joined the team delivering supplies after the flood.
+  tr: insani yardım görevlisi   | alternatives: insani yardım çalışanı / yardım görevlisi
+  de: Helfer   | alternatives: humanitärer Helfer / Humanitärer  <- CHECK
+
+## WORD: humanity
+[humanity:all_people] noun · B1
+  gloss: all people together as a group
+  definition: all people in the world considered as one group
+  example: Humanity must work together to protect the planet.
+  tr: insanlık
+  de: Menschheit  <- CHECK
+[humanity:kindness] noun · B2
+  gloss: the quality of being kind and caring
+  definition: the quality of caring about other people and wanting to help them
+  example: Her humanity showed when she stayed to comfort the frightened child.
+  tr: insanlık   | alternatives: şefkat
+  de: Menschlichkeit   | alternatives: Mitmenschlichkeit  <- CHECK
+
+## WORD: humanize
+[humanize:make_more_humane] verb · B2
+  gloss: to make something kinder or more humane
+  definition: to make something kinder or more caring towards people
+  example: The new rules should humanize the way prisoners are treated.
+  tr: insancıllaştırmak   | alternatives: insanileştirmek
+  de: menschlicher machen   | alternatives: humanisieren  <- CHECK
+
+## WORD: humble
+[humble:not_proud] adjective · B2
+  gloss: not proud; not thinking you are better than others
+  definition: not believing you are more important or skilled than other people
+  example: Even after winning the award, she remained humble.
+  tr: mütevazı   | alternatives: alçakgönüllü
+  de: bescheiden   | alternatives: demütig  <- CHECK
+[humble:low_status] adjective · B2
+  gloss: simple and poor; low in rank or importance
+  definition: simple, poor, and not important in society
+  example: They began their careers in a humble village office.
+  tr: mütevazı   | alternatives: sade
+  de: bescheiden   | alternatives: einfach / niedrig  <- CHECK
+
+## WORD: humbug
+[humbug:deceptive_nonsense] noun · C1
+  gloss: deceptive or insincere talk or behavior; nonsense
+  definition: talk or behavior that is not honest or true
+  example: He said he would help, but it was all humbug.
+  tr: palavra
+  de: Unsinn   | alternatives: Betrug / Schwindel  <- CHECK
+
+## WORD: humid
+[humid:moist_air] adjective · B1
+  gloss: having a lot of water vapour in the air
+  definition: having a lot of water in the air
+  example: It was so humid that my shirt stuck to my back.
+  tr: nemli
+  de: schwül   | alternatives: feucht  <- CHECK
+
+## WORD: humidity
+[humidity:moisture_in_air] noun · B1
+  gloss: the amount of water vapour in the air
+  definition: the amount of water in the air
+  example: The humidity today is very high, so I feel sticky.
+  tr: nem
+  de: Luftfeuchtigkeit   | alternatives: Luftfeuchte  <- CHECK
+
+## WORD: humiliate
+[humiliate:make_ashamed] verb · B2
+  gloss: to make someone feel ashamed or foolish in front of others
+  definition: to make someone feel ashamed or foolish in front of others
+  example: He tried to humiliate her in front of the whole team.
+  tr: küçük düşürmek   | alternatives: rezil etmek / utandırmak
+  de: demütigen   | alternatives: bloßstellen  <- CHECK
+
+## WORD: humiliating
+[humiliating:causing_shame] adjective · B2
+  gloss: making someone feel ashamed or embarrassed
+  definition: making someone feel foolish or uncomfortable in front of others
+  example: It was humiliating when I forgot my speech on stage.
+  tr: utandırıcı   | alternatives: küçük düşürücü
+  de: demütigend   | alternatives: beschämend  <- CHECK
+
+## WORD: humiliation
+[humiliation:feeling_of_shame] noun · B2
+  gloss: the painful feeling of losing respect or dignity, often in front of others
+  definition: a painful feeling of shame when you lose respect in front of others
+  example: He felt deep humiliation when everyone found out about his mistake.
+  tr: aşağılanma
+  de: Demütigung   | alternatives: Erniedrigung  <- CHECK
+
+## WORD: humor
+[humor:funniness] noun · B1
+  gloss: the quality of being funny or the ability to enjoy what is funny
+  definition: the quality that makes people laugh or enjoy funny things
+  example: Her humor made the long trip feel much shorter.
+  tr: mizah   | alternatives: espri anlayışı
+  de: Humor  <- CHECK
+
+## WORD: humorous
+[humorous:funny_amusing] adjective · B1
+  gloss: funny and making people laugh
+  definition: funny and able to make people laugh
+  example: His humorous story made everyone at the table laugh.
+  tr: komik   | alternatives: esprili
+  de: humorvoll   | alternatives: lustig / witzig  <- CHECK
+
+## WORD: hundred
+[hundred:number_100] numeral · A2
+  gloss: the number 100
+  definition: the number that comes after ninety-nine
+  example: There are a hundred students in our school.
+  tr: yüz
+  de: hundert   | alternatives: einhundert  <- CHECK
+[hundred:large_amount] numeral · B1
+  gloss: a very large number of people or things
+  definition: a very large number of people or things
+  example: I have told you a hundred times to close the door.
+  tr: yüzlerce   | alternatives: pek çok
+  de: hundert  <- CHECK
+
+## WORD: hunger
+[hunger:need_for_food] noun · B1
+  gloss: the feeling of needing or wanting to eat
+  definition: the uncomfortable feeling you get when your body needs food
+  example: After the long walk, hunger made it hard to focus.
+  tr: açlık
+  de: Hunger  <- CHECK
+[hunger:strong_desire] noun · B2
+  gloss: a strong wish or desire for something
+  definition: a strong wish or desire for something
+  example: Her hunger for knowledge drove her to read every book.
+  tr: açlık   | alternatives: tutku / arzu / istek
+  de: Verlangen   | alternatives: Drang / Sehnsucht  <- CHECK
+
+## WORD: hungry
+[hungry:wanting_food] adjective · A1
+  gloss: feeling the need or wish to eat food
+  definition: needing or wanting to eat food
+  example: I did not eat breakfast, so I am very hungry.
+  tr: aç
+  de: hungrig  <- CHECK
+[hungry:eager_for] adjective · B2
+  gloss: having a strong wish or desire for something
+  definition: wanting something very much and eager to get it
+  example: After months without challenges, she was hungry for a new project.
+  tr: aç   | alternatives: hevesli / istekli
+  de: begierig   | alternatives: hungrig / gierig  <- CHECK
+
+## WORD: hunt
+[hunt:chase_animals] verb · B1
+  gloss: to chase wild animals, often to catch or kill them
+  definition: to chase wild animals in order to catch or kill them
+  example: They went into the forest to hunt deer for food.
+  tr: avlanmak
+  de: jagen  <- CHECK
+[hunt:search_for] verb · B1
+  gloss: to search for someone or something
+  definition: to try to find someone or something
+  example: We spent the afternoon hunting for a new apartment.
+  tr: aramak   | alternatives: araştırmak
+  de: suchen  <- CHECK
+[hunt:hunting_activity] noun · B1
+  gloss: the activity of chasing wild animals to catch or kill them
+  definition: the activity of following wild animals to catch or kill them
+  example: They went on a hunt in the forest last weekend.
+  tr: av   | alternatives: avlanma
+  de: Jagd   | alternatives: Jagen  <- CHECK
+
+## WORD: hunter
+[hunter:person_who_hunts] noun · A2
+  gloss: a person who kills wild animals for food or sport
+  definition: a person who kills wild animals for food or sport
+  example: The hunter walked quietly through the forest looking for deer.
+  tr: avcı
+  de: Jäger  <- CHECK
+
+## WORD: hunting
+[hunting:hunting_animals] noun · B2
+  gloss: the activity of pursuing and killing wild animals for food or sport
+  definition: the activity of chasing and killing wild animals for food or sport
+  example: Hunting is still a popular tradition in many rural areas.
+  tr: avcılık   | alternatives: avlanma
+  de: Jagd  <- CHECK
+
+## WORD: hurricane
+[hurricane:storm] noun · B1
+  gloss: a violent tropical storm with very strong winds
+  definition: a very powerful tropical storm with extremely strong winds
+  example: The hurricane damaged several homes along the coast.
+  tr: kasırga
+  de: Hurrikan   | alternatives: Wirbelsturm  <- CHECK
+
+## WORD: hurriedly
+[hurriedly:in_a_hurry] adverb · B1
+  gloss: quickly, because of a lack of time
+  definition: quickly because there is not much time
+  example: She hurriedly packed her bag before the taxi arrived.
+  tr: aceleyle
+  de: eilig   | alternatives: in Eile / hastig  <- CHECK
+
+## WORD: hurry
+[hurry:move_quickly] verb · A2
+  gloss: to move or do something quickly
+  definition: to go somewhere or do something faster than usual
+  example: We hurried to catch the last bus home.
+  tr: acele etmek   | alternatives: hızlanmak
+  de: sich beeilen   | alternatives: eilen  <- CHECK
+[hurry:rush_state] noun · A1
+  gloss: a situation of needing to act quickly
+  definition: a situation where you need to do something quickly
+  example: We were in a hurry, so we took a taxi.
+  tr: acele   | alternatives: telaş
+  de: Eile  <- CHECK
+
+## WORD: hurt
+[hurt:cause_pain] verb · A1
+  gloss: to cause physical pain or injury to someone
+  definition: to make someone feel pain or become injured
+  example: Be careful not to hurt your hand on the door.
+  tr: acıtmak   | alternatives: incitmek / yaralamak
+  de: verletzen   | alternatives: wehtun  <- CHECK
+[hurt:feel_pain] verb · A1
+  gloss: to feel pain in a part of your body
+  definition: to feel pain in a part of your body
+  example: My knee hurts when I walk upstairs.
+  tr: ağrımak
+  de: wehtun  <- CHECK
+[hurt:injured] adjective · B1
+  gloss: physically injured or in pain
+  definition: injured or feeling pain after an accident or physical problem
+  example: She was hurt after falling off her bicycle.
+  tr: yaralı   | alternatives: incinmiş
+  de: verletzt  <- CHECK
+
+## WORD: husband
+[husband:married_man] noun · A1
+  gloss: the man that a woman is married to
+  definition: the man that a woman is married to
+  example: Her husband cooks dinner for the family every evening.
+  tr: koca   | alternatives: eş
+  de: Ehemann   | alternatives: Mann  <- CHECK
+
+## WORD: hush
+[hush:make_quiet] verb · B2
+  gloss: to make someone or something quiet
+  definition: to make a person or thing stop making noise
+  example: She hushed the children so the baby could sleep.
+  tr: susturmak
+  de: beruhigen   | alternatives: zum Schweigen bringen  <- CHECK
+[hush:become_quiet] verb · B2
+  gloss: to become quiet; to stop making noise
+  definition: to become silent and stop making any sound
+  example: The whole room hushed when the manager walked in.
+  tr: susmak   | alternatives: sessizleşmek
+  de: verstummen   | alternatives: still werden  <- CHECK
+
+## WORD: hut
+[hut:small_shelter] noun · B1
+  gloss: a small simple building, often made of wood
+  definition: a small simple building, often made of wood
+  example: The hikers slept in a wooden hut near the lake.
+  tr: kulübe   | alternatives: baraka
+  de: Hütte  <- CHECK
+
+## WORD: hybrid
+[hybrid:combined_type] adjective · B2
+  gloss: made by combining two different things, types, or sources
+  definition: made by bringing together two different kinds or sources
+  example: The company now offers a hybrid work schedule.
+  tr: karma   | alternatives: hibrit
+  de: hybrid   | alternatives: gemischt  <- CHECK
+
+## WORD: hydrogen
+[hydrogen:chemical_element] noun · B2
+  gloss: a light gas that is the simplest chemical element
+  definition: a very light gas that is the simplest of all chemical elements
+  example: Scientists use hydrogen to power some new kinds of cars.
+  tr: hidrojen
+  de: Wasserstoff  <- CHECK
+
+## WORD: hyena
+[hyena:wild_animal] noun · B2
+  gloss: a wild animal like a dog that laughs and eats dead animals
+  definition: a wild animal with powerful jaws that makes laughing sounds and eats dead animals
+  example: We saw a hyena near the road after sunset.
+  tr: sırtlan
+  de: Hyäne  <- CHECK
+
+## WORD: hygiene
+[hygiene:cleanliness_practices] noun · B2
+  gloss: keeping yourself and your surroundings clean to stay healthy
+  definition: the practice of keeping yourself and your surroundings clean to stay healthy
+  example: Good hygiene in the kitchen prevents food from making people sick.
+  tr: hijyen   | alternatives: temizlik
+  de: Hygiene   | alternatives: Sauberkeit  <- CHECK
+
+## WORD: hymn
+[hymn:religious_song] noun · C1
+  gloss: a song of praise sung in a religious service
+  definition: a song of praise sung during a religious service
+  example: The congregation stood as the choir began the hymn.
+  tr: ilahi
+  de: Kirchenlied   | alternatives: Hymne  <- CHECK
+
+## WORD: hyperbole
+[hyperbole:exaggerated_statement] noun · B2
+  gloss: deliberate exaggeration used for emphasis or effect
+  definition: a statement that makes something seem much bigger or more important than it is
+  example: Calling that tiny scratch a disaster is obvious hyperbole.
+  tr: abartı   | alternatives: abartma / mübalağa
+  de: Übertreibung  <- CHECK
+
+## WORD: hyphen
+[hyphen:punctuation_mark] noun · B2
+  gloss: a short line used to join words or parts of words
+  definition: a short line that joins two words or parts of words
+  example: Use a hyphen in the phrase "well-known author".
+  tr: tire   | alternatives: kısa çizgi
+  de: Bindestrich  <- CHECK
+
+## WORD: hypothesis
+[hypothesis:proposed_explanation] noun · C1
+  gloss: an idea suggested as an explanation, not yet proven
+  definition: an idea offered as a possible explanation, before any proof exists
+  example: The researchers tested their hypothesis with a series of careful experiments.
+  tr: hipotez   | alternatives: varsayım
+  de: Hypothese   | alternatives: Annahme / Vermutung  <- CHECK
+
+## WORD: ice
+[ice:frozen_water] noun · A1
+  gloss: water that has frozen and become solid
+  definition: water that has become hard because it is very cold
+  example: Please put some ice in my drink.
+  tr: buz
+  de: Eis  <- CHECK
+
+## WORD: icon
+[icon:symbol] noun · B2
+  gloss: a small picture or symbol on a screen or sign
+  definition: a small image on a screen or sign that represents a program or idea
+  example: Tap the settings icon to change your display brightness.
+  tr: simge   | alternatives: ikon
+  de: Symbol   | alternatives: Icon  <- CHECK
+[icon:famous_person] noun · B2
+  gloss: a famous person admired as a representative of something
+  definition: a well-known person admired as a perfect example of a group or idea
+  example: She became an icon for young artists everywhere.
+  tr: ikon
+  de: Ikone   | alternatives: Idol  <- CHECK
+[icon:religious_image] noun · C1
+  gloss: a holy painting of a religious figure, especially in Eastern churches
+  definition: a holy picture of a sacred person, used in worship
+  example: The old woman bowed before the icon in the church.
+  tr: ikon
+  de: Ikone   | alternatives: Heiligenbild  <- CHECK
+
+## WORD: iconic
+[iconic:widely_recognized] adjective · C1
+  gloss: very famous and easily recognized as a symbol of something
+  definition: very famous and easily recognized as a symbol of something
+  example: The old bridge is an iconic landmark of the city.
+  tr: ikonik   | alternatives: simgesel / simge olmuş
+  de: ikonisch  <- CHECK
+
+## WORD: icy
+[icy:covered_with_ice] adjective · B2
+  gloss: covered with ice or very slippery because of ice
+  definition: covered with frozen water, making a surface slippery
+  example: The road was icy, so we drove slowly.
+  tr: buzlu
+  de: vereist   | alternatives: glatt  <- CHECK
+[icy:very_cold] adjective · B2
+  gloss: extremely cold in temperature
+  definition: extremely cold in temperature
+  example: The wind felt icy against my face this morning.
+  tr: buz gibi   | alternatives: çok soğuk
+  de: eiskalt  <- CHECK
+[icy:unfriendly_manner] adjective · B2
+  gloss: unfriendly and showing no emotion
+  definition: cold and unfriendly in the way someone treats other people
+  example: She gave me an icy look and walked out of the room.
+  tr: soğuk   | alternatives: buz gibi / mesafeli
+  de: eisig  <- CHECK
+
+## WORD: idea
+[idea:thought_plan] noun · A1
+  gloss: a thought, plan, or suggestion about what to do
+  definition: a thought or plan about what to do
+  example: I have an idea for our weekend trip.
+  tr: fikir   | alternatives: düşünce / öneri
+  de: Idee   | alternatives: Einfall / Vorschlag  <- CHECK
+[idea:understanding] noun · A2
+  gloss: knowledge or understanding of something
+  definition: a clear understanding or picture in your mind of something
+  example: I have a good idea of how long the trip will take.
+  tr: fikir   | alternatives: bilgi
+  de: Vorstellung  <- CHECK
+[idea:purpose] noun · B1
+  gloss: the purpose or main point of something
+  definition: the main purpose or aim of something
+  example: The idea of the game is to score more points.
+  tr: amaç   | alternatives: maksat
+  de: Sinn   | alternatives: Zweck / Ziel  <- CHECK

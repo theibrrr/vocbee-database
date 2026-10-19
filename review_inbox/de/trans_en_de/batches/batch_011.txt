@@ -1,0 +1,2129 @@
+## WORD: custody
+[custody:legal_custody] noun · C1
+  gloss: legal responsibility for caring for a child or keeping something safe
+  definition: legal responsibility for looking after a child or protecting valuable items
+  example: After the divorce, they agreed to share custody of their daughter.
+  tr: velayet
+  de: Sorgerecht   | alternatives: Obhut  <- CHECK
+[custody:police_detention] noun · C1
+  gloss: the state of being held by the police or in prison
+  definition: the state of being kept by police or in prison
+  example: The suspect remained in custody overnight after questioning.
+  tr: gözaltı   | alternatives: tutukluluk
+  de: Haft   | alternatives: Gewahrsam  <- CHECK
+
+## WORD: custom
+[custom:tradition_practice] noun · A2
+  gloss: a traditional way of behaving in a society or group
+  definition: a usual way that people in a group do things
+  example: It is a local custom to give gifts at weddings.
+  tr: gelenek
+  de: Brauch   | alternatives: Sitte  <- CHECK
+
+## WORD: customary
+[customary:usual_practice] adjective · C1
+  gloss: normal or usual because it is what people always do
+  definition: done regularly as part of a long-standing habit or tradition
+  example: It is customary to remove your shoes before entering.
+  tr: âdet olan   | alternatives: alışılmış / geleneksel
+  de: üblich  <- CHECK
+
+## WORD: customer
+[customer:buyer_of_goods] noun · A2
+  gloss: a person who buys goods or services from a business
+  definition: a person who pays a shop or company for things
+  example: The shop assistant smiled at every customer who came in.
+  tr: müşteri   | alternatives: alıcı
+  de: Kunde   | alternatives: Kundin  <- CHECK
+
+## WORD: customs
+[customs:border_control] noun · B1
+  gloss: the official place where goods are checked at a border
+  definition: an official place at a country's border where bags and goods are checked
+  example: We had to open our bags at customs.
+  tr: gümrük
+  de: Zoll  <- CHECK
+[customs:import_taxes] noun · B2
+  gloss: taxes paid on goods brought into a country
+  definition: money that you pay to the government when bringing goods into a country
+  example: We had to pay customs on the wine we brought back.
+  tr: gümrük vergisi   | alternatives: gümrük
+  de: Zoll  <- CHECK
+
+## WORD: cut
+[cut:divide_with_tool] verb · A1
+  gloss: to divide or open something using a sharp tool
+  definition: to use a sharp tool to divide something into pieces or open it
+  example: Please cut the bread with this knife.
+  tr: kesmek
+  de: schneiden  <- CHECK
+[cut:reduce_amount] verb · B1
+  gloss: to reduce the amount, level, or size of something
+  definition: to make something smaller in amount, level, or size
+  example: The shop cut its prices by twenty percent last week.
+  tr: azaltmak   | alternatives: düşürmek / indirmek
+  de: senken   | alternatives: reduzieren / kürzen  <- CHECK
+[cut:wound] noun · B1
+  gloss: an injury or opening in the skin made by something sharp
+  definition: a place on your skin that is broken by something sharp
+  example: He washed the cut on his finger with soap and water.
+  tr: kesik   | alternatives: yara
+  de: Schnittwunde   | alternatives: Schnitt  <- CHECK
+[cut:portion] noun · B2
+  gloss: a share or piece of something, especially food or profits
+  definition: a share of something, such as food or money, given to one person
+  example: Each partner received a fair cut of the profits.
+  tr: pay   | alternatives: hisse
+  de: Anteil   | alternatives: Portion  <- CHECK
+
+## WORD: cute
+[cute:attractive_pretty] adjective · A1
+  gloss: pretty and pleasant to look at
+  definition: pretty and nice to look at
+  example: She wore a cute dress to the party.
+  tr: sevimli   | alternatives: güzel / şirin
+  de: hübsch   | alternatives: süß / niedlich  <- CHECK
+
+## WORD: cutting
+[cutting:sharp_remark] adjective · C1
+  gloss: unkind or hurtful, especially in a remark or tone
+  definition: unkind in a way that causes emotional pain, especially through words or voice
+  example: Her cutting reply left the whole room silent.
+  tr: kırıcı   | alternatives: iğneleyici / incitici
+  de: verletzend   | alternatives: scharf / bissig  <- CHECK
+[cutting:piece_cut_off] noun · B2
+  gloss: a piece removed from something by cutting
+  definition: a piece removed from a larger object using a sharp tool
+  example: She saved a newspaper cutting about the new library.
+  tr: kupür   | alternatives: gazete kesiği
+  de: Ausschnitt  <- CHECK
+
+## WORD: cybercafe
+[cybercafe:internet_cafe] noun · B2
+  gloss: a cafe where customers pay to use the internet
+  definition: a place serving drinks where people pay to go online
+  example: He checked his email at a cybercafe near the station.
+  tr: internet kafe
+  de: Internetcafé   | alternatives: Cybercafé  <- CHECK
+
+## WORD: cybercrime
+[cybercrime:online_illegal_activity] noun · B2
+  gloss: illegal activity carried out using computers or the internet
+  definition: illegal activity done using computers or the internet
+  example: Police arrested a man for cybercrime after he stole money online.
+  tr: siber suç
+  de: Cyberkriminalität   | alternatives: Internetkriminalität  <- CHECK
+
+## WORD: cyberpet
+[cyberpet:virtual_pet] noun · B2
+  gloss: a small digital creature kept and cared for on a screen
+  definition: a small digital creature that you feed and look after on a screen
+  example: I checked my cyberpet before leaving for school.
+  tr: sanal evcil hayvan
+  de: virtuelles Haustier  <- CHECK
+
+## WORD: cyberschool
+[cyberschool:online_school] noun · B2
+  gloss: a school that teaches students mainly over the internet
+  definition: a place of learning where lessons happen mainly online
+  example: She studies math and science at a cyberschool from home.
+  tr: sanal okul   | alternatives: çevrim içi okul
+  de: Onlineschule   | alternatives: virtuelle Schule  <- CHECK
+
+## WORD: cyberspace
+[cyberspace:online_world] noun · B2
+  gloss: the virtual world of computers and the internet
+  definition: the virtual world where people communicate and share information using computers
+  example: The group met in cyberspace to plan the project.
+  tr: sanal dünya   | alternatives: siber uzay / sanal ortam
+  de: Cyberspace  <- CHECK
+
+## WORD: cycle
+[cycle:repeating_sequence] noun · B1
+  gloss: a series of events or stages that repeats regularly
+  definition: a set of events or stages that happens again in the same order
+  example: She tracked the cycle of seasons in her garden.
+  tr: döngü   | alternatives: çevrim
+  de: Zyklus   | alternatives: Kreislauf  <- CHECK
+[cycle:bicycle] noun · A1
+  gloss: a vehicle with two wheels that you pedal
+  definition: a two-wheeled vehicle that you move by pushing pedals with your feet
+  example: He got on his cycle and rode away.
+  tr: bisiklet
+  de: Fahrrad  <- CHECK
+[cycle:ride_bicycle] verb · A2
+  gloss: to ride a bicycle
+  definition: to travel using a vehicle with two wheels that you pedal
+  example: We cycle to the park every Sunday morning.
+  tr: bisiklet sürmek   | alternatives: bisiklete binmek
+  de: Rad fahren   | alternatives: Fahrrad fahren / radeln  <- CHECK
+[cycle:repeat_regularly] verb · B1
+  gloss: to happen or develop in a regularly repeated sequence
+  definition: to happen again and again in the same order
+  example: The seasons cycle through spring, summer, autumn and winter.
+  tr: döngüsel olarak tekrarlanmak   | alternatives: döngü oluşturmak
+  de: sich wiederholen  <- CHECK
+
+## WORD: cycling
+[cycling:riding_bicycle] noun · A2
+  gloss: the activity or sport of riding a bicycle
+  definition: the activity or sport of riding a two-wheeled vehicle with pedals
+  example: We go cycling along the river every Sunday.
+  tr: bisiklet sürme
+  de: Radfahren   | alternatives: Fahrradfahren  <- CHECK
+
+## WORD: cyclist
+[cyclist:bicycle_rider] noun · B1
+  gloss: a person who rides a bicycle
+  definition: a person who rides a two-wheeled vehicle with pedals
+  example: The cyclist rang his bell to warn the people walking.
+  tr: bisiklet sürücüsü   | alternatives: bisikletli
+  de: Radfahrer   | alternatives: Fahrradfahrer  <- CHECK
+
+## WORD: cylinder
+[cylinder:round_shape] noun · B1
+  gloss: a solid shape with straight sides and circular ends
+  definition: a solid object with two flat round ends and one curved side
+  example: The candles were packed tightly into a metal cylinder.
+  tr: silindir
+  de: Zylinder  <- CHECK
+
+## WORD: dad
+[dad:father] noun · A1
+  gloss: a person's father, used especially by children
+  definition: a male parent of a child
+  example: Dad is picking me up after school today.
+  tr: baba
+  de: Papa   | alternatives: Vati  <- CHECK
+
+## WORD: daddy
+[daddy:father] noun · A1
+  gloss: a child's word for a father
+  definition: a child's word for a male parent
+  example: My daddy reads me a story every night.
+  tr: baba   | alternatives: babacığım
+  de: Papa   | alternatives: Vati  <- CHECK
+
+## WORD: daft
+[daft:silly_foolish] adjective · B2
+  gloss: silly or foolish; not sensible
+  definition: showing poor judgment or a lack of good sense
+  example: It was daft to leave the keys inside the car.
+  tr: aptalca   | alternatives: akılsızca / saçma
+  de: dumm   | alternatives: albern  <- CHECK
+
+## WORD: daily
+[daily:every_day] adjective · A2
+  gloss: happening or done every day
+  definition: happening or done every day
+  example: Reading the news is part of my daily routine.
+  tr: günlük
+  de: täglich  <- CHECK
+[daily:each_day] adverb · A2
+  gloss: every day, once a day
+  definition: one time in every 24 hours
+  example: She takes this medicine daily after breakfast.
+  tr: her gün
+  de: täglich   | alternatives: jeden Tag  <- CHECK
+
+## WORD: dairy
+[dairy:milk_products] noun · B1
+  gloss: milk and foods made from milk, such as cheese, yogurt, and butter
+  definition: milk and foods made from milk, like cheese and butter
+  example: She cannot eat dairy, so she drinks black coffee.
+  tr: süt ürünleri
+  de: Milchprodukte  <- CHECK
+[dairy:dairy_business] noun · B2
+  gloss: a place or business where milk is produced, processed, or sold
+  definition: a place or company that produces, prepares, or sells milk
+  example: The local dairy delivers fresh milk to our door.
+  tr: mandıra
+  de: Molkerei   | alternatives: Milchbetrieb  <- CHECK
+
+## WORD: daisy
+[daisy:flower] noun · B1
+  gloss: a small white flower with a yellow centre
+  definition: a small white flower with a yellow middle
+  example: She picked a daisy and put it in her hair.
+  tr: papatya
+  de: Gänseblümchen  <- CHECK
+
+## WORD: dam
+[dam:water_barrier] noun · A2
+  gloss: a wall built across a river to hold back water
+  definition: a wall built across a river to stop the water flowing
+  example: The dam across the river makes a large lake.
+  tr: baraj
+  de: Staudamm   | alternatives: Damm  <- CHECK
+
+## WORD: damage
+[damage:physical_harm] noun · B1
+  gloss: physical harm that makes something less useful, attractive, or valuable
+  definition: physical harm that makes something less useful or valuable
+  example: The storm caused serious damage to the roof of our house.
+  tr: hasar   | alternatives: zarar
+  de: Schaden   | alternatives: Beschädigung  <- CHECK
+
+## WORD: damaged
+[damaged:physically_harmed] adjective · B1
+  gloss: harmed or broken so it is no longer in good condition
+  definition: harmed or broken so it is not in good condition
+  example: The storm left several damaged houses along the coast.
+  tr: hasarlı   | alternatives: zarar görmüş
+  de: beschädigt   | alternatives: kaputt / defekt  <- CHECK
+[damaged:emotionally_harmed] adjective · B2
+  gloss: affected by a bad experience, making someone less confident
+  definition: less confident because of something painful that happened
+  example: The children were deeply damaged by their parents' divorce.
+  tr: yıpranmış   | alternatives: incinmiş / örselenmiş
+  de: seelisch verletzt   | alternatives: gezeichnet  <- CHECK
+
+## WORD: damn
+[damn:swear_anger] interjection · B2
+  gloss: used to show anger or annoyance
+  definition: used to show you are angry or annoyed about something
+  example: Damn, I forgot my keys again this morning.
+  tr: kahretsin   | alternatives: lanet olsun
+  de: verdammt   | alternatives: Mist  <- CHECK
+[damn:very_intensifier] adverb · B2
+  gloss: used to emphasize how good, bad or extreme something is
+  definition: more than usual; to an extreme degree
+  example: That was a damn good meal; let's come back.
+  tr: çok
+  de: verdammt  <- CHECK
+
+## WORD: damned
+[damned:accursed] adjective · B2
+  gloss: used to express anger or annoyance about something
+  definition: used to show that you are very annoyed with something
+  example: This damned printer has stopped working again!
+  tr: kahrolası   | alternatives: lanet
+  de: verdammt   | alternatives: verflucht  <- CHECK
+[damned:condemned_to_hell] adjective · C1
+  gloss: condemned to punishment after death in religious belief
+  definition: believed to be sent to endless punishment after death
+  example: The old story says the wicked king was damned forever.
+  tr: cehennemlik   | alternatives: cehenneme mahkûm / lanetli
+  de: verdammt   | alternatives: verflucht  <- CHECK
+
+## WORD: damp
+[damp:slightly_wet] adjective · B1
+  gloss: slightly wet, often in an unpleasant way
+  definition: slightly wet, especially in a way that feels uncomfortable
+  example: The towels still feel damp after hanging outside all night.
+  tr: nemli   | alternatives: rutubetli
+  de: feucht   | alternatives: klamm / leicht nass  <- CHECK
+
+## WORD: dance
+[dance:move_to_music] verb · A1
+  gloss: to move your body to music
+  definition: to move your body in time with music
+  example: We dance together at every family party.
+  tr: dans etmek
+  de: tanzen  <- CHECK
+[dance:dancing_activity] noun · A1
+  gloss: the activity or art of moving to music
+  definition: the activity of moving your body to music
+  example: She loves dance and takes a class every week.
+  tr: dans
+  de: Tanzen   | alternatives: Tanz  <- CHECK
+[dance:social_event] noun · B1
+  gloss: a social event where people dance
+  definition: a social event where people move to music together
+  example: The school is holding a dance in the gym on Friday.
+  tr: dans   | alternatives: dans partisi
+  de: Tanzveranstaltung   | alternatives: Tanzabend  <- CHECK
+
+## WORD: dancer
+[dancer:performer] noun · A2
+  gloss: a person who moves their body to music as a job or art
+  definition: a person who moves their body to music, often on stage
+  example: The dancer moved beautifully across the stage.
+  tr: dansçı
+  de: Tänzer   | alternatives: Tänzerin  <- CHECK
+
+## WORD: dancing
+[dancing:moving_to_music] noun · A1
+  gloss: the activity of moving your body to music
+  definition: the activity of moving your body when music plays
+  example: We enjoy dancing together at parties.
+  tr: dans
+  de: Tanzen  <- CHECK
+
+## WORD: dandelion
+[dandelion:yellow_flower] noun · B2
+  gloss: a common wild plant with yellow flowers and fluffy seed heads
+  definition: a wild plant with bright yellow flowers and soft white seed heads
+  example: She picked a dandelion and blew its seeds into the air.
+  tr: karahindiba
+  de: Löwenzahn  <- CHECK
+
+## WORD: danger
+[danger:risk_of_harm] noun · A2
+  gloss: the possibility that someone or something will be harmed
+  definition: a chance that someone or something may be hurt
+  example: The wet floor is a danger to small children.
+  tr: tehlike
+  de: Gefahr   | alternatives: Risiko  <- CHECK
+
+## WORD: dangerous
+[dangerous:likely_to_harm] adjective · A2
+  gloss: likely to cause harm, injury, or damage
+  definition: able to hurt people or damage things
+  example: It's dangerous to drive when the roads are icy.
+  tr: tehlikeli
+  de: gefährlich  <- CHECK
+
+## WORD: dangerously
+[dangerously:in_harmful_way] adverb · B1
+  gloss: in a way that may cause harm or injury
+  definition: in a way that could hurt someone or damage something
+  example: He was driving dangerously in the heavy rain.
+  tr: tehlikeli biçimde   | alternatives: tehlikeli bir şekilde / tehlikeli olarak
+  de: gefährlich  <- CHECK
+
+## WORD: dare
+[dare:be_brave_enough] verb · B1
+  gloss: to be brave enough to do something
+  definition: to be brave enough to do something
+  example: She did not dare to tell her parents the truth.
+  tr: cesaret etmek
+  de: sich trauen   | alternatives: wagen  <- CHECK
+[dare:challenge_someone] verb · B1
+  gloss: to challenge someone to do something risky
+  definition: to tell someone to do something dangerous or difficult, often as a challenge
+  example: They dared him to jump over the stream.
+  tr: meydan okumak
+  de: herausfordern   | alternatives: auffordern  <- CHECK
+
+## WORD: dark
+[dark:little_light] adjective · A1
+  gloss: having little or no light
+  definition: having little or no light
+  example: It gets dark early in the winter.
+  tr: karanlık
+  de: dunkel  <- CHECK
+[dark:deep_colour] adjective · A1
+  gloss: closer to black than to white in colour
+  definition: having a color close to black, not light
+  example: She wore a dark blue dress to the party.
+  tr: koyu
+  de: dunkel  <- CHECK
+[dark:serious_mood] adjective · B1
+  gloss: serious or frightening, with little hope or happiness
+  definition: serious and sad, with little hope or happiness
+  example: The film shows a dark period in our history.
+  tr: karanlık   | alternatives: kasvetli
+  de: düster   | alternatives: dunkel / finster  <- CHECK
+
+## WORD: darkness
+[darkness:absence_of_light] noun · B1
+  gloss: the state of having little or no light
+  definition: the state of having little or no light
+  example: The darkness made it hard to find the door.
+  tr: karanlık
+  de: Dunkelheit   | alternatives: Dunkel  <- CHECK
+[darkness:evil_nature] noun · B2
+  gloss: the quality of being evil or frightening
+  definition: the quality of being evil or very frightening
+  example: The story shows the darkness that can live in a human heart.
+  tr: karanlık   | alternatives: kötülük
+  de: Dunkelheit   | alternatives: Finsternis  <- CHECK
+
+## WORD: darling
+[darling:beloved_person] noun · B2
+  gloss: a person you love very much
+  definition: a person who means a great deal to you emotionally
+  example: After years apart, she was overjoyed to see her darling again.
+  tr: sevgili   | alternatives: canım
+  de: Liebling   | alternatives: Geliebte  <- CHECK
+[darling:affectionate_address] noun · B2
+  gloss: friendly word used to address someone you like
+  definition: a friendly word you use to speak to someone you like
+  example: Good morning, darling, did you sleep well last night?
+  tr: canım   | alternatives: tatlım / sevgilim
+  de: Liebling   | alternatives: Schatz  <- CHECK
+[darling:much_loved] adjective · B2
+  gloss: loved very much or especially liked by many people
+  definition: loved very much by someone or especially popular with a group
+  example: She kept every drawing her darling daughter made.
+  tr: çok sevilen   | alternatives: sevgili / gözde
+  de: geliebt   | alternatives: lieb / beliebt  <- CHECK
+
+## WORD: dart
+[dart:small_arrow] noun · B1
+  gloss: a small pointed object thrown at a target in a game
+  definition: a small sharp object thrown at a round board in a game
+  example: He threw the dart and it hit the middle of the board.
+  tr: dart
+  de: Pfeil  <- CHECK
+[dart:move_quickly] verb · B2
+  gloss: to move quickly and suddenly
+  definition: to move suddenly and fast, often with a quick change of direction
+  example: She darted across the road before the cars came.
+  tr: fırlamak   | alternatives: atılmak
+  de: flitzen   | alternatives: huschen  <- CHECK
+
+## WORD: dash
+[dash:run_quickly] verb · B2
+  gloss: to move somewhere quickly, especially toward or away from something
+  definition: to move very quickly, often to get somewhere in a hurry
+  example: She dashed to the station to catch the last train.
+  tr: koşmak   | alternatives: fırlamak
+  de: eilen   | alternatives: rennen  <- CHECK
+[dash:small_amount] noun · B2
+  gloss: a small amount of something added to food or drink
+  definition: a very small amount of something added to food or drink
+  example: Add a dash of lemon juice to the soup.
+  tr: biraz   | alternatives: tutam
+  de: Spritzer   | alternatives: Schuss  <- CHECK
+[dash:punctuation_mark] noun · B2
+  gloss: a horizontal mark used to separate parts of a sentence
+  definition: a short horizontal line used to divide or connect parts of written sentences
+  example: She paused before the dash, unsure how to finish her thought.
+  tr: tire
+  de: Gedankenstrich   | alternatives: Strich  <- CHECK
+[dash:quick_run] noun · B2
+  gloss: a short, fast run or movement
+  definition: a brief burst of running or moving at high speed
+  example: She made a dash for the bus before it left.
+  tr: depar   | alternatives: koşu
+  de: Sprint  <- CHECK
+
+## WORD: data
+[data:information_facts] noun · B2
+  gloss: facts or information collected for study or analysis
+  definition: facts or information gathered for study or analysis
+  example: The researchers collected data from over a thousand patients.
+  tr: veri   | alternatives: bilgi
+  de: Daten   | alternatives: Angaben / Informationen  <- CHECK
+
+## WORD: database
+[database:organized_data_collection] noun · B2
+  gloss: a large amount of information stored in a computer system
+  definition: a large amount of information stored in a computer system
+  example: The company keeps all customer records in a secure database.
+  tr: veri tabanı   | alternatives: bilgi bankası
+  de: Datenbank  <- CHECK
+
+## WORD: date
+[date:calendar_day] noun · A1
+  gloss: a particular day of a month or year
+  definition: the number that shows when something happens in a month or year
+  example: Please write the date on this form.
+  tr: tarih
+  de: Datum  <- CHECK
+[date:romantic_meeting] noun · A2
+  gloss: a romantic meeting with someone you like
+  definition: a planned meeting with someone you feel romantically attracted to
+  example: She wore her new dress for the date.
+  tr: randevu   | alternatives: buluşma
+  de: Date   | alternatives: Verabredung  <- CHECK
+[date:fruit] noun · A2
+  gloss: a sweet brown fruit that grows on palm trees
+  definition: a sweet brown fruit that grows on palm trees
+  example: She added chopped dates to the cake for extra sweetness.
+  tr: hurma
+  de: Dattel  <- CHECK
+[date:go_out_with] verb · B1
+  gloss: to go out romantically with someone
+  definition: to spend time with someone as their romantic partner
+  example: They started dating after meeting at university.
+  tr: çıkmak   | alternatives: flört etmek
+  de: mit jemandem ausgehen   | alternatives: ausgehen  <- CHECK
+
+## WORD: dated
+[dated:old_fashioned] adjective · B2
+  gloss: old-fashioned and no longer modern, attractive, or suitable
+  definition: no longer modern or fashionable
+  example: That old phone looks dated compared to the new models.
+  tr: modası geçmiş   | alternatives: eski moda / demode
+  de: altmodisch   | alternatives: veraltet / überholt  <- CHECK
+[dated:marked_with_date] adjective · B2
+  gloss: having a date written or printed on it
+  definition: with the day, month, and year written on it
+  example: Each dated page helped us put the notes in order.
+  tr: tarihli
+  de: datiert   | alternatives: mit Datum versehen  <- CHECK
+
+## WORD: dating
+[dating:romantic_meetings] noun · B1
+  gloss: meeting people romantically to see if you like them
+  definition: meeting people romantically to see if you want a relationship
+  example: Dating can feel exciting at the beginning.
+  tr: flört etme   | alternatives: flört
+  de: Dating   | alternatives: Verabredungen  <- CHECK
+
+## WORD: daughter
+[daughter:female_child] noun · A1
+  gloss: a person's female child
+  definition: a person's female child
+  example: Their daughter is six years old and loves to sing.
+  tr: kız   | alternatives: kız çocuğu
+  de: Tochter  <- CHECK
+
+## WORD: dawn
+[dawn:daybreak] noun · B2
+  gloss: the time of day when light first appears
+  definition: the early time when the sky begins to grow light
+  example: We left before dawn to avoid the morning traffic.
+  tr: şafak   | alternatives: gün doğumu
+  de: Morgendämmerung   | alternatives: Morgengrauen / Tagesanbruch  <- CHECK
+[dawn:beginning] noun · B2
+  gloss: the beginning or first stage of something
+  definition: the first part of a period when something starts to develop
+  example: The dawn of the internet changed how we share information.
+  tr: başlangıç   | alternatives: doğuş
+  de: Anfang   | alternatives: Beginn  <- CHECK
+
+## WORD: day
+[day:period_of_24_hours] noun · A1
+  gloss: a period of 24 hours
+  definition: a period of time lasting from midnight to midnight
+  example: The package should arrive in three days.
+  tr: gün
+  de: Tag  <- CHECK
+[day:daytime] noun · A1
+  gloss: the time when it is light, opposite of night
+  definition: the hours when the sun is up and it is light
+  example: We usually play outside during the day.
+  tr: gündüz
+  de: Tag  <- CHECK
+
+## WORD: daylight
+[daylight:natural_light] noun · A2
+  gloss: the natural light from the sun during the day
+  definition: the natural brightness that comes from the sun
+  example: We waited until daylight before starting the garden work.
+  tr: gün ışığı   | alternatives: gündüz ışığı
+  de: Tageslicht  <- CHECK
+[daylight:daytime] noun · B1
+  gloss: the time when it is light, before night
+  definition: the hours when the sun is up and the sky is bright
+  example: They hid during daylight and traveled at night.
+  tr: gündüz   | alternatives: gün ışığı
+  de: Tag  <- CHECK
+
+## WORD: daytime
+[daytime:daylight_hours] noun · A2
+  gloss: the part of the day when it is light outside
+  definition: the hours between morning and evening when the sun is up
+  example: The shop is open only in the daytime.
+  tr: gündüz
+  de: Tag   | alternatives: Tageszeit  <- CHECK
+
+## WORD: daze
+[daze:confused_state] noun · B1
+  gloss: a confused, unable-to-think-clearly state
+  definition: a confused state in which you cannot think clearly
+  example: He walked around in a daze after the accident.
+  tr: sersemlik   | alternatives: afallama / şaşkınlık
+  de: Benommenheit   | alternatives: Verwirrung  <- CHECK
+
+## WORD: dazzle
+[dazzle:bright_light] noun · B1
+  gloss: bright light that makes it hard to see clearly
+  definition: a very bright light that makes seeing difficult
+  example: The dazzle from the headlights made me slow down.
+  tr: göz kamaştırıcı ışık   | alternatives: göz kamaşması
+  de: Blendung  <- CHECK
+
+## WORD: dead
+[dead:no_longer_alive] adjective · A2
+  gloss: no longer alive
+  definition: not living anymore
+  example: The old tree in our garden is dead.
+  tr: ölü
+  de: tot  <- CHECK
+[dead:not_working] adjective · A2
+  gloss: not working, especially a phone or battery
+  definition: not able to work because the power has run out
+  example: My phone is dead, so I cannot call you.
+  tr: şarjı bitmiş   | alternatives: bitmiş / çalışmayan
+  de: kaputt   | alternatives: leer  <- CHECK
+[dead:inactive] adjective · B2
+  gloss: quiet, without activity or energy
+  definition: quiet and lacking activity or energy
+  example: The town feels dead after the tourists leave.
+  tr: ölü   | alternatives: cansız / hareketsiz
+  de: tot   | alternatives: leblos  <- CHECK
+
+## WORD: deadline
+[deadline:time_limit] noun · B1
+  gloss: the latest time by which something must be finished
+  definition: the latest time by which something must be finished
+  example: We submitted our project just before the deadline.
+  tr: son tarih
+  de: Frist   | alternatives: Termin  <- CHECK
+
+## WORD: deadly
+[deadly:causing_death] adjective · B1
+  gloss: able or likely to cause death
+  definition: able or likely to cause death
+  example: The snake's bite can be deadly if not treated quickly.
+  tr: ölümcül   | alternatives: öldürücü
+  de: tödlich  <- CHECK
+[deadly:very_boring] adjective · B2
+  gloss: extremely boring or dull
+  definition: so boring that it is hard to stay interested
+  example: The meeting was deadly, and everyone checked their phones.
+  tr: sıkıcı
+  de: todlangweilig  <- CHECK
+
+## WORD: deaf
+[deaf:unable_to_hear] adjective · B1
+  gloss: unable to hear sounds, completely or with very little hearing
+  definition: not able to hear sounds at all, or only a little
+  example: My grandfather is deaf, so we write notes to him.
+  tr: sağır   | alternatives: işitme engelli
+  de: taub   | alternatives: gehörlos  <- CHECK
+
+## WORD: deal
+[deal:agreement] noun · A2
+  gloss: an agreement or arrangement, especially in business
+  definition: an arrangement that two people or groups agree on
+  example: The two companies signed a deal to work together.
+  tr: anlaşma
+  de: Vereinbarung   | alternatives: Abkommen / Geschäft  <- CHECK
+[deal:bargain] noun · A2
+  gloss: something bought for a very good price
+  definition: something you buy for much less than its usual price
+  example: I got a great deal on these shoes yesterday.
+  tr: kelepir
+  de: Schnäppchen   | alternatives: Sonderangebot  <- CHECK
+[deal:distribute_cards] verb · B1
+  gloss: to give out cards to players in a game
+  definition: to give out playing cards to each person in a game
+  example: It is your turn to deal the cards this round.
+  tr: dağıtmak   | alternatives: kart dağıtmak
+  de: geben  <- CHECK
+
+## WORD: dealer
+[dealer:seller_of_goods] noun · B1
+  gloss: a person or business that buys and sells a product
+  definition: a person or company that buys and sells a product
+  example: The car dealer offered us a good price for the old van.
+  tr: satıcı   | alternatives: bayi
+  de: Händler   | alternatives: Verkäufer  <- CHECK
+[dealer:card_player] noun · B1
+  gloss: the person who gives out the cards in a game
+  definition: a person who gives out cards in a game
+  example: The dealer gave each player five cards.
+  tr: krupiye   | alternatives: dağıtıcı
+  de: Geber  <- CHECK
+
+## WORD: dear
+[dear:loved_one] adjective · A1
+  gloss: loved and valued by someone
+  definition: loved very much and important to someone
+  example: My dear friend visits me every Sunday.
+  tr: sevgili   | alternatives: değerli
+  de: lieb  <- CHECK
+[dear:letter_greeting] adjective · A2
+  gloss: used at the start of a letter to address someone
+  definition: used before a name when starting a letter to someone
+  example: Dear Anna, thank you for your lovely letter.
+  tr: sevgili
+  de: Liebe  <- CHECK
+[dear:expensive] adjective · B1
+  gloss: expensive; costing a lot of money
+  definition: costing a lot of money
+  example: The hotel was too dear, so we stayed elsewhere.
+  tr: pahalı   | alternatives: masraflı
+  de: teuer   | alternatives: kostspielig  <- CHECK
+[dear:affectionate_person] noun · B2
+  gloss: a person someone loves; a term of affection
+  definition: a person you love, often used as a warm way to address them
+  example: Come sit beside me, dear; I saved you a seat.
+  tr: canım   | alternatives: sevgilim / tatlım
+  de: Liebling   | alternatives: Schatz  <- CHECK
+
+## WORD: dearly
+[dearly:with_affection] adverb · B2
+  gloss: with strong love or affection
+  definition: in a way that shows deep love for someone
+  example: I miss my sister dearly.
+  tr: sevgiyle   | alternatives: çok
+  de: sehr  <- CHECK
+[dearly:at_great_cost] adverb · B2
+  gloss: at a high price or with serious consequences
+  definition: in a way that causes someone to pay a high price or suffer serious harm
+  example: The company paid dearly for ignoring safety warnings.
+  tr: pahalıya   | alternatives: ağır bedel ödeyerek
+  de: teuer  <- CHECK
+
+## WORD: death
+[death:end_of_life] noun · A2
+  gloss: the end of life; the state of being dead
+  definition: the end of someone's life, when they stop living
+  example: His death made everyone in the family very sad.
+  tr: ölüm
+  de: Tod  <- CHECK
+
+## WORD: debate
+[debate:formal_discussion] noun · A2
+  gloss: a formal discussion where people express different opinions
+  definition: a formal talk where people give different opinions
+  example: The students had a debate about school rules.
+  tr: tartışma   | alternatives: münazara
+  de: Debatte   | alternatives: Diskussion  <- CHECK
+
+## WORD: debit
+[debit:account_debit] noun · B2
+  gloss: an amount taken from an account or recorded as money owed
+  definition: an amount taken out of an account or owed
+  example: I checked my statement and found a debit I didn't recognize.
+  tr: borç kaydı   | alternatives: borç
+  de: Abbuchung   | alternatives: Belastung  <- CHECK
+[debit:debit_account] verb · B2
+  gloss: to take money from an account or record it as money owed
+  definition: to remove money from someone's bank balance or add it to what they owe
+  example: The bank will debit my account on Friday.
+  tr: borçlandırmak
+  de: abbuchen   | alternatives: belasten  <- CHECK
+
+## WORD: debris
+[debris:scattered_rubble] noun · B1
+  gloss: broken pieces or waste left after something is damaged or destroyed
+  definition: broken pieces left after something is damaged or destroyed
+  example: Workers cleared the debris from the street after the storm.
+  tr: moloz   | alternatives: enkaz / döküntü
+  de: Trümmer   | alternatives: Schutt  <- CHECK
+
+## WORD: debt
+[debt:money_owed] noun · B1
+  gloss: money that you owe to a person or bank
+  definition: money that you owe to a person or organization
+  example: He worked two jobs to pay off his debt.
+  tr: borç
+  de: Schulden   | alternatives: Schuld  <- CHECK
+
+## WORD: debut
+[debut:first_appearance] noun · B2
+  gloss: the first public appearance of a performer or product
+  definition: the first time a performer or new product is presented to the public
+  example: Her debut at the festival drew a large crowd.
+  tr: ilk çıkış
+  de: Debüt  <- CHECK
+[debut:perform_first_time] verb · C1
+  gloss: to appear or perform in public for the first time
+  definition: to perform or appear in public for the very first time
+  example: The young violinist will debut with the city orchestra tonight.
+  tr: ilk çıkışını yapmak
+  de: debütieren   | alternatives: sein Debüt geben / erstmals auftreten  <- CHECK
+
+## WORD: decade
+[decade:ten_years] noun · B2
+  gloss: a period of ten years
+  definition: a period of ten years
+  example: The museum has changed a lot over the last decade.
+  tr: on yıl
+  de: Jahrzehnt  <- CHECK
+
+## WORD: decay
+[decay:rot_away] verb · B2
+  gloss: to be gradually destroyed by natural processes
+  definition: to slowly break down and disappear through the effects of nature
+  example: The fallen leaves decay on the damp forest floor.
+  tr: çürümek
+  de: verrotten   | alternatives: zerfallen  <- CHECK
+[decay:decline_in_quality] verb · B2
+  gloss: to become gradually worse in quality or condition
+  definition: to become gradually worse in quality or condition
+  example: The old hotel began to decay after years of neglect.
+  tr: bozulmak   | alternatives: kötüleşmek
+  de: verfallen   | alternatives: verkommen / sich verschlechtern  <- CHECK
+
+## WORD: decease
+[decease:death] noun · C1
+  gloss: the act of dying; the end of life
+  definition: the end of someone's life; the act of dying
+  example: Upon his decease, the house passed to his eldest son.
+  tr: ölüm
+  de: Tod   | alternatives: Ableben  <- CHECK
+
+## WORD: deceive
+[deceive:mislead] verb · B2
+  gloss: to make someone believe something that is not true
+  definition: to make someone believe something that is not true
+  example: He tried to deceive us about the cost of the repairs.
+  tr: aldatmak   | alternatives: kandırmak / yanıltmak
+  de: täuschen   | alternatives: irreführen  <- CHECK
+
+## WORD: decent
+[decent:good_enough] adjective · B2
+  gloss: of acceptable or satisfactory quality
+  definition: good enough to meet a reasonable standard
+  example: The hotel was decent, though the breakfast was disappointing.
+  tr: fena olmayan   | alternatives: iyi / kabul edilebilir / yeterli
+  de: ordentlich   | alternatives: annehmbar / akzeptabel / passabel  <- CHECK
+[decent:respectable] adjective · B2
+  gloss: honest, kind, or morally good
+  definition: honest and fair, and behaving in a way people can respect
+  example: He is a decent man who always helps his neighbors.
+  tr: dürüst   | alternatives: namuslu / ahlaklı
+  de: anständig   | alternatives: rechtschaffen  <- CHECK
+
+## WORD: deceptive
+[deceptive:misleading] adjective · B2
+  gloss: making someone believe something that is not true
+  definition: causing someone to believe something that is not true
+  example: The advertisement was deceptive, so I checked the details carefully.
+  tr: yanıltıcı   | alternatives: aldatıcı
+  de: irreführend   | alternatives: täuschend / trügerisch  <- CHECK
+
+## WORD: decide
+[decide:make_choice] verb · A2
+  gloss: to choose something after thinking about it
+  definition: to think about different options and then choose one
+  example: We need to decide where to eat tonight.
+  tr: karar vermek   | alternatives: seçmek
+  de: entscheiden   | alternatives: sich entscheiden  <- CHECK
+[decide:settle_question] verb · B2
+  gloss: to determine the result of something
+  definition: to give a final answer about what will happen or be accepted
+  example: The judge will decide whether the evidence is strong enough.
+  tr: karar vermek   | alternatives: karara bağlamak / belirlemek
+  de: entscheiden   | alternatives: festlegen / bestimmen  <- CHECK
+
+## WORD: decision
+[decision:choice_made] noun · B1
+  gloss: a choice or judgment you make after thinking
+  definition: a choice you make after thinking about what to do
+  example: After comparing the prices, we made our decision.
+  tr: karar
+  de: Entscheidung  <- CHECK
+
+## WORD: decisive
+[decisive:settling_outcome] adjective · B2
+  gloss: able to settle a question or decide an outcome
+  definition: able to determine how a situation or question ends
+  example: Her final goal was decisive in the championship match.
+  tr: belirleyici
+  de: entscheidend   | alternatives: ausschlaggebend  <- CHECK
+[decisive:able_to_decide] adjective · B2
+  gloss: able to make decisions quickly and firmly
+  definition: quick and firm when choosing what to do
+  example: A good leader must be decisive in difficult moments.
+  tr: kararlı
+  de: entscheidungsfreudig   | alternatives: entschlossen  <- CHECK
+
+## WORD: deck
+[deck:platform_surface] noun · B2
+  gloss: a flat surface on a ship or an outdoor platform attached to a house
+  definition: a flat outdoor area joined to a house, or a ship's floor
+  example: We sat on the deck and watched the sunset over the sea.
+  tr: güverte   | alternatives: teras
+  de: Deck   | alternatives: Terrasse  <- CHECK
+[deck:playing_card_set] noun · B1
+  gloss: a complete set of playing cards
+  definition: a complete set of cards used for playing games
+  example: We need a new deck because some cards are missing.
+  tr: deste   | alternatives: iskambil destesi
+  de: Kartenspiel  <- CHECK
+
+## WORD: declaration
+[declaration:formal_statement] noun · B1
+  gloss: an official or formal statement announcing something
+  definition: an official or formal statement that announces something
+  example: The two countries signed a declaration of peace.
+  tr: bildiri   | alternatives: deklarasyon
+  de: Erklärung  <- CHECK
+
+## WORD: declare
+[declare:state_officially] verb · B1
+  gloss: to say something officially or publicly
+  definition: to say something officially or publicly
+  example: The government declared a holiday for the whole country.
+  tr: ilan etmek   | alternatives: duyurmak / açıklamak
+  de: erklären   | alternatives: verkünden  <- CHECK
+[declare:customs_goods] verb · B1
+  gloss: to tell officials about goods you are bringing into a country
+  definition: to tell border officials what goods you are bringing into a country
+  example: You must declare any food you bring through customs.
+  tr: beyan etmek   | alternatives: bildirmek
+  de: anmelden   | alternatives: deklarieren  <- CHECK
+
+## WORD: decline
+[decline:decrease] verb · B2
+  gloss: to become less in amount, size, strength, or quality
+  definition: to become smaller in amount, number, or strength over time
+  example: Sales of printed newspapers have declined sharply in recent years.
+  tr: azalmak   | alternatives: düşmek
+  de: sinken   | alternatives: zurückgehen / abnehmen  <- CHECK
+[decline:refuse] verb · B2
+  gloss: to politely say no to an offer, invitation, or request
+  definition: to say no politely to something that someone offers or asks
+  example: She declined the invitation because she was too busy that week.
+  tr: reddetmek   | alternatives: geri çevirmek / kabul etmemek
+  de: ablehnen   | alternatives: absagen  <- CHECK
+[decline:decrease_2] noun · B1
+  gloss: a reduction in amount, quality, or strength
+  definition: a fall in the amount, quality, or strength of something
+  example: The town's decline began after the factory closed.
+  tr: düşüş   | alternatives: gerileme / azalma
+  de: Rückgang   | alternatives: Abnahme / Niedergang  <- CHECK
+
+## WORD: decomposition
+[decomposition:rotting_process] noun · B2
+  gloss: the process of decaying or rotting
+  definition: the natural process in which dead material gradually rots away
+  example: Warm, wet soil speeds up decomposition of fallen leaves.
+  tr: çürüme   | alternatives: ayrışma
+  de: Zersetzung   | alternatives: Verrottung  <- CHECK
+[decomposition:breaking_into_parts] noun · B2
+  gloss: the process of breaking something into smaller parts or simpler substances
+  definition: the process of breaking something down into smaller or simpler parts
+  example: Strong light can cause the decomposition of some chemicals into simpler substances.
+  tr: ayrışma   | alternatives: parçalanma
+  de: Zersetzung   | alternatives: Aufspaltung / Zerlegung  <- CHECK
+
+## WORD: decorate
+[decorate:make_attractive] verb · A2
+  gloss: to add things to something to make it look nicer
+  definition: to add things to something to make it look nicer
+  example: We decorate the living room with flowers every spring.
+  tr: süslemek
+  de: schmücken   | alternatives: dekorieren  <- CHECK
+[decorate:give_award] verb · C1
+  gloss: to give someone an official honour or medal
+  definition: to officially give someone a medal for their service or achievements
+  example: The president will decorate the veterans at tomorrow’s ceremony.
+  tr: nişan vermek   | alternatives: madalya vermek
+  de: auszeichnen   | alternatives: ehren  <- CHECK
+
+## WORD: decoration
+[decoration:ornamentation] noun · B2
+  gloss: objects or design used to make something more attractive
+  definition: objects or patterns added to make a place or thing look more attractive
+  example: The room’s decoration matched the colors of the curtains.
+  tr: dekorasyon   | alternatives: süsleme
+  de: Dekoration   | alternatives: Schmuck / Ausschmückung  <- CHECK
+[decoration:act_of_decorating] noun · B2
+  gloss: the act or process of making something look attractive
+  definition: the process of changing a place or object to make it look better
+  example: The decoration of the hall took all afternoon.
+  tr: süsleme
+  de: Dekorieren   | alternatives: Dekoration  <- CHECK
+[decoration:honour_award] noun · C1
+  gloss: an official award or medal for bravery, achievement, or service
+  definition: an official medal or award given for brave actions, important work, or long service
+  example: She received a decoration for her work during the disaster.
+  tr: nişan   | alternatives: madalya
+  de: Auszeichnung   | alternatives: Orden  <- CHECK
+
+## WORD: decorative
+[decorative:ornamental] adjective · B2
+  gloss: made to look pretty rather than to be useful
+  definition: pretty rather than useful, added to make something look nicer
+  example: She placed a decorative bowl on the table.
+  tr: dekoratif   | alternatives: süs amaçlı
+  de: dekorativ   | alternatives: schmückend  <- CHECK
+
+## WORD: decrease
+[decrease:become_less] verb · B1
+  gloss: to become smaller in amount, number, or size
+  definition: to become smaller in amount, number, or size
+  example: The number of students in our class decreased this year.
+  tr: azalmak   | alternatives: düşmek / eksilmek
+  de: abnehmen   | alternatives: sinken / zurückgehen  <- CHECK
+[decrease:reduction] noun · B1
+  gloss: a fall in the amount, number, or size of something
+  definition: a drop in the amount, number, or size of something
+  example: There was a decrease in visitors during the rainy season.
+  tr: azalma   | alternatives: düşüş
+  de: Rückgang   | alternatives: Abnahme / Verringerung  <- CHECK
+
+## WORD: decree
+[decree:official_order] noun · C1
+  gloss: an official order made by a government or ruler
+  definition: a formal decision from a government or leader that must be obeyed
+  example: The new decree changed school hours across the country.
+  tr: kararname   | alternatives: ferman / emir
+  de: Erlass   | alternatives: Verordnung / Dekret  <- CHECK
+[decree:order_officially] verb · C1
+  gloss: to officially order something by law or authority
+  definition: to make something a legal requirement through authority
+  example: The council decreed that shops must close by midnight.
+  tr: karar vermek   | alternatives: emretmek / buyurmak
+  de: anordnen   | alternatives: verordnen  <- CHECK
+
+## WORD: dedicate
+[dedicate:devote_time_effort] verb · B1
+  gloss: to give your time and effort to something or someone
+  definition: to spend your time and energy working toward something or helping someone
+  example: She decided to dedicate weekends to the community garden.
+  tr: adamak
+  de: widmen  <- CHECK
+[dedicate:inscribe_work] verb · B1
+  gloss: to write a book or song in honour of someone
+  definition: to write a message in a book or song to show respect for someone
+  example: She decided to dedicate her new song to her grandmother.
+  tr: ithaf etmek   | alternatives: adamak
+  de: widmen  <- CHECK
+
+## WORD: dedication
+[dedication:devotion] noun · B2
+  gloss: great commitment and hard work for a purpose
+  definition: great commitment and hard work for a purpose
+  example: Her dedication to the project impressed everyone on the team.
+  tr: özveri   | alternatives: bağlılık / adanmışlık
+  de: Hingabe   | alternatives: Engagement / Einsatz  <- CHECK
+[dedication:tribute_message] noun · B2
+  gloss: words showing respect or thanks to someone
+  definition: words that show respect or thanks to a person
+  example: The book's dedication thanked her family for their support.
+  tr: ithaf
+  de: Widmung  <- CHECK
+
+## WORD: deduce
+[deduce:infer_conclusion] verb · B2
+  gloss: to reach a conclusion by reasoning from known facts
+  definition: to reach a conclusion by thinking about the facts you know
+  example: From the wet streets, we deduced that it had rained.
+  tr: sonuç çıkarmak   | alternatives: çıkarmak
+  de: schließen   | alternatives: folgern / ableiten  <- CHECK
+
+## WORD: deduction
+[deduction:subtraction_amount] noun · B2
+  gloss: an amount taken away from a total or price
+  definition: an amount taken away from a total or price
+  example: The company makes a monthly deduction from my pay for insurance.
+  tr: kesinti   | alternatives: indirim
+  de: Abzug  <- CHECK
+[deduction:conclusion] noun · B2
+  gloss: a conclusion reached by reasoning from known facts
+  definition: a conclusion you reach by thinking about the facts you know
+  example: From the evidence, she made the deduction that he was lying.
+  tr: çıkarım   | alternatives: sonuç
+  de: Schlussfolgerung   | alternatives: Schluss  <- CHECK
+
+## WORD: deed
+[deed:action_act] noun · B1
+  gloss: something that someone does, especially a brave or good act
+  definition: an action that someone does, often brave or good
+  example: His kind deed helped the whole village survive the winter.
+  tr: eylem   | alternatives: davranış / iş / iyilik
+  de: Tat   | alternatives: Handlung  <- CHECK
+[deed:legal_document] noun · B2
+  gloss: an official legal document, especially for property
+  definition: an official paper that proves who owns a building or piece of land
+  example: The lawyer filed the deed after we bought the house.
+  tr: tapu   | alternatives: tapu senedi
+  de: Urkunde   | alternatives: Dokument  <- CHECK
+
+## WORD: deem
+[deem:consider_to_be] verb · B2
+  gloss: to consider or judge something to be a certain way
+  definition: to believe that someone or something has a particular quality or status
+  example: The committee deemed the plan too risky to fund.
+  tr: saymak   | alternatives: görmek
+  de: halten für   | alternatives: erachten / ansehen als  <- CHECK
+
+## WORD: deep
+[deep:extending_far_down] adjective · A2
+  gloss: going a long way down from the top or surface
+  definition: going a long way down from the top or surface
+  example: The water in the lake is very deep near the middle.
+  tr: derin
+  de: tief  <- CHECK
+[deep:far_in] adverb · A2
+  gloss: a long way inside or into something
+  definition: a long way inside or into something
+  example: We walked deep into the forest and got lost.
+  tr: derinlere
+  de: tief  <- CHECK
+[deep:low_in_pitch] adjective · B1
+  gloss: low in sound or voice
+  definition: having a low sound, especially when someone speaks or sings
+  example: My father has a deep voice that fills the whole room.
+  tr: kalın   | alternatives: tok
+  de: tief  <- CHECK
+[deep:dark_color] adjective · B1
+  gloss: dark and rich in color
+  definition: strong and dark in color, not pale
+  example: She wore a deep blue dress to the wedding.
+  tr: koyu   | alternatives: yoğun
+  de: tief   | alternatives: dunkel / kräftig / satt  <- CHECK
+
+## WORD: deepen
+[deepen:make_more_intense] verb · B2
+  gloss: to make something physically deeper or more intense
+  definition: to make a feeling or situation stronger or more serious
+  example: The sad news deepened their worry about the future.
+  tr: derinleştirmek
+  de: verstärken   | alternatives: vertiefen  <- CHECK
+[deepen:increase_knowledge] verb · B2
+  gloss: to improve your understanding of a subject
+  definition: to make your understanding of a subject greater or more complete
+  example: She took an advanced course to deepen her knowledge of history.
+  tr: derinleştirmek   | alternatives: artırmak
+  de: vertiefen   | alternatives: erweitern  <- CHECK
+[deepen:become_deeper] verb · B2
+  gloss: to become deeper in physical depth
+  definition: to extend farther below the surface
+  example: The river starts to deepen after the bridge.
+  tr: derinleşmek
+  de: tiefer werden   | alternatives: sich vertiefen  <- CHECK
+
+## WORD: deeply
+[deeply:very_much] adverb · B2
+  gloss: to a great degree or with strong feeling
+  definition: very strongly or to a great degree
+  example: The news deeply affected everyone in the room.
+  tr: derinden   | alternatives: çok
+  de: zutiefst   | alternatives: stark / sehr  <- CHECK
+[deeply:far_down] adverb · B1
+  gloss: far below the surface or far into something
+  definition: far down inside something
+  example: The roots grew deeply into the soil.
+  tr: derine   | alternatives: derinlere
+  de: tief  <- CHECK
+
+## WORD: deer
+[deer:wild_animal] noun · B2
+  gloss: a wild animal with antlers that eats grass and leaves
+  definition: a wild plant-eating animal whose males have large branching horns
+  example: We saw a deer near the road at dusk.
+  tr: geyik
+  de: Hirsch   | alternatives: Reh  <- CHECK
+
+## WORD: default
+[default:default_setting] noun · B2
+  gloss: the usual or automatic setting used when nothing else is chosen
+  definition: the option a computer or device uses unless you choose another
+  example: I changed the default on my phone to show larger text.
+  tr: varsayılan   | alternatives: varsayılan ayar
+  de: Standardeinstellung   | alternatives: Voreinstellung  <- CHECK
+[default:fail_to_pay] verb · C1
+  gloss: to fail to pay money that you owe
+  definition: to not pay back money that you owe on time
+  example: The company defaulted on its loan after sales fell.
+  tr: ödememek   | alternatives: temerrüde düşmek / borcunu ödememek
+  de: nicht zahlen   | alternatives: nicht zurückzahlen  <- CHECK
+
+## WORD: defeat
+[defeat:beat_opponent] verb · B1
+  gloss: to win against someone in a game, fight, or election
+  definition: to win a game, fight, or election against another person or team
+  example: Our team defeated the visitors by two goals.
+  tr: yenmek   | alternatives: mağlup etmek
+  de: besiegen   | alternatives: schlagen  <- CHECK
+[defeat:loss] noun · B2
+  gloss: an occasion when someone loses a game, fight, or election
+  definition: an occasion when someone loses a game, fight, or election
+  example: The team accepted their defeat and promised to train harder.
+  tr: yenilgi   | alternatives: mağlubiyet
+  de: Niederlage  <- CHECK
+[defeat:frustrate] verb · B2
+  gloss: to prevent a plan, proposal, or attempt from succeeding
+  definition: to stop a plan or effort from succeeding
+  example: The new law defeated all our attempts to change the system.
+  tr: boşa çıkarmak   | alternatives: bozmak / engellemek
+  de: vereiteln   | alternatives: durchkreuzen  <- CHECK
+
+## WORD: defect
+[defect:fault_flaw] noun · B2
+  gloss: a fault or problem that makes something imperfect
+  definition: a problem in something that makes it less good or work less well
+  example: The engineer found a defect during the final safety check.
+  tr: kusur   | alternatives: hata
+  de: Mangel   | alternatives: Defekt / Fehler  <- CHECK
+[defect:leave_country] verb · C1
+  gloss: to leave your country and join another one
+  definition: to abandon your homeland and move to live under another nation
+  example: The family decided to defect after years of political unrest.
+  tr: iltica etmek
+  de: überlaufen  <- CHECK
+
+## WORD: defend
+[defend:protect_from_attack] verb · B1
+  gloss: to protect someone or something from attack or harm
+  definition: to keep someone or something safe from attack or harm
+  example: A mother bird will defend her nest from danger.
+  tr: korumak   | alternatives: savunmak
+  de: verteidigen   | alternatives: beschützen / schützen  <- CHECK
+
+## WORD: defendant
+[defendant:accused_person] noun · C1
+  gloss: a person accused of a crime in a court case
+  definition: a person in court who is said to have committed a crime
+  example: The defendant stood quietly as the judge read the charges.
+  tr: sanık   | alternatives: davalı
+  de: Angeklagte  <- CHECK
+
+## WORD: defender
+[defender:protector] noun · B1
+  gloss: a person who protects someone or something from attack
+  definition: a person who keeps someone or something safe from harm
+  example: She became a strong defender of the forest and its animals.
+  tr: savunucu   | alternatives: koruyucu
+  de: Beschützer   | alternatives: Verteidiger  <- CHECK
+[defender:sports_player] noun · B1
+  gloss: a player whose job is to stop the other team scoring
+  definition: a player whose main job is to stop the other team from scoring
+  example: The defender blocked the shot just before the final whistle.
+  tr: savunma oyuncusu   | alternatives: defans / defans oyuncusu
+  de: Verteidiger   | alternatives: Abwehrspieler  <- CHECK
+
+## WORD: defense
+[defense:protection_against_attack] noun · B1
+  gloss: the act of protecting someone or something from attack or harm
+  definition: the act of keeping someone or something safe from harm
+  example: The soldiers fought bravely in defense of their country.
+  tr: savunma   | alternatives: koruma
+  de: Verteidigung   | alternatives: Schutz  <- CHECK
+[defense:justification] noun · B2
+  gloss: a reason or argument given to support something
+  definition: a reason or argument that supports an idea or action
+  example: Her defense of the new policy convinced the whole committee.
+  tr: savunma   | alternatives: gerekçe
+  de: Rechtfertigung   | alternatives: Verteidigung / Begründung  <- CHECK
+
+## WORD: defensive
+[defensive:protecting_against_attack] adjective · B2
+  gloss: intended to protect someone or something from attack
+  definition: made or used to protect against attack
+  example: The soldiers built a defensive wall around the camp.
+  tr: savunma   | alternatives: savunma amaçlı / koruyucu
+  de: defensiv   | alternatives: schützend  <- CHECK
+
+## WORD: deficiency
+[deficiency:lack_shortage] noun · B1
+  gloss: a lack or shortage of something needed
+  definition: a situation where there is not enough of something necessary
+  example: The doctor found a vitamin deficiency during my checkup.
+  tr: eksiklik   | alternatives: yetersizlik
+  de: Mangel  <- CHECK
+
+## WORD: deficit
+[deficit:shortfall] noun · B2
+  gloss: the amount by which something is less than needed
+  definition: an amount by which something is smaller than what is needed
+  example: The city faces a deficit in its budget this year.
+  tr: açık
+  de: Defizit   | alternatives: Fehlbetrag  <- CHECK
+
+## WORD: define
+[define:explain_meaning] verb · B1
+  gloss: to explain the exact meaning of a word, idea, or thing
+  definition: to say what a word or idea means
+  example: The teacher asked us to define the new word.
+  tr: tanımlamak   | alternatives: açıklamak
+  de: definieren   | alternatives: erklären  <- CHECK
+[define:mark_boundary] verb · B2
+  gloss: to show or establish the limits or shape of something
+  definition: to mark the edge or shape of something clearly
+  example: A low fence defines the garden's edge along the road.
+  tr: belirlemek   | alternatives: çizmek
+  de: abgrenzen   | alternatives: begrenzen  <- CHECK
+
+## WORD: definite
+[definite:certain_sure] adjective · B1
+  gloss: certain and clear; not doubtful
+  definition: certain and clear, with no doubt at all
+  example: We need a definite answer before Friday morning.
+  tr: kesin
+  de: eindeutig   | alternatives: bestimmt / klar  <- CHECK
+
+## WORD: definitely
+[definitely:without_doubt] adverb · B1
+  gloss: without any doubt; certainly
+  definition: without any doubt; in a way that is certain
+  example: I will definitely come to your party on Saturday.
+  tr: kesinlikle   | alternatives: mutlaka
+  de: bestimmt   | alternatives: definitiv / auf jeden Fall  <- CHECK
+
+## WORD: definition
+[definition:explanation_of_meaning] noun · B1
+  gloss: a statement explaining what a word or idea means
+  definition: an explanation of what a word or idea means
+  example: The teacher gave a clear definition of the new word.
+  tr: tanım   | alternatives: açıklama
+  de: Definition   | alternatives: Erklärung  <- CHECK
+
+## WORD: deforestation
+[deforestation:clearing_forests] noun · B2
+  gloss: the cutting down or removal of forests over a large area
+  definition: the removal of many trees from a wide area
+  example: Deforestation has reduced the habitat available to local wildlife.
+  tr: ormansızlaşma   | alternatives: ormansızlaştırma
+  de: Abholzung  <- CHECK
+
+## WORD: defy
+[defy:refuse_to_obey] verb · B2
+  gloss: to openly refuse to obey or accept someone or something
+  definition: to refuse to obey or accept someone or something
+  example: The workers decided to defy the new safety rules.
+  tr: karşı gelmek   | alternatives: karşı çıkmak / itaat etmemek
+  de: sich widersetzen   | alternatives: trotzen / missachten  <- CHECK
+[defy:defy_explanation] verb · B2
+  gloss: to be impossible to explain, predict, or describe
+  definition: to be too unusual or complex for people to explain or predict
+  example: The strange noise in the old house defied explanation.
+  tr: açıklanamamak   | alternatives: akıl almamak / anlaşılmaz olmak
+  de: unerklärlich sein  <- CHECK
+
+## WORD: degradation
+[degradation:worsening_condition] noun · C1
+  gloss: the process of becoming worse in quality or condition
+  definition: a gradual process in which something becomes poorer in quality or less effective
+  example: The report warned that soil degradation was accelerating.
+  tr: bozulma   | alternatives: kötüleşme
+  de: Verschlechterung   | alternatives: Abbau  <- CHECK
+[degradation:humiliation] noun · C1
+  gloss: treatment that makes someone lose dignity or self-respect
+  definition: treatment that makes someone feel ashamed and less worthy
+  example: The workers protested against the degradation they faced at work.
+  tr: aşağılanma   | alternatives: küçük düşürülme
+  de: Demütigung   | alternatives: Erniedrigung  <- CHECK
+
+## WORD: degrade
+[degrade:reduce_quality] verb · C1
+  gloss: to make something worse in quality or condition
+  definition: to make something worse in quality or condition
+  example: Exposure to sunlight can degrade plastic over time.
+  tr: bozmak   | alternatives: kalitesini düşürmek
+  de: verschlechtern   | alternatives: beeinträchtigen  <- CHECK
+[degrade:humiliate] verb · C1
+  gloss: to treat someone with no respect, making them feel worthless
+  definition: to make someone feel ashamed by treating them as less important
+  example: The manager apologized after he degraded her in front of everyone.
+  tr: aşağılamak   | alternatives: küçük düşürmek
+  de: demütigen   | alternatives: erniedrigen  <- CHECK
+
+## WORD: degree
+[degree:academic_qualification] noun · A2
+  gloss: a qualification given by a university after a course of study
+  definition: a certificate showing you finished a program at a university
+  example: She hopes to get a degree in biology next year.
+  tr: üniversite diploması   | alternatives: diploma
+  de: Abschluss  <- CHECK
+[degree:unit_of_measurement] noun · A2
+  gloss: a unit for measuring temperature or angles
+  definition: a unit used to measure temperature or angles
+  example: Water freezes at zero degrees on this scale.
+  tr: derece
+  de: Grad  <- CHECK
+
+## WORD: dehumanize
+[dehumanize:deprive_human_qualities] verb · B2
+  gloss: to treat or describe people as lacking human qualities or dignity
+  definition: to treat people as if they do not deserve respect or compassion
+  example: The report warned that labels can dehumanize entire groups.
+  tr: insanlıktan çıkarmak
+  de: entmenschlichen  <- CHECK
+
+## WORD: deity
+[deity:god_or_goddess] noun · C1
+  gloss: a god or goddess in a religion
+  definition: a being worshipped as having great power in a religion
+  example: The story describes a deity who protects the harvest.
+  tr: tanrı   | alternatives: ilah
+  de: Gottheit   | alternatives: Gott / Göttin  <- CHECK
+
+## WORD: delay
+[delay:make_late] verb · B1
+  gloss: to make something happen later than planned
+  definition: to make something happen later than planned
+  example: Heavy snow will delay our flight by two hours.
+  tr: geciktirmek
+  de: verzögern  <- CHECK
+[delay:waiting_time] noun · A2
+  gloss: a period of waiting before something happens
+  definition: a period of time when you must wait for something
+  example: There was a long delay before the train arrived.
+  tr: gecikme
+  de: Wartezeit   | alternatives: Verzögerung / Verspätung  <- CHECK
+
+## WORD: delegate
+[delegate:representative] noun · B2
+  gloss: a person chosen to speak or act for a group
+  definition: a person chosen to speak or act for a group
+  example: Each country sent one delegate to the peace conference.
+  tr: temsilci   | alternatives: delege
+  de: Delegierte   | alternatives: Vertreter  <- CHECK
+
+## WORD: delegation
+[delegation:group_of_people] noun · C1
+  gloss: a group of people chosen to represent others
+  definition: a group selected to speak or act for a larger organization
+  example: The delegation arrived early for the trade talks.
+  tr: heyet   | alternatives: delegasyon
+  de: Delegation   | alternatives: Abordnung / Delegiertengruppe  <- CHECK
+[delegation:giving_tasks] noun · C1
+  gloss: the act of giving work or authority to someone else
+  definition: the act of passing duties or decision-making power to another person
+  example: After the project grew, delegation helped the team meet deadlines.
+  tr: yetki devri   | alternatives: görev devri / görev dağıtımı
+  de: Delegation  <- CHECK
+
+## WORD: delete
+[delete:remove_text_or_data] verb · B1
+  gloss: to remove written or stored material
+  definition: to make written or stored information disappear
+  example: Please delete the old files from my computer.
+  tr: silmek
+  de: löschen   | alternatives: entfernen  <- CHECK
+
+## WORD: deliberate
+[deliberate:intentional] adjective · B2
+  gloss: done on purpose, not by accident
+  definition: done because someone chose it, rather than happening by chance
+  example: Her deliberate pause made everyone listen.
+  tr: kasıtlı
+  de: absichtlich   | alternatives: bewusst  <- CHECK
+[deliberate:slow_careful] adjective · B2
+  gloss: slow and careful, showing thought and control
+  definition: slow and careful, showing thought and control
+  example: She spoke in a deliberate way so everyone understood her.
+  tr: ölçülü   | alternatives: temkinli
+  de: bedächtig   | alternatives: überlegt  <- CHECK
+
+## WORD: deliberately
+[deliberately:on_purpose] adverb · B2
+  gloss: done on purpose, not by accident
+  definition: in a way that is planned, not by accident
+  example: She deliberately left the door open so the cat could come in.
+  tr: bilerek   | alternatives: kasten / isteyerek
+  de: absichtlich   | alternatives: bewusst  <- CHECK
+[deliberately:slowly_carefully] adverb · C1
+  gloss: slowly and carefully, without hurry
+  definition: in a slow and careful way, without hurrying
+  example: The old man walked deliberately across the icy parking lot.
+  tr: dikkatlice   | alternatives: özenle
+  de: bedächtig   | alternatives: gemächlich  <- CHECK
+
+## WORD: delicacy
+[delicacy:fine_food] noun · B2
+  gloss: a rare or expensive food considered special
+  definition: a special food that is rare or costly
+  example: The restaurant serves a local delicacy with dinner.
+  tr: lezzet   | alternatives: nadir yiyecek / özel yiyecek
+  de: Delikatesse   | alternatives: Spezialität  <- CHECK
+[delicacy:tactfulness] noun · B2
+  gloss: sensitive refinement in handling or understanding a situation
+  definition: careful and sensitive handling of a difficult situation
+  example: She handled the complaint with great delicacy and respect.
+  tr: incelik   | alternatives: nezaket
+  de: Feingefühl   | alternatives: Taktgefühl / Fingerspitzengefühl  <- CHECK
+
+## WORD: delicate
+[delicate:easily_damaged] adjective · B1
+  gloss: easily broken or damaged; needing careful handling
+  definition: easily broken or harmed, so it must be handled with care
+  example: These delicate glasses will break if you drop them.
+  tr: kırılgan   | alternatives: narin / hassas
+  de: zerbrechlich   | alternatives: empfindlich  <- CHECK
+[delicate:needing_tact] adjective · B2
+  gloss: needing careful and sensitive treatment
+  definition: needing thoughtful handling because people may feel upset or uncomfortable
+  example: She raised the delicate issue during a private meeting.
+  tr: hassas   | alternatives: nazik
+  de: heikel   | alternatives: delikat / sensibel  <- CHECK
+[delicate:fine_subtle] adjective · B2
+  gloss: fine in texture or working; subtle and precise
+  definition: made with very small details and great care
+  example: The watchmaker used delicate tools to repair the clock.
+  tr: hassas   | alternatives: ince / narin
+  de: fein   | alternatives: präzise  <- CHECK
+
+## WORD: delicately
+[delicately:gently] adverb · B2
+  gloss: in a careful, gentle way so as not to break or hurt
+  definition: in a careful, gentle way so as not to break or hurt
+  example: She held the tiny bird delicately in her hands.
+  tr: nazikçe   | alternatives: yumuşakça / incitmeden
+  de: behutsam   | alternatives: vorsichtig  <- CHECK
+[delicately:finely_detailed] adverb · B2
+  gloss: in a fine, subtle or finely detailed way
+  definition: in a way showing fine, subtle details
+  example: The artist delicately painted the tiny flowers on the vase.
+  tr: ince ince   | alternatives: incelikle
+  de: fein  <- CHECK
+[delicately:with_tact] adverb · B2
+  gloss: in a way that avoids upsetting or embarrassing someone
+  definition: in a way that avoids upsetting or embarrassing someone
+  example: She delicately told him his idea would not work.
+  tr: incelikle   | alternatives: nazikçe
+  de: taktvoll   | alternatives: behutsam  <- CHECK
+
+## WORD: delicious
+[delicious:tasting_very_good] adjective · A1
+  gloss: tasting or smelling very good
+  definition: having a very pleasant taste or smell
+  example: The soup smells delicious, so I can't wait to eat.
+  tr: lezzetli   | alternatives: nefis
+  de: lecker   | alternatives: köstlich / schmackhaft  <- CHECK
+
+## WORD: delight
+[delight:great_pleasure] noun · B1
+  gloss: a feeling of great pleasure or happiness
+  definition: a strong feeling of happiness and enjoyment
+  example: The children watched the fireworks with delight.
+  tr: keyif   | alternatives: zevk / haz
+  de: Freude   | alternatives: Vergnügen  <- CHECK
+[delight:please_greatly] verb · B2
+  gloss: to give someone great pleasure or happiness
+  definition: to give someone a lot of pleasure or joy
+  example: The children's laughter delighted everyone at the party.
+  tr: çok sevindirmek   | alternatives: memnun etmek
+  de: erfreuen   | alternatives: begeistern  <- CHECK
+
+## WORD: delighted
+[delighted:very_pleased] adjective · B1
+  gloss: feeling very happy and pleased about something
+  definition: feeling very happy because something good has happened
+  example: She was delighted when her brother came home.
+  tr: çok mutlu   | alternatives: çok memnun
+  de: erfreut   | alternatives: begeistert  <- CHECK
+
+## WORD: delightful
+[delightful:very_pleasant] adjective · B1
+  gloss: very pleasant or enjoyable
+  definition: very nice and enjoyable
+  example: We had a delightful afternoon by the sea.
+  tr: çok hoş   | alternatives: keyifli / hoş
+  de: wunderbar   | alternatives: herrlich / reizend  <- CHECK
+
+## WORD: deliver
+[deliver:bring_goods] verb · B1
+  gloss: to take goods, letters, or packages to a place or person
+  definition: to take letters or packages to a person or place
+  example: The postman will deliver your parcel before noon tomorrow.
+  tr: teslim etmek   | alternatives: ulaştırmak / götürmek
+  de: liefern   | alternatives: zustellen  <- CHECK
+[deliver:give_speech] verb · B1
+  gloss: to give a speech, talk, or formal statement
+  definition: to speak formally to a group of people
+  example: She will deliver a short speech at the ceremony.
+  tr: yapmak   | alternatives: vermek / sunmak
+  de: halten   | alternatives: vortragen  <- CHECK
+[deliver:keep_promise] verb · B2
+  gloss: to do what you promised or were expected to do
+  definition: to do what you said you would do, or meet an expected standard
+  example: Despite the delays, the team delivered on its promise.
+  tr: sözünü tutmak   | alternatives: yerine getirmek
+  de: halten   | alternatives: erfüllen  <- CHECK
+[deliver:give_birth] verb · B2
+  gloss: to give birth to a baby
+  definition: to bring a baby out of the mother's body
+  example: She delivered a healthy baby girl at the hospital.
+  tr: doğurmak
+  de: zur Welt bringen   | alternatives: gebären  <- CHECK
+
+## WORD: delivery
+[delivery:delivery_of_goods] noun · B1
+  gloss: the act of bringing goods or messages to someone
+  definition: the act of taking goods or letters to a person or place
+  example: The shop promised delivery of the sofa by Friday.
+  tr: teslimat
+  de: Lieferung   | alternatives: Zustellung  <- CHECK
+[delivery:giving_birth] noun · B1
+  gloss: the process of giving birth to a baby
+  definition: the process in which a baby comes out of its mother's body
+  example: The doctor stayed with her throughout the delivery.
+  tr: doğum
+  de: Geburt  <- CHECK
+[delivery:manner_of_speaking] noun · B2
+  gloss: the way someone speaks or performs in public
+  definition: the way a person speaks or performs in front of others
+  example: Her clear delivery made the speech easy to follow.
+  tr: ifade tarzı
+  de: Vortragsweise  <- CHECK
+
+## WORD: demand
+[demand:firm_request] noun · B1
+  gloss: a forceful request that someone do or provide something
+  definition: a strong request that something must be done or given
+  example: The workers made a demand for better pay and shorter hours.
+  tr: talep   | alternatives: istek
+  de: Forderung   | alternatives: Anspruch  <- CHECK
+[demand:need_or_interest] noun · B1
+  gloss: the amount of need or interest in something
+  definition: the amount of interest people have in buying or using something
+  example: During summer, demand for cold drinks rises.
+  tr: talep   | alternatives: istek
+  de: Nachfrage   | alternatives: Bedarf  <- CHECK
+[demand:insistently_request] verb · B1
+  gloss: to ask firmly or forcefully for something
+  definition: to ask for something in a strong and firm way
+  example: The workers demanded better pay and shorter working hours.
+  tr: talep etmek   | alternatives: istemek
+  de: fordern   | alternatives: verlangen  <- CHECK
+[demand:require] verb · B1
+  gloss: to need something as necessary or essential
+  definition: to need something as a necessary part of a situation
+  example: This job demands a lot of time and hard work.
+  tr: gerektirmek   | alternatives: istemek
+  de: erfordern   | alternatives: verlangen  <- CHECK
+
+## WORD: demanding
+[demanding:requiring_effort] adjective · B2
+  gloss: needing a lot of time, effort, or skill
+  definition: needing a lot of time, effort, or skill
+  example: Learning a new language is a demanding task.
+  tr: zorlu   | alternatives: zahmetli / yorucu
+  de: anspruchsvoll   | alternatives: aufwendig  <- CHECK
+[demanding:expecting_high_standards] adjective · B2
+  gloss: expecting a lot from other people
+  definition: expecting people to do their very best
+  example: Our coach is demanding, but the team respects her.
+  tr: talepkâr
+  de: anspruchsvoll   | alternatives: streng / fordernd  <- CHECK
+
+## WORD: democracy
+[democracy:system_of_government] noun · B1
+  gloss: a system where people elect their government
+  definition: a way of governing in which people choose their leaders by voting
+  example: The country has had a democracy for many years.
+  tr: demokrasi
+  de: Demokratie  <- CHECK
+
+## WORD: democratic
+[democratic:of_democracy] adjective · B1
+  gloss: relating to a system where people elect their government
+  definition: relating to a system in which people choose their leaders by voting
+  example: The country held its first democratic election last spring.
+  tr: demokratik
+  de: demokratisch  <- CHECK
+[democratic:fair_equal] adjective · B2
+  gloss: treating everyone equally and giving them a say
+  definition: allowing everyone an equal chance to share opinions and influence decisions
+  example: The group held a democratic vote on where to go.
+  tr: demokratik
+  de: demokratisch   | alternatives: gleichberechtigt  <- CHECK
+
+## WORD: demolish
+[demolish:destroy_building] verb · B2
+  gloss: to knock down or destroy a building or other structure
+  definition: to pull down a building or structure completely
+  example: The city plans to demolish the old station next year.
+  tr: yıkmak
+  de: abreißen   | alternatives: niederreißen  <- CHECK
+[demolish:disprove_argument] verb · B2
+  gloss: to prove an idea or argument completely wrong
+  definition: to show that an idea or argument is completely wrong
+  example: Her latest research demolishes the old theory about language learning.
+  tr: çürütmek
+  de: widerlegen   | alternatives: entkräften  <- CHECK
+
+## WORD: demon
+[demon:evil_spirit] noun · B2
+  gloss: an evil spirit or devil
+  definition: an evil spirit that people believe can harm them
+  example: The old story says a demon lived in that dark cave.
+  tr: şeytan   | alternatives: cin / iblis
+  de: Dämon   | alternatives: Teufel / böser Geist  <- CHECK
+
+## WORD: demonstrate
+[demonstrate:show_prove] verb · B1
+  gloss: to make clear that something is true or that a quality or feeling exists
+  definition: to show clearly that something is true or that someone has a particular quality
+  example: The test results demonstrate that the new method works.
+  tr: göstermek   | alternatives: kanıtlamak / ortaya koymak
+  de: zeigen   | alternatives: beweisen  <- CHECK
+[demonstrate:public_protest] verb · B2
+  gloss: to take part in a public gathering to express opposition or an opinion
+  definition: to join a public event to show that you oppose something or support an idea
+  example: Students plan to demonstrate outside the city hall tomorrow.
+  tr: gösteri yapmak   | alternatives: protesto etmek
+  de: demonstrieren   | alternatives: protestieren  <- CHECK
+
+## WORD: demonstration
+[demonstration:public_protest] noun · B1
+  gloss: a public gathering where people show opposition or support
+  definition: a public meeting where people show what they support or oppose
+  example: The demonstration began outside the city hall at noon.
+  tr: gösteri   | alternatives: protesto / miting
+  de: Demonstration   | alternatives: Protestkundgebung / Kundgebung  <- CHECK
+[demonstration:practical_demonstration] noun · B1
+  gloss: an act of showing how something works or is done
+  definition: an act of showing how something works or is done
+  example: The chef gave a demonstration of how to make fresh pasta.
+  tr: gösteri
+  de: Vorführung   | alternatives: Demonstration  <- CHECK
+[demonstration:showing_proof] noun · B2
+  gloss: an act or evidence that clearly proves something
+  definition: a clear act or fact that shows something is true
+  example: Her calm reaction was a demonstration of great inner strength.
+  tr: kanıt   | alternatives: gösterge / delil
+  de: Beweis  <- CHECK
+
+## WORD: den
+[den:animal_home] noun · B2
+  gloss: a hidden place where a wild animal lives or rests
+  definition: a hidden place where a wild animal lives or rests
+  example: The fox returned to its den before the sun came up.
+  tr: in
+  de: Bau   | alternatives: Höhle  <- CHECK
+[den:private_room] noun · B2
+  gloss: a private room in a house for relaxing, reading, or working
+  definition: a small private room in a home used for quiet activities
+  example: He spends every evening reading in his den.
+  tr: çalışma odası   | alternatives: özel oda / dinlenme odası
+  de: Arbeitszimmer  <- CHECK
+
+## WORD: denial
+[denial:refusal_request] noun · C1
+  gloss: a statement that something is not true or did not happen
+  definition: a statement saying that an event or fact is not true
+  example: The company issued a denial after the newspaper published its report.
+  tr: yalanlama   | alternatives: inkâr
+  de: Dementi  <- CHECK
+[denial:refusing_to_give] noun · C1
+  gloss: the act of refusing to give someone something they ask for
+  definition: the act of not allowing someone to have something they have asked for
+  example: The denial of her visa application came as a shock.
+  tr: reddetme   | alternatives: ret
+  de: Ablehnung   | alternatives: Verweigerung  <- CHECK
+
+## WORD: denim
+[denim:sturdy_cotton_fabric] noun · B2
+  gloss: strong cotton cloth used for jeans and work clothes
+  definition: strong cotton cloth often used to make jeans and work clothes
+  example: She wore a denim jacket to the outdoor concert.
+  tr: denim   | alternatives: kot kumaşı
+  de: Jeansstoff   | alternatives: Denim  <- CHECK
+
+## WORD: denote
+[denote:mean_signify] verb · C1
+  gloss: to be a sign of something; to mean
+  definition: to be a sign of something or to stand for it
+  example: On this map, red lines denote the main roads.
+  tr: göstermek   | alternatives: belirtmek / ifade etmek
+  de: bedeuten   | alternatives: bezeichnen / kennzeichnen  <- CHECK
+
+## WORD: denounce
+[denounce:condemn_publicly] verb · C1
+  gloss: to criticize someone or something strongly and publicly
+  definition: to say in public that someone or something is very wrong
+  example: The mayor denounced the new law as unfair to poor families.
+  tr: kınamak
+  de: anprangern   | alternatives: verurteilen  <- CHECK
+[denounce:report_authorities] verb · C1
+  gloss: to tell the police or authorities that someone has done wrong
+  definition: to report someone to the police or other officials for doing wrong
+  example: A neighbor denounced the man to the police after the robbery.
+  tr: ihbar etmek
+  de: anzeigen   | alternatives: denunzieren / verraten  <- CHECK
+
+## WORD: dense
+[dense:thickly_packed] adjective · B2
+  gloss: containing many things or people in a small space
+  definition: containing many people or things close together
+  example: We struggled to walk through the dense forest.
+  tr: sık   | alternatives: yoğun
+  de: dicht   | alternatives: gedrängt  <- CHECK
+[dense:hard_to_understand] adjective · B2
+  gloss: difficult to understand because it contains a lot of information
+  definition: hard to understand because it has a lot of information
+  example: The professor's lecture was so dense that I took notes for hours.
+  tr: yoğun
+  de: dicht   | alternatives: komplex  <- CHECK
+[dense:stupid] adjective · B2
+  gloss: slow to understand things; not clever
+  definition: slow to understand ideas or learn things
+  example: I felt dense when I couldn't solve the simple puzzle.
+  tr: aptal
+  de: begriffsstutzig   | alternatives: dumm / schwer von Begriff  <- CHECK
+
+## WORD: densely
+[densely:closely_packed] adverb · B2
+  gloss: with many things or people close together
+  definition: with many things or people in a small space
+  example: This is one of the most densely populated cities in the world.
+  tr: yoğun biçimde   | alternatives: sıkışık biçimde
+  de: dicht  <- CHECK
+
+## WORD: density
+[density:thickness_compactness] noun · C1
+  gloss: how heavy or tightly packed something is for its size
+  definition: the degree to which something is packed tightly or is heavy for its size
+  example: The high density of the crowd made it hard to move.
+  tr: yoğunluk
+  de: Dichte  <- CHECK
+
+## WORD: dental
+[dental:relating_to_teeth] adjective · B2
+  gloss: relating to teeth or the care of teeth
+  definition: relating to teeth or the care of them
+  example: She visits the dental clinic twice a year for a check-up.
+  tr: diş   | alternatives: dişle ilgili
+  de: zahnärztlich   | alternatives: Zahn-  <- CHECK
+
+## WORD: dentist
+[dentist:tooth_doctor] noun · A2
+  gloss: a doctor who takes care of people's teeth
+  definition: a person who checks and treats problems with people's teeth
+  example: I have an appointment with the dentist tomorrow.
+  tr: diş hekimi   | alternatives: dişçi
+  de: Zahnarzt  <- CHECK
+
+## WORD: deny
+[deny:say_not_true] verb · B1
+  gloss: to say that something is not true
+  definition: to say that something is not true
+  example: She denied taking the money from the drawer.
+  tr: inkâr etmek   | alternatives: reddetmek
+  de: abstreiten   | alternatives: bestreiten / leugnen  <- CHECK
+[deny:refuse_request] verb · B1
+  gloss: to refuse to give or allow something
+  definition: to say no to a request or not allow something
+  example: The manager denied my request for an extra day off.
+  tr: reddetmek
+  de: ablehnen   | alternatives: verweigern  <- CHECK
+
+## WORD: depart
+[depart:leave_a_place] verb · B1
+  gloss: to leave a place, especially to start a journey
+  definition: to go away from a place, often because a trip is beginning
+  example: Our train will depart from the central station at noon.
+  tr: ayrılmak   | alternatives: hareket etmek
+  de: abfahren   | alternatives: abreisen  <- CHECK
+
+## WORD: department
+[department:division_of_organization] noun · B1
+  gloss: a section of a large organization or company
+  definition: a part of a big company that does one kind of work
+  example: She works in the sales department of a large company.
+  tr: bölüm   | alternatives: departman
+  de: Abteilung   | alternatives: Bereich  <- CHECK
+[department:government_ministry] noun · B1
+  gloss: a government ministry in some countries
+  definition: a part of a country's government responsible for one area of public work
+  example: The department announced new rules for public transport.
+  tr: bakanlık   | alternatives: daire
+  de: Ministerium  <- CHECK
+[department:store_section] noun · A2
+  gloss: a section of a large shop selling one type of goods
+  definition: a part of a big shop that sells one kind of thing
+  example: You will find the shoes in the women's department.
+  tr: reyon   | alternatives: bölüm
+  de: Abteilung  <- CHECK
+[department:academic_division] noun · B1
+  gloss: a university section responsible for a subject or field of study
+  definition: a university group that teaches and studies one subject
+  example: She asked the biology department about course choices.
+  tr: bölüm
+  de: Fachbereich   | alternatives: Institut  <- CHECK
+
+## WORD: departure
+[departure:leaving_a_place] noun · B1
+  gloss: the act of leaving a place, especially to start a journey
+  definition: the act of leaving a place to start a trip
+  example: Our departure from the hotel is at eight tomorrow.
+  tr: ayrılış   | alternatives: kalkış / hareket
+  de: Abreise  <- CHECK
+[departure:change_from_usual] noun · B2
+  gloss: a change or difference from what is usual or expected
+  definition: a change from what is normal or expected
+  example: The film is a departure from his earlier work.
+  tr: farklılık   | alternatives: değişiklik / sapma
+  de: Abweichung  <- CHECK
+
+## WORD: depend
+[depend:rely_on] verb · A2
+  gloss: to need or rely on someone or something for support
+  definition: to need someone or something to give you help or support
+  example: Young children depend on adults for food and care.
+  tr: bağlı olmak   | alternatives: bağımlı olmak / muhtaç olmak / güvenmek
+  de: angewiesen sein auf   | alternatives: abhängig sein / sich verlassen auf  <- CHECK
+
+## WORD: dependable
+[dependable:reliable] adjective · B2
+  gloss: able to be trusted to do what is expected
+  definition: doing what is expected and keeping promises
+  example: Our dependable driver always arrives before the morning shift.
+  tr: güvenilir
+  de: zuverlässig   | alternatives: verlässlich  <- CHECK
+
+## WORD: dependence
+[dependence:reliance_on] noun · B2
+  gloss: the state of needing someone or something in order to survive or succeed
+  definition: a situation in which someone needs another person or thing to manage or succeed
+  example: After the storm, the town's dependence on generators became clear.
+  tr: bağımlılık
+  de: Abhängigkeit  <- CHECK
+
+## WORD: dependent
+[dependent:relying_on_someone] adjective · B1
+  gloss: needing someone or something for support or existence
+  definition: needing help or support from another person or thing
+  example: After the accident, he was dependent on his family for a while.
+  tr: bağımlı   | alternatives: muhtaç
+  de: abhängig   | alternatives: angewiesen  <- CHECK
+[dependent:determined_by] adjective · B2
+  gloss: decided or controlled by something else
+  definition: decided or changed according to another thing
+  example: The final price is dependent on how much material we use.
+  tr: bağlı
+  de: abhängig   | alternatives: bedingt  <- CHECK
+
+## WORD: depict
+[depict:show_in_picture] verb · C1
+  gloss: to show someone or something in a picture or painting
+  definition: to show a person or scene in a painting, photo or drawing
+  example: The old painting depicts a quiet village beside a river.
+  tr: resmetmek   | alternatives: tasvir etmek / betimlemek
+  de: darstellen   | alternatives: abbilden / zeigen  <- CHECK
+[depict:describe_in_words] verb · C1
+  gloss: to describe something in words
+  definition: to give a written or spoken account of someone or something
+  example: The novel depicts village life during a difficult winter.
+  tr: betimlemek   | alternatives: anlatmak / tasvir etmek
+  de: schildern   | alternatives: beschreiben / darstellen  <- CHECK
+
+## WORD: deploy
+[deploy:position_for_use] verb · C1
+  gloss: to move people or equipment into position for a particular purpose
+  definition: to move people or equipment into place so they are ready for a specific task
+  example: The team deployed extra staff to the airport during the holiday rush.
+  tr: konuşlandırmak   | alternatives: yerleştirmek
+  de: einsetzen   | alternatives: stationieren  <- CHECK
+[deploy:put_to_use] verb · C1
+  gloss: to use resources, skills, or methods for a purpose
+  definition: to apply available resources or abilities toward achieving a particular goal
+  example: The team deployed its expertise during the product launch.
+  tr: kullanmak   | alternatives: devreye sokmak / seferber etmek
+  de: einsetzen   | alternatives: anwenden / nutzen  <- CHECK
+
+## WORD: deport
+[deport:expel_from_country] verb · C1
+  gloss: to force a foreigner to leave a country
+  definition: to force someone who is not a citizen to leave a country
+  example: The government decided to deport him after his visa expired.
+  tr: sınır dışı etmek
+  de: abschieben  <- CHECK
+
+## WORD: deposit
+[deposit:upfront_payment] noun · B1
+  gloss: money paid in advance as part of a larger payment
+  definition: money paid before the full amount is due
+  example: We paid a deposit when we booked the apartment.
+  tr: kapora   | alternatives: ön ödeme
+  de: Anzahlung  <- CHECK
+[deposit:bank_deposit] noun · B1
+  gloss: money paid into a bank account
+  definition: money that you put into your bank account
+  example: She made a deposit of two hundred euros yesterday.
+  tr: para yatırma   | alternatives: mevduat
+  de: Einzahlung  <- CHECK
+[deposit:put_money_in_bank] verb · B2
+  gloss: to put money into a bank account
+  definition: to add money to an account at a bank
+  example: You can deposit your paycheck using the bank's mobile app.
+  tr: yatırmak
+  de: einzahlen  <- CHECK
+[deposit:leave_for_safekeeping] verb · B2
+  gloss: to leave something somewhere for safekeeping or later collection
+  definition: to leave something with someone so it is kept safe
+  example: You can deposit your bags at the hotel desk until noon.
+  tr: bırakmak   | alternatives: emanet etmek / teslim etmek
+  de: abgeben   | alternatives: hinterlegen  <- CHECK
+
+## WORD: depress
+[depress:make_sad] verb · B1
+  gloss: to make someone feel sad and without hope
+  definition: to make someone feel sad and without hope
+  example: The bad news depressed everyone in the office.
+  tr: üzmek   | alternatives: kederlendirmek
+  de: bedrücken  <- CHECK
+[depress:reduce_or_lower] verb · C1
+  gloss: to make something lower, weaker, or less active
+  definition: to cause a drop in the level, value, or activity of something
+  example: High interest rates can depress demand for new homes.
+  tr: azaltmak   | alternatives: düşürmek / baskılamak
+  de: senken   | alternatives: dämpfen / verringern  <- CHECK
+
+## WORD: depressed
+[depressed:sad] adjective · B1
+  gloss: feeling very sad and without hope
+  definition: feeling very sad and without hope
+  example: He stayed in bed all day because he felt depressed.
+  tr: depresif   | alternatives: çökkün
+  de: deprimiert   | alternatives: niedergeschlagen  <- CHECK
+[depressed:economically_weak] adjective · B2
+  gloss: having little economic activity and few jobs
+  definition: having little business activity and few available jobs
+  example: The factory closed, leaving the region economically depressed.
+  tr: durgun   | alternatives: ekonomik açıdan durgun
+  de: wirtschaftsschwach   | alternatives: strukturschwach  <- CHECK
+
+## WORD: depressing
+[depressing:makes_sad] adjective · B1
+  gloss: making you feel sad and without hope
+  definition: making you feel unhappy and unable to expect things to improve
+  example: The empty streets looked depressing after the shops closed.
+  tr: iç karartıcı   | alternatives: moral bozucu
+  de: deprimierend   | alternatives: bedrückend  <- CHECK
+
+## WORD: depression
+[depression:sadness_condition] noun · B1
+  gloss: a medical condition causing lasting sadness and loss of interest
+  definition: a medical condition that makes someone very sad and lose interest for a long time
+  example: After months of feeling hopeless, he was treated for depression.
+  tr: depresyon
+  de: Depression  <- CHECK
+[depression:economic_slump] noun · B2
+  gloss: a period when economic activity and trade are very low
+  definition: a long period when business activity and trade are very low
+  example: Many factories closed during the economic depression of the 1930s.
+  tr: ekonomik bunalım   | alternatives: buhran / ekonomik kriz
+  de: Wirtschaftskrise   | alternatives: Depression  <- CHECK
+
+## WORD: deprive
+[deprive:take_away_from] verb · B1
+  gloss: to take something away from someone or prevent them having it
+  definition: to take something away from someone or stop them having it
+  example: The new rules deprive workers of their lunch break.
+  tr: mahrum bırakmak   | alternatives: yoksun bırakmak
+  de: nehmen   | alternatives: berauben / entziehen / vorenthalten  <- CHECK
+
+## WORD: depth
+[depth:deepness] noun · B1
+  gloss: the distance from the top down to the bottom
+  definition: the distance from a surface down to its bottom
+  example: Measure the depth of the pool before you dive.
+  tr: derinlik
+  de: Tiefe  <- CHECK
+[depth:intensity] noun · B2
+  gloss: the strength or seriousness of a feeling or situation
+  definition: the strength or seriousness of a feeling or situation
+  example: The depth of her sadness surprised everyone around her.
+  tr: yoğunluk   | alternatives: derinlik / şiddet
+  de: Tiefe   | alternatives: Stärke  <- CHECK
+
+## WORD: deputy
+[deputy:second_in_command] noun · B2
+  gloss: person next in rank below a leader, who acts for them
+  definition: a person who takes charge when the leader is away
+  example: The deputy led the meeting while the director was ill.
+  tr: yardımcı   | alternatives: vekil
+  de: Stellvertreter   | alternatives: Vertreter  <- CHECK
+[deputy:law_enforcement_officer] noun · B2
+  gloss: officer ranking below a sheriff in the US
+  definition: a law officer who works for a sheriff in the United States
+  example: The deputy arrested the man and took him to the county jail.
+  tr: şerif yardımcısı
+  de: Hilfssheriff  <- CHECK
+[deputy:parliament_member] noun · B2
+  gloss: elected member of a parliament, as in France
+  definition: a person chosen by voters to make laws in some countries
+  example: The deputy spoke in parliament about the new education law.
+  tr: milletvekili   | alternatives: parlamenter
+  de: Abgeordneter  <- CHECK
+
+## WORD: derivative
+[derivative:based_on_original] adjective · C1
+  gloss: copied or developed from something else; not original
+  definition: copied from or developed out of something else, not new or original
+  example: Critics dismissed the film as derivative and lacking fresh ideas.
+  tr: özgün olmayan   | alternatives: taklit
+  de: unoriginell   | alternatives: abgeleitet  <- CHECK
+[derivative:financial_instrument] noun · C1
+  gloss: a financial product whose value depends on another asset
+  definition: a financial contract whose price changes with the value of another investment
+  example: The fund bought a derivative to manage its currency risk.
+  tr: türev   | alternatives: türev ürün
+  de: Derivat   | alternatives: Finanzderivat  <- CHECK

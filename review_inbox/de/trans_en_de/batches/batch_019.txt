@@ -1,0 +1,2165 @@
+## WORD: grain
+[grain:cereal_seed] noun · B1
+  gloss: the seeds of food plants such as wheat or rice
+  definition: the seeds of plants like wheat and rice, used as food
+  example: Farmers harvest the grain in late summer.
+  tr: tahıl
+  de: Getreide   | alternatives: Korn  <- CHECK
+[grain:small_particle] noun · B2
+  gloss: a very small hard piece of something, like sand or salt
+  definition: a very small hard piece of something, such as sand or salt
+  example: A single grain of sand got stuck in my shoe.
+  tr: tane   | alternatives: zerre
+  de: Korn   | alternatives: Körnchen  <- CHECK
+[grain:surface_texture] noun · B2
+  gloss: the visible pattern or texture of wood, stone, or a photograph
+  definition: the visible pattern or texture in wood, stone, or a photograph
+  example: The grain of the old wooden table was beautiful.
+  tr: doku   | alternatives: damar
+  de: Maserung   | alternatives: Struktur  <- CHECK
+
+## WORD: gram
+[gram:metric_unit] noun · A2
+  gloss: a metric unit of weight, one thousandth of a kilogram
+  definition: a small unit of weight, one thousandth of a kilogram
+  example: Add five grams of salt to the soup.
+  tr: gram
+  de: Gramm  <- CHECK
+
+## WORD: grammar
+[grammar:language_rules] noun · A1
+  gloss: the rules for how words are used in a language
+  definition: rules for putting words together correctly in a language
+  example: We study grammar for ten minutes every morning.
+  tr: dil bilgisi
+  de: Grammatik  <- CHECK
+
+## WORD: grammatical
+[grammatical:relating_to_grammar] adjective · C1
+  gloss: relating to the rules of grammar in a language
+  definition: relating to the rules that govern how words form sentences
+  example: The course includes a section on grammatical patterns in older texts.
+  tr: dil bilgisel   | alternatives: dil bilgisiyle ilgili
+  de: grammatisch  <- CHECK
+[grammatical:correctly_formed] adjective · C1
+  gloss: correct according to the rules of grammar
+  definition: following the rules for how words are put together in a language
+  example: Her essay was clear, and every sentence was grammatical.
+  tr: dil bilgisine uygun
+  de: grammatisch korrekt   | alternatives: grammatikalisch korrekt / grammatisch richtig  <- CHECK
+
+## WORD: grand
+[grand:impressive_large] adjective · B2
+  gloss: large and impressive in size or appearance
+  definition: very large and impressive to look at
+  example: They held the wedding in a grand old hall.
+  tr: görkemli   | alternatives: heybetli
+  de: imposant   | alternatives: prächtig  <- CHECK
+
+## WORD: grandchild
+[grandchild:child_of_ones_child] noun · A2
+  gloss: the child of your son or daughter
+  definition: the child of your son or daughter
+  example: My grandchild stays with us every weekend.
+  tr: torun
+  de: Enkel   | alternatives: Enkelkind  <- CHECK
+
+## WORD: granddad
+[granddad:grandfather] noun · A2
+  gloss: the father of your mother or father
+  definition: the father of your mother or father
+  example: My granddad tells funny stories about his childhood.
+  tr: dede   | alternatives: büyükbaba
+  de: Opa   | alternatives: Großvater  <- CHECK
+
+## WORD: granddaughter
+[granddaughter:child_of_child] noun · A2
+  gloss: the daughter of your son or daughter
+  definition: the female child of your son or daughter
+  example: My granddaughter loves to draw pictures with me.
+  tr: torun   | alternatives: kız torun
+  de: Enkelin  <- CHECK
+
+## WORD: grandfather
+[grandfather:grandfather] noun · A1
+  gloss: the father of one of your parents
+  definition: the father of your mother or father
+  example: My grandfather tells me stories about his childhood.
+  tr: dede   | alternatives: büyükbaba
+  de: Großvater   | alternatives: Opa  <- CHECK
+
+## WORD: grandma
+[grandma:grandmother] noun · A1
+  gloss: the mother of your father or mother
+  definition: your mother’s or father’s mother
+  example: My grandma makes soup for us on Sundays.
+  tr: büyükanne   | alternatives: babaanne / anneanne
+  de: Oma   | alternatives: Großmutter  <- CHECK
+
+## WORD: grandmother
+[grandmother:parent_of_parent] noun · A1
+  gloss: the mother of your father or mother
+  definition: the mother of your mother or father
+  example: My grandmother makes the best cookies in the world.
+  tr: büyükanne   | alternatives: nine
+  de: Großmutter   | alternatives: Oma  <- CHECK
+
+## WORD: grandpa
+[grandpa:grandfather] noun · A1
+  gloss: the father of your mother or father
+  definition: the father of your mother or your father
+  example: My grandpa tells me funny stories every night.
+  tr: dede   | alternatives: büyükbaba
+  de: Opa   | alternatives: Großvater  <- CHECK
+
+## WORD: grandparent
+[grandparent:parent_of_parent] noun · A1
+  gloss: the parent of your mother or father
+  definition: the mother or father of your own mother or father
+  example: Each student interviewed a grandparent about life in the past.
+  tr: büyükanne veya büyükbaba
+  de: Großelternteil  <- CHECK
+
+## WORD: grandson
+[grandson:child_of_child] noun · A2
+  gloss: the son of your son or daughter
+  definition: the son of your son or daughter
+  example: My grandson is coming to visit us this weekend.
+  tr: torun   | alternatives: erkek torun
+  de: Enkel   | alternatives: Enkelsohn  <- CHECK
+
+## WORD: granite
+[granite:hard_rock] noun · C1
+  gloss: a very hard grey rock used for building
+  definition: a very hard gray rock often used to build walls and buildings
+  example: The old church was built from solid granite.
+  tr: granit
+  de: Granit  <- CHECK
+
+## WORD: granny
+[granny:grandmother] noun · A2
+  gloss: an informal word for your grandmother
+  definition: the mother of your mother or father
+  example: My granny makes soup for us every Sunday.
+  tr: büyükanne   | alternatives: nine
+  de: Oma   | alternatives: Großmutter  <- CHECK
+
+## WORD: grant
+[grant:officially_give] verb · B1
+  gloss: to officially give or allow something
+  definition: to officially give someone permission or a right to do something
+  example: The city granted them permission to build a new house.
+  tr: vermek   | alternatives: tanımak / onaylamak
+  de: gewähren   | alternatives: erteilen  <- CHECK
+[grant:funding_award] noun · B1
+  gloss: money given for a particular purpose, usually by an organization
+  definition: money given by an organization to support a particular project
+  example: She used the grant to buy new computers for the lab.
+  tr: hibe   | alternatives: destek / yardım
+  de: Zuschuss  <- CHECK
+
+## WORD: grape
+[grape:fruit] noun · A1
+  gloss: a small round fruit that grows in bunches
+  definition: a small, round fruit that grows in groups on a plant
+  example: She put some grapes in my lunch box.
+  tr: üzüm
+  de: Traube   | alternatives: Weintraube  <- CHECK
+
+## WORD: graph
+[graph:data_graph] noun · B1
+  gloss: a visual representation showing data or relationships using lines, bars, or points
+  definition: a picture that shows information using lines, bars, or points
+  example: The graph shows how temperatures changed during the week.
+  tr: grafik
+  de: Diagramm   | alternatives: Grafik  <- CHECK
+
+## WORD: graphic
+[graphic:vivid_detailed] adjective · B1
+  gloss: showing details clearly and realistically, often in a disturbing way
+  definition: showing very clear and strong details, often unpleasant ones
+  example: The news report gave a graphic description of the accident.
+  tr: canlı   | alternatives: ayrıntılı / gerçekçi / çarpıcı
+  de: drastisch   | alternatives: anschaulich  <- CHECK
+[graphic:visual_design] adjective · B1
+  gloss: relating to pictures, images, drawing, or visual design
+  definition: relating to pictures, drawings, or the way images are arranged
+  example: She studied graphic design at college before starting work.
+  tr: grafik   | alternatives: görsel
+  de: grafisch  <- CHECK
+
+## WORD: graphically
+[graphically:in_vivid_detail] adverb · B2
+  gloss: in a clear and detailed way, often with images
+  definition: in a way that makes something easy to picture, using clear details or images
+  example: The guide graphically describes the storm's damage to the village.
+  tr: canlı biçimde   | alternatives: ayrıntılı bir şekilde
+  de: anschaulich   | alternatives: bildhaft  <- CHECK
+
+## WORD: graphics
+[graphics:visual_images] noun · B1
+  gloss: pictures, designs, or images, especially on a computer
+  definition: pictures or designs shown on a computer screen
+  example: The game has colorful graphics and clear sound effects.
+  tr: grafik   | alternatives: grafikler
+  de: Grafik   | alternatives: Bilder  <- CHECK
+
+## WORD: grasp
+[grasp:hold] noun · B2
+  gloss: a firm hold or grip with the hand
+  definition: a strong way of holding something in your hand
+  example: She tightened her grasp on the railing as the bus moved.
+  tr: tutuş   | alternatives: kavrama
+  de: Griff  <- CHECK
+[grasp:understanding] noun · B2
+  gloss: an understanding of a subject or idea
+  definition: the ability to understand a subject or idea well
+  example: Her grasp of the rules impressed the whole team.
+  tr: kavrayış   | alternatives: anlayış
+  de: Verständnis  <- CHECK
+
+## WORD: grass
+[grass:green_plant] noun · A1
+  gloss: the common green plant with thin leaves that covers fields
+  definition: a common green plant with thin leaves that grows in fields
+  example: The sheep are eating grass in the field.
+  tr: ot   | alternatives: çimen / çim
+  de: Gras  <- CHECK
+[grass:lawn_cover] noun · A2
+  gloss: short grass covering an area of ground, especially in a garden
+  definition: the short green plants covering the ground in a garden
+  example: The children are playing on the grass in the garden.
+  tr: çim   | alternatives: çimen
+  de: Rasen  <- CHECK
+
+## WORD: grateful
+[grateful:thankful] adjective · A2
+  gloss: feeling thankful for something someone has done
+  definition: feeling thankful for something someone has done for you
+  example: I am grateful for all your help yesterday.
+  tr: minnettar   | alternatives: müteşekkir
+  de: dankbar  <- CHECK
+
+## WORD: gratitude
+[gratitude:thankfulness] noun · B1
+  gloss: the feeling of being thankful for something
+  definition: a feeling of being glad for someone's help or kindness
+  example: She expressed her gratitude with a handwritten note.
+  tr: minnettarlık   | alternatives: şükran / teşekkür
+  de: Dankbarkeit  <- CHECK
+
+## WORD: grave
+[grave:burial_place] noun · B1
+  gloss: a place in the ground where a dead person is buried
+  definition: a place in the ground where someone who has died is laid
+  example: They placed flowers on her grave after the service.
+  tr: mezar
+  de: Grab  <- CHECK
+
+## WORD: gravel
+[gravel:small_stones] noun · B1
+  gloss: very small stones used to make paths and roads
+  definition: very small stones used to cover paths and roads
+  example: The path to the house was covered with gravel.
+  tr: çakıl   | alternatives: mıcır
+  de: Kies   | alternatives: Schotter  <- CHECK
+
+## WORD: gravestone
+[gravestone:burial_marker] noun · B2
+  gloss: a stone marker on a grave showing the dead person's name
+  definition: a marker at a burial place, often showing a person's name
+  example: We placed flowers beside the old gravestone on Sunday.
+  tr: mezar taşı
+  de: Grabstein  <- CHECK
+
+## WORD: graveyard
+[graveyard:burial_ground] noun · A2
+  gloss: an area of ground where dead people are buried
+  definition: a place where dead people are buried
+  example: We walked quietly through the graveyard after visiting the church.
+  tr: mezarlık
+  de: Friedhof  <- CHECK
+
+## WORD: gravitation
+[gravitation:force_of_attraction] noun · B2
+  gloss: the force that pulls objects towards each other
+  definition: a natural force that draws objects toward one another
+  example: Scientists study gravitation to understand how planets move through space.
+  tr: kütleçekim   | alternatives: kütle çekimi
+  de: Gravitation   | alternatives: Schwerkraft / Anziehungskraft  <- CHECK
+
+## WORD: gravitational
+[gravitational:relating_to_gravity] adjective · C1
+  gloss: relating to gravity, the force that attracts objects toward each other
+  definition: connected with the force that pulls objects toward one another
+  example: The gravitational effects of the planet changed the spacecraft's path.
+  tr: kütleçekimsel   | alternatives: yerçekimsel
+  de: gravitativ   | alternatives: Gravitations-  <- CHECK
+
+## WORD: gravity
+[gravity:physical_force] noun · B1
+  gloss: the force that attracts objects toward one another, especially toward Earth
+  definition: the force that pulls things down toward the ground
+  example: Without gravity, everything on Earth would float away.
+  tr: yerçekimi
+  de: Schwerkraft   | alternatives: Gravitation  <- CHECK
+[gravity:seriousness] noun · B2
+  gloss: the seriousness or importance of a situation or matter
+  definition: how serious and important a situation is
+  example: At first, nobody understood the gravity of the situation.
+  tr: ciddiyet   | alternatives: önem
+  de: Ernst   | alternatives: Schwere  <- CHECK
+
+## WORD: gravy
+[gravy:meat_sauce] noun · B1
+  gloss: a sauce made from the juices of cooked meat
+  definition: a thick sauce made with liquid from cooked meat
+  example: We poured gravy over the potatoes at dinner.
+  tr: et sosu   | alternatives: sos
+  de: Bratensoße   | alternatives: Soße  <- CHECK
+
+## WORD: gray
+[gray:color_between_black_white] adjective · A1
+  gloss: having a colour between black and white
+  definition: having a color between black and white, like clouds on a rainy day
+  example: The sky looks gray before it starts to rain.
+  tr: gri
+  de: grau  <- CHECK
+[gray:dull_depressing] adjective · B1
+  gloss: dull, boring, or without interest
+  definition: dull and boring, with nothing interesting or exciting
+  example: The rainy weekend felt gray and endless to everyone.
+  tr: kasvetli   | alternatives: sıkıcı / donuk
+  de: trist   | alternatives: grau / trostlos  <- CHECK
+
+## WORD: graze
+[graze:eat_grass] verb · B1
+  gloss: to eat grass or plants, as animals do
+  definition: to feed on grass or other low-growing plants
+  example: The sheep graze in the field behind our house.
+  tr: otlamak
+  de: grasen   | alternatives: weiden  <- CHECK
+[graze:scrape_skin] verb · B1
+  gloss: to scrape or rub a surface, causing slight skin damage
+  definition: to rub or scrape the skin slightly so that it becomes sore
+  example: She fell off her bike and grazed her knee on the road.
+  tr: sıyırmak   | alternatives: sıyrılmak
+  de: aufschürfen   | alternatives: aufkratzen / schürfen  <- CHECK
+[graze:eat_small_amounts] verb · B2
+  gloss: to eat small amounts of food repeatedly throughout the day
+  definition: to eat small amounts of food many times during the day
+  example: She grazes on snacks instead of eating proper meals.
+  tr: atıştırmak
+  de: snacken   | alternatives: häppchenweise essen  <- CHECK
+
+## WORD: great
+[great:very_good] adjective · A1
+  gloss: very good or enjoyable
+  definition: very good or enjoyable
+  example: We had a great time at the beach.
+  tr: harika
+  de: toll   | alternatives: großartig / super  <- CHECK
+[great:very_large] adjective · A2
+  gloss: very large in amount, size or degree
+  definition: very big in amount, size or level
+  example: There was a great crowd at the concert last night.
+  tr: çok büyük   | alternatives: büyük / muazzam
+  de: groß   | alternatives: riesig / gewaltig  <- CHECK
+[great:important_famous] adjective · B1
+  gloss: important and well known
+  definition: important and known by many people
+  example: He was one of the greatest scientists of his century.
+  tr: büyük   | alternatives: ünlü / önemli
+  de: bedeutend   | alternatives: groß / berühmt  <- CHECK
+
+## WORD: greatly
+[greatly:very_much] adverb · A2
+  gloss: very much; to a large degree
+  definition: by a lot; to a high degree
+  example: The new road greatly improved travel to nearby towns.
+  tr: büyük ölçüde   | alternatives: çok
+  de: sehr   | alternatives: stark / erheblich  <- CHECK
+
+## WORD: greatness
+[greatness:greatness] noun · B2
+  gloss: the quality of being very good, important, or powerful
+  definition: the state of having exceptional skill, influence, or importance
+  example: The team hopes to achieve greatness this season.
+  tr: büyüklük   | alternatives: yücelik
+  de: Größe  <- CHECK
+
+## WORD: greedy
+[greedy:wanting_too_much] adjective · A2
+  gloss: wanting much more than one needs, especially money or food
+  definition: wanting much more than you need, especially money or food
+  example: He was too greedy and ate all the cake himself.
+  tr: açgözlü   | alternatives: obur
+  de: gierig  <- CHECK
+
+## WORD: green
+[green:color] adjective · A1
+  gloss: having or being the colour of grass or leaves
+  definition: having the color of grass or leaves
+  example: She painted the door green to match the trees.
+  tr: yeşil
+  de: grün  <- CHECK
+[green:environmentally_friendly] adjective · B1
+  gloss: not harmful to the environment
+  definition: not harmful to the environment
+  example: They installed solar panels to make their home greener.
+  tr: çevre dostu   | alternatives: doğa dostu
+  de: umweltfreundlich   | alternatives: ökologisch  <- CHECK
+[green:grassy_area] noun · B2
+  gloss: a public area of grass, often in a town
+  definition: an open area of grass where people can walk or play
+  example: The children played football on the village green.
+  tr: yeşil alan   | alternatives: çimenlik / çayır
+  de: Grünfläche  <- CHECK
+[green:inexperienced] adjective · B2
+  gloss: lacking experience or knowledge in a particular activity
+  definition: having little experience or knowledge of a particular activity
+  example: The new recruits were still green, so they watched first.
+  tr: acemi   | alternatives: deneyimsiz / toy
+  de: unerfahren   | alternatives: grün  <- CHECK
+
+## WORD: greenhouse
+[greenhouse:glass_building] noun · B1
+  gloss: a glass building for growing plants
+  definition: a glass building where plants are grown and kept warm
+  example: Tomatoes grow well in the greenhouse during cold months.
+  tr: sera
+  de: Gewächshaus  <- CHECK
+
+## WORD: greet
+[greet:welcome_someone] verb · A1
+  gloss: to say hello to someone when you meet them
+  definition: to use friendly words when you first see someone
+  example: She greets every guest at the door.
+  tr: selamlamak   | alternatives: karşılamak / selam vermek
+  de: begrüßen  <- CHECK
+[greet:react_to_something] verb · B2
+  gloss: to react to news or an idea in a particular way
+  definition: to react to news or an idea in a particular way
+  example: The workers greeted the new safety rules with anger.
+  tr: karşılamak
+  de: aufnehmen   | alternatives: begrüßen  <- CHECK
+
+## WORD: greeting
+[greeting:words_of_welcome] noun · B1
+  gloss: words or actions used to welcome someone
+  definition: words or actions used when you meet someone
+  example: She gave us a warm greeting at the door.
+  tr: karşılama   | alternatives: selam / selamlama
+  de: Begrüßung   | alternatives: Gruß  <- CHECK
+
+## WORD: grenade
+[grenade:explosive_bomb] noun · C1
+  gloss: a small bomb thrown by hand or fired from a gun
+  definition: a small bomb that is thrown by hand or shot from a weapon
+  example: The soldier threw the grenade far from the trench.
+  tr: el bombası
+  de: Granate   | alternatives: Handgranate  <- CHECK
+
+## WORD: grid
+[grid:network_of_lines] noun · B1
+  gloss: a pattern of crossing lines forming squares
+  definition: a pattern made by straight lines crossing to form squares
+  example: The city streets form a grid of squares.
+  tr: ızgara
+  de: Raster   | alternatives: Gitter  <- CHECK
+[grid:electricity_network] noun · B2
+  gloss: a system of power lines supplying electricity
+  definition: a system of wires and cables that carries electricity to homes and buildings
+  example: Storms damaged the grid, leaving thousands of homes without power.
+  tr: elektrik şebekesi   | alternatives: şebeke / elektrik ağı
+  de: Stromnetz  <- CHECK
+
+## WORD: grief
+[grief:deep_sadness] noun · B2
+  gloss: great sadness, especially after someone dies
+  definition: a very strong feeling of sadness after someone dies
+  example: She could not hide her grief at the funeral.
+  tr: keder   | alternatives: yas
+  de: Trauer   | alternatives: Kummer  <- CHECK
+
+## WORD: grieve
+[grieve:feel_sorrow] verb · B2
+  gloss: to feel very sad, especially after someone dies
+  definition: to feel great sadness, especially when someone has died
+  example: She needed time alone to grieve after her father's death.
+  tr: yas tutmak   | alternatives: üzülmek
+  de: trauern  <- CHECK
+
+## WORD: grill
+[grill:cooking_device] noun · B1
+  gloss: a metal frame used for cooking food over heat
+  definition: a metal frame used for cooking food over a fire
+  example: We cooked burgers and sausages on the grill in the garden.
+  tr: ızgara   | alternatives: mangal
+  de: Grill  <- CHECK
+[grill:cook_on_grill] verb · B1
+  gloss: to cook food over or under direct heat
+  definition: to cook food over or under strong direct heat
+  example: We grilled some chicken and vegetables for dinner last night.
+  tr: ızgara yapmak
+  de: grillen  <- CHECK
+[grill:question_intensely] verb · B2
+  gloss: to ask someone many difficult questions for a long time
+  definition: to press someone for answers with repeated, demanding questions
+  example: My parents grilled me about the broken window.
+  tr: sorguya çekmek   | alternatives: sıkıştırmak / sorgulamak
+  de: ausfragen   | alternatives: verhören  <- CHECK
+
+## WORD: grilled
+[grilled:cooked_on_grill] adjective · A2
+  gloss: cooked directly over or under strong heat, often on a metal grate
+  definition: cooked over a fire or under strong heat
+  example: We ordered grilled fish with rice for dinner.
+  tr: ızgara
+  de: gegrillt  <- CHECK
+
+## WORD: grim
+[grim:bleak_and_worrying] adjective · B2
+  gloss: unpleasant, serious, depressing, or without hope
+  definition: very bad and making people feel that a situation may not improve
+  example: The report painted a grim picture of the economy.
+  tr: karamsar
+  de: düster   | alternatives: trostlos / bedrückend  <- CHECK
+[grim:stern] adjective · B2
+  gloss: looking or behaving in a severe, unfriendly way
+  definition: serious and unfriendly in the way you look or act
+  example: The manager gave a grim look and said nothing.
+  tr: sert   | alternatives: asık suratlı
+  de: streng   | alternatives: finster  <- CHECK
+
+## WORD: grin
+[grin:wide_smile] noun · B2
+  gloss: a wide smile showing the teeth
+  definition: a broad smile that shows your teeth
+  example: He had a big grin on his face after winning the race.
+  tr: sırıtış   | alternatives: sırıtma
+  de: Grinsen  <- CHECK
+
+## WORD: grind
+[grind:crush_into_powder] verb · B1
+  gloss: to crush something into small pieces or powder
+  definition: to crush something into very small pieces or powder
+  example: She used a machine to grind the coffee beans.
+  tr: öğütmek
+  de: mahlen   | alternatives: zerkleinern / zermahlen  <- CHECK
+[grind:rub_harshly] verb · B2
+  gloss: to press and rub something hard against a surface
+  definition: to move something back and forth against a surface with force
+  example: The old door began to grind against the stone floor.
+  tr: sürtmek   | alternatives: sürtünmek
+  de: schleifen   | alternatives: schaben / reiben  <- CHECK
+[grind:tedious_routine] noun · B2
+  gloss: boring, tiring work done regularly
+  definition: boring, tiring work that you have to do regularly
+  example: Checking invoices every morning is a real grind.
+  tr: angarya
+  de: Plackerei   | alternatives: Tretmühle / Schinderei  <- CHECK
+
+## WORD: grip
+[grip:hold_tightly] verb · B2
+  gloss: to hold something firmly or tightly
+  definition: to hold something with enough force that it does not slip or move
+  example: Grip the railing as you climb the narrow stairs.
+  tr: sıkıca tutmak   | alternatives: kavramak
+  de: festhalten   | alternatives: greifen  <- CHECK
+[grip:firm_hold] noun · B2
+  gloss: a tight or strong way of holding something
+  definition: a strong, tight way of holding something firmly
+  example: She kept a firm grip on the rope while climbing.
+  tr: tutuş   | alternatives: kavrama
+  de: Griff   | alternatives: Halt  <- CHECK
+[grip:control_influence] noun · B2
+  gloss: power or control over someone or something
+  definition: power or control over a person or situation
+  example: The new manager soon had a firm grip on the team.
+  tr: hâkimiyet   | alternatives: kontrol
+  de: Kontrolle  <- CHECK
+[grip:handle_surface] noun · B2
+  gloss: a part of a tool or object that you hold
+  definition: the part of a tool or object that you hold
+  example: The rubber grip on the racket felt soft in my hand.
+  tr: tutamak   | alternatives: sap
+  de: Griff  <- CHECK
+
+## WORD: groan
+[groan:sound_in_pain] verb · B1
+  gloss: to make a low sound showing pain or unhappiness
+  definition: to make a low sound because you are hurt or unhappy
+  example: He groaned when the nurse touched his injured arm.
+  tr: inlemek
+  de: stöhnen  <- CHECK
+[groan:complaining_sound] verb · B2
+  gloss: to make a low sound showing annoyance or disapproval
+  definition: to make a low sound to show that you dislike something
+  example: When the waiter brought the wrong dish, I groaned.
+  tr: homurdanmak   | alternatives: inlemek
+  de: stöhnen   | alternatives: seufzen  <- CHECK
+
+## WORD: grocery
+[grocery:food_store] noun · A2
+  gloss: a shop that sells food and household goods
+  definition: a shop where you can buy food and things for your home
+  example: I stopped at the grocery to buy milk and bread.
+  tr: market   | alternatives: bakkal / süpermarket
+  de: Lebensmittelgeschäft   | alternatives: Supermarkt  <- CHECK
+[grocery:food_items] noun · A2
+  gloss: food and other items bought from a shop
+  definition: food and household things bought at a food shop
+  example: We bought groceries for dinner on our way home.
+  tr: gıda maddeleri   | alternatives: erzak / yiyecek
+  de: Lebensmittel   | alternatives: Einkäufe  <- CHECK
+
+## WORD: groom
+[groom:bridegroom] noun · B1
+  gloss: a man who is getting married
+  definition: a man on the day he marries someone
+  example: The groom thanked everyone before dinner began.
+  tr: damat
+  de: Bräutigam  <- CHECK
+
+## WORD: gross
+[gross:disgusting] adjective · B2
+  gloss: extremely unpleasant or disgusting
+  definition: extremely unpleasant and making you feel sick
+  example: The kitchen smelled gross after we left the rubbish there.
+  tr: iğrenç   | alternatives: mide bulandırıcı / tiksindirici
+  de: ekelhaft   | alternatives: eklig / widerlich  <- CHECK
+[gross:total_amount_before_deductions] adjective · B2
+  gloss: total amount before taxes or other amounts are taken away
+  definition: the full amount before anything is taken away
+  example: Her gross income is higher than what she actually receives.
+  tr: brüt
+  de: brutto  <- CHECK
+[gross:serious_mistake] adjective · B2
+  gloss: extremely bad or obvious, as of a mistake
+  definition: extremely serious or clearly wrong
+  example: The report contained a gross error in its final figures.
+  tr: ağır   | alternatives: bariz / ciddi / vahim
+  de: grob   | alternatives: schwerwiegend / gravierend / schwer  <- CHECK
+
+## WORD: ground
+[ground:surface_of_earth] noun · A1
+  gloss: the solid surface of the earth
+  definition: the hard surface of the earth that you can walk on
+  example: The children sat on the ground and ate lunch.
+  tr: yer   | alternatives: zemin / toprak
+  de: Boden   | alternatives: Erdboden  <- CHECK
+[ground:land_area] noun · A2
+  gloss: an area of land used for a particular purpose
+  definition: an area of land set aside for a particular activity
+  example: The children played football on the school grounds.
+  tr: alan   | alternatives: arazi / saha
+  de: Gelände  <- CHECK
+[ground:reason_basis] noun · B1
+  gloss: a reason or basis for something
+  definition: a reason or fact used to support an idea or decision
+  example: She had good grounds for asking to leave early.
+  tr: gerekçe   | alternatives: sebep
+  de: Grund   | alternatives: Anlass  <- CHECK
+
+## WORD: group
+[group:set_of_people] noun · A1
+  gloss: a number of people or things considered together
+  definition: several people or things together in one place
+  example: A group of children played in the park.
+  tr: grup   | alternatives: topluluk
+  de: Gruppe  <- CHECK
+[group:organize_into_group] verb · B1
+  gloss: to put people or things together in groups or categories
+  definition: to put people or things together based on what they have in common
+  example: Please group the photos by year before you print them.
+  tr: gruplamak   | alternatives: gruplandırmak
+  de: gruppieren  <- CHECK
+
+## WORD: grouping
+[grouping:set_of_things] noun · B1
+  gloss: a set of people or things placed together
+  definition: a set of people or things put together in one place
+  example: The teacher divided the class into small groupings for the activity.
+  tr: grup   | alternatives: küme
+  de: Gruppe   | alternatives: Gruppierung  <- CHECK
+
+## WORD: grove
+[grove:small_wood] noun · C1
+  gloss: a small group of trees growing together
+  definition: a small area of land covered with trees growing close together
+  example: We rested in the grove during our hike through the hills.
+  tr: koru   | alternatives: koruluk / ağaçlık
+  de: Hain   | alternatives: Wäldchen  <- CHECK
+[grove:fruit_orchard] noun · C1
+  gloss: an area where fruit trees are grown
+  definition: a piece of land planted with trees that produce fruit
+  example: They spent the afternoon picking olives in the old grove.
+  tr: meyve bahçesi   | alternatives: bahçe
+  de: Obstgarten   | alternatives: Hain  <- CHECK
+
+## WORD: grow
+[grow:increase_in_size] verb · A1
+  gloss: to become larger, taller, older, or more developed
+  definition: to become bigger or taller as time passes
+  example: The puppy will grow much bigger this year.
+  tr: büyümek
+  de: wachsen   | alternatives: größer werden  <- CHECK
+[grow:cultivate_plants] verb · A2
+  gloss: to plant and care for crops or plants
+  definition: to plant seeds and look after the plants as they develop
+  example: They grow tomatoes in the garden each summer.
+  tr: yetiştirmek   | alternatives: üretmek / ekmek
+  de: anbauen  <- CHECK
+[grow:increase_in_amount] verb · B1
+  gloss: to increase in amount, number, or degree
+  definition: to become greater in number, amount, or level
+  example: The number of visitors grows every year.
+  tr: artmak   | alternatives: çoğalmak
+  de: steigen   | alternatives: wachsen / zunehmen  <- CHECK
+[grow:gradually_become] verb · B1
+  gloss: to gradually begin to have a particular quality or condition
+  definition: to slowly start to have a certain feeling or quality
+  example: She grew tired after working in the garden all day.
+  tr: olmak   | alternatives: hale gelmek
+  de: werden  <- CHECK
+
+## WORD: growing
+[growing:increasing] adjective · B2
+  gloss: becoming larger, greater, or more numerous
+  definition: becoming larger in size, amount, or number over time
+  example: There is growing concern about the cost of housing.
+  tr: artan
+  de: wachsend   | alternatives: zunehmend / steigend  <- CHECK
+[growing:developing] adjective · B2
+  gloss: developing or maturing, as of a child or plant
+  definition: becoming bigger and taller as time passes
+  example: The growing child needed new shoes every few months.
+  tr: büyüyen   | alternatives: gelişen
+  de: heranwachsend   | alternatives: wachsend  <- CHECK
+
+## WORD: growl
+[growl:animal_sound] verb · B1
+  gloss: to make a low angry sound, like a dog
+  definition: to make a low, angry sound, like an angry dog does
+  example: The dog began to growl when the stranger came near.
+  tr: hırlamak
+  de: knurren  <- CHECK
+
+## WORD: growth
+[growth:increase_development] noun · B1
+  gloss: the process of increasing in size, amount, or importance
+  definition: the process of becoming larger or more important over time
+  example: The company reported strong growth in sales this year.
+  tr: büyüme   | alternatives: artış / gelişme
+  de: Wachstum   | alternatives: Zunahme  <- CHECK
+[growth:physical_lump] noun · B2
+  gloss: an abnormal lump growing on the body
+  definition: an unusual lump that forms on or inside the body
+  example: The doctor found a small growth on his shoulder.
+  tr: ur   | alternatives: tümör / kitle
+  de: Geschwulst   | alternatives: Wucherung  <- CHECK
+
+## WORD: guarantee
+[guarantee:promise_certainty] verb · B2
+  gloss: to promise that something will certainly happen or be done
+  definition: to say that something will definitely happen or be done
+  example: The manager guaranteed the team would receive their bonuses.
+  tr: garanti etmek   | alternatives: söz vermek
+  de: garantieren   | alternatives: zusichern / versprechen  <- CHECK
+[guarantee:assurance_promise] noun · B1
+  gloss: a promise that something will be done or will happen
+  definition: a firm statement that something will happen or be done
+  example: They asked for a guarantee before paying the deposit.
+  tr: garanti   | alternatives: güvence / teminat
+  de: Garantie   | alternatives: Zusage / Versprechen / Zusicherung  <- CHECK
+[guarantee:warranty_product] noun · B1
+  gloss: a written promise to repair or replace a product if it breaks
+  definition: a written agreement to fix or replace a product if it stops working
+  example: Keep the receipt and guarantee in a safe place.
+  tr: garanti   | alternatives: garanti belgesi
+  de: Garantie   | alternatives: Gewährleistung  <- CHECK
+
+## WORD: guard
+[guard:person_who_protects] noun · A2
+  gloss: a person who protects a place or people
+  definition: a person whose job is to keep a place or people safe
+  example: The guard at the gate checked our names before we went in.
+  tr: güvenlik görevlisi   | alternatives: bekçi / koruma
+  de: Wächter   | alternatives: Wache  <- CHECK
+[guard:protect_from_danger] verb · B2
+  gloss: to protect someone or something from danger
+  definition: to keep someone or something safe from harm or attack
+  example: Security staff guard the entrance during evening events.
+  tr: korumak
+  de: bewachen   | alternatives: beschützen  <- CHECK
+[guard:protective_barrier] noun · B2
+  gloss: a covering or barrier that prevents injury or damage
+  definition: a cover or barrier that stops something from being damaged or hurt
+  example: The machine has a metal guard to protect the operator's hands.
+  tr: koruyucu   | alternatives: siperlik / muhafaza
+  de: Schutzvorrichtung   | alternatives: Schutz  <- CHECK
+
+## WORD: guardian
+[guardian:protector] noun · C1
+  gloss: a person or thing that protects or watches over someone or something
+  definition: a person or thing that keeps someone or something safe
+  example: A loyal dog became the family's guardian during the night.
+  tr: koruyucu   | alternatives: bekçi
+  de: Beschützer   | alternatives: Wächter / Hüter  <- CHECK
+[guardian:legal_guardian] noun · B2
+  gloss: a person legally responsible for a child or dependent person
+  definition: a person with the legal duty to care for a child or dependent adult
+  example: After the accident, his aunt became his legal guardian.
+  tr: vasi
+  de: Vormund  <- CHECK
+
+## WORD: guerrilla
+[guerrilla:irregular_fighter] noun · B2
+  gloss: a member of a small unofficial group fighting an army
+  definition: a member of a small unofficial group fighting an army
+  example: The guerrillas hid in the mountains and attacked the soldiers at night.
+  tr: gerilla
+  de: Guerillakämpfer   | alternatives: Guerillero / Partisan  <- CHECK
+
+## WORD: guess
+[guess:uncertain_answer] verb · A1
+  gloss: to give or form an answer without knowing whether it is correct
+  definition: to give an answer without being sure it is right
+  example: I do not know the answer, so I will guess.
+  tr: tahmin etmek
+  de: raten  <- CHECK
+[guess:suppose_believe] verb · A2
+  gloss: to think or believe something is probably true
+  definition: to think something is probably true without being sure
+  example: I guess she is still at work right now.
+  tr: sanmak   | alternatives: tahmin etmek
+  de: glauben   | alternatives: vermuten / annehmen  <- CHECK
+[guess:attempt_estimate] noun · B1
+  gloss: an attempt to give an answer you are not sure about
+  definition: an attempt to give an answer when you are not sure
+  example: My guess was wrong, but I tried my best.
+  tr: tahmin   | alternatives: kestirim
+  de: Vermutung   | alternatives: Schätzung  <- CHECK
+
+## WORD: guest
+[guest:visitor] noun · A1
+  gloss: a person you invite to your home or an event
+  definition: a person you invite to your home or a party
+  example: We have a guest staying with us this weekend.
+  tr: misafir   | alternatives: konuk
+  de: Gast  <- CHECK
+[guest:hotel_customer] noun · A2
+  gloss: a person staying at a hotel or paying to stay somewhere
+  definition: a person who pays to sleep in a hotel or other place
+  example: The hotel guest asked for a room with a sea view.
+  tr: misafir   | alternatives: konuk
+  de: Gast   | alternatives: Hotelgast  <- CHECK
+
+## WORD: guidance
+[guidance:advice] noun · B1
+  gloss: help and advice about what to do
+  definition: helpful ideas about what to do in a situation
+  example: The school offers guidance to students choosing their courses.
+  tr: rehberlik
+  de: Beratung  <- CHECK
+
+## WORD: guide
+[guide:show_the_way] verb · B1
+  gloss: to show someone the way or help direct their actions
+  definition: to show someone where to go or help them choose what to do
+  example: The volunteer guided us through the crowded station.
+  tr: yönlendirmek   | alternatives: yol göstermek / rehberlik etmek
+  de: führen   | alternatives: geleiten  <- CHECK
+[guide:person_who_shows] noun · B1
+  gloss: a person who shows others the way or around a place
+  definition: a person who helps visitors find their way around a place
+  example: Our guide led us through the old city.
+  tr: rehber   | alternatives: kılavuz
+  de: Fremdenführer   | alternatives: Führer / Reiseführer  <- CHECK
+[guide:book_of_information] noun · B1
+  gloss: a book giving information about a subject or place
+  definition: a book with useful facts and advice about a place or subject
+  example: The guide has a map of every walking trail.
+  tr: rehber   | alternatives: kılavuz
+  de: Führer   | alternatives: Ratgeber  <- CHECK
+[guide:influence_decision] verb · B2
+  gloss: to influence or direct how something develops
+  definition: to influence how something grows or develops
+  example: Good teachers guide their students toward independent thinking.
+  tr: yönlendirmek   | alternatives: yol göstermek
+  de: lenken   | alternatives: leiten  <- CHECK
+
+## WORD: guidebook
+[guidebook:travel_guidebook] noun · A2
+  gloss: a book with information and advice for visitors to a place
+  definition: a book that tells visitors about a place and its sights
+  example: She bought a guidebook before her trip to Rome.
+  tr: gezi rehberi   | alternatives: rehber / seyahat rehberi
+  de: Reiseführer  <- CHECK
+
+## WORD: guideline
+[guideline:rule_advice] noun · B2
+  gloss: a rule or piece of advice about how to do something
+  definition: a rule or piece of advice about how to do something
+  example: The teacher gave us clear guidelines for writing our essays.
+  tr: yönerge   | alternatives: ilke / kural
+  de: Richtlinie   | alternatives: Leitlinie / Vorgabe  <- CHECK
+
+## WORD: guilt
+[guilt:feeling_responsible] noun · B1
+  gloss: the bad feeling or responsibility associated with having done something wrong
+  definition: a bad feeling because you believe you did something wrong
+  example: She felt guilt after forgetting her friend's birthday.
+  tr: suçluluk   | alternatives: vicdan azabı
+  de: Schuldgefühl   | alternatives: Schuld  <- CHECK
+[guilt:state_of_having_done_wrong] noun · B2
+  gloss: the fact of having done something wrong or illegal
+  definition: the fact of having committed a crime or done something wrong
+  example: The police could not prove his guilt in court.
+  tr: suçluluk
+  de: Schuld  <- CHECK
+
+## WORD: guilty
+[guilty:feeling_responsible] adjective · B1
+  gloss: responsible for doing something wrong, or feeling ashamed about it
+  definition: having done something wrong or feeling bad about it
+  example: He felt guilty about forgetting his friend's birthday.
+  tr: suçlu
+  de: schuldig  <- CHECK
+
+## WORD: guitar
+[guitar:musical_instrument] noun · A1
+  gloss: a musical instrument with strings, played by plucking or strumming
+  definition: a musical instrument with strings that you play by moving your fingers over them
+  example: She plays her guitar after dinner every day.
+  tr: gitar
+  de: Gitarre  <- CHECK
+
+## WORD: guitarist
+[guitarist:guitar_player] noun · B1
+  gloss: a person who plays the guitar
+  definition: a person who plays a musical instrument with six strings, often in a band
+  example: My brother is a talented guitarist in a local band.
+  tr: gitarist
+  de: Gitarrist   | alternatives: Gitarrenspieler  <- CHECK
+
+## WORD: gulp
+[gulp:gulp] noun · B2
+  gloss: an act or amount of swallowing drink quickly
+  definition: a quick swallow of a drink, often a large one
+  example: He finished the water in one gulp and left.
+  tr: yudum
+  de: Schluck   | alternatives: Zug  <- CHECK
+
+## WORD: gum
+[gum:chewing_sweet] noun · A2
+  gloss: a sweet substance you chew but do not swallow
+  definition: a sweet substance that you chew but do not swallow
+  example: She gave me a piece of gum after lunch.
+  tr: sakız
+  de: Kaugummi  <- CHECK
+[gum:flesh_around_teeth] noun · B1
+  gloss: the firm pink flesh around the base of the teeth
+  definition: the firm pink flesh around the bottom of your teeth
+  example: The dentist checked my gums during the appointment.
+  tr: diş eti
+  de: Zahnfleisch  <- CHECK
+
+## WORD: gun
+[gun:weapon] noun · A2
+  gloss: a weapon that fires bullets or shells
+  definition: a weapon that fires bullets or shells
+  example: The police officer kept his gun in a locked box.
+  tr: silah   | alternatives: tabanca
+  de: Schusswaffe   | alternatives: Gewehr / Pistole  <- CHECK
+
+## WORD: gunshot
+[gunshot:firing_of_gun] noun · B2
+  gloss: the firing of a gun, or the sound it makes
+  definition: the loud noise made when a weapon like a rifle is fired
+  example: We heard a gunshot in the distance and called the police.
+  tr: silah sesi   | alternatives: ateş sesi
+  de: Schuss  <- CHECK
+
+## WORD: gut
+[gut:intestines] noun · B2
+  gloss: the tube in the body where food is digested
+  definition: the long tube inside your body where food is broken down
+  example: Healthy food helps the good bacteria in your gut.
+  tr: bağırsak
+  de: Darm  <- CHECK
+[gut:belly] noun · B1
+  gloss: the front part of the body below the chest
+  definition: the front part of your body below your chest
+  example: He patted his gut and said he ate too much.
+  tr: karın   | alternatives: göbek
+  de: Bauch  <- CHECK
+
+## WORD: guts
+[guts:courage] noun · B2
+  gloss: the courage to do something difficult or frightening
+  definition: the courage to do something difficult or frightening
+  example: She did not have the guts to jump from the plane.
+  tr: cesaret   | alternatives: yürek
+  de: Mut  <- CHECK
+[guts:internal_organs] noun · B2
+  gloss: the organs inside the body, especially the stomach and intestines
+  definition: the parts inside the body that digest food
+  example: The fisherman cleaned the fish and threw away the guts.
+  tr: iç organlar   | alternatives: bağırsak
+  de: Eingeweide   | alternatives: Innereien  <- CHECK
+
+## WORD: guy
+[guy:man_person] noun · A1
+  gloss: a man; an informal word for a male person
+  definition: an informal word for a man
+  example: That guy works in the shop near my house.
+  tr: adam
+  de: Typ   | alternatives: Kerl / Mann  <- CHECK
+[guy:people_group] noun · A2
+  gloss: people in general, used in the plural
+  definition: people in general, especially a group of men and women
+  example: Hey guys, dinner is ready, so come to the table.
+  tr: arkadaşlar   | alternatives: millet / çocuklar
+  de: Leute  <- CHECK
+
+## WORD: gym
+[gym:exercise_facility] noun · B1
+  gloss: a place with equipment where people exercise
+  definition: a place with machines and weights where people work out
+  example: I go to the gym after work on Tuesdays.
+  tr: spor salonu
+  de: Fitnessstudio   | alternatives: Fitnesscenter  <- CHECK
+[gym:school_pe_lesson] noun · B1
+  gloss: a school class or hall for physical education
+  definition: a school class or hall for physical education
+  example: We have gym after lunch on Tuesdays.
+  tr: beden eğitimi   | alternatives: jimnastik
+  de: Sportunterricht   | alternatives: Turnen  <- CHECK
+
+## WORD: gymnastic
+[gymnastic:relating_to_gymnastics] adjective · B2
+  gloss: relating to gymnastics or exercises that develop strength, balance, or flexibility
+  definition: involving activities that build strength, balance, and flexibility
+  example: The coach added gymnastic exercises to our training.
+  tr: jimnastik
+  de: gymnastisch   | alternatives: turnerisch  <- CHECK
+
+## WORD: gymnastics
+[gymnastics:sport] noun · B1
+  gloss: a sport involving physical exercises and movements of the body
+  definition: a sport in which people perform difficult movements, often on special equipment
+  example: She has gymnastics practice after school on Tuesdays.
+  tr: jimnastik
+  de: Turnen   | alternatives: Gymnastik  <- CHECK
+
+## WORD: habit
+[habit:regular_practice] noun · A1
+  gloss: something you do regularly, often without thinking
+  definition: something you do often, without thinking about it
+  example: Reading before bed is a good habit.
+  tr: alışkanlık
+  de: Gewohnheit  <- CHECK
+
+## WORD: habitat
+[habitat:natural_home] noun · B1
+  gloss: the natural environment where an animal or plant lives
+  definition: the place and surroundings where a plant or animal naturally lives
+  example: The wetland habitat supports many frogs and birds.
+  tr: yaşam alanı   | alternatives: habitat
+  de: Lebensraum  <- CHECK
+
+## WORD: hack
+[hack:computer_intrusion] noun · B2
+  gloss: unauthorized access to a computer system or the method used to gain it
+  definition: an unauthorized entry into a computer system or the way it is done
+  example: The company reported a hack after customer accounts were accessed.
+  tr: izinsiz erişim   | alternatives: sızma / siber saldırı / bilgisayar korsanlığı
+  de: Hackerangriff   | alternatives: Hack  <- CHECK
+[hack:clever_shortcut] noun · B2
+  gloss: a clever, practical way to solve a problem more easily
+  definition: a clever, practical way to solve a problem more easily
+  example: She shared a useful hack for keeping her desk tidy.
+  tr: pratik çözüm   | alternatives: püf noktası
+  de: Trick   | alternatives: Kniff  <- CHECK
+
+## WORD: hail
+[hail:frozen_rain] verb · B2
+  gloss: to fall from the sky as small balls of ice
+  definition: to fall from the sky as small balls of ice
+  example: It started to hail, and ice hit the roof.
+  tr: dolu yağmak
+  de: hageln  <- CHECK
+[hail:greet_praise] verb · B2
+  gloss: to greet or praise someone, especially publicly
+  definition: to welcome someone warmly or praise them in public
+  example: The crowd hailed her as a hero after the victory.
+  tr: alkışlamak   | alternatives: övmek / yüceltmek / selamlamak
+  de: feiern   | alternatives: preisen  <- CHECK
+[hail:call_to] verb · B2
+  gloss: to call out or signal to someone to attract their attention
+  definition: to shout to someone to get their attention
+  example: She hailed a taxi and gave the driver her address.
+  tr: çağırmak   | alternatives: seslenmek
+  de: heranwinken   | alternatives: herbeiwinken / anhalten  <- CHECK
+
+## WORD: hair
+[hair:head_hair] noun · A1
+  gloss: the threads that grow on a person's head
+  definition: the thin threads that grow on top of your head
+  example: She brushed her hair before going to school.
+  tr: saç
+  de: Haar  <- CHECK
+[hair:body_hair] noun · A2
+  gloss: soft threads that grow on the body or an animal
+  definition: the soft threads that grow on the bodies of people and animals
+  example: The cat has soft hair on its back.
+  tr: tüy   | alternatives: kıl
+  de: Haar   | alternatives: Fell / Körperhaar  <- CHECK
+[hair:single_hair] noun · A2
+  gloss: one individual strand growing from a person's head or body
+  definition: one thin strand that grows from someone's skin
+  example: There was a hair on my white shirt.
+  tr: kıl   | alternatives: saç teli
+  de: Haar  <- CHECK
+
+## WORD: haircut
+[haircut:cutting_hair] noun · A1
+  gloss: the act of cutting someone's hair
+  definition: the act of shortening what grows on someone's head
+  example: I got a haircut before the school photo.
+  tr: saç kesimi
+  de: Haarschnitt  <- CHECK
+
+## WORD: hairdresser
+[hairdresser:person_who_cuts_hair] noun · B1
+  gloss: a person whose job is cutting and styling hair
+  definition: a person whose job is to cut and style people's locks
+  example: I booked an appointment with the hairdresser for Friday.
+  tr: kuaför   | alternatives: berber
+  de: Friseur   | alternatives: Friseurin  <- CHECK
+[hairdresser:hair_salon] noun · B1
+  gloss: the shop or business where hair is cut and styled
+  definition: a shop where people get their locks cut and styled
+  example: The hairdresser near the station has a bright blue sign.
+  tr: kuaför   | alternatives: berber
+  de: Friseursalon   | alternatives: Friseur  <- CHECK
+
+## WORD: hairdryer
+[hairdryer:hair_drying_device] noun · A2
+  gloss: an electric device that blows hot air to dry hair
+  definition: an electric machine that blows warm air after washing
+  example: I packed my hairdryer for the weekend trip.
+  tr: saç kurutma makinesi
+  de: Föhn   | alternatives: Haartrockner  <- CHECK
+
+## WORD: hairy
+[hairy:covered_with_hair] adjective · B2
+  gloss: having a lot of hair on the body or skin
+  definition: having many fine strands growing from the skin
+  example: My uncle has very hairy arms and a thick beard.
+  tr: kıllı   | alternatives: tüylü
+  de: behaart  <- CHECK
+[hairy:frightening] adjective · B2
+  gloss: frightening or dangerous; making you feel nervous
+  definition: frightening or risky, making you feel nervous and worried
+  example: Driving on that icy road was a hairy experience.
+  tr: korkutucu   | alternatives: tehlikeli / ürkütücü
+  de: brenzlig   | alternatives: heikel / gefährlich  <- CHECK
+
+## WORD: half
+[half:one_of_two_parts] noun · A1
+  gloss: one of two equal parts of something
+  definition: one of two equal parts of something
+  example: She ate half of the apple and gave me the rest.
+  tr: yarı   | alternatives: yarım / yarısı
+  de: Hälfte  <- CHECK
+[half:fifty_percent] determiner · A2
+  gloss: amounting to fifty percent of something
+  definition: being fifty percent of a whole amount
+  example: Half the class stayed home because of the rain.
+  tr: yarım   | alternatives: yarı
+  de: halb  <- CHECK
+[half:partly] adverb · B1
+  gloss: partly or not completely
+  definition: to some degree, but not fully
+  example: I half expected rain, so I packed an umbrella.
+  tr: kısmen   | alternatives: yarı
+  de: halb  <- CHECK
+
+## WORD: halfway
+[halfway:midpoint] adverb · B1
+  gloss: at an equal distance between two places or points
+  definition: at a point equally far from two places or ends
+  example: We stopped halfway between the station and the beach.
+  tr: yarı yolda   | alternatives: yolun yarısında
+  de: auf halbem Weg   | alternatives: auf halber Strecke  <- CHECK
+[halfway:partially] adverb · B1
+  gloss: partly; not completely
+  definition: partly, not completely
+  example: I am halfway finished with my homework.
+  tr: yarı yarıya   | alternatives: kısmen / yarısına kadar
+  de: halb   | alternatives: teilweise  <- CHECK
+
+## WORD: hall
+[hall:entrance_hall] noun · A1
+  gloss: the space just inside a building’s entrance, leading to other rooms
+  definition: a space inside a building’s front door, leading to other rooms
+  example: Please leave your shoes in the hall.
+  tr: giriş   | alternatives: hol
+  de: Flur   | alternatives: Diele  <- CHECK
+[hall:large_public_room] noun · A2
+  gloss: a large room or building used for meetings or events
+  definition: a large room or building where people meet or attend events
+  example: The school concert took place in the main hall.
+  tr: salon
+  de: Saal   | alternatives: Halle  <- CHECK
+
+## WORD: hallway
+[hallway:corridor_in_home] noun · A2
+  gloss: a passage inside a house connecting rooms
+  definition: a long space inside a home that leads to different rooms
+  example: Please leave your shoes in the hallway.
+  tr: koridor   | alternatives: hol
+  de: Flur   | alternatives: Korridor  <- CHECK
+[hallway:entrance_area] noun · B1
+  gloss: the area just inside the main door of a building
+  definition: the space inside a building near the main door
+  example: Please hang your coat in the hallway by the front door.
+  tr: giriş holü   | alternatives: giriş / antre
+  de: Flur   | alternatives: Diele  <- CHECK
+
+## WORD: halt
+[halt:stop_moving] verb · B2
+  gloss: to stop moving or make an activity stop
+  definition: to stop moving or make an action or process end
+  example: The guard halted the bus near the entrance.
+  tr: durdurmak
+  de: anhalten   | alternatives: stoppen  <- CHECK
+[halt:a_stop] noun · B2
+  gloss: a stop or pause in movement or activity
+  definition: a pause in movement or activity
+  example: The sudden halt in traffic delayed our journey.
+  tr: durma
+  de: Stillstand   | alternatives: Unterbrechung  <- CHECK
+
+## WORD: ham
+[ham:cured_pork] noun · A2
+  gloss: meat from a pig's leg, salted or smoked to keep
+  definition: meat from a pig's leg, salted or smoked to keep it
+  example: We had ham and eggs for breakfast this morning.
+  tr: jambon
+  de: Schinken  <- CHECK
+
+## WORD: hamburger
+[hamburger:hamburger_sandwich] noun · A1
+  gloss: a cooked meat patty served in a bread roll or bun
+  definition: a cooked meat patty inside a soft round piece of bread
+  example: We ate hamburgers at the park after the game.
+  tr: hamburger
+  de: Hamburger   | alternatives: Burger  <- CHECK
+[hamburger:meat_patty] noun · A2
+  gloss: ground beef formed into a flat, round shape, usually cooked
+  definition: a flat, round piece of ground meat, usually cooked
+  example: She cooked a hamburger on the grill for lunch.
+  tr: köfte   | alternatives: hamburger köftesi
+  de: Hacksteak   | alternatives: Frikadelle  <- CHECK
+
+## WORD: hammer
+[hammer:tool] noun · A2
+  gloss: a tool with a heavy head used for hitting nails or other objects
+  definition: a hand tool with a heavy part for driving nails into wood
+  example: I used a hammer to fix the loose chair.
+  tr: çekiç
+  de: Hammer  <- CHECK
+[hammer:hit_repeatedly] verb · B2
+  gloss: to hit something hard and repeatedly
+  definition: to hit something hard many times
+  example: He hammered the metal until it became flat.
+  tr: çekiçlemek   | alternatives: çekiçle dövmek / dövmek
+  de: hämmern  <- CHECK
+
+## WORD: hamster
+[hamster:small_rodent] noun · A2
+  gloss: a small furry animal often kept as a pet
+  definition: a small furry animal with short ears, often kept as a pet
+  example: My little sister feeds her hamster every evening.
+  tr: hamster
+  de: Hamster  <- CHECK
+
+## WORD: hand
+[hand:body_part] noun · A1
+  gloss: the part of the body at the end of the arm
+  definition: the part of your body at the end of your arm
+  example: She held the small cup in her hand.
+  tr: el
+  de: Hand  <- CHECK
+[hand:give_to_someone] verb · A2
+  gloss: to pass or give something to someone with your hand
+  definition: to pass or give something to someone
+  example: Please hand me the salt from the table.
+  tr: uzatmak   | alternatives: vermek
+  de: reichen   | alternatives: geben / übergeben  <- CHECK
+[hand:clock_pointer] noun · A2
+  gloss: a pointer on a clock that shows the time
+  definition: one of the moving parts on a clock that points to numbers
+  example: The minute hand is near the twelve.
+  tr: ibre   | alternatives: saat ibresi
+  de: Zeiger  <- CHECK
+
+## WORD: handbag
+[handbag:handbag] noun · A2
+  gloss: a small bag carried by hand, especially by a woman, for personal items
+  definition: a small bag for carrying personal things, often used by women
+  example: She put her phone and keys in her handbag.
+  tr: el çantası   | alternatives: çanta
+  de: Handtasche  <- CHECK
+
+## WORD: handball
+[handball:team_sport] noun · B1
+  gloss: a team game in which players throw a ball into the opposing goal
+  definition: a team game where players throw a ball into a goal
+  example: Our school team plays handball in the gym every Friday.
+  tr: hentbol
+  de: Handball  <- CHECK
+[handball:handball_violation] noun · B2
+  gloss: an illegal touch of the ball with the hand or arm in soccer
+  definition: in soccer, an illegal touch of the ball below the wrist or on the arm
+  example: The referee gave a free kick for a handball by the defender.
+  tr: elle oynama   | alternatives: elle müdahale
+  de: Handspiel  <- CHECK
+
+## WORD: handcuff
+[handcuff:restraint_device] noun · B1
+  gloss: a metal device worn around the wrists to restrict movement
+  definition: a metal ring joined to another and locked around someone's wrists
+  example: The guard checked that the handcuffs were secure before leaving.
+  tr: kelepçe
+  de: Handschelle  <- CHECK
+[handcuff:put_in_cuffs] verb · B2
+  gloss: to put handcuffs on someone
+  definition: to put metal bands around someone's wrists to stop them moving freely
+  example: The officers had to handcuff the suspect before taking him away.
+  tr: kelepçelemek   | alternatives: kelepçe takmak
+  de: Handschellen anlegen   | alternatives: fesseln / in Handschellen legen  <- CHECK
+
+## WORD: handful
+[handful:small_amount] noun · B2
+  gloss: a small number or amount of people or things
+  definition: a small number or quantity of people or things
+  example: Only a handful of seats were left near the stage.
+  tr: birkaç   | alternatives: bir avuç / az sayıda
+  de: Handvoll   | alternatives: kleine Anzahl  <- CHECK
+
+## WORD: handicap
+[handicap:disadvantage] noun · B2
+  gloss: something that makes success more difficult
+  definition: something that makes it harder for you to succeed
+  example: Her lack of experience was a serious handicap in the race.
+  tr: dezavantaj   | alternatives: engel
+  de: Nachteil   | alternatives: Handicap  <- CHECK
+[handicap:disability] noun · B2
+  gloss: a physical or mental condition that limits a person
+  definition: a physical or mental condition that limits what a person can do
+  example: Her son has a handicap that affects his walking.
+  tr: engellilik   | alternatives: engel
+  de: Behinderung   | alternatives: Beeinträchtigung  <- CHECK
+
+## WORD: handicapped
+[handicapped:physically_disabled] adjective · A2
+  gloss: having a physical or mental disability
+  definition: having a physical or mental condition that makes everyday activities difficult
+  example: The building has a ramp for handicapped visitors.
+  tr: engelli
+  de: behindert  <- CHECK
+
+## WORD: handicraft
+[handicraft:activity_of_making] noun · B2
+  gloss: the activity or skill of making things by hand
+  definition: the activity or skill of creating things without using machines
+  example: She learned handicraft at a weekend workshop.
+  tr: el sanatları   | alternatives: el işi
+  de: Handarbeit   | alternatives: Kunsthandwerk  <- CHECK
+[handicraft:handmade_objects] noun · B2
+  gloss: objects made by hand, especially decorative or skillfully crafted ones
+  definition: decorative objects made by hand using skill rather than machines
+  example: She sells beautiful handicrafts at the local market every weekend.
+  tr: el işi
+  de: Kunsthandwerk   | alternatives: Handarbeit  <- CHECK
+
+## WORD: handkerchief
+[handkerchief:cloth_for_wiping] noun · B1
+  gloss: a small square cloth used to wipe your nose
+  definition: a small square cloth used to wipe your nose
+  example: He pulled a clean handkerchief from his pocket and blew his nose.
+  tr: mendil
+  de: Taschentuch  <- CHECK
+
+## WORD: handle
+[handle:manage_or_deal_with] verb · B1
+  gloss: to deal with or manage a situation, task, person, or object
+  definition: to take responsibility for a situation and make sure it is dealt with
+  example: She can handle the busy shop while I take lunch.
+  tr: idare etmek   | alternatives: başa çıkmak / yönetmek
+  de: bewältigen  <- CHECK
+[handle:hold_or_touch] verb · B1
+  gloss: to hold, touch, or use something with your hands
+  definition: to pick up, touch, or move something with your fingers
+  example: Please do not handle the fresh fruit in the shop.
+  tr: ellemek   | alternatives: elle tutmak / tutmak / dokunmak
+  de: anfassen   | alternatives: berühren / handhaben  <- CHECK
+[handle:grip_or_holding_part] noun · A2
+  gloss: a part of an object designed to be held or pulled
+  definition: a part of something that you hold or pull
+  example: She opened the door by its handle.
+  tr: tutacak   | alternatives: sap
+  de: Griff  <- CHECK
+
+## WORD: handling
+[handling:dealing_with] noun · B2
+  gloss: the act of dealing with a situation, person or problem
+  definition: the way someone deals with a person, problem or difficult situation
+  example: Her calm handling of the angry customer impressed everyone.
+  tr: ele alış   | alternatives: idare / ele alma
+  de: Umgang   | alternatives: Handhabung  <- CHECK
+[handling:holding_physically] noun · B2
+  gloss: the act of holding or moving something with your hands
+  definition: the act of holding or moving an object using your fingers
+  example: Careful handling keeps the glassware safe during the move.
+  tr: tutma   | alternatives: elle taşıma / elleçleme
+  de: Handhabung   | alternatives: Umgang  <- CHECK
+
+## WORD: handout
+[handout:printed_material] noun · B2
+  gloss: a printed sheet given to students or audience
+  definition: a printed page given to people to read during a lesson or talk
+  example: Please keep the handout beside your notes for class.
+  tr: basılı doküman   | alternatives: broşür / dağıtılan not
+  de: Handout   | alternatives: Handzettel / Merkblatt  <- CHECK
+[handout:charity_gift] noun · B2
+  gloss: money or food given free to people in need
+  definition: money or food freely provided to people who lack basic needs
+  example: The shelter received a generous handout from local residents.
+  tr: yardım   | alternatives: bağış
+  de: Spende   | alternatives: Almosen  <- CHECK
+
+## WORD: handrail
+[handrail:handrail_for_support] noun · B2
+  gloss: a rail fixed beside stairs or a walkway for people to hold
+  definition: a fixed bar beside steps that people can hold for balance
+  example: She held the handrail as she climbed the steep stairs.
+  tr: tırabzan   | alternatives: korkuluk
+  de: Handlauf   | alternatives: Geländer  <- CHECK
+
+## WORD: handshake
+[handshake:greeting_grip] noun · A2
+  gloss: act of gripping and shaking someone's hand as a greeting
+  definition: a greeting where two people briefly clasp each other's palm
+  example: They exchanged a handshake before starting the meeting.
+  tr: tokalaşma   | alternatives: el sıkışma
+  de: Handschlag   | alternatives: Händedruck  <- CHECK
+
+## WORD: handsome
+[handsome:good_looking] adjective · A1
+  gloss: attractive in appearance, especially a man
+  definition: having a nice face and looking good
+  example: Her brother is very handsome in his new suit.
+  tr: yakışıklı
+  de: gutaussehend   | alternatives: attraktiv  <- CHECK
+[handsome:large_amount] adjective · B2
+  gloss: large or impressive in size or amount
+  definition: large or impressive in size or amount
+  example: The company paid a handsome sum for the new building.
+  tr: yüklü   | alternatives: hatırı sayılır
+  de: beträchtlich   | alternatives: stattlich  <- CHECK
+
+## WORD: handwriting
+[handwriting:writing_by_hand] noun · B1
+  gloss: text or writing produced by hand rather than typed or printed
+  definition: the shape and style of letters made with a pen or pencil
+  example: I couldn't read the note because her handwriting was tiny.
+  tr: el yazısı
+  de: Handschrift  <- CHECK
+
+## WORD: handy
+[handy:useful_convenient] adjective · B1
+  gloss: useful or convenient to have or use
+  definition: useful or easy to use in a helpful way
+  example: This small tool is very handy when you cook.
+  tr: kullanışlı   | alternatives: pratik / işe yarar
+  de: praktisch   | alternatives: nützlich  <- CHECK
+[handy:skilled_at_using] adjective · B1
+  gloss: good at doing practical tasks, especially with your hands
+  definition: good at making or fixing things with skill
+  example: My brother is handy and repaired the broken shelf.
+  tr: becerikli   | alternatives: el becerisi olan / eli yatkın
+  de: geschickt   | alternatives: handwerklich geschickt / handwerklich begabt  <- CHECK
+[handy:within_reach] adjective · B1
+  gloss: close enough to reach or use easily
+  definition: near enough for you to reach or use easily
+  example: Keep your phone handy in case I need to call you.
+  tr: el altında
+  de: griffbereit   | alternatives: in Reichweite  <- CHECK
+
+## WORD: hang
+[hang:suspend_attach] verb · B1
+  gloss: to attach something at the top so it hangs down
+  definition: to fix something at the top so it drops down
+  example: Please hang the picture on that wall over there.
+  tr: asmak
+  de: aufhängen  <- CHECK
+[hang:be_suspended] verb · B1
+  gloss: to be attached from above and hang down freely
+  definition: to be attached at the top with the lower part free
+  example: The curtains hang loosely beside the open window.
+  tr: sarkmak   | alternatives: asılı durmak
+  de: hängen  <- CHECK
+
+## WORD: hanging
+[hanging:suspended] adjective · B1
+  gloss: attached at the top so it hangs down freely
+  definition: attached at the top, with the lower part free to move
+  example: We put a hanging lamp above the kitchen table.
+  tr: asılı
+  de: hängend  <- CHECK
+
+## WORD: happen
+[happen:occur] verb · A1
+  gloss: to take place, especially without being planned
+  definition: to take place, often without anyone planning it
+  example: A strange thing happened on our way home.
+  tr: olmak   | alternatives: gerçekleşmek / meydana gelmek
+  de: geschehen   | alternatives: passieren  <- CHECK
+
+## WORD: happily
+[happily:in_joyful_way] adverb · A2
+  gloss: in a happy, cheerful way
+  definition: in a way that shows pleasure and good feelings
+  example: The children happily played in the garden all afternoon.
+  tr: neşeyle   | alternatives: mutlulukla / sevinçle
+  de: fröhlich   | alternatives: glücklich / vergnügt  <- CHECK
+[happily:willingly] adverb · B1
+  gloss: willingly and without hesitation
+  definition: in a willing way and without hesitation
+  example: She happily agreed to help us move the furniture.
+  tr: memnuniyetle   | alternatives: seve seve / gönüllü olarak
+  de: gern   | alternatives: bereitwillig  <- CHECK
+
+## WORD: happiness
+[happiness:state_of_being_happy] noun · A2
+  gloss: the feeling of being happy
+  definition: a pleasant feeling when things are going well
+  example: Her happiness showed when she opened the birthday present.
+  tr: mutluluk
+  de: Glück   | alternatives: Freude  <- CHECK
+
+## WORD: happy
+[happy:feeling_pleasure] adjective · A1
+  gloss: feeling or showing pleasure and joy
+  definition: feeling good and smiling because something brings you joy
+  example: The children were happy when the music started.
+  tr: mutlu   | alternatives: sevinçli / neşeli
+  de: glücklich   | alternatives: fröhlich  <- CHECK
+[happy:satisfied_with] adjective · A2
+  gloss: pleased and satisfied about something
+  definition: pleased with the result of something
+  example: She was happy with the work her team had done.
+  tr: memnun   | alternatives: hoşnut
+  de: zufrieden   | alternatives: glücklich  <- CHECK
+[happy:fortunate_lucky] adjective · B1
+  gloss: having good luck or a result that is pleasing
+  definition: having good luck or a result that is pleasing
+  example: It was a happy chance that we met at the station.
+  tr: şanslı   | alternatives: talihli
+  de: glücklich   | alternatives: günstig  <- CHECK
+
+## WORD: harass
+[harass:bother_repeatedly] verb · C1
+  gloss: to annoy or trouble someone repeatedly
+  definition: to keep bothering someone in an annoying or upsetting way
+  example: The reporters continued to harass her outside the courthouse.
+  tr: taciz etmek   | alternatives: rahatsız etmek
+  de: belästigen  <- CHECK
+
+## WORD: harassment
+[harassment:harassment] noun · C1
+  gloss: repeated unwanted behaviour that annoys, intimidates, or pressures someone
+  definition: repeated unwanted behavior that annoys, threatens, or pressures someone
+  example: She reported the harassment to her manager at the office.
+  tr: taciz   | alternatives: rahatsız etme
+  de: Belästigung   | alternatives: Drangsalierung  <- CHECK
+
+## WORD: harbor
+[harbor:port_for_ships] noun · B1
+  gloss: a sheltered place where ships can stay safely
+  definition: a safe area of water where boats can stay
+  example: The fishing boats returned to the harbor before the storm.
+  tr: liman   | alternatives: barınak
+  de: Hafen  <- CHECK
+[harbor:safe_place] noun · B2
+  gloss: a place that provides safety or shelter
+  definition: a safe place where someone can find protection
+  example: After the storm, the old house became a harbor for stray cats.
+  tr: sığınak   | alternatives: barınak
+  de: Zuflucht   | alternatives: Zufluchtsort  <- CHECK
+
+## WORD: hard
+[hard:solid_firm] adjective · A1
+  gloss: firm and solid, not soft or easy to break
+  definition: firm and solid, not soft or easy to break
+  example: The ground was very hard and dry.
+  tr: sert   | alternatives: katı
+  de: hart   | alternatives: fest  <- CHECK
+[hard:difficult] adjective · A1
+  gloss: difficult to do or understand
+  definition: not easy to do or understand
+  example: This math question is hard, so let's ask our teacher.
+  tr: zor   | alternatives: güç
+  de: schwierig  <- CHECK
+[hard:with_effort] adverb · A2
+  gloss: with a lot of effort or energy
+  definition: using a lot of energy or strength
+  example: She studied hard and passed all her exams.
+  tr: çok   | alternatives: sıkı / var gücüyle
+  de: hart  <- CHECK
+
+## WORD: harden
+[harden:become_firm] verb · B2
+  gloss: to become or make something firm, hard, or more resistant
+  definition: to become or make something solid and firm
+  example: The clay will harden as it dries in the sun.
+  tr: sertleşmek   | alternatives: katılaşmak / sertleştirmek
+  de: hart werden   | alternatives: härten / aushärten / fest werden  <- CHECK
+[harden:become_severe] verb · B2
+  gloss: to become or make stricter or less sympathetic
+  definition: to become or make stricter and less kind or sympathetic
+  example: Public opinion hardened against the company after the scandal.
+  tr: sertleşmek   | alternatives: katılaşmak
+  de: verhärten   | alternatives: sich verhärten  <- CHECK
+
+## WORD: hardly
+[hardly:almost_not] adverb · A2
+  gloss: almost not at all; barely
+  definition: almost not, or only by a very small amount
+  example: I could hardly hear the radio over the rain.
+  tr: neredeyse hiç   | alternatives: zar zor
+  de: kaum  <- CHECK
+
+## WORD: hardship
+[hardship:difficult_conditions] noun · B1
+  gloss: suffering or difficulty caused by hard conditions of life
+  definition: a situation that makes life very difficult and full of problems
+  example: The family faced great hardship after losing their home.
+  tr: zorluk   | alternatives: sıkıntı / güçlük
+  de: Not   | alternatives: Entbehrung  <- CHECK
+
+## WORD: hardware
+[hardware:tools_equipment] noun · B2
+  gloss: tools and equipment, including metal fittings, used for building or repairs
+  definition: tools and metal parts used for building or fixing things
+  example: We bought the hardware needed to repair the garden gate.
+  tr: hırdavat
+  de: Eisenwaren   | alternatives: Werkzeug  <- CHECK
+[hardware:computer_parts] noun · B2
+  gloss: the physical parts of a computer, not its programs
+  definition: the physical parts inside or connected to a computer
+  example: The new hardware made the computer run much faster.
+  tr: donanım
+  de: Hardware  <- CHECK
+
+## WORD: hare
+[hare:animal] noun · B1
+  gloss: a fast wild animal like a large rabbit with long ears
+  definition: a large wild animal with long ears that can run very fast
+  example: We saw a hare running across the field.
+  tr: yaban tavşanı   | alternatives: tavşan
+  de: Hase  <- CHECK
+
+## WORD: harm
+[harm:cause_damage] verb · A2
+  gloss: to hurt or damage someone or something
+  definition: to hurt someone or damage something
+  example: Too much sun can harm your skin.
+  tr: zarar vermek   | alternatives: incitmek
+  de: schaden   | alternatives: verletzen  <- CHECK
+
+## WORD: harmful
+[harmful:causing_damage] adjective · A2
+  gloss: causing damage or injury to someone or something
+  definition: causing damage or injury to someone or something
+  example: Too much sugar is harmful to your teeth.
+  tr: zararlı
+  de: schädlich  <- CHECK
+
+## WORD: harmless
+[harmless:not_causing_harm] adjective · B2
+  gloss: not able or likely to hurt or damage anyone or anything
+  definition: not able or likely to cause injury or damage to anyone or anything
+  example: The spider looks scary, but it is completely harmless.
+  tr: zararsız   | alternatives: tehlikesiz
+  de: harmlos   | alternatives: ungefährlich / unschädlich  <- CHECK
+
+## WORD: harmony
+[harmony:musical_combination] noun · B2
+  gloss: pleasant musical notes played or sung together
+  definition: a pleasant sound made when different musical notes are played together
+  example: The singers sang in harmony during the school concert.
+  tr: armoni   | alternatives: uyum
+  de: Harmonie  <- CHECK
+[harmony:peaceful_agreement] noun · B1
+  gloss: peaceful and friendly agreement between people
+  definition: a situation where people live or work together without fighting
+  example: The two families finally found harmony after years of arguing.
+  tr: uyum   | alternatives: uzlaşma
+  de: Eintracht   | alternatives: Harmonie  <- CHECK
+
+## WORD: harness
+[harness:animal_harness] noun · B1
+  gloss: straps fitted around an animal to control it
+  definition: straps put around an animal so a person can control it
+  example: The farmer put a harness on the horse before the ride.
+  tr: koşum takımı   | alternatives: koşum
+  de: Geschirr  <- CHECK
+[harness:safety_harness] noun · B1
+  gloss: straps worn by a person for safety or support
+  definition: strong straps worn around the body to keep someone safe
+  example: The climber checked her harness before starting the steep climb.
+  tr: emniyet kemeri
+  de: Sicherheitsgeschirr   | alternatives: Klettergurt / Auffanggurt / Sicherheitsgurt  <- CHECK
+
+## WORD: harp
+[harp:musical_instrument] noun · B1
+  gloss: a large musical instrument with strings that you pluck
+  definition: a large instrument with many strings that you pull to make music
+  example: She played a beautiful song on the harp at the concert.
+  tr: arp
+  de: Harfe  <- CHECK
+
+## WORD: harsh
+[harsh:severe_cruel] adjective · B2
+  gloss: cruel, unkind, or too severe
+  definition: unkind or extremely strict, causing people pain or difficulty
+  example: Her harsh words upset everyone at the meeting.
+  tr: sert   | alternatives: acımasız / katı
+  de: hart   | alternatives: streng  <- CHECK
+[harsh:unpleasantly_rough] adjective · B2
+  gloss: unpleasantly strong or rough to the senses
+  definition: unpleasantly strong or rough to the senses
+  example: The harsh light of the desert sun hurt my eyes.
+  tr: sert   | alternatives: keskin
+  de: grell   | alternatives: hart  <- CHECK
+
+## WORD: harvest
+[harvest:crop_gathering] noun · A2
+  gloss: the gathering of crops, or the crops gathered
+  definition: the time when farmers gather crops, or the crops gathered
+  example: The farmers worked hard during the harvest this year.
+  tr: hasat
+  de: Ernte  <- CHECK
+[harvest:gather_crops] verb · B1
+  gloss: to gather crops from fields
+  definition: to collect crops from the fields
+  example: Farmers harvest the rice in early autumn.
+  tr: hasat etmek
+  de: ernten  <- CHECK
+
+## WORD: harvesting
+[harvesting:crop_harvesting] noun · B1
+  gloss: the activity of gathering crops when they are ready
+  definition: the work of collecting crops from fields when they are ready
+  example: The whole village helps with harvesting in early autumn.
+  tr: hasat   | alternatives: ürün toplama
+  de: Ernte  <- CHECK
+
+## WORD: haste
+[haste:haste] noun · B2
+  gloss: great speed in doing something, often because there is little time
+  definition: great speed in doing something, often because time is short
+  example: In her haste to catch the train, she forgot her keys.
+  tr: acele   | alternatives: telaş
+  de: Eile   | alternatives: Hast  <- CHECK
+
+## WORD: hastily
+[hastily:quickly_carelessly] adverb · B2
+  gloss: quickly, often without enough care or thought
+  definition: quickly, often without taking enough care or thought
+  example: She packed her bag hastily and forgot her passport.
+  tr: aceleyle   | alternatives: telaşla
+  de: hastig   | alternatives: eilig  <- CHECK
+
+## WORD: hasty
+[hasty:too_quick] adjective · B1
+  gloss: done too quickly, without enough thought or care
+  definition: done too quickly, without thinking or caring enough
+  example: He made a hasty decision and later regretted it.
+  tr: aceleci
+  de: voreilig   | alternatives: überstürzt / übereilt  <- CHECK
+
+## WORD: hat
+[hat:head_covering] noun · A1
+  gloss: a covering worn on the head
+  definition: a thing you wear on your head
+  example: She wears a red hat in winter.
+  tr: şapka
+  de: Hut  <- CHECK
+
+## WORD: hatch
+[hatch:opening_in_deck] noun · B1
+  gloss: an opening in a ship, aircraft or floor
+  definition: a small opening in a ship, plane or floor
+  example: The sailors climbed down through the hatch to the lower deck.
+  tr: kapak
+  de: Luke  <- CHECK
+
+## WORD: hatching
+[hatching:emerging_from_egg] noun · B2
+  gloss: the process of a young bird or animal coming out of an egg
+  definition: the process of a young animal breaking out of its egg
+  example: We watched the hatching quietly from behind the glass.
+  tr: yumurtadan çıkma
+  de: Schlüpfen  <- CHECK
+
+## WORD: hate
+[hate:feel_intense_dislike] verb · A2
+  gloss: to dislike someone or something very strongly
+  definition: to dislike someone or something very strongly
+  example: I hate waiting in long lines at the store.
+  tr: nefret etmek   | alternatives: hiç sevmemek
+  de: hassen  <- CHECK
+
+## WORD: hatred
+[hatred:strong_dislike] noun · B1
+  gloss: a very strong feeling of dislike for someone or something
+  definition: a very strong feeling of dislike towards someone or something
+  example: His hatred of the new rules made him complain every day.
+  tr: nefret
+  de: Hass   | alternatives: Abneigung  <- CHECK
+
+## WORD: haul
+[haul:pull_with_effort] verb · B1
+  gloss: to pull or carry something heavy, often with effort
+  definition: to pull or carry something heavy with great effort
+  example: We had to haul the old sofa up the stairs.
+  tr: taşımak   | alternatives: sürüklemek / çekmek
+  de: schleppen   | alternatives: ziehen  <- CHECK
+[haul:amount_obtained] noun · B2
+  gloss: a quantity of things stolen, collected, caught, or otherwise obtained
+  definition: a quantity of things someone has gathered, caught, or taken
+  example: The fishermen brought their haul back to shore before sunset.
+  tr: av   | alternatives: ganimet
+  de: Fang   | alternatives: Ausbeute / Beute  <- CHECK
+
+## WORD: haunt
+[haunt:ghost_appear] verb · B2
+  gloss: for a ghost to appear in a place or to someone
+  definition: to appear as a spirit in a place or to a person
+  example: People say a ghost haunts the old house on the hill.
+  tr: musallat olmak   | alternatives: perili olmak
+  de: spuken  <- CHECK
+[haunt:trouble_mind] verb · B2
+  gloss: to remain in someone's mind and cause worry or sadness
+  definition: to keep troubling someone with thoughts of a sad or worrying event
+  example: The mistake still haunts me whenever I think about that exam.
+  tr: aklından çıkmamak   | alternatives: rahatsız etmek
+  de: verfolgen   | alternatives: quälen / beschäftigen  <- CHECK
+[haunt:frequent_place] verb · B2
+  gloss: to visit a place often or spend much time there
+  definition: to go to a place often or spend a lot of time there
+  example: She used to haunt the same cafe every weekend.
+  tr: sık sık gitmek   | alternatives: uğramak / takılmak
+  de: oft aufsuchen   | alternatives: verkehren  <- CHECK
+
+## WORD: haunting
+[haunting:sadly_beautiful] adjective · B2
+  gloss: beautiful or sad in a way that stays in your mind
+  definition: beautiful or sad in a way you cannot forget
+  example: The old song had a haunting beauty that moved everyone.
+  tr: etkileyici   | alternatives: hüzünlü / dokunaklı / unutulmaz
+  de: eindringlich  <- CHECK
+[haunting:frightening] adjective · B2
+  gloss: frightening and hard to forget, like a ghost
+  definition: frightening and difficult to forget, like a ghost
+  example: She heard a haunting cry in the empty house.
+  tr: ürkütücü   | alternatives: korkutucu
+  de: unheimlich   | alternatives: gespenstisch  <- CHECK
+
+## WORD: have
+[have:possess] verb · A1
+  gloss: to own or possess something
+  definition: to own something or keep it as yours
+  example: I have a new bike and I ride it daily.
+  tr: sahip olmak   | alternatives: olmak
+  de: haben  <- CHECK
+[have:experience] verb · A1
+  gloss: to experience or undergo something
+  definition: to feel or go through something that happens
+  example: We had a great time at the party.
+  tr: yaşamak   | alternatives: geçirmek
+  de: erleben   | alternatives: haben  <- CHECK
+[have:eat_or_drink] verb · A1
+  gloss: to eat or drink something
+  definition: to eat or drink something
+  example: I have some tea and bread for breakfast.
+  tr: yemek   | alternatives: içmek
+  de: essen   | alternatives: zu sich nehmen  <- CHECK
+[have:must] verb · A2
+  gloss: used to say something is necessary
+  definition: to need to do something because it is necessary
+  example: I have to leave now to catch the bus.
+  tr: zorunda olmak   | alternatives: mecbur olmak / gerekmek
+  de: müssen  <- CHECK
+
+## WORD: haven
+[haven:safe_place] noun · B1
+  gloss: a safe or peaceful place
+  definition: a place where people can feel safe and peaceful
+  example: After a busy day, the garden is my haven.
+  tr: sığınak
+  de: Zufluchtsort   | alternatives: Rückzugsort / Oase  <- CHECK
+
+## WORD: hawk
+[hawk:bird_of_prey] noun · B1
+  gloss: a large bird that hunts and eats small animals
+  definition: a large bird that catches and eats smaller animals
+  example: We watched a hawk circle high above the field.
+  tr: şahin
+  de: Habicht  <- CHECK
+
+## WORD: hay
+[hay:dried_grass] noun · B2
+  gloss: dried grass cut and used as animal food
+  definition: dry plants stored to feed farm animals
+  example: The horses were kept inside while the farmer loaded hay.
+  tr: saman
+  de: Heu  <- CHECK
+
+## WORD: hazard
+[hazard:danger_risk] noun · B1
+  gloss: something that could cause harm or danger
+  definition: something that could cause harm or danger
+  example: Wet floors are a hazard for people walking on them.
+  tr: tehlike   | alternatives: risk
+  de: Gefahr   | alternatives: Risiko  <- CHECK
+
+## WORD: hazardous
+[hazardous:dangerous] adjective · B2
+  gloss: dangerous; likely to cause harm or damage
+  definition: likely to cause harm or damage
+  example: Smoking is hazardous to your health, doctors warn.
+  tr: tehlikeli
+  de: gefährlich   | alternatives: riskant  <- CHECK
+
+## WORD: he
+[he:male_person] pronoun · A1
+  gloss: the male person already mentioned
+  definition: the male person you were talking about before
+  example: My brother is here; he brought some cake for us.
+  tr: o
+  de: er  <- CHECK
+
+## WORD: head
+[head:body_part] noun · A1
+  gloss: the part of the body containing the brain, eyes, ears, nose, and mouth
+  definition: the part of your body with your face, eyes, and brain
+  example: She wore a hat to keep the sun off her head.
+  tr: baş
+  de: Kopf  <- CHECK
+[head:leader] noun · A2
+  gloss: the person in charge of a group or organization
+  definition: a person who is in charge of a group or organization
+  example: The head of our school spoke to all the students.
+  tr: yönetici   | alternatives: baş / başkan / lider
+  de: Leiter   | alternatives: Chef  <- CHECK
+[head:move_towards] verb · A2
+  gloss: to move or travel in a particular direction or toward a place
+  definition: to go in a particular direction or toward a place
+  example: We headed for the station after breakfast.
+  tr: yönelmek   | alternatives: gitmek
+  de: sich begeben   | alternatives: gehen  <- CHECK
+[head:be_in_charge] verb · B1
+  gloss: to be in charge of a group or organisation
+  definition: to be responsible for directing a group or organization
+  example: She will head the research team next year.
+  tr: yönetmek
+  de: leiten   | alternatives: führen  <- CHECK
+
+## WORD: headache
+[headache:pain_in_head] noun · A1
+  gloss: a pain in your head
+  definition: a pain inside your skull
+  example: I have a bad headache, so I am going to lie down.
+  tr: baş ağrısı
+  de: Kopfschmerz   | alternatives: Kopfschmerzen / Kopfweh  <- CHECK
+[headache:problem_causing_worry] noun · B1
+  gloss: a problem or situation that causes worry
+  definition: a difficult situation that causes a lot of concern
+  example: The delayed delivery has become a real headache for our team.
+  tr: dert   | alternatives: baş ağrısı
+  de: Problem   | alternatives: Ärger / Sorgenkind  <- CHECK
+
+## WORD: heading
+[heading:title_text] noun · B1
+  gloss: the title at the top of a piece of writing or section
+  definition: words at the top of a page or section that tell what it is about
+  example: Add a clear heading above each section of your report.
+  tr: başlık
+  de: Überschrift   | alternatives: Titel  <- CHECK
+[heading:direction_of_travel] noun · B2
+  gloss: the direction in which someone or something is moving
+  definition: the direction in which a person or thing is moving
+  example: The ship changed its heading to avoid the storm.
+  tr: yön   | alternatives: istikamet / rota
+  de: Kurs   | alternatives: Richtung / Fahrtrichtung  <- CHECK
+
+## WORD: headlight
+[headlight:vehicle_lamp] noun · A2
+  gloss: a large light on the front of a car or vehicle
+  definition: a bright lamp at the front of a vehicle
+  example: One headlight stopped working, so we drove slowly.
+  tr: far
+  de: Scheinwerfer  <- CHECK
+
+## WORD: headline
+[headline:news_title] noun · B1
+  gloss: the title of a news report printed in large letters
+  definition: the large words at the top of a news report
+  example: The headline said that heavy rain was coming tomorrow.
+  tr: manşet   | alternatives: başlık
+  de: Schlagzeile  <- CHECK
+[headline:main_attraction] noun · B2
+  gloss: the main performer or most important item in a show
+  definition: the leading performer or most important feature in a show
+  example: We arrived early to get close to the headline act.
+  tr: ana sanatçı   | alternatives: baş sanatçı / yıldız
+  de: Hauptattraktion   | alternatives: Hauptact  <- CHECK
+
+## WORD: headphone
+[headphone:audio_device] noun · A2
+  gloss: device worn over the ears to listen to sound
+  definition: a device worn over your ears so you can hear music or other sounds
+  example: I use my headphones to listen to music on the bus.
+  tr: kulaklık
+  de: Kopfhörer  <- CHECK
+
+## WORD: headquarters
+[headquarters:main_office] noun · B2
+  gloss: the main office or centre of control of an organization
+  definition: the main office or control center of a large organization
+  example: The company moved its headquarters to a taller building downtown.
+  tr: merkez   | alternatives: genel merkez
+  de: Hauptsitz   | alternatives: Zentrale  <- CHECK
+[headquarters:military_center] noun · B2
+  gloss: the place from which a military commander directs operations
+  definition: the place where a military leader controls and directs armed forces
+  example: The general returned to headquarters to plan the next attack.
+  tr: karargâh
+  de: Hauptquartier  <- CHECK
+
+## WORD: headteacher
+[headteacher:school_principal] noun · A2
+  gloss: the person in charge of a school
+  definition: the person in charge of a school
+  example: Our headteacher spoke to all the students this morning.
+  tr: okul müdürü   | alternatives: müdür
+  de: Schulleiter   | alternatives: Direktor  <- CHECK
+
+## WORD: heal
+[heal:make_healthy] verb · B1
+  gloss: to become healthy again, or to make a wound or illness better
+  definition: to become well again after an injury or illness
+  example: The cut healed quickly, and she returned to work.
+  tr: iyileşmek
+  de: heilen  <- CHECK
+[heal:emotional_recovery] verb · B2
+  gloss: to make a difficult emotional situation better or end
+  definition: to end a problem or bad feeling between people
+  example: Talking honestly may heal the tension between them.
+  tr: gidermek   | alternatives: yatıştırmak / onarmak
+  de: heilen   | alternatives: überwinden  <- CHECK
+
+## WORD: healing
+[healing:curing_process] adjective · B1
+  gloss: helping a wound, illness, or injury recover
+  definition: helping a wound or illness recover and get better
+  example: The doctor gave her a cream with healing properties.
+  tr: iyileştirici
+  de: heilend  <- CHECK
+[healing:comforting_emotional] adjective · B2
+  gloss: helping someone feel calm and happy after sadness
+  definition: helping someone feel calm and happy after a sad time
+  example: Her kind words had a healing effect on my broken heart.
+  tr: iyileştirici   | alternatives: şifa verici
+  de: tröstend   | alternatives: heilend  <- CHECK
+
+## WORD: health
+[health:physical_condition] noun · A1
+  gloss: the condition of a person's body or mind
+  definition: the way your body and mind are working
+  example: Regular walks are good for your health.
+  tr: sağlık
+  de: Gesundheit  <- CHECK
+[health:healthcare_system] noun · B1
+  gloss: medical services and care provided by a country
+  definition: medical services and care provided for people in a country
+  example: The country spends more on health than education.
+  tr: sağlık hizmetleri   | alternatives: sağlık / sağlık sistemi
+  de: Gesundheitswesen   | alternatives: Gesundheitsversorgung  <- CHECK
+
+## WORD: healthcare
+[healthcare:medical_services] noun · B2
+  gloss: the services and systems that provide medical care
+  definition: the system of services that treat people who are ill or injured
+  example: Many people cannot afford good healthcare in that country.
+  tr: sağlık hizmetleri   | alternatives: sağlık hizmeti
+  de: Gesundheitsversorgung   | alternatives: Gesundheitswesen / medizinische Versorgung  <- CHECK
+
+## WORD: healthy
+[healthy:healthy] adjective · A1
+  gloss: in good health or beneficial to someone's health
+  definition: strong and well, not ill
+  example: Eat more fruit and vegetables to stay healthy.
+  tr: sağlıklı
+  de: gesund  <- CHECK
+[healthy:substantial] adjective · B2
+  gloss: large or strong enough to be impressive or satisfactory
+  definition: large or strong enough to seem impressive or satisfactory
+  example: The company reported a healthy profit of two million dollars.
+  tr: yüksek   | alternatives: doyurucu / kayda değer
+  de: beträchtlich   | alternatives: ordentlich  <- CHECK
+
+## WORD: heap
+[heap:pile] noun · B2
+  gloss: a large, often untidy pile or quantity of things
+  definition: a large, often untidy amount of things lying together
+  example: There was a heap of dirty laundry beside the bed.
+  tr: yığın   | alternatives: öbek
+  de: Haufen   | alternatives: Stapel  <- CHECK
+[heap:put_in_pile] verb · B2
+  gloss: to put or arrange things in a large pile
+  definition: to put many things together in one high, untidy mass
+  example: She heaped the books on the table before moving them.
+  tr: yığmak
+  de: häufen   | alternatives: aufhäufen / stapeln  <- CHECK
+
+## WORD: hear
+[hear:perceive_sound] verb · A1
+  gloss: to notice sounds with your ears
+  definition: to notice sounds with your ears
+  example: I can hear music coming from the next room.
+  tr: duymak   | alternatives: işitmek
+  de: hören  <- CHECK
+
+## WORD: hearing
+[hearing:ability_to_hear] noun · B1
+  gloss: the ability to perceive sounds
+  definition: the ability to detect sounds with your ears
+  example: His hearing got worse as he grew older.
+  tr: işitme   | alternatives: duyma
+  de: Gehör   | alternatives: Hörvermögen  <- CHECK
+[hearing:official_hearing] noun · B2
+  gloss: a formal meeting where evidence or arguments are presented
+  definition: an official meeting where people give evidence or arguments
+  example: The judge moved the hearing to next month.
+  tr: duruşma   | alternatives: oturum
+  de: Anhörung   | alternatives: Verhandlung  <- CHECK

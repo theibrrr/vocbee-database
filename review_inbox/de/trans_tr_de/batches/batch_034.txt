@@ -1,0 +1,2253 @@
+## WORD: termal
+[termal:thermal_heat] noun · B1
+  gloss: relating to heat or hot springs; thermal
+  definition: sıcaklık ve ısıyla ilgili olan
+  example: Bu otelin termal suyu romatizma ağrılarına iyi geliyor.
+  en: thermal
+  de: Thermalwasser  <- CHECK
+[termal:thermal_spa] noun · B1
+  gloss: a spa or resort with naturally heated mineral water
+  definition: doğal olarak ısınmış maden suyu bulunan dinlenme yeri
+  example: Hafta sonu ailecek bir termale gidip rahatladık.
+  en: thermal spa   | alternatives: spa
+  de: Therme   | alternatives: Thermalbad  <- CHECK
+
+## WORD: termik
+[termik:thermal_heat] adjective · C1
+  gloss: relating to heat or temperature
+  definition: ısı ve sıcaklıkla ilgili olan
+  example: Termik santraller elektrik üretmek için kömür yakıyor.
+  en: thermal
+  de: thermisch  <- CHECK
+
+## WORD: terminal
+[terminal:transport_hub] noun · B1
+  gloss: a building where buses, trains or planes arrive and depart
+  definition: otobüslerin, trenlerin veya uçakların yolcu alıp bıraktığı büyük bina
+  example: Terminalde otobüsümüzü beklerken kahve içtik.
+  en: terminal   | alternatives: station
+  de: Terminal   | alternatives: Bahnhof  <- CHECK
+
+## WORD: terminoloji
+[terminoloji:specialized_vocabulary] noun · B2
+  gloss: the set of special terms used in a field
+  definition: bir bilim veya meslek dalında kullanılan özel sözcüklerin tümü
+  example: Doktorlar arasında anlaşmak için ortak bir terminoloji gerekir.
+  en: terminology
+  de: Terminologie   | alternatives: Fachwortschatz  <- CHECK
+
+## WORD: termodinamik
+[termodinamik:branch_of_physics] noun · C1
+  gloss: the branch of physics dealing with heat and energy
+  definition: ısı ve enerji arasındaki ilişkileri inceleyen fizik dalı
+  example: Üniversitede termodinamik dersini ikinci sınıfta aldım.
+  en: thermodynamics
+  de: Thermodynamik  <- CHECK
+
+## WORD: termometre
+[termometre:temperature_instrument] noun · A2
+  gloss: an instrument for measuring temperature
+  definition: sıcaklığı ölçmeye yarayan alet
+  example: Doktor ateşimi ölçmek için termometre kullandı.
+  en: thermometer
+  de: Thermometer  <- CHECK
+
+## WORD: termos
+[termos:vacuum_flask] noun · A2
+  gloss: insulated container that keeps drinks hot or cold
+  definition: içindeki içeceği uzun süre sıcak ya da soğuk tutan kap
+  example: Kampa giderken yanıma termos almayı unutmadım.
+  en: thermos   | alternatives: vacuum flask
+  de: Thermoskanne   | alternatives: Thermosflasche  <- CHECK
+
+## WORD: termostat
+[termostat:temperature_device] noun · B2
+  gloss: device that controls temperature automatically
+  definition: sıcaklığı belirli bir düzeyde tutan otomatik araç
+  example: Kombinin termostatı bozulunca ev bir anda soğudu.
+  en: thermostat
+  de: Thermostat  <- CHECK
+
+## WORD: ters
+[ters:opposite_reverse] adjective · B1
+  gloss: opposite, reverse, contrary to what is expected
+  definition: beklenen ya da alışılmış yönün veya durumun karşısında olan
+  example: Yanlışlıkla ters yöne giden otobüse bindim.
+  en: opposite   | alternatives: reverse / contrary
+  de: verkehrt   | alternatives: entgegengesetzt / falsch  <- CHECK
+[ters:bad_tempered] adjective · B1
+  gloss: easily annoyed or unpleasant in manner
+  definition: kolayca sinirlenen veya insanlara hoş olmayan şekilde davranan
+  example: Bugün biraz ters, onunla sonra konuşalım.
+  en: grumpy   | alternatives: irritable
+  de: schlecht gelaunt   | alternatives: mürrisch / unfreundlich  <- CHECK
+
+## WORD: tersane
+[tersane:shipyard] noun · B2
+  gloss: place where ships are built and repaired
+  definition: gemilerin yapıldığı ve onarıldığı büyük çalışma alanı
+  example: Yeni gemi için tersanede çalışmalar başladı.
+  en: shipyard
+  de: Werft  <- CHECK
+
+## WORD: tersine
+[tersine:on_the_contrary] adverb · B2
+  gloss: used to state the opposite of what was said
+  definition: söylenenin aksini belirtirken kullanılan söz
+  example: Bu iş beni yormuyor, tersine enerji veriyor.
+  en: on the contrary   | alternatives: quite the opposite
+  de: im Gegenteil  <- CHECK
+[tersine:in_reverse] adverb · B2
+  gloss: in the opposite direction or order
+  definition: beklenenin ya da normalin tam karşı yönünde
+  example: Saat yönünün tersine doğru yürümeye başladık.
+  en: in reverse   | alternatives: backwards / counterclockwise
+  de: umgekehrt   | alternatives: entgegengesetzt  <- CHECK
+
+## WORD: terslemek
+[terslemek:speak_rudely] verb · B2
+  gloss: to speak sharply and rudely to someone
+  definition: birine kaba ve sert sözlerle cevap vermek
+  example: Sadece bir soru sordum, neden beni tersledin?
+  en: to snap at
+  de: anpflaumen   | alternatives: anfahren / anschnauzen  <- CHECK
+
+## WORD: tertemiz
+[tertemiz:very_clean] adjective · B1
+  gloss: completely clean, spotless
+  definition: üzerinde hiç kir veya leke olmayan
+  example: Misafirler gelmeden önce oda tertemiz görünüyordu.
+  en: spotless   | alternatives: immaculate
+  de: blitzsauber  <- CHECK
+
+## WORD: tertip
+[tertip:arrangement_order] noun · B2
+  gloss: the way things are arranged or organized; order
+  definition: eşyaların veya işlerin düzenli ve planlı biçimde yerleştirilmesi durumu
+  example: Odada her şey belli bir tertip içindeydi.
+  en: order   | alternatives: arrangement
+  de: Ordnung   | alternatives: Anordnung  <- CHECK
+
+## WORD: tertipli
+[tertipli:neat_tidy] adjective · A2
+  gloss: kept clean and in good order; well arranged
+  definition: temiz ve her şeyin yerinde olduğu
+  example: Odasını her gün toplar; masası hep tertipli.
+  en: tidy   | alternatives: neat
+  de: ordentlich   | alternatives: aufgeräumt  <- CHECK
+[tertipli:organized_person] adjective · A2
+  gloss: of a person: careful and well organized
+  definition: işlerini düzenli ve planlı yapan, dağınık olmayan
+  example: Tertipli bir insan olduğu için her şey yerinde durur.
+  en: organized   | alternatives: orderly
+  de: ordentlich   | alternatives: organisiert  <- CHECK
+
+## WORD: terzi
+[terzi:tailor] noun · B1
+  gloss: a person who makes or alters clothes to fit
+  definition: giysileri ölçüye göre diken veya daraltıp genişleten usta
+  example: Ceketim biraz bol oldu, onu terziye götüreceğim.
+  en: tailor
+  de: Schneider  <- CHECK
+
+## WORD: terör
+[terör:terrorism] noun · B1
+  gloss: the use of violence for political aims; terrorism
+  definition: siyasi amaçlar için şiddet kullanma ve korku yayma
+  example: Ülke yıllardır terör sorunuyla mücadele ediyor.
+  en: terrorism
+  de: Terrorismus  <- CHECK
+
+## WORD: terörist
+[terörist:terrorist_person] noun · B1
+  gloss: a person who uses violence for political aims
+  definition: siyasi amaç için şiddet kullanan kişi
+  example: Polis, şehirdeki teröristi yakalamak için çalışıyor.
+  en: terrorist
+  de: Terrorist  <- CHECK
+
+## WORD: terörizm
+[terörizm:terrorism] noun · B1
+  gloss: the use of violence for political aims
+  definition: siyasi amaçlara ulaşmak için insanlara korku ve zarar vermeye dayanan şiddet
+  example: Terörizm birçok ülkede ciddi bir güvenlik sorunudur.
+  en: terrorism
+  de: Terrorismus  <- CHECK
+
+## WORD: tesadüf
+[tesadüf:chance_coincidence] noun · B1
+  gloss: an unexpected event happening by chance; coincidence
+  definition: önceden planlanmadan, beklenmedik biçimde gerçekleşen olay
+  example: Dün eski komşumla otobüste karşılaşmam büyük bir tesadüftü.
+  en: coincidence   | alternatives: chance
+  de: Zufall  <- CHECK
+
+## WORD: tesadüfen
+[tesadüfen:by_chance] adverb · B1
+  gloss: happening without planning, by coincidence
+  definition: planlamadan, kendiliğinden olan bir biçimde
+  example: Tesadüfen eski bir arkadaşımla sokakta karşılaştım.
+  en: by chance   | alternatives: accidentally
+  de: zufällig   | alternatives: durch Zufall  <- CHECK
+
+## WORD: tesadüfi
+[tesadüfi:coincidental] adverb · B1
+  gloss: happening by chance, not planned
+  definition: planlanmadan, şans eseri olan
+  example: Bu karşılaşma tamamen tesadüfi bir olaydı.
+  en: coincidental   | alternatives: accidental
+  de: zufällig  <- CHECK
+
+## WORD: tescil
+[tescil:official_registration] noun · B2
+  gloss: the act of officially recording something in a register
+  definition: bir şeyin resmî bir deftere kaydedilmesi işlemi
+  example: Yeni binanın tescili için belediyeye başvurduk.
+  en: registration
+  de: Eintragung   | alternatives: Registrierung  <- CHECK
+
+## WORD: teselli
+[teselli:consolation] noun · B1
+  gloss: comfort given to someone who is sad or disappointed
+  definition: üzgün ya da hayal kırıklığına uğramış birini rahatlatan söz veya davranış
+  example: Arkadaşının sözleri ona biraz teselli oldu.
+  en: comfort   | alternatives: consolation
+  de: Trost  <- CHECK
+
+## WORD: tesettür
+[tesettür:islamic_modest_dress] noun · B2
+  gloss: the practice of covering the body modestly, especially in Islam
+  definition: İslam’da bedeni ölçülü biçimde örten giyim anlayışı
+  example: Üniversitede tesettür tercihleri üzerine bir araştırma yapıyoruz.
+  en: hijab   | alternatives: Islamic dress / modest dress
+  de: Verschleierung   | alternatives: Verhüllung / islamische Bekleidungsvorschriften  <- CHECK
+
+## WORD: tesir
+[tesir:effect_impact] noun · B2
+  gloss: the effect or influence something has on someone or something
+  definition: bir şeyin başka bir şey üzerinde bıraktığı etki
+  example: Bu ilacın ağrı üzerinde güçlü bir tesiri var.
+  en: effect   | alternatives: impact / influence
+  de: Wirkung   | alternatives: Einfluss / Effekt  <- CHECK
+
+## WORD: tesis
+[tesis:facility_installation] noun · B1
+  gloss: a building or place built for a particular purpose, e.g. a plant or facility
+  definition: belirli bir amaç için kurulmuş bina veya yer
+  example: Yeni su arıtma tesisi gelecek ay açılacak.
+  en: facility   | alternatives: plant / installation
+  de: Anlage   | alternatives: Einrichtung  <- CHECK
+[tesis:establishment_institution] noun · B2
+  gloss: an organization or business that has been founded
+  definition: belirli bir işi yapmak için kurulmuş şirket veya kurum
+  example: Tesisin yönetim kurulu bugün yeni kararlar aldı.
+  en: establishment   | alternatives: institution / organization
+  de: Institution   | alternatives: Einrichtung / Unternehmen  <- CHECK
+
+## WORD: tesisat
+[tesisat:installation_system] noun · B2
+  gloss: pipes, wiring and equipment installed in a building
+  definition: binada suyu ve elektriği taşıyan boru ve kablo düzeni
+  example: Eski binanın tesisatı tamamen yenilendi.
+  en: installation   | alternatives: plumbing / wiring
+  de: Installation   | alternatives: Anlage  <- CHECK
+
+## WORD: teslim
+[teslim:delivery] noun · A2
+  gloss: the act of handing something over to someone
+  definition: bir şeyi birine verme işi
+  example: Kargoyu komşuya teslim ettim.
+  en: delivery   | alternatives: handover
+  de: Übergabe  <- CHECK
+[teslim:surrender] noun · B2
+  gloss: the act of giving oneself up or yielding to an opponent
+  definition: bir çatışmada karşı tarafa direnmekten vazgeçip onun üstünlüğünü kabul etme
+  example: Askerler sonunda teslim olma kararı aldı.
+  en: surrender
+  de: Kapitulation   | alternatives: Übergabe / Aufgabe  <- CHECK
+
+## WORD: teslim almak
+[teslim almak:receive_goods] verb · A2
+  gloss: to take delivery of something handed over
+  definition: kendisine getirilen veya verilen bir şeyi kabul etmek
+  example: Kargoyu bugün depoda teslim aldım.
+  en: to receive
+  de: entgegennehmen   | alternatives: annehmen  <- CHECK
+
+## WORD: teslimat
+[teslimat:delivery_goods] noun · B1
+  gloss: the act of bringing goods or a package to someone
+  definition: bir paketi ya da ürünü alıcıya götürme işi
+  example: Teslimat öğleden sonra kapımıza ulaştı.
+  en: delivery
+  de: Lieferung  <- CHECK
+
+## WORD: tespih
+[tespih:prayer_beads] noun · B2
+  gloss: string of beads used by Muslims to count prayers
+  definition: namaz ve duaları saymak için kullanılan dizili boncuklar
+  example: Dedesinin elinde sürekli bir tespih vardı.
+  en: prayer beads
+  de: Gebetskette  <- CHECK
+
+## WORD: tespit
+[tespit:determination_identification] noun · B1
+  gloss: the act of establishing or identifying something with certainty
+  definition: bir şeyi kesin olarak belirleme veya ortaya koyma işi
+  example: Polisin tespiti, soruşturmanın yönünü değiştirdi.
+  en: determination   | alternatives: identification
+  de: Feststellung   | alternatives: Ermittlung / Bestimmung  <- CHECK
+
+## WORD: test
+[test:exam_quiz] noun · A1
+  gloss: an examination or procedure used to assess knowledge, ability, or condition
+  definition: bir kişinin bilgisini veya becerisini ölçen sınav
+  example: Yarın matematikten zor bir teste gireceğiz.
+  en: test   | alternatives: exam
+  de: Test   | alternatives: Prüfung  <- CHECK
+[test:trial_check] noun · B1
+  gloss: an attempt or trial to check if something works
+  definition: bir şeyin işleyip işlemediğini anlamak için yapılan deneme
+  example: Yeni yazılımın test sonuçları çok iyi çıktı.
+  en: test   | alternatives: trial / check
+  de: Test  <- CHECK
+
+## WORD: testere
+[testere:saw_tool] noun · A2
+  gloss: a tool with a toothed blade for cutting wood or metal
+  definition: tahta veya metali kesmek için kullanılan dişli ağızlı araç
+  example: Babam bahçedeki dalı testereyle kesti.
+  en: saw
+  de: Säge  <- CHECK
+
+## WORD: testi
+[testi:jug_pitcher] noun · B2
+  gloss: a container for holding or pouring liquids
+  definition: sıvı koymaya yarayan, geniş göbekli kap
+  example: Suyu testiden bardaklara doldurdu.
+  en: jug   | alternatives: pitcher
+  de: Krug   | alternatives: Kanne  <- CHECK
+
+## WORD: testosteron
+[testosteron:male_hormone] noun · C1
+  gloss: the main male sex hormone
+  definition: erkeklerde üreme sistemi ve bazı bedensel özelliklerin gelişiminde rol oynayan hormon
+  example: Doktor, kan tahlilinde testosteron düzeyine de baktı.
+  en: testosterone
+  de: Testosteron  <- CHECK
+
+## WORD: tetanos
+[tetanos:disease_tetanus] noun · C1
+  gloss: a serious bacterial disease causing muscle stiffness and spasms
+  definition: kaslarda sertlik ve kasılmalara yol açan ciddi bir bakteri hastalığı
+  example: Paslı bir çiviye basınca hemen tetanos aşısı oldu.
+  en: tetanus   | alternatives: lockjaw
+  de: Tetanus  <- CHECK
+
+## WORD: tetik
+[tetik:gun_trigger] noun · B1
+  gloss: the part of a gun you pull to fire it
+  definition: silahı ateşlemek için parmakla çekilen küçük parça
+  example: Asker tetiğe dokunmadan önce derin bir nefes aldı.
+  en: trigger
+  de: Abzug  <- CHECK
+[tetik:alert_awake] adjective · B1
+  gloss: watchful and quick to react; mentally alert
+  definition: dikkatli, uyanık ve çabuk tepki veren
+  example: Gece boyunca tetikte bekledik.
+  en: alert   | alternatives: watchful
+  de: wachsam   | alternatives: aufmerksam  <- CHECK
+
+## WORD: tetiklemek
+[tetiklemek:trigger_cause] verb · B2
+  gloss: to cause something to start happening
+  definition: bir olayın veya durumun başlamasına yol açmak
+  example: Şiddetli yağmur sel baskınını tetikledi.
+  en: to trigger   | alternatives: to set off
+  de: auslösen  <- CHECK
+
+## WORD: tetikçi
+[tetikçi:hitman] noun · B2
+  gloss: a person hired to kill someone
+  definition: para karşılığında birini öldürmesi için tutulan kişi
+  example: Polis, saldırıdan sonra tetikçiyi kısa sürede yakaladı.
+  en: hitman   | alternatives: assassin / contract killer
+  de: Auftragsmörder   | alternatives: Killer  <- CHECK
+
+## WORD: tetkik
+[tetkik:examination_investigation] noun · B1
+  gloss: a careful examination or investigation of something
+  definition: bir konuyu ayrıntılı biçimde inceleme veya araştırma
+  example: Polis olay yerinde ayrıntılı bir tetkik yaptı.
+  en: investigation   | alternatives: examination
+  de: Untersuchung   | alternatives: Prüfung  <- CHECK
+[tetkik:medical_checkup] noun · B2
+  gloss: a medical examination or test of a patient
+  definition: bir hastalığı anlamak için yapılan tıbbi inceleme veya test
+  example: Doktor, şikâyetlerim yüzünden birkaç tetkik istedi.
+  en: test   | alternatives: examination
+  de: Untersuchung   | alternatives: Test  <- CHECK
+
+## WORD: tevazu
+[tevazu:humility] noun · C1
+  gloss: the quality of being humble and not proud
+  definition: kendi değerini abartmadan alçakgönüllü davranma özelliği
+  example: Böyle başarılı olmasına rağmen tevazu göstermeyi bilir.
+  en: humility   | alternatives: modesty
+  de: Bescheidenheit   | alternatives: Demut  <- CHECK
+
+## WORD: tevkif
+[tevkif:arrest_detention] noun · C1
+  gloss: the act of taking someone into legal custody
+  definition: bir kişinin mahkeme kararıyla tutuklanması işi
+  example: Mahkeme, şüphelinin tevkifine karar verdi.
+  en: arrest   | alternatives: detention
+  de: Festnahme   | alternatives: Verhaftung  <- CHECK
+
+## WORD: teyemmüm
+[teyemmüm:dry_ablution] noun · C1
+  gloss: ritual cleansing with sand or dust when water is unavailable
+  definition: su bulunmadığında ibadet öncesi temiz toprakla yapılan dinî hazırlık
+  example: Yolculukta su bulamayınca teyemmüm etti.
+  en: dry ablution   | alternatives: tayammum
+  de: Trockenwaschung   | alternatives: Ersatzwaschung  <- CHECK
+
+## WORD: teyit
+[teyit:confirmation] noun · B1
+  gloss: the act of confirming that something is true or correct
+  definition: bir bilginin doğru olduğunu kontrol edip kabul etme işi
+  example: Randevu saatinin teyidi için kliniği aradım.
+  en: confirmation
+  de: Bestätigung  <- CHECK
+
+## WORD: teyp
+[teyp:tape_recorder] noun · B1
+  gloss: device for playing and recording cassette tapes
+  definition: kasetleri çalıp kaydeden elektronik cihaz
+  example: Dedem eski teybiyle bize kaset çalardı.
+  en: tape recorder   | alternatives: cassette player
+  de: Kassettenrekorder  <- CHECK
+
+## WORD: teyze
+[teyze:aunt_maternal] noun · A1
+  gloss: the sister of one's mother
+  definition: annenin kız kardeşi
+  example: Teyzem bize her hafta kurabiye getirir.
+  en: aunt
+  de: Tante  <- CHECK
+[teyze:address_older_woman] noun · A2
+  gloss: polite form of address for an older woman
+  definition: yaşı büyük bir kadına kibarca seslenirken kullanılan söz
+  example: Teyze, otobüs durağına nasıl gidebilirim?
+  en: ma'am
+  de: Tante  <- CHECK
+
+## WORD: tez
+[tez:thesis_dissertation] noun · B1
+  gloss: a long academic work written for a degree
+  definition: bir derece almak için hazırlanan uzun bilimsel çalışma
+  example: Öğrenci, mezun olmak için tezini savundu.
+  en: thesis   | alternatives: dissertation
+  de: Abschlussarbeit   | alternatives: Dissertation / These  <- CHECK
+
+## WORD: tezahürat
+[tezahürat:cheering] noun · A2
+  gloss: shouts of support or encouragement from a crowd, as at a match
+  definition: bir topluluğun birini desteklemek için yüksek sesle söylediği sözler
+  example: Stadyumdaki tezahürat dışarıdan bile duyuluyordu.
+  en: cheering   | alternatives: cheers / chants
+  de: Jubel   | alternatives: Anfeuerungsrufe  <- CHECK
+
+## WORD: tezahürat yapmak
+[tezahürat yapmak:cheer_shout] verb · A2
+  gloss: to shout together to show support or excitement
+  definition: destek veya sevinç göstermek için hep birlikte yüksek sesle bağırmak
+  example: Taraftarlar maç boyunca takımlarına tezahürat yaptı.
+  en: to cheer   | alternatives: to chant
+  de: jubeln   | alternatives: anfeuern / zujubeln  <- CHECK
+
+## WORD: tezat
+[tezat:contradiction] noun · B2
+  gloss: a situation where two things are opposite or inconsistent
+  definition: iki şeyin birbirine tamamen aykırı olması durumu
+  example: Söyledikleri ile yaptıkları arasında büyük bir tezat var.
+  en: contradiction   | alternatives: inconsistency
+  de: Widerspruch   | alternatives: Gegensatz  <- CHECK
+[tezat:contrast] noun · B2
+  gloss: a clear difference between two things placed together
+  definition: yan yana bulunan iki şey arasındaki belirgin fark
+  example: Kırmızı çiçekler, yeşil yapraklarla hoş bir tezat oluşturuyor.
+  en: contrast
+  de: Kontrast   | alternatives: Gegensatz  <- CHECK
+
+## WORD: tezgah
+[tezgah:counter_shop] noun · A2
+  gloss: long table or counter in a shop where goods are sold or served
+  definition: mağazada ürünlerin satış veya servis için konduğu uzun masa
+  example: Meyveler tezgahın üzerinde duruyor.
+  en: counter   | alternatives: stall
+  de: Theke   | alternatives: Verkaufstheke  <- CHECK
+[tezgah:workbench] noun · B1
+  gloss: table used by a craftsman or worker for making things
+  definition: zanaatkârın bir şey üretirken kullandığı masa
+  example: Marangoz, tezgah üstünde tahtayı dikkatle ölçtü.
+  en: workbench
+  de: Werkbank  <- CHECK
+
+## WORD: tezgahtar
+[tezgahtar:shop_assistant] noun · A2
+  gloss: a person who serves customers in a shop
+  definition: mağazada müşterilere yardım eden ve ürünleri satan kişi
+  example: Tezgahtar bana aradığım ürünü hemen buldu.
+  en: shop assistant   | alternatives: sales assistant / salesperson
+  de: Verkäufer  <- CHECK
+
+## WORD: tezgâh
+[tezgâh:workbench_counter] noun · B1
+  gloss: a long table where work is done or goods are sold
+  definition: üzerinde iş yapılan ya da mal satılan uzun masa
+  example: Satıcı tezgâhın arkasında müşterileri bekliyordu.
+  en: counter   | alternatives: workbench
+  de: Theke   | alternatives: Tresen  <- CHECK
+
+## WORD: tezgâhtar
+[tezgâhtar:shop_assistant] noun · A2
+  gloss: person who serves customers in a shop
+  definition: bir dükkânda müşterilere yardım eden ve satış yapan kişi
+  example: Tezgâhtara bu gömleğin fiyatını sordum.
+  en: shop assistant   | alternatives: sales assistant
+  de: Verkäufer  <- CHECK
+
+## WORD: tezkere
+[tezkere:official_document] noun · C1
+  gloss: an official written document, certificate, or permit
+  definition: bir kurum tarafından verilen resmi yazılı belge veya izin kâğıdı
+  example: Askerlik şubesinden aldığı tezkereyi cüzdanına koydu.
+  en: certificate   | alternatives: permit / document
+  de: Bescheinigung  <- CHECK
+
+## WORD: teçhizat
+[teçhizat:equipment] noun · C1
+  gloss: the tools, machines or gear needed for a purpose
+  definition: bir işi yapmak için gereken araçların ve makinelerin tümü
+  example: Dağ yürüyüşü için teçhizatımızı önceden hazırladık.
+  en: equipment   | alternatives: gear
+  de: Ausrüstung   | alternatives: Ausstattung  <- CHECK
+
+## WORD: teğmen
+[teğmen:military_rank] noun · B1
+  gloss: a junior officer rank in the army
+  definition: orduda düşük rütbeli bir subay
+  example: Genç teğmen askerlere emirleri tek tek açıkladı.
+  en: lieutenant
+  de: Leutnant  <- CHECK
+
+## WORD: teşebbüs
+[teşebbüs:attempt] noun · B1
+  gloss: the act of trying to do something
+  definition: bir işi yapmak için gösterilen çaba
+  example: İlk teşebbüsüm başarısız oldu, ama vazgeçmedim.
+  en: attempt   | alternatives: try
+  de: Versuch   | alternatives: Anlauf  <- CHECK
+[teşebbüs:initiative_enterprise] noun · B2
+  gloss: a business or project started on one's own
+  definition: bir kişinin kendi kararıyla başlattığı iş veya proje
+  example: Yeni teşebbüsümüz için küçük bir ofis kiraladık.
+  en: venture   | alternatives: enterprise
+  de: Unternehmen  <- CHECK
+
+## WORD: teşekkül
+[teşekkül:formation_creation] noun · C1
+  gloss: the process of being formed or coming into existence
+  definition: bir şeyin zamanla ortaya çıkıp biçim kazanma süreci
+  example: Bu kurumun teşekkülü uzun yıllar aldı.
+  en: formation   | alternatives: creation
+  de: Entstehung   | alternatives: Bildung  <- CHECK
+
+## WORD: teşekkür
+[teşekkür:expression_of_gratitude] noun · A1
+  gloss: an expression of thanks or gratitude
+  definition: birine yaptığı iyi bir şey için minnettarlık bildirme
+  example: Yardımın için sana çok teşekkür ederim.
+  en: thanks   | alternatives: gratitude
+  de: Dank  <- CHECK
+
+## WORD: teşekkür etmek
+[teşekkür etmek:express_thanks] verb · A1
+  gloss: to tell someone you are grateful for something
+  definition: birine yaptığı iyilik için minnettar olduğunu söylemek
+  example: Yardımın için sana çok teşekkür ederim.
+  en: to thank
+  de: danken   | alternatives: sich bedanken  <- CHECK
+
+## WORD: teşhir
+[teşhir:public_display] noun · B2
+  gloss: showing goods or other things publicly for people to see
+  definition: insanların görmesi için ürünleri açık bir yerde sunma
+  example: Mağazadaki teşhir alanı bugün çok kalabalıktı.
+  en: display   | alternatives: exhibition
+  de: Ausstellung   | alternatives: Präsentation  <- CHECK
+
+## WORD: teşhis
+[teşhis:medical_diagnosis] noun · B2
+  gloss: identification of a disease or illness by a doctor
+  definition: doktorun, kişinin hangi hastalığa yakalandığını anlaması
+  example: Doktor, sonuçları görünce teşhis koydu.
+  en: diagnosis
+  de: Diagnose  <- CHECK
+[teşhis:identification] noun · B2
+  gloss: act of identifying or recognizing someone or something
+  definition: bir kişinin ya da şeyin kim veya ne olduğunu anlama işi
+  example: Arşivdeki fotoğrafların teşhisi yıllar sonra tamamlandı.
+  en: identification   | alternatives: recognition
+  de: Identifizierung   | alternatives: Erkennung  <- CHECK
+
+## WORD: teşkil etmek
+[teşkil etmek:form_constitute] verb · B1
+  gloss: to form, make up or constitute something
+  definition: bir bütünü ya da onun bir bölümünü oluşturmak
+  example: Bu küçük köyler ilçenin büyük bölümünü teşkil eder.
+  en: to make up   | alternatives: to constitute / to form
+  de: bilden   | alternatives: ausmachen / darstellen  <- CHECK
+
+## WORD: teşvik
+[teşvik:encouragement] noun · B1
+  gloss: the act of encouraging or motivating someone to do something
+  definition: birine bir şeyi yapması için cesaret ve istek verme
+  example: Arkadaşlarının teşvikiyle sahneye çıkmaya karar verdi.
+  en: encouragement   | alternatives: motivation / support
+  de: Ermutigung  <- CHECK
+[teşvik:incentive] noun · B2
+  gloss: something that motivates action, such as a reward or benefit
+  definition: bir işi yapmaya isteklendiren ödül veya kolaylık
+  example: Şirket, çalışanlarına vergi teşviki sağlıyor.
+  en: incentive   | alternatives: inducement
+  de: Anreiz  <- CHECK
+
+## WORD: teşvik etmek
+[teşvik etmek:encourage] verb · A2
+  gloss: to urge or motivate someone to do something
+  definition: birine bir işi yapması için cesaret vermek
+  example: Öğretmenim beni yarışmaya katılmam için teşvik etti.
+  en: to encourage   | alternatives: to urge / to motivate
+  de: ermutigen  <- CHECK
+[teşvik etmek:incentivize] verb · B2
+  gloss: to support or promote something by offering incentives
+  definition: bir işi daha çekici kılmak için ödül veya destek vermek
+  example: Belediye, güneş paneli kurmayı vergi indirimiyle teşvik etti.
+  en: to incentivize   | alternatives: to encourage
+  de: fördern  <- CHECK
+
+## WORD: ticaret
+[ticaret:commerce_trade] noun · A2
+  gloss: the buying and selling of goods and services
+  definition: para kazanmak için ürün ve hizmetleri alıp satma işi
+  example: Babam ticaret yapmak için başka şehre gitti.
+  en: trade   | alternatives: commerce
+  de: Handel   | alternatives: Geschäft  <- CHECK
+
+## WORD: ticarî
+[ticarî:commercial_trade] adjective · C1
+  gloss: relating to trade, business or commerce
+  definition: alım satım ve iş dünyasıyla ilgili olan
+  example: İki ülke arasında ticari ilişkiler her yıl güçleniyor.
+  en: commercial   | alternatives: trade / business
+  de: kommerziell   | alternatives: geschäftlich / wirtschaftlich  <- CHECK
+
+## WORD: tifüs
+[tifüs:typhus_disease] noun · C1
+  gloss: a serious infectious disease spread by lice or fleas
+  definition: bit veya pirelerin taşıdığı, yüksek ateşe ve ağır hastalığa yol açan bulaşıcı hastalık
+  example: Geçmişte tifüs salgınları birçok şehri etkilemiş.
+  en: typhus
+  de: Fleckfieber   | alternatives: Typhus  <- CHECK
+
+## WORD: tik
+[tik:involuntary_tic] noun · B1
+  gloss: an involuntary repeated movement or sound
+  definition: kişinin isteği dışında sık sık yaptığı hareket veya çıkardığı ses
+  example: Heyecanlanınca omzunda küçük bir tik başlıyor.
+  en: tic
+  de: Tic   | alternatives: Tick / Zucken  <- CHECK
+[tik:check_mark] noun · B1
+  gloss: a mark showing that something is selected, correct, or done
+  definition: bir seçeneğin işaretlendiğini veya bir işin tamamlandığını gösteren küçük işaret
+  example: Formda doğru seçeneğin yanına tik koydum.
+  en: check   | alternatives: check mark / tick
+  de: Häkchen   | alternatives: Haken  <- CHECK
+
+## WORD: tiksinmek
+[tiksinmek:feel_disgust] verb · B2
+  gloss: to feel strong dislike or revulsion towards something
+  definition: bir şeyden aşırı derecede iğrenmek ve hoşlanmamak
+  example: Kokmuş çöpleri görünce tiksindim.
+  en: to be disgusted   | alternatives: to feel disgust
+  de: sich ekeln  <- CHECK
+
+## WORD: tilki
+[tilki:fox_animal] noun · A2
+  gloss: a wild animal with a pointed nose and a bushy tail
+  definition: uzun burnu ve tüylü kuyruğu olan yabani bir hayvan
+  example: Ormanda kırmızı bir tilki gördük.
+  en: fox
+  de: Fuchs  <- CHECK
+
+## WORD: tim
+[tim:team] noun · B2
+  gloss: a group of people who play or work together
+  definition: belirli bir görev için birlikte çalışan küçük grup
+  example: Olay yerine hemen özel bir tim gönderildi.
+  en: team
+  de: Team  <- CHECK
+
+## WORD: timsah
+[timsah:crocodile_animal] noun · A2
+  gloss: a large reptile with a long snout and strong jaws
+  definition: uzun burnu ve güçlü çenesi olan büyük bir sürüngen
+  example: Nehirdeki timsah kıyıya doğru yavaşça yüzdü.
+  en: crocodile
+  de: Krokodil  <- CHECK
+
+## WORD: tiner
+[tiner:paint_thinner] noun · B1
+  gloss: a volatile solvent used to thin paint or clean brushes
+  definition: boyayı inceltmek veya fırçaları temizlemek için kullanılan uçucu bir sıvı
+  example: Ressam fırçalarını tiner ile temizledi.
+  en: paint thinner   | alternatives: thinner
+  de: Verdünner   | alternatives: Farbverdünner  <- CHECK
+
+## WORD: tip
+[tip:type_kind] noun · A1
+  gloss: a kind or sort of person or thing
+  definition: birbirine benzeyen şeylerin oluşturduğu grup, çeşit
+  example: Bu tip soruları çözmek çok kolay.
+  en: type   | alternatives: kind / sort
+  de: Art   | alternatives: Sorte / Typ  <- CHECK
+
+## WORD: tipik
+[tipik:typical_characteristic] adjective · B1
+  gloss: having the usual qualities of a particular kind or group
+  definition: bir türü ya da grubu genellikle ayırt eden özellikleri taşıyan
+  example: Bu, küçük kasabalar için tipik bir manzara.
+  en: typical
+  de: typisch  <- CHECK
+
+## WORD: tiraj
+[tiraj:print_run_copies] noun · B2
+  gloss: the number of copies of a newspaper or magazine printed and sold
+  definition: bir gazete ya da dergiden basılan ve satılan nüsha sayısı
+  example: Bu derginin tirajı geçen yıl arttı.
+  en: circulation   | alternatives: print run
+  de: Auflage  <- CHECK
+
+## WORD: tiran
+[tiran:tyrant_ruler] noun · B2
+  gloss: a cruel ruler with absolute power
+  definition: halkına zulmeden, sınırsız güce sahip acımasız yönetici
+  example: Halk yıllarca bu tiranın baskısı altında yaşadı.
+  en: tyrant
+  de: Tyrann   | alternatives: Despot  <- CHECK
+[tiran:tyrannical] adjective · B2
+  gloss: acting like a cruel, oppressive ruler
+  definition: başkalarına zalimce davranan ve onların özgürlüğünü kısıtlayan
+  example: Tiran yönetici, herkese kendi kararını dayatıyordu.
+  en: tyrannical   | alternatives: despotic / oppressive
+  de: tyrannisch   | alternatives: despotisch  <- CHECK
+
+## WORD: tirbuşon
+[tirbuşon:corkscrew] noun · A2
+  gloss: a tool with a spiral point for pulling corks out of bottles
+  definition: şişedeki mantarı çıkarmak için kullanılan metal araç
+  example: Bu şişenin mantarı çok sıkı, tirbuşonu getir.
+  en: corkscrew
+  de: Korkenzieher  <- CHECK
+
+## WORD: tire
+[tire:dash_punctuation] noun · B2
+  gloss: a long punctuation mark used to separate parts of a sentence
+  definition: sözcükleri bölmek veya birleştirmek için kullanılan kısa çizgi işareti
+  example: Editör, metindeki tireleri dikkatle kontrol etti.
+  en: hyphen   | alternatives: dash
+  de: Gedankenstrich  <- CHECK
+
+## WORD: tiryaki
+[tiryaki:addict_habitual_user] noun · B2
+  gloss: person strongly addicted to something, especially tobacco or coffee
+  definition: bir şeye, özellikle sigaraya veya kahveye aşırı düşkün olan kişi
+  example: Babam sabah kahvesini içmeden güne başlayamayan bir tiryakidir.
+  en: addict   | alternatives: heavy user
+  de: Süchtiger  <- CHECK
+
+## WORD: titanyum
+[titanyum:titanium_metal] noun · B2
+  gloss: a strong, lightweight metallic chemical element
+  definition: çelikten hafif ve dayanıklı olan, bazı araçlarda kullanılan bir metal
+  example: Bu bisikletin kadrosu titanyumdan yapılmış.
+  en: titanium
+  de: Titan  <- CHECK
+
+## WORD: titiz
+[titiz:meticulous] adjective · B1
+  gloss: very careful about cleanliness and details
+  definition: temizlik ve küçük ayrıntılar konusunda çok dikkatli olan
+  example: Otel odalarını temizlerken çok titiz davranıyor.
+  en: meticulous   | alternatives: thorough
+  de: sorgfältig   | alternatives: gewissenhaft  <- CHECK
+[titiz:fussy_picky] adjective · B1
+  gloss: hard to please, overly demanding about small things
+  definition: küçük şeylerde bile kusur bulan, kolay memnun olmayan
+  example: Bu kadar titiz olma, her şey yeterince iyi.
+  en: fussy   | alternatives: picky
+  de: pingelig   | alternatives: kleinlich / wählerisch  <- CHECK
+
+## WORD: titrek
+[titrek:trembling] adjective · B2
+  gloss: shaking or trembling slightly, often from fear, cold, or weakness
+  definition: korku, soğuk ya da güçsüzlük nedeniyle hafifçe sarsılan
+  example: Soğukta titrek elleriyle bardağı tuttu.
+  en: trembling
+  de: zitternd   | alternatives: bebend  <- CHECK
+[titrek:wobbly_unstable] adjective · B2
+  gloss: not firm or stable, likely to move or fall
+  definition: sağlam durmayan, kolayca sallanan veya devrilebilen
+  example: Bu titrek masada yemek yemek çok zor.
+  en: wobbly
+  de: wackelig   | alternatives: instabil  <- CHECK
+[titrek:flickering] adjective · B2
+  gloss: shining unsteadily, repeatedly brightening and dimming
+  definition: ışığı düzenli olmayan biçimde artıp azalan
+  example: Rüzgârda titrek bir ışık göründü.
+  en: flickering
+  de: flackernd  <- CHECK
+
+## WORD: titremek
+[titremek:shake_tremble] verb · B1
+  gloss: to shake or tremble, especially from cold, fear or emotion
+  definition: soğuk, korku veya güçlü bir duygu nedeniyle istemeden sallanmak
+  example: Soğukta beklerken ellerim titremeye başladı.
+  en: to tremble   | alternatives: to shake / to shiver
+  de: zittern  <- CHECK
+[titremek:vibrate] verb · B2
+  gloss: to vibrate or shake with a rapid movement
+  definition: hızlı ve küçük hareketlerle sürekli sallanmak
+  example: Telefon masanın üzerinde titremeye başladı.
+  en: to vibrate   | alternatives: to shake
+  de: vibrieren  <- CHECK
+
+## WORD: titreşim
+[titreşim:vibration] noun · B2
+  gloss: a small rapid shaking movement of something
+  definition: bir şeyin hızlı ve küçük hareketlerle sallanması
+  example: Telefonun titreşim sesi masanın üstünden duyuluyordu.
+  en: vibration
+  de: Vibration  <- CHECK
+
+## WORD: titreşmek
+[titreşmek:vibrate] verb · B2
+  gloss: to shake or move rapidly with small movements
+  definition: hızlı ve küçük hareketlerle sürekli sallanmak
+  example: Telefon masanın üzerinde titreşmeye başladı.
+  en: to vibrate
+  de: vibrieren  <- CHECK
+
+## WORD: tiyatro
+[tiyatro:building_venue] noun · A1
+  gloss: a building where plays are performed
+  definition: oyunların sahnede gösterildiği bina
+  example: Akşam yeni tiyatroya gideceğiz.
+  en: theater   | alternatives: theatre
+  de: Theater  <- CHECK
+[tiyatro:dramatic_art] noun · A1
+  gloss: the art of writing and performing plays
+  definition: oyunlar yazma ve sahnede oynama sanatı
+  example: Tiyatro kursuna her hafta gidiyorum.
+  en: theater   | alternatives: drama
+  de: Theater  <- CHECK
+[tiyatro:stage_play] noun · A2
+  gloss: a written or performed dramatic work
+  definition: kişilerin sahnede canlandırdığı, yazılmış olaylı eser
+  example: Bu akşam yeni bir tiyatro izliyoruz.
+  en: play
+  de: Theaterstück   | alternatives: Schauspiel  <- CHECK
+
+## WORD: tiz
+[tiz:high_pitched] adjective · B2
+  gloss: high in pitch, of a sound or voice
+  definition: sesi ince ve keskin olan, kalın olmayan
+  example: Kuşun tiz sesi sabahın sessizliğini bozdu.
+  en: high-pitched
+  de: hoch  <- CHECK
+
+## WORD: tişört
+[tişört:t_shirt] noun · A1
+  gloss: a casual cotton shirt with short sleeves and no collar
+  definition: pamuklu kumaştan yapılan, kısa kollu, yakasız rahat üst giysi
+  example: Yazın hep beyaz bir tişört giyerim.
+  en: T-shirt
+  de: T-Shirt  <- CHECK
+
+## WORD: tofu
+[tofu:soy_food] noun · B2
+  gloss: soft white food made from soybeans
+  definition: soya fasulyesinden yapılan yumuşak, beyaz yiyecek
+  example: Akşam yemeğinde tofuyu sebzelerle pişirdik.
+  en: tofu
+  de: Tofu  <- CHECK
+
+## WORD: tohum
+[tohum:plant_seed] noun · A2
+  gloss: the small part of a plant from which a new plant grows
+  definition: yeni bir bitkinin büyümesini sağlayan küçük parça
+  example: Bahçeye domates tohumu ektik.
+  en: seed
+  de: Samen   | alternatives: Saatgut  <- CHECK
+
+## WORD: tok
+[tok:full_satiated] adjective · A2
+  gloss: having eaten enough, no longer hungry
+  definition: yemek yedikten sonra açlık hissetmeyen
+  example: Akşam yemeğinden sonra artık tokum.
+  en: full   | alternatives: satiated
+  de: satt  <- CHECK
+
+## WORD: toka
+[toka:hair_clip] noun · A2
+  gloss: a small object used to fasten or hold hair in place
+  definition: saçı bir arada tutmaya yarayan küçük araç
+  example: Saçlarımı tokayla arkaya topladım.
+  en: hair clip
+  de: Haarspange   | alternatives: Haarklammer / Spange  <- CHECK
+[toka:buckle] noun · B1
+  gloss: a fastening for a belt or strap
+  definition: kemer ya da kayışın iki ucunu birleştirip tutan parça
+  example: Çantanın tokası yürürken açıldı.
+  en: buckle
+  de: Schnalle  <- CHECK
+
+## WORD: tokalaşma
+[tokalaşma:handshake] noun · A2
+  gloss: the act of shaking hands with someone in greeting
+  definition: selamlaşırken iki kişinin el sıkışması
+  example: Toplantıdan önce müdürle kısa bir tokalaşma oldu.
+  en: handshake
+  de: Händeschütteln   | alternatives: Handschlag  <- CHECK
+
+## WORD: tokalaşmak
+[tokalaşmak:shake_hands] verb · B1
+  gloss: to greet someone by grasping and shaking their hand
+  definition: birini selamlarken elini tutup kısa süre hareket ettirmek
+  example: Toplantı başlamadan önce herkes sırayla tokalaştı.
+  en: to shake hands
+  de: sich die Hand geben   | alternatives: Hände schütteln  <- CHECK
+
+## WORD: tokat
+[tokat:slap_hit] noun · B1
+  gloss: a blow with the open hand on the face or body
+  definition: açık elle yüze veya vücuda vurulan darbe
+  example: Filmdeki tokat sahnesi beni şaşırttı.
+  en: slap
+  de: Ohrfeige  <- CHECK
+
+## WORD: tokatlamak
+[tokatlamak:slap_hit] verb · B2
+  gloss: to hit someone with an open hand
+  definition: açık elin içiyle birinin yüzüne vurmak
+  example: Tartışma sırasında onu tokatladı.
+  en: to slap
+  de: ohrfeigen   | alternatives: eine Ohrfeige geben  <- CHECK
+
+## WORD: tokmak
+[tokmak:mallet_hammer] noun · B1
+  gloss: a wooden hammer with a large head
+  definition: genellikle tahta olan, geniş başlı ve sert şeylere vurmak için kullanılan araç
+  example: Marangoz tahtaları tokmakla birbirine geçirdi.
+  en: mallet
+  de: Holzhammer  <- CHECK
+
+## WORD: toksin
+[toksin:poison_substance] noun · C1
+  gloss: a poisonous substance produced by a living organism
+  definition: canlı bir varlığın ürettiği zehirli madde
+  example: Bazı mantarlar insan sağlığına zararlı toksin üretir.
+  en: toxin
+  de: Toxin  <- CHECK
+
+## WORD: tokuşmak
+[tokuşmak:collide_bump] verb · B2
+  gloss: to hit against each other, collide
+  definition: hareket ederken birbirine sertçe değmek
+  example: Dar sokakta iki araba tokuştu.
+  en: to collide
+  de: zusammenstoßen   | alternatives: kollidieren / aneinanderstoßen  <- CHECK
+
+## WORD: tolerans
+[tolerans:acceptance_of_others] noun · B2
+  gloss: willingness to accept behaviour or opinions different from your own
+  definition: farklı davranış ve düşünceleri anlayışla karşılama
+  example: Farklı görüşlere karşı tolerans göstermeyi öğrenmeliyiz.
+  en: tolerance
+  de: Toleranz  <- CHECK
+
+## WORD: tolere etmek
+[tolere etmek:tolerate_accept] verb · B2
+  gloss: to accept or allow something you dislike or disagree with
+  definition: hoşlanmadığın bir şeyi kabul etmek veya ses çıkarmamak
+  example: Komşularımız gece gürültüsünü hiç tolere etmiyor.
+  en: to tolerate   | alternatives: to accept
+  de: tolerieren   | alternatives: dulden  <- CHECK
+
+## WORD: tomar
+[tomar:roll_bundle] noun · B2
+  gloss: a roll or bundle of paper, documents or similar items
+  definition: bir araya getirilip rulo hâline getirilmiş kâğıt veya belgeler
+  example: Eski mektupları bir tomar hâlinde saklıyorum.
+  en: bundle   | alternatives: roll
+  de: Bündel  <- CHECK
+
+## WORD: tombul
+[tombul:chubby_plump] adjective · B1
+  gloss: slightly fat in a pleasant, healthy-looking way
+  definition: biraz şişman ama sağlıklı ve sevimli görünen
+  example: Tombul yanakları ona çok yakışıyor.
+  en: chubby   | alternatives: plump
+  de: mollig   | alternatives: rundlich / pummelig  <- CHECK
+
+## WORD: tomruk
+[tomruk:log_wood] noun · B2
+  gloss: a thick piece of cut tree trunk, a log
+  definition: kesilmiş bir ağacın kalın ve uzun gövde parçası
+  example: İşçiler tomrukları kamyona yükledi.
+  en: log   | alternatives: timber
+  de: Baumstamm   | alternatives: Holzstamm  <- CHECK
+
+## WORD: tomurcuk
+[tomurcuk:plant_bud] noun · B1
+  gloss: a small growth on a plant that develops into a leaf or flower
+  definition: bitkide zamanla yaprak ya da çiçeğe dönüşen küçük oluşum
+  example: Bahçedeki gülün tomurcuğu yakında açacak.
+  en: bud
+  de: Knospe  <- CHECK
+
+## WORD: tomurcuklanmak
+[tomurcuklanmak:form_buds] verb · B2
+  gloss: to develop or produce buds, especially before flowering
+  definition: çiçek açmadan önce küçük yeni parçalar çıkarmak
+  example: Balkondaki güller mart ayında tomurcuklanmaya başladı.
+  en: to bud
+  de: knospen   | alternatives: Knospen treiben  <- CHECK
+
+## WORD: ton
+[ton:metric_tonne] noun · A2
+  gloss: a unit of mass equal to 1,000 kilograms
+  definition: bin kilograma eşit olan ağırlık ölçüsü
+  example: Kamyon yaklaşık beş ton kömür taşıyordu.
+  en: ton   | alternatives: metric ton
+  de: Tonne  <- CHECK
+[ton:tone_of_voice] noun · B1
+  gloss: the quality or pitch of a voice or sound
+  definition: bir sesin ince, kalın, yumuşak ya da sert duyulma biçimi
+  example: Öğretmen, sakin bir tonla konuştu.
+  en: tone   | alternatives: pitch
+  de: Ton  <- CHECK
+[ton:color_shade] noun · B1
+  gloss: a particular shade or variation of a color
+  definition: bir rengin açık ya da koyu olan değişik biçimi
+  example: Bu odanın duvarları için daha açık bir ton seçmeliyiz.
+  en: shade   | alternatives: tone / hue
+  de: Farbton   | alternatives: Ton  <- CHECK
+
+## WORD: tonik
+[tonik:tonic_water] noun · B2
+  gloss: a carbonated, slightly bitter drink often mixed with spirits
+  definition: içine gaz katılmış, hafif acı bir içecek
+  example: Barda garsona bir şişe tonik getirmesini söyledi.
+  en: tonic water
+  de: Tonicwasser   | alternatives: Tonic Water / Tonic  <- CHECK
+[tonik:skin_toner] noun · B2
+  gloss: a liquid applied to the face to cleanse or refresh the skin
+  definition: yüze sürülen, cildi temizleyen veya canlandıran sıvı
+  example: Her akşam yüzünü temizledikten sonra tonik kullanır.
+  en: toner   | alternatives: skin toner
+  de: Gesichtswasser  <- CHECK
+
+## WORD: tonoz
+[tonoz:vault_architecture] noun · B2
+  gloss: an arched roof or ceiling, especially in stone or brick
+  definition: taş veya tuğladan yapılan kavisli tavan örtüsü
+  example: Eski caminin tonozu yüzyıllardır ayakta duruyor.
+  en: vault
+  de: Gewölbe   | alternatives: Tonnengewölbe  <- CHECK
+
+## WORD: top
+[top:ball_round_object] noun · A1
+  gloss: a round object used in games and sports
+  definition: oyunlarda ve sporlarda kullanılan yuvarlak nesne
+  example: Çocuklar bahçede top ile oynuyor.
+  en: ball
+  de: Ball  <- CHECK
+[top:cannon_gun] noun · B1
+  gloss: a large gun that fires heavy shells
+  definition: ağır mermiler atan büyük bir silah
+  example: Askerler eski topu müzeye taşıdı.
+  en: cannon   | alternatives: gun
+  de: Kanone   | alternatives: Geschütz  <- CHECK
+
+## WORD: topak
+[topak:lump] noun · C1
+  gloss: a small compact mass of material
+  definition: küçük ve yuvarlak bir parça halinde bir araya gelmiş madde
+  example: Çorbada bir topak un kaldığını fark ettim.
+  en: lump   | alternatives: clump
+  de: Klumpen   | alternatives: Klümpchen  <- CHECK
+
+## WORD: topal
+[topal:lame_limping] adjective · B1
+  gloss: unable to walk normally because of a leg or foot injury
+  definition: bacak ya da ayak yaralanması yüzünden düzgün yürüyemeyen
+  example: Ayağını incitince bir süre topal kaldı.
+  en: lame   | alternatives: limping
+  de: lahm   | alternatives: hinkend  <- CHECK
+
+## WORD: topallamak
+[topallamak:limp_walk] verb · B1
+  gloss: to walk with difficulty because of an injured leg or foot
+  definition: bacak ya da ayak yaralanması yüzünden güçlükle yürümek
+  example: Düştükten sonra birkaç gün topallayarak yürüdü.
+  en: to limp   | alternatives: to hobble
+  de: hinken  <- CHECK
+
+## WORD: toparlamak
+[toparlamak:tidy_up] verb · A2
+  gloss: to make a place or things neat and in order
+  definition: bir yeri veya eşyaları düzenli ve derli toplu duruma getirmek
+  example: Misafirler gelmeden önce odamı toparladım.
+  en: to tidy up   | alternatives: to straighten up
+  de: aufräumen  <- CHECK
+[toparlamak:gather_together] verb · A2
+  gloss: to bring people or things together in one place
+  definition: insanları veya nesneleri tek bir yerde bir araya getirmek
+  example: Çocukları etkinlik için salonda toparladık.
+  en: to gather
+  de: zusammenbringen   | alternatives: versammeln / sammeln  <- CHECK
+[toparlamak:recover] verb · B1
+  gloss: to regain health, strength, composure, or a stable condition
+  definition: hastalıktan veya zor bir durumdan sonra yeniden sağlıklı ve iyi duruma gelmek
+  example: Ameliyattan sonra evde dinlenip kısa sürede toparladı.
+  en: to recover
+  de: sich erholen  <- CHECK
+
+## WORD: toplam
+[toplam:total_sum] noun · A1
+  gloss: the total amount obtained by adding numbers together
+  definition: sayıları bir araya getirince elde edilen sonuç
+  example: Üç ürün aldım, toplam yirmi lira tuttu.
+  en: total   | alternatives: sum
+  de: Summe   | alternatives: Gesamtbetrag / Gesamtsumme  <- CHECK
+
+## WORD: toplama
+[toplama:addition_math] noun · A2
+  gloss: the mathematical operation of adding numbers together
+  definition: sayıları bir araya getirip sonucu bulma işlemi
+  example: Öğretmen tahtaya bir toplama sorusu yazdı.
+  en: addition
+  de: Addition   | alternatives: Zusammenzählen  <- CHECK
+[toplama:gathering_collecting] noun · A2
+  gloss: the act of collecting or bringing things together
+  definition: bir araya getirme veya biriktirme işi
+  example: Okulda kitap toplama kampanyası başladı.
+  en: collection   | alternatives: gathering / collecting
+  de: Sammeln   | alternatives: Sammlung  <- CHECK
+
+## WORD: toplamak
+[toplamak:gather_collect] verb · A1
+  gloss: to bring things or people together in one place
+  definition: dağınık şeyleri veya insanları bir yerde bir araya getirmek
+  example: Öğretmen çocukları sınıfta topladı.
+  en: to gather   | alternatives: to collect
+  de: versammeln   | alternatives: sammeln / zusammenbringen  <- CHECK
+[toplamak:tidy_up] verb · A1
+  gloss: to put things away and make a place neat
+  definition: eşyaları yerlerine koyup bir yeri düzenli hâle getirmek
+  example: Odanı toplamadan dışarı çıkamazsın.
+  en: to tidy up   | alternatives: to tidy
+  de: aufräumen  <- CHECK
+[toplamak:add_up_total] verb · A1
+  gloss: to add numbers together to get a total
+  definition: iki veya daha çok sayıyı birbirine ekleyip sonucu bulmak
+  example: Ödevdeki sayıları toplamak biraz zaman aldı.
+  en: to add up   | alternatives: to total
+  de: addieren   | alternatives: zusammenzählen  <- CHECK
+
+## WORD: toplanmak
+[toplanmak:gather_together] verb · A2
+  gloss: to come together in one place as a group
+  definition: bir grup olarak aynı yerde bir araya gelmek
+  example: Çocuklar öğle arasında bahçede toplanıyor.
+  en: to gather   | alternatives: to assemble
+  de: sich versammeln   | alternatives: zusammenkommen  <- CHECK
+[toplanmak:collect_accumulate] verb · B1
+  gloss: to be collected or pile up over time
+  definition: zaman içinde bir yerde birikmek
+  example: Yağmurdan sonra bahçede su toplandı.
+  en: to accumulate   | alternatives: to pile up / to build up
+  de: sich ansammeln   | alternatives: sich sammeln  <- CHECK
+
+## WORD: toplantı
+[toplantı:meeting_gathering] noun · A1
+  gloss: an organized gathering of people to discuss something
+  definition: bir konuyu konuşmak için insanların bir araya gelmesi
+  example: Yarın sabah bir toplantı var, geç kalma.
+  en: meeting   | alternatives: gathering
+  de: Besprechung   | alternatives: Meeting  <- CHECK
+
+## WORD: toplu
+[toplu:collective_group] adjective · B1
+  gloss: done by or involving a whole group together
+  definition: bir grubun tüm üyelerinin birlikte yaptığı veya katıldığı
+  example: Toplu fotoğraf çekiminden sonra herkes dağıldı.
+  en: group   | alternatives: collective
+  de: gemeinsam   | alternatives: kollektiv  <- CHECK
+[toplu:tidy_neat] adjective · B1
+  gloss: neat and in good order, well arranged
+  definition: düzenli ve tertipli olan, her şeyi yerli yerinde bulunan
+  example: Odası her zaman çok toplu ve temizdir.
+  en: tidy   | alternatives: neat / orderly
+  de: ordentlich   | alternatives: aufgeräumt  <- CHECK
+[toplu:bulk_packaged] adjective · B1
+  gloss: sold or packed in large quantities, not individually
+  definition: tek tek değil, çok sayıda bir arada satılan
+  example: Okul, defterleri toplu alımla daha ucuza aldı.
+  en: bulk   | alternatives: in bulk
+  de: in großen Mengen  <- CHECK
+
+## WORD: topluluk
+[topluluk:group_of_people] noun · A1
+  gloss: a number of people gathered or considered together
+  definition: bir arada bulunan ya da birlikte sayılan insanlar
+  example: Meydanda büyük bir topluluk bekliyordu.
+  en: group   | alternatives: crowd
+  de: Gruppe   | alternatives: Menschenmenge  <- CHECK
+[topluluk:community_society] noun · B1
+  gloss: a community or society sharing something in common
+  definition: aynı yerde yaşayan ya da ortak bir özelliği paylaşan insanlar bütünü
+  example: Bu mahalledeki topluluk her bayram bir araya gelir.
+  en: community   | alternatives: society
+  de: Gemeinschaft   | alternatives: Gemeinde / Gesellschaft  <- CHECK
+
+## WORD: toplum
+[toplum:society] noun · A2
+  gloss: people living together in an organized community
+  definition: kuralları olan bir yerde birlikte yaşayan insanlar
+  example: Toplum bu kararı uzun süre tartıştı.
+  en: society
+  de: Gesellschaft   | alternatives: Gemeinschaft  <- CHECK
+[toplum:community_group] noun · B1
+  gloss: a particular group of people sharing something
+  definition: aynı özelliği, amacı ya da geçmişi paylaşan insan grubu
+  example: Bu ülkedeki Türk toplumu geleneklerini hâlâ yaşatıyor.
+  en: community   | alternatives: group
+  de: Gemeinschaft   | alternatives: Gemeinde / Gruppe  <- CHECK
+
+## WORD: topoloji
+[topoloji:branch_of_mathematics] noun · C1
+  gloss: the branch of mathematics studying shapes and spaces
+  definition: şekillerin ve uzayların özelliklerini inceleyen matematik dalı
+  example: Üniversitede topoloji dersini çok sevdi.
+  en: topology
+  de: Topologie  <- CHECK
+
+## WORD: toprak
+[toprak:soil_earth] noun · A1
+  gloss: the substance plants grow in; dirt on the ground
+  definition: bitkilerin büyüdüğü ve yerde bulunan doğal madde
+  example: Bahçeye çiçek dikmek için biraz toprak lazım.
+  en: soil   | alternatives: dirt
+  de: Erde   | alternatives: Boden  <- CHECK
+[toprak:land_territory] noun · A2
+  gloss: land, ground, or territory as an area
+  definition: bir ülkenin ya da bir kişinin sahip olduğu arazi parçası
+  example: Dedem bu toprakta yıllarca çiftçilik yaptı.
+  en: land   | alternatives: ground / territory
+  de: Land  <- CHECK
+
+## WORD: topuk
+[topuk:heel_of_foot] noun · A2
+  gloss: the back part of the foot below the ankle
+  definition: ayak bileğinin altındaki arka bölüm
+  example: Uzun yürüyüşten sonra topuğum ağrıdı.
+  en: heel
+  de: Ferse  <- CHECK
+[topuk:shoe_heel] noun · A2
+  gloss: the raised part under the back of a shoe
+  definition: ayakkabının arka altında yükselen kısmı
+  example: Bu ayakkabıların topukları çok yüksek, giyemem.
+  en: heel
+  de: Absatz   | alternatives: Schuhabsatz  <- CHECK
+
+## WORD: topuz
+[topuz:mace_club] noun · B1
+  gloss: a heavy club with a rounded head used as a weapon
+  definition: ağır, başı yuvarlak ve silah olarak kullanılan sopa
+  example: Müzede eski bir topuz sergileniyor.
+  en: mace   | alternatives: club
+  de: Streitkolben  <- CHECK
+[topuz:hair_bun] noun · B1
+  gloss: hair gathered and coiled into a rounded hairstyle
+  definition: saçları başın arkasında yuvarlak biçimde toplayarak yapılan saç biçimi
+  example: Annem saçını topuz yaptı.
+  en: bun
+  de: Dutt   | alternatives: Haarknoten  <- CHECK
+[topuz:knob] noun · B1
+  gloss: a rounded handle or projection, such as on a door
+  definition: kapıyı açıp kapatmaya yarayan yuvarlak tutacak
+  example: Kapının topuzu gevşemiş, tamir etmeliyiz.
+  en: knob   | alternatives: handle
+  de: Knauf   | alternatives: Türknauf  <- CHECK
+
+## WORD: topçu
+[topçu:artillery_gunner] noun · B2
+  gloss: soldier who operates artillery or cannons
+  definition: obüs ve benzeri ağır silahları kullanan asker
+  example: Topçu, obüsün ayarlarını kontrol etti.
+  en: gunner   | alternatives: artilleryman
+  de: Artillerist  <- CHECK
+
+## WORD: torba
+[torba:bag_sack] noun · A1
+  gloss: a container made of paper, plastic or cloth for carrying things
+  definition: eşya taşımak için kullanılan kâğıt, plastik ya da kumaş kap
+  example: Alışverişten sonra torbayı mutfağa koydum.
+  en: bag   | alternatives: sack
+  de: Tüte   | alternatives: Beutel  <- CHECK
+
+## WORD: tornavida
+[tornavida:screwdriver_tool] noun · B1
+  gloss: a tool for turning screws
+  definition: vidaları sıkmak veya gevşetmek için kullanılan alet
+  example: Dolabın vidasını sıkmak için tornavida getir.
+  en: screwdriver
+  de: Schraubendreher   | alternatives: Schraubenzieher  <- CHECK
+
+## WORD: torpido
+[torpido:torpedo_weapon] noun · B1
+  gloss: a self-propelled underwater missile fired from a submarine or ship
+  definition: deniz altında ilerleyip bir gemiye çarparak patlayan silah
+  example: Denizaltı, hedef gemiye bir torpido gönderdi.
+  en: torpedo
+  de: Torpedo  <- CHECK
+[torpido:car_dashboard] noun · A2
+  gloss: the dashboard panel at the front of a car’s passenger compartment
+  definition: arabanın ön tarafında, sürücünün karşısındaki panel
+  example: Anahtarları torpidonun üstüne bıraktım.
+  en: dashboard
+  de: Armaturenbrett  <- CHECK
+
+## WORD: torpil
+[torpil:favoritism] noun · B2
+  gloss: using personal connections to get someone a job or advantage
+  definition: tanıdık kişiler sayesinde birine iş veya ayrıcalık sağlama
+  example: O işe sadece torpille girdiğini herkes biliyor.
+  en: pull   | alternatives: connections / favoritism
+  de: Vitamin B   | alternatives: Vetternwirtschaft / Beziehungen  <- CHECK
+[torpil:underwater_explosive] noun · B2
+  gloss: a self-propelled underwater weapon that explodes on impact
+  definition: suda ilerleyip bir hedefe çarpınca patlayan silah
+  example: Gemi, yaklaşan torpili son anda fark etti.
+  en: torpedo
+  de: Torpedo  <- CHECK
+[torpil:firecracker] noun · B1
+  gloss: a small explosive used as a firework
+  definition: patlayınca ses ve ışık çıkaran küçük bir patlayıcı
+  example: Çocuklar bayramda bahçede torpil patlattı.
+  en: firecracker
+  de: Böller   | alternatives: Knallkörper  <- CHECK
+
+## WORD: tortu
+[tortu:sediment] noun · C1
+  gloss: solid matter that settles at the bottom of a liquid
+  definition: bir sıvının dibine çöken katı madde
+  example: Suyun dibinde tortu birikmiş, süzmek gerekiyor.
+  en: sediment   | alternatives: residue
+  de: Bodensatz   | alternatives: Sediment  <- CHECK
+
+## WORD: tortul
+[tortul:sedimentary_layered] adjective · C1
+  gloss: formed from deposited layers of sediment
+  definition: kum, kil ve taş parçalarının katmanlar hâlinde birikmesiyle oluşan
+  example: Bu vadide tortul kayalar sıkça görülür.
+  en: sedimentary
+  de: sedimentär  <- CHECK
+
+## WORD: torun
+[torun:grandchild] noun · A2
+  gloss: the child of one's son or daughter
+  definition: bir kişinin oğlunun veya kızının çocuğu
+  example: Dedem her hafta torununu parka götürür.
+  en: grandchild
+  de: Enkel   | alternatives: Enkelkind  <- CHECK
+
+## WORD: tost
+[tost:toasted_sandwich] noun · A2
+  gloss: a toasted sandwich, usually with cheese and ham
+  definition: peynir ve bazen et konan, iki ekmek dilimiyle hazırlanan sıcak yiyecek
+  example: Öğle arasında kantinden bir tost aldım.
+  en: toasted sandwich   | alternatives: toastie
+  de: Toast  <- CHECK
+
+## WORD: tosun
+[tosun:young_bull] noun · C1
+  gloss: a young male cow; a bullock
+  definition: henüz yetişkin olmayan erkek sığır
+  example: Tosun, ahırın kapısında sakin sakin bekliyordu.
+  en: young bull   | alternatives: bullock
+  de: Jungbulle  <- CHECK
+
+## WORD: totaliter
+[totaliter:totalitarian] adjective · B2
+  gloss: relating to a system where the state controls everything
+  definition: devletin toplumun her alanını denetlediği yönetim biçimiyle ilgili
+  example: Kitapta totaliter yönetimin günlük yaşama etkileri anlatılıyor.
+  en: totalitarian
+  de: totalitär  <- CHECK
+
+## WORD: totem
+[totem:group_symbol] noun · C1
+  gloss: an object or animal representing a group, often treated as sacred
+  definition: bir topluluğu simgeleyen ve kutsal sayılan nesne ya da hayvan
+  example: Kabilenin totemi kurt resmiyle süslenmişti.
+  en: totem
+  de: Totem  <- CHECK
+
+## WORD: toy
+[toy:naive_inexperienced] adjective · B2
+  gloss: naive and lacking experience, like a young person
+  definition: bir işi iyi yapacak bilgi ve deneyimi henüz kazanmamış
+  example: Toy bir yönetici olarak ilk toplantıda çok heyecanlandı.
+  en: inexperienced   | alternatives: naive / green
+  de: unerfahren   | alternatives: naiv  <- CHECK
+
+## WORD: toynak
+[toynak:hoof] noun · B1
+  gloss: the hard foot of a horse, cow or similar animal
+  definition: at ve inek gibi hayvanların ayağının sert kısmı
+  example: Atın toynağı taşlara basınca ses çıkardı.
+  en: hoof
+  de: Huf  <- CHECK
+
+## WORD: toz
+[toz:dust] noun · A2
+  gloss: fine dry powder of dirt on surfaces
+  definition: yüzeylerde biriken ince, kuru kir
+  example: Masayı silmezsen üstünde toz birikir.
+  en: dust
+  de: Staub  <- CHECK
+[toz:powder] noun · A2
+  gloss: a substance ground into fine particles
+  definition: çok küçük taneciklere ayrılmış kuru madde
+  example: Kakao tozunu süte ekleyip karıştırdı.
+  en: powder
+  de: Pulver  <- CHECK
+
+## WORD: trafik
+[trafik:road_traffic] noun · A2
+  gloss: the movement of vehicles and people on roads
+  definition: yollarda araçların ve insanların hareket etmesi
+  example: Sabah trafik çok yoğun olduğu için geç kaldım.
+  en: traffic
+  de: Verkehr  <- CHECK
+
+## WORD: trafik sıkışıklığı
+[trafik sıkışıklığı:traffic_jam] noun · A2
+  gloss: heavy traffic that makes vehicles move slowly or stop
+  definition: yolda çok araç olduğu için araçların yavaş gittiği durum
+  example: Sabah işe giderken trafik sıkışıklığı yüzünden geç kaldım.
+  en: traffic jam
+  de: Stau  <- CHECK
+
+## WORD: trajedi
+[trajedi:tragedy_drama] noun · B1
+  gloss: a serious play with a sad ending
+  definition: sonu üzücü biten ciddi bir tiyatro oyunu
+  example: Öğrenciler bu akşam okulda bir trajedi sahneleyecek.
+  en: tragedy
+  de: Tragödie  <- CHECK
+
+## WORD: trajik
+[trajik:tragic_sad] adjective · B1
+  gloss: very sad, unfortunate or disastrous
+  definition: çok üzücü ve kötü sonuçları olan
+  example: Trajik haberi duyunca herkes sustu.
+  en: tragic   | alternatives: sad
+  de: tragisch  <- CHECK
+
+## WORD: trajikomik
+[trajikomik:tragicomic] adjective · C1
+  gloss: both tragic and funny, often in an absurd way
+  definition: hem üzücü hem de gülünç olan, çoğu kez saçma bir biçimde
+  example: Yaşadığımız o olay gerçekten trajikomik bir durumdu.
+  en: tragicomic
+  de: tragikomisch  <- CHECK
+
+## WORD: traktör
+[traktör:farm_vehicle] noun · B1
+  gloss: a powerful motor vehicle used for farm work
+  definition: tarlada ağır işleri yapmak için kullanılan güçlü motorlu araç
+  example: Çiftçi sabah erkenden tarlayı sürmek için traktörü çalıştırdı.
+  en: tractor
+  de: Traktor  <- CHECK
+
+## WORD: tramplen
+[tramplen:diving_board] noun · C1
+  gloss: a springy board from which swimmers dive into water
+  definition: havuzda suya atlamak için kullanılan esnek tahta
+  example: Yarışmadan önce tramplende birkaç kez sıçradı.
+  en: diving board
+  de: Sprungbrett  <- CHECK
+
+## WORD: tramvay
+[tramvay:streetcar] noun · A2
+  gloss: an electric vehicle that runs on rails in city streets
+  definition: şehirde raylar üzerinde giden elektrikli taşıt
+  example: Her sabah tramvay ile işe gidiyorum.
+  en: tram   | alternatives: streetcar / trolley
+  de: Straßenbahn   | alternatives: Tram  <- CHECK
+
+## WORD: trans
+[trans:trance_state] noun · B2
+  gloss: a dazed or hypnotic state, as if asleep but awake
+  definition: uyanıkken kendinden geçmiş, dalgın ve hipnoz altında gibi olan durum
+  example: Sahnedeki müzik onu transa soktu.
+  en: trance
+  de: Trance  <- CHECK
+[trans:transgender_person] noun · B2
+  gloss: a transgender person
+  definition: cinsiyet kimliği doğumda kendisine verilen cinsiyetten farklı olan kişi
+  example: Trans kişiler de herkes gibi saygıyı hak eder.
+  en: trans person   | alternatives: transgender person
+  de: trans Person   | alternatives: Transgender  <- CHECK
+
+## WORD: transfer
+[transfer:transfer] noun · B1
+  gloss: the act of moving someone, something, or money elsewhere
+  definition: bir kişiyi, eşyayı ya da parayı başka yere götürme işi
+  example: Para transferi birkaç dakika içinde tamamlandı.
+  en: transfer
+  de: Transfer   | alternatives: Überweisung / Übertragung  <- CHECK
+
+## WORD: transistör
+[transistör:electronic_component] noun · B2
+  gloss: small electronic device that controls current in radios and computers
+  definition: elektrik akımını düzenleyen, radyo ve bilgisayarlarda kullanılan küçük parça
+  example: Bu eski radyonun transistörü artık çalışmıyor.
+  en: transistor
+  de: Transistor  <- CHECK
+
+## WORD: transkripsiyon
+[transkripsiyon:written_transcription] noun · B2
+  gloss: a written version of spoken words or a text
+  definition: konuşulan sözlerin veya bir metnin yazıya geçirilmiş biçimi
+  example: Ses kaydının transkripsiyonunu hazırlamak birkaç saat sürdü.
+  en: transcript   | alternatives: transcription
+  de: Transkript   | alternatives: Transkription  <- CHECK
+
+## WORD: transseksüel
+[transseksüel:transgender_person] adjective · C1
+  gloss: relating to a person whose gender differs from their birth sex
+  definition: doğduğunda verilen cinsiyetten farklı bir cinsiyet kimliği taşıyan kişiyle ilgili
+  example: Dernek transseksüel bireylerin haklarını savunmak için çalışıyor.
+  en: transgender
+  de: transgender   | alternatives: transsexuell / transgeschlechtlich  <- CHECK
+
+## WORD: travesti
+[travesti:cross_dresser] noun · B2
+  gloss: a person who wears clothing traditionally associated with another gender
+  definition: toplumda başka bir cinsiyetle özdeşleştirilen giysileri giyen kişi
+  example: Belgeselde bir travesti kendi yaşamını anlattı.
+  en: cross-dresser
+  de: Crossdresser   | alternatives: Transvestit  <- CHECK
+
+## WORD: travma
+[travma:psychological_trauma] noun · B1
+  gloss: lasting emotional harm caused by a deeply distressing experience
+  definition: çok kötü bir olayın ruh üzerinde bıraktığı kalıcı iz
+  example: Kaza sonrası yaşadığı travma uzun süre geçmedi.
+  en: trauma
+  de: Trauma  <- CHECK
+[travma:physical_injury] noun · B2
+  gloss: physical injury or damage to the body
+  definition: bedende bir darbe veya kaza sonucu oluşan hasar
+  example: Düşme sonrası bacağındaki travma nedeniyle doktora gitti.
+  en: injury   | alternatives: trauma
+  de: Verletzung   | alternatives: Trauma  <- CHECK
+
+## WORD: tren
+[tren:railway_train] noun · A1
+  gloss: a line of connected railway carriages pulled by an engine
+  definition: raylar üzerinde giden, vagonları birbirine bağlı taşıt
+  example: Tren saat üçte istasyondan kalkıyor.
+  en: train
+  de: Zug  <- CHECK
+
+## WORD: trend
+[trend:general_tendency] noun · B1
+  gloss: a general direction in which something is developing or changing
+  definition: bir şeyin geliştiği veya değiştiği genel yön
+  example: Bu yıl satışlarda yükselen bir trend görüyoruz.
+  en: trend   | alternatives: tendency
+  de: Tendenz   | alternatives: Trend / Entwicklung  <- CHECK
+[trend:fashion_style] noun · B1
+  gloss: a popular style in fashion or culture at a given time
+  definition: belirli bir dönemde çok sevilen geçici moda veya tarz
+  example: Bu yaz açık renkler moda dünyasında trend oldu.
+  en: trend   | alternatives: fad / fashion
+  de: Trend   | alternatives: Modetrend  <- CHECK
+
+## WORD: treyler
+[treyler:trailer_vehicle] noun · B2
+  gloss: a vehicle or platform pulled behind another vehicle
+  definition: başka bir aracın arkasına bağlanarak yük taşımak için kullanılan araç veya platform
+  example: Eşyaları treylere yükleyip yola çıktık.
+  en: trailer
+  de: Anhänger   | alternatives: Trailer  <- CHECK
+[treyler:movie_preview] noun · B2
+  gloss: a short promotional preview of a film
+  definition: bir filmin kısa tanıtım görüntüsü
+  example: Yeni filmin treylerini dün akşam izledik.
+  en: trailer
+  de: Trailer   | alternatives: Filmvorschau  <- CHECK
+
+## WORD: triatlon
+[triatlon:triathlon_sport] noun · B2
+  gloss: a sport combining swimming, cycling and running in one race
+  definition: yüzme, bisiklet ve koşuyu tek yarışta birleştiren spor dalı
+  example: Kardeşim bu yıl ilk kez triatlona katıldı.
+  en: triathlon
+  de: Triathlon  <- CHECK
+
+## WORD: tribün
+[tribün:stadium_stand] noun · B1
+  gloss: the tiered seating area for spectators at a stadium
+  definition: spor karşılaşmalarını izleyen insanların oturduğu basamaklı bölüm
+  example: Maç başlamadan önce tribünler doldu.
+  en: stand   | alternatives: grandstand
+  de: Tribüne   | alternatives: Zuschauertribüne  <- CHECK
+
+## WORD: trigonometri
+[trigonometri:branch_of_mathematics] noun · C1
+  gloss: the branch of mathematics dealing with angles and triangles
+  definition: açıları ve üçgenleri inceleyen matematik alanı
+  example: Trigonometri sınavı için bütün gece çalıştı.
+  en: trigonometry
+  de: Trigonometrie  <- CHECK
+
+## WORD: trilyon
+[trilyon:number_trillion] numeral · C1
+  gloss: the number one thousand billion (10^12)
+  definition: bin milyara eşit olan çok büyük sayı
+  example: Ülkenin borcu bir trilyon lirayı geçti.
+  en: trillion
+  de: Billion  <- CHECK
+
+## WORD: trol
+[trol:internet_troll] noun · B2
+  gloss: a person who deliberately provokes others online
+  definition: internette insanları kızdırmak için bilerek rahatsız edici davranan kişi
+  example: Yorumlarda sürekli tartışma çıkaran bir trol vardı.
+  en: troll
+  de: Troll  <- CHECK
+
+## WORD: trombon
+[trombon:musical_instrument] noun · B2
+  gloss: a large brass instrument played by moving a slide
+  definition: uzun bir boruyu ileri geri hareket ettirerek çalınan büyük bir üflemeli çalgı
+  example: Konser boyunca trombonunu ustalıkla çaldı.
+  en: trombone
+  de: Posaune  <- CHECK
+
+## WORD: tromboz
+[tromboz:blood_clot_condition] noun · C1
+  gloss: formation of a blood clot inside a blood vessel
+  definition: bir damarın içinde kan pıhtısı oluşması durumu
+  example: Doktor, bacaktaki şişliğin tromboz kaynaklı olabileceğini söyledi.
+  en: thrombosis
+  de: Thrombose  <- CHECK
+
+## WORD: trompet
+[trompet:brass_instrument] noun · B1
+  gloss: a brass musical instrument played by blowing
+  definition: ağza götürülüp üflenerek çalınan, parlak metalden bir müzik aleti
+  example: Orkestrada trompet çalan adam çok yetenekliydi.
+  en: trumpet
+  de: Trompete  <- CHECK
+
+## WORD: tropik
+[tropik:tropical_region] adjective · B1
+  gloss: relating to the tropics, the hot regions near the equator
+  definition: ekvator çevresindeki sıcak yerlerle ilgili
+  example: Tropik adalarda tatil yapmak için erken rezervasyon yaptık.
+  en: tropical
+  de: tropisch  <- CHECK
+
+## WORD: tropikal
+[tropikal:tropical_climate] adjective · B1
+  gloss: relating to the hot regions near the equator
+  definition: ekvator çevresindeki sıcak bölgelerle ilgili
+  example: Tatil için tropikal bir adaya gitmek istiyoruz.
+  en: tropical
+  de: tropisch  <- CHECK
+
+## WORD: tsunami
+[tsunami:seismic_sea_wave] noun · B2
+  gloss: a very large ocean wave caused by an earthquake
+  definition: deprem sonrası denizde oluşan çok büyük dalga
+  example: Tsunami kıyıdaki evleri sular altında bıraktı.
+  en: tsunami   | alternatives: tidal wave
+  de: Tsunami   | alternatives: Flutwelle  <- CHECK
+
+## WORD: tuba
+[tuba:tuba_instrument] noun · B2
+  gloss: large brass musical instrument with a low sound
+  definition: üfleyerek çalınan, kalın sesli büyük bir bakır üflemeli çalgı
+  example: Okul bandosunda tuba çalmayı öğreniyorum.
+  en: tuba
+  de: Tuba  <- CHECK
+
+## WORD: tufan
+[tufan:great_flood] noun · B1
+  gloss: a very large, destructive flood or deluge
+  definition: geniş alanları kaplayan ve büyük zarara yol açan su baskını
+  example: Tufan yüzünden köydeki evler zarar gördü.
+  en: flood   | alternatives: deluge
+  de: Überschwemmung   | alternatives: Flut / Sintflut  <- CHECK
+
+## WORD: tuhaf
+[tuhaf:strange_odd] adjective · A2
+  gloss: unusual or surprising, not normal
+  definition: alışılmadık ve şaşırtıcı olan, normal olmayan
+  example: Bu sabah gökyüzünde tuhaf bir ışık gördüm.
+  en: strange   | alternatives: odd / weird
+  de: seltsam   | alternatives: merkwürdig  <- CHECK
+
+## WORD: tulum
+[tulum:bagpipe_instrument] noun · B1
+  gloss: a traditional wind instrument with a bag and pipes
+  definition: hava üfleyerek çalınan, torba ve borulardan oluşan geleneksel çalgı
+  example: Tulumun sesi köy meydanında yankılandı.
+  en: bagpipe
+  de: Dudelsack  <- CHECK
+[tulum:overalls] noun · B1
+  gloss: a one-piece garment covering the body and legs
+  definition: bedeni ve bacakları tek parça hâlinde örten iş giysisi
+  example: Bahçıvan, serada çalışırken tulum giyiyor.
+  en: overalls
+  de: Overall   | alternatives: Arbeitsanzug  <- CHECK
+
+## WORD: tundra
+[tundra:cold_biome] noun · C1
+  gloss: vast treeless plain in arctic regions with frozen subsoil
+  definition: çok soğuk bölgelerde, toprağın altı donmuş olan geniş ve ağaçsız düzlük
+  example: Kuzeydeki tundrada yazlar kısa ve serin geçer.
+  en: tundra
+  de: Tundra  <- CHECK
+
+## WORD: tungsten
+[tungsten:tungsten_metal] noun · C1
+  gloss: a hard, dense metal used in lamps, tools, and alloys
+  definition: çok sert ve ağır olan, lambalarda ve aletlerde kullanılan bir metal
+  example: Bu matkabın ucu tungsten alaşımından yapılmış.
+  en: tungsten
+  de: Wolfram  <- CHECK
+
+## WORD: tunik
+[tunik:garment_tunic] noun · C1
+  gloss: a loose garment reaching to the hips or knees
+  definition: kalçaya ya da dizlere kadar uzanan, bol kesimli giysi
+  example: Tuniğini dar pantolonuyla giyip dışarı çıktı.
+  en: tunic
+  de: Tunika  <- CHECK
+
+## WORD: tunç
+[tunç:bronze_metal] noun · B2
+  gloss: a hard metal made of copper and tin
+  definition: bakır ile kalayın karışımından oluşan sert bir metal
+  example: Heykel, yıllar önce tunç dökülerek yapılmış.
+  en: bronze
+  de: Bronze  <- CHECK
+
+## WORD: tur
+[tur:tour_trip] noun · A2
+  gloss: a journey visiting places, often organized or returning to its starting point
+  definition: gezmek amacıyla yapılan yolculuk
+  example: Hafta sonu şehre kısa bir tur yaptık.
+  en: tour   | alternatives: trip
+  de: Tour   | alternatives: Ausflug  <- CHECK
+
+## WORD: turbo
+[turbo:turbocharged] adjective · C1
+  gloss: fitted with a turbocharger or powered by one
+  definition: egzoz gazıyla çalışan bir hava sıkıştırıcısıyla donatılmış motoru olan
+  example: Turbo motorlu araçlar yokuşta daha güçlü çekiyor.
+  en: turbocharged
+  de: turboaufgeladen   | alternatives: mit Turbolader  <- CHECK
+
+## WORD: turist
+[turist:traveler_visitor] noun · A2
+  gloss: a person who travels to a place for pleasure or sightseeing
+  definition: tatil yapmak veya yeni yerler görmek için başka bir yere giden kişi
+  example: Yazın bu küçük kasabaya çok turist geliyor.
+  en: tourist
+  de: Tourist  <- CHECK
+
+## WORD: turistik
+[turistik:related_to_tourism] adjective · B1
+  gloss: relating to tourism or intended for tourists
+  definition: gezmeye gelen kişilerle veya onların ihtiyaçlarıyla ilgili
+  example: Bu turistik bölgede yazın çok kalabalık oluyor.
+  en: tourist   | alternatives: touristic
+  de: touristisch  <- CHECK
+
+## WORD: turistik yer
+[turistik yer:tourist_attraction] noun · A2
+  gloss: a place visited for its interest or fame
+  definition: ünlü olduğu veya ilgi çektiği için insanların görmek istediği nokta
+  example: Yazın bu turistik yeri binlerce kişi geziyor.
+  en: tourist attraction
+  de: Sehenswürdigkeit   | alternatives: Touristenattraktion  <- CHECK
+
+## WORD: turizm
+[turizm:tourism_industry] noun · B1
+  gloss: the business of providing services for people on holiday
+  definition: tatil yapan insanlara hizmet sunan iş alanı
+  example: Bu kasabada turizm son yıllarda çok gelişti.
+  en: tourism
+  de: Tourismus  <- CHECK
+
+## WORD: turkuaz
+[turkuaz:turquoise_color] adjective · B1
+  gloss: of a bright blue-green colour
+  definition: mavi ile yeşil arasında, canlı ve açık bir renkte olan
+  example: Odaya turkuaz perdeler çok yakıştı.
+  en: turquoise
+  de: türkis  <- CHECK
+
+## WORD: turlamak
+[turlamak:tour_around] verb · B1
+  gloss: to travel or walk around visiting places
+  definition: gezmek amacıyla çeşitli yerleri dolaşmak
+  example: Hafta sonu şehri turlayıp güzel yerler gördük.
+  en: to tour   | alternatives: to explore
+  de: erkunden   | alternatives: herumreisen / besichtigen  <- CHECK
+
+## WORD: turna
+[turna:crane_bird] noun · B1
+  gloss: a large tall bird with long legs and neck
+  definition: uzun bacaklı ve boyunlu, büyük bir kuş
+  example: Turnalar sonbaharda güneye doğru uçar.
+  en: crane
+  de: Kranich  <- CHECK
+
+## WORD: turne
+[turne:performance_tour] noun · B1
+  gloss: a series of performances or appearances in different places
+  definition: bir topluluğun farklı yerlerde gösteri yapmak için yaptığı gezi
+  example: Tiyatro grubu bu yıl Anadolu'da turneye çıkıyor.
+  en: tour
+  de: Tournee   | alternatives: Tour  <- CHECK
+
+## WORD: turnuva
+[turnuva:sports_tournament] noun · B1
+  gloss: a competition of matches or games to determine a winner
+  definition: kazananı belirlemek için takımların veya oyuncuların karşılaştığı yarışma
+  example: Okulumuzun turnuvası cuma günü başlayacak.
+  en: tournament
+  de: Turnier  <- CHECK
+
+## WORD: turp
+[turp:radish] noun · A2
+  gloss: a root vegetable with a sharp taste, eaten raw in salads
+  definition: salatalarda çiğ yenen, keskin tadı olan bir kök sebze
+  example: Akşam yemeğinin yanında turp da vardı.
+  en: radish
+  de: Radieschen   | alternatives: Rettich  <- CHECK
+
+## WORD: turta
+[turta:pie_tart] noun · A2
+  gloss: a baked pastry dish with a sweet or savoury filling
+  definition: fırında pişirilen, tatlı veya tuzlu iç malzemesi bulunan hamur işi
+  example: Annem doğum günüm için elmalı turta yaptı.
+  en: pie   | alternatives: tart
+  de: Tarte   | alternatives: Torte / Kuchen  <- CHECK
+
+## WORD: turuncu
+[turuncu:orange_color] adjective · A2
+  gloss: orange in colour; the colour between red and yellow
+  definition: kırmızı ile sarı arasındaki renkte olan
+  example: Turuncu çantamı otobüste unuttum.
+  en: orange
+  de: orange  <- CHECK
+
+## WORD: turşu
+[turşu:pickled_vegetables] noun · A2
+  gloss: vegetables preserved in brine or vinegar
+  definition: sebzelerin tuzlu su veya sirkede bekletilerek saklanmış hali
+  example: Kışın kahvaltıda turşu yemeyi çok severiz.
+  en: pickles
+  de: eingelegtes Gemüse   | alternatives: Essiggemüse  <- CHECK
+
+## WORD: tutacak
+[tutacak:handle_grip] noun · A2
+  gloss: a part you hold to open, carry or use something
+  definition: bir şeyi açmak veya taşımak için elinle kavradığın bölüm
+  example: Bavulun tutacağı birden koptu.
+  en: handle   | alternatives: grip
+  de: Griff   | alternatives: Henkel  <- CHECK
+[tutacak:railing_support] noun · A2
+  gloss: a bar fixed to a wall to hold for support
+  definition: duvara sabitlenen ve destek sağlayan çubuk
+  example: Merdivenlerde tutacağı sıkıca kavradı.
+  en: handrail   | alternatives: rail
+  de: Handlauf   | alternatives: Geländer  <- CHECK
+
+## WORD: tutam
+[tutam:handful_amount] noun · B1
+  gloss: as much as one hand can hold
+  definition: parmak uçlarıyla ya da bir avuçla alınabilecek kadar az miktar
+  example: Çorbaya bir tutam tuz ekledim.
+  en: pinch   | alternatives: handful
+  de: Handvoll   | alternatives: Prise  <- CHECK
+
+## WORD: tutamak
+[tutamak:handle_grip] noun · B2
+  gloss: a part you hold with your hand, e.g. on a door or tool
+  definition: bir şeyi elle kavramak için yapılmış bölüm
+  example: Kapının tutamağı gevşemiş, hemen tamir etmeliyiz.
+  en: handle   | alternatives: grip
+  de: Griff  <- CHECK
+
+## WORD: tutanak
+[tutanak:official_record] noun · B2
+  gloss: an official written record of a meeting, event or proceedings
+  definition: bir toplantı ya da olayın resmî olarak yazıya geçirilmiş hâli
+  example: Toplantıda alınan kararlar tutanağa yazıldı.
+  en: minutes   | alternatives: record
+  de: Protokoll   | alternatives: Niederschrift  <- CHECK
+[tutanak:police_report] noun · B2
+  gloss: an official report written by police or authorities about an incident
+  definition: yetkililerin bir olay hakkında yazdığı resmî belge
+  example: Polis kaza yerinde tutanak hazırladı.
+  en: police report
+  de: Polizeibericht   | alternatives: Protokoll  <- CHECK
+
+## WORD: tutar
+[tutar:amount_sum] noun · A2
+  gloss: a sum of money, an amount on a bill or account
+  definition: bir hesapta veya faturada yazılı olan para miktarı
+  example: Garson hesabın tutarını bize gösterdi.
+  en: amount   | alternatives: sum / total
+  de: Betrag   | alternatives: Summe  <- CHECK
+
+## WORD: tutkal
+[tutkal:adhesive_glue] noun · B2
+  gloss: a sticky substance used to stick things together
+  definition: iki şeyi birbirine yapıştırmak için kullanılan yapışkan madde
+  example: Kırılan vazoyu tutkal kullanarak onardım.
+  en: glue   | alternatives: adhesive
+  de: Kleber   | alternatives: Klebstoff / Leim  <- CHECK
+
+## WORD: tutku
+[tutku:passion_strong_feeling] noun · B1
+  gloss: a very strong feeling of love or enthusiasm for something
+  definition: bir şeye karşı duyulan çok güçlü sevgi veya istek
+  example: Müziğe olan tutkusu onu her gün çalıştırıyor.
+  en: passion   | alternatives: enthusiasm
+  de: Leidenschaft  <- CHECK
+
+## WORD: tutkun
+[tutkun:passionate_fond] adjective · B2
+  gloss: having a strong love or enthusiasm for something
+  definition: bir şeye karşı çok güçlü sevgi duyan
+  example: Küçük kardeşim futbola çok tutkun.
+  en: passionate   | alternatives: fond / keen
+  de: begeistert   | alternatives: leidenschaftlich  <- CHECK
+
+## WORD: tutmak
+[tutmak:hold_grasp] verb · A1
+  gloss: to have something in your hand or arms
+  definition: bir şeyi elinde veya kollarında bulundurmak
+  example: Bebeği kucağımda sıkıca tutuyorum.
+  en: to hold
+  de: halten  <- CHECK
+[tutmak:catch_capture] verb · A2
+  gloss: to catch or capture a person or animal
+  definition: kaçan bir kişiyi ya da hayvanı yakalayıp durdurmak
+  example: Polis kaçan hırsızı sonunda sokakta tuttu.
+  en: to catch   | alternatives: to capture
+  de: fangen   | alternatives: festnehmen  <- CHECK
+[tutmak:keep_retain] verb · A2
+  gloss: to keep something in a certain state or place
+  definition: bir şeyin belirli bir yerde veya durumda kalmasını sağlamak
+  example: Sütü buzdolabında tutmak gerekir.
+  en: to keep
+  de: aufbewahren   | alternatives: lagern  <- CHECK
+[tutmak:rent_hire] verb · A2
+  gloss: to rent or hire a place or vehicle
+  definition: bir yer veya aracı belirli bir süre için para ödeyip kullanmak
+  example: Tatilde iki haftalığına araba tuttuk.
+  en: to rent   | alternatives: to hire
+  de: mieten  <- CHECK
+
+## WORD: tutsak
+[tutsak:captive_person] noun · B1
+  gloss: a person held prisoner or kept from freedom
+  definition: özgürlüğü elinden alınmış, alıkonulan kişi
+  example: Savaş bitince bütün tutsaklar evlerine döndü.
+  en: captive   | alternatives: prisoner
+  de: Gefangener  <- CHECK
+
+## WORD: tutucu
+[tutucu:conservative_person] adjective · B1
+  gloss: opposed to change; favouring traditional values
+  definition: değişiklik istemeyen ve eski değerleri korumayı tercih eden
+  example: Tutucu görüşleri yüzünden yeniliklere karşı çıktı.
+  en: conservative
+  de: konservativ  <- CHECK
+
+## WORD: tutuklamak
+[tutuklamak:arrest_detain] verb · A2
+  gloss: to take someone into legal custody
+  definition: bir kişiyi yasal olarak gözaltına almak
+  example: Polis, hırsızı dün gece tutukladı.
+  en: to arrest   | alternatives: to detain
+  de: festnehmen   | alternatives: verhaften  <- CHECK
+
+## WORD: tutuklu
+[tutuklu:detained_person] adjective · B1
+  gloss: kept in custody, held in prison while awaiting trial
+  definition: yargılanmayı beklerken cezaevinde bulunan
+  example: Tutuklu sanık bugün mahkemeye getirildi.
+  en: detained   | alternatives: in custody
+  de: in Untersuchungshaft   | alternatives: inhaftiert  <- CHECK
+
+## WORD: tutum
+[tutum:attitude] noun · A2
+  gloss: a way of thinking or behaving towards something
+  definition: bir şeye karşı düşünme veya davranma biçimi
+  example: Öğretmenin bu konudaki tutumu herkesi memnun etti.
+  en: attitude
+  de: Haltung   | alternatives: Einstellung  <- CHECK
+[tutum:thrift] noun · B1
+  gloss: careful spending and saving of money
+  definition: parayı dikkatli harcama ve biriktirme alışkanlığı
+  example: Tutum ile israf arasındaki farkı çocuklara öğretmeliyiz.
+  en: thrift   | alternatives: frugality / economy
+  de: Sparsamkeit   | alternatives: Wirtschaftlichkeit  <- CHECK
+
+## WORD: tutunmak
+[tutunmak:hold_on_to] verb · B1
+  gloss: to grip or hold on to something for support
+  definition: düşmemek için bir şeyi sıkıca kavramak
+  example: Otobüs hızlanınca demire tutundum.
+  en: to hold on to
+  de: sich festhalten  <- CHECK
+[tutunmak:cling_to_person] verb · B1
+  gloss: to cling to someone emotionally or physically
+  definition: birine sarılıp yanından ayrılmamak, ondan destek beklemek
+  example: Küçük çocuk annesine sıkıca tutunmuştu.
+  en: to cling to   | alternatives: to cling
+  de: sich an jemanden klammern   | alternatives: sich klammern  <- CHECK
+[tutunmak:establish_oneself] verb · B2
+  gloss: to manage to succeed or survive in a place or situation
+  definition: yeni bir yerde veya zor bir durumda yaşamını sürdürmeyi ve başarı kazanmayı başarmak
+  example: İş bulunca bu şehirde tutunabildi.
+  en: to make it   | alternatives: to establish oneself / to get by
+  de: Fuß fassen  <- CHECK
+
+## WORD: tuval
+[tuval:canvas_fabric] noun · C1
+  gloss: strong fabric or board used as a surface for painting
+  definition: üzerine boya sürülerek resim yapılan sağlam kumaş ya da levha
+  example: Ressam, yeni çalışması için geniş bir tuval seçti.
+  en: canvas
+  de: Leinwand  <- CHECK
+[tuval:painting_artwork] noun · C1
+  gloss: a painting on canvas as a work of art
+  definition: bir sanatçının kumaş üzerine yaptığı resim
+  example: Müzayedede eski bir tuval yüksek fiyata satıldı.
+  en: painting   | alternatives: canvas
+  de: Gemälde   | alternatives: Leinwandbild  <- CHECK
+
+## WORD: tuvalet
+[tuvalet:toilet_wc] noun · A1
+  gloss: a room or fixture used for urinating and defecating
+  definition: evde veya okulda ihtiyaç gidermek için girilen küçük oda
+  example: Affedersiniz, en yakın tuvalet nerede?
+  en: toilet   | alternatives: bathroom / restroom
+  de: Toilette   | alternatives: WC  <- CHECK
+
+## WORD: tuz
+[tuz:salt_seasoning] noun · A1
+  gloss: white substance used to season and preserve food
+  definition: yemeklere tat vermek için kullanılan beyaz madde
+  example: Çorbaya biraz tuz eklemeyi unutma.
+  en: salt
+  de: Salz  <- CHECK
+
+## WORD: tuzak
+[tuzak:trap_device] noun · A2
+  gloss: a device or hidden pit used to catch animals
+  definition: hayvanları yakalamak için kullanılan düzenek veya gizli çukur
+  example: Avcı, ormandaki tuzağı her sabah kontrol eder.
+  en: trap
+  de: Falle  <- CHECK
+[tuzak:trick_plot] noun · B1
+  gloss: a trick or plan to deceive or catch someone
+  definition: birini kandırmak veya yakalamak için hazırlanan gizli plan
+  example: Düşmanlarını yakalamak için kurnazca bir tuzak kurdular.
+  en: trap   | alternatives: ploy / scheme
+  de: List   | alternatives: Falle  <- CHECK
+
+## WORD: tuzlamak
+[tuzlamak:add_salt] verb · B1
+  gloss: to add salt to food for flavour
+  definition: yemeğe tat vermek için deniz suyundan elde edilen beyaz maddeyi katmak
+  example: Çorbayı servis etmeden önce biraz tuzla.
+  en: to salt
+  de: salzen  <- CHECK
+[tuzlamak:preserve_with_salt] verb · B2
+  gloss: to preserve food by covering it with salt
+  definition: yiyeceği bozulmasın diye deniz suyundan elde edilen beyaz maddeyle kaplamak
+  example: Dedem kış için balıkları tuzlayıp kuruttu.
+  en: to salt   | alternatives: to cure
+  de: einsalzen   | alternatives: pökeln / salzen  <- CHECK
+
+## WORD: tuzlu
+[tuzlu:salty_taste] adjective · A2
+  gloss: containing salt or tasting of salt
+  definition: yemeklere katılan beyaz kristallerin tadını taşıyan
+  example: Bu çorba çok tuzlu, biraz su ekleyelim.
+  en: salty
+  de: salzig  <- CHECK
+[tuzlu:expensive_price] adjective · B1
+  gloss: costing a lot of money; pricey
+  definition: fiyatı yüksek olan
+  example: Bu restoranda yemek yemek biraz tuzlu.
+  en: expensive   | alternatives: pricey
+  de: teuer   | alternatives: kostspielig / preisintensiv  <- CHECK
+
+## WORD: tuğla
+[tuğla:brick] noun · B1
+  gloss: a rectangular block of baked clay used for building
+  definition: pişirilmiş kilden yapılan, duvar örmekte kullanılan dikdörtgen blok
+  example: Bahçe duvarını kırmızı tuğlalarla ördüler.
+  en: brick
+  de: Ziegel   | alternatives: Backstein  <- CHECK
+
+## WORD: tuş
+[tuş:keyboard_key] noun · A2
+  gloss: a button on a keyboard, piano, or machine that you press
+  definition: makinede veya klavyede basılan küçük düğme
+  example: Klavyedeki boşluk tuşu çalışmıyor.
+  en: key
+  de: Taste  <- CHECK
+
+## WORD: tuşlamak
+[tuşlamak:press_key] verb · B2
+  gloss: to press keys or buttons on a device
+  definition: bir cihazın düğmelerine parmakla basmak
+  example: Kasiyer, ürünün fiyatını kasaya tuşladı.
+  en: to key in   | alternatives: to enter / to press
+  de: eintippen   | alternatives: eingeben  <- CHECK
+[tuşlamak:dial_number] verb · B2
+  gloss: to enter a telephone number using a keypad
+  definition: telefon numarasını sayı düğmelerine basarak girmek
+  example: Yanlış numarayı tuşlayınca başka biri açtı.
+  en: to dial
+  de: wählen   | alternatives: eintippen  <- CHECK
+
+## WORD: tökezlemek
+[tökezlemek:stumble_trip] verb · B1
+  gloss: to catch your foot and almost fall while walking
+  definition: yürürken ayağı bir yere takılıp düşecek gibi olmak
+  example: Koşarken kaldırımın kenarında tökezledi.
+  en: to stumble   | alternatives: to trip
+  de: stolpern   | alternatives: straucheln  <- CHECK
+[tökezlemek:hit_obstacle] verb · B2
+  gloss: to meet a difficulty that slows or blocks progress
+  definition: bir işte beklenmedik bir engelle karşılaşıp yavaşlamak
+  example: Proje, bütçe sorunları yüzünden birkaç kez tökezledi.
+  en: to falter   | alternatives: to stumble
+  de: ins Stocken geraten  <- CHECK
+
+## WORD: töre
+[töre:custom_tradition] noun · B2
+  gloss: traditional customs and unwritten rules of a community
+  definition: bir topluluğun uzun zamandır sürdürdüğü yazısız alışkanlıklar ve kurallar
+  example: Düğünlerde bu töre hâlâ uygulanıyor.
+  en: custom   | alternatives: tradition
+  de: Brauch   | alternatives: Sitte / Tradition  <- CHECK
+[töre:honor_code] noun · B2
+  gloss: code of honor and moral rules in traditional societies
+  definition: geleneksel toplumlarda onur ve ahlakla ilgili uyulması beklenen kurallar bütünü
+  example: Bu karar, ailenin töresine aykırı bulundu.
+  en: code of honor   | alternatives: honor code / moral code
+  de: Ehrenkodex  <- CHECK
+
+## WORD: tören
+[tören:ceremony] noun · B1
+  gloss: a formal public event held to mark an occasion
+  definition: bir olayı kutlamak ya da anmak için yapılan herkese açık resmî etkinlik
+  example: Mezuniyet töreni saat onda başlayacak.
+  en: ceremony
+  de: Zeremonie   | alternatives: Feier / Festakt  <- CHECK
+
+## WORD: törpülemek
+[törpülemek:file_smooth] verb · B2
+  gloss: to rub a surface with a file to make it smooth
+  definition: pürüzlü bir yüzeyi özel bir araçla ovalayarak düz hâle getirmek
+  example: Marangoz, tahtanın kenarını dikkatlice törpüledi.
+  en: to file
+  de: feilen  <- CHECK
+[törpülemek:reduce_weaken] verb · B2
+  gloss: to gradually reduce or weaken something abstract
+  definition: bir şeyin gücünü, etkisini ya da miktarını yavaş yavaş azaltmak
+  example: Bu karar, halkın yönetime güvenini törpüledi.
+  en: to erode   | alternatives: to undermine / to weaken
+  de: untergraben   | alternatives: schwächen  <- CHECK
+
+## WORD: tövbe
+[tövbe:repentance] noun · B1
+  gloss: sincere regret for wrongdoing and a promise to change
+  definition: yaptığı kötü bir işten pişman olup bir daha yapmamaya karar verme
+  example: Hatalarından ders alıp içtenlikle tövbe etti.
+  en: repentance
+  de: Reue   | alternatives: Buße / Umkehr  <- CHECK
+[tövbe:never_again] noun · B1
+  gloss: exclamation vowing to give something up for good
+  definition: bir şeyi bir daha yapmamak için söylenen kesin söz
+  example: Tövbe, bir daha bu kadar acı biber yemeyeceğim.
+  en: never again
+  de: Nie wieder  <- CHECK
+
+## WORD: tüberküloz
+[tüberküloz:tuberculosis_disease] noun · B2
+  gloss: a serious infectious disease affecting the lungs
+  definition: akciğerleri etkileyen, kişiden kişiye bulaşabilen ciddi bir hastalık
+  example: Doktor, testlerden sonra tüberküloz tedavisine başladı.
+  en: tuberculosis   | alternatives: TB
+  de: Tuberkulose  <- CHECK
+
+## WORD: tüccar
+[tüccar:merchant_trader] noun · B1
+  gloss: a person who buys and sells goods for profit
+  definition: kazanç sağlamak için ürün alıp satan kişi
+  example: Tüccar, mallarını başka şehirlere gönderdi.
+  en: merchant   | alternatives: trader
+  de: Händler   | alternatives: Kaufmann  <- CHECK
+
+## WORD: tüfek
+[tüfek:rifle_gun] noun · A2
+  gloss: a long gun fired from the shoulder
+  definition: omuzdan tutularak kullanılan uzun ateşli silah
+  example: Avcı tüfeğini dolaba kilitledi.
+  en: rifle   | alternatives: gun
+  de: Gewehr   | alternatives: Büchse  <- CHECK

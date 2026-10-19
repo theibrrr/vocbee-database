@@ -1,0 +1,5692 @@
+{
+ "1": {
+  "review_id": 1,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "zu",
+  "pos": "preposition",
+  "sense_key": "towards_direction",
+  "gloss": "in the direction of; toward a place or person",
+  "cefr": "A1",
+  "definition": "in die Richtung von jemandem oder etwas",
+  "example": "Sie geht zu ihrem Freund nach Hause.",
+  "translations": [
+   "to",
+   "towards"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to",
+    "towards"
+   ],
+   "tr": [
+    "-e/-a",
+    "doğru"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-e/-a",
+   "alternatives": [
+    "doğru"
+   ],
+   "confident": true,
+   "reason": "The dative suffix -e/-a is the usual Turkish equivalent for movement toward a person or place; the form varies by vowel harmony."
+  },
+  "a": "-e",
+  "b": "-e/-a",
+  "model": null,
+  "hint": null
+ },
+ "2": {
+  "review_id": 2,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Angeklagte",
+  "pos": "noun",
+  "sense_key": "defendant_person",
+  "gloss": "a person accused of a crime in a court case",
+  "cefr": "B2",
+  "definition": "eine Person, der vor Gericht eine Straftat vorgeworfen wird",
+  "example": "Die Angeklagte schwieg während der Verhandlung.",
+  "translations": [
+   "defendant"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "defendant"
+   ],
+   "tr": [
+    "sanık"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "m"
+ },
+ "3": {
+  "review_id": 3,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Analysis",
+  "pos": "noun",
+  "sense_key": "detailed_examination",
+  "gloss": "a careful examination of something to understand or explain it",
+  "cefr": "C1",
+  "definition": "sorgfältige Untersuchung von etwas, um es zu verstehen oder zu erklären",
+  "example": "Eine gründliche Analyse des Problems brachte neue Erkenntnisse.",
+  "translations": [
+   "analysis",
+   "examination"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "analysis",
+    "examination"
+   ],
+   "tr": [
+    "analiz",
+    "inceleme",
+    "çözümleme"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Analysis' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": false,
+   "definition": "sorgfältige Untersuchung von etwas, um es zu verstehen oder zu erklären",
+   "example": "Eine gründliche Analyse des Problems brachte neue Erkenntnisse.",
+   "form_used": "Analyse",
+   "gender": "f",
+   "confident": false,
+   "reason": "Der angegebene deutsche Begriff „Analysis“ bezeichnet üblicherweise den mathematischen Bereich; für die verlangte Bedeutung lautet das idiomatische Wort „Analyse“. Bitte prüfen, ob das Zielwort geändert werden soll."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "4": {
+  "review_id": 4,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Arbeitsbedingung",
+  "pos": "noun",
+  "sense_key": "working_condition",
+  "gloss": "the circumstances in which someone works, usually plural",
+  "cefr": "B2",
+  "definition": "äußere Umstände, unter denen jemand beruflich tätig ist",
+  "example": "Viele Beschäftigte wünschen sich bessere Arbeitsbedingungen.",
+  "translations": [
+   "working condition",
+   "work condition"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "working condition",
+    "work condition"
+   ],
+   "tr": [
+    "çalışma koşulları",
+    "çalışma koşulu"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "f"
+ },
+ "5": {
+  "review_id": 5,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Band",
+  "pos": "noun",
+  "sense_key": "book_volume",
+  "gloss": "a single book, especially part of a series",
+  "cefr": "A2",
+  "definition": "ein einzelnes Buch, oft Teil einer Reihe",
+  "example": "Der dritte Band der Geschichte erscheint nächsten Monat.",
+  "translations": [
+   "volume",
+   "book"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "volume",
+    "book"
+   ],
+   "tr": [
+    "cilt"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "6": {
+  "review_id": 6,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Basketball",
+  "pos": "noun",
+  "sense_key": "sport_game",
+  "gloss": "a team sport where players score by throwing a ball through a hoop",
+  "cefr": "A2",
+  "definition": "ein Mannschaftssport, bei dem Spieler einen Ball durch einen hohen Ring werfen",
+  "example": "Nach der Schule spielen wir Basketball auf dem Sportplatz.",
+  "translations": [
+   "basketball"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "basketball"
+   ],
+   "tr": [
+    "basketbol"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "7": {
+  "review_id": 7,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Autofahrer",
+  "pos": "noun",
+  "sense_key": "car_driver",
+  "gloss": "a person who drives a car",
+  "cefr": "A2",
+  "definition": "eine Person, die ein Auto steuert",
+  "example": "Der Autofahrer wartet geduldig an der roten Ampel.",
+  "translations": [
+   "driver",
+   "motorist",
+   "car driver"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "driver",
+    "motorist",
+    "car driver"
+   ],
+   "tr": [
+    "sürücü",
+    "araba sürücüsü",
+    "otomobil sürücüsü"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "definition must not use words from the same word family as 'Autofahrer' (found: auto); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Person, die ein Auto steuert",
+   "example": "Der Autofahrer wartet geduldig an der roten Ampel.",
+   "form_used": "Autofahrer",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition grenzt die Bedeutung auf ein Auto ein und vermeidet „lenkt“; das Beispiel ist natürlich und verwendet das Wort genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "8": {
+  "review_id": 8,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Band",
+  "pos": "noun",
+  "sense_key": "music_group",
+  "gloss": "a group of musicians who play together",
+  "cefr": "A1",
+  "definition": "eine Gruppe von Musikern, die zusammen spielt",
+  "example": "Die Band spielt heute Abend in unserem Dorf.",
+  "translations": [
+   "band"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "band"
+   ],
+   "tr": [
+    "müzik grubu",
+    "grup"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "n"
+ },
+ "9": {
+  "review_id": 9,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Bauchschmerz",
+  "pos": "noun",
+  "sense_key": "stomach_pain",
+  "gloss": "pain in the belly or stomach area",
+  "cefr": "A2",
+  "definition": "Schmerz im Bereich von Magen und Darm",
+  "example": "Nach dem vielen Essen hatte ich starke Bauchschmerzen.",
+  "translations": [
+   "stomachache"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "stomachache"
+   ],
+   "tr": [
+    "karın ağrısı"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "definition must not use words from the same word family as 'Bauchschmerz' (found: schmerz); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Schmerz im Bereich von Magen und Darm",
+   "example": "Nach dem vielen Essen hatte ich starke Bauchschmerzen.",
+   "form_used": "Bauchschmerzen",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition grenzt den Ort genauer ein, ohne das Wort oder seine Wortfamilie zu verwenden."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "10": {
+  "review_id": 10,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Balance",
+  "pos": "noun",
+  "sense_key": "financial_balance",
+  "gloss": "the amount of money remaining in an account",
+  "cefr": "B1",
+  "definition": "der Geldbetrag, der nach Buchungen auf einem Konto verbleibt",
+  "example": "Die App zeigt die Balance nach jeder Buchung sofort an.",
+  "translations": [
+   "balance"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "balance"
+   ],
+   "tr": [
+    "bakiye"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": {
+   "accept": false,
+   "definition": "der Geldbetrag, der nach Buchungen auf einem Konto verbleibt",
+   "example": "Die App zeigt die Balance nach jeder Buchung sofort an.",
+   "form_used": "Balance",
+   "gender": "f",
+   "confident": false,
+   "reason": "Die Definition und das Beispiel bewahren die angegebene Bedeutung, aber Balance ist dafür im Deutschen unüblich. Die idiomatische Ersetzung durch Kontostand oder Saldo würde das geforderte Stichwort im Beispielsatz entfernen; eine redaktionelle Entscheidung ist nötig."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "11": {
+  "review_id": 11,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Braten",
+  "pos": "noun",
+  "sense_key": "frying_process",
+  "gloss": "the process of cooking food in a pan with heat",
+  "cefr": "B2",
+  "definition": "das Garen von Lebensmitteln in einer Pfanne mit heißem Fett",
+  "example": "Beim Braten sollte die Pfanne nicht zu voll sein.",
+  "translations": [
+   "frying"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "frying"
+   ],
+   "tr": [
+    "kızartma"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "12": {
+  "review_id": 12,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "Café",
+  "pos": "noun",
+  "sense_key": "coffee_house",
+  "gloss": "a place where you can buy coffee and light meals",
+  "cefr": "A2",
+  "definition": "ein Ort, an dem man Kaffee und kleine Speisen kaufen kann",
+  "example": "Wir treffen uns nach der Arbeit im Café.",
+  "translations": [
+   "café",
+   "coffee shop",
+   "cafe"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "café",
+    "coffee shop",
+    "cafe"
+   ],
+   "tr": [
+    "kafe"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": {
+   "primary": "café",
+   "alternatives": [
+    "coffee shop"
+   ],
+   "confident": true,
+   "reason": "“Café” is a natural English equivalent for a place serving coffee and light meals."
+  },
+  "a": "café",
+  "b": "café",
+  "model": null,
+  "hint": null
+ },
+ "13": {
+  "review_id": 13,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Chili",
+  "pos": "noun",
+  "sense_key": "chili_dish",
+  "gloss": "a spicy stew made with beans, meat and chili peppers",
+  "cefr": "B2",
+  "definition": "ein scharfes Gericht mit Bohnen, Fleisch und kleinen roten Schoten",
+  "example": "Zum Abendessen kocht mein Vater heute ein scharfes Chili.",
+  "translations": [
+   "chili",
+   "chili con carne"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "chili",
+    "chili con carne"
+   ],
+   "tr": [
+    "acılı fasulye yemeği"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "14": {
+  "review_id": 14,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Chinese",
+  "pos": "noun",
+  "sense_key": "chinese_language",
+  "gloss": "the language spoken in China",
+  "cefr": "B1",
+  "definition": "eine Sprache Ostasiens mit zahlreichen regionalen Varianten",
+  "example": "Meine Kollegin lernt seit einem Jahr Chinese.",
+  "translations": [
+   "Chinese"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Chinese"
+   ],
+   "tr": [
+    "Çince"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "15": {
+  "review_id": 15,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Date",
+  "pos": "noun",
+  "sense_key": "calendar_day",
+  "gloss": "a particular day shown on a calendar",
+  "cefr": "A2",
+  "definition": "ein bestimmter Tag, der im Kalender angegeben ist",
+  "example": "Das Datum unseres Ausflugs steht schon im Kalender.",
+  "translations": [
+   "date"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "date"
+   ],
+   "tr": [
+    "tarih"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'Date' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein bestimmter Tag, der im Kalender angegeben ist",
+   "example": "Das Datum unseres Ausflugs steht schon im Kalender.",
+   "form_used": "Datum",
+   "gender": "n",
+   "confident": true,
+   "reason": "„Datum“ bezeichnet den gewünschten Kalendertag; die Bedeutung bleibt unverändert."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "16": {
+  "review_id": 16,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "E-Mail",
+  "pos": "noun",
+  "sense_key": "electronic_message",
+  "gloss": "a message sent electronically over the internet",
+  "cefr": "B1",
+  "definition": "eine Nachricht, die man über das Internet an jemanden schickt",
+  "example": "Ich schicke dir heute noch eine E-Mail.",
+  "translations": [
+   "email",
+   "e-mail"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "email",
+    "e-mail"
+   ],
+   "tr": [
+    "e-posta"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'E-Mail' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Nachricht, die man über das Internet an jemanden schickt",
+   "example": "Ich schicke dir heute noch eine E-Mail.",
+   "form_used": "E-Mail",
+   "gender": "f",
+   "confident": true,
+   "reason": "Die Definition passt zum Sinn; das Beispiel enthält „E-Mail“ genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "17": {
+  "review_id": 17,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Durchgang",
+  "pos": "noun",
+  "sense_key": "act_of_passing_through",
+  "gloss": "the act of going through or past something",
+  "cefr": "B1",
+  "definition": "das Passieren eines Ortes oder das Vorbeigehen an etwas",
+  "example": "Der Durchgang durch den Wald dauert etwa zehn Minuten.",
+  "translations": [
+   "passage"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "passage"
+   ],
+   "tr": [
+    "geçiş",
+    "geçme"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must not contain other words built from 'Durchgang' (found: durch); the sentence is shown with 'Durchgang' blanked out"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "das Passieren eines Ortes oder das Vorbeigehen an etwas",
+   "example": "Der Durchgang durch den Wald dauert etwa zehn Minuten.",
+   "form_used": "Durchgang",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition vermeidet die Wortfamilie von „Durchgang“; das Beispiel zeigt die gemeinte Bedeutung in einem natürlichen Kontext."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "18": {
+  "review_id": 18,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Chinese",
+  "pos": "noun",
+  "sense_key": "chinese_food",
+  "gloss": "food from China, especially in a restaurant",
+  "cefr": "B1",
+  "definition": "Gerichte aus dem Reich der Mitte",
+  "example": "Für heute Abend bestellen wir etwas Chinesisches.",
+  "translations": [
+   "Chinese food",
+   "Chinese"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Chinese food",
+    "Chinese"
+   ],
+   "tr": [
+    "Çin yemeği"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'Chinese' (an inflected form is fine)"
+  ],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "19": {
+  "review_id": 19,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Chinese",
+  "pos": "noun",
+  "sense_key": "chinese_food",
+  "gloss": "food from China, especially in a restaurant",
+  "cefr": "B1",
+  "definition": "Gerichte aus dem Reich der Mitte",
+  "example": "Für heute Abend bestellen wir etwas Chinesisches.",
+  "translations": [
+   "Chinese food",
+   "Chinese"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Chinese food",
+    "Chinese"
+   ],
+   "tr": [
+    "Çin yemeği"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'Chinese' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Gerichte aus dem Reich der Mitte",
+   "example": "Für heute Abend bestellen wir etwas Chinesisches.",
+   "form_used": "Chinesisches",
+   "gender": "n",
+   "confident": true,
+   "reason": "Die gemeinte Speisebezeichnung ist das substantivierte „Chinesisch“ (Neutrum), nicht der männliche Personenname „Chinese“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "20": {
+  "review_id": 20,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Eltern",
+  "pos": "noun",
+  "sense_key": "parents",
+  "gloss": "the mother and father of a person",
+  "cefr": "A1",
+  "definition": "die Mutter und der Vater von einem Kind",
+  "example": "Meine Eltern wohnen in einem kleinen Dorf.",
+  "translations": [
+   "parents"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "parents"
+   ],
+   "tr": [
+    "anne baba",
+    "ebeveyn"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "accept": true,
+   "definition": "die Mutter und der Vater von einem Kind",
+   "example": "Meine Eltern wohnen in einem kleinen Dorf.",
+   "form_used": "Eltern",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition und das Beispiel passen; „Eltern“ ist plural und hat kein grammatisches Geschlecht."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "21": {
+  "review_id": 21,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Finne",
+  "pos": "noun",
+  "sense_key": "fish_fin",
+  "gloss": "the flat part on the body of a fish used for swimming",
+  "cefr": "B2",
+  "definition": "flacher Körperteil eines Fisches, der ihm beim Schwimmen hilft",
+  "example": "Die Forelle bewegte ihre Finne langsam im Wasser.",
+  "translations": [
+   "fin"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "fin"
+   ],
+   "tr": [
+    "yüzgeç"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "m"
+ },
+ "22": {
+  "review_id": 22,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Fan",
+  "pos": "noun",
+  "sense_key": "cooling_device",
+  "gloss": "a device with blades that moves air to cool a room",
+  "cefr": "A2",
+  "definition": "ein Gerät mit drehenden Flügeln, das Luft bewegt, um einen Raum zu kühlen",
+  "example": "Im Sommer schalte ich nachts den Ventilator im Schlafzimmer ein.",
+  "translations": [
+   "fan"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "fan"
+   ],
+   "tr": [
+    "vantilatör"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Fan' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein Gerät mit drehenden Flügeln, das Luft bewegt, um einen Raum zu kühlen",
+   "example": "Im Sommer schalte ich nachts den Ventilator im Schlafzimmer ein.",
+   "form_used": "Ventilator",
+   "gender": "m",
+   "confident": true,
+   "reason": "Fan bezeichnet im Deutschen normalerweise einen Anhänger oder Bewunderer. Für den beschriebenen Kühlapparat ist Ventilator die passende Bezeichnung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "23": {
+  "review_id": 23,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Football",
+  "pos": "noun",
+  "sense_key": "soccer_ball_game",
+  "gloss": "the game in which two teams kick a ball to score goals",
+  "cefr": "A1",
+  "definition": "ein Spiel, bei dem zwei Mannschaften versuchen, den Ball ins gegnerische Tor zu schießen",
+  "example": "Wir spielen Fußball und schießen den Ball ins Tor.",
+  "translations": [
+   "football",
+   "soccer"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "football",
+    "soccer"
+   ],
+   "tr": [
+    "futbol"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Football' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein Spiel, bei dem zwei Mannschaften versuchen, den Ball ins gegnerische Tor zu schießen",
+   "example": "Wir spielen Fußball und schießen den Ball ins Tor.",
+   "form_used": "Fußball",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition beschreibt eindeutig den deutschen Begriff für das Spiel; das Beispiel verwendet „Fußball“ natürlich und nur einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "24": {
+  "review_id": 24,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Graph",
+  "pos": "noun",
+  "sense_key": "chart_diagram",
+  "gloss": "a diagram showing data or how numbers and values relate",
+  "cefr": "C1",
+  "definition": "eine Zeichnung, die Zahlen oder Werte in ihrer Beziehung zueinander zeigt",
+  "example": "Der Graph zeigt, wie die Preise im letzten Jahr gestiegen sind.",
+  "translations": [
+   "graph",
+   "chart"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "graph",
+    "chart"
+   ],
+   "tr": [
+    "grafik"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "25": {
+  "review_id": 25,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Golf",
+  "pos": "noun",
+  "sense_key": "golf_sport",
+  "gloss": "a sport in which players hit a small ball into holes with clubs",
+  "cefr": "A2",
+  "definition": "ein Sport, bei dem man einen kleinen Ball mit Schlägern in Löcher schlägt",
+  "example": "Mein Vater spielt am Wochenende oft Golf mit seinen Freunden.",
+  "translations": [
+   "golf"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "golf"
+   ],
+   "tr": [
+    "golf"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "26": {
+  "review_id": 26,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "Großelternteil",
+  "pos": "noun",
+  "sense_key": "grandparent",
+  "gloss": "the father or mother of one's mother or father",
+  "cefr": "B2",
+  "definition": "Mutter oder Vater der Mutter oder des Vaters einer Person",
+  "example": "Mein Großelternteil erzählt oft von seiner Kindheit.",
+  "translations": [
+   "grandparent"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "grandparent"
+   ],
+   "tr": [
+    "büyükanne/büyükbaba"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": {
+   "primary": "büyükanne/büyükbaba",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Türkçede bu anlam için doğal, genel bir tek sözcüklü karşılık yoktur; bu biçim hem kadın hem erkek büyükanneyi/büyükbabayı kapsar."
+  },
+  "a": "büyükanne",
+  "b": "büyükanne/büyükbaba",
+  "model": null,
+  "hint": null
+ },
+ "27": {
+  "review_id": 27,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Großeltern",
+  "pos": "noun",
+  "sense_key": "grandparents",
+  "gloss": "the parents of one's mother or father",
+  "cefr": "A1",
+  "definition": "die Mutter und der Vater von deiner Mutter oder deinem Vater",
+  "example": "Am Sonntag besuchen wir meine Großeltern in ihrem Haus.",
+  "translations": [
+   "grandparents"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "grandparents"
+   ],
+   "tr": [
+    "büyükanne ve büyükbaba"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "accept": true,
+   "definition": "die Mutter und der Vater von deiner Mutter oder deinem Vater",
+   "example": "Am Sonntag besuchen wir meine Großeltern in ihrem Haus.",
+   "form_used": "Großeltern",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition und das Beispiel passen; als Pluralwort hat „Großeltern“ kein grammatisches Geschlecht im Singular."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "28": {
+  "review_id": 28,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Haartrockner",
+  "pos": "noun",
+  "sense_key": "hair_dryer",
+  "gloss": "an electrical device that blows hot air to dry hair",
+  "cefr": "A2",
+  "definition": "ein elektrisches Gerät, das warme Luft bläst, damit die Haare nicht mehr nass sind",
+  "example": "Nach dem Duschen benutze ich kurz den Haartrockner.",
+  "translations": [
+   "hairdryer",
+   "blow dryer"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "hairdryer",
+    "blow dryer"
+   ],
+   "tr": [
+    "saç kurutma makinesi"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "definition must not use words from the same word family as 'Haartrockner' (found: haare); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein elektrisches Gerät, das warme Luft bläst, damit die Haare nicht mehr nass sind",
+   "example": "Nach dem Duschen benutze ich kurz den Haartrockner.",
+   "form_used": "Haartrockner",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition vermeidet die Wortfamilie von „Haartrockner“ und beschreibt weiterhin die gemeinte Funktion."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "29": {
+  "review_id": 29,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Hektar",
+  "pos": "noun",
+  "sense_key": "unit_of_area",
+  "gloss": "a unit of land area equal to 10,000 square metres",
+  "cefr": "B2",
+  "definition": "ein Maß für Landflächen von 10.000 Quadratmetern",
+  "example": "Der Bauernhof besitzt zwölf Hektar Land und mehrere Scheunen.",
+  "translations": [
+   "hectare"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "hectare"
+   ],
+   "tr": [
+    "hektar"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "30": {
+  "review_id": 30,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Hundert",
+  "pos": "noun",
+  "sense_key": "number_hundred",
+  "gloss": "the number 100; a group of one hundred things",
+  "cefr": "A1",
+  "definition": "die Zahl, die man als 100 schreibt",
+  "example": "Das Hundert kommt in dieser Rechnung zweimal vor.",
+  "translations": [
+   "hundred"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "hundred"
+   ],
+   "tr": [
+    "yüz"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "f"
+ },
+ "31": {
+  "review_id": 31,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "Klischee",
+  "pos": "noun",
+  "sense_key": "stereotype_cliche",
+  "gloss": "an overused, fixed idea or image that is not original",
+  "cefr": "B2",
+  "definition": "eine oft wiederholte Vorstellung, die wenig neu oder originell ist",
+  "example": "Der Film spielt mit bekannten Klischees und überrascht trotzdem.",
+  "translations": [
+   "cliché",
+   "stereotype"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "cliché",
+    "stereotype"
+   ],
+   "tr": [
+    "klişe",
+    "basmakalıp"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": {
+   "primary": "cliché",
+   "alternatives": [],
+   "confident": true,
+   "reason": "“Cliché” is the standard, natural equivalent for an overused, unoriginal idea or image."
+  },
+  "a": "cliché",
+  "b": "cliché",
+  "model": null,
+  "hint": null
+ },
+ "32": {
+  "review_id": 32,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Knoten",
+  "pos": "noun",
+  "sense_key": "traffic_jam",
+  "gloss": "a place where traffic is blocked and moves slowly",
+  "cefr": "B1",
+  "definition": "eine Situation, in der Fahrzeuge nur langsam oder gar nicht weiterkommen",
+  "example": "Wegen des Unfalls stand der Verkehr eine Stunde im Stau.",
+  "translations": [
+   "traffic jam",
+   "jam"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "traffic jam",
+    "jam"
+   ],
+   "tr": [
+    "trafik sıkışıklığı"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Knoten' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Situation, in der Fahrzeuge nur langsam oder gar nicht weiterkommen",
+   "example": "Wegen des Unfalls stand der Verkehr eine Stunde im Stau.",
+   "form_used": "Stau",
+   "gender": "m",
+   "confident": true,
+   "reason": "Für diese Bedeutung ist Stau das übliche Lemma; Knoten bezeichnet sie im Standarddeutschen nicht."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "33": {
+  "review_id": 33,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Kunde",
+  "pos": "noun",
+  "sense_key": "customer_client",
+  "gloss": "a person who buys goods or services from a business",
+  "cefr": "A2",
+  "definition": "eine Person, die in einem Geschäft etwas kauft oder eine Dienstleistung nutzt",
+  "example": "Der Kunde wartet noch auf seine Rechnung.",
+  "translations": [
+   "customer",
+   "client"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "customer",
+    "client"
+   ],
+   "tr": [
+    "müşteri"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "f"
+ },
+ "34": {
+  "review_id": 34,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Kricket",
+  "pos": "noun",
+  "sense_key": "insect_cricket",
+  "gloss": "a small jumping insect that makes a chirping sound",
+  "cefr": "B2",
+  "definition": "kleines springendes Insekt, das nachts oft zirpt",
+  "example": "Abends hörten wir eine Grille im Garten zirpen.",
+  "translations": [
+   "cricket"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "cricket"
+   ],
+   "tr": [
+    "cırcır böceği"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Kricket' (an inflected form is fine)"
+  ],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "n"
+ },
+ "35": {
+  "review_id": 35,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Kricket",
+  "pos": "noun",
+  "sense_key": "insect_cricket",
+  "gloss": "a small jumping insect that makes a chirping sound",
+  "cefr": "B2",
+  "definition": "kleines springendes Insekt, das nachts oft zirpt",
+  "example": "Abends hörten wir eine Grille im Garten zirpen.",
+  "translations": [
+   "cricket"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "cricket"
+   ],
+   "tr": [
+    "cırcır böceği"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Kricket' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "kleines springendes Insekt, das nachts oft zirpt",
+   "example": "Abends hörten wir eine Grille im Garten zirpen.",
+   "form_used": "Grille",
+   "gender": "f",
+   "confident": true,
+   "reason": "„Grille“ bezeichnet das Insekt auf Deutsch; „Kricket“ bezeichnet den Sport."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "36": {
+  "review_id": 36,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Latte",
+  "pos": "noun",
+  "sense_key": "coffee_latte",
+  "gloss": "a coffee drink made with espresso and hot milk",
+  "cefr": "A2",
+  "definition": "ein warmes Getränk aus Kaffee und viel heißer Milch",
+  "example": "Ich bestelle mir jeden Morgen einen Latte im Café.",
+  "translations": [
+   "latte"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "latte"
+   ],
+   "tr": [
+    "latte",
+    "sütlü kahve"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "f"
+ },
+ "37": {
+  "review_id": 37,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Mensch",
+  "pos": "noun",
+  "sense_key": "human_being",
+  "gloss": "a person, a human being",
+  "cefr": "A2",
+  "definition": "eine Person, also ein Lebewesen mit Verstand und Sprache",
+  "example": "Jeder Mensch braucht Freunde und ein gutes Zuhause.",
+  "translations": [
+   "person",
+   "human being"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "person",
+    "human being"
+   ],
+   "tr": [
+    "insan"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "38": {
+  "review_id": 38,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Match",
+  "pos": "noun",
+  "sense_key": "fire_stick",
+  "gloss": "a small stick used to make a flame by striking it",
+  "cefr": "A2",
+  "definition": "ein kleines Stäbchen, das durch Reiben an einer rauen Fläche eine Flamme erzeugt",
+  "example": "Mit einem Streichholz zündete sie die Kerze an.",
+  "translations": [
+   "match"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "match"
+   ],
+   "tr": [
+    "kibrit"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'Match' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein kleines Stäbchen, das durch Reiben an einer rauen Fläche eine Flamme erzeugt",
+   "example": "Mit einem Streichholz zündete sie die Kerze an.",
+   "form_used": "Streichholz",
+   "gender": "n",
+   "confident": true,
+   "reason": "Die Bedeutung ist erhalten; Lemma, Beispiel und Genus sind auf „Streichholz“ korrigiert."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "39": {
+  "review_id": 39,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Messgerät",
+  "pos": "noun",
+  "sense_key": "measuring_device",
+  "gloss": "a device or instrument used to measure something",
+  "cefr": "B2",
+  "definition": "ein technisches Hilfsmittel, mit dem man Größen wie Länge oder Temperatur bestimmt",
+  "example": "Der Techniker prüft die Spannung mit einem kleinen Messgerät.",
+  "translations": [
+   "measuring device",
+   "measuring instrument"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "measuring device",
+    "measuring instrument"
+   ],
+   "tr": [
+    "ölçü aleti",
+    "ölçüm cihazı"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "40": {
+  "review_id": 40,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Marine",
+  "pos": "noun",
+  "sense_key": "marine_soldier",
+  "gloss": "a soldier serving in a country's naval infantry",
+  "cefr": "B2",
+  "definition": "ein Soldat einer Infanterieeinheit, die für Einsätze von See aus ausgebildet ist",
+  "example": "Der Marine ging mit seiner Einheit an Land.",
+  "translations": [
+   "marine"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "marine"
+   ],
+   "tr": [
+    "deniz piyadesi"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "f"
+ },
+ "41": {
+  "review_id": 41,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Mittag",
+  "pos": "noun",
+  "sense_key": "lunch_meal",
+  "gloss": "the meal eaten around the middle of the day",
+  "cefr": "A2",
+  "definition": "die Mahlzeit zwischen Frühstück und Abendessen",
+  "example": "Zum Mittag gibt es heute Kartoffeln und Gemüse.",
+  "translations": [
+   "lunch"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "lunch"
+   ],
+   "tr": [
+    "öğle yemeği"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "m"
+ },
+ "42": {
+  "review_id": 42,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "Mus",
+  "pos": "noun",
+  "sense_key": "fruit_puree",
+  "gloss": "cooked fruit mashed into a soft thick mixture",
+  "cefr": "B1",
+  "definition": "gekochtes Obst, das zu einer weichen, dicken Masse zerdrückt wurde",
+  "example": "Zum Frühstück esse ich oft Brot mit selbst gemachtem Mus.",
+  "translations": [
+   "fruit purée"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "fruit purée"
+   ],
+   "tr": [
+    "meyve püresi",
+    "marmelat",
+    "püre"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": {
+   "primary": "fruit purée",
+   "alternatives": [
+    "fruit puree"
+   ],
+   "confident": true,
+   "reason": "“Fruit purée” naturally names cooked fruit mashed into a soft, thick mixture; “jam” usually refers to a different kind of fruit preserve."
+  },
+  "a": "jam",
+  "b": "fruit purée",
+  "model": null,
+  "hint": null
+ },
+ "43": {
+  "review_id": 43,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Mittel",
+  "pos": "noun",
+  "sense_key": "middle_part",
+  "gloss": "the central part or point between two ends",
+  "cefr": "A2",
+  "definition": "der zentrale Teil zwischen zwei Enden",
+  "example": "Das Mittel der Strecke ist auf der Zeichnung rot markiert.",
+  "translations": [
+   "middle"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "middle"
+   ],
+   "tr": [
+    "orta"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": {
+   "accept": true,
+   "definition": "der zentrale Teil zwischen zwei Enden",
+   "example": "Das Mittel der Strecke ist auf der Zeichnung rot markiert.",
+   "form_used": "Mittel",
+   "gender": "n",
+   "confident": false,
+   "reason": "Das Beispiel enthält „Mittel“ genau einmal; die Verwendung von „Mittel“ im Sinn von „Mitte“ sollte jedoch geprüft werden."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "44": {
+  "review_id": 44,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Montage",
+  "pos": "noun",
+  "sense_key": "day_of_week",
+  "gloss": "the day after Sunday and before Tuesday",
+  "cefr": "A1",
+  "definition": "der Tag nach Sonntag und vor Dienstag",
+  "example": "Am Montag beginnt für mich die Arbeit wieder.",
+  "translations": [
+   "Monday"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Monday"
+   ],
+   "tr": [
+    "pazartesi"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Montage' (an inflected form is fine)"
+  ],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "f"
+ },
+ "45": {
+  "review_id": 45,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Montage",
+  "pos": "noun",
+  "sense_key": "day_of_week",
+  "gloss": "the day after Sunday and before Tuesday",
+  "cefr": "A1",
+  "definition": "der Tag nach Sonntag und vor Dienstag",
+  "example": "Am Montag beginnt für mich die Arbeit wieder.",
+  "translations": [
+   "Monday"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Monday"
+   ],
+   "tr": [
+    "pazartesi"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Montage' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "der Tag nach Sonntag und vor Dienstag",
+   "example": "Am Montag beginnt für mich die Arbeit wieder.",
+   "form_used": "Montag",
+   "gender": "m",
+   "confident": true,
+   "reason": "Die Definition beschreibt den Wochentag eindeutig; Beispiel und Form verwenden die korrekte Form „Montag“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "46": {
+  "review_id": 46,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Organ",
+  "pos": "noun",
+  "sense_key": "musical_instrument",
+  "gloss": "a large keyboard instrument that produces sound through pipes",
+  "cefr": "B1",
+  "definition": "großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen",
+  "example": "Am Sonntag spielt der Musiker in der Kirche auf der Orgel.",
+  "translations": [
+   "organ"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "organ"
+   ],
+   "tr": [
+    "org"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Organ' (an inflected form is fine)"
+  ],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "n"
+ },
+ "47": {
+  "review_id": 47,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Organ",
+  "pos": "noun",
+  "sense_key": "musical_instrument",
+  "gloss": "a large keyboard instrument that produces sound through pipes",
+  "cefr": "B1",
+  "definition": "großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen",
+  "example": "Am Sonntag spielt der Musiker in der Kirche auf der Orgel.",
+  "translations": [
+   "organ"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "organ"
+   ],
+   "tr": [
+    "org"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Organ' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": false,
+   "definition": "großes Tasteninstrument, dessen Töne durch Luft in Pfeifen entstehen",
+   "example": "Am Sonntag spielt der Musiker in der Kirche auf der Orgel.",
+   "form_used": "Orgel",
+   "gender": "f",
+   "confident": false,
+   "reason": "Die angegebene Bedeutung heißt im Standarddeutschen „Orgel“, nicht „Organ“. Die vorgeschlagenen Texte passen zur Bedeutung, aber nicht zum Lemma „Organ“; ein Mensch muss entscheiden, ob das Lemma geändert werden soll."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "48": {
+  "review_id": 48,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Pedal",
+  "pos": "noun",
+  "sense_key": "foot_pedal",
+  "gloss": "a lever operated by the foot to control a bicycle, vehicle, or machine",
+  "cefr": "B2",
+  "definition": "Hebel, den man mit dem Fuß drückt, um Fahrrad oder Maschine zu steuern",
+  "example": "Beim Bergauffahren trete ich kräftig in die Pedale.",
+  "translations": [
+   "pedal"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "pedal"
+   ],
+   "tr": [
+    "pedal"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "49": {
+  "review_id": 49,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Party",
+  "pos": "noun",
+  "sense_key": "political_party",
+  "gloss": "an organized political group with shared goals",
+  "cefr": "B1",
+  "definition": "eine organisierte Gruppe mit gemeinsamen politischen Zielen",
+  "example": "Bei der Wahl hat die grüne Partei viele Stimmen bekommen.",
+  "translations": [
+   "party",
+   "political party"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "party",
+    "political party"
+   ],
+   "tr": [
+    "parti"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Party' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine organisierte Gruppe mit gemeinsamen politischen Zielen",
+   "example": "Bei der Wahl hat die grüne Partei viele Stimmen bekommen.",
+   "form_used": "Partei",
+   "gender": "f",
+   "confident": true,
+   "reason": "„Partei“ ist die übliche Bezeichnung für eine politische Gruppe; „Party“ bedeutet im Standarddeutschen meist eine Feier."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "50": {
+  "review_id": 50,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "Pastete",
+  "pos": "noun",
+  "sense_key": "meat_spread",
+  "gloss": "a soft spreadable paste of seasoned minced meat",
+  "cefr": "B2",
+  "definition": "eine weiche Masse aus fein gehacktem, gewürztem Fleisch zum Bestreichen",
+  "example": "Zum Frühstück esse ich gern Brot mit einer würzigen Pastete.",
+  "translations": [
+   "pâté",
+   "meat spread"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "pâté",
+    "meat spread"
+   ],
+   "tr": [
+    "et ezmesi",
+    "ezme"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": {
+   "primary": "pâté",
+   "alternatives": [
+    "meat spread"
+   ],
+   "confident": true,
+   "reason": "“Pâté” is the natural, standard English equivalent for a seasoned minced-meat spread; “meat spread” is also acceptable but more general."
+  },
+  "a": "pâté",
+  "b": "pâté",
+  "model": null,
+  "hint": null
+ },
+ "51": {
+  "review_id": 51,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Relief",
+  "pos": "noun",
+  "sense_key": "easing_of_pain",
+  "gloss": "the easing or removal of pain, worry, or difficulty",
+  "cefr": "B2",
+  "definition": "das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten",
+  "example": "Als die Untersuchung vorbei war, empfand sie große Erleichterung.",
+  "translations": [
+   "relief"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "relief"
+   ],
+   "tr": [
+    "rahatlama"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Relief' (an inflected form is fine)"
+  ],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "n"
+ },
+ "52": {
+  "review_id": 52,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Relief",
+  "pos": "noun",
+  "sense_key": "easing_of_pain",
+  "gloss": "the easing or removal of pain, worry, or difficulty",
+  "cefr": "B2",
+  "definition": "das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten",
+  "example": "Als die Untersuchung vorbei war, empfand sie große Erleichterung.",
+  "translations": [
+   "relief"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "relief"
+   ],
+   "tr": [
+    "rahatlama"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Relief' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "das Nachlassen von Schmerzen, Sorgen oder Schwierigkeiten",
+   "example": "Als die Untersuchung vorbei war, empfand sie große Erleichterung.",
+   "form_used": "Erleichterung",
+   "gender": "f",
+   "confident": true,
+   "reason": "Für diesen Sinn ist „Erleichterung“ das passende deutsche Lemma; „Relief“ bezeichnet meist ein Bildwerk."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "53": {
+  "review_id": 53,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Register",
+  "pos": "noun",
+  "sense_key": "cash_register",
+  "gloss": "a machine used in shops to record sales and hold money",
+  "cefr": "B1",
+  "definition": "ein Gerät im Geschäft, das Verkäufe erfasst und Bargeld verwahrt",
+  "example": "Beim Bezahlen zeigte das Register den Gesamtbetrag an.",
+  "translations": [
+   "cash register",
+   "till"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "cash register",
+    "till"
+   ],
+   "tr": [
+    "yazar kasa",
+    "kasa"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": {
+   "accept": false,
+   "definition": "ein Gerät im Geschäft, das Verkäufe erfasst und Bargeld verwahrt",
+   "example": "Beim Bezahlen zeigte das Register den Gesamtbetrag an.",
+   "form_used": "Register",
+   "gender": "n",
+   "confident": false,
+   "reason": "Die Umschreibung erklärt den gemeinten Sinn, aber „Register“ ist dafür im Deutschen unüblich. Ein natürlicheres Beispiel würde den vorgegebenen Begriff durch „Kasse“ oder „Registrierkasse“ ersetzen; bitte die Zuordnung des Lemmas menschlich prüfen."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "54": {
+  "review_id": 54,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "Sami",
+  "pos": "noun",
+  "sense_key": "sami_person",
+  "gloss": "a member of the Indigenous people of northern Scandinavia",
+  "cefr": "B2",
+  "definition": "Angehöriger eines indigenen Volkes im Norden Skandinaviens",
+  "example": "Mein Nachbar ist Sami und lebt seit seiner Kindheit in Norwegen.",
+  "translations": [
+   "Sámi"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Sámi"
+   ],
+   "tr": [
+    "Sami"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": {
+   "primary": "Sámi",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Sámi is a natural present-day English noun for a member of the Indigenous people and is often preferred; Sami is also used, but is only a spelling variant."
+  },
+  "a": "Sami",
+  "b": "Sámi",
+  "model": null,
+  "hint": null
+ },
+ "55": {
+  "review_id": 55,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Schauspieler",
+  "pos": "noun",
+  "sense_key": "actor_performer",
+  "gloss": "a person who performs in plays, films or on TV",
+  "cefr": "A1",
+  "definition": "eine Person, die im Theater, in Filmen oder im Fernsehen auftritt",
+  "example": "Mein Lieblingsschauspieler spielt in dem neuen Film mit.",
+  "translations": [
+   "actor"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "actor"
+   ],
+   "tr": [
+    "oyuncu",
+    "aktör"
+   ]
+  },
+  "gender": "m",
+  "problems": [
+   "example must contain the word 'Schauspieler' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Person, die im Theater, in Filmen oder im Fernsehen auftritt",
+   "example": "Mein Lieblingsschauspieler spielt in dem neuen Film mit.",
+   "form_used": "Lieblingsschauspieler",
+   "gender": "m",
+   "confident": true,
+   "reason": "Das Kompositum ist zusammengeschrieben; Definition und Beispiel passen zum Sinn."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "56": {
+  "review_id": 56,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Service",
+  "pos": "noun",
+  "sense_key": "customer_service",
+  "gloss": "help given to customers in a restaurant, hotel or shop",
+  "cefr": "B1",
+  "definition": "Hilfe für Gäste oder Käufer in einem Restaurant, Hotel oder Geschäft",
+  "example": "Der Service im Hotel war freundlich und schnell.",
+  "translations": [
+   "service"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "service"
+   ],
+   "tr": [
+    "hizmet",
+    "servis"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "57": {
+  "review_id": 57,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Service",
+  "pos": "noun",
+  "sense_key": "tennis_serve",
+  "gloss": "the act of hitting the ball to start a game",
+  "cefr": "B1",
+  "definition": "der erste Schlag, mit dem ein Tennisspiel beginnt",
+  "example": "Sein Service war heute sehr stark und schwer zu treffen.",
+  "translations": [
+   "serve",
+   "service"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "serve",
+    "service"
+   ],
+   "tr": [
+    "servis"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "58": {
+  "review_id": 58,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Silvester",
+  "pos": "noun",
+  "sense_key": "new_years_eve",
+  "gloss": "the last day of the year, December 31st",
+  "cefr": "A2",
+  "definition": "der letzte Tag im Jahr, der 31. Dezember",
+  "example": "An Silvester feiern wir mit Freunden und sehen das Feuerwerk.",
+  "translations": [
+   "New Year's Eve"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "New Year's Eve"
+   ],
+   "tr": [
+    "yılbaşı gecesi"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "59": {
+  "review_id": 59,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Sonnenlicht",
+  "pos": "noun",
+  "sense_key": "sunlight",
+  "gloss": "the light that comes from the sun",
+  "cefr": "A2",
+  "definition": "helles Licht, das tagsüber auf die Erde fällt",
+  "example": "Am Morgen kommt viel Sonnenlicht durch mein Fenster.",
+  "translations": [
+   "sunlight"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "sunlight"
+   ],
+   "tr": [
+    "güneş ışığı"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "definition must not use words from the same word family as 'Sonnenlicht' (found: licht); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "helles Licht, das tagsüber auf die Erde fällt",
+   "example": "Am Morgen kommt viel Sonnenlicht durch mein Fenster.",
+   "form_used": "Sonnenlicht",
+   "gender": "n",
+   "confident": true,
+   "reason": "Die Definition beschreibt das Licht, das auf die Erde fällt, ohne Wärme oder den Himmel als Quelle zu nennen."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "60": {
+  "review_id": 60,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "T-Shirt",
+  "pos": "noun",
+  "sense_key": "t_shirt_garment",
+  "gloss": "a casual shirt with short sleeves and no collar",
+  "cefr": "A1",
+  "definition": "ein leichtes Oberteil mit kurzen Ärmeln und ohne Kragen",
+  "example": "Im Sommer trage ich gern ein T-Shirt und kurze Hosen.",
+  "translations": [
+   "T-shirt"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "T-shirt"
+   ],
+   "tr": [
+    "tişört"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'T-Shirt' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein leichtes Oberteil mit kurzen Ärmeln und ohne Kragen",
+   "example": "Im Sommer trage ich gern ein T-Shirt und kurze Hosen.",
+   "form_used": "T-Shirt",
+   "gender": "n",
+   "confident": true,
+   "reason": "Das Beispiel enthält „T-Shirt“ genau einmal und die Definition passt zur angegebenen Bedeutung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "61": {
+  "review_id": 61,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Tablett",
+  "pos": "noun",
+  "sense_key": "tablet_computer",
+  "gloss": "a small portable computer with a touchscreen",
+  "cefr": "B1",
+  "definition": "ein kleiner tragbarer Computer mit einem berührungsempfindlichen Bildschirm",
+  "example": "Sie liest die Nachrichten jeden Morgen auf ihrem Tablet.",
+  "translations": [
+   "tablet"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "tablet"
+   ],
+   "tr": [
+    "tablet"
+   ]
+  },
+  "gender": "n",
+  "problems": [
+   "example must contain the word 'Tablett' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein kleiner tragbarer Computer mit einem berührungsempfindlichen Bildschirm",
+   "example": "Sie liest die Nachrichten jeden Morgen auf ihrem Tablet.",
+   "form_used": "Tablet",
+   "gender": "n",
+   "confident": true,
+   "reason": "„Tablet“ bezeichnet den tragbaren Computer; „Tablett“ bezeichnet eine Servierplatte."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "62": {
+  "review_id": 62,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Tausend",
+  "pos": "noun",
+  "sense_key": "number_thousand",
+  "gloss": "the number 1000; a group of a thousand things",
+  "cefr": "A1",
+  "definition": "die Zahl nach 999 und vor 1001; eine Menge von genau zehn Hunderten",
+  "example": "Das Tausend auf dem Schild war gut zu erkennen.",
+  "translations": [
+   "thousand"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "thousand"
+   ],
+   "tr": [
+    "bin"
+   ]
+  },
+  "gender": "n",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "n",
+  "hint": "f"
+ },
+ "63": {
+  "review_id": 63,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "U-Bahn",
+  "pos": "noun",
+  "sense_key": "subway_metro",
+  "gloss": "an underground railway system in a city",
+  "cefr": "A2",
+  "definition": "ein Schienennetz in der Stadt, dessen Züge meist unter der Erde fahren",
+  "example": "Die U-Bahn fährt heute alle zehn Minuten.",
+  "translations": [
+   "subway",
+   "underground",
+   "metro"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "subway",
+    "underground",
+    "metro"
+   ],
+   "tr": [
+    "metro"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'U-Bahn' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein Schienennetz in der Stadt, dessen Züge meist unter der Erde fahren",
+   "example": "Die U-Bahn fährt heute alle zehn Minuten.",
+   "form_used": "U-Bahn",
+   "gender": "f",
+   "confident": true,
+   "reason": "Die Definition beschreibt das städtische U-Bahn-System genauer, und das Beispiel enthält das Wort genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "64": {
+  "review_id": 64,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Type",
+  "pos": "noun",
+  "sense_key": "kind_type",
+  "gloss": "a category or sort of person or thing",
+  "cefr": "A2",
+  "definition": "eine Kategorie von Dingen oder Menschen mit ähnlichen Merkmalen",
+  "example": "Diese Art von Musik höre ich besonders gern.",
+  "translations": [
+   "kind",
+   "type",
+   "sort"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "kind",
+    "type",
+    "sort"
+   ],
+   "tr": [
+    "tür",
+    "çeşit"
+   ]
+  },
+  "gender": "f",
+  "problems": [
+   "example must contain the word 'Type' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Kategorie von Dingen oder Menschen mit ähnlichen Merkmalen",
+   "example": "Diese Art von Musik höre ich besonders gern.",
+   "form_used": "Art",
+   "gender": "f",
+   "confident": true,
+   "reason": "„Art“ bezeichnet hier eine Kategorie oder Sorte und passt mit femininem Genus."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "65": {
+  "review_id": 65,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "Vision",
+  "pos": "noun",
+  "sense_key": "ability_to_see",
+  "gloss": "the ability to see; eyesight",
+  "cefr": "B2",
+  "definition": "Fähigkeit, mit den Augen die Umgebung wahrzunehmen",
+  "example": "Der Augenarzt dokumentierte die Vision des Patienten als eingeschränkt.",
+  "translations": [
+   "eyesight",
+   "vision",
+   "sight"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "eyesight",
+    "vision",
+    "sight"
+   ],
+   "tr": [
+    "görme",
+    "görme yetisi",
+    "görüş"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": {
+   "accept": true,
+   "definition": "Fähigkeit, mit den Augen die Umgebung wahrzunehmen",
+   "example": "Der Augenarzt dokumentierte die Vision des Patienten als eingeschränkt.",
+   "form_used": "Vision",
+   "gender": "f",
+   "confident": false,
+   "reason": "Die Bedeutung „Sehfähigkeit“ ist selten; der ophthalmologische Kontext macht sie deutlich, die Wortverwendung sollte aber redaktionell geprüft werden."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "66": {
+  "review_id": 66,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Wehr",
+  "pos": "noun",
+  "sense_key": "defense_resistance",
+  "gloss": "armed defense or resistance against an attack",
+  "cefr": "C1",
+  "definition": "bewaffneter Widerstand gegen einen Angriff",
+  "example": "Die Wehr der Stadt hielt den Angriff bis zum Morgen auf.",
+  "translations": [
+   "defense",
+   "resistance"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "defense",
+    "resistance"
+   ],
+   "tr": [
+    "savunma",
+    "direniş"
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "f",
+  "hint": "n"
+ },
+ "67": {
+  "review_id": 67,
+  "kind": "gender",
+  "lang": "de",
+  "lemma": "Yard",
+  "pos": "noun",
+  "sense_key": "length_unit",
+  "gloss": "a unit of length equal to 0.9144 metres",
+  "cefr": "B2",
+  "definition": "eine Maßeinheit für Länge, die 0,9144 Meter entspricht",
+  "example": "Der Stoff wird in Yards verkauft.",
+  "translations": [
+   "yard"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "yard"
+   ],
+   "tr": [
+    "yard",
+    "yarda"
+   ]
+  },
+  "gender": "m",
+  "problems": [],
+  "arbiter": null,
+  "a": null,
+  "b": null,
+  "model": "m",
+  "hint": "n"
+ },
+ "68": {
+  "review_id": 68,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "an",
+  "pos": "preposition",
+  "sense_key": "at_on",
+  "gloss": "indicating position at or against something, or movement toward it",
+  "cefr": "A1",
+  "definition": "bei etwas oder mit Kontakt zu einer Fläche; zu ihr hin",
+  "example": "Das Bild hängt an der Wand.",
+  "translations": [
+   "on",
+   "at"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "on",
+    "at"
+   ],
+   "tr": [
+    "-de/-e",
+    "-de"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-de/-e",
+   "alternatives": [
+    "-de"
+   ],
+   "confident": true,
+   "reason": "-de marks position, as in duvarda; -e also covers movement toward something. Together they represent the full range of the sense."
+  },
+  "a": "-de",
+  "b": "-de/-e",
+  "model": null,
+  "hint": null
+ },
+ "69": {
+  "review_id": 69,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "anhand",
+  "pos": "preposition",
+  "sense_key": "by_means_of",
+  "gloss": "using something as a basis or with the help of something",
+  "cefr": "B1",
+  "definition": "mit etwas als Grundlage oder mit Hilfe von etwas",
+  "example": "Anhand der Fotos konnte sie den Täter genau beschreiben.",
+  "translations": [
+   "using"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "using"
+   ],
+   "tr": [
+    "…e dayanarak"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "…e dayanarak",
+   "alternatives": [
+    "…ın yardımıyla",
+    "…den hareketle"
+   ],
+   "confident": true,
+   "reason": "The sense is primarily “on the basis of,” so “…e dayanarak” is the most natural general equivalent. The alternatives also express using something as a basis or aid."
+  },
+  "a": "aracılığıyla",
+  "b": "…e dayanarak",
+  "model": null,
+  "hint": null
+ },
+ "70": {
+  "review_id": 70,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "annehmen",
+  "pos": "verb",
+  "sense_key": "accept_receive",
+  "gloss": "to agree to take something that is offered",
+  "cefr": "A2",
+  "definition": "etwas akzeptieren, das einem angeboten wird",
+  "example": "Sie hat das Geschenk gern angenommen.",
+  "translations": [
+   "to accept"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to accept"
+   ],
+   "tr": [
+    "kabul etmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas akzeptieren, das einem angeboten wird",
+   "example": "Sie hat das Geschenk gern angenommen.",
+   "form_used": "angenommen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet die Wortfamilie von „annehmen“ und beschreibt weiterhin das Annehmen eines Angebots."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "71": {
+  "review_id": 71,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "auflegen",
+  "pos": "verb",
+  "sense_key": "play_music",
+  "gloss": "to play recorded music, especially as a DJ",
+  "cefr": "B2",
+  "definition": "Musik für andere auswählen und abspielen, besonders als DJ",
+  "example": "Der DJ legt heute Abend im Club auf.",
+  "translations": [
+   "to play music",
+   "to DJ",
+   "to play"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to play music",
+    "to DJ",
+    "to play"
+   ],
+   "tr": [
+    "çalmak",
+    "müzik çalmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Musik für andere auswählen und abspielen, besonders als DJ",
+   "example": "Der DJ legt heute Abend im Club auf.",
+   "form_used": "legt ... auf",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition erklärt die gemeinte Bedeutung ohne eine Form von „auflegen“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "72": {
+  "review_id": 72,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "aus",
+  "pos": "preposition",
+  "sense_key": "from_origin",
+  "gloss": "indicating where someone or something comes from",
+  "cefr": "A1",
+  "definition": "zeigt den Ort an, wo jemand geboren wurde oder herkommt",
+  "example": "Meine Eltern kommen aus einem kleinen Dorf in Bayern.",
+  "translations": [
+   "from"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "from"
+   ],
+   "tr": [
+    "-den/-dan/-ten/-tan"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-den/-dan/-ten/-tan",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Turkish uses the ablative suffix to mark origin; its form varies with vowel harmony and consonant harmony."
+  },
+  "a": "-den",
+  "b": "-den/-dan",
+  "model": null,
+  "hint": null
+ },
+ "73": {
+  "review_id": 73,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "bitte",
+  "pos": "interjection",
+  "sense_key": "pardon_repeat",
+  "gloss": "said to ask someone to repeat what they said",
+  "cefr": "A1",
+  "definition": "ein kurzer Ausruf, wenn man etwas noch einmal hören möchte",
+  "example": "Wie bitte? Ich habe deinen Namen nicht gehört.",
+  "translations": [
+   "Pardon?",
+   "sorry"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Pardon?",
+    "sorry"
+   ],
+   "tr": [
+    "efendim"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "Pardon?",
+   "alternatives": [
+    "Sorry?"
+   ],
+   "confident": true,
+   "reason": "“Pardon?” is a natural, concise way to ask someone to repeat what they said and fits the example."
+  },
+  "a": "pardon",
+  "b": "pardon?",
+  "model": null,
+  "hint": null
+ },
+ "74": {
+  "review_id": 74,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "blühend",
+  "pos": "adjective",
+  "sense_key": "flowering_blooming",
+  "gloss": "having flowers open; in bloom",
+  "cefr": "B1",
+  "definition": "mit geöffneten Blumen",
+  "example": "Im Frühling blühen die Bäume im Garten wunderschön.",
+  "translations": [
+   "blooming",
+   "flowering",
+   "in bloom"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "blooming",
+    "flowering",
+    "in bloom"
+   ],
+   "tr": [
+    "çiçek açmış",
+    "çiçekli"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'blühend' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "mit geöffneten Blumen",
+   "example": "Im Frühling blühen die Bäume im Garten wunderschön.",
+   "form_used": "blühen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet die Wortfamilie des Stichworts; „Blüten“ wäre damit unvereinbar. Das Beispiel ist natürlich und verwendet das Wort genau einmal in diesem Sinn."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "75": {
+  "review_id": 75,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "diesbezüglich",
+  "pos": "adjective",
+  "sense_key": "concerning_this",
+  "gloss": "relating to this matter; on this subject",
+  "cefr": "B2",
+  "definition": "diese Angelegenheit betreffend",
+  "example": "Diesbezüglich kann ich Ihnen leider keine Auskunft geben.",
+  "translations": [
+   "in this regard",
+   "on this matter"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "in this regard",
+    "on this matter"
+   ],
+   "tr": [
+    "bu konuda"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "definition must not use words from the same word family as 'diesbezüglich' (found: diese); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "diese Angelegenheit betreffend",
+   "example": "Diesbezüglich kann ich Ihnen leider keine Auskunft geben.",
+   "form_used": "Diesbezüglich",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet das Wort und seine Wortfamilie; das Beispiel ist natürlich und verwendet die Form genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "76": {
+  "review_id": 76,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "da",
+  "pos": "conjunction",
+  "sense_key": "when",
+  "gloss": "introducing a time when something happens",
+  "cefr": "B2",
+  "definition": "leitet einen Nebensatz ein, der sagt, zu welchem Zeitpunkt etwas anderes passiert",
+  "example": "Da ich gerade nach Hause kam, klingelte das Telefon.",
+  "translations": [
+   "when"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "when"
+   ],
+   "tr": [
+    "-dığında",
+    "-ınca"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'da' only once (found 2 times); the sentence is shown with every form of it blanked out"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "leitet einen Nebensatz ein, der sagt, zu welchem Zeitpunkt etwas anderes passiert",
+   "example": "Da ich gerade nach Hause kam, klingelte das Telefon.",
+   "form_used": "Da",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt die zeitliche Bedeutung; der Beispielsatz verwendet „da“ ebenfalls zeitlich."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "77": {
+  "review_id": 77,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "durchziehen",
+  "pos": "verb",
+  "sense_key": "pull_through",
+  "gloss": "to pull something through an opening or space",
+  "cefr": "B2",
+  "definition": "etwas von einer Seite einer Öffnung zur anderen bewegen",
+  "example": "Wir müssen das Kabel durch die Öffnung durchziehen.",
+  "translations": [
+   "to pull through"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to pull through"
+   ],
+   "tr": [
+    "içinden geçirmek",
+    "çekip geçirmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must not contain other words built from 'durchziehen' (found: durch); the sentence is shown with 'durchziehen' blanked out"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas von einer Seite einer Öffnung zur anderen bewegen",
+   "example": "Wir müssen das Kabel durch die Öffnung durchziehen.",
+   "form_used": "durchziehen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt die Bewegung ohne ein Wort aus derselben Wortfamilie; das Beispiel enthält das Verb einmal in der passenden Bedeutung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "78": {
+  "review_id": 78,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "einschlafen",
+  "pos": "verb",
+  "sense_key": "fall_asleep",
+  "gloss": "to go from being awake into sleep",
+  "cefr": "A2",
+  "definition": "in einen Zustand übergehen, in dem man nicht mehr wach ist",
+  "example": "Gestern bin ich vor dem Fernseher sehr früh eingeschlafen.",
+  "translations": [
+   "to fall asleep"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to fall asleep"
+   ],
+   "tr": [
+    "uykuya dalmak",
+    "uyumak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "in einen Zustand übergehen, in dem man nicht mehr wach ist",
+   "example": "Gestern bin ich vor dem Fernseher sehr früh eingeschlafen.",
+   "form_used": "eingeschlafen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition wurde so geändert, dass sie weder das Wort noch einen Begriff aus derselben Wortfamilie enthält. Das Beispiel passt weiterhin."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "79": {
+  "review_id": 79,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "entsenden",
+  "pos": "verb",
+  "sense_key": "send_dispatch",
+  "gloss": "to send someone somewhere officially or formally",
+  "cefr": "C1",
+  "definition": "jemanden offiziell an einen bestimmten Ort schicken",
+  "example": "Die Regierung entsandte eine kleine Gruppe von Fachleuten in die Region.",
+  "translations": [
+   "to send",
+   "to dispatch"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to send",
+    "to dispatch"
+   ],
+   "tr": [
+    "göndermek",
+    "yollamak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'entsenden' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "jemanden offiziell an einen bestimmten Ort schicken",
+   "example": "Die Regierung entsandte eine kleine Gruppe von Fachleuten in die Region.",
+   "form_used": "entsandte",
+   "gender": "",
+   "confident": true,
+   "reason": "Der Beispielsatz enthält die korrekte gebeugte Form „entsandte“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "80": {
+  "review_id": 80,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "entweder",
+  "pos": "conjunction",
+  "sense_key": "either_or_choice",
+  "gloss": "introduces a choice between two alternatives, usually with “or”",
+  "cefr": "B1",
+  "definition": "verbindet zwei Möglichkeiten, von denen man eine wählen kann",
+  "example": "Du kannst entweder heute oder morgen bei mir anrufen.",
+  "translations": [
+   "either"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "either"
+   ],
+   "tr": [
+    "ya ... ya da"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "ya ... ya da",
+   "alternatives": [
+    "ister ... ister"
+   ],
+   "confident": true,
+   "reason": "“Ya ... ya da” is the natural Turkish pairing for “entweder ... oder” and fits the example. “Ya” alone does not express the complete choice."
+  },
+  "a": "ya",
+  "b": "ya ... ya da",
+  "model": null,
+  "hint": null
+ },
+ "81": {
+  "review_id": 81,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "erlöschen",
+  "pos": "verb",
+  "sense_key": "fire_light_go_out",
+  "gloss": "for a fire or light to stop burning or shining",
+  "cefr": "B1",
+  "definition": "aufhören zu brennen oder zu leuchten",
+  "example": "Die Kerze erlosch, bevor wir nach Hause gingen.",
+  "translations": [
+   "to go out",
+   "to die out"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to go out",
+    "to die out"
+   ],
+   "tr": [
+    "sönmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'erlöschen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "aufhören zu brennen oder zu leuchten",
+   "example": "Die Kerze erlosch, bevor wir nach Hause gingen.",
+   "form_used": "erlosch",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition passt zur Bedeutung; das Beispiel enthält eine passende gebeugte Form des Verbs."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "82": {
+  "review_id": 82,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "es",
+  "pos": "pronoun",
+  "sense_key": "there_expletive",
+  "gloss": "used as a placeholder subject before sein and verbs",
+  "cefr": "A1",
+  "definition": "ein Platzhalter am Satzanfang, wenn kein echtes Subjekt da ist",
+  "example": "Es gibt heute Suppe zum Mittagessen.",
+  "translations": [
+   "there"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "there"
+   ],
+   "tr": [
+    "—"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "—",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Bu işlevdeki es’in Türkçede genel bir karşılığı yoktur; çoğunlukla çevrilmez. “Var” yalnızca es gibt yapısının karşılığıdır."
+  },
+  "a": "var",
+  "b": "—",
+  "model": null,
+  "hint": null
+ },
+ "83": {
+  "review_id": 83,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "freuen",
+  "pos": "verb",
+  "sense_key": "look_forward_to",
+  "gloss": "to feel happy in anticipation of something",
+  "cefr": "A2",
+  "definition": "sich glücklich fühlen, weil ein schönes Ereignis bald stattfindet",
+  "example": "Ich freue mich schon auf die Ferien im Sommer.",
+  "translations": [
+   "to look forward to"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to look forward to"
+   ],
+   "tr": [
+    "sabırsızlıkla beklemek",
+    "dört gözle beklemek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "sich glücklich fühlen, weil ein schönes Ereignis bald stattfindet",
+   "example": "Ich freue mich schon auf die Ferien im Sommer.",
+   "form_used": "freue",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt die Vorfreude ohne mentales Vorbereiten; das Beispiel verwendet das Verb natürlich."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "84": {
+  "review_id": 84,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "gelingen",
+  "pos": "verb",
+  "sense_key": "succeed",
+  "gloss": "to achieve the desired result; to be successful",
+  "cefr": "A2",
+  "definition": "ein gewünschtes Ergebnis erzielen",
+  "example": "Der Kuchen ist mir heute besonders gut gelungen.",
+  "translations": [
+   "to succeed"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to succeed"
+   ],
+   "tr": [
+    "başarmak",
+    "başarılı olmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'gelingen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "ein gewünschtes Ergebnis erzielen",
+   "example": "Der Kuchen ist mir heute besonders gut gelungen.",
+   "form_used": "gelungen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist als Infinitivphrase formuliert; das Beispiel enthält die passende gebeugte Form."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "85": {
+  "review_id": 85,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "gegenüber",
+  "pos": "preposition",
+  "sense_key": "comparison",
+  "gloss": "when compared with something",
+  "cefr": "B2",
+  "definition": "im Vergleich zu etwas anderem betrachtet",
+  "example": "Gegenüber dem letzten Jahr sind die Preise deutlich gestiegen.",
+  "translations": [
+   "compared with",
+   "compared to"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "compared with",
+    "compared to"
+   ],
+   "tr": [
+    "…e kıyasla"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "…e kıyasla",
+   "alternatives": [
+    "…e göre",
+    "…e nazaran"
+   ],
+   "confident": true,
+   "reason": "“...e kıyasla” is the natural, standard equivalent for comparison and fits the example without narrowing the sense."
+  },
+  "a": "kıyasla",
+  "b": "…e kıyasla",
+  "model": null,
+  "hint": null
+ },
+ "86": {
+  "review_id": 86,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "heranziehen",
+  "pos": "verb",
+  "sense_key": "raise_grow",
+  "gloss": "to cultivate or raise plants or animals",
+  "cefr": "B2",
+  "definition": "Pflanzen oder Tiere pflegen, bis sie groß und kräftig genug sind",
+  "example": "Wir möchten auf dem Hof Hühner heranziehen.",
+  "translations": [
+   "to raise"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to raise"
+   ],
+   "tr": [
+    "yetiştirmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Pflanzen oder Tiere pflegen, bis sie groß und kräftig genug sind",
+   "example": "Wir möchten auf dem Hof Hühner heranziehen.",
+   "form_used": "heranziehen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt den gemeinten Sinn; das Beispiel enthält die Grundform genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "87": {
+  "review_id": 87,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "herausstellen",
+  "pos": "verb",
+  "sense_key": "turn_out_to_be",
+  "gloss": "to become clear or prove to be a certain way",
+  "cefr": "B1",
+  "definition": "sich am Ende als etwas Bestimmtes zeigen",
+  "example": "Später stellte sich heraus, dass er recht hatte.",
+  "translations": [
+   "to turn out"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to turn out"
+   ],
+   "tr": [
+    "ortaya çıkmak",
+    "anlaşılmak",
+    "belli olmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'herausstellen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "sich am Ende als etwas Bestimmtes zeigen",
+   "example": "Später stellte sich heraus, dass er recht hatte.",
+   "form_used": "stellte sich heraus",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition passt zum gemeinten Sinn; das Beispiel verwendet die reflexive Bedeutung „sich als etwas Bestimmtes erweisen“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "88": {
+  "review_id": 88,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "gönnen",
+  "pos": "verb",
+  "sense_key": "treat_oneself",
+  "gloss": "to allow oneself a treat or pleasure",
+  "cefr": "B2",
+  "definition": "sich selbst eine Freude erlauben",
+  "example": "Nach der Prüfung gönne ich mir ein großes Eis.",
+  "translations": [
+   "to treat oneself"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to treat oneself"
+   ],
+   "tr": [
+    "kendine ... ısmarlamak",
+    "kendini şımartmak"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "kendine ... ısmarlamak",
+   "alternatives": [
+    "kendini şımartmak"
+   ],
+   "confident": true,
+   "reason": "“Kendine ... ısmarlamak” is a natural, general equivalent for treating oneself to something; it also fits the ice-cream example without limiting the sense to food."
+  },
+  "a": "kendine vermek",
+  "b": "kendine ... ısmarlamak",
+  "model": null,
+  "hint": null
+ },
+ "89": {
+  "review_id": 89,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "hinstellen",
+  "pos": "verb",
+  "sense_key": "put_down_place",
+  "gloss": "to place something somewhere, often in an upright position",
+  "cefr": "A2",
+  "definition": "etwas an einen Ort bringen, sodass es aufrecht steht",
+  "example": "Kannst du die Flaschen bitte auf den Tisch hinstellen?",
+  "translations": [
+   "to put",
+   "to put down",
+   "to set down"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to put",
+    "to put down",
+    "to set down"
+   ],
+   "tr": [
+    "koymak",
+    "yerleştirmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas an einen Ort bringen, sodass es aufrecht steht",
+   "example": "Kannst du die Flaschen bitte auf den Tisch hinstellen?",
+   "form_used": "hinstellen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt das Platzieren in aufrechter Position; das Beispiel verwendet „hinstellen“ vollständig."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "90": {
+  "review_id": 90,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "hinreichen",
+  "pos": "verb",
+  "sense_key": "be_sufficient",
+  "gloss": "to be enough for a purpose",
+  "cefr": "B2",
+  "definition": "genügen, damit eine Aufgabe fertig wird oder ein Ziel gelingt",
+  "example": "Für diese kleine Aufgabe dürfte ein Mitarbeiter hinreichen.",
+  "translations": [
+   "to be enough",
+   "to suffice"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to be enough",
+    "to suffice"
+   ],
+   "tr": [
+    "yetmek",
+    "yeterli olmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "genügen, damit eine Aufgabe fertig wird oder ein Ziel gelingt",
+   "example": "Für diese kleine Aufgabe dürfte ein Mitarbeiter hinreichen.",
+   "form_used": "hinreichen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet die Wortfamilie von „hinreichen“ und erklärt weiterhin die Bedeutung „ausreichen“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "91": {
+  "review_id": 91,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "hundertprozentig",
+  "pos": "adjective",
+  "sense_key": "percent_100",
+  "gloss": "being exactly one hundred percent",
+  "cefr": "B1",
+  "definition": "genau die volle Menge von etwas, ohne Abzug",
+  "example": "Der Saft ist hundertprozentig natürlich und ohne Zucker.",
+  "translations": [
+   "100 percent",
+   "one hundred percent"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "100 percent",
+    "one hundred percent"
+   ],
+   "tr": [
+    "yüzde yüz"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "100 percent",
+   "alternatives": [
+    "one hundred percent"
+   ],
+   "confident": true,
+   "reason": "“100 percent” is the concise, natural equivalent for being exactly one hundred percent and fits “100 percent natural.”"
+  },
+  "a": "one hundred percent",
+  "b": "100 percent",
+  "model": null,
+  "hint": null
+ },
+ "92": {
+  "review_id": 92,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "indem",
+  "pos": "conjunction",
+  "sense_key": "by_doing",
+  "gloss": "introduces the means or method by which something is done",
+  "cefr": "B1",
+  "definition": "leitet die Art und Weise ein, wie man etwas erreicht",
+  "example": "Du lernst eine Sprache, indem du jeden Tag übst.",
+  "translations": [
+   "by"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "by"
+   ],
+   "tr": [
+    "-erek/-arak"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-erek/-arak",
+   "alternatives": [],
+   "confident": true,
+   "reason": "The suffix -erek/-arak naturally expresses the means or method, and covers both forms required by Turkish vowel harmony."
+  },
+  "a": "-erek",
+  "b": "-erek/-arak",
+  "model": null,
+  "hint": null
+ },
+ "93": {
+  "review_id": 93,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "ins",
+  "pos": "preposition",
+  "sense_key": "into_inside",
+  "gloss": "moving to the inside of something; shortened form of 'in das'",
+  "cefr": "A1",
+  "definition": "zeigt eine Bewegung von außen zu einem Platz, der umschlossen ist",
+  "example": "Wir gehen nach dem Essen ins Kino.",
+  "translations": [
+   "into"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "into"
+   ],
+   "tr": [
+    "-e/-a",
+    "içine"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-e/-a",
+   "alternatives": [
+    "içine"
+   ],
+   "confident": true,
+   "reason": "The directional suffix -e/-a is the natural, general equivalent in many destination phrases, including “ins Kino” → “sinemaya.” “İçine” is also suitable when the focus is explicitly on entering the interior."
+  },
+  "a": "-e",
+  "b": "-e/-a",
+  "model": null,
+  "hint": null
+ },
+ "94": {
+  "review_id": 94,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "hinzu",
+  "pos": "adverb",
+  "sense_key": "towards_added",
+  "gloss": "towards, in addition; used with verbs meaning to add or come closer",
+  "cefr": "B1",
+  "definition": "drückt aus, dass etwas zusätzlich zu etwas anderem kommt",
+  "example": "Wenn man noch Zucker hinzugibt, schmeckt der Kuchen besser.",
+  "translations": [
+   "in addition",
+   "towards"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "in addition",
+    "towards"
+   ],
+   "tr": [
+    "eklemek",
+    "ek olarak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'hinzu' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "drückt aus, dass etwas zusätzlich zu etwas anderem kommt",
+   "example": "Wenn man noch Zucker hinzugibt, schmeckt der Kuchen besser.",
+   "form_used": "hinzugibt",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Verbform steht im Nebensatz korrekt zusammengeschrieben."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "95": {
+  "review_id": 95,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "kitzeln",
+  "pos": "verb",
+  "sense_key": "tickle_touch",
+  "gloss": "to touch someone lightly so that they laugh or twitch",
+  "cefr": "A2",
+  "definition": "jemanden leicht berühren und dadurch zum Lachen oder Zucken bringen",
+  "example": "Meine kleine Schwester lacht immer, wenn ich sie am Bauch kitzle.",
+  "translations": [
+   "to tickle"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to tickle"
+   ],
+   "tr": [
+    "gıdıklamak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'kitzeln' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "jemanden leicht berühren und dadurch zum Lachen oder Zucken bringen",
+   "example": "Meine kleine Schwester lacht immer, wenn ich sie am Bauch kitzle.",
+   "form_used": "kitzle",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet mit einem Infinitiv und erklärt den gemeinten Sinn; das Beispiel enthält eine passende gebeugte Form."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "96": {
+  "review_id": 96,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "keineswegs",
+  "pos": "adverb",
+  "sense_key": "not_at_all",
+  "gloss": "emphatically not; in no way",
+  "cefr": "B1",
+  "definition": "ganz und gar nicht",
+  "example": "Das ist keineswegs so einfach, wie du denkst.",
+  "translations": [
+   "not at all",
+   "by no means",
+   "in no way"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "not at all",
+    "by no means",
+    "in no way"
+   ],
+   "tr": [
+    "kesinlikle ... değil",
+    "hiç de değil",
+    "hiçbir şekilde",
+    "asla"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "kesinlikle ... değil",
+   "alternatives": [
+    "hiç de değil",
+    "hiçbir şekilde"
+   ],
+   "confident": true,
+   "reason": "Doğal ve yaygın bir karşılıktır; cümledeki vurgulu olumsuzluğu da karşılar."
+  },
+  "a": "hiçbir şekilde",
+  "b": "kesinlikle ... değil",
+  "model": null,
+  "hint": null
+ },
+ "97": {
+  "review_id": 97,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "landen",
+  "pos": "verb",
+  "sense_key": "end_up",
+  "gloss": "to end up in a particular place or situation",
+  "cefr": "B1",
+  "definition": "am Ende an einem bestimmten Ort oder in einer Lage sein",
+  "example": "Nach der langen Suche landete das Buch endlich im Regal.",
+  "translations": [
+   "to end up"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to end up"
+   ],
+   "tr": [
+    "sonunda ... olmak",
+    "düşmek"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "sonunda ... olmak",
+   "alternatives": [
+    "...e düşmek",
+    "...de kalmak"
+   ],
+   "confident": true,
+   "reason": "“Sonunda ... olmak” is a broad, neutral equivalent for ending up in a place or situation. “Düşmek” can express this too, but may suggest physically falling in the example; “sonunda bulmak” means finally find something."
+  },
+  "a": "sonunda bulmak",
+  "b": "düşmek",
+  "model": null,
+  "hint": null
+ },
+ "98": {
+  "review_id": 98,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "lehnen",
+  "pos": "verb",
+  "sense_key": "reject_decline",
+  "gloss": "to refuse or reject something formally",
+  "cefr": "B1",
+  "definition": "etwas offiziell nicht annehmen oder nicht zustimmen",
+  "example": "Der Ausschuss lehnt den Antrag heute ab.",
+  "translations": [
+   "to reject",
+   "to refuse",
+   "to decline"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to reject",
+    "to refuse",
+    "to decline"
+   ],
+   "tr": [
+    "reddetmek"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "accept": false,
+   "definition": "etwas offiziell nicht annehmen oder nicht zustimmen",
+   "example": "Der Ausschuss lehnt den Antrag heute ab.",
+   "form_used": "lehnt",
+   "gender": "",
+   "confident": false,
+   "reason": "Für die angegebene Bedeutung lautet das Verb „ablehnen“; „lehnen“ allein bedeutet das nicht. Eine passende natürliche Beispielsentence ist daher unmöglich, ohne das Lemma oder die Bedeutung zu ändern."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "99": {
+  "review_id": 99,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "mitspielen",
+  "pos": "verb",
+  "sense_key": "join_in_play",
+  "gloss": "to take part in a game or activity with others",
+  "cefr": "B1",
+  "definition": "an einem Spiel oder einer gemeinsamen Aktivität teilnehmen",
+  "example": "Die Kinder fragen, ob ich beim Fußball mitspielen darf.",
+  "translations": [
+   "to join in",
+   "to play along",
+   "to take part"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to join in",
+    "to play along",
+    "to take part"
+   ],
+   "tr": [
+    "oynamak",
+    "katılmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "definition must not contain the word 'mitspielen' or any form of it"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "an einem Spiel oder einer gemeinsamen Aktivität teilnehmen",
+   "example": "Die Kinder fragen, ob ich beim Fußball mitspielen darf.",
+   "form_used": "mitspielen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet das Wort und erklärt die Teilnahme an einem Spiel oder einer gemeinsamen Aktivität."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "100": {
+  "review_id": 100,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "min",
+  "pos": "noun",
+  "sense_key": "abbreviation_minute",
+  "gloss": "short written form of Minute, a unit of time",
+  "cefr": "A2",
+  "definition": "kurzes Zeichen für eine Zeitspanne von sechzig Sekunden",
+  "example": "Der Zug kommt in 5 min an.",
+  "translations": [
+   "min",
+   "minute"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "min",
+    "minute"
+   ],
+   "tr": [
+    "dk."
+   ]
+  },
+  "gender": "f",
+  "problems": [],
+  "arbiter": {
+   "primary": "dk.",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Türkçede dakika biriminin standart kısaltması “dk.” şeklindedir."
+  },
+  "a": "dk",
+  "b": "dk.",
+  "model": null,
+  "hint": null
+ },
+ "101": {
+  "review_id": 101,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "möglichst",
+  "pos": "adverb",
+  "sense_key": "as_much_as_possible",
+  "gloss": "as much or as well as one can; if possible",
+  "cefr": "A2",
+  "definition": "so viel oder so gut, wie man kann",
+  "example": "Bitte kommen Sie möglichst früh zum Termin.",
+  "translations": [
+   "as ... as possible",
+   "if possible"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "as ... as possible",
+    "if possible"
+   ],
+   "tr": [
+    "mümkün olduğunca",
+    "olabildiğince"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "as ... as possible",
+   "alternatives": [
+    "if possible"
+   ],
+   "confident": true,
+   "reason": "For degree expressions such as “möglichst früh,” the natural equivalent is “as ... as possible.” “If possible” is also used when möglichst means “if feasible,” but it does not fit this example."
+  },
+  "a": "as ... as possible",
+  "b": "if possible",
+  "model": null,
+  "hint": null
+ },
+ "102": {
+  "review_id": 102,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "nach",
+  "pos": "preposition",
+  "sense_key": "towards_after",
+  "gloss": "in the direction of a place; to",
+  "cefr": "A1",
+  "definition": "in die Richtung von einem Ort",
+  "example": "Wir fahren nach Berlin und bleiben dort drei Tage.",
+  "translations": [
+   "to",
+   "towards"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to",
+    "towards"
+   ],
+   "tr": [
+    "-e/-a"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-e/-a",
+   "alternatives": [],
+   "confident": true,
+   "reason": "The dative suffix -e/-a is the natural general equivalent for destinations: Berlin’e, Ankara’ya. The other senses use different equivalents."
+  },
+  "a": "-e",
+  "b": "-e/-a",
+  "model": null,
+  "hint": null
+ },
+ "103": {
+  "review_id": 103,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "nachdem",
+  "pos": "conjunction",
+  "sense_key": "after_conjunction",
+  "gloss": "introduces an event that happens after another event",
+  "cefr": "B1",
+  "definition": "leitet einen Nebensatz ein, der ein späteres Ereignis beschreibt",
+  "example": "Nachdem wir gegessen hatten, gingen wir noch spazieren.",
+  "translations": [
+   "after"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "after"
+   ],
+   "tr": [
+    "…-dikten sonra"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "…-dikten sonra",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Bu, bir olayın ardından başka bir olayın gerçekleştiğini bildiren “nachdem” bağlacının doğal ve standart Türkçe karşılığıdır. “-den sonra” genellikle isimlerle kullanılır."
+  },
+  "a": "-den sonra",
+  "b": "…-dikten sonra",
+  "model": null,
+  "hint": null
+ },
+ "104": {
+  "review_id": 104,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "ne",
+  "pos": "interjection",
+  "sense_key": "surprise_interjection",
+  "gloss": "an exclamation expressing surprise or mild disbelief",
+  "cefr": "B1",
+  "definition": "Ausruf, mit dem man Überraschung oder leichten Zweifel zeigt",
+  "example": "Ne, das hast du wirklich selbst gemacht?",
+  "translations": [
+   "Really?",
+   "no way"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "Really?",
+    "no way"
+   ],
+   "tr": [
+    "ne"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "Really?",
+   "alternatives": [
+    "Seriously?"
+   ],
+   "confident": true,
+   "reason": "“Really?” naturally expresses surprise or mild disbelief and fits the example."
+  },
+  "a": "really",
+  "b": "really?",
+  "model": null,
+  "hint": null
+ },
+ "105": {
+  "review_id": 105,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "nicht",
+  "pos": "adverb",
+  "sense_key": "negation_not",
+  "gloss": "used to make a statement, word or phrase negative",
+  "cefr": "A1",
+  "definition": "macht eine Aussage oder einen Satz negativ",
+  "example": "Ich kann heute leider nicht zum Fußball kommen.",
+  "translations": [
+   "not"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "not"
+   ],
+   "tr": [
+    "-me/-ma",
+    "değil"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-me/-ma",
+   "alternatives": [
+    "değil"
+   ],
+   "confident": true,
+   "reason": "With a verb, Turkish normally marks negation with -me/-ma, as in the example. Değil is also a natural equivalent for negating nominal or adjectival predicates, but does not fit this verbal construction."
+  },
+  "a": "değil",
+  "b": "-me/-ma",
+  "model": null,
+  "hint": null
+ },
+ "106": {
+  "review_id": 106,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "obgleich",
+  "pos": "conjunction",
+  "sense_key": "although",
+  "gloss": "used to introduce a fact that contrasts with the main clause",
+  "cefr": "B1",
+  "definition": "leitet einen Gegensatz ein, der überraschend ist",
+  "example": "Obgleich es regnete, gingen wir spazieren.",
+  "translations": [
+   "although",
+   "though",
+   "even though"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "although",
+    "though",
+    "even though"
+   ],
+   "tr": [
+    "her ne kadar ... -se de",
+    "gerçi",
+    "-mesine rağmen"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "her ne kadar ... -se de",
+   "alternatives": [
+    "gerçi",
+    "-mesine rağmen"
+   ],
+   "confident": true,
+   "reason": "“Her ne kadar ... -se de” naturally expresses “although” and fits the example. “Gerçi” is also a valid concessive equivalent, while “-mesine rağmen” is a natural alternative with a different grammatical construction."
+  },
+  "a": "gerçi",
+  "b": "her ne kadar ... -se de",
+  "model": null,
+  "hint": null
+ },
+ "107": {
+  "review_id": 107,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "raus",
+  "pos": "adverb",
+  "sense_key": "out_of_here",
+  "gloss": "out of or away from an enclosed place",
+  "cefr": "A2",
+  "definition": "aus einem geschlossenen Raum ins Freie",
+  "example": "Es ist so warm hier drinnen, lass uns rausgehen.",
+  "translations": [
+   "out",
+   "outside"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "out",
+    "outside"
+   ],
+   "tr": [
+    "dışarı"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'raus' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "aus einem geschlossenen Raum ins Freie",
+   "example": "Es ist so warm hier drinnen, lass uns rausgehen.",
+   "form_used": "rausgehen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition erklärt die gemeinte Richtung, und die Verbform steht wie gefordert zusammengeschrieben."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "108": {
+  "review_id": 108,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "scheinen",
+  "pos": "verb",
+  "sense_key": "seem_appear",
+  "gloss": "to appear to be a certain way",
+  "cefr": "A2",
+  "definition": "einen bestimmten Eindruck machen",
+  "example": "Du scheinst heute sehr müde zu sein.",
+  "translations": [
+   "to seem",
+   "to appear"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to seem",
+    "to appear"
+   ],
+   "tr": [
+    "görünmek",
+    "gibi görünmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "definition must not use words from the same word family as 'scheinen' (found: einen); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "einen bestimmten Eindruck machen",
+   "example": "Du scheinst heute sehr müde zu sein.",
+   "form_used": "scheinst",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet mit dem Infinitiv „machen“ und beschreibt den gemeinten Eindruck."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "109": {
+  "review_id": 109,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "schießen",
+  "pos": "verb",
+  "sense_key": "fire_weapon",
+  "gloss": "to fire a gun or other weapon",
+  "cefr": "A2",
+  "definition": "eine Waffe benutzen, sodass ein Projektil aus ihr herausfliegt",
+  "example": "Der Polizist durfte nicht auf den Mann schießen.",
+  "translations": [
+   "to shoot",
+   "to fire"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to shoot",
+    "to fire"
+   ],
+   "tr": [
+    "ateş etmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "eine Waffe benutzen, sodass ein Projektil aus ihr herausfliegt",
+   "example": "Der Polizist durfte nicht auf den Mann schießen.",
+   "form_used": "schießen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet Wörter aus derselben Wortfamilie und beschreibt weiterhin das Abfeuern einer Waffe."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "110": {
+  "review_id": 110,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sechziger",
+  "pos": "adjective",
+  "sense_key": "sixties_decade",
+  "gloss": "relating to the years from 1960 to 1969",
+  "cefr": "B1",
+  "definition": "die Zeit von 1960 bis 1969 betreffend",
+  "example": "Meine Mutter hört gern Musik aus den sechziger Jahren.",
+  "translations": [
+   "sixties"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "sixties"
+   ],
+   "tr": [
+    "1960'lı",
+    "altmışlı"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "1960'lı",
+   "alternatives": [
+    "altmışlı"
+   ],
+   "confident": true,
+   "reason": "“1960'lı” clearly and naturally refers to the decade; “altmışlı” is also used, especially with yıllar."
+  },
+  "a": "altmışlı",
+  "b": "1960'lı",
+  "model": null,
+  "hint": null
+ },
+ "111": {
+  "review_id": 111,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "seitdem",
+  "pos": "conjunction",
+  "sense_key": "since_conjunction",
+  "gloss": "from the time that; because now that",
+  "cefr": "A2",
+  "definition": "verbindet zwei Sätze und zeigt, wann etwas begonnen hat",
+  "example": "Seitdem mein Fahrrad kaputt ist, nehme ich den Bus.",
+  "translations": [
+   "since"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "since"
+   ],
+   "tr": [
+    "(-DIğI)nden beri"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "(-DIğI)nden beri",
+   "alternatives": [
+    "(-DIğI)nden bu yana",
+    "madem"
+   ],
+   "confident": true,
+   "reason": "The temporal conjunction is most naturally rendered with a nominalized clause plus “-den beri,” as in “Bisikletim bozulduğundan beri…”. “Madem” can fit the causal “now that” use."
+  },
+  "a": "-den beri",
+  "b": "(-DIğI)nden beri",
+  "model": null,
+  "hint": null
+ },
+ "112": {
+  "review_id": 112,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sobald",
+  "pos": "conjunction",
+  "sense_key": "as_soon_as",
+  "gloss": "at the moment when something happens",
+  "cefr": "B1",
+  "definition": "in dem Augenblick, in dem etwas anderes geschieht",
+  "example": "Sobald du fertig bist, ruf mich bitte an.",
+  "translations": [
+   "as soon as"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "as soon as"
+   ],
+   "tr": [
+    "-ir ... -mez",
+    "olur olmaz"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-ir ... -mez",
+   "alternatives": [
+    "olur olmaz"
+   ],
+   "confident": true,
+   "reason": "“-ir ... -mez” is the general Turkish construction for “as soon as” and fits the example; “olur olmaz” is also a natural equivalent."
+  },
+  "a": "-ir -mez",
+  "b": "-ir ... -mez",
+  "model": null,
+  "hint": null
+ },
+ "113": {
+  "review_id": 113,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "solange",
+  "pos": "conjunction",
+  "sense_key": "as_long_as",
+  "gloss": "during the time that; while",
+  "cefr": "A2",
+  "definition": "während der Zeit, in der etwas anderes gilt oder dauert",
+  "example": "Solange es regnet, bleiben wir lieber im Haus.",
+  "translations": [
+   "as long as",
+   "while"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "as long as",
+    "while"
+   ],
+   "tr": [
+    "…dığı sürece",
+    "olduğu sürece"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "…dığı sürece",
+   "alternatives": [
+    "olduğu sürece"
+   ],
+   "confident": true,
+   "reason": "“...dığı sürece” is the natural, general equivalent for the conjunction “as long as”; “olduğu sürece” is also correct but more restricted in form."
+  },
+  "a": "olduğu sürece",
+  "b": "…dığı sürece",
+  "model": null,
+  "hint": null
+ },
+ "114": {
+  "review_id": 114,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sondern",
+  "pos": "conjunction",
+  "sense_key": "but_rather",
+  "gloss": "introduces a contrasting correction or alternative, usually after a negation",
+  "cefr": "A1",
+  "definition": "leitet nach einer Verneinung eine andere, richtige Möglichkeit ein",
+  "example": "Ich trinke keinen Kaffee, sondern lieber Tee.",
+  "translations": [
+   "but",
+   "but rather"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "but",
+    "but rather"
+   ],
+   "tr": [
+    "değil, ...",
+    "aksine"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "değil, ...",
+   "alternatives": [
+    "değil de",
+    "aksine"
+   ],
+   "confident": true,
+   "reason": "After a negation, Turkish most naturally introduces the correction with “değil, ...” (e.g. “Kahve değil, çay içiyorum”). “Değil de” is also natural; “aksine” is a broader, less direct alternative."
+  },
+  "a": "bilakis",
+  "b": "değil, ...",
+  "model": null,
+  "hint": null
+ },
+ "115": {
+  "review_id": 115,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sich",
+  "pos": "pronoun",
+  "sense_key": "each_other",
+  "gloss": "used for mutual actions, one another",
+  "cefr": "B1",
+  "definition": "verwendet man, wenn zwei Personen dasselbe gegenseitig tun",
+  "example": "Die beiden Brüder helfen sich immer bei den Hausaufgaben.",
+  "translations": [
+   "each other",
+   "one another"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "each other",
+    "one another"
+   ],
+   "tr": [
+    "birbir(i)"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "birbir(i)",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Karşılıklı eylemlerde genel sözlük karşılığıdır; örnekte datif biçimiyle kullanılır: birbirlerine yardım ederler. “Birbirini” yalnızca belirtme durumundaki kullanımı karşılar."
+  },
+  "a": "birbirini",
+  "b": "birbir(i)",
+  "model": null,
+  "hint": null
+ },
+ "116": {
+  "review_id": 116,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "soviel",
+  "pos": "conjunction",
+  "sense_key": "as_far_as",
+  "gloss": "introduces a qualification, meaning “as far as” or “to the extent that”",
+  "cefr": "B1",
+  "definition": "leitet eine Einschränkung ein und bedeutet so viel wie „soweit“",
+  "example": "Soviel ich weiß, hat der Laden heute geschlossen.",
+  "translations": [
+   "as far as"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "as far as"
+   ],
+   "tr": [
+    "…dığı kadarıyla",
+    "kadarıyla"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "…dığı kadarıyla",
+   "alternatives": [
+    "…dığı ölçüde"
+   ],
+   "confident": true,
+   "reason": "“Bildiğim kadarıyla” is the natural, common equivalent in the example; the suffix pattern also gives a general equivalent for this qualifying conjunction."
+  },
+  "a": "kadarıyla",
+  "b": "… kadarıyla",
+  "model": null,
+  "hint": null
+ },
+ "117": {
+  "review_id": 117,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "sowohl",
+  "pos": "conjunction",
+  "sense_key": "both_as_well_as",
+  "gloss": "used with 'als auch' to mean both one thing and another",
+  "cefr": "A1",
+  "definition": "verbindet zwei Dinge und bedeutet: das eine und das andere",
+  "example": "Ich trinke sowohl Tee als auch Kaffee.",
+  "translations": [
+   "both ... and"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "both ... and"
+   ],
+   "tr": [
+    "hem ... hem de"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "both ... and",
+   "alternatives": [],
+   "confident": true,
+   "reason": "With als auch, sowohl forms the paired construction “both ... and,” as in “both tea and coffee.”"
+  },
+  "a": "both",
+  "b": "both ... and",
+  "model": null,
+  "hint": null
+ },
+ "118": {
+  "review_id": 118,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sowohl",
+  "pos": "conjunction",
+  "sense_key": "both_as_well_as",
+  "gloss": "used with 'als auch' to mean both one thing and another",
+  "cefr": "A1",
+  "definition": "verbindet zwei Dinge und bedeutet: das eine und das andere",
+  "example": "Ich trinke sowohl Tee als auch Kaffee.",
+  "translations": [
+   "both ... and"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "both ... and"
+   ],
+   "tr": [
+    "hem ... hem de"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "hem ... hem de",
+   "alternatives": [
+    "hem ... hem"
+   ],
+   "confident": true,
+   "reason": "“Sowohl ... als auch” is naturally rendered in Turkish with the paired construction “hem ... hem de”; “hem” alone does not express both parts."
+  },
+  "a": "hem",
+  "b": "hem ... hem de",
+  "model": null,
+  "hint": null
+ },
+ "119": {
+  "review_id": 119,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "sollen",
+  "pos": "verb",
+  "sense_key": "ought_to_should",
+  "gloss": "used to say what is expected, instructed, or advisable to do",
+  "cefr": "A2",
+  "definition": "etwas tun, weil es erwartet oder empfohlen wird",
+  "example": "Du sollst deine Hausaufgaben machen, bevor du spielst.",
+  "translations": [
+   "should",
+   "ought to"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "should",
+    "ought to"
+   ],
+   "tr": [
+    "-malı/-meli"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas tun, weil es erwartet oder empfohlen wird",
+   "example": "Du sollst deine Hausaufgaben machen, bevor du spielst.",
+   "form_used": "sollst",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist eine natürliche Infinitivphrase; das Beispiel passt zur Bedeutung und enthält das Wort genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "120": {
+  "review_id": 120,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "sollen",
+  "pos": "verb",
+  "sense_key": "ought_to_should",
+  "gloss": "used to say what is expected, instructed, or advisable to do",
+  "cefr": "A2",
+  "definition": "etwas tun, weil es erwartet oder empfohlen wird",
+  "example": "Du sollst deine Hausaufgaben machen, bevor du spielst.",
+  "translations": [
+   "should",
+   "ought to"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "should",
+    "ought to"
+   ],
+   "tr": [
+    "-malı/-meli"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "primary": "-malı/-meli",
+   "alternatives": [
+    "gerek",
+    "lazım"
+   ],
+   "confident": true,
+   "reason": "-malı/-meli is the standard Turkish suffix for obligation or advice and fits the example. -meli alone does not show the back-vowel variant."
+  },
+  "a": "-meli",
+  "b": "-meli/-malı",
+  "model": null,
+  "hint": null
+ },
+ "121": {
+  "review_id": 121,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "steuern",
+  "pos": "verb",
+  "sense_key": "pay_taxes",
+  "gloss": "to pay taxes to the state",
+  "cefr": "B1",
+  "definition": "einen Teil des Einkommens als Abgabe an den Staat zahlen",
+  "example": "Jeder Bürger muss einen Teil seines Einkommens versteuern.",
+  "translations": [
+   "to pay taxes",
+   "to pay tax"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to pay taxes",
+    "to pay tax"
+   ],
+   "tr": [
+    "vergi ödemek",
+    "vergi vermek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'steuern' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": false,
+   "definition": "einen Teil des Einkommens als Abgabe an den Staat zahlen",
+   "example": "Jeder Bürger muss einen Teil seines Einkommens versteuern.",
+   "form_used": "versteuern",
+   "gender": "",
+   "confident": false,
+   "reason": "Für diesen Sinn ist „versteuern“ idiomatisch, aber es ist nicht die angegebene Verbform „steuern“. „Steuern zahlen“ wäre ebenfalls idiomatisch, verwendet „Steuern“ jedoch als Substantiv. Der Eintrag braucht eine Prüfung der passenden Lemmaform."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "122": {
+  "review_id": 122,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "teilen",
+  "pos": "verb",
+  "sense_key": "share_with_others",
+  "gloss": "to give part of something to others or use it together",
+  "cefr": "A1",
+  "definition": "etwas gemeinsam mit anderen nutzen oder anderen einen Teil davon geben",
+  "example": "Ich teile meinen Kuchen gern mit meiner Schwester.",
+  "translations": [
+   "to share"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to share"
+   ],
+   "tr": [
+    "paylaşmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "definition must not contain the word 'teilen' or any form of it"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas gemeinsam mit anderen nutzen oder anderen einen Teil davon geben",
+   "example": "Ich teile meinen Kuchen gern mit meiner Schwester.",
+   "form_used": "teile",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet jetzt mit einem Infinitiv und umfasst beide Aspekte der Bedeutung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "123": {
+  "review_id": 123,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "trügen",
+  "pos": "verb",
+  "sense_key": "deceive_mislead",
+  "gloss": "to make someone believe something that is not true",
+  "cefr": "C1",
+  "definition": "jemanden zu einer falschen Annahme verleiten",
+  "example": "Der Zeuge hat das Gericht absichtlich getrogen.",
+  "translations": [
+   "to deceive",
+   "to mislead"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to deceive",
+    "to mislead"
+   ],
+   "tr": [
+    "aldatmak",
+    "kandırmak",
+    "yanıltmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'trügen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "jemanden zu einer falschen Annahme verleiten",
+   "example": "Der Zeuge hat das Gericht absichtlich getrogen.",
+   "form_used": "getrogen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet mit einem Infinitiv und beschreibt den gemeinten Sinn. Das Beispiel enthält die passende gebeugte Form genau einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "124": {
+  "review_id": 124,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "unterscheiden",
+  "pos": "verb",
+  "sense_key": "differ",
+  "gloss": "to be different from something else",
+  "cefr": "B1",
+  "definition": "in einigen Merkmalen anders beschaffen sein als etwas anderes",
+  "example": "Die beiden Brüder unterscheiden sich kaum voneinander.",
+  "translations": [
+   "to differ",
+   "to be different"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to differ",
+    "to be different"
+   ],
+   "tr": [
+    "farklı olmak",
+    "ayrılmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "in einigen Merkmalen anders beschaffen sein als etwas anderes",
+   "example": "Die beiden Brüder unterscheiden sich kaum voneinander.",
+   "form_used": "unterscheiden",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist eine Infinitivphrase und endet mit „sein“."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "125": {
+  "review_id": 125,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "unterordnen",
+  "pos": "verb",
+  "sense_key": "subordinate_rank",
+  "gloss": "to place someone or something in a lower rank or position",
+  "cefr": "C1",
+  "definition": "jemanden oder etwas auf eine niedrigere Stufe setzen",
+  "example": "Nach der Umstrukturierung hat der Chef den Stellvertreter dem neuen Leiter untergeordnet.",
+  "translations": [
+   "to subordinate"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to subordinate"
+   ],
+   "tr": [
+    "ast konumuna getirmek",
+    "tabi kılmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'unterordnen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "jemanden oder etwas auf eine niedrigere Stufe setzen",
+   "example": "Nach der Umstrukturierung hat der Chef den Stellvertreter dem neuen Leiter untergeordnet.",
+   "form_used": "untergeordnet",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition bleibt unverändert; das Beispiel zeigt nun, wie jemand aktiv eine andere Person hierarchisch unterordnet."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "126": {
+  "review_id": 126,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "verborgen",
+  "pos": "verb",
+  "sense_key": "hidden_concealed",
+  "gloss": "kept out of sight or not known to others",
+  "cefr": "B2",
+  "definition": "etwas so unterbringen, dass andere es nicht sehen oder davon erfahren",
+  "example": "Er will den Schlüssel unter dem Teppich verbergen.",
+  "translations": [
+   "to hide",
+   "to conceal"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to hide",
+    "to conceal"
+   ],
+   "tr": [
+    "gizlemek",
+    "saklamak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'verborgen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas so unterbringen, dass andere es nicht sehen oder davon erfahren",
+   "example": "Er will den Schlüssel unter dem Teppich verbergen.",
+   "form_used": "verbergen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt das Verbergen, und das Beispiel verwendet das Verb klar im Infinitiv."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "127": {
+  "review_id": 127,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "verständigen",
+  "pos": "verb",
+  "sense_key": "communicate",
+  "gloss": "to communicate and make oneself understood, often mutually",
+  "cefr": "B1",
+  "definition": "Informationen austauschen und einander mitteilen, was man meint",
+  "example": "Wir konnten uns im Urlaub nur mit Händen verständigen.",
+  "translations": [
+   "to communicate"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to communicate"
+   ],
+   "tr": [
+    "iletişim kurmak",
+    "anlaşmak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Informationen austauschen und einander mitteilen, was man meint",
+   "example": "Wir konnten uns im Urlaub nur mit Händen verständigen.",
+   "form_used": "verständigen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist jetzt idiomatisch und vermeidet Wörter aus derselben Wortfamilie."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "128": {
+  "review_id": 128,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "verwandeln",
+  "pos": "verb",
+  "sense_key": "transform_change",
+  "gloss": "to change something into something completely different",
+  "cefr": "B1",
+  "definition": "etwas so ändern, dass daraus etwas völlig anderes wird",
+  "example": "Der Umbau verwandelt die alte Fabrik in moderne Wohnungen.",
+  "translations": [
+   "to transform"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to transform"
+   ],
+   "tr": [
+    "dönüştürmek",
+    "değiştirmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas so ändern, dass daraus etwas völlig anderes wird",
+   "example": "Der Umbau verwandelt die alte Fabrik in moderne Wohnungen.",
+   "form_used": "verwandelt",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist idiomatisch und erklärt die Bedeutung als Infinitivphrase; das Beispiel passt zum Sinn."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "129": {
+  "review_id": 129,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "vorgehen",
+  "pos": "verb",
+  "sense_key": "happen_occur",
+  "gloss": "to happen or go on, especially something bad",
+  "cefr": "B1",
+  "definition": "geschehen, besonders bei einem schlimmen oder unerwarteten Vorfall",
+  "example": "Niemand weiß, was in dieser Nacht vorgegangen ist.",
+  "translations": [
+   "to happen",
+   "to go on"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to happen",
+    "to go on"
+   ],
+   "tr": [
+    "olup bitmek",
+    "olmak",
+    "geçmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "geschehen, besonders bei einem schlimmen oder unerwarteten Vorfall",
+   "example": "Niemand weiß, was in dieser Nacht vorgegangen ist.",
+   "form_used": "vorgegangen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition erklärt die Bedeutung knapp als Infinitivphrase. Das Beispiel verwendet „vorgegangen“ in einer natürlichen Konstruktion."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "130": {
+  "review_id": 130,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "weder",
+  "pos": "conjunction",
+  "sense_key": "neither_nor",
+  "gloss": "used with 'noch' to negate two alternatives: neither ... nor",
+  "cefr": "A1",
+  "definition": "verbindet zwei Möglichkeiten, die beide nicht zutreffen",
+  "example": "Ich trinke weder Kaffee noch Tee am Abend.",
+  "translations": [
+   "neither ... nor"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "neither ... nor"
+   ],
+   "tr": [
+    "ne ... ne de"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "neither ... nor",
+   "alternatives": [],
+   "confident": true,
+   "reason": "As a conjunction paired with “noch,” “weder” is naturally translated as “neither ... nor”; “neither” alone is incomplete."
+  },
+  "a": "neither",
+  "b": "neither ... nor",
+  "model": null,
+  "hint": null
+ },
+ "131": {
+  "review_id": 131,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "weder",
+  "pos": "conjunction",
+  "sense_key": "neither_nor",
+  "gloss": "used with 'noch' to negate two alternatives: neither ... nor",
+  "cefr": "A1",
+  "definition": "verbindet zwei Möglichkeiten, die beide nicht zutreffen",
+  "example": "Ich trinke weder Kaffee noch Tee am Abend.",
+  "translations": [
+   "neither ... nor"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "neither ... nor"
+   ],
+   "tr": [
+    "ne ... ne de"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "ne ... ne de",
+   "alternatives": [
+    "ne ... ne"
+   ],
+   "confident": true,
+   "reason": "“Ne ... ne de” is the natural Turkish correlative conjunction for “weder ... noch.”"
+  },
+  "a": "ne",
+  "b": "ne ... ne de",
+  "model": null,
+  "hint": null
+ },
+ "132": {
+  "review_id": 132,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "wenngleich",
+  "pos": "conjunction",
+  "sense_key": "although",
+  "gloss": "used to introduce a fact that contrasts with the main statement",
+  "cefr": "B2",
+  "definition": "obwohl etwas anders ist als die Aussage im Hauptsatz",
+  "example": "Wenngleich es regnete, gingen wir zu Fuß nach Hause.",
+  "translations": [
+   "although",
+   "though",
+   "even though"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "although",
+    "though",
+    "even though"
+   ],
+   "tr": [
+    "her ne kadar ... -se de",
+    "gerçi"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "her ne kadar ... -se de",
+   "alternatives": [
+    "gerçi"
+   ],
+   "confident": true,
+   "reason": "Bu kalıp, ana cümleyle çelişen bir durumu tanıtan “although” anlamını doğal ve doğrudan verir. “Gerçi” de kullanılabilir, ancak çoğu bağlamda ardından gelen karşıtlığı ayrıca belirginleştirmek gerekir."
+  },
+  "a": "gerçi",
+  "b": "her ne kadar ... -se de",
+  "model": null,
+  "hint": null
+ },
+ "133": {
+  "review_id": 133,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "wenn",
+  "pos": "conjunction",
+  "sense_key": "if_condition",
+  "gloss": "introduces a condition; in case that",
+  "cefr": "A1",
+  "definition": "zeigt, dass etwas nur unter einer bestimmten Bedingung passiert",
+  "example": "Wenn es regnet, bleiben wir heute zu Hause.",
+  "translations": [
+   "if"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "if"
+   ],
+   "tr": [
+    "-se/-sa",
+    "eğer"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-se/-sa",
+   "alternatives": [
+    "eğer"
+   ],
+   "confident": true,
+   "reason": "The conditional suffix is a natural, general way to express “if” in Turkish; “eğer” is also correct but often optional."
+  },
+  "a": "eğer",
+  "b": "-se/-sa",
+  "model": null,
+  "hint": null
+ },
+ "134": {
+  "review_id": 134,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "werden",
+  "pos": "verb",
+  "sense_key": "future_auxiliary",
+  "gloss": "auxiliary used to form the future tense",
+  "cefr": "A2",
+  "definition": "mit einem anderen Verb ausdrücken, dass etwas später passiert",
+  "example": "Morgen werden wir zusammen im Park Fußball spielen.",
+  "translations": [
+   "will"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "will"
+   ],
+   "tr": [
+    "-ecek/-acak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "mit einem anderen Verb ausdrücken, dass etwas später passiert",
+   "example": "Morgen werden wir zusammen im Park Fußball spielen.",
+   "form_used": "werden",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition ist eine Infinitivphrase und erklärt die Funktion ohne zirkuläre Formulierung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "135": {
+  "review_id": 135,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "werden",
+  "pos": "verb",
+  "sense_key": "future_auxiliary",
+  "gloss": "auxiliary used to form the future tense",
+  "cefr": "A2",
+  "definition": "mit einem anderen Verb ausdrücken, dass etwas später passiert",
+  "example": "Morgen werden wir zusammen im Park Fußball spielen.",
+  "translations": [
+   "will"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "will"
+   ],
+   "tr": [
+    "-ecek/-acak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "primary": "-ecek/-acak",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Türkçede gelecek zaman, ünlü uyumuna göre -ecek veya -acak ekiyle kurulur; örnekteki karşılığı oynayacağız olur."
+  },
+  "a": "-ecek",
+  "b": "-ecek/-acak",
+  "model": null,
+  "hint": null
+ },
+ "136": {
+  "review_id": 136,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "wobei",
+  "pos": "adverb",
+  "sense_key": "interrogative_what_about",
+  "gloss": "asks or refers to the activity, matter, or respect involved",
+  "cefr": "A2",
+  "definition": "fragt nach der Sache oder Tätigkeit, um die es geht",
+  "example": "Wobei kann ich dir helfen? Du siehst traurig aus.",
+  "translations": [
+   "what ... with",
+   "with what"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "what ... with",
+    "with what"
+   ],
+   "tr": [
+    "ne konuda",
+    "neyde",
+    "hangi konuda"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "what ... with",
+   "alternatives": [
+    "with what"
+   ],
+   "confident": true,
+   "reason": "In natural English, the preposition often moves to the end: “What can I help you with?” “With what” is also correct, though less conversational. “What” alone omits the prepositional sense."
+  },
+  "a": "what",
+  "b": "with what",
+  "model": null,
+  "hint": null
+ },
+ "137": {
+  "review_id": 137,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "zahlen",
+  "pos": "verb",
+  "sense_key": "pay_money",
+  "gloss": "to give money for something you buy or owe",
+  "cefr": "A2",
+  "definition": "Geld für etwas geben, das man kauft oder schuldet",
+  "example": "Ich muss heute noch die Rechnung für das Essen zahlen.",
+  "translations": [
+   "to pay"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to pay"
+   ],
+   "tr": [
+    "ödemek",
+    "para vermek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "Geld für etwas geben, das man kauft oder schuldet",
+   "example": "Ich muss heute noch die Rechnung für das Essen zahlen.",
+   "form_used": "zahlen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet mit dem Infinitiv „geben“ und erklärt die gemeinte Bedeutung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "138": {
+  "review_id": 138,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "worauf",
+  "pos": "adverb",
+  "sense_key": "on_what_question",
+  "gloss": "interrogative: on what surface or object",
+  "cefr": "A2",
+  "definition": "fragt nach der Fläche oder dem Gegenstand, auf dem etwas ist",
+  "example": "Worauf steht die Vase gerade?",
+  "translations": [
+   "what ... on",
+   "on what"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "what ... on",
+    "on what"
+   ],
+   "tr": [
+    "neyin üstünde",
+    "neyin üzerinde"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "what ... on",
+   "alternatives": [
+    "on what"
+   ],
+   "confident": true,
+   "reason": "“What ... on” is the natural everyday question pattern and fits the example; “on what” is also correct but more formal."
+  },
+  "a": "on what",
+  "b": "what ... on",
+  "model": null,
+  "hint": null
+ },
+ "139": {
+  "review_id": 139,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "woran",
+  "pos": "adverb",
+  "sense_key": "what_on_about",
+  "gloss": "interrogative pronoun: on what, about what, of what",
+  "cefr": "B1",
+  "definition": "fragt nach der Sache oder dem Thema, mit dem etwas zu tun hat",
+  "example": "Woran arbeitest du gerade in der Werkstatt?",
+  "translations": [
+   "what ... on"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "what ... on"
+   ],
+   "tr": [
+    "ne üzerinde",
+    "neye"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "what ... on",
+   "alternatives": [
+    "what ... about",
+    "what ... of"
+   ],
+   "confident": true,
+   "reason": "The English preposition depends on the verb; “what ... on” is a natural general equivalent and fits “What are you working on?”"
+  },
+  "a": "what",
+  "b": "what ... on",
+  "model": null,
+  "hint": null
+ },
+ "140": {
+  "review_id": 140,
+  "kind": "translation",
+  "lang": "en",
+  "lemma": "wonach",
+  "pos": "adverb",
+  "sense_key": "after_what_thing",
+  "gloss": "asks which thing follows, is sought, or is associated with nach",
+  "cefr": "B1",
+  "definition": "fragt, welches Ding als Nächstes kommt oder gesucht wird",
+  "example": "Wonach suchst du denn die ganze Zeit im Regal?",
+  "translations": [
+   "what ... for",
+   "what"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "what ... for",
+    "what"
+   ],
+   "tr": [
+    "ne",
+    "neye"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "what ... for",
+   "alternatives": [],
+   "confident": true,
+   "reason": "This captures the nach-relation in common questions such as “What are you looking for?”; “what” alone omits that relation."
+  },
+  "a": "what",
+  "b": "what ... for",
+  "model": null,
+  "hint": null
+ },
+ "141": {
+  "review_id": 141,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "werden",
+  "pos": "verb",
+  "sense_key": "passive_auxiliary",
+  "gloss": "auxiliary used to form the passive voice",
+  "cefr": "B1",
+  "definition": "ein Hilfsverb verwenden, um eine Handlung im Passiv auszudrücken",
+  "example": "Das neue Krankenhaus wird nächsten Monat eröffnet.",
+  "translations": [
+   "to be"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to be"
+   ],
+   "tr": [
+    "-(I)l-/-(I)n-",
+    "-il"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-(I)l-/-(I)n-",
+   "alternatives": [
+    "-il"
+   ],
+   "confident": true,
+   "reason": "The passive is marked by the Turkish suffixes -(I)l- and -(I)n-. The full notation is the most general equivalent; -il is a valid but narrower form."
+  },
+  "a": "-il",
+  "b": "-(I)l-/-(I)n-",
+  "model": null,
+  "hint": null
+ },
+ "142": {
+  "review_id": 142,
+  "kind": "translation",
+  "lang": "tr",
+  "lemma": "zum",
+  "pos": "preposition",
+  "sense_key": "to_the",
+  "gloss": "contraction of 'zu dem': to or at the (masculine or neuter noun)",
+  "cefr": "A1",
+  "definition": "eine kurze Form von „zu dem“ vor einem männlichen oder sächlichen Nomen",
+  "example": "Ich gehe jetzt zum Arzt, weil ich krank bin.",
+  "translations": [
+   "to the",
+   "at the"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to the",
+    "at the"
+   ],
+   "tr": [
+    "-e/-a"
+   ]
+  },
+  "gender": "",
+  "problems": [],
+  "arbiter": {
+   "primary": "-e/-a",
+   "alternatives": [],
+   "confident": true,
+   "reason": "Türkçedeki yönelme hâli eki, “zum Arzt” örneğinde olduğu gibi ünlü uyumuna göre -e veya -a olur."
+  },
+  "a": "-e",
+  "b": "-e/-a",
+  "model": null,
+  "hint": null
+ },
+ "143": {
+  "review_id": 143,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "zurücklegen",
+  "pos": "verb",
+  "sense_key": "put_back",
+  "gloss": "to put something back where it was",
+  "cefr": "B2",
+  "definition": "etwas wieder an den Ort bringen, an dem es vorher war",
+  "example": "Kannst du die Akte bitte an ihren Platz zurücklegen?",
+  "translations": [
+   "to put back"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to put back"
+   ],
+   "tr": [
+    "yerine koymak",
+    "geri koymak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas wieder an den Ort bringen, an dem es vorher war",
+   "example": "Kannst du die Akte bitte an ihren Platz zurücklegen?",
+   "form_used": "zurücklegen",
+   "gender": "",
+   "confident": true,
+   "reason": "The example uses the verb as one word, without a separate form from its word family."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "144": {
+  "review_id": 144,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "überlegen",
+  "pos": "verb",
+  "sense_key": "think_consider",
+  "gloss": "to think carefully about something before deciding",
+  "cefr": "A2",
+  "definition": "vor einer Entscheidung gründlich über etwas nachdenken",
+  "example": "Ich muss noch überlegen, ob ich am Samstag mitkomme.",
+  "translations": [
+   "to consider",
+   "to think about"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to consider",
+    "to think about"
+   ],
+   "tr": [
+    "düşünmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "definition must not use words from the same word family as 'überlegen' (found: über); it is shown as a hint before the word is found"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "vor einer Entscheidung gründlich über etwas nachdenken",
+   "example": "Ich muss noch überlegen, ob ich am Samstag mitkomme.",
+   "form_used": "überlegen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition endet jetzt mit einem Infinitiv und beschreibt das sorgfältige Nachdenken vor einer Entscheidung."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "145": {
+  "review_id": 145,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "übergehen",
+  "pos": "verb",
+  "sense_key": "skip_omit",
+  "gloss": "to leave something out or fail to consider it properly",
+  "cefr": "B1",
+  "definition": "etwas nicht beachten oder absichtlich weglassen",
+  "example": "Bei der Planung hat er wichtige Details einfach übergangen.",
+  "translations": [
+   "to overlook",
+   "to omit",
+   "to skip"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to overlook",
+    "to omit",
+    "to skip"
+   ],
+   "tr": [
+    "atlamak",
+    "göz ardı etmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'übergehen' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "etwas nicht beachten oder absichtlich weglassen",
+   "example": "Bei der Planung hat er wichtige Details einfach übergangen.",
+   "form_used": "übergangen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt den angegebenen Sinn. „Übergangen“ ist eine zulässige gebeugte Form von „übergehen“ und kommt im Beispielsatz genau einmal vor."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "146": {
+  "review_id": 146,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "überkommen",
+  "pos": "verb",
+  "sense_key": "overcome_feeling",
+  "gloss": "to come over someone, as a feeling or emotion",
+  "cefr": "B2",
+  "definition": "plötzlich jemanden erfassen, meist in Form eines starken Gefühls",
+  "example": "Vor Prüfungen kann mich große Angst überkommen.",
+  "translations": [
+   "to overcome",
+   "to come over"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to overcome",
+    "to come over"
+   ],
+   "tr": [
+    "kaplamak"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "plötzlich jemanden erfassen, meist in Form eines starken Gefühls",
+   "example": "Vor Prüfungen kann mich große Angst überkommen.",
+   "form_used": "überkommen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt das plötzliche Erfasstwerden durch ein Gefühl; das Beispiel enthält die verlangte Verbform."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "147": {
+  "review_id": 147,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "übriggeblieben",
+  "pos": "adjective",
+  "sense_key": "left_over",
+  "gloss": "remaining after the rest has gone or been used",
+  "cefr": "B2",
+  "definition": "noch vorhanden, nachdem alles andere weg ist oder verbraucht wurde",
+  "example": "Zum Abendessen gab es nur noch die übrig gebliebenen Nudeln von gestern.",
+  "translations": [
+   "leftover",
+   "remaining"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "leftover",
+    "remaining"
+   ],
+   "tr": [
+    "kalan",
+    "artan"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'übriggeblieben' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "noch vorhanden, nachdem alles andere weg ist oder verbraucht wurde",
+   "example": "Zum Abendessen gab es nur noch die übrig gebliebenen Nudeln von gestern.",
+   "form_used": "übrig gebliebenen",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition vermeidet das Lemma; im Beispiel steht die Adjektivform wie gefordert in zwei Wörtern."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ },
+ "148": {
+  "review_id": 148,
+  "kind": "content",
+  "lang": "de",
+  "lemma": "übertreten",
+  "pos": "verb",
+  "sense_key": "change_membership",
+  "gloss": "to join another religion, party or group",
+  "cefr": "C1",
+  "definition": "sich einer anderen Glaubensgemeinschaft, Partei oder Gruppe anschließen",
+  "example": "Nach langen internen Konflikten ist sie zur Opposition übergetreten.",
+  "translations": [
+   "to join",
+   "to defect",
+   "to switch sides"
+  ],
+  "translations_by_lang": {
+   "en": [
+    "to join",
+    "to defect",
+    "to switch sides"
+   ],
+   "tr": [
+    "katılmak",
+    "geçmek"
+   ]
+  },
+  "gender": "",
+  "problems": [
+   "example must contain the word 'übertreten' (an inflected form is fine)"
+  ],
+  "arbiter": {
+   "accept": true,
+   "definition": "sich einer anderen Glaubensgemeinschaft, Partei oder Gruppe anschließen",
+   "example": "Nach langen internen Konflikten ist sie zur Opposition übergetreten.",
+   "form_used": "übergetreten",
+   "gender": "",
+   "confident": true,
+   "reason": "Die Definition beschreibt weiterhin den Wechsel zu einer anderen Gemeinschaft; das Beispiel enthält die gebeugte Verbform einmal."
+  },
+  "a": null,
+  "b": null,
+  "model": null,
+  "hint": null
+ }
+}

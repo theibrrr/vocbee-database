@@ -1,0 +1,2199 @@
+## WORD: aggressively
+[aggressively:hostile_manner] adverb · B2
+  gloss: in an angry, forceful, or threatening way
+  definition: in an angry or threatening way
+  example: The dog barked aggressively at the stranger at the gate.
+  tr: saldırganca
+  de: aggressiv   | alternatives: feindselig  <- CHECK
+[aggressively:forcefully] adverb · B2
+  gloss: with strong energy and determination to achieve something
+  definition: in a forceful way, with strong energy and determination
+  example: She pushed aggressively to finish the project before the deadline.
+  tr: kararlılıkla
+  de: energisch   | alternatives: mit Nachdruck / entschlossen  <- CHECK
+
+## WORD: aging
+[aging:growing_old] adjective · C1
+  gloss: becoming older or showing signs of getting old
+  definition: becoming older or showing signs of getting old
+  example: The aging actor still performs with great energy on stage.
+  tr: yaşlanan   | alternatives: yaşlı
+  de: alternd   | alternatives: älter werdend  <- CHECK
+[aging:process_of_growing_old] noun · C1
+  gloss: the process of becoming older
+  definition: the natural changes in a person's body and mind over time
+  example: Researchers are studying aging in different animal species.
+  tr: yaşlanma   | alternatives: ihtiyarlama
+  de: Alterung   | alternatives: Altern  <- CHECK
+
+## WORD: agitate
+[agitate:make_anxious] verb · C1
+  gloss: to make someone feel worried, upset, or emotionally disturbed
+  definition: to make someone feel nervous or upset
+  example: The news about the storm agitated everyone in the office.
+  tr: endişelendirmek   | alternatives: tedirgin etmek
+  de: beunruhigen  <- CHECK
+[agitate:campaign_for_change] verb · C1
+  gloss: to argue publicly and actively for political or social change
+  definition: to campaign publicly and actively for political or social change
+  example: The group agitated for better working conditions across the industry.
+  tr: kampanya yürütmek   | alternatives: kamuoyu oluşturmak / mücadele etmek
+  de: sich einsetzen   | alternatives: agitieren / kämpfen  <- CHECK
+
+## WORD: ago
+[ago:time_before_now] adverb · A1
+  gloss: before the present time, used with a period of time
+  definition: before now, measured from a time period
+  example: We moved here two years ago.
+  tr: önce
+  de: vor  <- CHECK
+
+## WORD: agonize
+[agonize:worry_over] verb · B2
+  gloss: to worry intensely for a long time about a decision or problem
+  definition: to worry for a long time about what choice to make
+  example: She agonized over which job offer to accept.
+  tr: endişelenmek   | alternatives: kaygılanmak
+  de: grübeln   | alternatives: sich quälen  <- CHECK
+
+## WORD: agony
+[agony:extreme_pain] noun · B2
+  gloss: very severe physical or emotional suffering
+  definition: very severe pain or suffering, either in the body or mind
+  example: He lay on the ground in agony after the fall.
+  tr: ıstırap   | alternatives: acı
+  de: Qual  <- CHECK
+
+## WORD: agree
+[agree:share_opinion] verb · A1
+  gloss: to have the same opinion as someone else
+  definition: to have the same idea as another person
+  example: I agree with you about the new school rules.
+  tr: aynı fikirde olmak   | alternatives: katılmak
+  de: zustimmen  <- CHECK
+[agree:say_yes] verb · A2
+  gloss: to say yes to a suggestion or request
+  definition: to say yes to what someone asks or suggests
+  example: She asked me to help, and I agreed at once.
+  tr: kabul etmek   | alternatives: onaylamak / razı olmak
+  de: zustimmen   | alternatives: einwilligen / ja sagen  <- CHECK
+
+## WORD: agreement
+[agreement:arrangement] noun · B1
+  gloss: an arrangement or decision that people accept together
+  definition: an arrangement that two or more people accept together
+  example: The two sides finally reached an agreement after long talks.
+  tr: anlaşma   | alternatives: uzlaşma / mutabakat
+  de: Vereinbarung   | alternatives: Einigung  <- CHECK
+[agreement:grammatical_agreement] noun · B2
+  gloss: in grammar, words changing form to match each other
+  definition: the matching of word forms in number, gender or person
+  example: In English, there is agreement between a singular subject and its verb.
+  tr: uyum
+  de: Kongruenz   | alternatives: Übereinstimmung  <- CHECK
+
+## WORD: agricultural
+[agricultural:farming_related] adjective · B1
+  gloss: connected with farming and growing crops or raising animals
+  definition: connected with producing food and keeping animals on farms
+  example: The region's agricultural exports increased after a good harvest.
+  tr: tarımsal
+  de: landwirtschaftlich  <- CHECK
+
+## WORD: agriculture
+[agriculture:farming] noun · B1
+  gloss: the practice or science of farming and growing crops
+  definition: the work of growing crops and raising animals for food
+  example: Agriculture is an important part of the local economy.
+  tr: tarım   | alternatives: ziraat
+  de: Landwirtschaft   | alternatives: Ackerbau  <- CHECK
+
+## WORD: ahead
+[ahead:in_front] adverb · A2
+  gloss: in or toward a position in front
+  definition: in or toward a position in front of someone or something
+  example: The finish line is just ahead of us now.
+  tr: ileride   | alternatives: önde
+  de: vorne   | alternatives: voraus  <- CHECK
+[ahead:into_the_future] adverb · A2
+  gloss: at a time in the future or from now on
+  definition: at a later time than now
+  example: We have a busy week ahead, so let’s plan today.
+  tr: gelecekte   | alternatives: ileride / önümüzde
+  de: künftig  <- CHECK
+[ahead:more_advanced] adverb · B1
+  gloss: further forward in progress or achievement than others
+  definition: further along in progress or success than other people
+  example: Our team is ahead in the league this season.
+  tr: önde   | alternatives: ileride
+  de: vorn   | alternatives: voraus  <- CHECK
+
+## WORD: aid
+[aid:help_support] noun · B1
+  gloss: help or support given to someone
+  definition: help or support that you give to someone
+  example: The charity sent aid to families after the flood.
+  tr: yardım   | alternatives: destek
+  de: Hilfe   | alternatives: Unterstützung  <- CHECK
+[aid:device_tool] noun · B2
+  gloss: a thing or device that helps you do something
+  definition: a tool or object that makes a task easier
+  example: She uses a visual aid during her presentation.
+  tr: yardımcı araç   | alternatives: araç
+  de: Hilfsmittel  <- CHECK
+
+## WORD: aim
+[aim:goal_purpose] noun · B1
+  gloss: something you want or hope to achieve; a purpose
+  definition: something you want to achieve or make happen
+  example: Our main aim is to finish the project by Friday.
+  tr: amaç   | alternatives: hedef / gaye
+  de: Ziel   | alternatives: Absicht  <- CHECK
+[aim:direct_toward] verb · B2
+  gloss: to point or direct something toward a target
+  definition: to point something in the direction of a person or object
+  example: She aimed the flashlight at the dark path.
+  tr: doğrultmak   | alternatives: yöneltmek
+  de: richten   | alternatives: zielen  <- CHECK
+[aim:intend] verb · B2
+  gloss: to plan or try to achieve something
+  definition: to plan or try to achieve something
+  example: We aim to finish the project before the end of June.
+  tr: amaçlamak   | alternatives: hedeflemek / niyet etmek
+  de: beabsichtigen   | alternatives: anstreben  <- CHECK
+
+## WORD: air
+[air:atmosphere] noun · A2
+  gloss: the mixture of gases around the earth that we breathe
+  definition: the mixture of gases around the earth that we breathe
+  example: Open the window and let some fresh air in.
+  tr: hava
+  de: Luft  <- CHECK
+
+## WORD: aircraft
+[aircraft:flying_vehicle] noun · B2
+  gloss: a vehicle that can fly, such as a plane or helicopter
+  definition: a vehicle that can fly, such as a plane or helicopter
+  example: The aircraft landed safely despite the strong wind.
+  tr: hava aracı   | alternatives: hava taşıtı / uçak
+  de: Luftfahrzeug   | alternatives: Flugzeug  <- CHECK
+
+## WORD: aircrew
+[aircrew:flight_personnel] noun · B2
+  gloss: the people who work on an aircraft during a flight
+  definition: the people who work on a plane during a flight
+  example: The aircrew welcomed passengers as they boarded the plane.
+  tr: uçak mürettebatı   | alternatives: uçuş ekibi
+  de: Flugbesatzung   | alternatives: Flugzeugbesatzung / Besatzung  <- CHECK
+
+## WORD: airline
+[airline:air_transport_company] noun · A2
+  gloss: a company that carries passengers by plane
+  definition: a company that takes people to places in planes
+  example: We booked our holiday flights with a small airline.
+  tr: hava yolu şirketi   | alternatives: hava yolu
+  de: Fluggesellschaft  <- CHECK
+
+## WORD: airplane
+[airplane:aircraft] noun · A1
+  gloss: a vehicle with wings and engines that flies in the sky
+  definition: a large flying machine with wings and engines
+  example: We took an airplane to visit my grandparents.
+  tr: uçak
+  de: Flugzeug  <- CHECK
+
+## WORD: airport
+[airport:aviation_facility] noun · A1
+  gloss: a place where aircraft take off and land, with terminals
+  definition: a place where planes arrive and leave, with buildings for travelers
+  example: We arrived at the airport two hours before our flight.
+  tr: havaalanı   | alternatives: havalimanı
+  de: Flughafen  <- CHECK
+
+## WORD: aisle
+[aisle:passage_between_rows] noun · A2
+  gloss: a passage between rows of seats, shelves, or other objects
+  definition: a narrow path between rows of seats or shelves
+  example: She walked down the aisle to find her seat.
+  tr: koridor   | alternatives: geçit
+  de: Gang  <- CHECK
+
+## WORD: alarm
+[alarm:warning_device] noun · A2
+  gloss: a device or sound that warns of danger or wakes you
+  definition: a sound or machine that warns people about danger or wakes them
+  example: The alarm rang, so we left the building quickly.
+  tr: alarm
+  de: Alarm   | alternatives: Alarmanlage / Wecker  <- CHECK
+[alarm:fear] noun · B1
+  gloss: a feeling of fear or worry about possible danger
+  definition: a feeling of fear or worry about possible danger
+  example: She jumped up in alarm when she heard the strange noise.
+  tr: korku   | alternatives: endişe / telaş
+  de: Beunruhigung   | alternatives: Angst / Schreck  <- CHECK
+[alarm:make_anxious] verb · B1
+  gloss: to make someone feel worried or frightened about danger
+  definition: to make someone feel worried or afraid
+  example: The strange noise at night alarmed everyone in the house.
+  tr: endişelendirmek   | alternatives: korkutmak
+  de: beunruhigen  <- CHECK
+
+## WORD: album
+[album:music_release] noun · A1
+  gloss: a collection of songs released together as a record or CD
+  definition: a set of songs sold together on a record or disc
+  example: Their new album has twelve songs on it.
+  tr: albüm
+  de: Album  <- CHECK
+
+## WORD: alcohol
+[alcohol:alcoholic_drink] noun · B1
+  gloss: a drink such as beer, wine, or whisky that can make people drunk
+  definition: a drink that can make people feel drunk
+  example: The restaurant serves alcohol with dinner.
+  tr: alkol   | alternatives: alkollü içki / içki
+  de: Alkohol   | alternatives: alkoholisches Getränk  <- CHECK
+
+## WORD: alcoholic
+[alcoholic:containing_alcohol] adjective · B1
+  gloss: containing alcohol, especially describing drinks such as beer or wine
+  definition: containing a substance found in drinks like beer and wine
+  example: They served alcoholic drinks at the wedding reception.
+  tr: alkollü
+  de: alkoholisch  <- CHECK
+[alcoholic:dependent_on_alcohol] adjective · B2
+  gloss: unable to control drinking because of dependence on alcohol
+  definition: not able to stop drinking beer, wine, or other strong drinks
+  example: The clinic offers support to alcoholic patients and their families.
+  tr: alkol bağımlısı   | alternatives: alkolik
+  de: alkoholabhängig   | alternatives: alkoholkrank  <- CHECK
+
+## WORD: alcoholism
+[alcoholism:alcoholism] noun · B2
+  gloss: a condition involving dependence on alcohol
+  definition: a serious condition involving dependence on beer, wine, or spirits
+  example: He sought help for his alcoholism before it ruined his health.
+  tr: alkolizm   | alternatives: alkol bağımlılığı
+  de: Alkoholismus   | alternatives: Alkoholabhängigkeit  <- CHECK
+
+## WORD: alert
+[alert:warn] verb · B2
+  gloss: to warn someone about a danger or problem
+  definition: to warn someone about a possible danger or problem
+  example: The guards alerted the residents before the storm arrived.
+  tr: uyarmak   | alternatives: ikaz etmek / haber vermek
+  de: warnen   | alternatives: alarmieren  <- CHECK
+
+## WORD: alga
+[alga:alga] noun · C1
+  gloss: a simple plant-like organism that usually lives in water
+  definition: a simple living thing, like a plant, that usually grows in water
+  example: A single alga was visible beneath the microscope.
+  tr: alg   | alternatives: yosun
+  de: Alge  <- CHECK
+
+## WORD: algebra
+[algebra:branch_of_mathematics] noun · B1
+  gloss: a type of mathematics that uses letters to represent numbers
+  definition: a type of mathematics that uses letters in place of numbers
+  example: I need help with my algebra homework tonight.
+  tr: cebir
+  de: Algebra  <- CHECK
+
+## WORD: algorithm
+[algorithm:problem_solving_procedure] noun · C1
+  gloss: an ordered set of steps for solving a problem or performing a task
+  definition: a fixed set of steps used to solve a problem
+  example: The search engine uses a complex algorithm to rank results.
+  tr: algoritma
+  de: Algorithmus  <- CHECK
+
+## WORD: alien
+[alien:extraterrestrial] noun · B1
+  gloss: a being from another planet
+  definition: a living being that comes from a planet other than Earth
+  example: The film shows an alien landing near a quiet farm.
+  tr: uzaylı
+  de: Außerirdischer   | alternatives: Alien  <- CHECK
+[alien:foreigner] noun · C1
+  gloss: a person from another country who is not a citizen
+  definition: a person living in a country whose citizenship they do not have
+  example: The new law changed how aliens could apply for work permits.
+  tr: yabancı
+  de: Ausländer  <- CHECK
+[alien:unfamiliar] adjective · B2
+  gloss: strange or unfamiliar, often from another place
+  definition: strange and not familiar, as if from a different place
+  example: The customs here felt alien to me at first.
+  tr: yabancı   | alternatives: alışılmadık
+  de: fremd  <- CHECK
+
+## WORD: align
+[align:bring_into_line] verb · B2
+  gloss: to arrange things in a straight line or correct position
+  definition: to move objects into a straight row or the right position
+  example: Please align the chairs before the guests arrive.
+  tr: hizalamak   | alternatives: hizaya getirmek / sıralamak
+  de: ausrichten  <- CHECK
+[align:make_consistent] verb · C1
+  gloss: to make plans, actions, or beliefs agree with or support something
+  definition: to make plans, actions, or beliefs agree with a particular goal or principle
+  example: The team revised its schedule to align with the new strategy.
+  tr: uyumlu hale getirmek   | alternatives: uyum sağlamak
+  de: abstimmen   | alternatives: angleichen  <- CHECK
+[align:support_side] verb · C1
+  gloss: to support a group or country in a disagreement
+  definition: to choose and support one group or country in a dispute
+  example: When the vote came, she aligned with the smaller group.
+  tr: tarafını tutmak   | alternatives: yanında yer almak / desteklemek
+  de: sich anschließen  <- CHECK
+
+## WORD: alike
+[alike:similar] adjective · B1
+  gloss: very similar to each other or to something else
+  definition: very similar to each other or to another thing
+  example: The two designs are alike, but one costs less.
+  tr: benzer   | alternatives: aynı
+  de: ähnlich   | alternatives: gleich  <- CHECK
+[alike:in_the_same_way] adverb · B1
+  gloss: in the same way; equally
+  definition: in an equal way, with no difference in how something is done
+  example: She treats all her students alike.
+  tr: aynı şekilde   | alternatives: aynı biçimde
+  de: gleich   | alternatives: gleichermaßen  <- CHECK
+
+## WORD: alive
+[alive:living] adjective · A2
+  gloss: living; not dead
+  definition: not dead and still able to grow or breathe
+  example: The old tree is still alive after the cold winter.
+  tr: canlı   | alternatives: hayatta / diri
+  de: lebendig   | alternatives: am Leben  <- CHECK
+
+## WORD: all
+[all:whole_amount] determiner · A1
+  gloss: every person or thing in a group, or the whole amount
+  definition: every one of a group, or the complete amount of something
+  example: All my friends came to the party last night.
+  tr: bütün   | alternatives: tüm
+  de: alle  <- CHECK
+[all:everything] pronoun · A1
+  gloss: everything or everyone; the whole thing
+  definition: everyone and everything in a group
+  example: All are welcome to join us for lunch.
+  tr: herkes   | alternatives: hepsi
+  de: alle  <- CHECK
+[all:completely] adverb · A2
+  gloss: completely or to the greatest degree
+  definition: completely, or as much as possible
+  example: I was all alone at home last night.
+  tr: tamamen
+  de: ganz   | alternatives: völlig  <- CHECK
+
+## WORD: allegation
+[allegation:unproven_claim] noun · B2
+  gloss: a statement saying someone did something wrong, not yet proved
+  definition: a claim that someone has done something wrong, but that has not been proved
+  example: The newspaper reported an allegation against the company.
+  tr: iddia   | alternatives: suçlama
+  de: Vorwurf   | alternatives: Behauptung  <- CHECK
+
+## WORD: allege
+[allege:claim_without_proof] verb · C1
+  gloss: to say something is true without giving proof
+  definition: to state that something is true without providing evidence
+  example: The report alleges that the company hid the losses.
+  tr: iddia etmek   | alternatives: öne sürmek
+  de: behaupten   | alternatives: unterstellen  <- CHECK
+
+## WORD: allegedly
+[allegedly:reportedly] adverb · C1
+  gloss: according to what people say, but not proved
+  definition: according to what people say, though it is not proved
+  example: The company allegedly paid large sums to local officials.
+  tr: iddiaya göre   | alternatives: iddia edildiğine göre / güya
+  de: angeblich   | alternatives: mutmaßlich  <- CHECK
+
+## WORD: allergic
+[allergic:allergic_to_substance] adjective · B1
+  gloss: having an immune reaction to a particular substance
+  definition: when your body reacts badly to a particular substance
+  example: I'm allergic to peanuts, so I check every food label.
+  tr: alerjik
+  de: allergisch  <- CHECK
+[allergic:strong_dislike] adjective · B2
+  gloss: having a strong dislike of something
+  definition: having a strong dislike of something
+  example: My father is allergic to any kind of change.
+  tr: tahammül edemeyen   | alternatives: nefret eden / hoşlanmayan
+  de: allergisch  <- CHECK
+
+## WORD: allergy
+[allergy:medical_reaction] noun · B1
+  gloss: a harmful physical reaction to a substance that is normally harmless
+  definition: a health problem caused by something that is usually safe for most people
+  example: Please check the menu because I have an allergy to nuts.
+  tr: alerji
+  de: Allergie  <- CHECK
+[allergy:strong_dislike] noun · B2
+  gloss: a strong dislike of something
+  definition: a very strong feeling of dislike for something
+  example: He has an allergy to paperwork, so he avoids office jobs.
+  tr: antipati   | alternatives: nefret
+  de: Abneigung   | alternatives: Aversion  <- CHECK
+
+## WORD: alleviate
+[alleviate:reduce_pain] verb · C1
+  gloss: to make pain, suffering or a problem less severe
+  definition: to make pain or suffering feel less strong
+  example: The doctor prescribed a cream to alleviate the pain.
+  tr: hafifletmek   | alternatives: azaltmak / dindirmek
+  de: lindern   | alternatives: mildern  <- CHECK
+
+## WORD: alley
+[alley:narrow_street] noun · B1
+  gloss: a narrow street between or behind buildings
+  definition: a narrow road between buildings, often with little traffic
+  example: We found a quiet café at the end of the alley.
+  tr: ara sokak   | alternatives: sokak / dar sokak
+  de: Gasse   | alternatives: Seitengasse  <- CHECK
+
+## WORD: alliance
+[alliance:formal_agreement] noun · B2
+  gloss: a formal agreement between countries or groups to work together
+  definition: an official agreement between countries or groups to work together
+  example: The two nations signed an alliance after months of talks.
+  tr: ittifak   | alternatives: anlaşma
+  de: Bündnis   | alternatives: Allianz  <- CHECK
+[alliance:union_of_groups] noun · B2
+  gloss: a group of people or organizations joined for a shared purpose
+  definition: a group of people or organizations working together toward the same goal
+  example: The local alliance organized a food drive before winter.
+  tr: birlik   | alternatives: ittifak
+  de: Bündnis   | alternatives: Allianz / Zusammenschluss  <- CHECK
+
+## WORD: allocate
+[allocate:distribute_resources] verb · C1
+  gloss: to give money, time or resources for a particular purpose
+  definition: to officially give money or time for a specific purpose
+  example: The school allocated extra funds for new computers this year.
+  tr: ayırmak   | alternatives: tahsis etmek
+  de: bereitstellen   | alternatives: zuteilen / zuweisen  <- CHECK
+
+## WORD: allow
+[allow:permit] verb · A2
+  gloss: to let someone do something or give permission
+  definition: to let someone do something or say yes to it
+  example: My parents allow me to stay up late on Fridays.
+  tr: izin vermek   | alternatives: müsaade etmek
+  de: erlauben   | alternatives: gestatten  <- CHECK
+[allow:make_possible] verb · B1
+  gloss: to make something possible or provide a particular amount of time or money
+  definition: to make something possible or provide enough time or money
+  example: The extra hour allows us to finish the report.
+  tr: sağlamak   | alternatives: olanak tanımak
+  de: ermöglichen   | alternatives: erlauben  <- CHECK
+
+## WORD: allowance
+[allowance:pocket_money] noun · A2
+  gloss: money given regularly, especially to a child by parents
+  definition: money a parent gives a child each week or month
+  example: I save part of my allowance to buy video games.
+  tr: harçlık
+  de: Taschengeld  <- CHECK
+[allowance:permitted_amount] noun · B1
+  gloss: an amount of something you are allowed to have or use
+  definition: an amount of something you are permitted to have or use
+  example: The airline sets a strict allowance for each passenger's luggage.
+  tr: limit   | alternatives: hak / kota
+  de: zulässige Menge   | alternatives: Freimenge / erlaubte Menge  <- CHECK
+
+## WORD: alloy
+[alloy:metal_mixture] noun · C1
+  gloss: a metal made by mixing two or more metals
+  definition: a metal produced by combining two or more metals together
+  example: This alloy is stronger and lighter than pure iron.
+  tr: alaşım
+  de: Legierung  <- CHECK
+
+## WORD: allude
+[allude:refer_indirectly] verb · C1
+  gloss: to mention something indirectly without saying it clearly
+  definition: to hint at something without saying it directly
+  example: She alluded to the problem without naming anyone involved.
+  tr: üstü kapalı değinmek   | alternatives: ima etmek
+  de: anspielen   | alternatives: andeuten  <- CHECK
+
+## WORD: ally
+[ally:supporting_country] noun · B2
+  gloss: a country that supports and helps another in a war
+  definition: a country that supports and helps another country during a war
+  example: The two nations became allies during the long war.
+  tr: müttefik
+  de: Verbündeter   | alternatives: Alliierter  <- CHECK
+
+## WORD: almond
+[almond:nut] noun · A2
+  gloss: an oval nut with a hard shell and a sweet taste
+  definition: a small oval nut with a hard shell and a sweet taste
+  example: She put a few almonds in the cake before baking it.
+  tr: badem
+  de: Mandel  <- CHECK
+[almond:tree] noun · B2
+  gloss: the tree that produces almonds
+  definition: a tree with pink flowers that produces a sweet oval nut
+  example: The farmer planted several almond trees along the road.
+  tr: badem ağacı   | alternatives: badem
+  de: Mandelbaum  <- CHECK
+[almond:almond_flavored] adjective · B2
+  gloss: having the taste or ingredients of almonds
+  definition: having the taste of a small sweet nut, or made with it
+  example: She ordered almond ice cream instead of chocolate.
+  tr: bademli
+  de: Mandel-  <- CHECK
+
+## WORD: almost
+[almost:nearly] adverb · A1
+  gloss: not completely, but very nearly
+  definition: very close to being or happening, but not fully
+  example: I almost missed the bus this morning.
+  tr: neredeyse   | alternatives: az kalsın / hemen hemen
+  de: fast   | alternatives: beinahe / nahezu  <- CHECK
+
+## WORD: alone
+[alone:without_others] adverb · A1
+  gloss: without other people present or involved, or without anyone’s help
+  definition: without another person with you or helping you
+  example: She traveled alone for the first time.
+  tr: yalnız   | alternatives: tek başına
+  de: allein  <- CHECK
+[alone:only_one] adjective · B1
+  gloss: involving only this person or thing
+  definition: being the only one involved in something
+  example: She was alone in knowing the truth about the plan.
+  tr: tek   | alternatives: yalnız
+  de: allein   | alternatives: einzig  <- CHECK
+
+## WORD: along
+[along:forward_along_path] adverb · A1
+  gloss: moving forward in the direction of a road, path, line, or edge
+  definition: forward on a road or path
+  example: We walked along until we reached the old bridge.
+  tr: ileri doğru
+  de: weiter   | alternatives: vorwärts  <- CHECK
+[along:beside_along_length] preposition · A2
+  gloss: beside something, following its length
+  definition: next to the side of something, following it from one end to the other
+  example: We walked along the river after lunch.
+  tr: boyunca
+  de: entlang  <- CHECK
+
+## WORD: alongside
+[alongside:next_to] preposition · B2
+  gloss: next to or at the side of something
+  definition: next to or at the side of something
+  example: She parked her car alongside the river.
+  tr: yanında
+  de: neben   | alternatives: entlang  <- CHECK
+[alongside:together_with] preposition · B2
+  gloss: together with someone or something else
+  definition: together with another person or thing
+  example: She worked alongside her colleagues on the new project.
+  tr: birlikte   | alternatives: ile birlikte
+  de: zusammen mit   | alternatives: gemeinsam mit  <- CHECK
+
+## WORD: aloud
+[aloud:audibly] adverb · B1
+  gloss: using the voice so that others can hear
+  definition: in a way that other people can hear
+  example: Please read the instructions aloud before we begin.
+  tr: sesli   | alternatives: sesli olarak / yüksek sesle
+  de: laut   | alternatives: hörbar  <- CHECK
+
+## WORD: alpha
+[alpha:first_letter] noun · C1
+  gloss: the first letter of the Greek alphabet
+  definition: the first character in the Greek writing system
+  example: In Greek, alpha comes before beta.
+  tr: alfa
+  de: Alpha  <- CHECK
+[alpha:dominant_leader] adjective · C1
+  gloss: most important or dominant in a group
+  definition: having the most power or importance in a group
+  example: The alpha wolf always eats first in the pack.
+  tr: baskın   | alternatives: alfa / lider
+  de: dominant   | alternatives: führend  <- CHECK
+
+## WORD: alphabet
+[alphabet:letters_of_language] noun · A1
+  gloss: the set of letters used to write a language
+  definition: the set of letters used to write a language
+  example: We learned the alphabet in our first English class.
+  tr: alfabe
+  de: Alphabet  <- CHECK
+
+## WORD: alphabetical
+[alphabetical:letter_order] adjective · B2
+  gloss: arranged in the order of the letters of the alphabet
+  definition: arranged in the usual order of written letters, from A to Z
+  example: Please put these files in alphabetical order by last name.
+  tr: alfabetik
+  de: alphabetisch  <- CHECK
+
+## WORD: already
+[already:before_now] adverb · A1
+  gloss: before now or before a particular time
+  definition: before now or before a certain time
+  example: She was already at home when I called.
+  tr: çoktan   | alternatives: zaten / şimdiden
+  de: schon   | alternatives: bereits  <- CHECK
+
+## WORD: alright
+[alright:acceptable_okay] adjective · A2
+  gloss: good enough or acceptable; not bad
+  definition: good enough or acceptable, not bad
+  example: Is it alright if I open the window?
+  tr: uygun   | alternatives: olur
+  de: in Ordnung   | alternatives: okay  <- CHECK
+[alright:safe_unharmed] adjective · A2
+  gloss: safe or not hurt after a situation
+  definition: not hurt or in danger after something difficult
+  example: After the storm, everyone was alright.
+  tr: iyi   | alternatives: sağ salim
+  de: unversehrt   | alternatives: wohlauf / unverletzt / wohlbehalten  <- CHECK
+[alright:expression_agreement] adverb · A2
+  gloss: used to agree or to say yes
+  definition: used to say yes or that you agree
+  example: Alright, I will help you with your homework.
+  tr: peki   | alternatives: tamam / olur
+  de: in Ordnung   | alternatives: okay  <- CHECK
+
+## WORD: also
+[also:in_addition] adverb · A1
+  gloss: in addition; as well as something else
+  definition: too; in addition to something already mentioned
+  example: I also want some water, please.
+  tr: ayrıca   | alternatives: de
+  de: auch  <- CHECK
+
+## WORD: altar
+[altar:religious_altar] noun · B2
+  gloss: a raised structure used for religious ceremonies or offerings
+  definition: a raised place in a religious building where people perform ceremonies
+  example: The candles were placed on the altar before the evening service.
+  tr: sunak   | alternatives: mihrap
+  de: Altar  <- CHECK
+
+## WORD: alter
+[alter:change] verb · B2
+  gloss: to change something, or to become different
+  definition: to make something different or to become different
+  example: We had to alter our plans because of the storm.
+  tr: değiştirmek   | alternatives: değişmek
+  de: ändern   | alternatives: verändern  <- CHECK
+[alter:clothing] verb · B2
+  gloss: to make a piece of clothing fit better by sewing
+  definition: to sew a garment differently so it fits someone better
+  example: The tailor can alter these trousers before the wedding.
+  tr: düzeltmek   | alternatives: daraltmak / tadil etmek
+  de: ändern   | alternatives: abändern  <- CHECK
+
+## WORD: alteration
+[alteration:change] noun · C1
+  gloss: a change made to something
+  definition: an adjustment made to the form or condition of something
+  example: The latest alteration has made the report easier to read.
+  tr: değişiklik   | alternatives: düzenleme
+  de: Änderung   | alternatives: Veränderung  <- CHECK
+
+## WORD: alternate
+[alternate:take_turns] verb · B2
+  gloss: to happen or come one after the other repeatedly
+  definition: to happen in a repeated pattern, with one thing followed by another
+  example: The sunny and rainy days alternate throughout the week.
+  tr: birbirini izlemek   | alternatives: sırayla gelmek / nöbetleşmek
+  de: abwechseln   | alternatives: wechseln  <- CHECK
+[alternate:every_other] adjective · B2
+  gloss: every second one in a series
+  definition: every second one in a series, skipping one each time
+  example: We have English lessons on alternate days, Monday and Wednesday.
+  tr: gün aşırı   | alternatives: iki günde bir
+  de: jeder zweite   | alternatives: jeden zweiten  <- CHECK
+[alternate:substitute] adjective · C1
+  gloss: available to replace someone or something else
+  definition: able to be used instead of another similar thing
+  example: We have an alternate plan if the weather turns bad.
+  tr: alternatif   | alternatives: yedek
+  de: alternativ   | alternatives: Ersatz  <- CHECK
+
+## WORD: alternative
+[alternative:other_option] noun · B1
+  gloss: one of two or more possible choices
+  definition: one of two or more possible choices
+  example: We can take the train or the bus as an alternative.
+  tr: seçenek   | alternatives: alternatif
+  de: Alternative   | alternatives: Möglichkeit / Wahl  <- CHECK
+[alternative:different_way] adjective · B1
+  gloss: different from the usual or main choice; available instead
+  definition: different from the usual choice and available to use instead
+  example: We took an alternative route to avoid the traffic.
+  tr: alternatif   | alternatives: başka
+  de: alternativ  <- CHECK
+
+## WORD: alternatively
+[alternatively:as_another_option] adverb · B2
+  gloss: used to introduce a second possibility or choice
+  definition: as a different choice or possibility
+  example: We could take the train; alternatively, we can drive.
+  tr: alternatif olarak   | alternatives: ya da
+  de: alternativ  <- CHECK
+
+## WORD: although
+[although:contrast_concession] conjunction · A2
+  gloss: despite the fact that; used to contrast two statements
+  definition: used to show one fact makes the other surprising
+  example: Although it was raining, we went for a walk.
+  tr: -e rağmen   | alternatives: gerçi / her ne kadar
+  de: obwohl  <- CHECK
+
+## WORD: altitude
+[altitude:height_above_sea] noun · B2
+  gloss: the height of a place or object above sea level
+  definition: the distance of a place above the level of the sea
+  example: The village sits at an altitude of two thousand meters.
+  tr: rakım
+  de: Höhe  <- CHECK
+
+## WORD: altogether
+[altogether:in_total] adverb · B1
+  gloss: in total; counting everything together
+  definition: counting everything together as a total amount
+  example: There were twenty people altogether at the party.
+  tr: toplam   | alternatives: toplamda
+  de: insgesamt   | alternatives: alles in allem  <- CHECK
+[altogether:completely] adverb · B1
+  gloss: completely or entirely
+  definition: completely or in every way
+  example: The trip was altogether too expensive for us.
+  tr: tamamen   | alternatives: tümüyle
+  de: völlig   | alternatives: ganz  <- CHECK
+
+## WORD: aluminum
+[aluminum:aluminum_metal] noun · B2
+  gloss: a light, silvery metal used to make many products
+  definition: a light, silver-colored metal used to make many products
+  example: The frame of my new bicycle is made of aluminum.
+  tr: alüminyum
+  de: Aluminium  <- CHECK
+
+## WORD: always
+[always:every_time] adverb · A1
+  gloss: at all times, on every occasion
+  definition: each time something happens
+  example: She always takes her umbrella when it rains.
+  tr: her zaman   | alternatives: hep
+  de: immer  <- CHECK
+
+## WORD: amateur
+[amateur:non_professional] noun · B1
+  gloss: a person who does an activity for pleasure, not for money
+  definition: a person who does an activity for enjoyment rather than as a job
+  example: Several amateurs entered the weekend photography contest.
+  tr: amatör
+  de: Amateur  <- CHECK
+[amateur:unskilled] adjective · B2
+  gloss: done without professional skill; not expert
+  definition: done without skill or training; not of expert quality
+  example: The amateur painter struggled to mix the colors correctly.
+  tr: amatör   | alternatives: acemi
+  de: laienhaft   | alternatives: unprofessionell  <- CHECK
+
+## WORD: amaze
+[amaze:surprise_greatly] verb · B2
+  gloss: to surprise someone very much
+  definition: to make someone feel strong wonder or admiration
+  example: The tiny robot amazed everyone at the science fair.
+  tr: şaşırtmak   | alternatives: hayrete düşürmek / hayran bırakmak
+  de: verblüffen  <- CHECK
+
+## WORD: amazed
+[amazed:very_surprised] adjective · B1
+  gloss: feeling great surprise or wonder
+  definition: feeling very surprised about something
+  example: We were amazed by the beautiful view from the hill.
+  tr: şaşırmış   | alternatives: hayretler içinde
+  de: erstaunt   | alternatives: verblüfft / überrascht  <- CHECK
+
+## WORD: amazement
+[amazement:great_surprise] noun · B2
+  gloss: a feeling of great surprise and wonder
+  definition: a strong feeling of surprise and wonder
+  example: She stared at the huge waterfall in complete amazement.
+  tr: hayret   | alternatives: şaşkınlık / hayranlık
+  de: Erstaunen  <- CHECK
+
+## WORD: amazing
+[amazing:very_surprising] adjective · B1
+  gloss: extremely surprising or impressive
+  definition: so surprising or impressive that it is hard to believe
+  example: The view from the top of the mountain was amazing.
+  tr: şaşırtıcı   | alternatives: hayret verici / inanılmaz
+  de: erstaunlich   | alternatives: atemberaubend / beeindruckend  <- CHECK
+[amazing:very_good] adjective · B1
+  gloss: extremely good or enjoyable
+  definition: extremely good or enjoyable
+  example: We had an amazing time at the beach yesterday.
+  tr: harika
+  de: großartig   | alternatives: toll / fantastisch  <- CHECK
+
+## WORD: amazingly
+[amazingly:surprisingly] adverb · B2
+  gloss: in a way that is very surprising
+  definition: in a way that is hard to expect or believe
+  example: Amazingly, nobody noticed the power had gone out.
+  tr: şaşırtıcı biçimde   | alternatives: şaşırtıcı bir şekilde
+  de: erstaunlicherweise   | alternatives: überraschenderweise  <- CHECK
+[amazingly:extremely_well] adverb · B2
+  gloss: in an extremely good or impressive way
+  definition: in an exceptionally good or impressive way
+  example: The team worked amazingly well under pressure.
+  tr: müthiş   | alternatives: olağanüstü
+  de: hervorragend   | alternatives: ausgezeichnet  <- CHECK
+
+## WORD: ambassador
+[ambassador:diplomatic_representative] noun · B2
+  gloss: an official who represents a country in another country
+  definition: an official who speaks for their country in another nation
+  example: The ambassador met the president to discuss the new trade deal.
+  tr: büyükelçi   | alternatives: elçi
+  de: Botschafter   | alternatives: Gesandter  <- CHECK
+[ambassador:organizational_representative] noun · B2
+  gloss: a person who represents or promotes a group, cause, or organization
+  definition: a person who speaks for a group or organization
+  example: She became an ambassador for the charity after her visit.
+  tr: temsilci   | alternatives: elçi / sözcü
+  de: Botschafter   | alternatives: Botschafterin  <- CHECK
+
+## WORD: amber
+[amber:yellow_resin] noun · C1
+  gloss: hard yellowish fossilized tree resin used for jewellery or as a gemstone
+  definition: a hard, yellow substance from ancient trees, often made into jewelry
+  example: She wore an amber necklace to the evening event.
+  tr: kehribar   | alternatives: amber
+  de: Bernstein  <- CHECK
+[amber:yellow_colour] adjective · C1
+  gloss: yellowish-orange or brown in colour
+  definition: having a yellowish-orange or brown color, like honey or gold
+  example: The evening sky turned a deep amber color before sunset.
+  tr: kehribar rengi   | alternatives: kehribar
+  de: bernsteinfarben  <- CHECK
+
+## WORD: ambiguity
+[ambiguity:unclear_meaning] noun · B2
+  gloss: the state of having more than one possible meaning
+  definition: the state of having more than one possible meaning
+  example: The ambiguity in his answer confused everyone at the meeting.
+  tr: belirsizlik   | alternatives: muğlaklık
+  de: Mehrdeutigkeit   | alternatives: Doppeldeutigkeit  <- CHECK
+[ambiguity:uncertainty] noun · B2
+  gloss: the state of being unclear or not certain
+  definition: a situation in which people do not know what will happen
+  example: There was ambiguity about whether the launch would go ahead.
+  tr: belirsizlik
+  de: Ungewissheit   | alternatives: Unklarheit  <- CHECK
+
+## WORD: ambiguous
+[ambiguous:unclear_meaning] adjective · B2
+  gloss: having more than one possible meaning; not clear
+  definition: having more than one possible meaning, so not clear
+  example: His answer was ambiguous, so nobody knew what he meant.
+  tr: muğlak   | alternatives: belirsiz / iki anlamlı
+  de: mehrdeutig   | alternatives: unklar  <- CHECK
+
+## WORD: ambition
+[ambition:strong_desire_to_achieve] noun · A2
+  gloss: a strong desire to achieve success or reach an important goal
+  definition: a strong wish to succeed or do something important
+  example: His ambition pushed him to work late every night.
+  tr: hırs   | alternatives: tutku / azim
+  de: Ehrgeiz   | alternatives: Streben  <- CHECK
+[ambition:goal_or_aim] noun · B1
+  gloss: something important that someone hopes to achieve
+  definition: something important that you really want to achieve
+  example: Her ambition is to become a doctor and help sick children.
+  tr: hedef   | alternatives: amaç / ideal
+  de: Ziel  <- CHECK
+
+## WORD: ambitious
+[ambitious:goal_driven] adjective · B1
+  gloss: strongly wanting to succeed or achieve difficult goals
+  definition: wanting very much to succeed or reach a difficult goal
+  example: She is ambitious and hopes to lead the company one day.
+  tr: hırslı   | alternatives: azimli
+  de: ehrgeizig  <- CHECK
+[ambitious:demanding_plan] adjective · B2
+  gloss: difficult and requiring considerable effort or resources
+  definition: requiring a lot of time, money, or effort to complete
+  example: The city revealed an ambitious plan for new housing.
+  tr: iddialı
+  de: ehrgeizig   | alternatives: anspruchsvoll  <- CHECK
+
+## WORD: ambulance
+[ambulance:emergency_vehicle] noun · A2
+  gloss: a vehicle that takes sick or injured people to hospital
+  definition: a special vehicle that takes people needing urgent medical care to hospital
+  example: An ambulance arrived quickly after the road accident.
+  tr: ambulans
+  de: Krankenwagen   | alternatives: Rettungswagen  <- CHECK
+
+## WORD: ambush
+[ambush:surprise_attack] noun · C1
+  gloss: a sudden surprise attack from a hidden position
+  definition: a sudden attack by people hiding nearby
+  example: The soldiers feared an ambush along the narrow road.
+  tr: pusu
+  de: Hinterhalt   | alternatives: Überfall  <- CHECK
+[ambush:attack_from_hiding] verb · C1
+  gloss: to attack someone suddenly from a hidden place
+  definition: to attack someone suddenly from a hidden place
+  example: The soldiers waited in the trees to ambush the enemy patrol.
+  tr: pusuya düşürmek   | alternatives: pusu kurmak
+  de: überfallen  <- CHECK
+
+## WORD: amend
+[amend:amend_document] verb · C1
+  gloss: to change a document, law, or statement to improve or correct it
+  definition: to make changes to a written text or rule to improve or correct it
+  example: The committee voted to amend the policy before the next review.
+  tr: değiştirmek   | alternatives: düzeltmek / tadil etmek
+  de: ändern   | alternatives: abändern  <- CHECK
+
+## WORD: amendment
+[amendment:change_to_document] noun · C1
+  gloss: a change made to a law or official document
+  definition: an officially approved alteration to a law or written record
+  example: The committee voted on the amendment before the final reading.
+  tr: değişiklik   | alternatives: tadil
+  de: Änderung   | alternatives: Abänderung  <- CHECK
+
+## WORD: amid
+[amid:surrounded_by] preposition · C1
+  gloss: in the middle of or surrounded by something
+  definition: with something all around or close on every side
+  example: The cottage stood amid tall trees, hidden from the road.
+  tr: arasında   | alternatives: içinde
+  de: inmitten   | alternatives: umgeben von / zwischen  <- CHECK
+[amid:during] preposition · C1
+  gloss: while something is happening; during an event
+  definition: while an event or situation is taking place
+  example: The announcement came amid ongoing talks about the budget.
+  tr: sırasında   | alternatives: esnasında
+  de: während  <- CHECK
+
+## WORD: ammonia
+[ammonia:chemical_gas] noun · B2
+  gloss: a strong-smelling gas or liquid used in cleaning products
+  definition: a sharp-smelling gas or liquid used in some cleaning products
+  example: The cleaner contains ammonia, so open a window.
+  tr: amonyak
+  de: Ammoniak  <- CHECK
+
+## WORD: ammunition
+[ammunition:weapons_supply] noun · C1
+  gloss: bullets, shells, or other objects fired from a weapon
+  definition: objects such as bullets or shells that are fired from weapons
+  example: The soldiers carried extra ammunition in heavy boxes.
+  tr: cephane   | alternatives: mühimmat
+  de: Munition  <- CHECK
+[ammunition:supporting_material] noun · B2
+  gloss: facts or arguments used to support a position or criticize someone
+  definition: facts or arguments that help someone defend a view or attack another person's position
+  example: The report gave her ammunition during the budget debate.
+  tr: koz   | alternatives: dayanak
+  de: Munition   | alternatives: Argumente  <- CHECK
+
+## WORD: among
+[among:among_group] preposition · A2
+  gloss: in or surrounded by a group or collection, including as one of its members
+  definition: in the middle of a group of people or things
+  example: She found her keys among the papers on the desk.
+  tr: arasında
+  de: unter   | alternatives: zwischen  <- CHECK
+
+## WORD: amongst
+[amongst:in_the_middle_of] preposition · B2
+  gloss: surrounded by or in the middle of a group of people or things
+  definition: in the middle of or surrounded by a group
+  example: She felt calm amongst the tall trees of the forest.
+  tr: arasında   | alternatives: içinde
+  de: unter   | alternatives: mitten unter / inmitten / zwischen  <- CHECK
+
+## WORD: amount
+[amount:quantity] noun · B1
+  gloss: how much of something there is; a quantity
+  definition: how much there is of something
+  example: The amount of sugar in this cake is too high.
+  tr: miktar
+  de: Menge  <- CHECK
+[amount:total_sum] noun · B1
+  gloss: a total sum of money
+  definition: a total sum of money
+  example: She paid the full amount for the car yesterday.
+  tr: tutar   | alternatives: miktar / meblağ
+  de: Betrag   | alternatives: Summe  <- CHECK
+
+## WORD: ample
+[ample:more_than_enough] adjective · B2
+  gloss: more than enough; plenty of something
+  definition: enough, with some extra available
+  example: We had ample time to explore the old town.
+  tr: bol
+  de: reichlich   | alternatives: genügend / mehr als genug  <- CHECK
+[ample:large_in_size] adjective · B2
+  gloss: large in size or amount; spacious
+  definition: having a lot of space or being very large
+  example: The house has an ample kitchen with room for everyone.
+  tr: geniş   | alternatives: ferah / büyük
+  de: geräumig   | alternatives: groß  <- CHECK
+
+## WORD: amplifier
+[amplifier:audio_device] noun · B2
+  gloss: a device that makes sound or an electrical signal stronger
+  definition: a machine that makes music or voices louder
+  example: The guitarist plugged his instrument into the amplifier before the show.
+  tr: amfi   | alternatives: amplifikatör / yükselteç
+  de: Verstärker  <- CHECK
+
+## WORD: amplify
+[amplify:increase_volume] verb · B2
+  gloss: to make a sound louder
+  definition: to increase how loud a sound is
+  example: The technician amplified the singer's voice during the show.
+  tr: sesi yükseltmek   | alternatives: yükseltmek / güçlendirmek
+  de: verstärken   | alternatives: lauter machen  <- CHECK
+[amplify:make_stronger] verb · B2
+  gloss: to make something stronger or greater in effect
+  definition: to make an effect more powerful or noticeable
+  example: The new data may amplify concerns about safety.
+  tr: artırmak   | alternatives: güçlendirmek
+  de: verstärken   | alternatives: verschärfen  <- CHECK
+
+## WORD: amuse
+[amuse:entertain] verb · B2
+  gloss: to make someone laugh or keep them interested
+  definition: to make someone laugh or keep them interested
+  example: The funny story amused everyone at the dinner table.
+  tr: eğlendirmek
+  de: amüsieren   | alternatives: unterhalten  <- CHECK
+
+## WORD: amused
+[amused:finding_funny] adjective · A2
+  gloss: thinking something is funny and entertaining
+  definition: feeling happy because something is funny
+  example: She looked amused when the dog chased its tail.
+  tr: eğlenmiş
+  de: amüsiert   | alternatives: belustigt  <- CHECK
+
+## WORD: amusement
+[amusement:feeling_entertained] noun · A2
+  gloss: the feeling of finding something funny or entertaining
+  definition: the feeling you get when something is funny
+  example: She smiled with amusement at the silly joke.
+  tr: eğlenme   | alternatives: keyif
+  de: Belustigung   | alternatives: Vergnügen / Amüsement  <- CHECK
+[amusement:entertainment_activity] noun · B1
+  gloss: an activity or place that entertains people
+  definition: a place or activity that people enjoy for fun
+  example: The hotel offers plenty of amusements for young guests.
+  tr: eğlence
+  de: Unterhaltung  <- CHECK
+
+## WORD: amusing
+[amusing:funny_entertaining] adjective · B1
+  gloss: funny and entertaining; making you laugh or smile
+  definition: making people laugh or smile
+  example: The film was amusing, so we watched it again.
+  tr: eğlenceli   | alternatives: komik
+  de: amüsant   | alternatives: unterhaltsam / lustig  <- CHECK
+
+## WORD: analogy
+[analogy:comparison] noun · B2
+  gloss: a comparison between two things that are similar in some way
+  definition: a way of explaining something by showing how it is like another thing
+  example: He drew an analogy between the human brain and a computer.
+  tr: benzetme   | alternatives: analoji
+  de: Analogie   | alternatives: Vergleich  <- CHECK
+
+## WORD: analysis
+[analysis:detailed_examination] noun · B1
+  gloss: a careful study of something to understand or explain it
+  definition: a careful study of something to understand it better
+  example: Her analysis of the data showed a clear problem.
+  tr: analiz   | alternatives: inceleme / çözümleme
+  de: Analyse   | alternatives: Untersuchung  <- CHECK
+
+## WORD: analyst
+[analyst:expert_analyzer] noun · B2
+  gloss: a person whose job is to examine information in detail
+  definition: a person whose job is to study information carefully
+  example: The analyst studied the sales figures and wrote a report.
+  tr: analist
+  de: Analyst   | alternatives: Analytiker  <- CHECK
+
+## WORD: analytic
+[analytic:logical_breakdown] adjective · C1
+  gloss: examining things by separating them into their parts
+  definition: examining something by breaking it into its separate parts
+  example: Her analytic approach helped the team solve the complex problem.
+  tr: analitik   | alternatives: çözümleyici
+  de: analytisch  <- CHECK
+
+## WORD: analyze
+[analyze:examine_in_detail] verb · B1
+  gloss: to examine something carefully to understand it
+  definition: to study something closely to understand its parts or meaning
+  example: We need to analyze the survey results before Friday.
+  tr: incelemek   | alternatives: analiz etmek / çözümlemek
+  de: analysieren   | alternatives: untersuchen  <- CHECK
+
+## WORD: anatomy
+[anatomy:body_structure] noun · C1
+  gloss: the structure of the body and its parts
+  definition: the way a person's body is made up of different parts
+  example: The course covers anatomy before students begin clinical work.
+  tr: anatomi
+  de: Anatomie  <- CHECK
+[anatomy:detailed_analysis] noun · B2
+  gloss: the detailed structure or organization of something
+  definition: the way the parts of something are arranged and connected
+  example: The book explores the anatomy of a great mystery story.
+  tr: yapı   | alternatives: işleyiş
+  de: Aufbau   | alternatives: Struktur / Anatomie  <- CHECK
+
+## WORD: ancestor
+[ancestor:family_forebear] noun · B1
+  gloss: a person in your family who lived long ago
+  definition: a family member who lived many years before you were born
+  example: My ancestor came to this country over two hundred years ago.
+  tr: ata
+  de: Vorfahr  <- CHECK
+[ancestor:early_form_origin] noun · B2
+  gloss: an early form of something that later developed
+  definition: an earlier thing from which a later thing developed
+  example: This old engine was the ancestor of today's electric motors.
+  tr: ata   | alternatives: öncül / öncü
+  de: Vorläufer  <- CHECK
+
+## WORD: ancestry
+[ancestry:family_lineage] noun · C1
+  gloss: the family or ancestors a person comes from
+  definition: the people in earlier generations from whom someone is descended
+  example: She researched her ancestry after finding old letters in the attic.
+  tr: soy   | alternatives: köken
+  de: Abstammung   | alternatives: Herkunft  <- CHECK
+
+## WORD: anchor
+[anchor:heavy_object_for_boat] noun · B2
+  gloss: a heavy object dropped to keep a boat in place
+  definition: a heavy metal object lowered into water to stop a boat moving
+  example: The crew dropped the anchor before the storm arrived.
+  tr: çapa
+  de: Anker  <- CHECK
+[anchor:main_support] noun · B2
+  gloss: a person or thing that gives stability and support
+  definition: someone or something that gives you steady support in difficult times
+  example: Her family was the anchor that kept her steady during the crisis.
+  tr: dayanak   | alternatives: destek / güvence
+  de: Halt   | alternatives: Stütze / Anker  <- CHECK
+[anchor:tv_news_presenter] noun · B2
+  gloss: a person who presents a television news programme
+  definition: the person who introduces and reports the news on television
+  example: The anchor paused as breaking news appeared on screen.
+  tr: haber sunucusu   | alternatives: spiker
+  de: Nachrichtensprecher   | alternatives: Moderator  <- CHECK
+
+## WORD: anchorage
+[anchorage:place_to_anchor] noun · B2
+  gloss: a place where boats can drop anchor safely
+  definition: a safe place in the water where boats can stay still
+  example: The sailors found a quiet anchorage before the storm arrived.
+  tr: demirleme yeri   | alternatives: demirleme alanı / demir yeri
+  de: Ankerplatz  <- CHECK
+
+## WORD: anchorman
+[anchorman:tv_news_presenter] noun · B2
+  gloss: the main male presenter of a television news programme
+  definition: the main male person who reads the news on television
+  example: The anchorman introduced the report before the film was shown.
+  tr: haber sunucusu   | alternatives: ana haber sunucusu
+  de: Nachrichtensprecher  <- CHECK
+
+## WORD: anchorperson
+[anchorperson:news_presenter] noun · B2
+  gloss: a person who presents a television or radio news programme
+  definition: a person who introduces news stories on television or radio
+  example: The anchorperson reported the storm during the evening broadcast.
+  tr: haber sunucusu   | alternatives: spiker / sunucu
+  de: Nachrichtensprecher  <- CHECK
+
+## WORD: ancient
+[ancient:historical_past] adjective · A2
+  gloss: belonging to a time long ago in history
+  definition: from a time long ago in history
+  example: We visited an ancient temple during our school trip.
+  tr: antik   | alternatives: eski
+  de: antik  <- CHECK
+[ancient:extremely_old] adjective · B1
+  gloss: existing for a very long time
+  definition: having existed for an extremely long time
+  example: The ancient tree still gives shade to the village.
+  tr: çok eski   | alternatives: kadim
+  de: uralt   | alternatives: sehr alt  <- CHECK
+
+## WORD: and
+[and:joining_words] conjunction · A1
+  gloss: joins words, phrases, or clauses to add information
+  definition: used to join two words or ideas together
+  example: I like tea and coffee in the morning.
+  tr: ve
+  de: und  <- CHECK
+
+## WORD: angel
+[angel:heavenly_being] noun · A2
+  gloss: a spiritual being that serves God and lives in heaven
+  definition: a spirit from heaven that serves God
+  example: She prayed and believed an angel was watching over her.
+  tr: melek
+  de: Engel  <- CHECK
+
+## WORD: anger
+[anger:anger] noun · B1
+  gloss: a strong feeling of displeasure or annoyance, often caused by unfairness
+  definition: a strong feeling you have when something seems unfair or upsetting
+  example: He struggled to hide his anger during the meeting.
+  tr: öfke   | alternatives: kızgınlık / sinir
+  de: Wut   | alternatives: Ärger  <- CHECK
+
+## WORD: angle
+[angle:geometry_shape] noun · B1
+  gloss: the space between two lines that meet, measured in degrees
+  definition: the space between two lines that meet, measured in degrees
+  example: The angle between the two walls is exactly ninety degrees.
+  tr: açı
+  de: Winkel  <- CHECK
+[angle:point_of_view] noun · B2
+  gloss: a way of considering or presenting a situation
+  definition: a particular way of thinking about or presenting a situation
+  example: The article takes a fresh angle on city transport.
+  tr: bakış açısı
+  de: Blickwinkel   | alternatives: Perspektive  <- CHECK
+
+## WORD: angrily
+[angrily:in_angry_manner] adverb · A2
+  gloss: in a way that shows strong anger
+  definition: in a way that shows you feel very mad
+  example: He angrily closed the door and walked away.
+  tr: öfkeyle   | alternatives: öfkeli bir şekilde / sinirle
+  de: wütend   | alternatives: zornig  <- CHECK
+
+## WORD: angry
+[angry:feeling_anger] adjective · A1
+  gloss: feeling strong displeasure or hostility
+  definition: feeling very upset or annoyed about something
+  example: She was angry with her brother for breaking her toy.
+  tr: kızgın   | alternatives: öfkeli / sinirli
+  de: wütend   | alternatives: verärgert / zornig  <- CHECK
+
+## WORD: anguish
+[anguish:severe_mental_suffering] noun · B2
+  gloss: very strong feeling of pain and unhappiness
+  definition: very strong feeling of pain and unhappiness
+  example: She cried out in anguish when she heard the terrible news.
+  tr: ıstırap   | alternatives: acı
+  de: Qual  <- CHECK
+
+## WORD: animal
+[animal:living_creature] noun · A1
+  gloss: a living thing that can move and feel, not a plant
+  definition: a living thing that can move and feel, like a dog
+  example: The cat is a small animal with soft fur.
+  tr: hayvan
+  de: Tier  <- CHECK
+
+## WORD: animate
+[animate:bring_to_life] verb · B2
+  gloss: to give life or movement to something
+  definition: to give life or movement to something
+  example: The artist's brush seemed to animate the painted figure.
+  tr: canlandırmak   | alternatives: hayat vermek
+  de: beleben   | alternatives: zum Leben erwecken  <- CHECK
+[animate:living] adjective · C1
+  gloss: alive, rather than nonliving
+  definition: having life; not dead or without life
+  example: The children learned that plants are animate things.
+  tr: canlı
+  de: lebendig   | alternatives: lebend / belebt  <- CHECK
+
+## WORD: animated
+[animated:lively] adjective · B1
+  gloss: full of energy, excitement, or activity
+  definition: full of energy and excitement
+  example: The children became animated when they talked about the trip.
+  tr: canlı   | alternatives: hareketli
+  de: lebhaft   | alternatives: angeregt  <- CHECK
+[animated:animated_images] adjective · B1
+  gloss: made using moving drawings or computer-generated images
+  definition: showing moving pictures made by computer or by hand
+  example: The children watched an animated film about a talking fish.
+  tr: animasyonlu   | alternatives: animasyon / çizgi film
+  de: animiert  <- CHECK
+
+## WORD: animation
+[animation:cartoon_films] noun · B1
+  gloss: the making of moving cartoons and films
+  definition: the art of making cartoons and films with moving pictures
+  example: The studio spent two years working on the animation for that film.
+  tr: animasyon
+  de: Animation  <- CHECK
+[animation:liveliness] noun · B2
+  gloss: energy and excitement in a person or place
+  definition: a quality of showing excitement and energy through behavior
+  example: Her animation made the otherwise quiet meeting enjoyable.
+  tr: canlılık   | alternatives: enerji
+  de: Lebhaftigkeit  <- CHECK
+
+## WORD: anime
+[anime:japanese_animation] noun · B2
+  gloss: Japanese style of animated films and TV shows
+  definition: a style of cartoon films and shows made in Japan
+  example: My brother watches anime every evening after dinner.
+  tr: anime
+  de: Anime  <- CHECK
+
+## WORD: ankle
+[ankle:body_joint] noun · A2
+  gloss: the joint between the foot and the leg
+  definition: the joint that connects your foot to your leg
+  example: She hurt her ankle while playing basketball yesterday.
+  tr: ayak bileği
+  de: Knöchel  <- CHECK
+
+## WORD: anniversary
+[anniversary:yearly_commemoration] noun · A2
+  gloss: a date remembered each year because of an event in the past
+  definition: a date that marks an important event from an earlier year
+  example: We booked a table to celebrate our wedding anniversary.
+  tr: yıl dönümü
+  de: Jahrestag   | alternatives: Jubiläum  <- CHECK
+
+## WORD: announce
+[announce:make_known_publicly] verb · B1
+  gloss: to tell people about something officially or publicly
+  definition: to tell people officially about something that is happening or has happened
+  example: The school will announce the winners after lunch.
+  tr: duyurmak   | alternatives: ilan etmek
+  de: bekannt geben   | alternatives: ankündigen / verkünden  <- CHECK
+[announce:introduce_broadcast] verb · B2
+  gloss: to introduce a speaker or programme on radio or TV
+  definition: to introduce a person or show on radio or television
+  example: The host will announce the next guest after the break.
+  tr: sunmak   | alternatives: takdim etmek / anons etmek
+  de: ansagen   | alternatives: ankündigen / vorstellen  <- CHECK
+
+## WORD: announcement
+[announcement:public_statement] noun · B1
+  gloss: a spoken or written statement giving people important information
+  definition: a spoken or written statement giving people important information
+  example: The school made an announcement about the new timetable.
+  tr: duyuru   | alternatives: açıklama
+  de: Bekanntmachung   | alternatives: Ankündigung / Mitteilung  <- CHECK
+
+## WORD: announcer
+[announcer:broadcast_presenter] noun · B1
+  gloss: a person who introduces programmes on radio or television
+  definition: a person who introduces shows on radio or television
+  example: The announcer welcomed listeners before the evening news began.
+  tr: sunucu   | alternatives: spiker
+  de: Moderator   | alternatives: Ansager / Sprecher  <- CHECK
+[announcer:public_speaker] noun · B2
+  gloss: a person who makes announcements over a loudspeaker in public places
+  definition: someone who tells people information through a loudspeaker in public places
+  example: The announcer told passengers that the next train was delayed.
+  tr: anonsçu   | alternatives: anons görevlisi
+  de: Ansager  <- CHECK
+
+## WORD: annoy
+[annoy:make_someone_angry] verb · A2
+  gloss: to make someone feel slightly angry or irritated
+  definition: to make someone feel a little angry or bothered
+  example: Loud music at night annoys my neighbors.
+  tr: sinirlendirmek   | alternatives: rahatsız etmek / canını sıkmak
+  de: ärgern   | alternatives: verärgern  <- CHECK
+
+## WORD: annoyance
+[annoyance:feeling_irritated] noun · B1
+  gloss: the feeling of being slightly angry or bothered
+  definition: a feeling of being slightly angry or troubled
+  example: She showed her annoyance when the train was late.
+  tr: rahatsızlık   | alternatives: kızgınlık / can sıkıntısı
+  de: Verärgerung   | alternatives: Ärger / Genervtheit  <- CHECK
+[annoyance:cause_of_irritation] noun · B1
+  gloss: a person or thing that causes irritation or inconvenience
+  definition: a person or thing that bothers you or makes a task harder
+  example: The broken printer is a real annoyance during busy mornings.
+  tr: can sıkıcı şey   | alternatives: baş belası
+  de: Ärgernis   | alternatives: Plage / Störfaktor  <- CHECK
+
+## WORD: annoyed
+[annoyed:irritated] adjective · B1
+  gloss: slightly angry or impatient because of something
+  definition: feeling slightly angry or impatient about something
+  example: She was annoyed when her train arrived late again.
+  tr: sinirli   | alternatives: rahatsız / kızgın
+  de: verärgert   | alternatives: genervt  <- CHECK
+
+## WORD: annoying
+[annoying:irritating] adjective · A2
+  gloss: making you feel slightly angry or impatient
+  definition: making you feel a little angry or unable to wait calmly
+  example: That loud music is annoying while I'm trying to read.
+  tr: sinir bozucu   | alternatives: rahatsız edici
+  de: nervig   | alternatives: lästig / ärgerlich  <- CHECK
+
+## WORD: annual
+[annual:yearly] adjective · B1
+  gloss: happening or produced once every year
+  definition: happening once during each year
+  example: Our annual picnic is usually held in June.
+  tr: yıllık   | alternatives: senelik
+  de: jährlich   | alternatives: alljährlich  <- CHECK
+
+## WORD: annually
+[annually:every_year] adverb · B1
+  gloss: once every year, or each year
+  definition: once every year, or in each year
+  example: The company gives its workers a bonus annually.
+  tr: her yıl   | alternatives: yılda bir
+  de: jährlich  <- CHECK
+
+## WORD: anonymous
+[anonymous:unnamed_person] adjective · B2
+  gloss: having a name that is not known or not made public
+  definition: with a name that is not known or not told to others
+  example: The writer of the letter chose to stay anonymous.
+  tr: isimsiz   | alternatives: anonim
+  de: anonym  <- CHECK
+[anonymous:lacking_identity] adjective · C1
+  gloss: without any unusual or interesting features; not distinctive
+  definition: ordinary and lacking any special or noticeable qualities
+  example: The hotel room was anonymous, but clean and comfortable.
+  tr: sıradan   | alternatives: kişiliksiz
+  de: nichtssagend  <- CHECK
+
+## WORD: another
+[another:additional_one] determiner · A1
+  gloss: one more of the same kind; an extra one
+  definition: one more person or thing of the same kind
+  example: Could I have another cup of tea, please?
+  tr: bir tane daha
+  de: noch ein   | alternatives: ein weiterer  <- CHECK
+
+## WORD: answer
+[answer:reply] noun · A1
+  gloss: something spoken or written in response to a question or message
+  definition: something you say or write when someone asks you something
+  example: Her answer to my question was very clear.
+  tr: cevap   | alternatives: yanıt
+  de: Antwort  <- CHECK
+[answer:reply_to] verb · A1
+  gloss: to say or write something in response to someone
+  definition: to say or write something after someone speaks to you
+  example: Please answer me when I ask you a question.
+  tr: cevap vermek   | alternatives: yanıtlamak
+  de: antworten  <- CHECK
+[answer:solution] noun · A2
+  gloss: a solution to a problem, puzzle, or test question
+  definition: a result that solves a problem or gives the right information
+  example: I checked my answer before handing in the test.
+  tr: cevap   | alternatives: yanıt
+  de: Lösung   | alternatives: Antwort  <- CHECK
+
+## WORD: ant
+[ant:insect] noun · A2
+  gloss: a small insect that lives in large groups
+  definition: a small insect that lives in large groups
+  example: An ant carried a piece of bread to its nest.
+  tr: karınca
+  de: Ameise  <- CHECK
+
+## WORD: antenna
+[antenna:radio_device] noun · B1
+  gloss: a device that sends or receives radio or TV signals
+  definition: a part that sends or receives radio or television signals
+  example: The old radio needs an antenna to get clear stations.
+  tr: anten
+  de: Antenne  <- CHECK
+
+## WORD: anthem
+[anthem:official_song] noun · B1
+  gloss: an official song of a country or group
+  definition: a song chosen to represent a country or organization
+  example: The crowd stood quietly as the anthem played.
+  tr: marş   | alternatives: millî marş
+  de: Hymne   | alternatives: Nationalhymne  <- CHECK
+
+## WORD: anthropology
+[anthropology:study_of_humans] noun · C1
+  gloss: the scientific study of human societies and cultures
+  definition: the scientific study of how people live together and develop cultures
+  example: She plans to study anthropology at university next year.
+  tr: antropoloji
+  de: Anthropologie  <- CHECK
+
+## WORD: anti
+[anti:opposed_to] adjective · B1
+  gloss: opposed to or against something
+  definition: opposed to or against something
+  example: Many people in the town are anti the new airport.
+  tr: karşı
+  de: gegen   | alternatives: ablehnend  <- CHECK
+
+## WORD: antiaircraft
+[antiaircraft:against_aircraft] adjective · B2
+  gloss: designed to attack enemy planes from the ground
+  definition: designed to shoot at enemy planes from the ground
+  example: The soldiers fired antiaircraft guns at the approaching bombers.
+  tr: uçaksavar
+  de: Flugabwehr  <- CHECK
+
+## WORD: antibacterial
+[antibacterial:killing_bacteria] adjective · B2
+  gloss: able to kill bacteria or stop their growth
+  definition: able to kill germs or prevent them from growing
+  example: She keeps antibacterial wipes in her bag for travel.
+  tr: antibakteriyel
+  de: antibakteriell  <- CHECK
+
+## WORD: antibiotic
+[antibiotic:antibiotic_medicine] noun · B1
+  gloss: a medicine that kills bacteria or stops them from growing
+  definition: a medicine used to treat infections caused by bacteria
+  example: The doctor prescribed an antibiotic for my ear infection.
+  tr: antibiyotik
+  de: Antibiotikum  <- CHECK
+
+## WORD: antibody
+[antibody:immune_protein] noun · C1
+  gloss: a protein the body makes to fight infection
+  definition: a substance made by the body that helps it recognize and fight harmful germs
+  example: The test showed that she had antibodies to the virus.
+  tr: antikor
+  de: Antikörper  <- CHECK
+
+## WORD: anticipate
+[anticipate:expect] verb · B2
+  gloss: to expect something to happen and be ready for it
+  definition: to expect something to happen and be ready for it
+  example: We anticipated heavy traffic, so we left home early.
+  tr: beklemek   | alternatives: öngörmek
+  de: erwarten  <- CHECK
+
+## WORD: anticipation
+[anticipation:expectation] noun · B2
+  gloss: the feeling of expecting something to happen
+  definition: a feeling of expecting something to happen soon
+  example: There was great anticipation before the concert started.
+  tr: beklenti   | alternatives: heyecan
+  de: Erwartung   | alternatives: Vorfreude / Spannung  <- CHECK
+
+## WORD: antipollution
+[antipollution:preventing_pollution] noun · B2
+  gloss: actions or measures that prevent or reduce pollution
+  definition: actions or laws that stop the air, water or land from getting dirty
+  example: The city passed strict antipollution laws to clean up its rivers.
+  tr: kirlilikle mücadele
+  de: Umweltschutz  <- CHECK
+
+## WORD: antique
+[antique:old_object] noun · B1
+  gloss: an old object valued for its age and quality
+  definition: an old object that people value for its age and quality
+  example: She found a beautiful antique at the market yesterday.
+  tr: antika
+  de: Antiquität  <- CHECK
+[antique:old_and_valuable] adjective · B2
+  gloss: old and often valuable, from an earlier period
+  definition: made long ago and valued because of its age
+  example: They restored an antique chair for the dining room.
+  tr: antika
+  de: antik  <- CHECK
+
+## WORD: antiquity
+[antiquity:ancient_times] noun · C1
+  gloss: the distant past, especially ancient times
+  definition: the very distant past, long before the Middle Ages
+  example: These tools date back to antiquity, thousands of years ago.
+  tr: antik çağ   | alternatives: eski çağlar
+  de: Antike   | alternatives: die Antike  <- CHECK
+[antiquity:old_object] noun · C1
+  gloss: an object surviving from ancient times
+  definition: an object that has survived from very ancient times
+  example: The museum displayed a bronze antiquity found near the river.
+  tr: antik eser   | alternatives: antika / eski eser
+  de: Antiquität  <- CHECK
+
+## WORD: antistatic
+[antistatic:preventing_static] adjective · B2
+  gloss: preventing the build-up of static electricity
+  definition: preventing the build-up of electric charges on clothes or objects
+  example: This antistatic spray keeps my dress from sticking to my legs.
+  tr: antistatik
+  de: antistatisch  <- CHECK
+
+## WORD: antivirus
+[antivirus:software_protection] noun · B2
+  gloss: software that finds and removes computer viruses
+  definition: software that detects and removes harmful programs from computers
+  example: The antivirus found a threat during its nightly scan.
+  tr: antivirüs   | alternatives: antivirüs programı
+  de: Antivirenprogramm  <- CHECK
+
+## WORD: antonym
+[antonym:opposite_word] noun · B1
+  gloss: a word that means the opposite of another word
+  definition: a word that means the opposite of another word
+  example: The worksheet asked us to write an antonym for 'early'.
+  tr: zıt anlamlı sözcük   | alternatives: karşıt anlamlı
+  de: Gegenwort   | alternatives: Antonym / Gegenteil  <- CHECK
+
+## WORD: anxiety
+[anxiety:worry_unease] noun · B1
+  gloss: a feeling of worry or nervousness about something
+  definition: a worried, nervous feeling about something that may happen
+  example: She felt anxiety before her first day at the new school.
+  tr: kaygı   | alternatives: endişe / tedirginlik
+  de: Angst   | alternatives: Unruhe / Sorge  <- CHECK
+
+## WORD: anxious
+[anxious:worried] adjective · A2
+  gloss: feeling worried or nervous about something
+  definition: feeling afraid or unsure about something that may happen
+  example: She felt anxious before her first day at school.
+  tr: endişeli   | alternatives: kaygılı / tedirgin
+  de: besorgt   | alternatives: ängstlich / nervös  <- CHECK
+[anxious:eager] adjective · B1
+  gloss: wanting very much to do or get something
+  definition: wanting very much to do or receive something
+  example: She was anxious to open her birthday presents.
+  tr: can atan   | alternatives: istekli / hevesli
+  de: begierig   | alternatives: eifrig  <- CHECK
+
+## WORD: anxiously
+[anxiously:with_worry] adverb · B1
+  gloss: in a worried or nervous way
+  definition: in a worried or nervous way
+  example: She waited anxiously for the doctor to call her name.
+  tr: endişeyle   | alternatives: kaygıyla / tedirginlikle
+  de: besorgt   | alternatives: ängstlich / nervös  <- CHECK
+[anxiously:with_eagerness] adverb · B2
+  gloss: in an eager or keen way, wanting something to happen
+  definition: in a way that shows you really want something to happen
+  example: We waited anxiously for the concert doors to open.
+  tr: sabırsızlıkla
+  de: gespannt   | alternatives: ungeduldig  <- CHECK
+
+## WORD: any
+[any:no_matter_which] determiner · A1
+  gloss: one or more, without specifying or limiting which
+  definition: one or more, chosen freely from a group
+  example: You can choose any book from this shelf.
+  tr: herhangi bir
+  de: irgendein   | alternatives: beliebig / jeder  <- CHECK
+[any:unspecified_amount] determiner · A1
+  gloss: an unspecified amount or number, especially in questions and negatives
+  definition: some, when the exact amount does not matter
+  example: Do you have any milk in the fridge?
+  tr: hiç
+  de: etwas  <- CHECK
+
+## WORD: anybody
+[anybody:any_person] pronoun · A1
+  gloss: any person at all, no matter who
+  definition: any person at all, no matter who
+  example: Is anybody at home right now?
+  tr: kimse   | alternatives: herhangi biri
+  de: jemand   | alternatives: irgendjemand  <- CHECK
+
+## WORD: anyhow
+[anyhow:in_any_case] adverb · B1
+  gloss: in any case; regardless of what happens
+  definition: in any case, whatever else happens
+  example: It might rain, but we are going out anyhow.
+  tr: yine de   | alternatives: her hâlükârda / ne olursa olsun
+  de: jedenfalls   | alternatives: trotzdem / auf jeden Fall  <- CHECK
+
+## WORD: anymore
+[anymore:no_longer] adverb · A2
+  gloss: not now or from now on, unlike before; used mainly in negatives
+  definition: not now, although it was true before; used mainly in negative sentences
+  example: She does not live here anymore; she moved away.
+  tr: artık
+  de: nicht mehr  <- CHECK
+
+## WORD: anyone
+[anyone:any_person] pronoun · A1
+  gloss: any person at all, no matter who
+  definition: one person, whoever it may be
+  example: Can anyone help me carry these bags?
+  tr: herhangi biri   | alternatives: kimse / birisi
+  de: jemand   | alternatives: irgendjemand  <- CHECK
+
+## WORD: anything
+[anything:unspecified_thing] pronoun · A1
+  gloss: a thing of any kind, when the exact thing is not named
+  definition: a thing whose exact name is not given
+  example: You may choose anything from this shelf.
+  tr: herhangi bir şey
+  de: irgendetwas   | alternatives: alles / etwas  <- CHECK
+[anything:in_negative_questions] pronoun · A1
+  gloss: a thing at all, used in questions and negatives
+  definition: a thing at all, used in questions and negative sentences
+  example: I cannot see anything in this dark room.
+  tr: hiçbir şey   | alternatives: bir şey
+  de: nichts   | alternatives: irgendetwas / etwas  <- CHECK
+
+## WORD: anytime
+[anytime:at_any_moment] adverb · A2
+  gloss: at any time; whenever you want
+  definition: at whatever time you choose, with no limit
+  example: You can call me anytime this evening.
+  tr: istediğin zaman   | alternatives: her zaman / dilediğin zaman / ne zaman istersen
+  de: jederzeit  <- CHECK
+
+## WORD: anyway
+[anyway:regardless] adverb · A2
+  gloss: despite circumstances or whatever happens
+  definition: whatever happens or is true, without changing what you do
+  example: It may rain, but we are going anyway.
+  tr: yine de   | alternatives: ne olursa olsun
+  de: trotzdem   | alternatives: dennoch  <- CHECK
+[anyway:changing_subject] adverb · A2
+  gloss: used to change or return to the main topic
+  definition: used to change the subject or return to the main topic
+  example: Anyway, let's talk about your holiday plans now.
+  tr: neyse   | alternatives: her neyse
+  de: jedenfalls   | alternatives: also  <- CHECK
+
+## WORD: anywhere
+[anywhere:in_any_place] adverb · A2
+  gloss: in or to any place at all
+  definition: in or to any place, with no particular place chosen
+  example: You can sit anywhere you like in the room.
+  tr: herhangi bir yerde   | alternatives: her yerde
+  de: überall   | alternatives: irgendwo  <- CHECK
+[anywhere:negative_emphasis] adverb · A2
+  gloss: used with a negative to mean no place at all
+  definition: in no place at all
+  example: We couldn't find the keys anywhere in the house.
+  tr: hiçbir yerde
+  de: nirgends   | alternatives: nirgendwo  <- CHECK
+
+## WORD: apart
+[apart:separated] adverb · A2
+  gloss: separated by distance or space; not together
+  definition: with space between them and not together
+  example: The two houses stand far apart on the hill.
+  tr: ayrı   | alternatives: birbirinden ayrı / uzak
+  de: auseinander   | alternatives: getrennt  <- CHECK
+[apart:into_pieces] adverb · B1
+  gloss: into pieces or parts; broken into separate pieces
+  definition: in a way that leaves something in separate pieces
+  example: The old machine came apart during the move.
+  tr: parça parça   | alternatives: parçalara
+  de: auseinander   | alternatives: in Stücke  <- CHECK
+
+## WORD: apartment
+[apartment:set_of_rooms] noun · A2
+  gloss: a set of rooms for living in, usually in a larger building
+  definition: a home with several rooms inside a larger building
+  example: We moved into a bright apartment near the station.
+  tr: daire   | alternatives: apartman dairesi
+  de: Wohnung  <- CHECK
+
+## WORD: ape
+[ape:large_primate] noun · B1
+  gloss: a large animal like a monkey without a tail
+  definition: a large animal related to monkeys that has no tail
+  example: We watched an ape swing between branches at the zoo.
+  tr: insansı maymun   | alternatives: maymun
+  de: Menschenaffe   | alternatives: Affe  <- CHECK
+
+## WORD: apologize
+[apologize:say_sorry] verb · A2
+  gloss: to say you are sorry for something you did
+  definition: to tell someone you are sorry for something you did
+  example: You should apologize to your friend for being late.
+  tr: özür dilemek
+  de: sich entschuldigen  <- CHECK
+
+## WORD: apology
+[apology:expression_of_regret] noun · B1
+  gloss: a statement saying you are sorry for something
+  definition: words you say to show that you regret doing something
+  example: She sent an apology after arriving late to the meeting.
+  tr: özür
+  de: Entschuldigung  <- CHECK
+
+## WORD: apostrophe
+[apostrophe:punctuation_mark] noun · B2
+  gloss: a mark showing omitted letters or possession
+  definition: a small mark used in writing to show missing letters or ownership
+  example: The teacher corrected the apostrophe in my sentence.
+  tr: kesme işareti   | alternatives: apostrof
+  de: Apostroph  <- CHECK
+
+## WORD: app
+[app:mobile_app] noun · A2
+  gloss: a program, especially one downloaded to a phone or tablet
+  definition: a program you download and use on a phone or tablet
+  example: I use an app to check the weather every morning.
+  tr: uygulama
+  de: App   | alternatives: Anwendung  <- CHECK
+
+## WORD: apparatus
+[apparatus:equipment] noun · C1
+  gloss: tools or equipment used for a particular purpose
+  definition: a set of devices or tools designed for a specific task
+  example: The firefighters checked their breathing apparatus before entering the building.
+  tr: ekipman   | alternatives: aparat / donanım
+  de: Ausrüstung   | alternatives: Gerät  <- CHECK
+[apparatus:organization] noun · C1
+  gloss: an organization or system, especially a political one
+  definition: the people and offices that run a political system
+  example: The new policy was delayed by the state apparatus.
+  tr: mekanizma   | alternatives: aygıt
+  de: Apparat  <- CHECK
+
+## WORD: apparent
+[apparent:seeming] adjective · B1
+  gloss: seeming to be true but possibly not so
+  definition: seeming to be true, but possibly not really so
+  example: His apparent calm hid how nervous he truly felt.
+  tr: görünüşteki   | alternatives: görünürdeki
+  de: scheinbar   | alternatives: anscheinend  <- CHECK
+[apparent:obvious] adjective · B1
+  gloss: easy to see or understand; clearly visible
+  definition: easy to see or understand
+  example: The damage was apparent after we removed the cover.
+  tr: belirgin   | alternatives: açık
+  de: offensichtlich   | alternatives: deutlich / sichtbar  <- CHECK
+
+## WORD: apparently
+[apparently:seemingly] adverb · A2
+  gloss: based on what seems true, though it may not be
+  definition: in a way that seems true, but may not be
+  example: She is apparently tired, but she keeps working.
+  tr: görünüşe göre   | alternatives: görünüşte
+  de: anscheinend   | alternatives: offenbar  <- CHECK
+[apparently:reportedly] adverb · B1
+  gloss: according to what people say or report
+  definition: according to what people have said or reported
+  example: Apparently, the meeting has been moved to Friday.
+  tr: söylendiğine göre   | alternatives: söylenene göre
+  de: offenbar   | alternatives: angeblich  <- CHECK
+
+## WORD: appeal
+[appeal:attractiveness] noun · B1
+  gloss: a quality that makes something interesting or pleasing
+  definition: a quality that makes something attractive or enjoyable
+  example: The old house has a strange appeal for visitors.
+  tr: çekicilik   | alternatives: cazibe
+  de: Reiz   | alternatives: Anziehungskraft / Attraktivität  <- CHECK
+[appeal:earnest_request] noun · B1
+  gloss: a serious request for help, support, or action
+  definition: a serious request asking people to give help or take action
+  example: The charity made an appeal after the flood destroyed homes.
+  tr: çağrı
+  de: Appell   | alternatives: Aufruf / Bitte  <- CHECK
+[appeal:legal_appeal] noun · B2
+  gloss: a request for a higher court to change or review a decision
+  definition: a formal request to a higher court to change a legal decision
+  example: Her lawyer filed an appeal against the judge's ruling.
+  tr: temyiz   | alternatives: istinaf / itiraz
+  de: Berufung   | alternatives: Revision  <- CHECK
+
+## WORD: appear
+[appear:come_into_view] verb · A2
+  gloss: to come into sight so you can see it
+  definition: to become visible after being hidden or out of sight
+  example: A rainbow appeared after the rain stopped.
+  tr: görünmek   | alternatives: belirmek
+  de: erscheinen   | alternatives: auftauchen / sichtbar werden  <- CHECK
+[appear:seem] verb · A2
+  gloss: to seem or give the impression of being something
+  definition: to seem to have a particular quality or feeling
+  example: The room appears larger with the new paint.
+  tr: görünmek
+  de: scheinen   | alternatives: wirken  <- CHECK
+[appear:be_present] verb · B1
+  gloss: to be present or be published for the first time
+  definition: to be present somewhere or be published for the first time
+  example: Her first article will appear in the June issue.
+  tr: yayımlanmak   | alternatives: çıkmak
+  de: erscheinen   | alternatives: veröffentlicht werden  <- CHECK
+
+## WORD: appearance
+[appearance:look_of_someone] noun · A2
+  gloss: the way someone or something looks
+  definition: the way that someone or something looks to other people
+  example: His neat appearance helped him get the job.
+  tr: görünüş   | alternatives: dış görünüş
+  de: Aussehen   | alternatives: Erscheinungsbild  <- CHECK
+[appearance:act_of_arriving] noun · B2
+  gloss: the act of arriving or appearing somewhere
+  definition: the act of coming to a place, especially in public
+  example: Her unexpected appearance at the meeting surprised everyone.
+  tr: ortaya çıkma   | alternatives: gelme / boy gösterme
+  de: Erscheinen   | alternatives: Auftauchen  <- CHECK
+
+## WORD: appendix
+[appendix:book_appendix] noun · C1
+  gloss: extra information at the end of a book or document
+  definition: a section at the back of a book with additional details
+  example: The appendix lists all the sources used in the study.
+  tr: ek
+  de: Anhang   | alternatives: Anlage  <- CHECK
+[appendix:appendix_organ] noun · B1
+  gloss: a small organ attached to the large intestine
+  definition: a small body part connected to the large intestine
+  example: The doctor said my appendix was healthy after the scan.
+  tr: apandis
+  de: Blinddarm  <- CHECK
+
+## WORD: appetite
+[appetite:desire_for_food] noun · B1
+  gloss: the feeling of wanting to eat food
+  definition: the feeling that makes you want to eat
+  example: A short walk gave me a healthy appetite for dinner.
+  tr: iştah
+  de: Appetit  <- CHECK
+[appetite:strong_desire] noun · B2
+  gloss: a strong desire or liking for something
+  definition: a strong wish or liking for something
+  example: She has a real appetite for adventure and new experiences.
+  tr: istek   | alternatives: arzu / heves
+  de: Lust   | alternatives: Neigung  <- CHECK
+
+## WORD: applaud
+[applaud:clap_approval] verb · B1
+  gloss: clap your hands to show approval or enjoyment
+  definition: to clap your hands to show that you like or enjoy something
+  example: The audience stood up to applaud the singer at the end.
+  tr: alkışlamak
+  de: applaudieren   | alternatives: klatschen  <- CHECK
+[applaud:express_approval] verb · B2
+  gloss: praise or show strong approval of someone or something
+  definition: to show that you think someone or something is very good
+  example: The committee applauded her decision to fund local schools.
+  tr: takdir etmek   | alternatives: övmek / onaylamak
+  de: loben   | alternatives: begrüßen / gutheißen  <- CHECK
+
+## WORD: applause
+[applause:clapping_approval] noun · B1
+  gloss: clapping to show approval or enjoyment
+  definition: the sound people make by hitting their hands together to show they liked something
+  example: The audience gave loud applause after the singer finished.
+  tr: alkış
+  de: Applaus   | alternatives: Beifall  <- CHECK
+
+## WORD: apple
+[apple:fruit] noun · A1
+  gloss: a round fruit with red, green, or yellow skin
+  definition: a sweet, round fruit with skin that can be red, green, or yellow
+  example: She packed an apple for lunch at school.
+  tr: elma
+  de: Apfel  <- CHECK
+
+## WORD: appliance
+[appliance:household_appliance] noun · B1
+  gloss: a machine used at home to perform a particular task
+  definition: a machine in a home that does a job such as washing or cooking
+  example: The appliance stopped working, so dinner was late.
+  tr: ev aleti   | alternatives: cihaz
+  de: Haushaltsgerät  <- CHECK
+
+## WORD: applicable
+[applicable:relevant_to_case] adjective · C1
+  gloss: relevant or able to be applied to a situation
+  definition: relevant to a particular situation or person
+  example: The new safety rules are applicable to all staff members.
+  tr: geçerli   | alternatives: uygulanabilir / ilgili
+  de: anwendbar   | alternatives: zutreffend  <- CHECK
+
+## WORD: applicant
+[applicant:job_candidate] noun · B2
+  gloss: a person who formally asks for a job or place
+  definition: a person who sends in a request to be considered for a job
+  example: Each applicant must bring a copy of their résumé.
+  tr: başvuru sahibi   | alternatives: aday
+  de: Bewerber  <- CHECK
+
+## WORD: application
+[application:formal_request] noun · B1
+  gloss: a formal written request for a job, place, or permission
+  definition: a formal document asking for a job, place, or permission
+  example: Please send your application before the office closes.
+  tr: başvuru   | alternatives: müracaat
+  de: Bewerbung   | alternatives: Antrag  <- CHECK
+[application:software_program] noun · A2
+  gloss: a computer program designed for a particular purpose
+  definition: a computer program made for a particular task
+  example: I use this application to edit my photos.
+  tr: uygulama   | alternatives: program
+  de: Anwendung   | alternatives: App / Programm  <- CHECK
+
+## WORD: apply
+[apply:make_request] verb · A2
+  gloss: to make a formal request for a job, place, or permission
+  definition: to ask officially for a job, a place, or permission
+  example: She decided to apply for a job at the new hotel.
+  tr: başvurmak
+  de: sich bewerben   | alternatives: beantragen  <- CHECK
+[apply:put_on_surface] verb · A2
+  gloss: to put or spread something onto a surface
+  definition: to put something onto a surface, often by spreading it
+  example: Apply the glue carefully along the edge of the paper.
+  tr: sürmek   | alternatives: uygulamak / yaymak
+  de: auftragen  <- CHECK
+[apply:be_relevant] verb · B1
+  gloss: to concern or be relevant to someone or something
+  definition: to concern or relate to a particular person or situation
+  example: These new rules apply to everyone in the company.
+  tr: geçerli olmak   | alternatives: uygulanmak
+  de: gelten   | alternatives: zutreffen  <- CHECK
+
+## WORD: appoint
+[appoint:choose_for_role] verb · B1
+  gloss: to choose someone for a job or position
+  definition: to select someone to do a particular job or hold a position
+  example: The board appointed her as head of the local library.
+  tr: atamak   | alternatives: görevlendirmek
+  de: ernennen   | alternatives: berufen  <- CHECK
+
+## WORD: appointment
+[appointment:scheduled_meeting] noun · A2
+  gloss: an arranged time to meet someone, e.g. a doctor
+  definition: an arranged time to meet someone
+  example: I have a doctor's appointment at ten tomorrow.
+  tr: randevu
+  de: Termin  <- CHECK
+[appointment:job_assignment] noun · B2
+  gloss: a job or position someone is given
+  definition: a job or official role given to someone
+  example: Her appointment as director was announced yesterday.
+  tr: atama   | alternatives: görevlendirme
+  de: Ernennung   | alternatives: Berufung  <- CHECK
+
+## WORD: appreciate
+[appreciate:be_grateful] verb · A2
+  gloss: to feel thankful for something someone has done
+  definition: to feel pleased and thankful for help or kindness
+  example: I really appreciate you staying late to help.
+  tr: minnettar olmak
+  de: dankbar sein  <- CHECK
+[appreciate:recognize_value_or_importance] verb · B1
+  gloss: to understand and recognize the value or importance of something
+  definition: to understand how good or important something is
+  example: I now appreciate how hard my parents worked for us.
+  tr: değerini bilmek   | alternatives: takdir etmek
+  de: schätzen   | alternatives: wertschätzen  <- CHECK
+[appreciate:increase_in_value] verb · B2
+  gloss: to increase in value over time
+  definition: to become more valuable over a period of time
+  example: Their house has appreciated a lot since they bought it.
+  tr: değer kazanmak   | alternatives: değerlenmek
+  de: an Wert gewinnen   | alternatives: im Wert steigen  <- CHECK
+
+## WORD: appreciation
+[appreciation:gratitude] noun · B1
+  gloss: the feeling or expression of being grateful or thankful
+  definition: a feeling of being thankful for something someone has done
+  example: She showed her appreciation by cooking dinner for the whole team.
+  tr: minnettarlık   | alternatives: şükran / teşekkür
+  de: Dankbarkeit   | alternatives: Wertschätzung  <- CHECK
+[appreciation:understanding_value] noun · B1
+  gloss: understanding and enjoyment of the qualities or value of something
+  definition: a feeling of understanding and enjoying how good or special something is
+  example: Her appreciation of classical music grew after she joined the school orchestra.
+  tr: takdir   | alternatives: beğeni
+  de: Wertschätzung   | alternatives: Verständnis  <- CHECK
+[appreciation:increase_in_value] noun · B2
+  gloss: a rise in the value or price of something
+  definition: a rise in the value or price of something
+  example: After years of appreciation, their house sold for twice its original price.
+  tr: değer artışı
+  de: Wertsteigerung   | alternatives: Wertzuwachs  <- CHECK
+
+## WORD: appreciative
+[appreciative:grateful] adjective · B2
+  gloss: feeling thankful for something someone has done
+  definition: feeling thankful because someone has done something kind for you
+  example: She was appreciative when her neighbors brought dinner.
+  tr: minnettar   | alternatives: müteşekkir
+  de: dankbar   | alternatives: erkenntlich  <- CHECK
+[appreciative:showing_enjoyment] adjective · B2
+  gloss: showing that you enjoy or value something
+  definition: showing that you enjoy or value something
+  example: The audience was very appreciative of her beautiful singing.
+  tr: takdir eden   | alternatives: beğenen
+  de: anerkennend   | alternatives: wertschätzend  <- CHECK
+
+## WORD: apprentice
+[apprentice:learner_worker] noun · B2
+  gloss: a person learning a skilled job by working with an experienced worker
+  definition: a worker who learns a skilled job while working with an expert
+  example: The apprentice repaired the old cabinet under her supervisor's guidance.
+  tr: çırak
+  de: Auszubildende   | alternatives: Lehrling  <- CHECK
+
+## WORD: approach
+[approach:move_towards] verb · B2
+  gloss: to come nearer to someone or something
+  definition: to move nearer to a person, place, or thing
+  example: The train approached the station just before sunset.
+  tr: yaklaşmak
+  de: sich nähern   | alternatives: herankommen / näher kommen  <- CHECK
+[approach:way_of_dealing] noun · B1
+  gloss: a way of dealing with or thinking about something
+  definition: a way of thinking about or handling a situation
+  example: Her calm approach helped the team solve the problem.
+  tr: yaklaşım   | alternatives: tutum
+  de: Herangehensweise   | alternatives: Vorgehensweise / Ansatz  <- CHECK
+[approach:ask_someone] verb · B2
+  gloss: to speak to someone to ask for something
+  definition: to speak to someone in order to ask for something
+  example: She decided to approach her manager about a raise.
+  tr: başvurmak
+  de: ansprechen   | alternatives: sich wenden an / herantreten an  <- CHECK
+[approach:deal_with] verb · B2
+  gloss: to begin dealing with a problem or subject
+  definition: to start to deal with a problem or subject
+  example: We need to approach this issue in a different way.
+  tr: ele almak   | alternatives: yaklaşmak
+  de: angehen  <- CHECK
+
+## WORD: appropriate
+[appropriate:suitable] adjective · A2
+  gloss: right or suitable for a particular situation
+  definition: right or suitable for a situation
+  example: Wear appropriate clothes for the job interview.
+  tr: uygun   | alternatives: yerinde
+  de: passend   | alternatives: angemessen / geeignet  <- CHECK
+
+## WORD: appropriately
+[appropriately:in_suitable_way] adverb · B2
+  gloss: in a way that is suitable or right for the situation
+  definition: in a way that fits the needs or rules of a particular situation
+  example: Please dress appropriately for the formal dinner.
+  tr: uygun şekilde   | alternatives: uygun biçimde / gerektiği gibi
+  de: angemessen   | alternatives: passend / entsprechend  <- CHECK

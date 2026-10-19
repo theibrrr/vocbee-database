@@ -1,0 +1,2137 @@
+## WORD: biological
+[biological:relating_to_life] adjective · B2
+  gloss: relating to living things, biology, or their processes
+  definition: relating to living things and the processes of life
+  example: The students studied the biological processes of plants in class.
+  tr: biyolojik
+  de: biologisch  <- CHECK
+[biological:birth_parent] adjective · B2
+  gloss: related by birth, not by adoption
+  definition: connected to someone because you were born to them, not adopted
+  example: She found her biological mother after searching for many years.
+  tr: öz   | alternatives: biyolojik
+  de: leiblich   | alternatives: biologisch  <- CHECK
+
+## WORD: biologist
+[biologist:life_scientist] noun · B1
+  gloss: a scientist who studies living things
+  definition: a person who studies plants, animals, and other forms of life
+  example: The biologist took notes while watching birds near the lake.
+  tr: biyolog
+  de: Biologe   | alternatives: Biologin  <- CHECK
+
+## WORD: biology
+[biology:science_of_life] noun · B1
+  gloss: the scientific study of living things and how they function
+  definition: the scientific study of living things and how they work
+  example: She studies biology at university because she loves plants.
+  tr: biyoloji
+  de: Biologie  <- CHECK
+
+## WORD: biotechnology
+[biotechnology:biotechnology] noun · B2
+  gloss: using living organisms or biological processes to make useful products
+  definition: using living things or their parts to make useful products
+  example: Biotechnology has led to new medicines and better crops.
+  tr: biyoteknoloji
+  de: Biotechnologie  <- CHECK
+
+## WORD: birch
+[birch:tree] noun · B2
+  gloss: a tree with thin bark and small leaves
+  definition: a tall tree with thin, light bark and small leaves
+  example: The white bark of the birch stood out against the dark forest.
+  tr: huş ağacı   | alternatives: huş
+  de: Birke  <- CHECK
+
+## WORD: bird
+[bird:animal_with_feathers] noun · A1
+  gloss: an animal with feathers, wings and a beak that can usually fly
+  definition: an animal with feathers and wings that can usually fly
+  example: A small bird is singing in the tree.
+  tr: kuş
+  de: Vogel  <- CHECK
+
+## WORD: birdcage
+[birdcage:cage_for_birds] noun · B2
+  gloss: a cage in which pet birds are kept
+  definition: a small enclosure made of wire or bars for keeping a feathered pet
+  example: We moved the birdcage closer to the sunny window.
+  tr: kuş kafesi
+  de: Vogelkäfig  <- CHECK
+
+## WORD: birth
+[birth:being_born] noun · A1
+  gloss: the time when a baby comes out of its mother
+  definition: the time when a baby comes out of its mother
+  example: She weighed three kilos at birth.
+  tr: doğum
+  de: Geburt  <- CHECK
+[birth:origin_beginning] noun · B2
+  gloss: the beginning or origin of something
+  definition: the point in time when something first starts to exist
+  example: The birth of the internet changed how we communicate.
+  tr: doğuş   | alternatives: başlangıç / ortaya çıkış
+  de: Entstehung   | alternatives: Ursprung / Beginn  <- CHECK
+
+## WORD: birthday
+[birthday:date_of_birth] noun · A1
+  gloss: the day each year when someone was born
+  definition: the day each year when someone was born
+  example: We had a party for my sister's birthday.
+  tr: doğum günü
+  de: Geburtstag  <- CHECK
+
+## WORD: birthplace
+[birthplace:place_of_birth] noun · B2
+  gloss: the place where a person was born
+  definition: the town or country where someone first came into the world
+  example: She left her birthplace at eighteen and never returned.
+  tr: doğum yeri
+  de: Geburtsort  <- CHECK
+[birthplace:origin_of_thing] noun · B2
+  gloss: the place or point where something first began
+  definition: the place or point where something first began
+  example: This small town is the birthplace of the modern jazz style.
+  tr: doğum yeri   | alternatives: beşik / çıkış noktası
+  de: Ursprung   | alternatives: Geburtsstätte / Wiege  <- CHECK
+
+## WORD: biscuit
+[biscuit:hard_baked_snack] noun · A1
+  gloss: a small hard sweet cake baked until crisp
+  definition: a small, sweet, dry cake that you eat as a snack
+  example: Would you like a biscuit with your tea?
+  tr: bisküvi   | alternatives: kurabiye
+  de: Keks   | alternatives: Plätzchen  <- CHECK
+
+## WORD: bishop
+[bishop:church_leader] noun · B1
+  gloss: a senior Christian priest in charge of an area
+  definition: a senior priest responsible for churches and other priests in a region
+  example: The bishop visited our church on Sunday.
+  tr: piskopos
+  de: Bischof  <- CHECK
+[bishop:chess_piece] noun · B1
+  gloss: a chess piece that moves diagonally
+  definition: a piece in chess that can move only along diagonal lines
+  example: She moved her bishop to protect the queen.
+  tr: fil
+  de: Läufer  <- CHECK
+
+## WORD: bit
+[bit:small_piece] noun · A2
+  gloss: a small piece or amount of something
+  definition: a small piece or amount of something
+  example: She gave the dog a bit of cheese.
+  tr: parça   | alternatives: biraz
+  de: Stück   | alternatives: Bisschen  <- CHECK
+[bit:small_amount] noun · A2
+  gloss: a small amount of a quality or feeling
+  definition: a small amount of a feeling or quality
+  example: She felt a bit of sadness when her friend left.
+  tr: biraz   | alternatives: azıcık / bir miktar
+  de: bisschen   | alternatives: wenig / Spur  <- CHECK
+[bit:computing_unit] noun · B1
+  gloss: the smallest unit of information in a computer
+  definition: the smallest unit of data that a computer can store
+  example: Each letter in the message is stored as eight bits.
+  tr: bit
+  de: Bit  <- CHECK
+[bit:short_time] noun · A2
+  gloss: a short period of time
+  definition: a short period of time
+  example: Wait here for a bit, and I’ll be back.
+  tr: bir süre   | alternatives: biraz
+  de: Weile   | alternatives: Moment  <- CHECK
+
+## WORD: bite
+[bite:use_teeth] verb · A2
+  gloss: to use your teeth to cut or grip something
+  definition: to cut or hold something with your teeth
+  example: The dog bites the toy and carries it outside.
+  tr: ısırmak
+  de: beißen  <- CHECK
+[bite:piece_of_food] noun · A2
+  gloss: a small piece of food taken into the mouth at one time
+  definition: a small piece of food eaten at one time
+  example: Would you like a bite of my sandwich?
+  tr: lokma   | alternatives: ısırık
+  de: Bissen   | alternatives: Happen  <- CHECK
+[bite:insect_sting] noun · A2
+  gloss: a wound or mark made by an insect or animal
+  definition: a small sore place on your skin made by an insect or animal
+  example: The mosquito bite on my arm is itchy.
+  tr: ısırık
+  de: Stich   | alternatives: Biss  <- CHECK
+
+## WORD: bitter
+[bitter:bitter_taste] adjective · B1
+  gloss: having a sharp, unpleasant taste that is not sweet
+  definition: having a sharp, unpleasant flavor that is not sweet
+  example: The medicine tasted bitter, so I drank some water.
+  tr: acı
+  de: bitter  <- CHECK
+[bitter:resentful] adjective · B2
+  gloss: feeling angry and hurt because of unfair treatment or disappointment
+  definition: feeling angry and hurt because of unfair treatment or disappointment
+  example: She felt bitter after losing the job to someone less qualified.
+  tr: kırgın   | alternatives: gücenmiş
+  de: verbittert  <- CHECK
+
+## WORD: bitterly
+[bitterly:in_angry_way] adverb · B2
+  gloss: in a way showing anger or resentment
+  definition: in a way that shows anger or hurt feelings
+  example: She complained bitterly about the unfair decision.
+  tr: acı acı   | alternatives: öfkeyle
+  de: bitter   | alternatives: erbittert / verbittert  <- CHECK
+[bitterly:extremely] adverb · B2
+  gloss: used before adjectives to mean very or extremely
+  definition: in an extreme way, before words describing a bad feeling
+  example: She was bitterly disappointed when she failed the exam.
+  tr: son derece
+  de: äußerst   | alternatives: sehr / bitter / zutiefst  <- CHECK
+
+## WORD: bizarre
+[bizarre:very_strange] adjective · B2
+  gloss: very strange or unusual in an odd way
+  definition: very strange and hard to understand or explain
+  example: He wore a bizarre hat covered in plastic fruit.
+  tr: tuhaf   | alternatives: garip / acayip
+  de: bizarr   | alternatives: absonderlich / skurril  <- CHECK
+
+## WORD: black
+[black:black_color] adjective · A1
+  gloss: of the darkest colour, like night or coal
+  definition: having the darkest color, like coal
+  example: She wore a black hat to the party.
+  tr: siyah   | alternatives: kara
+  de: schwarz  <- CHECK
+[black:black_ethnic] adjective · B1
+  gloss: belonging to a dark-skinned people, especially of African origin
+  definition: belonging to a dark-skinned people, especially those of African origin
+  example: She is proud to be a black woman in science.
+  tr: siyah
+  de: schwarz  <- CHECK
+
+## WORD: blackboard
+[blackboard:teaching_surface] noun · A2
+  gloss: a dark board used for writing in a classroom
+  definition: a dark surface in a classroom for the teacher to write on
+  example: The teacher wrote our homework on the blackboard.
+  tr: kara tahta   | alternatives: yazı tahtası
+  de: Tafel  <- CHECK
+
+## WORD: blackmail
+[blackmail:extortion] noun · C1
+  gloss: a demand for money or action backed by threats to reveal damaging information
+  definition: a demand for money or action using a threat to reveal harmful secrets
+  example: Police investigated the blackmail after receiving an anonymous letter.
+  tr: şantaj
+  de: Erpressung  <- CHECK
+[blackmail:coerce_by_threats] verb · C1
+  gloss: to force someone to act by threatening to reveal damaging information
+  definition: to make someone do something by threatening to tell a secret about them
+  example: He tried to blackmail her into signing the contract.
+  tr: şantaj yapmak
+  de: erpressen  <- CHECK
+
+## WORD: bladder
+[bladder:urinary_bladder] noun · B2
+  gloss: the organ that stores urine before it leaves the body
+  definition: an organ inside the body that holds liquid waste until it is passed out
+  example: The doctor said my bladder was completely healthy after the test.
+  tr: mesane
+  de: Blase  <- CHECK
+
+## WORD: blade
+[blade:cutting_edge] noun · B2
+  gloss: the flat, sharp part of a knife, tool, or weapon
+  definition: the flat, sharp part of a tool used for cutting
+  example: The blade of the knife was covered in rust.
+  tr: ağız   | alternatives: kesici ağız / bıçak ağzı
+  de: Klinge   | alternatives: Schneide  <- CHECK
+[blade:rotor_part] noun · B2
+  gloss: a flat part that turns and pushes air or water
+  definition: a flat part of a machine that turns to move air or water
+  example: The helicopter’s blades spun quickly above the field.
+  tr: pervane kanadı   | alternatives: pal
+  de: Rotorblatt  <- CHECK
+
+## WORD: blame
+[blame:hold_responsible] verb · A2
+  gloss: to say or think that someone is responsible for something bad
+  definition: to say or think that someone is responsible for something bad
+  example: Don't blame me for the broken window.
+  tr: suçlamak   | alternatives: sorumlu tutmak
+  de: beschuldigen  <- CHECK
+[blame:responsibility] noun · B1
+  gloss: responsibility for a fault or wrong
+  definition: being responsible for something bad that happened
+  example: The report placed the blame on a faulty machine.
+  tr: suç   | alternatives: sorumluluk
+  de: Schuld   | alternatives: Verantwortung  <- CHECK
+
+## WORD: blank
+[blank:empty_unmarked] adjective · A1
+  gloss: empty or without writing, pictures, or other marks
+  definition: with nothing written or drawn on it
+  example: Please write your name on the blank page.
+  tr: boş   | alternatives: yazısız
+  de: leer   | alternatives: unbeschrieben  <- CHECK
+[blank:empty_space] noun · B1
+  gloss: a space left empty for someone to fill in
+  definition: an empty area on a form for writing an answer
+  example: Please write your name in the blank at the top.
+  tr: boşluk   | alternatives: boş yer
+  de: Lücke   | alternatives: Feld  <- CHECK
+
+## WORD: blanket
+[blanket:bed_cover] noun · A2
+  gloss: a thick cover used on a bed to keep warm
+  definition: a thick cover that keeps you warm in bed
+  example: She pulled the blanket up to her chin.
+  tr: battaniye
+  de: Decke   | alternatives: Bettdecke / Wolldecke  <- CHECK
+[blanket:thick_layer] noun · B1
+  gloss: a thick layer of something covering a surface
+  definition: a thick amount of material lying across a surface
+  example: A blanket of snow covered the road by morning.
+  tr: tabaka   | alternatives: örtü / katman
+  de: Schicht   | alternatives: Decke  <- CHECK
+
+## WORD: blast
+[blast:explosion] noun · B2
+  gloss: a sudden violent explosion or burst of energy
+  definition: a sudden, powerful release of energy that breaks or damages things
+  example: The gas leak caused a blast that damaged nearby windows.
+  tr: patlama   | alternatives: infilak
+  de: Explosion   | alternatives: Detonation  <- CHECK
+[blast:blow_up] verb · B2
+  gloss: to destroy or damage something with explosives
+  definition: to break or destroy something using explosives
+  example: Workers blasted the rock to make space for a road.
+  tr: patlatmak   | alternatives: havaya uçurmak
+  de: sprengen  <- CHECK
+[blast:loud_sound] noun · B2
+  gloss: a sudden very loud sound
+  definition: a sudden, very loud noise that surprises you
+  example: The blast from the firework made everyone jump.
+  tr: patlama   | alternatives: patlama sesi / gürültü
+  de: Knall   | alternatives: Krachen  <- CHECK
+[blast:play_loudly] verb · B2
+  gloss: to play music or sound at a very high volume
+  definition: to play music or another sound at a very high volume
+  example: They blasted music from the car all afternoon.
+  tr: son ses açmak   | alternatives: sonuna kadar açmak / yüksek sesle çalmak
+  de: laut aufdrehen   | alternatives: dröhnen lassen  <- CHECK
+
+## WORD: blaze
+[blaze:large_fire] noun · B2
+  gloss: a large, strong fire burning out of control
+  definition: a very big fire that is burning strongly and cannot be controlled
+  example: Firefighters worked all night to put out the blaze.
+  tr: yangın   | alternatives: büyük yangın
+  de: Feuer   | alternatives: Brand  <- CHECK
+[blaze:burn_brightly] verb · B2
+  gloss: to burn or shine very brightly and strongly
+  definition: to burn or shine with a strong, bright light
+  example: The headlights blazed through the fog as we drove home.
+  tr: parlamak   | alternatives: ışıldamak / alev alev yanmak
+  de: strahlen   | alternatives: leuchten  <- CHECK
+
+## WORD: bleach
+[bleach:whitening_chemical] noun · A2
+  gloss: a strong chemical used to make things white or clean
+  definition: a strong liquid used to remove color or dirt
+  example: Keep the bleach away from the children.
+  tr: çamaşır suyu
+  de: Bleichmittel   | alternatives: Bleiche  <- CHECK
+[bleach:make_white] verb · B1
+  gloss: to make something white or lighter in colour
+  definition: to make something white or lighter in color
+  example: She used lemon juice to bleach the stains on the cloth.
+  tr: beyazlatmak   | alternatives: ağartmak
+  de: bleichen   | alternatives: aufhellen  <- CHECK
+
+## WORD: bleed
+[bleed:lose_blood] verb · B1
+  gloss: to lose blood from a wound or injury
+  definition: to have blood come out of your body after you are hurt
+  example: His finger began to bleed after he cut it.
+  tr: kanamak
+  de: bluten  <- CHECK
+[bleed:color_run] verb · B1
+  gloss: for a dye or color to spread into something else
+  definition: to spread from one material into another, usually a dye or color
+  example: Wash the red shirt alone, or the color will bleed.
+  tr: boya vermek   | alternatives: renk vermek
+  de: ausbluten   | alternatives: abfärben  <- CHECK
+
+## WORD: blend
+[blend:mix_together] verb · B1
+  gloss: to mix two or more things together
+  definition: to put different ingredients together so they become one
+  example: Blend the fruit with yogurt for a quick breakfast.
+  tr: karıştırmak   | alternatives: harmanlamak
+  de: mischen   | alternatives: vermischen  <- CHECK
+[blend:mixture] noun · B2
+  gloss: a mixture of different things
+  definition: a combination of different ingredients, styles, or qualities
+  example: The café sells a special blend of coffee from Brazil.
+  tr: karışım
+  de: Mischung   | alternatives: Gemisch  <- CHECK
+
+## WORD: bless
+[bless:ask_gods_favour] verb · B1
+  gloss: to ask God to protect or help someone or something
+  definition: to ask a higher power to protect or help someone
+  example: The old priest blessed the young couple at their wedding.
+  tr: kutsamak
+  de: segnen  <- CHECK
+
+## WORD: blessing
+[blessing:something_fortunate] noun · B1
+  gloss: something good that you are grateful for
+  definition: something good that makes you feel thankful
+  example: After months of searching, finding this apartment was a blessing.
+  tr: nimet   | alternatives: lütuf / şans
+  de: Segen   | alternatives: Glück  <- CHECK
+[blessing:religious_approval] noun · B1
+  gloss: a prayer asking God to protect or help someone
+  definition: words said to ask a higher power to protect someone
+  example: The priest gave the children a blessing before their journey.
+  tr: dua   | alternatives: hayır dua
+  de: Segen  <- CHECK
+
+## WORD: blind
+[blind:unable_to_see] adjective · B1
+  gloss: not able to see; without the ability to see
+  definition: not able to see
+  example: The blind musician played beautifully at the concert.
+  tr: kör   | alternatives: görme engelli
+  de: blind  <- CHECK
+
+## WORD: blindly
+[blindly:without_sight] adverb · B2
+  gloss: without being able to see
+  definition: without using your eyes because you cannot see
+  example: After the lights failed, she walked blindly along the hallway.
+  tr: körlemesine   | alternatives: görmeden
+  de: blind  <- CHECK
+[blindly:without_thinking] adverb · B2
+  gloss: without thinking carefully or questioning what you are doing
+  definition: without stopping to consider whether an action is sensible or right
+  example: She blindly followed the instructions and missed an important warning.
+  tr: körü körüne   | alternatives: düşünmeden / sorgulamadan
+  de: blind   | alternatives: blindlings  <- CHECK
+
+## WORD: blindness
+[blindness:lack_of_sight] noun · B2
+  gloss: the condition of being unable to see, partly or completely
+  definition: the condition of being unable to see
+  example: His blindness did not stop him from living a full life.
+  tr: körlük   | alternatives: görme kaybı
+  de: Blindheit  <- CHECK
+
+## WORD: blink
+[blink:close_eyes_briefly] verb · B1
+  gloss: to close and open your eyes quickly
+  definition: to shut and open your eyes very quickly
+  example: The bright light made him blink several times.
+  tr: gözünü kırpmak   | alternatives: göz kırpmak
+  de: blinzeln  <- CHECK
+[blink:light_flash] verb · B1
+  gloss: to shine on and off quickly, as a light does
+  definition: to shine briefly, go dark, and shine again
+  example: The warning symbol blinked on the control panel.
+  tr: yanıp sönmek
+  de: blinken  <- CHECK
+
+## WORD: block
+[block:solid_piece] noun · A1
+  gloss: a solid piece of hard material with flat sides
+  definition: a hard, solid piece with flat sides
+  example: The child built a tower with a wooden block.
+  tr: blok   | alternatives: parça
+  de: Block   | alternatives: Klotz  <- CHECK
+[block:city_area] noun · A2
+  gloss: an area of buildings in a city surrounded by streets
+  definition: a group of buildings with streets on all sides
+  example: The school is on the next block, near the park.
+  tr: ada   | alternatives: blok
+  de: Häuserblock   | alternatives: Block / Straßenblock  <- CHECK
+[block:obstruct] verb · B1
+  gloss: to stop something from moving or passing through
+  definition: to prevent a person or thing from moving forward or getting through
+  example: A fallen tree blocked the road after the storm.
+  tr: engellemek   | alternatives: kapatmak / tıkamak
+  de: blockieren   | alternatives: versperren  <- CHECK
+[block:building] noun · A2
+  gloss: a large building divided into separate flats or offices
+  definition: a large building with many flats or offices inside
+  example: She lives in a new block near the station.
+  tr: apartman   | alternatives: blok
+  de: Wohnblock  <- CHECK
+
+## WORD: blog
+[blog:online_journal] noun · B1
+  gloss: a website where someone regularly writes about their life or a topic
+  definition: a website where a person regularly writes about their life or interests
+  example: She writes about her travels in a popular blog.
+  tr: blog
+  de: Blog   | alternatives: Weblog  <- CHECK
+
+## WORD: blogger
+[blogger:blog_writer] noun · B1
+  gloss: a person who writes and maintains a blog
+  definition: a person who writes regular posts on a personal website
+  example: She became a popular blogger after writing about her travels.
+  tr: blog yazarı   | alternatives: blogcu
+  de: Blogger  <- CHECK
+
+## WORD: blond
+[blond:light_hair] adjective · A2
+  gloss: having light yellow or golden hair
+  definition: having hair that is pale yellow or gold
+  example: My brother is blond, but I have dark hair.
+  tr: sarışın
+  de: blond  <- CHECK
+
+## WORD: blonde
+[blonde:light_hair] adjective · A2
+  gloss: having light yellow or golden hair
+  definition: having hair that is light yellow or golden in color
+  example: My sister is blonde, but I have dark hair.
+  tr: sarışın
+  de: blond  <- CHECK
+[blonde:person_with_light_hair] noun · B2
+  gloss: a person with light yellow or golden hair
+  definition: a person whose hair is pale yellow or gold
+  example: The blonde in the front row asked a question.
+  tr: sarışın
+  de: Blondine   | alternatives: Blonde  <- CHECK
+
+## WORD: blood
+[blood:red_fluid] noun · A2
+  gloss: the red liquid that flows through the body
+  definition: the red liquid that moves around inside your body
+  example: The nurse put pressure on the cut until the blood stopped flowing.
+  tr: kan
+  de: Blut  <- CHECK
+[blood:family_lineage] noun · B2
+  gloss: family origin or descent
+  definition: family origin or the group of people you come from
+  example: She is proud of the noble blood in her family.
+  tr: soy   | alternatives: soy sop
+  de: Blut   | alternatives: Abstammung / Herkunft  <- CHECK
+
+## WORD: bloodstream
+[bloodstream:circulating_blood] noun · B2
+  gloss: the blood flowing through the body's blood vessels
+  definition: the red liquid moving around inside a person's body
+  example: The medicine enters the bloodstream within a few minutes.
+  tr: kan dolaşımı
+  de: Blutkreislauf   | alternatives: Blutbahn  <- CHECK
+
+## WORD: bloody
+[bloody:covered_in_blood] adjective · B2
+  gloss: covered with blood or bleeding
+  definition: covered with the red liquid inside your body
+  example: His hands were bloody after the accident in the kitchen.
+  tr: kanlı
+  de: blutig   | alternatives: blutverschmiert  <- CHECK
+
+## WORD: bloom
+[bloom:flower] noun · A2
+  gloss: a flower, especially one on a plant or tree
+  definition: a colorful part of a plant that can grow into fruit or seeds
+  example: A pink bloom appeared on the apple tree this spring.
+  tr: çiçek
+  de: Blüte  <- CHECK
+[bloom:flowering_state] noun · B1
+  gloss: the state or period of a plant flowering
+  definition: the time when a plant is open and flowering
+  example: The roses are in full bloom this month.
+  tr: çiçeklenme   | alternatives: çiçek açma
+  de: Blüte   | alternatives: Blütezeit  <- CHECK
+
+## WORD: blooming
+[blooming:in_flower] adjective · B1
+  gloss: having flowers open or in flower
+  definition: having flowers that are open
+  example: The garden looks beautiful with all the blooming roses.
+  tr: çiçek açmış   | alternatives: çiçekli
+  de: blühend  <- CHECK
+[blooming:thriving] adjective · B2
+  gloss: growing, developing, or doing very well
+  definition: growing, developing, or doing very well
+  example: The local arts scene is blooming, with new studios opening.
+  tr: gelişen
+  de: florierend   | alternatives: blühend / gedeihend  <- CHECK
+
+## WORD: blossom
+[blossom:flower_on_tree] noun · B2
+  gloss: a flower on a tree or bush
+  definition: a flower that grows on a tree or bush
+  example: The apple tree is covered with pink blossom in spring.
+  tr: çiçek
+  de: Blüte  <- CHECK
+
+## WORD: blouse
+[blouse:women_top] noun · A2
+  gloss: a loose shirt worn by women
+  definition: a loose shirt that women wear
+  example: She wore a white blouse to the meeting.
+  tr: bluz
+  de: Bluse  <- CHECK
+
+## WORD: blow
+[blow:move_air] verb · A1
+  gloss: to push air out or move through the air as wind
+  definition: to send air from your mouth or move as wind
+  example: The wind blew my hat into the garden.
+  tr: esmek
+  de: wehen   | alternatives: blasen  <- CHECK
+[blow:serious_setback] noun · B2
+  gloss: an event that causes serious disappointment or difficulty
+  definition: an event that causes serious disappointment or difficulty
+  example: Losing his job was a heavy blow to the family.
+  tr: darbe   | alternatives: sarsıntı / yıkım
+  de: Schlag   | alternatives: Rückschlag  <- CHECK
+[blow:hard_hit] noun · A2
+  gloss: a hard hit made with a hand or object
+  definition: a hard hit given with a hand or an object
+  example: The boxer took a heavy blow to his head.
+  tr: darbe   | alternatives: vuruş / yumruk
+  de: Schlag   | alternatives: Hieb  <- CHECK
+
+## WORD: blue
+[blue:color] adjective · A1
+  gloss: having the colour of a clear sky or sea
+  definition: having the color of a clear sky or the sea
+  example: She wore a blue dress to the party.
+  tr: mavi
+  de: blau  <- CHECK
+[blue:sad] adjective · B1
+  gloss: feeling or showing sadness
+  definition: feeling sad or unhappy
+  example: He felt blue after his best friend moved away.
+  tr: üzgün   | alternatives: kederli
+  de: traurig   | alternatives: bedrückt / niedergeschlagen  <- CHECK
+
+## WORD: bluff
+[bluff:deceive] verb · C1
+  gloss: to pretend to have something or to know something, to deceive
+  definition: to pretend you have knowledge or resources that you do not have
+  example: She claimed to have inside information, but was only bluffing.
+  tr: blöf yapmak   | alternatives: kandırmak
+  de: bluffen   | alternatives: vortäuschen  <- CHECK
+[bluff:deception] noun · C1
+  gloss: an attempt to deceive someone by pretending
+  definition: an act of pretending something is true to trick someone
+  example: His story about a rich uncle was just a bluff.
+  tr: blöf
+  de: Täuschung   | alternatives: Bluff / Täuschungsmanöver  <- CHECK
+
+## WORD: blunt
+[blunt:not_sharp] adjective · B1
+  gloss: having an edge or point that is not sharp
+  definition: not sharp and unable to cut well
+  example: This knife is blunt, so I cannot cut the bread.
+  tr: kör
+  de: stumpf  <- CHECK
+[blunt:direct_rude] adjective · B2
+  gloss: speaking directly and honestly, sometimes without politeness
+  definition: saying what you think very directly, without trying to be polite
+  example: Her blunt reply made everyone at the table uncomfortable.
+  tr: açık sözlü   | alternatives: patavatsız / dobra
+  de: direkt   | alternatives: unverblümt  <- CHECK
+[blunt:weaken_effect] verb · B2
+  gloss: to reduce the strength or impact of something
+  definition: to make something less strong or less effective
+  example: The new rules may blunt the effect of the tax cut.
+  tr: zayıflatmak   | alternatives: azaltmak
+  de: abschwächen   | alternatives: dämpfen / mildern  <- CHECK
+
+## WORD: blur
+[blur:make_unclear] verb · B2
+  gloss: to make something hard to see or hear clearly
+  definition: to make something difficult to see or hear clearly
+  example: Tears blurred her vision as she said goodbye.
+  tr: bulanıklaştırmak
+  de: verschwimmen lassen   | alternatives: trüben  <- CHECK
+[blur:become_unclear] verb · B2
+  gloss: to become hard to see or hear clearly
+  definition: to become difficult to see or hear distinctly
+  example: The words began to blur as my eyes grew tired.
+  tr: bulanıklaşmak   | alternatives: bulanmak / belirsizleşmek
+  de: verschwimmen   | alternatives: unscharf werden  <- CHECK
+
+## WORD: blush
+[blush:facial_redness] noun · B1
+  gloss: temporary facial redness, or to become red from embarrassment or emotion
+  definition: a red color that appears on your face when you feel shy
+  example: A deep blush spread across her cheeks when he smiled at her.
+  tr: kızarma
+  de: Erröten   | alternatives: Röte  <- CHECK
+[blush:cheek_makeup] noun · B1
+  gloss: pink powder or cream applied to the cheeks
+  definition: pink powder or cream that you put on your cheeks
+  example: She added a little blush to her cheeks before the party.
+  tr: allık
+  de: Rouge   | alternatives: Wangenrouge  <- CHECK
+
+## WORD: board
+[board:flat_piece_of_material] noun · A1
+  gloss: a flat piece of wood or other material used for a purpose
+  definition: a flat piece of wood or other hard material
+  example: He cut the bread on a wooden board.
+  tr: tahta   | alternatives: levha
+  de: Brett   | alternatives: Platte  <- CHECK
+[board:get_on_vehicle] verb · B1
+  gloss: to get onto a plane, ship, train or bus
+  definition: to get onto a plane, ship, train or bus
+  example: We will board the plane in about twenty minutes.
+  tr: binmek
+  de: einsteigen   | alternatives: an Bord gehen  <- CHECK
+[board:managing_group] noun · B2
+  gloss: a group of people who manage a company or organization
+  definition: a group of people chosen to make decisions for a company
+  example: The board will meet tomorrow to discuss the new plan.
+  tr: yönetim kurulu   | alternatives: kurul
+  de: Vorstand   | alternatives: Gremium  <- CHECK
+[board:blackboard_surface] noun · A2
+  gloss: a flat surface in a classroom for writing on
+  definition: a flat surface on a classroom wall that a teacher writes on
+  example: Please copy the homework from the board.
+  tr: tahta
+  de: Tafel  <- CHECK
+
+## WORD: boast
+[boast:talk_proudly] verb · B1
+  gloss: to speak proudly about something you have done or possess
+  definition: to talk with too much pride about what you have or did
+  example: He likes to boast about his new car to everyone.
+  tr: övünmek   | alternatives: böbürlenmek
+  de: angeben   | alternatives: prahlen  <- CHECK
+[boast:have_feature] verb · B2
+  gloss: to have something good that is worth being proud of
+  definition: to have something good or impressive that makes people admire you
+  example: This small town boasts three excellent museums and a famous park.
+  tr: sahip olmak   | alternatives: barındırmak / bulundurmak
+  de: aufweisen   | alternatives: verfügen über  <- CHECK
+
+## WORD: boat
+[boat:watercraft] noun · A1
+  gloss: a small vehicle for travelling on water
+  definition: a small vehicle that carries people across water
+  example: We crossed the lake in a small boat.
+  tr: tekne   | alternatives: kayık
+  de: Boot  <- CHECK
+
+## WORD: body
+[body:physical_form] noun · A1
+  gloss: the whole physical structure of a person or animal
+  definition: the whole physical form of a person or animal
+  example: The doctor checked my body after the fall.
+  tr: vücut   | alternatives: beden
+  de: Körper  <- CHECK
+[body:dead_person] noun · B2
+  gloss: a dead person
+  definition: a person who is no longer alive
+  example: Police found the body near the river yesterday morning.
+  tr: ceset
+  de: Leiche   | alternatives: Toter  <- CHECK
+[body:main_part] noun · B1
+  gloss: the main or central part of something
+  definition: the main or central part of something
+  example: The body of the report contains all the important details.
+  tr: ana bölüm   | alternatives: gövde / ana kısım
+  de: Hauptteil   | alternatives: Kern  <- CHECK
+[body:group_of_people] noun · B2
+  gloss: a group of people with a shared purpose
+  definition: an organized group of people who work together for a shared aim
+  example: A governing body sets the rules for the whole sport.
+  tr: kurul   | alternatives: organ / heyet
+  de: Gremium   | alternatives: Körperschaft  <- CHECK
+
+## WORD: bodyguard
+[bodyguard:protector_person] noun · B1
+  gloss: a person paid to protect someone from danger
+  definition: someone whose job is to keep another person safe from harm
+  example: The famous singer never goes anywhere without a bodyguard.
+  tr: koruma
+  de: Leibwächter   | alternatives: Personenschützer  <- CHECK
+
+## WORD: boil
+[boil:heat_liquid] verb · A2
+  gloss: to heat a liquid until it bubbles and turns to steam
+  definition: to heat a liquid until it bubbles and gives off steam
+  example: Please boil some water so we can make tea.
+  tr: kaynatmak
+  de: kochen  <- CHECK
+
+## WORD: boiled
+[boiled:cooked_in_water] adjective · A2
+  gloss: cooked by being kept in very hot water
+  definition: cooked by being kept in very hot water
+  example: We had boiled eggs and toast for breakfast.
+  tr: haşlanmış
+  de: gekocht  <- CHECK
+
+## WORD: boiling
+[boiling:extremely_hot] adjective · B2
+  gloss: extremely hot, especially of boiling liquids or weather
+  definition: extremely hot, especially when describing a liquid or the weather
+  example: It was boiling on the train, so I opened a window.
+  tr: çok sıcak   | alternatives: kaynar / kavurucu
+  de: brütend heiß   | alternatives: glühend heiß / sehr heiß  <- CHECK
+
+## WORD: bold
+[bold:brave] adjective · B1
+  gloss: willing to take risks; not afraid of danger
+  definition: not afraid to do dangerous or difficult things
+  example: She was bold enough to explore the cave alone.
+  tr: cesur   | alternatives: gözü pek / yiğit
+  de: mutig   | alternatives: kühn / wagemutig  <- CHECK
+[bold:clear_strong] adjective · B2
+  gloss: very clear, strong, or easy to notice
+  definition: easy to notice because it is strong and clear
+  example: The poster uses bold colors to attract attention.
+  tr: canlı   | alternatives: göze çarpan / belirgin
+  de: kräftig   | alternatives: auffällig  <- CHECK
+[bold:typeface] adjective · B1
+  gloss: a style of letters with thick dark strokes
+  definition: printed with thick, dark lines
+  example: Please make the heading bold so it stands out.
+  tr: kalın
+  de: fett  <- CHECK
+
+## WORD: boldly
+[boldly:bravely] adverb · B1
+  gloss: in a brave, confident way, without fear
+  definition: without fear, and with confidence
+  example: She boldly asked the manager for a second chance.
+  tr: cesurca   | alternatives: yiğitçe / korkusuzca
+  de: mutig   | alternatives: kühn  <- CHECK
+[boldly:strikingly] adverb · B2
+  gloss: in a strong, noticeable, or unconventional way
+  definition: in a way that is very noticeable and unusual
+  example: She painted the walls boldly in bright orange and purple.
+  tr: cesurca   | alternatives: göze çarpacak şekilde / çarpıcı biçimde
+  de: auffällig   | alternatives: kühn / gewagt  <- CHECK
+
+## WORD: bolt
+[bolt:metal_fastener] noun · B2
+  gloss: a metal screw with a flat end and a nut
+  definition: a metal screw with a flat end and a nut
+  example: He tightened the bolt with a wrench.
+  tr: cıvata
+  de: Schraube   | alternatives: Bolzen  <- CHECK
+[bolt:run_away] verb · B2
+  gloss: to run away suddenly
+  definition: to leave a place very suddenly, often to escape
+  example: The frightened horse bolted through the open gate.
+  tr: kaçmak   | alternatives: fırlamak / sıvışmak
+  de: davonrennen   | alternatives: davonlaufen / davonstürmen / ausreißen  <- CHECK
+[bolt:lightning_flash] noun · B2
+  gloss: a flash of lightning
+  definition: a sudden bright flash of light in the sky during a storm
+  example: A bolt of lightning lit up the sky before the thunder.
+  tr: yıldırım   | alternatives: şimşek
+  de: Blitz  <- CHECK
+[bolt:secure_with_bolt] verb · B2
+  gloss: to fasten a door or window with a sliding metal bar
+  definition: to secure a door or window by sliding a metal bar across it
+  example: Please bolt the back door before you go upstairs.
+  tr: sürgülemek
+  de: verriegeln   | alternatives: absperren  <- CHECK
+
+## WORD: bomb
+[bomb:explosive_device] noun · B1
+  gloss: a weapon that explodes and causes damage
+  definition: a weapon that explodes and causes damage
+  example: The soldiers found a bomb hidden under the bridge.
+  tr: bomba
+  de: Bombe  <- CHECK
+[bomb:attack_with_bombs] verb · B1
+  gloss: to attack a place by dropping or throwing bombs
+  definition: to attack a place by dropping explosive weapons on it
+  example: The planes bombed the bridge during the war.
+  tr: bombalamak
+  de: bombardieren   | alternatives: bomben  <- CHECK
+
+## WORD: bombard
+[bombard:attack_with_bombs] noun · B2
+  gloss: to attack a place with bombs or shells
+  definition: to attack a place repeatedly with explosive shells
+  example: Planes bombarded the port throughout the night.
+  tr: bombardıman etmek   | alternatives: bombalamak
+  de: bombardieren  <- CHECK
+[bombard:overwhelm_with_questions] noun · B2
+  gloss: to direct many questions or requests at someone
+  definition: to ask someone a great many questions at once
+  example: Reporters bombarded the minister with questions as she left.
+  tr: soru yağmuruna tutmak   | alternatives: bombardıman etmek
+  de: überhäufen   | alternatives: überschütten  <- CHECK
+
+## WORD: bomber
+[bomber:aircraft] noun · B2
+  gloss: a military aircraft that drops bombs
+  definition: a military plane designed to release explosives over a target
+  example: The bomber returned to base after its night mission.
+  tr: bombardıman uçağı
+  de: Bomber   | alternatives: Bombenflugzeug  <- CHECK
+
+## WORD: bombing
+[bombing:attack_with_bombs] noun · B2
+  gloss: an attack in which bombs are dropped or exploded
+  definition: an attack using explosives dropped from aircraft or set off on the ground
+  example: The bombing damaged several buildings near the station.
+  tr: bombalama
+  de: Bombenangriff   | alternatives: Bombardierung  <- CHECK
+
+## WORD: bond
+[bond:connection_relationship] noun · B1
+  gloss: a close connection or relationship between people
+  definition: a close connection or feeling of closeness between people
+  example: They faced the storm together, and their bond grew stronger.
+  tr: bağ   | alternatives: yakınlık
+  de: Bindung   | alternatives: Band / Verbindung  <- CHECK
+[bond:financial_instrument] noun · B2
+  gloss: a document promising to pay back money with interest
+  definition: a certificate showing that borrowed money will be repaid with extra money
+  example: The company issued a bond to fund its new railway.
+  tr: tahvil
+  de: Anleihe   | alternatives: Schuldverschreibung  <- CHECK
+
+## WORD: bone
+[bone:body_part] noun · A1
+  gloss: one of the hard parts inside a person’s or animal’s body
+  definition: one of the hard parts inside a body that form the frame
+  example: The dog is chewing a big bone in the garden.
+  tr: kemik
+  de: Knochen  <- CHECK
+
+## WORD: bonus
+[bonus:extra_payment] noun · A2
+  gloss: extra money or a reward added to normal pay or what is expected
+  definition: extra money added to what someone normally earns
+  example: The workers received a bonus for finishing the job early.
+  tr: prim   | alternatives: ikramiye
+  de: Bonus   | alternatives: Prämie  <- CHECK
+[bonus:extra_benefit] noun · B1
+  gloss: an extra advantage or pleasant thing added to something
+  definition: an additional good thing that makes an event or offer more enjoyable
+  example: The hotel room had a small balcony as a bonus.
+  tr: artı   | alternatives: ekstra avantaj
+  de: Bonus  <- CHECK
+
+## WORD: bony
+[bony:thin_person] adjective · B2
+  gloss: very thin, with little flesh on the bones
+  definition: very thin, with little flesh on the body
+  example: The old man's bony hands shook as he held the cup.
+  tr: sıska   | alternatives: kemikli
+  de: knochig   | alternatives: dürr  <- CHECK
+[bony:full_of_bones] adjective · B2
+  gloss: containing many bones, especially in fish or meat
+  definition: having many small hard parts inside, as some fish do
+  example: Be careful when you eat this fish; it is very bony.
+  tr: kılçıklı   | alternatives: kemikli
+  de: grätenreich   | alternatives: knochenreich  <- CHECK
+
+## WORD: book
+[book:written_work] noun · A1
+  gloss: a set of printed pages bound together for reading
+  definition: a set of printed pages joined together for reading
+  example: She reads a book before going to sleep.
+  tr: kitap
+  de: Buch  <- CHECK
+[book:reserve] verb · B1
+  gloss: to arrange to have or use something in the future
+  definition: to arrange to use a room, seat, or service at a later time
+  example: We booked a table for six at the restaurant.
+  tr: ayırtmak   | alternatives: rezervasyon yaptırmak
+  de: buchen   | alternatives: reservieren  <- CHECK
+
+## WORD: bookcase
+[bookcase:furniture_for_books] noun · A2
+  gloss: a piece of furniture with shelves for keeping books
+  definition: a piece of furniture with shelves for keeping things you read
+  example: She put the new novel on the bookcase.
+  tr: kitaplık   | alternatives: kitap dolabı
+  de: Bücherregal   | alternatives: Bücherschrank  <- CHECK
+
+## WORD: booking
+[booking:reservation] noun · B1
+  gloss: an arrangement to have a seat, room, or ticket kept for you
+  definition: an arrangement to keep a seat, room, or ticket for you
+  example: I made a booking for two nights at the hotel.
+  tr: rezervasyon
+  de: Buchung   | alternatives: Reservierung  <- CHECK
+
+## WORD: bookish
+[bookish:fond_of_reading] adjective · B2
+  gloss: enjoying reading and studying books very much
+  definition: enjoying reading and learning from written works
+  example: She's bookish and spends weekends at the library.
+  tr: kitap kurdu   | alternatives: okumayı seven / kitapsever
+  de: lesebegeistert   | alternatives: bücherliebend / lesefreudig  <- CHECK
+[bookish:studious_formal] adjective · B2
+  gloss: more interested in books than in real life
+  definition: more interested in academic ideas than practical experiences
+  example: She gave a bookish answer when we asked how to fix it.
+  tr: kitabî   | alternatives: teorik / akademik
+  de: theoretisch   | alternatives: weltfremd  <- CHECK
+
+## WORD: booklet
+[booklet:booklet] noun · B2
+  gloss: a small, thin book, often containing information or pictures
+  definition: a small, thin set of printed pages with information or pictures
+  example: Please take a booklet at the museum entrance before your tour.
+  tr: kitapçık
+  de: Broschüre   | alternatives: Heft  <- CHECK
+
+## WORD: bookmark
+[bookmark:page_marker] noun · B2
+  gloss: a strip or object placed in a book to mark your place
+  definition: a small object you put between pages to keep your place
+  example: She put a bookmark in her novel before going to bed.
+  tr: kitap ayracı   | alternatives: ayraç
+  de: Lesezeichen  <- CHECK
+[bookmark:save_web_page] verb · B2
+  gloss: to save a webpage link so you can find it again
+  definition: to keep a link to a website so you can find it later
+  example: I bookmarked that recipe so I could cook it this weekend.
+  tr: yer imlerine eklemek   | alternatives: favorilere eklemek
+  de: als Lesezeichen speichern  <- CHECK
+[bookmark:saved_web_address] noun · B2
+  gloss: a saved webpage link you can return to quickly
+  definition: a saved link to a website you can open again later
+  example: I added the recipe page to my bookmarks for later.
+  tr: yer imi   | alternatives: favori
+  de: Lesezeichen  <- CHECK
+
+## WORD: bookshelf
+[bookshelf:furniture_for_books] noun · A2
+  gloss: a piece of furniture with shelves for keeping books
+  definition: a piece of furniture with flat levels for keeping reading material
+  example: We put the new novels on the bookshelf.
+  tr: kitaplık
+  de: Bücherregal  <- CHECK
+
+## WORD: bookshop
+[bookshop:bookshop] noun · A2
+  gloss: a shop where books are sold
+  definition: a shop that sells printed works for people to read
+  example: She bought a new novel at the bookshop yesterday.
+  tr: kitapçı
+  de: Buchhandlung   | alternatives: Buchladen  <- CHECK
+
+## WORD: bookstore
+[bookstore:bookstore] noun · A1
+  gloss: a shop that sells books
+  definition: a shop where people can buy stories and other things to read
+  example: I went to the bookstore after school to meet my friend.
+  tr: kitapçı   | alternatives: kitabevi
+  de: Buchhandlung   | alternatives: Buchladen  <- CHECK
+
+## WORD: boom
+[boom:loud_sound] noun · B1
+  gloss: a deep loud sound, like an explosion
+  definition: a sudden, low, powerful noise, often heard from far away
+  example: We heard a boom during the storm last night.
+  tr: gümbürtü   | alternatives: patlama sesi
+  de: Knall   | alternatives: Dröhnen / Donnern  <- CHECK
+[boom:rapid_growth] noun · B1
+  gloss: a period of fast economic growth or success
+  definition: a time when business activity or success increases very quickly
+  example: The town grew quickly during the tourism boom.
+  tr: patlama   | alternatives: canlanma
+  de: Aufschwung   | alternatives: Boom  <- CHECK
+
+## WORD: boost
+[boost:increase_improve] verb · B2
+  gloss: to increase or improve something
+  definition: to make something larger, better or more successful
+  example: The new training program will boost our team's performance.
+  tr: artırmak   | alternatives: iyileştirmek
+  de: steigern   | alternatives: verbessern / erhöhen  <- CHECK
+[boost:increase] noun · B2
+  gloss: an increase or improvement in amount, level, or quality
+  definition: a rise or improvement in the amount or level of something
+  example: The new ad campaign gave sales a big boost.
+  tr: artış   | alternatives: yükseliş / iyileşme
+  de: Steigerung   | alternatives: Schub / Zuwachs  <- CHECK
+[boost:encouragement] noun · B2
+  gloss: something that gives someone more confidence or energy
+  definition: something that gives you more confidence or energy
+  example: Her kind words were a real boost before the exam.
+  tr: moral desteği   | alternatives: moral
+  de: Auftrieb  <- CHECK
+
+## WORD: boot
+[boot:footwear] noun · A2
+  gloss: a strong shoe that covers the foot and ankle
+  definition: a strong shoe that covers your foot and ankle
+  example: She put on her boots before walking in the snow.
+  tr: bot
+  de: Stiefel  <- CHECK
+[boot:car_compartment] noun · B1
+  gloss: the covered space at the back of a car for luggage
+  definition: the covered space at the back of a car for bags
+  example: Put the suitcases in the boot before we leave.
+  tr: bagaj   | alternatives: bagaj bölmesi
+  de: Kofferraum  <- CHECK
+
+## WORD: booth
+[booth:small_enclosure] noun · B2
+  gloss: a small partly enclosed place for one person to use
+  definition: a small space with walls on some sides, used by one person
+  example: She stepped into the booth to make a private phone call.
+  tr: kabin
+  de: Kabine   | alternatives: Zelle  <- CHECK
+[booth:market_stall] noun · B2
+  gloss: a small open stand where goods are sold or shown
+  definition: a small open space at a market where sellers display or sell products
+  example: We bought fresh honey from a booth near the entrance.
+  tr: tezgâh   | alternatives: stant
+  de: Stand   | alternatives: Marktstand / Verkaufsstand  <- CHECK
+[booth:restaurant_seating] noun · B2
+  gloss: a restaurant table surrounded by fixed benches
+  definition: a restaurant table with seats attached around it
+  example: We waited for a booth near the window.
+  tr: separe   | alternatives: loca
+  de: Sitznische   | alternatives: Nische  <- CHECK
+
+## WORD: border
+[border:line_between_countries] noun · B1
+  gloss: the line separating two countries or areas
+  definition: a line that marks where one country or area ends and another begins
+  example: We crossed the border by train early this morning.
+  tr: sınır
+  de: Grenze  <- CHECK
+[border:edge_of_surface] noun · B1
+  gloss: the outer edge of something, sometimes marked by a decorative strip
+  definition: the outer edge of something, often with a decorative strip
+  example: She planted pretty flowers along the border of the garden.
+  tr: kenar
+  de: Rand   | alternatives: Saum  <- CHECK
+
+## WORD: bore
+[bore:make_uninterested] verb · B1
+  gloss: to make someone feel tired and uninterested
+  definition: to make someone lose interest and feel tired
+  example: Long speeches always bore the students in class.
+  tr: sıkmak   | alternatives: canını sıkmak / bıktırmak
+  de: langweilen  <- CHECK
+[bore:make_hole] verb · B2
+  gloss: to make a deep hole in something hard
+  definition: to make a deep, narrow opening in a hard material
+  example: Workers bore through the rock to reach the water.
+  tr: delmek
+  de: bohren  <- CHECK
+
+## WORD: bored
+[bored:bored] adjective · A2
+  gloss: feeling impatient or unhappy because you have nothing interesting to do
+  definition: feeling unhappy because nothing interesting is happening
+  example: I felt bored during the long wait at the station.
+  tr: sıkılmış   | alternatives: canı sıkılmış
+  de: gelangweilt  <- CHECK
+
+## WORD: boredom
+[boredom:feeling_bored] noun · B1
+  gloss: the feeling of being tired and impatient from lack of interest
+  definition: a feeling when nothing seems interesting and time passes slowly
+  example: The long bus ride filled me with boredom.
+  tr: can sıkıntısı
+  de: Langeweile  <- CHECK
+
+## WORD: boring
+[boring:not_interesting] adjective · A1
+  gloss: not interesting or exciting; making you feel tired
+  definition: not fun or exciting to watch, read, or do
+  example: The film was boring, so we went home.
+  tr: sıkıcı   | alternatives: can sıkıcı
+  de: langweilig  <- CHECK
+
+## WORD: born
+[born:given_birth] adjective · A2
+  gloss: having come into life; brought into the world
+  definition: having started to live when coming out of your mother
+  example: She was born in a small village near the sea.
+  tr: doğmak
+  de: geboren  <- CHECK
+[born:naturally_gifted] adjective · B2
+  gloss: having a natural ability from birth
+  definition: having a strong natural ability to do something
+  example: He is a born leader, and everyone listens to him.
+  tr: doğuştan   | alternatives: doğuştan yetenekli
+  de: naturbegabt   | alternatives: geboren / begabt  <- CHECK
+
+## WORD: borrow
+[borrow:borrow_temporarily] verb · A1
+  gloss: take and use something temporarily, intending to give it back
+  definition: to take something for a short time and give it back later
+  example: Can I borrow your pen for a minute?
+  tr: ödünç almak
+  de: leihen   | alternatives: ausleihen  <- CHECK
+[borrow:adopt_from_elsewhere] verb · B2
+  gloss: take a word or idea from another language or person
+  definition: to take a word or idea from another language or person and use it
+  example: English borrowed several food words from French.
+  tr: almak   | alternatives: ödünç almak
+  de: übernehmen   | alternatives: entlehnen  <- CHECK
+
+## WORD: borrowing
+[borrowing:act_of_taking_loan] noun · C1
+  gloss: the act of taking and using something that must later be returned
+  definition: temporary use of another person's property, with a promise to return it
+  example: The library allows borrowing for up to three weeks.
+  tr: ödünç alma
+  de: Ausleihen   | alternatives: Entleihen  <- CHECK
+
+## WORD: boss
+[boss:person_in_charge] noun · A2
+  gloss: the person who is in charge of you at work
+  definition: the person who tells you what to do at your job
+  example: My boss asked me to finish the report today.
+  tr: patron   | alternatives: amir / yönetici
+  de: Chef   | alternatives: Vorgesetzter  <- CHECK
+
+## WORD: bossy
+[bossy:domineering] adjective · B2
+  gloss: always telling other people what to do
+  definition: always telling other people what to do
+  example: My neighbor is bossy and always tells us how to park.
+  tr: buyurgan   | alternatives: otoriter
+  de: herrisch   | alternatives: dominant  <- CHECK
+
+## WORD: botanical
+[botanical:relating_to_plants] adjective · C1
+  gloss: relating to plants or the scientific study of plants
+  definition: connected with plants or the science that studies them
+  example: The museum's botanical collection includes samples from several regions.
+  tr: botanik
+  de: botanisch  <- CHECK
+
+## WORD: botany
+[botany:study_of_plants] noun · B2
+  gloss: the scientific study of plants
+  definition: the scientific study of plants and how they grow
+  example: She studied botany at university and now works in a garden.
+  tr: botanik
+  de: Botanik  <- CHECK
+
+## WORD: both
+[both:two_together] determiner · A1
+  gloss: the two people or things considered together
+  definition: the two people or things seen as one group
+  example: Both children went home together after school.
+  tr: her iki   | alternatives: ikisi de
+  de: beide  <- CHECK
+[both:both_as_well] adverb · A1
+  gloss: used to include two facts, qualities, or alternatives
+  definition: used to say that two things are true or happen
+  example: She both sings and plays the guitar.
+  tr: hem   | alternatives: hem de
+  de: sowohl  <- CHECK
+
+## WORD: bother
+[bother:trouble_someone] verb · A2
+  gloss: to annoy or disturb someone
+  definition: to annoy someone or interrupt what they are doing
+  example: Sorry to bother you, but could you help me?
+  tr: rahatsız etmek
+  de: stören   | alternatives: belästigen  <- CHECK
+[bother:annoyance] noun · B1
+  gloss: trouble or difficulty caused by something
+  definition: something that causes difficulty or makes you feel annoyed
+  example: The long paperwork was a real bother during the move.
+  tr: zahmet   | alternatives: sıkıntı / dert
+  de: Ärger   | alternatives: Mühe  <- CHECK
+
+## WORD: bothered
+[bothered:concerned_worried] adjective · B2
+  gloss: worried or upset about something
+  definition: feeling worried or upset about something
+  example: She seemed bothered by the strange message she received.
+  tr: endişeli   | alternatives: kaygılı / rahatsız
+  de: beunruhigt   | alternatives: besorgt  <- CHECK
+
+## WORD: bothersome
+[bothersome:annoying] adjective · B2
+  gloss: causing annoyance or trouble
+  definition: causing slight annoyance or trouble to someone
+  example: The constant noise from the building site was very bothersome.
+  tr: rahatsız edici   | alternatives: can sıkıcı / sinir bozucu
+  de: lästig   | alternatives: ärgerlich / störend  <- CHECK
+
+## WORD: bottle
+[bottle:container] noun · A1
+  gloss: a glass or plastic container for liquids
+  definition: a container, usually made of glass or plastic, for holding liquids
+  example: Please bring a bottle of water for the trip.
+  tr: şişe
+  de: Flasche  <- CHECK
+[bottle:put_in_bottles] verb · B2
+  gloss: to put a liquid into bottles
+  definition: to put a liquid into containers for storage or sale
+  example: The workers bottle fresh juice every morning at the factory.
+  tr: şişelemek
+  de: abfüllen  <- CHECK
+
+## WORD: bottom
+[bottom:lowest_part] noun · A1
+  gloss: the lowest part or surface of something
+  definition: the lowest part or surface of something
+  example: My keys are at the bottom of my bag.
+  tr: dip   | alternatives: alt
+  de: Boden  <- CHECK
+[bottom:buttocks] noun · A2
+  gloss: the part of the body you sit on
+  definition: the two rounded parts of your body that you sit on
+  example: He fell on his bottom while playing in the garden.
+  tr: popo   | alternatives: kıç
+  de: Hintern   | alternatives: Po / Gesäß  <- CHECK
+
+## WORD: boulder
+[boulder:large_rock] noun · B1
+  gloss: a very large rock, often rounded
+  definition: a very large piece of stone, often smooth and round
+  example: We stopped to rest beside a boulder on the trail.
+  tr: kaya   | alternatives: büyük kaya / iri kaya
+  de: Felsbrocken   | alternatives: Findling / Felsblock  <- CHECK
+
+## WORD: bounce
+[bounce:rebound] verb · B1
+  gloss: to spring back after hitting a surface
+  definition: to move back up after hitting a surface
+  example: The ball hit the wall and bounced back to me.
+  tr: sekmek
+  de: zurückprallen   | alternatives: abprallen  <- CHECK
+[bounce:springing_movement] noun · B2
+  gloss: a movement of springing back after hitting a surface
+  definition: a springing movement back after hitting a surface
+  example: Let the ball take one bounce before you hit it.
+  tr: sekme   | alternatives: sıçrama
+  de: Rückprall   | alternatives: Sprung  <- CHECK
+[bounce:repeated_jumping] verb · B1
+  gloss: to move up and down with repeated energetic jumps
+  definition: to jump up and down again and again with energy
+  example: The children bounce on the bed and laugh loudly.
+  tr: zıplamak   | alternatives: hoplamak
+  de: hüpfen   | alternatives: springen  <- CHECK
+
+## WORD: bound
+[bound:certain_to_happen] adjective · B1
+  gloss: certain or very likely to happen
+  definition: sure to happen or very likely to happen
+  example: With dark clouds overhead, rain is bound to come.
+  tr: kesin   | alternatives: kaçınılmaz
+  de: sicher   | alternatives: gewiss  <- CHECK
+[bound:obliged] adjective · B1
+  gloss: forced or obliged to do something
+  definition: required by a rule or situation to do something
+  example: As team captain, I felt bound to speak up.
+  tr: mecbur   | alternatives: zorunda / yükümlü
+  de: verpflichtet   | alternatives: gezwungen  <- CHECK
+[bound:tied_fast] adjective · B1
+  gloss: tied or fastened with rope
+  definition: tied tightly with rope or string so it cannot move
+  example: The prisoner's hands were bound behind his back.
+  tr: bağlı   | alternatives: bağlanmış
+  de: gefesselt   | alternatives: gebunden  <- CHECK
+[bound:traveling_toward] adjective · B2
+  gloss: traveling toward a particular destination
+  definition: going to a particular place
+  example: The train is bound for Edinburgh tonight.
+  tr: giden   | alternatives: gitmekte olan
+  de: unterwegs nach   | alternatives: in Richtung / mit Ziel  <- CHECK
+
+## WORD: boundary
+[boundary:dividing_line] noun · B1
+  gloss: a line that marks the edge or limit of an area
+  definition: a line that marks where one area ends and another begins
+  example: The river forms the boundary between the two countries.
+  tr: sınır   | alternatives: hudut
+  de: Grenze   | alternatives: Grenzlinie  <- CHECK
+
+## WORD: bouquet
+[bouquet:flower_arrangement] noun · B1
+  gloss: an attractively arranged bunch of flowers
+  definition: a group of flowers arranged together for display
+  example: She carried a bouquet into the church after the ceremony.
+  tr: buket   | alternatives: çiçek buketi
+  de: Blumenstrauß   | alternatives: Strauß  <- CHECK
+
+## WORD: bourbon
+[bourbon:whiskey_type] noun · B2
+  gloss: a type of American whiskey made mainly from corn
+  definition: an American alcoholic drink made mostly from corn
+  example: The menu lists bourbon among the drinks available.
+  tr: burbon
+  de: Bourbon   | alternatives: Bourbon-Whiskey  <- CHECK
+
+## WORD: bout
+[bout:short_period] noun · C1
+  gloss: a short period of experiencing or doing something
+  definition: a short time when someone does or experiences something
+  example: Short bouts of exercise during the day can improve your mood.
+  tr: dönem   | alternatives: süre
+  de: Phase  <- CHECK
+[bout:period_of_illness] noun · C1
+  gloss: a short period of illness or a strong feeling
+  definition: a short period of being ill or having a strong feeling
+  example: She had a bout of flu and stayed in bed for days.
+  tr: nöbet   | alternatives: kriz / atak
+  de: Anfall  <- CHECK
+[bout:fight_contest] noun · C1
+  gloss: a boxing match or other organized fight
+  definition: a boxing match or similar organized fight between two people
+  example: The champion won his bout in the third round last night.
+  tr: maç   | alternatives: müsabaka / karşılaşma
+  de: Kampf   | alternatives: Wettkampf  <- CHECK
+
+## WORD: bow
+[bow:bend_forward] verb · B1
+  gloss: to bend your head or upper body forward as a greeting or sign of respect
+  definition: to bend your head or upper body forward to show respect
+  example: The actor bowed to the audience before leaving the stage.
+  tr: eğilmek
+  de: sich verbeugen   | alternatives: sich verneigen  <- CHECK
+[bow:weapon_for_arrows] noun · B1
+  gloss: a curved weapon used to shoot arrows
+  definition: a curved piece of equipment used to send arrows through the air
+  example: She carried her bow and arrows on the hike.
+  tr: yay
+  de: Bogen  <- CHECK
+[bow:ribbon_knot] noun · B1
+  gloss: a decorative knot with two loops and loose ends
+  definition: a pretty knot with two loops, used to decorate gifts or hair
+  example: She tied a red bow around the birthday present.
+  tr: fiyonk   | alternatives: kurdele
+  de: Schleife  <- CHECK
+
+## WORD: bowl
+[bowl:round_container] noun · A1
+  gloss: a deep round dish used for food or liquid
+  definition: a deep, round dish for holding food or liquid
+  example: I had soup from a bowl for lunch.
+  tr: kâse   | alternatives: çanak
+  de: Schüssel   | alternatives: Schale  <- CHECK
+
+## WORD: box
+[box:container] noun · A1
+  gloss: a container with straight sides, often used for storing or carrying things
+  definition: a container with straight sides for keeping or carrying things
+  example: Put the old photos in this box.
+  tr: kutu
+  de: Kiste  <- CHECK
+[box:squared_space] noun · A2
+  gloss: a small square or rectangle on a form or page for writing or checking
+  definition: a small square on a paper where you write or mark
+  example: Please tick the box next to your name.
+  tr: kutu   | alternatives: kutucuk
+  de: Kästchen   | alternatives: Feld  <- CHECK
+
+## WORD: boxer
+[boxer:fighter] noun · B2
+  gloss: a person who fights as a sport with their fists
+  definition: an athlete who competes by striking opponents with gloved fists
+  example: The boxer entered the ring as the crowd cheered.
+  tr: boksör
+  de: Boxer  <- CHECK
+[boxer:dog_breed] noun · B2
+  gloss: a strong dog with a short flat nose and smooth coat
+  definition: a strong dog with a short flat nose and smooth coat
+  example: Their boxer needs a long walk every single day.
+  tr: boksör   | alternatives: boksör köpeği
+  de: Boxer  <- CHECK
+
+## WORD: boxing
+[boxing:combat_sport] noun · B1
+  gloss: a sport in which two people fight with their fists
+  definition: a sport where two people hit each other with gloved hands
+  example: She watches boxing every Friday night with her brother.
+  tr: boks
+  de: Boxen  <- CHECK
+
+## WORD: boy
+[boy:male_child] noun · A1
+  gloss: a male child or young man
+  definition: a young male person who is not yet an adult
+  example: The boys are playing football in the park.
+  tr: erkek çocuk   | alternatives: oğlan / delikanlı
+  de: Junge  <- CHECK
+[boy:son] noun · A1
+  gloss: someone's son
+  definition: a person's male child
+  example: Their boy visits them every Sunday.
+  tr: oğul
+  de: Sohn  <- CHECK
+
+## WORD: boycott
+[boycott:refuse_as_protest] verb · C1
+  gloss: to refuse to buy or use something as a protest
+  definition: to refuse to buy or use something as a protest
+  example: Shoppers threatened to boycott the store over its unfair treatment of workers.
+  tr: boykot etmek
+  de: boykottieren  <- CHECK
+[boycott:protest_act] noun · C1
+  gloss: an act of refusing to buy or use something as a protest
+  definition: a refusal to buy or use something as a way of protesting
+  example: The group organized a boycott of products made in that country.
+  tr: boykot
+  de: Boykott  <- CHECK
+
+## WORD: boyfriend
+[boyfriend:male_romantic_partner] noun · A1
+  gloss: a man someone is having a romantic relationship with
+  definition: a man that someone goes out with romantically
+  example: She brought her boyfriend to the family dinner.
+  tr: erkek arkadaş   | alternatives: sevgili
+  de: Freund  <- CHECK
+
+## WORD: bra
+[bra:undergarment] noun · A2
+  gloss: a piece of women's underwear worn to support the breasts
+  definition: a piece of underwear worn by women for support
+  example: She packed a clean bra for the weekend trip.
+  tr: sütyen
+  de: BH   | alternatives: Büstenhalter  <- CHECK
+
+## WORD: brace
+[brace:support_structure] noun · C1
+  gloss: a device or structure that holds or supports something in place
+  definition: a frame or bar that keeps something steady or in position
+  example: The shelf sagged, so we fitted a metal brace beneath it.
+  tr: destek   | alternatives: payanda
+  de: Stütze   | alternatives: Strebe  <- CHECK
+[brace:prepare_for_impact] verb · B2
+  gloss: to prepare yourself for something difficult or unpleasant
+  definition: to get ready for something difficult or bad that is coming
+  example: We braced for the storm as the wind grew stronger.
+  tr: kendini hazırlamak   | alternatives: hazırlanmak
+  de: sich wappnen   | alternatives: sich vorbereiten  <- CHECK
+[brace:teeth_straightener] noun · B1
+  gloss: a device worn on the teeth to straighten them
+  definition: a device worn over the teeth to help make them straight
+  example: She has worn a brace on her teeth for six months.
+  tr: diş teli
+  de: Zahnspange  <- CHECK
+[brace:strengthen] verb · C1
+  gloss: to support something and make it stronger or more stable
+  definition: to add support to something so it is less likely to bend or fall
+  example: They braced the old roof before the winter storms arrived.
+  tr: desteklemek   | alternatives: sağlamlaştırmak
+  de: abstützen   | alternatives: stützen / verstärken  <- CHECK
+
+## WORD: bracelet
+[bracelet:jewellery_worn_on_wrist] noun · B1
+  gloss: a piece of jewellery worn around the wrist
+  definition: a pretty band or chain worn around the wrist
+  example: She wore a silver bracelet on her left wrist.
+  tr: bileklik   | alternatives: bilezik
+  de: Armband  <- CHECK
+
+## WORD: bracket
+[bracket:punctuation_mark] noun · B2
+  gloss: a printed symbol used in pairs to enclose words or numbers
+  definition: a printed mark used in pairs to enclose extra words or numbers
+  example: Put the extra information in brackets at the end.
+  tr: parantez   | alternatives: ayraç
+  de: Klammer  <- CHECK
+[bracket:support_fixture] noun · B2
+  gloss: a piece attached to a wall to support a shelf or other object
+  definition: a piece fixed to a wall to hold up a shelf
+  example: He screwed the metal bracket into the wall before fitting the shelf.
+  tr: konsol   | alternatives: destek
+  de: Winkel   | alternatives: Halterung / Konsole  <- CHECK
+[bracket:category_group] noun · B2
+  gloss: a group or range with shared features, such as ages or prices
+  definition: a group or range that shares the same features
+  example: Most of our customers fall into the 30 to 40 age bracket.
+  tr: aralık   | alternatives: grup
+  de: Gruppe   | alternatives: Kategorie  <- CHECK
+
+## WORD: brag
+[brag:boastful_talk] noun · B2
+  gloss: a statement in which someone boasts about themselves
+  definition: a statement that proudly presents your own success or skill
+  example: Her latest brag made the team roll their eyes.
+  tr: böbürlenme   | alternatives: övünme
+  de: Prahlerei   | alternatives: Angeberei  <- CHECK
+
+## WORD: braid
+[braid:hair_braid] noun · B1
+  gloss: hair woven into a long, rope-like length
+  definition: a long section of hair made by crossing strands over each other
+  example: She tied a ribbon around her braid before the dance.
+  tr: örgü   | alternatives: saç örgüsü
+  de: Zopf  <- CHECK
+[braid:weave_strands] verb · B1
+  gloss: to weave hair or strands into a rope-like form
+  definition: to twist three or more lengths of hair together into one
+  example: She likes to braid her daughter's hair before school.
+  tr: örmek
+  de: flechten  <- CHECK
+
+## WORD: brain
+[brain:organ_in_head] noun · A1
+  gloss: the organ inside the head that controls thought and movement
+  definition: the soft part inside your head that helps you think and move
+  example: Reading and puzzles help keep your brain healthy.
+  tr: beyin
+  de: Gehirn  <- CHECK
+[brain:intelligence] noun · B1
+  gloss: the ability to think and learn; intelligence
+  definition: the ability to think clearly, understand things, and learn
+  example: She used her brain to find a way home.
+  tr: zekâ   | alternatives: akıl
+  de: Verstand   | alternatives: Intelligenz  <- CHECK
+
+## WORD: brainstorm
+[brainstorm:idea_session] noun · B1
+  gloss: a meeting or discussion to produce new ideas
+  definition: a meeting where people share ideas to solve a problem or plan something
+  example: We held a brainstorm to plan the school festival.
+  tr: beyin fırtınası   | alternatives: fikir toplantısı / fikir alışverişi
+  de: Brainstorming   | alternatives: Ideensammlung  <- CHECK
+
+## WORD: brainstorming
+[brainstorming:group_idea_generation] noun · B1
+  gloss: a group activity of suggesting many ideas freely
+  definition: a group activity where people suggest many ideas freely
+  example: We did some brainstorming before starting the new project.
+  tr: beyin fırtınası
+  de: Brainstorming   | alternatives: Ideenfindung / Ideensammlung  <- CHECK
+
+## WORD: brake
+[brake:vehicle_stopping_device] noun · A2
+  gloss: a device that slows or stops a vehicle
+  definition: a part of a vehicle used to slow it down or stop it
+  example: Press the brake gently as you approach the corner.
+  tr: fren
+  de: Bremse  <- CHECK
+[brake:slow_a_vehicle] verb · B1
+  gloss: to slow down or stop a vehicle
+  definition: to make a moving vehicle go slower or come to a stop
+  example: She had to brake suddenly when a dog ran into the road.
+  tr: fren yapmak   | alternatives: frenlemek
+  de: bremsen   | alternatives: abbremsen  <- CHECK
+
+## WORD: branch
+[branch:tree_part] noun · A2
+  gloss: a part of a tree that grows out from the trunk
+  definition: a thick part that grows out from the main stem of a tree
+  example: A bird built its nest on a branch near our window.
+  tr: dal
+  de: Ast  <- CHECK
+[branch:local_office] noun · B1
+  gloss: a local office or division of a larger organization
+  definition: a local part of a large company or organization
+  example: She works at the bank’s downtown branch.
+  tr: şube
+  de: Filiale   | alternatives: Niederlassung / Zweigstelle  <- CHECK
+[branch:divide_into_parts] verb · B2
+  gloss: to divide into separate directions, parts, or areas
+  definition: to divide into separate directions, parts, or areas
+  example: The road branches into two paths near the old bridge.
+  tr: ayrılmak   | alternatives: dallanmak / çatallanmak
+  de: sich verzweigen   | alternatives: sich gabeln / sich teilen  <- CHECK
+
+## WORD: brand
+[brand:product_name] noun · A2
+  gloss: a name or symbol identifying a product made by a particular company
+  definition: a name or sign used by a company to identify its products
+  example: Which brand of cereal do you usually buy?
+  tr: marka
+  de: Marke  <- CHECK
+[brand:type_kind] noun · B2
+  gloss: a particular type, kind, or style of something
+  definition: a particular type or style of something
+  example: She has a unique brand of humor that everyone enjoys.
+  tr: tarz   | alternatives: tür / çeşit
+  de: Art   | alternatives: Sorte  <- CHECK
+
+## WORD: brandy
+[brandy:spirit_drink] noun · B2
+  gloss: a strong alcoholic drink made from wine or fruit
+  definition: a strong alcoholic liquid made from grapes or other fruit
+  example: The restaurant serves brandy after dinner.
+  tr: brendi   | alternatives: konyak
+  de: Weinbrand   | alternatives: Branntwein  <- CHECK
+
+## WORD: brass
+[brass:yellow_metal] noun · B1
+  gloss: a bright yellow metal made from copper and zinc
+  definition: a shiny yellow metal made by mixing two other metals
+  example: The old door has a brass handle.
+  tr: pirinç
+  de: Messing  <- CHECK
+[brass:brass_instruments] noun · B1
+  gloss: musical instruments made of metal, like trumpets
+  definition: metal instruments that you blow to make music, like trumpets
+  example: The band's brass played loudly during the parade.
+  tr: bakır üflemeli çalgılar   | alternatives: bakır nefesli çalgılar / bakır üflemeliler
+  de: Blechbläser   | alternatives: Blechblasinstrumente  <- CHECK
+
+## WORD: brave
+[brave:courageous] adjective · A2
+  gloss: willing to face danger or pain without fear
+  definition: not afraid to do something difficult or dangerous
+  example: The brave firefighter entered the house to rescue a cat.
+  tr: cesur   | alternatives: yiğit / yürekli
+  de: mutig   | alternatives: tapfer  <- CHECK
+
+## WORD: bravely
+[bravely:without_fear] adverb · B1
+  gloss: in a way that shows courage when facing danger or difficulty
+  definition: in a way that shows courage when facing danger or difficulty
+  example: She bravely told the truth even though she was scared.
+  tr: cesurca   | alternatives: korkusuzca
+  de: mutig   | alternatives: tapfer  <- CHECK
+
+## WORD: bravery
+[bravery:courage] noun · B2
+  gloss: the quality of being brave when facing danger or pain
+  definition: the ability to face danger or pain without giving up
+  example: The firefighters showed bravery during the difficult rescue.
+  tr: cesaret   | alternatives: yiğitlik / yüreklilik
+  de: Mut   | alternatives: Tapferkeit  <- CHECK
+
+## WORD: breach
+[breach:violation_of_law] noun · C1
+  gloss: an act of breaking a law, agreement, duty, or trust
+  definition: an act of failing to obey a rule or keep a promise
+  example: The company was fined for a serious breach of safety rules.
+  tr: ihlal   | alternatives: aykırılık
+  de: Verstoß   | alternatives: Verletzung  <- CHECK
+[breach:gap_in_defences] noun · C1
+  gloss: a gap or opening in a wall, barrier, or line of defense
+  definition: a hole or opening made in a wall or barrier
+  example: The soldiers rushed through the breach in the castle wall.
+  tr: gedik
+  de: Bresche   | alternatives: Lücke  <- CHECK
+
+## WORD: bread
+[bread:food] noun · A1
+  gloss: a basic food made from flour and baked in an oven
+  definition: a common food made from flour and baked
+  example: We ate bread with soup for lunch.
+  tr: ekmek
+  de: Brot  <- CHECK
+
+## WORD: break
+[break:damage_into_pieces] verb · A1
+  gloss: to damage something by separating it into pieces
+  definition: to make something come apart into smaller pieces
+  example: Be careful, or you will break the glass.
+  tr: kırmak
+  de: zerbrechen  <- CHECK
+[break:rest_period] noun · A2
+  gloss: a short period of rest between activities or work
+  definition: a short time to relax between periods of work or activity
+  example: Let's have a break before we start the next lesson.
+  tr: mola
+  de: Pause   | alternatives: Unterbrechung  <- CHECK
+[break:stop_working] verb · A2
+  gloss: for a machine or device to stop working
+  definition: to stop working because of a problem
+  example: The washing machine broke during the night.
+  tr: bozulmak
+  de: kaputtgehen   | alternatives: ausfallen  <- CHECK
+[break:fail_to_keep] verb · B1
+  gloss: to fail to keep a rule, promise, or agreement
+  definition: to not do what you promised or what an agreement requires
+  example: She broke her promise and arrived an hour late.
+  tr: bozmak   | alternatives: çiğnemek
+  de: brechen   | alternatives: verletzen / nicht einhalten  <- CHECK
+
+## WORD: breakable
+[breakable:easily_broken] adjective · B2
+  gloss: able to be broken, especially easily
+  definition: easy to damage or split into pieces
+  example: These glasses are breakable, so please carry them carefully.
+  tr: kırılabilir   | alternatives: kırılgan
+  de: zerbrechlich  <- CHECK
+
+## WORD: breakdown
+[breakdown:mental_collapse] noun · B2
+  gloss: a period of severe mental or emotional collapse
+  definition: a period when someone is unable to cope because of serious emotional distress
+  example: After months of pressure, she took time off following a breakdown.
+  tr: sinir krizi   | alternatives: çöküntü
+  de: Nervenzusammenbruch   | alternatives: Zusammenbruch  <- CHECK
+[breakdown:failure_of_system] noun · B2
+  gloss: a failure that stops a machine, vehicle, or process from working
+  definition: a sudden problem that makes a machine, vehicle, or process stop working
+  example: We missed the meeting because of a car breakdown.
+  tr: arıza
+  de: Panne   | alternatives: Ausfall  <- CHECK
+[breakdown:detailed_breakdown] noun · B2
+  gloss: a division of information into parts for clearer understanding
+  definition: a detailed list showing the separate parts of a whole
+  example: The report includes a breakdown of costs by department.
+  tr: döküm   | alternatives: dağılım
+  de: Aufschlüsselung   | alternatives: Gliederung  <- CHECK
+
+## WORD: breakfast
+[breakfast:morning_meal] noun · A1
+  gloss: the first meal of the day, eaten in the morning
+  definition: the first food you eat after waking up
+  example: We have eggs and toast for breakfast on Sundays.
+  tr: kahvaltı
+  de: Frühstück  <- CHECK
+
+## WORD: breakthrough
+[breakthrough:important_discovery] noun · B1
+  gloss: an important discovery or achievement that enables further progress
+  definition: an important discovery that helps people make more progress
+  example: Scientists made a major breakthrough in cancer research last year.
+  tr: buluş
+  de: Durchbruch  <- CHECK
+
+## WORD: breakup
+[breakup:end_of_relationship] noun · B2
+  gloss: the end of a romantic relationship or marriage
+  definition: the end of a romantic relationship or marriage
+  example: She moved to a new city after the breakup with her boyfriend.
+  tr: ayrılık   | alternatives: ilişkinin bitmesi
+  de: Trennung   | alternatives: Beziehungsende  <- CHECK
+[breakup:division_into_parts] noun · B2
+  gloss: the splitting of an organization, country, or other whole into parts
+  definition: the separation of a group or country into smaller independent parts
+  example: The breakup of the old empire created several new countries.
+  tr: parçalanma   | alternatives: bölünme / dağılma
+  de: Zerfall   | alternatives: Aufteilung  <- CHECK
+
+## WORD: breast
+[breast:female_breast] noun · B1
+  gloss: one of the two organs on a woman's chest that can produce milk
+  definition: one of two soft parts on a woman's chest that make milk
+  example: The mother held her baby close to her breast.
+  tr: meme
+  de: Brust   | alternatives: Busen  <- CHECK
+[breast:poultry_breast_meat] noun · A2
+  gloss: meat from the front part of a chicken or other bird
+  definition: meat from the front upper part of a chicken or other bird
+  example: We cooked chicken breast with rice and vegetables for dinner.
+  tr: göğüs eti   | alternatives: göğüs
+  de: Brustfilet   | alternatives: Brust  <- CHECK
+
+## WORD: breath
+[breath:air_inhaled] noun · B1
+  gloss: air taken into and let out of the lungs
+  definition: air that you take into your lungs and let out again
+  example: He took a deep breath before diving into the pool.
+  tr: nefes
+  de: Atem   | alternatives: Atemzug  <- CHECK
+
+## WORD: breathe
+[breathe:take_air] verb · A1
+  gloss: to take air into your lungs and let it out
+  definition: to take air in and out through your nose or mouth
+  example: It is hard to breathe in this small room.
+  tr: nefes almak
+  de: atmen  <- CHECK
+
+## WORD: breathing
+[breathing:act_of_breathing] noun · B1
+  gloss: the process of taking air into and out of the lungs
+  definition: the process of taking air in and out of your lungs
+  example: Slow, deep breathing can help you feel calm.
+  tr: nefes alma   | alternatives: solunum
+  de: Atmen   | alternatives: Atmung  <- CHECK
+
+## WORD: breathless
+[breathless:out_of_breath] adjective · B1
+  gloss: unable to breathe easily, especially after effort or excitement
+  definition: unable to get air into your lungs easily, often after exercise
+  example: She was breathless after running up the stairs.
+  tr: nefes nefese   | alternatives: soluk soluğa
+  de: außer Atem   | alternatives: atemlos  <- CHECK
+[breathless:with_excitement] adjective · B2
+  gloss: feeling or creating excitement through intensity or suspense
+  definition: so exciting and tense that it makes you hardly able to relax
+  example: The final race was breathless from start to finish.
+  tr: heyecan dolu   | alternatives: nefes kesici / heyecan verici
+  de: spannend   | alternatives: mitreißend / atemlos  <- CHECK
+
+## WORD: breathtaking
+[breathtaking:astonishingly_beautiful] adjective · B2
+  gloss: so beautiful or impressive that it amazes you
+  definition: so beautiful or impressive that it amazes you
+  example: The view from the mountain top was absolutely breathtaking.
+  tr: nefes kesici   | alternatives: büyüleyici
+  de: atemberaubend   | alternatives: umwerfend / überwältigend  <- CHECK
+
+## WORD: breed
+[breed:breed_animals] verb · B1
+  gloss: to keep or mate animals to produce young
+  definition: to keep animals and help them produce young
+  example: They breed horses on their farm in the countryside.
+  tr: yetiştirmek   | alternatives: üretmek
+  de: züchten  <- CHECK
+[breed:animal_breed] noun · B2
+  gloss: a type of animal developed through selective breeding
+  definition: a group of animals with similar features, developed over generations
+  example: Her family has kept this breed of sheep for years.
+  tr: cins   | alternatives: ırk
+  de: Rasse  <- CHECK
+[breed:cause_to_develop] verb · B2
+  gloss: to cause a feeling or situation to develop
+  definition: to make a particular feeling or situation grow or begin
+  example: Poor communication can breed mistrust between team members.
+  tr: doğurmak   | alternatives: yol açmak / beslemek
+  de: hervorrufen   | alternatives: erzeugen  <- CHECK
+
+## WORD: breeding
+[breeding:raising_animals] noun · B1
+  gloss: the activity of keeping animals in order to produce young ones
+  definition: the work of caring for animals so they have young
+  example: She is interested in horse breeding and keeps careful records.
+  tr: hayvan yetiştiriciliği   | alternatives: yetiştiricilik
+  de: Zucht   | alternatives: Tierzucht  <- CHECK
+
+## WORD: breeze
+[breeze:light_wind] noun · A2
+  gloss: a gentle, pleasant wind
+  definition: a soft, gentle wind that feels pleasant
+  example: A cool breeze came through the open window.
+  tr: esinti
+  de: Brise  <- CHECK
+[breeze:easy_task] noun · B2
+  gloss: something very easy to do
+  definition: a task that requires very little effort
+  example: After weeks of practice, the final test was a breeze.
+  tr: çocuk oyuncağı
+  de: Kinderspiel   | alternatives: Leichtigkeit  <- CHECK
+
+## WORD: breezy
+[breezy:windy] adjective · B2
+  gloss: with a pleasant, fairly strong wind blowing
+  definition: having a pleasant, fairly strong wind blowing
+  example: We ate lunch outside, enjoying the breezy afternoon.
+  tr: rüzgârlı   | alternatives: esintili
+  de: windig   | alternatives: luftig  <- CHECK
+[breezy:relaxed_manner] adjective · B2
+  gloss: cheerful, relaxed and informal, sometimes seeming unconcerned
+  definition: cheerful and relaxed in a way that seems informal and not worried
+  example: She gave a breezy answer and quickly changed the subject.
+  tr: rahat
+  de: unbekümmert   | alternatives: unbeschwert / locker / lässig  <- CHECK
+
+## WORD: brew
+[brew:make_drink] verb · B2
+  gloss: to make beer or tea or coffee by mixing with hot water
+  definition: to make tea or coffee by letting it stand in hot water
+  example: She likes to brew fresh coffee every morning.
+  tr: demlemek
+  de: brühen   | alternatives: aufbrühen / zubereiten  <- CHECK
+[brew:beer_batch] noun · B2
+  gloss: a drink made by brewing, especially beer
+  definition: an alcoholic drink, usually beer, made from fermented grains
+  example: Their seasonal brew was popular at the summer festival.
+  tr: bira
+  de: Bier  <- CHECK
+[brew:develop_situation] verb · B2
+  gloss: to be developing, especially something bad or difficult
+  definition: to be slowly developing, especially trouble or a difficult situation
+  example: A serious problem had been brewing for months before anyone noticed.
+  tr: gelişmek   | alternatives: kaynamak / oluşmak / baş göstermek
+  de: sich zusammenbrauen  <- CHECK
+[brew:make_beer] verb · B2
+  gloss: to produce beer by fermenting grain
+  definition: to make an alcoholic drink from grain by letting it ferment
+  example: The small company brews beer using locally grown barley.
+  tr: bira üretmek   | alternatives: bira yapmak
+  de: brauen  <- CHECK
+
+## WORD: brewery
+[brewery:beer_factory] noun · B2
+  gloss: a place where beer is made
+  definition: a factory where a company produces beer in large amounts
+  example: The tour of the local brewery ended with a tasting.
+  tr: bira fabrikası
+  de: Brauerei  <- CHECK
+
+## WORD: bribe
+[bribe:money_to_persuade] noun · C1
+  gloss: money or a gift given to persuade someone to act dishonestly
+  definition: money or a gift secretly offered to make someone break rules
+  example: He refused the bribe and reported it immediately.
+  tr: rüşvet
+  de: Bestechungsgeld   | alternatives: Bestechung / Schmiergeld  <- CHECK
+[bribe:persuade_dishonestly] verb · C1
+  gloss: to give someone money or gifts to act dishonestly
+  definition: to give money or gifts so someone acts dishonestly
+  example: They tried to bribe the official to approve the illegal deal.
+  tr: rüşvet vermek
+  de: bestechen  <- CHECK
+
+## WORD: brick
+[brick:building_block] noun · B1
+  gloss: a hard rectangular block used for building walls
+  definition: a hard rectangular block used for building walls
+  example: The old house was built with red brick.
+  tr: tuğla
+  de: Ziegel   | alternatives: Ziegelstein / Backstein  <- CHECK
+
+## WORD: bride
+[bride:woman_getting_married] noun · A2
+  gloss: a woman on her wedding day or just before it
+  definition: a woman at the time of her wedding
+  example: The bride smiled as she walked into the room.
+  tr: gelin
+  de: Braut  <- CHECK
+
+## WORD: bridge
+[bridge:road_structure] noun · A1
+  gloss: a structure built over a river or road for crossing
+  definition: a structure that lets people cross over water or another road
+  example: We crossed the bridge to reach the park.
+  tr: köprü
+  de: Brücke  <- CHECK
+
+## WORD: brief
+[brief:short_in_time] adjective · B1
+  gloss: lasting only a short time
+  definition: lasting for only a short time
+  example: We had a brief stop for coffee on the drive.
+  tr: kısa   | alternatives: kısa süreli
+  de: kurz   | alternatives: kurzzeitig  <- CHECK
+[brief:short_in_words] adjective · B1
+  gloss: using few words; not long in speech or writing
+  definition: using only a few words, not long in speech or writing
+  example: Her email was brief and got straight to the point.
+  tr: kısa
+  de: kurz   | alternatives: knapp  <- CHECK
+
+## WORD: briefcase
+[briefcase:carrying_case] noun · B1
+  gloss: a flat case for carrying papers and documents to work
+  definition: a flat case for carrying papers and documents to work
+  example: He put his laptop and papers into his briefcase.
+  tr: evrak çantası
+  de: Aktentasche   | alternatives: Aktenkoffer  <- CHECK
+
+## WORD: briefly
+[briefly:for_short_time] adverb · B1
+  gloss: for a short time; not for long
+  definition: for a little while, but not for long
+  example: The lights briefly went out during the storm.
+  tr: kısa süreliğine   | alternatives: kısa bir süre
+  de: kurz   | alternatives: kurzzeitig  <- CHECK
+[briefly:in_few_words] adverb · B1
+  gloss: in a few words; without giving details
+  definition: using only a few words, without giving many details
+  example: Please describe the problem briefly before we discuss it.
+  tr: kısaca   | alternatives: özetle
+  de: kurz   | alternatives: knapp  <- CHECK
+
+## WORD: brigade
+[brigade:military_unit] noun · C1
+  gloss: a large organized group of soldiers
+  definition: a large group of soldiers organized to serve together
+  example: The brigade arrived at the base early Monday.
+  tr: tugay
+  de: Brigade  <- CHECK
+
+## WORD: bright
+[bright:full_of_light] adjective · A1
+  gloss: giving out or filled with a lot of light
+  definition: giving or filled with a lot of light
+  example: The kitchen is bright in the morning.
+  tr: aydınlık   | alternatives: parlak
+  de: hell  <- CHECK
+[bright:vivid_colour] adjective · A2
+  gloss: strong and easy to see, of a colour
+  definition: having a strong, clear color that is easy to notice
+  example: She wore a bright yellow dress to the party.
+  tr: canlı   | alternatives: parlak
+  de: leuchtend   | alternatives: kräftig  <- CHECK
+[bright:intelligent] adjective · A2
+  gloss: clever and quick to learn or understand
+  definition: able to learn and understand things quickly and easily
+  example: She is a bright student and always gets top marks.
+  tr: zeki   | alternatives: akıllı
+  de: klug   | alternatives: intelligent  <- CHECK
+[bright:cheerful] adjective · B2
+  gloss: full of hope and happiness
+  definition: full of hope and happiness
+  example: Her bright smile made everyone in the room feel happy.
+  tr: neşeli
+  de: fröhlich   | alternatives: strahlend / heiter  <- CHECK
+
+## WORD: brightly
+[brightly:with_light] adverb · B1
+  gloss: in a way that gives out or reflects a lot of light
+  definition: in a way that gives or reflects a lot of light
+  example: The stars shone brightly above the quiet village.
+  tr: parlak   | alternatives: parlak bir şekilde
+  de: hell   | alternatives: leuchtend  <- CHECK
+[brightly:with_colour] adverb · B1
+  gloss: in a strong, vivid colour
+  definition: in a strong, clear color that is easy to notice
+  example: The shop windows were brightly colored for the festival.
+  tr: canlı renklerle   | alternatives: parlak renklerle
+  de: leuchtend   | alternatives: bunt / in kräftigen Farben  <- CHECK
+[brightly:cheerfully] adverb · B2
+  gloss: in a happy, cheerful way
+  definition: in a happy and positive manner
+  example: She smiled brightly when her friends arrived.
+  tr: neşeyle   | alternatives: sevinçle
+  de: fröhlich   | alternatives: heiter  <- CHECK
+
+## WORD: brilliant
+[brilliant:very_good] adjective · A2
+  gloss: extremely good or impressive
+  definition: extremely good or impressive
+  example: The singer gave a brilliant performance last night.
+  tr: harika   | alternatives: mükemmel / şahane
+  de: großartig   | alternatives: hervorragend  <- CHECK
+[brilliant:very_bright] adjective · B1
+  gloss: very bright in colour or light
+  definition: giving off a lot of light or having a strong, lively color
+  example: The brilliant lights made the street easy to see.
+  tr: parlak   | alternatives: göz alıcı / ışıl ışıl
+  de: leuchtend   | alternatives: hell / strahlend / grell  <- CHECK
+[brilliant:highly_intelligent] adjective · B1
+  gloss: extremely clever or talented
+  definition: very clever and able to do difficult things well
+  example: She was brilliant at solving puzzles in class.
+  tr: zeki   | alternatives: dahi
+  de: hochbegabt   | alternatives: genial  <- CHECK
+
+## WORD: brilliantly
+[brilliantly:very_well] adverb · B2
+  gloss: extremely well; in a very impressive way
+  definition: in a way that is extremely good or impressive
+  example: She played the difficult piano piece brilliantly last night.
+  tr: harika   | alternatives: harika bir şekilde / mükemmel bir şekilde
+  de: hervorragend   | alternatives: brillant  <- CHECK
+[brilliantly:brightly] adverb · B2
+  gloss: with a very bright light or colour
+  definition: in a way that shines with strong, bright light or color
+  example: The sun shone brilliantly on the white sand.
+  tr: parlak bir şekilde
+  de: hell   | alternatives: strahlend  <- CHECK
+
+## WORD: bring
+[bring:carry_to_place] verb · A1
+  gloss: to take something or someone with you to a place
+  definition: to have something or someone with you when you go somewhere
+  example: Please bring your book to class tomorrow.
+  tr: getirmek
+  de: mitbringen   | alternatives: bringen  <- CHECK
+[bring:cause_to_happen] verb · B1
+  gloss: to cause something to happen or exist
+  definition: to make something happen or become real
+  example: The new rules may bring changes to our school.
+  tr: getirmek   | alternatives: yol açmak / neden olmak
+  de: bringen   | alternatives: bewirken  <- CHECK

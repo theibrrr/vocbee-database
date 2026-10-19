@@ -1,0 +1,2321 @@
+## WORD: metafor
+[metafor:figure_of_speech] noun · B2
+  gloss: an imaginative comparison used to describe something
+  definition: bir şeyi başka bir şeye benzeterek anlatan söz sanatı
+  example: Şair bu şiirde denizi bir metafor olarak kullanmış.
+  en: metaphor
+  de: Metapher  <- CHECK
+
+## WORD: metal
+[metal:metal_material] noun · A2
+  gloss: a hard material such as iron, copper, or aluminum
+  definition: demir, bakır gibi sert ve parlak maddelerin genel adı
+  example: Bu kutuyu sert bir metalden yapmışlar.
+  en: metal
+  de: Metall  <- CHECK
+[metal:made_of_metal] adjective · A2
+  gloss: made of metal
+  definition: demir, bakır gibi sert maddelerden yapılmış
+  example: Bahçedeki metal kapıyı yağladım.
+  en: metal
+  de: aus Metall   | alternatives: metallen  <- CHECK
+
+## WORD: metalik
+[metalik:made_of_metal] adjective · B2
+  gloss: made of or containing metal; metal-like in appearance or sound
+  definition: madenden yapılmış ya da maden içeren; madeni andıran, maden sesi çıkaran
+  example: Bu metalik ses, bozuk para sesine çok benziyor.
+  en: metallic
+  de: metallisch  <- CHECK
+
+## WORD: metan
+[metan:methane_gas] noun · B2
+  gloss: a colourless flammable gas, the main component of natural gas
+  definition: renksiz, yanıcı bir gaz; doğal gazın ana bileşeni
+  example: Maden ocağında metan gazı birikmiş olabilir.
+  en: methane
+  de: Methan  <- CHECK
+
+## WORD: metanet
+[metanet:fortitude] noun · C1
+  gloss: inner strength and patience in facing hardship
+  definition: zorluklar karşısında dayanma ve sabır gösterme gücü
+  example: Metanetini koruyup zor günleri geride bıraktı.
+  en: fortitude   | alternatives: resilience / steadfastness
+  de: Standhaftigkeit   | alternatives: Seelenstärke  <- CHECK
+
+## WORD: meteor
+[meteor:shooting_star] noun · B1
+  gloss: a streak of light from a space rock burning in the sky
+  definition: uzaydan gelen küçük bir taş yanarken gökyüzünde oluşan ışık çizgisi
+  example: Gece gökyüzünde parlak bir meteor gördük.
+  en: meteor   | alternatives: shooting star
+  de: Sternschnuppe   | alternatives: Meteor  <- CHECK
+
+## WORD: meteorit
+[meteorit:meteorite] noun · C1
+  gloss: a piece of rock or metal from space that reaches Earth
+  definition: uzaydan gelip yeryüzüne düşen taş veya maden parçası
+  example: Bilim insanları çöle düşen meteoriti incelemek için geldi.
+  en: meteorite
+  de: Meteorit  <- CHECK
+
+## WORD: meteoroloji
+[meteoroloji:weather_science] noun · B2
+  gloss: the scientific study of weather and atmospheric conditions
+  definition: hava olaylarını ve atmosferi inceleyen bilim dalı
+  example: Üniversitede meteoroloji alanında araştırma yapıyor.
+  en: meteorology
+  de: Meteorologie  <- CHECK
+[meteoroloji:weather_forecast_service] noun · B2
+  gloss: an office or service that provides weather forecasts
+  definition: hava durumunu önceden bildiren kurum
+  example: Meteoroloji yarın için kuvvetli yağış uyarısı yaptı.
+  en: weather service
+  de: Wetterdienst   | alternatives: Wetteramt  <- CHECK
+
+## WORD: meteorolojik
+[meteorolojik:weather_related] adjective · C1
+  gloss: relating to weather and its scientific study
+  definition: hava durumu ve onun bilimsel incelenmesiyle ilgili olan
+  example: Uçuşlar kötü meteorolojik koşullar yüzünden iptal edildi.
+  en: meteorological
+  de: meteorologisch  <- CHECK
+
+## WORD: methetmek
+[methetmek:praise] verb · B2
+  gloss: to say good things about someone or something
+  definition: birinin ya da bir şeyin güzel yanlarını başkalarına anlatmak
+  example: Yemekten sonra şefin yaptığı tatlıyı methetti.
+  en: to praise
+  de: loben   | alternatives: preisen / rühmen  <- CHECK
+
+## WORD: metin
+[metin:written_text] noun · A2
+  gloss: a piece of written or printed material
+  definition: yazılmış veya basılmış bir parça yazı
+  example: Öğretmen derste kısa bir metin okuttu.
+  en: text   | alternatives: passage / piece of writing
+  de: Text  <- CHECK
+
+## WORD: metodoloji
+[metodoloji:system_of_methods] noun · C1
+  gloss: the set of methods used in a field of study or activity
+  definition: bir çalışma alanında kullanılan yöntemlerin bütünü
+  example: Araştırmanın metodolojisi sonuçları değerlendirmemize yardımcı oldu.
+  en: methodology
+  de: Methodik   | alternatives: Methodologie  <- CHECK
+
+## WORD: metot
+[metot:method_way] noun · A2
+  gloss: a way of doing something, an organized procedure
+  definition: bir işi yapmanın düzenli ve planlı yolu
+  example: Bu problemi çözmek için yeni bir metot denedik.
+  en: method   | alternatives: way / approach
+  de: Methode   | alternatives: Verfahren / Vorgehensweise  <- CHECK
+
+## WORD: metraj
+[metraj:film_length] noun · B2
+  gloss: the running length of a film or recording
+  definition: bir film veya kaydın süresi ya da uzunluğu
+  example: Bu belgeselin metrajı beklediğimden kısa çıktı.
+  en: running time   | alternatives: length
+  de: Filmlänge   | alternatives: Laufzeit  <- CHECK
+
+## WORD: metre
+[metre:unit_of_length] noun · A1
+  gloss: a unit of length equal to 100 centimetres
+  definition: yüz santimetreye eşit uzunluk ölçüsü
+  example: Bu halının uzunluğu üç metre.
+  en: meter
+  de: Meter  <- CHECK
+
+## WORD: metrekare
+[metrekare:square_meter] noun · A2
+  gloss: a unit of area equal to a square one meter on each side
+  definition: her kenarı 100 cm, tüm açıları dik olan şeklin alanı için kullanılan ölçü birimi
+  example: Yeni evimiz yüz yirmi metrekare.
+  en: square meter
+  de: Quadratmeter  <- CHECK
+
+## WORD: metreküp
+[metreküp:cubic_metre] noun · B2
+  gloss: a unit of volume equal to a cube one metre on each side
+  definition: üç yöndeki kenarlarının her biri yüz santimetre olan cismin kapladığı hacmi ölçen birim
+  example: Depoya beş metreküp su doldurduk.
+  en: cubic meter
+  de: Kubikmeter  <- CHECK
+
+## WORD: metres
+[metres:kept_mistress] noun · C1
+  gloss: a woman maintained as a man's long-term lover outside marriage
+  definition: bir erkeğin evlilik dışında uzun süre birlikte olduğu ve maddi olarak desteklediği kadın
+  example: Romanın kahramanı, yıllarca metresiyle ayrı bir evde yaşadı.
+  en: -
+  de: Mätresse   | alternatives: Geliebte  <- CHECK
+
+## WORD: metrik
+[metrik:measurement_system] adjective · B2
+  gloss: relating to measurement, especially the metric system
+  definition: uzunluk, ağırlık ve hacim ölçülerinde ondalık düzene dayanan
+  example: Bu ülkede metrik ölçüler kullanılıyor.
+  en: metric
+  de: metrisch  <- CHECK
+
+## WORD: metro
+[metro:underground_railway] noun · A1
+  gloss: an underground railway system in a city
+  definition: şehirde yer altında çalışan tren sistemi
+  example: Her sabah işe metro ile gidiyorum.
+  en: subway   | alternatives: underground / metro
+  de: U-Bahn   | alternatives: Metro  <- CHECK
+
+## WORD: metropol
+[metropol:metropolis] noun · B2
+  gloss: a very large, important city, especially a country's main urban center
+  definition: ülkenin yönetim, iş ve kültür yaşamında öne çıkan çok büyük şehir
+  example: Üniversite için küçük kasabadan metropole taşındı.
+  en: metropolis   | alternatives: major city
+  de: Metropole   | alternatives: Großstadt  <- CHECK
+
+## WORD: mevcudiyet
+[mevcudiyet:existence_presence] noun · B1
+  gloss: the state of existing or being present
+  definition: bir yerde bulunma veya var olma durumu
+  example: Toplantıda onun mevcudiyeti herkesi rahatlattı.
+  en: presence   | alternatives: existence
+  de: Anwesenheit   | alternatives: Präsenz / Existenz  <- CHECK
+
+## WORD: mevcut
+[mevcut:available_present] adjective · A2
+  gloss: present, existing, or available for use
+  definition: bir yerde bulunan veya kullanılabilen
+  example: Bu odadaki mevcut bilgisayarları kullanabilirsiniz.
+  en: available   | alternatives: existing / present
+  de: vorhanden   | alternatives: verfügbar / bestehend  <- CHECK
+[mevcut:currently_existing] adjective · B1
+  gloss: currently existing or in force
+  definition: şu anda var olan veya yürürlükte bulunan
+  example: Mevcut kaynakları daha verimli kullanmamız gerekiyor.
+  en: existing   | alternatives: current
+  de: vorhanden   | alternatives: bestehend  <- CHECK
+
+## WORD: mevcut olmak
+[mevcut olmak:exist_be_present] verb · A2
+  gloss: to exist or be present; to be available
+  definition: bir yerde yer almak veya kullanıma açık kalmak
+  example: Bu seçenek her zaman mevcut olmayabilir.
+  en: to be available   | alternatives: to exist / to be present
+  de: vorhanden sein   | alternatives: verfügbar sein / existieren  <- CHECK
+
+## WORD: mevduat
+[mevduat:bank_deposit] noun · B1
+  gloss: money kept in a bank account
+  definition: bankada saklanan ve hesapta duran para
+  example: Mevduatıma biraz faiz eklenmiş.
+  en: deposit   | alternatives: bank deposit
+  de: Bankeinlage   | alternatives: Einlage / Guthaben  <- CHECK
+
+## WORD: mevki
+[mevki:position_location] noun · B1
+  gloss: a particular place or area, especially its geographical location
+  definition: bir şeyin bulunduğu yer veya konum
+  example: Bu otel, deniz manzaralı bir mevkide yer alıyor.
+  en: location   | alternatives: spot / site
+  de: Lage   | alternatives: Standort  <- CHECK
+[mevki:job_rank] noun · B2
+  gloss: a person's rank, status, or position in a job or organization
+  definition: bir kişinin iş yerinde veya kurumda sahip olduğu yetki ve önem düzeyi
+  example: Şirkette kısa sürede önemli bir mevkiye geldi.
+  en: position   | alternatives: rank / status
+  de: Position   | alternatives: Stellung / Rang  <- CHECK
+
+## WORD: mevsim
+[mevsim:season_of_year] noun · A2
+  gloss: one of the four periods of the year (spring, summer, autumn, winter)
+  definition: yılın ilkbahar, yaz, sonbahar ve kış gibi dört bölümünden her biri
+  example: Bu mevsim tatile gitmek istiyoruz.
+  en: season
+  de: Jahreszeit  <- CHECK
+
+## WORD: mevzi
+[mevzi:military_position] noun · B2
+  gloss: a place where troops are stationed or a defensive location
+  definition: askerlerin bulunduğu veya saldırıya karşı korunduğu yer
+  example: Birlikler gece boyunca mevzide bekledi.
+  en: position   | alternatives: post / emplacement
+  de: Stellung   | alternatives: Position  <- CHECK
+
+## WORD: mevzu
+[mevzu:subject_topic] noun · B1
+  gloss: the subject or topic being discussed
+  definition: konuşulan veya tartışılan şey, konu
+  example: Toplantıda bu mevzu uzun süre tartışıldı.
+  en: subject   | alternatives: topic
+  de: Thema   | alternatives: Gegenstand  <- CHECK
+[mevzu:matter_issue] noun · B2
+  gloss: an affair or matter being dealt with
+  definition: kişilerin çözmeye ya da sonuçlandırmaya çalıştığı iş veya durum
+  example: Bu mevzu sonunda çözüme kavuştu.
+  en: matter   | alternatives: issue / affair
+  de: Angelegenheit   | alternatives: Sache  <- CHECK
+
+## WORD: mevzuat
+[mevzuat:legislation] noun · B2
+  gloss: the body of laws and regulations
+  definition: bir ülkedeki yasa ve düzenlemelerin tümü
+  example: Yeni mevzuat gelecek ay yürürlüğe girecek.
+  en: legislation
+  de: Rechtsvorschriften   | alternatives: Gesetzgebung  <- CHECK
+
+## WORD: meydan
+[meydan:public_square] noun · A2
+  gloss: a public open area in a town, often used for gatherings
+  definition: şehirde insanların toplandığı açık alan
+  example: Akşam konseri için herkes meydanda toplandı.
+  en: square
+  de: Platz  <- CHECK
+
+## WORD: meydan okuma
+[meydan okuma:challenge_defiance] noun · B1
+  gloss: an invitation to compete or a defiant act of provocation
+  definition: birini yarışmaya çağırma ya da ona karşı geldiğini gösterme
+  example: Rakibinin bu sözlerini açık bir meydan okuma olarak gördü.
+  en: challenge   | alternatives: defiance / provocation
+  de: Herausforderung   | alternatives: Provokation  <- CHECK
+
+## WORD: meydan okumak
+[meydan okumak:challenge_defy] verb · B1
+  gloss: to invite someone to compete or to defy them
+  definition: birini yarışmaya davet etmek veya ona karşı gelmek
+  example: Genç boksör, maçtan önce şampiyona açıkça meydan okudu.
+  en: to challenge   | alternatives: to defy
+  de: herausfordern  <- CHECK
+
+## WORD: meydana gelmek
+[meydana gelmek:come_into_being] verb · B1
+  gloss: to come into existence; to be formed or produced
+  definition: ortaya çıkmak, var olmak veya oluşmak
+  example: Bu dağlar milyonlarca yıl içinde meydana geldi.
+  en: to form   | alternatives: to arise
+  de: entstehen   | alternatives: sich bilden / gebildet werden  <- CHECK
+[meydana gelmek:happen] verb · B1
+  gloss: to happen or take place
+  definition: bir olay olmak, yaşanmak, gerçekleşmek
+  example: Dün gece bölgede küçük bir deprem meydana geldi.
+  en: to happen   | alternatives: to occur / to take place
+  de: stattfinden   | alternatives: sich ereignen / geschehen  <- CHECK
+[meydana gelmek:consist_of] verb · B1
+  gloss: to be made up or composed of something
+  definition: birkaç parçadan veya unsurdan oluşmak
+  example: Bu kitap on iki kısa öyküden meydana geliyor.
+  en: to consist of
+  de: bestehen aus   | alternatives: sich zusammensetzen aus  <- CHECK
+
+## WORD: meyhane
+[meyhane:tavern_drinking_place] noun · B2
+  gloss: a traditional restaurant serving alcoholic drinks, often with meze
+  definition: içki içilip mezelerin sunulduğu geleneksel bir lokanta
+  example: Arkadaşlarla akşam meyhanede oturup sohbet ettik.
+  en: tavern
+  de: Taverne   | alternatives: Kneipe  <- CHECK
+
+## WORD: meyve
+[meyve:fruit_food] noun · A1
+  gloss: the sweet part of a plant that you can eat, like an apple
+  definition: bitkilerin yenebilen, genellikle tatlı olan kısmı
+  example: Her sabah kahvaltıda bir meyve yerim.
+  en: fruit
+  de: Obst   | alternatives: Frucht  <- CHECK
+
+## WORD: meyve suyu
+[meyve suyu:fruit_juice] noun · A1
+  gloss: drink made from the juice of fruit
+  definition: elma, portakal gibi besinlerin sıkılmasıyla elde edilen içecek
+  example: Kahvaltıda bir bardak meyve suyu içerim.
+  en: fruit juice
+  de: Fruchtsaft  <- CHECK
+
+## WORD: mezar
+[mezar:grave_tomb] noun · B1
+  gloss: a place in the ground where a dead person is buried
+  definition: ölü bir insanın gömüldüğü toprak altındaki yer
+  example: Dedemin mezarını her bayram ziyaret ederiz.
+  en: grave   | alternatives: tomb
+  de: Grab  <- CHECK
+
+## WORD: mezbaha
+[mezbaha:slaughterhouse] noun · C1
+  gloss: a place where animals are killed for meat
+  definition: hayvanların et elde etmek amacıyla öldürüldüğü yer
+  example: Kasabanın dışındaki mezbaha sabah erken çalışmaya başladı.
+  en: slaughterhouse
+  de: Schlachthof   | alternatives: Schlachthaus  <- CHECK
+
+## WORD: meze
+[meze:appetizer] noun · B1
+  gloss: small dishes served before a meal, often with drinks
+  definition: yemekten önce yenilen küçük ve hafif yiyecekler
+  example: Misafirler gelmeden önce masaya birkaç meze hazırladık.
+  en: appetizer   | alternatives: starter
+  de: Vorspeise  <- CHECK
+
+## WORD: mezhep
+[mezhep:religious_sect] noun · B1
+  gloss: a branch or school within a religion, especially Islam
+  definition: bir dinin içindeki farklı inanç ve uygulama yollarından her biri
+  example: Bu iki mezhep arasında bazı küçük farklar vardır.
+  en: sect
+  de: Glaubensrichtung   | alternatives: Konfession  <- CHECK
+
+## WORD: mezra
+[mezra:small_hamlet] noun · B2
+  gloss: a small rural settlement, smaller than a village
+  definition: köyden daha küçük, kırsal bölgede bulunan yerleşim yeri
+  example: Kış gelmeden mezradaki evleri onardılar.
+  en: hamlet
+  de: Weiler   | alternatives: kleine Siedlung  <- CHECK
+
+## WORD: mezun
+[mezun:graduate] adjective · A2
+  gloss: having completed a course of study at a school or university
+  definition: bir okulda eğitimini tamamlamış olan
+  example: Mezun öğrenciler törende keplerini havaya attı.
+  en: graduate
+  de: Absolvent  <- CHECK
+
+## WORD: mezun olmak
+[mezun olmak:graduate] verb · A2
+  gloss: to complete a course of study and receive a diploma
+  definition: bir okulu veya kursu bitirip belge almak
+  example: Ablam geçen yıl üniversiteden mezun oldu.
+  en: to graduate
+  de: einen Abschluss machen   | alternatives: abschließen / absolvieren  <- CHECK
+
+## WORD: mezuniyet
+[mezuniyet:graduation] noun · B1
+  gloss: the act of completing a course of study and leaving school
+  definition: bir okulu veya kursu bitirme, oradan ayrılma durumu
+  example: Mezuniyet töreninde hep birlikte fotoğraf çektirdik.
+  en: graduation
+  de: Abschluss   | alternatives: Schulabschluss  <- CHECK
+
+## WORD: meçhul
+[meçhul:unknown_unidentified] adjective · B2
+  gloss: not known or identified
+  definition: kim olduğu ya da ne olduğu bilinmeyen
+  example: Kazayı yapan aracın plakası hâlâ meçhul.
+  en: unknown   | alternatives: unidentified
+  de: unbekannt  <- CHECK
+
+## WORD: meğer
+[meğer:it_turns_out] conjunction · B2
+  gloss: used to say that something turned out to be true, contrary to expectation
+  definition: beklenenin tersine, bir şeyin gerçekte öyle olduğunu sonradan anlatırken kullanılan söz
+  example: Meğer anahtarı masanın üstünde unutmuşum.
+  en: it turns out
+  de: wie sich herausstellt   | alternatives: tatsächlich  <- CHECK
+
+## WORD: meşale
+[meşale:torch_flame] noun · B1
+  gloss: a stick with burning material at the top, used as a light
+  definition: ucunda yanan bir madde bulunan, ışık vermek için taşınan çubuk
+  example: Mağaranın girişinde elinde bir meşale tutuyordu.
+  en: torch
+  de: Fackel  <- CHECK
+
+## WORD: meşe
+[meşe:oak_tree] noun · A2
+  gloss: a large tree that produces acorns
+  definition: iri dalları ve sert odunu olan büyük bir orman ağacı
+  example: Bahçenin ortasında çok yaşlı bir meşe var.
+  en: oak
+  de: Eiche  <- CHECK
+
+## WORD: meşgul
+[meşgul:busy_occupied] adjective · A1
+  gloss: having things to do; not free
+  definition: işi olan, boş vakti olmayan
+  example: Şu an çok meşgulüm, sonra konuşalım.
+  en: busy
+  de: beschäftigt  <- CHECK
+[meşgul:in_use_engaged] adjective · A2
+  gloss: being used at the moment, e.g. a phone line
+  definition: başka biriyle konuşulduğu için kullanılamayan
+  example: Hattın meşgul, biraz sonra tekrar ararım.
+  en: busy   | alternatives: in use / engaged
+  de: besetzt  <- CHECK
+
+## WORD: meşhur
+[meşhur:famous] adjective · A2
+  gloss: known by many people; well-known
+  definition: çok kişi tarafından bilinen, tanınan
+  example: Bu meşhur lokantada her akşam kuyruk oluyor.
+  en: famous   | alternatives: well-known
+  de: berühmt   | alternatives: bekannt  <- CHECK
+
+## WORD: meşk
+[meşk:artistic_practice] noun · C1
+  gloss: practice or exercises in calligraphy, music, or another traditional art
+  definition: bir sanat dalında beceriyi geliştirmek için düzenli olarak yapılan alıştırmalar
+  example: Usta, her sabah öğrencileriyle ney meşki yapıyor.
+  en: practice
+  de: Übung  <- CHECK
+
+## WORD: meşru
+[meşru:lawful_legal] adjective · B2
+  gloss: allowed or recognized by law; legal
+  definition: yasalarca izin verilen veya kabul edilen
+  example: Bu işletmenin meşru bir izni var mı?
+  en: lawful   | alternatives: legal / legitimate
+  de: legal   | alternatives: rechtmäßig / gesetzlich  <- CHECK
+[meşru:justified_valid] adjective · B2
+  gloss: reasonable and acceptable; justified
+  definition: akla ve kurallara uygun, haklı görülebilen
+  example: Bu kararı almak için meşru bir sebebin var mı?
+  en: valid   | alternatives: justified / legitimate / reasonable
+  de: berechtigt   | alternatives: gerechtfertigt  <- CHECK
+
+## WORD: meşrubat
+[meşrubat:soft_drink] noun · B2
+  gloss: a cold non-alcoholic drink such as juice, soda or water
+  definition: soğuk içilen, alkol içermeyen içecek
+  example: Piknik için soğuk meşrubat aldık.
+  en: soft drink   | alternatives: beverage
+  de: Erfrischungsgetränk   | alternatives: Softdrink  <- CHECK
+
+## WORD: mi
+[mi:question_particle] particle · A1
+  gloss: question particle forming yes/no questions
+  definition: evet ya da hayır yanıtı bekleyen ifadelerde kullanılan soru parçacığı
+  example: Bu kitap senin mi?
+  en: question particle
+  de: Fragepartikel  <- CHECK
+
+## WORD: mide
+[mide:stomach_organ] noun · A2
+  gloss: the organ in the body where food is digested
+  definition: yemeklerin vücutta parçalanmaya başladığı organ
+  example: Yemekten sonra midem biraz ağrıdı.
+  en: stomach
+  de: Magen  <- CHECK
+
+## WORD: midesi bulanmak
+[midesi bulanmak:feel_nauseous] verb · A2
+  gloss: to feel sick in the stomach, often as if about to vomit
+  definition: kusacak gibi hissetmek
+  example: Otobüste midem bulanıyor, pencereyi açar mısın?
+  en: to feel sick   | alternatives: to feel nauseous
+  de: übel sein   | alternatives: sich übel fühlen / Übelkeit haben  <- CHECK
+[midesi bulanmak:feel_disgusted] verb · B1
+  gloss: to feel strong disgust toward something
+  definition: bir şeyden güçlü bir tiksinti duymak
+  example: Bu kadar yalan duyunca insanın midesi bulanıyor.
+  en: to be disgusted   | alternatives: to be revolted
+  de: sich ekeln  <- CHECK
+
+## WORD: midilli
+[midilli:small_horse] noun · B1
+  gloss: a small breed of horse
+  definition: küçük yapılı, kısa boylu bir at türü
+  example: Çocuklar çiftlikte midilliye binmek istedi.
+  en: pony
+  de: Pony  <- CHECK
+
+## WORD: midye
+[midye:mollusk_shellfish] noun · B2
+  gloss: a small sea animal with a dark shell, eaten as food
+  definition: koyu renkli sert kabuğu olan, yenilebilen küçük bir deniz canlısı
+  example: Akşam yemeğinde limonlu midye yedik.
+  en: mussel
+  de: Muschel   | alternatives: Miesmuschel  <- CHECK
+
+## WORD: migren
+[migren:severe_headache] noun · B2
+  gloss: a severe recurring headache, often with nausea
+  definition: sık sık tekrarlayan, çok şiddetli baş ağrısı
+  example: Migren yüzünden bugün işe gidemedi.
+  en: migraine
+  de: Migräne  <- CHECK
+
+## WORD: mihenk
+[mihenk:touchstone] noun · C1
+  gloss: a standard used to judge the quality or value of something
+  definition: bir şeyin değerini ölçmek için kullanılan ölçüt
+  example: Bu restoranı seçerken hijyen benim için mihenk taşıydı.
+  en: touchstone   | alternatives: benchmark / standard / criterion
+  de: Maßstab   | alternatives: Prüfstein / Kriterium  <- CHECK
+
+## WORD: mihrap
+[mihrap:prayer_niche] noun · B2
+  gloss: niche in a mosque wall showing the direction of Mecca
+  definition: camide Kâbe yönünü gösteren duvar bölümü
+  example: Namazdan önce imam mihrapta yerini aldı.
+  en: mihrab
+  de: Gebetsnische   | alternatives: Mihrab  <- CHECK
+
+## WORD: mikro
+[mikro:very_small] adjective · B2
+  gloss: extremely small; tiny in size
+  definition: boyutu çok küçük olan, gözle zor görülen
+  example: Bu mikro canlılar toprakta da yaşayabilir.
+  en: tiny   | alternatives: microscopic
+  de: winzig   | alternatives: mikroskopisch  <- CHECK
+
+## WORD: mikrobiyoloji
+[mikrobiyoloji:study_of_microorganisms] noun · C1
+  gloss: the scientific study of microorganisms
+  definition: gözle görülmeyen canlıları inceleyen bilim dalı
+  example: Üniversitede mikrobiyoloji dersini çok seviyorum.
+  en: microbiology
+  de: Mikrobiologie  <- CHECK
+
+## WORD: mikrodalga
+[mikrodalga:microwave_oven] noun · A2
+  gloss: an oven that cooks food quickly using radio waves
+  definition: yiyecekleri kısa sürede ısıtan elektrikli bir fırın
+  example: Çorbayı mikrodalgada iki dakika ısıttım.
+  en: microwave   | alternatives: microwave oven
+  de: Mikrowelle  <- CHECK
+
+## WORD: mikrodalga fırın
+[mikrodalga fırın:microwave_oven] noun · A2
+  gloss: an oven that cooks food using microwaves
+  definition: yiyecekleri çok kısa sürede ısıtan elektrikli bir alet
+  example: Çorbayı mikrodalga fırında iki dakika ısıttım.
+  en: microwave   | alternatives: microwave oven
+  de: Mikrowelle  <- CHECK
+
+## WORD: mikrofon
+[mikrofon:device_for_sound] noun · B2
+  gloss: device that picks up sound for recording or amplification
+  definition: sesi alıp kayda veya hoparlöre aktaran alet
+  example: Konuşmacı eline mikrofonu aldı ve salona seslendi.
+  en: microphone
+  de: Mikrofon  <- CHECK
+
+## WORD: mikroorganizma
+[mikroorganizma:microorganism] noun · B2
+  gloss: a very small living thing visible only with a microscope
+  definition: ancak mikroskopla görülebilen çok küçük canlı varlık
+  example: Bu hastalığa zararlı bir mikroorganizma neden oluyor.
+  en: microorganism
+  de: Mikroorganismus  <- CHECK
+
+## WORD: mikrop
+[mikrop:microbe_germ] noun · B1
+  gloss: a microscopic organism, especially one that can cause disease
+  definition: ancak çok güçlü bir araçla görülebilen ve hastalığa yol açabilen canlı
+  example: Mikrop kapmamak için ellerimizi sık sık yıkıyoruz.
+  en: germ   | alternatives: microbe
+  de: Keim   | alternatives: Mikrobe  <- CHECK
+
+## WORD: mikroskobik
+[mikroskobik:tiny_very_small] adjective · B2
+  gloss: extremely small, like something seen under a microscope
+  definition: çıplak gözle görülemeyecek kadar çok küçük olan
+  example: Bu mikroskobik canlılar sadece özel cihazlarla görülebilir.
+  en: microscopic   | alternatives: tiny / minuscule
+  de: mikroskopisch   | alternatives: winzig  <- CHECK
+
+## WORD: mikroskop
+[mikroskop:microscope] noun · B2
+  gloss: an instrument for viewing objects too small to see clearly with the naked eye
+  definition: çıplak gözle seçilemeyen çok küçük şeyleri büyüterek görmeyi sağlayan araç
+  example: Laboratuvarda hücreleri mikroskopla inceledik.
+  en: microscope
+  de: Mikroskop  <- CHECK
+
+## WORD: miktar
+[miktar:amount_quantity] noun · A2
+  gloss: how much of something there is; a quantity
+  definition: bir şeyin ne kadar olduğunu gösteren ölçü
+  example: Tarifteki şeker miktarını biraz azalttım.
+  en: amount   | alternatives: quantity
+  de: Menge   | alternatives: Quantität  <- CHECK
+
+## WORD: mil
+[mil:nautical_mile] noun · B1
+  gloss: a unit of distance used at sea, about 1852 metres
+  definition: denizde kullanılan, yaklaşık 1852 metreye eşit uzaklık birimi
+  example: Gemi kıyıdan beş mil uzaklaştı.
+  en: nautical mile   | alternatives: mile
+  de: Seemeile  <- CHECK
+[mil:shaft] noun · B2
+  gloss: a rod or central part that transfers rotation or supports a moving part
+  definition: dönen parçaları birbirine bağlayan veya taşıyan uzun ve ince metal parça
+  example: Usta, kırılan mili yenisiyle değiştirdi.
+  en: shaft
+  de: Welle   | alternatives: Achse  <- CHECK
+
+## WORD: milenyum
+[milenyum:thousand_year_period] noun · B2
+  gloss: a period of one thousand years
+  definition: bin yıl süren zaman dilimi
+  example: Yeni milenyum başladığında herkes büyük umutlar taşıyordu.
+  en: millennium
+  de: Jahrtausend   | alternatives: Millennium  <- CHECK
+
+## WORD: mililitre
+[mililitre:unit_millilitre] noun · A2
+  gloss: a unit of volume equal to one thousandth of a litre
+  definition: litrenin binde biri kadar olan hacim ölçüsü
+  example: Doktor bana günde iki mililitre şurup verdi.
+  en: milliliter   | alternatives: millilitre
+  de: Milliliter  <- CHECK
+
+## WORD: milimetre
+[milimetre:unit_millimeter] noun · B2
+  gloss: a unit of length equal to one thousandth of a metre
+  definition: bir metrenin binde birine eşit uzunluk ölçüsü
+  example: Bu parçanın kalınlığı yalnızca iki milimetre.
+  en: millimeter   | alternatives: millimetre
+  de: Millimeter  <- CHECK
+
+## WORD: milis
+[milis:militia] noun · B1
+  gloss: an armed civilian force, not part of the regular army
+  definition: düzenli ordudan ayrı, silahlı sivillerden oluşan grup
+  example: Köydeki milis güçleri sınırı korumak için hazır bekliyordu.
+  en: militia
+  de: Miliz  <- CHECK
+
+## WORD: militan
+[militan:militant_activist] noun · B1
+  gloss: a strongly committed activist, especially in a political movement
+  definition: bir düşünceyi veya hareketi güçlü biçimde savunan ve onun için çalışan kişi
+  example: Toplantıda her militan kendi görüşünü açıkça anlattı.
+  en: militant   | alternatives: activist
+  de: Militant   | alternatives: Aktivist  <- CHECK
+
+## WORD: milkshake
+[milkshake:thick_milk_drink] noun · A2
+  gloss: a cold, thick drink made by blending milk with ice cream or flavorings
+  definition: süt ve dondurmayla hazırlanan soğuk, koyu içecek
+  example: Çilekli milkshake sipariş ettim.
+  en: milkshake
+  de: Milchshake  <- CHECK
+
+## WORD: millet
+[millet:nation_people] noun · A2
+  gloss: a nation or a people sharing a country or culture
+  definition: aynı ülkede yaşayan ve ortak bir kültürü paylaşan insanlar
+  example: Bu millet her zorlukta birlik olur.
+  en: nation   | alternatives: people
+  de: Volk   | alternatives: Nation  <- CHECK
+
+## WORD: milli
+[milli:national] adjective · A2
+  gloss: relating to a nation or country as a whole
+  definition: bir ülkenin tamamıyla ilgili olan
+  example: Bugün milli bayram olduğu için okullar kapalı.
+  en: national
+  de: national  <- CHECK
+
+## WORD: milliyet
+[milliyet:nationality] noun · A2
+  gloss: the state of belonging to a nation; national identity
+  definition: kişinin hangi ülkenin halkından olduğunu gösteren bilgi
+  example: Başvuru formunda milliyetimi de yazdım.
+  en: nationality
+  de: Nationalität   | alternatives: Staatsangehörigkeit  <- CHECK
+
+## WORD: millî
+[millî:national] adjective · B1
+  gloss: relating to a whole nation or country
+  definition: bir ülkenin bütün halkını ilgilendiren veya ona ait olan
+  example: Çocuklar millî bayram için şiir hazırladı.
+  en: national
+  de: national  <- CHECK
+
+## WORD: milyar
+[milyar:number_billion] numeral · B1
+  gloss: the number 1,000,000,000
+  definition: dokuz sıfırı olan, bin milyon değerindeki sayı
+  example: Şirket bu yıl bir milyar lira kazandı.
+  en: billion
+  de: Milliarde  <- CHECK
+
+## WORD: milyarder
+[milyarder:billionaire_person] noun · B2
+  gloss: a person whose wealth is at least one billion units of currency
+  definition: çok büyük miktarda parası ve malı olan kişi
+  example: Milyarder, yeni müzeye büyük bir bağış yaptı.
+  en: billionaire
+  de: Milliardär  <- CHECK
+
+## WORD: milyarlarca
+[milyarlarca:billions_of] adjective · B2
+  gloss: an extremely large number of, amounting to billions
+  definition: çok büyük bir sayı oluşturan
+  example: Gökyüzünde milyarlarca yıldız olduğu söylenir.
+  en: billions of
+  de: Milliarden   | alternatives: Milliarden von  <- CHECK
+
+## WORD: milyon
+[milyon:number_million] numeral · A2
+  gloss: the number 1,000,000
+  definition: bin kere bin sayısına eşit olan büyük sayı
+  example: Bu şehirde bir milyon insan yaşıyor.
+  en: million
+  de: Million  <- CHECK
+
+## WORD: milyoner
+[milyoner:rich_person] noun · B2
+  gloss: a person who has a million or more units of money; very rich person
+  definition: çok büyük miktarda parası olan kişi
+  example: Yeni işinden sonra kısa sürede milyoner oldu.
+  en: millionaire
+  de: Millionär  <- CHECK
+
+## WORD: milyonlarca
+[milyonlarca:millions_of] adjective · A2
+  gloss: a very large number of, amounting to millions
+  definition: çok büyük sayıda olan, sayısı çok fazla
+  example: Bu şehirde milyonlarca insan yaşıyor.
+  en: millions of
+  de: Millionen   | alternatives: Millionen von  <- CHECK
+
+## WORD: mimar
+[mimar:architect] noun · B1
+  gloss: a person who designs buildings
+  definition: binaların planını ve tasarımını yapan kişi
+  example: Yeni evimizin planını bir mimar çizdi.
+  en: architect
+  de: Architekt  <- CHECK
+
+## WORD: mimik
+[mimik:facial_expression] noun · B2
+  gloss: movement of the face showing feeling or meaning
+  definition: duyguları göstermek için yüzde yapılan hareketler
+  example: Konuşurken mimiklerini kullanması onu daha anlaşılır yapıyor.
+  en: facial expression   | alternatives: expression
+  de: Mimik   | alternatives: Gesichtsausdruck  <- CHECK
+
+## WORD: minare
+[minare:mosque_tower] noun · B1
+  gloss: tall slender tower of a mosque from which prayer is called
+  definition: camide ezan okunan ince ve yüksek kule
+  example: Şehrin her yerinden caminin minaresi görünüyor.
+  en: minaret
+  de: Minarett  <- CHECK
+
+## WORD: minber
+[minber:mosque_pulpit] noun · C1
+  gloss: raised pulpit in a mosque where the preacher speaks
+  definition: camide imamın hutbe verdiği yüksek yer
+  example: İmam cuma hutbesi için minbere çıktı.
+  en: pulpit   | alternatives: minbar
+  de: Kanzel   | alternatives: Minbar  <- CHECK
+
+## WORD: minder
+[minder:seat_cushion] noun · B1
+  gloss: a soft pad to sit or kneel on
+  definition: otururken veya diz çökerken altına konan yumuşak, kalın parça
+  example: Bahçede oturmak için yere bir minder serdik.
+  en: cushion
+  de: Sitzkissen   | alternatives: Kissen  <- CHECK
+
+## WORD: mineral
+[mineral:substance_nutrient] noun · B1
+  gloss: a natural substance in food or water that the body needs
+  definition: vücudun ihtiyaç duyduğu, yiyecek ve suda bulunan doğal madde
+  example: Doktor, sağlıklı kalmak için mineral bakımından zengin besinler önerdi.
+  en: mineral
+  de: Mineralstoff   | alternatives: Mineral  <- CHECK
+
+## WORD: mini
+[mini:small_sized] adjective · B1
+  gloss: very small or shorter than usual, especially of clothing
+  definition: özellikle giysiler için, normalden daha kısa veya küçük olan
+  example: Bu sezon mini etekler çok moda.
+  en: mini   | alternatives: short
+  de: mini  <- CHECK
+
+## WORD: minibüs
+[minibüs:minibus] noun · A2
+  gloss: a small bus for carrying passengers
+  definition: az sayıda yolcu taşıyan küçük bir otobüs
+  example: Okula gitmek için her sabah minibüse biniyorum.
+  en: minibus
+  de: Kleinbus   | alternatives: Minibus  <- CHECK
+
+## WORD: minik
+[minik:very_small] adjective · A2
+  gloss: very small in size; tiny
+  definition: boyutu çok küçük olan, ufacık
+  example: Minik kedi bahçede topuyla oynuyor.
+  en: tiny
+  de: winzig  <- CHECK
+
+## WORD: minimal
+[minimal:smallest_amount] adjective · B2
+  gloss: the smallest possible in amount or degree
+  definition: miktar veya derece bakımından olabilecek en az düzeyde olan
+  example: Bu iş için minimal bir bütçe ayırdık.
+  en: minimal
+  de: minimal   | alternatives: geringstmöglich  <- CHECK
+
+## WORD: minimum
+[minimum:lowest_amount] adjective · B1
+  gloss: the smallest possible or allowed amount or level
+  definition: izin verilen ya da mümkün olan en az miktarda veya düzeyde
+  example: Bu iş için minimum üç kişi gerekiyor.
+  en: minimum
+  de: mindestens   | alternatives: minimal  <- CHECK
+
+## WORD: minnet
+[minnet:gratitude] noun · B1
+  gloss: a feeling of thankfulness toward someone who helped you
+  definition: birinin yaptığı iyilik karşısında duyulan teşekkür ve şükran duygusu
+  example: Bana yardım eden herkese minnet duyuyorum.
+  en: gratitude   | alternatives: thankfulness
+  de: Dankbarkeit  <- CHECK
+
+## WORD: minnettar
+[minnettar:grateful] adjective · A2
+  gloss: feeling thankful for something someone has done
+  definition: yapılan bir iyilik için teşekkür duyan
+  example: Bana yardım ettiğin için sana minnettarım.
+  en: grateful   | alternatives: thankful
+  de: dankbar  <- CHECK
+
+## WORD: minnettar olmak
+[minnettar olmak:be_grateful] verb · A2
+  gloss: to feel thankful to someone for something
+  definition: birinin iyiliği için ona teşekkür duygusu beslemek
+  example: Bu konuda bana yardım ederseniz minnettar olurum.
+  en: to be grateful   | alternatives: to be thankful
+  de: dankbar sein  <- CHECK
+
+## WORD: minyatür
+[minyatür:miniature_painting] noun · B2
+  gloss: a small, detailed painting, especially a traditional Ottoman artwork
+  definition: küçük ve ince ayrıntılarla yapılmış, özellikle Osmanlı dönemine ait resim
+  example: Müzede eski bir Osmanlı minyatürü gördük.
+  en: miniature   | alternatives: miniature painting
+  de: Miniaturmalerei   | alternatives: Miniatur  <- CHECK
+[minyatür:small_scale_model] noun · B2
+  gloss: a very small copy or model of something
+  definition: bir şeyin çok küçük ölçülerde yapılmış benzeri
+  example: Müzenin bahçesinde eski kalenin minyatürü sergileniyor.
+  en: miniature
+  de: Miniatur  <- CHECK
+
+## WORD: minör
+[minör:less_important] adjective · C1
+  gloss: small or less important, serious, or significant
+  definition: önem veya büyüklük bakımından daha küçük olan
+  example: Bu konu, projenin minör ayrıntılarından sadece biri.
+  en: minor
+  de: unbedeutend   | alternatives: geringfügig / nebensächlich  <- CHECK
+
+## WORD: miras
+[miras:inheritance] noun · B1
+  gloss: money or property received from someone who has died
+  definition: ölümünden sonra bir yakınından kalan para veya mal
+  example: Dedemden kalan mirası kardeşlerimle paylaştık.
+  en: inheritance
+  de: Erbe   | alternatives: Erbschaft  <- CHECK
+[miras:cultural_heritage] noun · B2
+  gloss: traditions, achievements, or things passed down from the past
+  definition: geçmişten günümüze aktarılan gelenekler, değerler ve birikimler
+  example: Bu eski şehir, insanlığın ortak mirasıdır.
+  en: heritage   | alternatives: legacy
+  de: Kulturerbe   | alternatives: Erbe  <- CHECK
+
+## WORD: mis
+[mis:pleasant_scent] noun · B2
+  gloss: a pleasant fragrance or scent
+  definition: insana hoş gelen güzel koku
+  example: Eve girince mis gibi kahve kokusu aldım.
+  en: fragrance   | alternatives: scent
+  de: Duft   | alternatives: Wohlgeruch  <- CHECK
+
+## WORD: misafir
+[misafir:guest_visitor] noun · A1
+  gloss: a person invited to one's home or an event
+  definition: bir eve ya da etkinliğe çağrılan kişi
+  example: Akşam misafirlerimiz için yemek hazırladık.
+  en: guest   | alternatives: visitor
+  de: Gast  <- CHECK
+
+## WORD: misafirperver
+[misafirperver:hospitable] adjective · B2
+  gloss: welcoming to guests and treating them generously
+  definition: evine gelen kişilere sıcak davranan ve onlara ikram sunan
+  example: Yeni komşularımız çok misafirperver çıktı.
+  en: hospitable   | alternatives: welcoming
+  de: gastfreundlich  <- CHECK
+
+## WORD: misal
+[misal:example_instance] noun · B2
+  gloss: a thing that illustrates or represents a general idea
+  definition: bir düşünceyi açıklayan benzer durum veya olay
+  example: Öğretmen tahtaya bir misal yazdı ve herkes anladı.
+  en: example   | alternatives: instance / illustration
+  de: Beispiel   | alternatives: Exempel  <- CHECK
+
+## WORD: misil
+[misil:multiple] noun · B2
+  gloss: a number of times an amount or quantity
+  definition: bir miktarın kaç katı olduğunu bildiren sayı
+  example: Bu yıl üretim geçen yılın iki misli oldu.
+  en: times
+  de: Vielfaches  <- CHECK
+
+## WORD: misilleme
+[misilleme:retaliation] noun · B2
+  gloss: an act of harming someone in return for harm they did
+  definition: birine verdiği zarara karşılık aynı şekilde zarar verme
+  example: Komşular arasındaki tartışma sonunda misillemeye dönüştü.
+  en: retaliation   | alternatives: reprisal / revenge
+  de: Vergeltung   | alternatives: Rache  <- CHECK
+
+## WORD: misk
+[misk:musk_substance] noun · B2
+  gloss: a strong-smelling substance used in perfumes
+  definition: parfümlerde kullanılan, çok keskin kokulu bir madde
+  example: Bu parfümün içinde misk olduğu kokusundan belli.
+  en: musk
+  de: Moschus  <- CHECK
+
+## WORD: misket
+[misket:marble_toy] noun · B1
+  gloss: a small glass ball children play with
+  definition: çocukların oyun oynarken kullandığı küçük cam top
+  example: Çocuklar teneffüste misketlerini yere dizdi.
+  en: marble
+  de: Murmel  <- CHECK
+
+## WORD: miso
+[miso:fermented_soybean_paste] noun · C1
+  gloss: Japanese fermented soybean paste used in cooking
+  definition: soya fasulyesinin mayalanmasıyla hazırlanan yemeklik ezme
+  example: Çorbaya biraz miso ekleyince tadı değişti.
+  en: miso
+  de: Miso   | alternatives: Misopaste  <- CHECK
+
+## WORD: mistik
+[mistik:mystical] adjective · C1
+  gloss: relating to mysticism or spiritual mystery
+  definition: ruhsal sırlarla ve görünmeyen güçlerle ilgili
+  example: Romanın mistik havası beni hemen etkiledi.
+  en: mystical
+  de: mystisch  <- CHECK
+
+## WORD: misyon
+[misyon:purpose_mission] noun · B1
+  gloss: an important aim or purpose that a person or group works towards
+  definition: bir kişi ya da grubun ulaşmak için çalıştığı önemli amaç
+  example: Ekibin misyonu, mahalledeki çocuklara destek olmak.
+  en: mission   | alternatives: purpose / aim
+  de: Mission   | alternatives: Aufgabe  <- CHECK
+
+## WORD: misyoner
+[misyoner:religious_missionary] noun · B1
+  gloss: a person sent to spread a religion, especially Christianity
+  definition: bir dini yaymak için başka yere gönderilen kişi
+  example: Misyonerler uzak köylere gidip insanlarla konuşuyordu.
+  en: missionary
+  de: Missionar  <- CHECK
+
+## WORD: mit
+[mit:myth_story] noun · B1
+  gloss: a traditional story about gods or heroes, often not true
+  definition: eski toplumlarda tanrılar veya kahramanlar hakkında anlatılan geleneksel öykü
+  example: Bu mit, çocukken en sevdiğim hikâyeydi.
+  en: myth
+  de: Mythos   | alternatives: Sage / Legende  <- CHECK
+
+## WORD: miting
+[miting:political_rally] noun · B1
+  gloss: a large public gathering expressing support for a cause or political protest
+  definition: bir konuyu desteklemek için kalabalığın toplandığı büyük toplantı
+  example: Meydanda binlerce kişi miting için toplandı.
+  en: rally   | alternatives: demonstration
+  de: Kundgebung   | alternatives: Demonstration  <- CHECK
+
+## WORD: mitoloji
+[mitoloji:body_of_myths] noun · B1
+  gloss: traditional stories about gods and heroes belonging to a culture
+  definition: bir halkın tanrıları ve kahramanları hakkındaki eski öykülerin bütünü
+  example: Ders için mitoloji kitabını kütüphaneden aldım.
+  en: mythology
+  de: Mythologie   | alternatives: Sagenwelt  <- CHECK
+
+## WORD: mitolojik
+[mitolojik:mythological] adjective · C1
+  gloss: relating to myths or mythology
+  definition: eski çağların tanrı ve kahraman hikâyeleriyle ilgili olan
+  example: Bu heykel mitolojik bir kahramanı tasvir ediyor.
+  en: mythological   | alternatives: mythic
+  de: mythologisch  <- CHECK
+
+## WORD: miyav
+[miyav:cat_sound] noun · A1
+  gloss: the sound a cat makes; a meow
+  definition: kedinin çıkardığı kısa ses
+  example: Gece bahçeden bir miyav sesi geldi.
+  en: meow
+  de: Miau  <- CHECK
+
+## WORD: miyavlamak
+[miyavlamak:cat_sound] verb · A1
+  gloss: to make the sound a cat makes
+  definition: kedi gibi ses çıkarmak
+  example: Kedi kapının önünde durup miyavladı.
+  en: to meow   | alternatives: to miaow
+  de: miauen  <- CHECK
+
+## WORD: miyop
+[miyop:nearsighted] adjective · B1
+  gloss: unable to see distant things clearly; short-sighted
+  definition: uzaktaki şeyleri net göremeyen
+  example: Miyop olduğum için tabelayı okuyamadım.
+  en: nearsighted   | alternatives: short-sighted
+  de: kurzsichtig  <- CHECK
+[miyop:shortsighted] adjective · C1
+  gloss: showing poor judgment about long-term consequences
+  definition: ileride olacakları düşünmeden karar veren, uzak görüşlü olmayan
+  example: Miyop bir yönetici gibi bütçeyi yalnızca bu yıl için harcadı.
+  en: shortsighted   | alternatives: myopic
+  de: kurzsichtig  <- CHECK
+
+## WORD: mizah
+[mizah:humour_wit] noun · B1
+  gloss: the quality or art of being amusing; jokes and comedy
+  definition: insanları güldüren söz ve davranışların oluşturduğu özellik
+  example: Bu filmin mizahı herkesi güldürdü.
+  en: humor   | alternatives: comedy / wit
+  de: Humor   | alternatives: Witz  <- CHECK
+
+## WORD: mizaç
+[mizaç:temperament] noun · B1
+  gloss: a person's natural character and disposition
+  definition: kişinin genellikle nasıl davrandığını ve hissettiğini belirleyen özellikler
+  example: Onun mizacı sakin olduğu için kolayca anlaşırız.
+  en: temperament   | alternatives: disposition / nature
+  de: Temperament   | alternatives: Wesensart / Naturell  <- CHECK
+
+## WORD: miğfer
+[miğfer:helmet_armor] noun · B1
+  gloss: a hard protective head covering worn by soldiers
+  definition: askerlerin başlarını korumak için taktığı sert başlık
+  example: Müzede eski bir miğfer gördük.
+  en: helmet
+  de: Helm  <- CHECK
+
+## WORD: mobil
+[mobil:movable_portable] adjective · B1
+  gloss: able to be moved or carried easily
+  definition: kolayca başka bir yere taşınabilen
+  example: Köye her hafta mobil bir sağlık aracı geliyor.
+  en: mobile   | alternatives: portable / movable
+  de: mobil   | alternatives: beweglich  <- CHECK
+
+## WORD: mobilya
+[mobilya:furniture] noun · A2
+  gloss: items such as tables, chairs and beds used in a room
+  definition: evde oturmak, yatmak veya eşya koymak için kullanılan büyük eşyalar
+  example: Yeni evimize birkaç mobilya aldık.
+  en: furniture
+  de: Möbel  <- CHECK
+
+## WORD: mod
+[mod:mood_state] noun · B1
+  gloss: a person's temporary state of mind or feeling
+  definition: kişinin o sırada içinde bulunduğu duygu durumu
+  example: Güzel haberleri duyunca modum düzeldi.
+  en: mood
+  de: Stimmung   | alternatives: Laune  <- CHECK
+
+## WORD: moda
+[moda:fashion_trend] noun · A2
+  gloss: the popular style of clothes or behaviour at a time
+  definition: belirli bir dönemde birçok kişinin benimsediği giyim ve davranış biçimi
+  example: Bu yıl renkli ceketler moda oldu.
+  en: fashion   | alternatives: trend
+  de: Mode   | alternatives: Trend  <- CHECK
+[moda:fashionable] adjective · A2
+  gloss: in style, currently popular
+  definition: şu anda çok sevilen ve herkesin tercih ettiği
+  example: Bu yıl kısa elbiseler çok moda.
+  en: fashionable   | alternatives: in fashion / trendy
+  de: modisch   | alternatives: in Mode / angesagt  <- CHECK
+
+## WORD: model
+[model:fashion_model] noun · A2
+  gloss: a person who poses for photos or shows clothes
+  definition: fotoğraflar için poz veren veya kıyafetleri tanıtan kişi
+  example: Model yeni koleksiyon için poz verdi.
+  en: model
+  de: Model   | alternatives: Mannequin  <- CHECK
+[model:type_of_product] noun · A2
+  gloss: a particular version or type of a product
+  definition: bir ürünün farklı bir sürümü veya çeşidi
+  example: Bu telefonun yeni modeli mağazaya geldi.
+  en: model   | alternatives: version / type
+  de: Modell  <- CHECK
+[model:small_representation] noun · A2
+  gloss: a small copy of an object, e.g. a toy car
+  definition: bir eşyanın küçük boyutta yapılmış benzeri
+  example: Müzedeki gemi modelini dikkatle inceledik.
+  en: model   | alternatives: replica
+  de: Modell   | alternatives: Nachbildung / Miniatur  <- CHECK
+
+## WORD: modellemek
+[modellemek:create_model] verb · C1
+  gloss: to make a model or representation of something
+  definition: bir şeyin küçük bir örneğini veya temsilini hazırlamak
+  example: Mühendisler yeni köprüyü bilgisayarda modelledi.
+  en: to model
+  de: modellieren   | alternatives: nachbilden  <- CHECK
+
+## WORD: modem
+[modem:network_device] noun · B1
+  gloss: device that connects a computer to the internet
+  definition: bilgisayarların internete bağlanmasını sağlayan cihaz
+  example: Modemi yeniden başlatınca internet düzeldi.
+  en: modem
+  de: Modem  <- CHECK
+
+## WORD: modern
+[modern:contemporary] adjective · A2
+  gloss: relating to the present time; up to date in style
+  definition: bugünün yaşamına ve yeni gelişmelere uygun
+  example: Yeni evimiz modern bir tasarıma sahip.
+  en: modern   | alternatives: contemporary / up-to-date
+  de: modern   | alternatives: zeitgemäß  <- CHECK
+
+## WORD: modernizasyon
+[modernizasyon:modernization_process] noun · B2
+  gloss: the process of making something modern or up to date
+  definition: bir şeyi çağdaş duruma getirme süreci
+  example: Fabrikanın modernizasyonu için büyük bir bütçe ayrıldı.
+  en: modernization
+  de: Modernisierung  <- CHECK
+
+## WORD: modifikasyon
+[modifikasyon:modification_change] noun · B2
+  gloss: a change made to something to improve or alter it
+  definition: bir şeyi daha iyi ya da farklı yapmak için onda yapılan düzenleme
+  example: Bu modifikasyon, cihazın daha hızlı çalışmasını sağladı.
+  en: modification   | alternatives: alteration / change
+  de: Änderung   | alternatives: Modifikation / Anpassung  <- CHECK
+
+## WORD: modül
+[modül:component_unit] noun · B2
+  gloss: a separate unit or component of a larger system
+  definition: daha büyük bir sistemin içinde ayrı görev yapan parça
+  example: Yeni modülü sisteme kolayca ekledik.
+  en: module
+  de: Modul   | alternatives: Baustein  <- CHECK
+
+## WORD: mola
+[mola:rest_break] noun · A2
+  gloss: a short pause to rest during work or an activity
+  definition: bir iş sırasında dinlenmek için verilen kısa ara
+  example: Ders çalışırken her saat başı kısa bir mola veririm.
+  en: break   | alternatives: rest
+  de: Pause  <- CHECK
+
+## WORD: molekül
+[molekül:molecule] noun · B1
+  gloss: the smallest unit of a substance made of joined atoms
+  definition: bir maddenin özelliklerini taşıyan, birbirine bağlı atomlardan oluşan en küçük parça
+  example: Kimya dersinde su molekülünün modelini çizdik.
+  en: molecule
+  de: Molekül  <- CHECK
+
+## WORD: moleküler
+[moleküler:molecular] adjective · B2
+  gloss: relating to molecules
+  definition: atomların bir araya gelmesiyle oluşan çok küçük parçacıklarla ilgili
+  example: Bu laboratuvarda moleküler biyoloji araştırmaları yapılıyor.
+  en: molecular
+  de: molekular  <- CHECK
+
+## WORD: moloz
+[moloz:rubble_debris] noun · B1
+  gloss: broken stones and bricks from a demolished building
+  definition: yıkılan bir yapıdan kalan kırık taş ve tuğla parçaları
+  example: Depremden sonra sokakta çok moloz vardı.
+  en: rubble   | alternatives: debris
+  de: Schutt   | alternatives: Bauschutt  <- CHECK
+
+## WORD: momentum
+[momentum:driving_force] noun · B2
+  gloss: increasing strength or progress in an activity or situation
+  definition: bir işin zamanla daha hızlı ve güçlü ilerlemesini sağlayan etki
+  example: Takım, son galibiyetle momentum kazandı.
+  en: momentum
+  de: Schwung  <- CHECK
+
+## WORD: monarşi
+[monarşi:monarchy] noun · B2
+  gloss: a system of government headed by a monarch
+  definition: devletin başında bir kral ya da kraliçenin bulunduğu yönetim biçimi
+  example: Ülkede yüzyıllar boyunca monarşi uygulanmış.
+  en: monarchy
+  de: Monarchie  <- CHECK
+
+## WORD: monitör
+[monitör:computer_screen] noun · B1
+  gloss: a screen that displays images from a computer
+  definition: bilgisayarın görüntülerini gösteren ekran
+  example: Yeni monitörüm eskisinden çok daha büyük.
+  en: monitor
+  de: Monitor   | alternatives: Bildschirm  <- CHECK
+
+## WORD: monoksit
+[monoksit:monoxide_compound] noun · C1
+  gloss: a chemical compound containing one atom of oxygen
+  definition: yapısında tek bir oksijen atomu bulunan kimyasal bileşik
+  example: Karbon monoksit renksiz ve kokusuz bir gazdır.
+  en: monoxide
+  de: Monoxid  <- CHECK
+
+## WORD: monolog
+[monolog:dramatic_speech] noun · C1
+  gloss: a long speech by one actor in a play or film
+  definition: bir oyunda veya filmde oyuncunun tek başına yaptığı uzun konuşma
+  example: Oyuncu, sahnenin ortasında etkileyici bir monolog sundu.
+  en: monologue
+  de: Monolog  <- CHECK
+
+## WORD: monoton
+[monoton:boring_repetitive] adjective · B2
+  gloss: dull and repetitive, without variety
+  definition: değişiklik olmadığı için sıkıcı ve tekdüze olan
+  example: Her gün aynı işi yapmak ona çok monoton geliyor.
+  en: monotonous   | alternatives: tedious / repetitive
+  de: eintönig   | alternatives: monoton  <- CHECK
+
+## WORD: mont
+[mont:jacket_coat] noun · A2
+  gloss: a warm outer garment for the upper body, worn outdoors
+  definition: dışarıda soğuktan korunmak için üst bedene giyilen kalın giysi
+  example: Hava soğuk, montunu almayı unutma.
+  en: coat   | alternatives: jacket
+  de: Jacke   | alternatives: Mantel  <- CHECK
+
+## WORD: montaj
+[montaj:assembly_installation] noun · B2
+  gloss: the process of assembling or installing parts into a finished product
+  definition: parçaları bir araya getirip kullanılabilir bir ürün oluşturma işi
+  example: Yeni mutfağın montajı yarın tamamlanacak.
+  en: assembly   | alternatives: installation
+  de: Montage   | alternatives: Installation  <- CHECK
+[montaj:film_editing] noun · B2
+  gloss: the editing and arrangement of shots to create a film
+  definition: bir filmi oluşturmak için görüntüleri seçip uygun sıraya koyma işi
+  example: Filmin montajı haftalarca sürdü.
+  en: editing   | alternatives: film editing
+  de: Schnitt   | alternatives: Filmschnitt  <- CHECK
+
+## WORD: mor
+[mor:color_purple] noun · A1
+  gloss: the colour between red and blue
+  definition: kırmızı ile mavinin arasındaki renk
+  example: Kız kardeşim mor bir elbise aldı.
+  en: purple
+  de: Violett   | alternatives: Lila  <- CHECK
+
+## WORD: moral
+[moral:morale_spirits] noun · B1
+  gloss: the level of confidence and enthusiasm of a person or group
+  definition: bir kişinin ya da topluluğun kendine güveni ve isteği
+  example: Takımın morali galibiyetten sonra çok yükseldi.
+  en: morale
+  de: Moral   | alternatives: Stimmung / Zuversicht  <- CHECK
+
+## WORD: morarmak
+[morarmak:turn_purple] verb · B2
+  gloss: to become purple or violet in colour
+  definition: renk olarak eflatuna dönüşmek
+  example: Akşam ışığında bulutlar yavaşça morardı.
+  en: to turn purple
+  de: violett werden   | alternatives: sich violett färben  <- CHECK
+[morarmak:bruise] verb · B2
+  gloss: to turn dark blue from a bruise or injury
+  definition: bir darbe sonrası derinin rengi koyulaşmak
+  example: Düştükten sonra dizim hemen morardı.
+  en: to bruise
+  de: blau anlaufen  <- CHECK
+
+## WORD: morfin
+[morfin:morphine] noun · C1
+  gloss: a strong drug used to relieve severe pain
+  definition: şiddetli ağrıları dindirmek için kullanılan güçlü bir ilaç
+  example: Doktor, ameliyat sonrası ağrı için morfin verdi.
+  en: morphine
+  de: Morphin  <- CHECK
+
+## WORD: morfolojik
+[morfolojik:relating_to_morphology] adjective · C1
+  gloss: relating to the form and structure of words or organisms
+  definition: kelimelerin ya da canlıların biçim ve yapısıyla ilgili
+  example: Araştırmacılar türler arasındaki morfolojik farkları inceledi.
+  en: morphological
+  de: morphologisch  <- CHECK
+
+## WORD: morg
+[morg:mortuary] noun · B2
+  gloss: a place where dead bodies are kept before burial
+  definition: ölülerin gömülmeden önce bekletildiği yer
+  example: Polis, kimliği belirsiz cesedi morga götürdü.
+  en: morgue   | alternatives: mortuary
+  de: Leichenhalle   | alternatives: Morgue  <- CHECK
+
+## WORD: morina
+[morina:cod_fish] noun · B2
+  gloss: a large edible fish of cold northern seas; its meat as food
+  definition: soğuk kuzey denizlerinde yaşayan, eti yenilen büyük bir balık
+  example: Akşam yemeğinde fırında morina pişirdik.
+  en: cod
+  de: Kabeljau   | alternatives: Dorsch  <- CHECK
+
+## WORD: mors
+[mors:morse_code] noun · B2
+  gloss: a code of dots and dashes used for telegraph messages
+  definition: kısa ve uzun sinyallerle harfleri gösteren iletişim sistemi
+  example: Gemideki telsizci acil mesajı morsla gönderdi.
+  en: Morse code
+  de: Morsecode  <- CHECK
+
+## WORD: motel
+[motel:roadside_motel] noun · B1
+  gloss: a hotel, usually beside a road, where guests can park near their rooms
+  definition: yol kenarında bulunan, konukların arabalarını odalarının yanına park edebildiği otel
+  example: Yorgun olduğumuz için yol kenarındaki bir motelde kaldık.
+  en: motel
+  de: Motel  <- CHECK
+
+## WORD: motif
+[motif:recurring_design] noun · B1
+  gloss: a repeated design or pattern in art or decoration
+  definition: sanatta ve süslemede tekrar eden desen
+  example: Halının üzerindeki motifler çok güzel görünüyor.
+  en: motif   | alternatives: pattern
+  de: Muster   | alternatives: Motiv  <- CHECK
+[motif:recurring_theme] noun · B2
+  gloss: a recurring idea or element in a work or situation
+  definition: bir eserde veya durumda tekrar tekrar görülen düşünce ya da unsur
+  example: Yalnızlık, romanın en güçlü motiflerinden biri.
+  en: theme   | alternatives: motif
+  de: Motiv   | alternatives: Thema  <- CHECK
+
+## WORD: motivasyon
+[motivasyon:motivation] noun · B1
+  gloss: the reason or desire that makes someone want to act or achieve something
+  definition: bir işi yapma isteğini artıran iç güç
+  example: Sınavdan önce motivasyonum çok yüksekti.
+  en: motivation
+  de: Motivation   | alternatives: Antrieb  <- CHECK
+
+## WORD: motor
+[motor:engine] noun · A2
+  gloss: the machine that makes a vehicle move
+  definition: aracın hareket etmesini sağlayan makine
+  example: Arabanın motoru çalışmıyor, tamirci çağırdık.
+  en: engine
+  de: Motor  <- CHECK
+[motor:motorcycle] noun · A2
+  gloss: a two-wheeled motor vehicle
+  definition: iki tekerlekli, kendi kendine giden bir araç
+  example: Kardeşim her sabah motorla işe gidiyor.
+  en: motorcycle   | alternatives: motorbike
+  de: Motorrad  <- CHECK
+
+## WORD: motorbot
+[motorbot:motorboat] noun · C1
+  gloss: a small boat powered by an engine
+  definition: küçük, makine gücüyle ilerleyen bir su taşıtı
+  example: Hafta sonu motorbotla karşı kıyıya geçtik.
+  en: motorboat
+  de: Motorboot  <- CHECK
+
+## WORD: motosiklet
+[motosiklet:motorcycle] noun · A2
+  gloss: a two-wheeled motor vehicle
+  definition: iki tekerleği olan, sürücünün üzerine oturduğu bir taşıt
+  example: Babam işe her gün motosikletle gidiyor.
+  en: motorcycle   | alternatives: motorbike
+  de: Motorrad  <- CHECK
+
+## WORD: mozaik
+[mozaik:mosaic_artwork] noun · B2
+  gloss: a picture or pattern made by arranging small pieces of material
+  definition: küçük taş, cam veya benzeri parçaların bir araya getirilmesiyle oluşan resim ya da desen
+  example: Müzenin girişindeki mozaik çok etkileyiciydi.
+  en: mosaic
+  de: Mosaik  <- CHECK
+
+## WORD: muadil
+[muadil:equivalent] adjective · B2
+  gloss: equal or corresponding to something else
+  definition: değer veya işlev bakımından başka bir şeyle aynı olan
+  example: Bu ilacın muadil bir versiyonu eczanede daha ucuz.
+  en: equivalent   | alternatives: comparable / corresponding
+  de: gleichwertig   | alternatives: entsprechend  <- CHECK
+
+## WORD: muaf
+[muaf:exempt] adjective · B1
+  gloss: not required to do something that others must do
+  definition: bir işi yapmak zorunda olmayan, bu işten kurtulmuş olan
+  example: Sağlık raporu olan öğrenciler bu dersten muaf tutuldu.
+  en: exempt
+  de: befreit   | alternatives: ausgenommen  <- CHECK
+
+## WORD: muafiyet
+[muafiyet:exemption] noun · B2
+  gloss: the state of being excused from a duty, tax or requirement
+  definition: bir görevden, vergiden veya zorunluluktan bağışık olma durumu
+  example: Öğrenciler bu sınavdan muafiyet için dilekçe verebilir.
+  en: exemption
+  de: Befreiung  <- CHECK
+
+## WORD: muamele
+[muamele:treatment_behavior] noun · B1
+  gloss: the way someone is treated or dealt with
+  definition: birine karşı gösterilen davranış biçimi
+  example: Müşterilere her zaman nazikçe muamele ederiz.
+  en: treatment   | alternatives: handling
+  de: Behandlung   | alternatives: Umgang  <- CHECK
+
+## WORD: muamma
+[muamma:mystery_puzzle] noun · B2
+  gloss: something puzzling or difficult to understand; a riddle
+  definition: anlaşılması çok zor olan, çözülemeyen durum veya söz
+  example: Bu işin nasıl olduğu hâlâ bir muamma.
+  en: mystery   | alternatives: puzzle / riddle
+  de: Rätsel   | alternatives: Mysterium  <- CHECK
+
+## WORD: muavin
+[muavin:assistant] noun · C1
+  gloss: a person who helps someone in their work or role
+  definition: bir kişinin işlerini veya görevlerini yapmasına yardım eden kişi
+  example: Yeni müdür, toplantılarda muavininden destek alıyor.
+  en: assistant   | alternatives: aide
+  de: Assistent  <- CHECK
+[muavin:bus_conductor] noun · B1
+  gloss: an official who collects fares on a bus or coach
+  definition: otobüste yolculardan ücret alan ve yolculara yardım eden görevli
+  example: Muavin, bagajımı yerleştirmeme yardım etti.
+  en: bus conductor   | alternatives: conductor / fare collector
+  de: Schaffner   | alternatives: Busbegleiter  <- CHECK
+
+## WORD: muayene
+[muayene:medical_examination] noun · B1
+  gloss: a doctor's examination of a patient
+  definition: doktorun hastanın sağlık durumunu anlamak için yaptığı kontrol
+  example: Doktor muayene sırasında birkaç soru sordu.
+  en: examination   | alternatives: medical examination
+  de: Untersuchung   | alternatives: ärztliche Untersuchung  <- CHECK
+[muayene:inspection_check] noun · B2
+  gloss: an official inspection or check of something
+  definition: bir şeyin kurallara uygun olup olmadığını anlamak için yapılan resmî kontrol
+  example: Arabamı yarın muayeneye götüreceğim.
+  en: inspection   | alternatives: check
+  de: Inspektion   | alternatives: Prüfung / Kontrolle / Untersuchung  <- CHECK
+
+## WORD: muayenehane
+[muayenehane:doctor_office] noun · B2
+  gloss: a doctor's private office or clinic where patients are examined
+  definition: doktorun hastalarını kabul edip sağlık kontrolü yaptığı özel yer
+  example: Doktorumuz yeni muayenehanesini şehir merkezinde açtı.
+  en: doctor's office   | alternatives: clinic
+  de: Arztpraxis   | alternatives: Praxis  <- CHECK
+
+## WORD: muayyen
+[muayyen:fixed_determined] adjective · C1
+  gloss: fixed, set, or determined in advance
+  definition: önceden belirlenmiş, değişmeyen
+  example: Toplantı için muayyen bir saat belirledik.
+  en: fixed   | alternatives: set
+  de: festgelegt  <- CHECK
+[muayyen:certain_specific] adjective · C1
+  gloss: a particular or specific one, not just any
+  definition: herhangi biri değil, özellikle seçilmiş veya belirtilmiş olan
+  example: Bu konuda muayyen bir kişiye danışmamız gerekiyor.
+  en: specific   | alternatives: particular
+  de: bestimmt   | alternatives: spezifisch  <- CHECK
+
+## WORD: muazzam
+[muazzam:enormous_great] adjective · B2
+  gloss: extremely large or great in size, amount or degree
+  definition: boyut, miktar veya derece bakımından çok büyük olan
+  example: Bu proje için muazzam bir bütçe ayrıldı.
+  en: enormous   | alternatives: huge / immense
+  de: enorm   | alternatives: gewaltig / riesig  <- CHECK
+[muazzam:magnificent_splendid] adjective · B2
+  gloss: very impressive, splendid or wonderful
+  definition: çok etkileyici ve görkemli olan, hayranlık uyandıran
+  example: Dağın tepesinden muazzam bir manzara gördük.
+  en: magnificent   | alternatives: splendid / wonderful
+  de: großartig   | alternatives: wunderbar  <- CHECK
+
+## WORD: mucit
+[mucit:inventor] noun · B2
+  gloss: a person who creates or designs something new
+  definition: yeni bir araç veya yöntem tasarlayıp ortaya koyan kişi
+  example: Genç mucit, yarışmada geliştirdiği cihazı tanıttı.
+  en: inventor
+  de: Erfinder  <- CHECK
+[mucit:inventive] adjective · B2
+  gloss: good at creating new ideas or things
+  definition: yeni fikirler ve şeyler ortaya koymakta yetenekli olan
+  example: Bu mucit çocuk, bozuk parçalardan oyuncak yapıyor.
+  en: inventive   | alternatives: creative / ingenious
+  de: erfinderisch   | alternatives: einfallsreich  <- CHECK
+
+## WORD: mucize
+[mucize:miracle_event] noun · B1
+  gloss: a wonderful event that seems impossible and is attributed to divine power
+  definition: tanrısal güç tarafından gerçekleştirildiğine inanılan, olması imkânsız gibi görünen şaşırtıcı olay
+  example: Doktorlar hastanın iyileşmesini bir mucize olarak gördü.
+  en: miracle
+  de: Wunder  <- CHECK
+[mucize:miraculous] adjective · B1
+  gloss: wonderful, amazing, like a miracle
+  definition: olağanüstü ve şaşırtıcı olan
+  example: Doktorların çabasıyla mucize bir iyileşme oldu.
+  en: miraculous   | alternatives: amazing
+  de: wunderbar   | alternatives: wundersam  <- CHECK
+
+## WORD: mucizevi
+[mucizevi:miraculous] adjective · B2
+  gloss: like a miracle; wonderful and seemingly impossible
+  definition: gerçekleşmesi olanaksız gibi görünen, olağanüstü ve şaşırtıcı olan
+  example: Doktorlar hastanın iyileşmesini mucizevi bir olay olarak gördü.
+  en: miraculous
+  de: wundersam   | alternatives: wunderbar  <- CHECK
+
+## WORD: muhabbet
+[muhabbet:friendly_chat] noun · B1
+  gloss: a friendly, pleasant conversation
+  definition: iki veya daha fazla kişinin dostça ve keyifle konuşması
+  example: Çay içerken komşularla güzel bir muhabbet ettik.
+  en: chat   | alternatives: conversation
+  de: Plauderei   | alternatives: Unterhaltung / Gespräch  <- CHECK
+[muhabbet:affection_love] noun · B2
+  gloss: feeling of love or affection between people
+  definition: insanların birbirine karşı duyduğu sıcak sevgi ve yakınlık
+  example: Aralarındaki muhabbet yıllar geçse de hiç azalmadı.
+  en: affection   | alternatives: love / fondness
+  de: Zuneigung   | alternatives: Liebe  <- CHECK
+
+## WORD: muhabere
+[muhabere:communication_correspondence] noun · C1
+  gloss: the exchange of written messages or information between people
+  definition: kişilerin yazılı mesajlarla birbirine bilgi iletmesi
+  example: Arşivde iki kurum arasındaki eski muhabere belgelerini bulduk.
+  en: correspondence   | alternatives: communication
+  de: Korrespondenz   | alternatives: Schriftverkehr  <- CHECK
+
+## WORD: muhabir
+[muhabir:reporter_journalist] noun · A2
+  gloss: a person who gathers news and reports for media
+  definition: haber toplayıp gazete veya televizyon için haber yapan kişi
+  example: Muhabir olay yerinden canlı yayın yaptı.
+  en: reporter   | alternatives: journalist / correspondent
+  de: Reporter   | alternatives: Journalist  <- CHECK
+
+## WORD: muhacir
+[muhacir:immigrant] adjective · C1
+  gloss: a person who has migrated to another country or region
+  definition: başka bir ülkeye veya bölgeye yerleşmek için göç eden kişi
+  example: Köyümüze yıllar önce Balkanlar'dan gelen muhacirler yerleşti.
+  en: immigrant   | alternatives: migrant
+  de: zugewandert  <- CHECK
+
+## WORD: muhafaza
+[muhafaza:protection_keeping] noun · B1
+  gloss: the act of protecting or keeping something safe
+  definition: bir şeyi zarar görmeden veya kaybolmadan güvenli tutma
+  example: Belgelerin muhafazası için kilitli bir dolap aldık.
+  en: protection   | alternatives: safekeeping
+  de: Aufbewahrung   | alternatives: Schutz / Verwahrung  <- CHECK
+
+## WORD: muhafız
+[muhafız:guard_person] noun · A2
+  gloss: a person who protects or watches over someone or something
+  definition: birini veya bir yeri koruyup gözeten kişi
+  example: Müzenin girişinde iki muhafız bekliyordu.
+  en: guard   | alternatives: watchman
+  de: Wächter   | alternatives: Aufpasser  <- CHECK
+
+## WORD: muhakeme
+[muhakeme:reasoning_judgment] noun · B2
+  gloss: the ability to think clearly and make judgments
+  definition: durumları dikkatle düşünüp doğru karar verme yeteneği
+  example: Bu zor durumda muhakemesi sayesinde doğru seçim yaptı.
+  en: judgment   | alternatives: reasoning / discernment
+  de: Urteilsvermögen   | alternatives: Denkvermögen / Urteilskraft  <- CHECK
+
+## WORD: muhakkak
+[muhakkak:certainly] adverb · B1
+  gloss: without any doubt; definitely
+  definition: hiç şüphe olmadan, kesinlikle
+  example: Yarın toplantıya muhakkak erken gel.
+  en: definitely   | alternatives: certainly
+  de: unbedingt   | alternatives: auf jeden Fall  <- CHECK
+
+## WORD: muhalefet
+[muhalefet:political_opposition] noun · B1
+  gloss: the political parties or groups opposed to the government
+  definition: hükümete karşı çıkan partiler ve gruplar
+  example: Muhalefet yeni vergi yasasına sert tepki gösterdi.
+  en: opposition
+  de: Opposition  <- CHECK
+
+## WORD: muhalif
+[muhalif:opposed_contrary] adjective · B2
+  gloss: opposed to something, holding a contrary view
+  definition: bir görüşe veya duruma karşı olan, onu kabul etmeyen
+  example: Toplantıda muhalif bir tavır takınıp öneriyi reddetti.
+  en: opposed   | alternatives: dissenting
+  de: ablehnend   | alternatives: oppositionell  <- CHECK
+
+## WORD: muhallebi
+[muhallebi:milk_pudding] noun · A2
+  gloss: a sweet milk pudding thickened with starch or rice flour
+  definition: süt, şeker ve nişastayla yapılan yumuşak tatlı
+  example: Annem akşam yemeğinden sonra muhallebi yaptı.
+  en: milk pudding   | alternatives: pudding
+  de: Milchpudding   | alternatives: Pudding  <- CHECK
+
+## WORD: muharebe
+[muharebe:armed_battle] noun · B1
+  gloss: a fight between armed forces; combat
+  definition: silahlı askerî güçlerin karşı karşıya geldiği çatışma
+  example: Muharebe sabaha kadar bütün şiddetiyle sürdü.
+  en: battle   | alternatives: combat
+  de: Gefecht   | alternatives: Kampf / Schlacht  <- CHECK
+
+## WORD: muharip
+[muharip:combatant_warrior] noun · B2
+  gloss: a person who fights in a war; a warrior or combatant
+  definition: savaşta çarpışan, silahlı mücadeleye katılan kişi
+  example: Yaralı muharip, sağlık ekibi tarafından güvenli bir yere taşındı.
+  en: combatant   | alternatives: warrior / fighter
+  de: Kämpfer   | alternatives: Kombattant  <- CHECK
+
+## WORD: muhasebe
+[muhasebe:accounting] noun · B2
+  gloss: the work of recording and managing financial transactions
+  definition: para gelirlerini ve giderlerini düzenli olarak kaydetme işi
+  example: Şirketin muhasebesini bu yıl yeni bir firma yürütüyor.
+  en: accounting
+  de: Buchhaltung   | alternatives: Rechnungswesen  <- CHECK
+
+## WORD: muhatap
+[muhatap:addressee_interlocutor] noun · B1
+  gloss: the person one is speaking to or addressing
+  definition: konuşulan veya söz söylenen kişi
+  example: Sorularını doğrudan muhataba yöneltti.
+  en: addressee   | alternatives: interlocutor
+  de: Gesprächspartner   | alternatives: Adressat  <- CHECK
+
+## WORD: muhbir
+[muhbir:informant] noun · B2
+  gloss: a person who gives information to the police or authorities
+  definition: polise veya yetkililere gizli bilgi veren kişi
+  example: Muhbir, olayla ilgili bildiklerini polise anlattı.
+  en: informant
+  de: Informant   | alternatives: Spitzel  <- CHECK
+
+## WORD: muhit
+[muhit:environment_surroundings] noun · B2
+  gloss: the surroundings or area around a place or person
+  definition: bir yerin veya kişinin çevresinde bulunan alan
+  example: Yeni evimiz sakin ve huzurlu bir muhitte.
+  en: surroundings   | alternatives: environment / area / neighborhood
+  de: Umgebung   | alternatives: Gegend  <- CHECK
+[muhit:social_circle] noun · B2
+  gloss: the circle of people one lives or associates with
+  definition: bir kişinin düzenli olarak görüştüğü ve birlikte vakit geçirdiği insanlar
+  example: Yeni işinde farklı bir muhit edindi.
+  en: social circle   | alternatives: circle
+  de: Umfeld   | alternatives: Umkreis  <- CHECK
+
+## WORD: muhtar
+[muhtar:village_head] noun · B2
+  gloss: elected head of a village or neighbourhood
+  definition: köyde veya mahallede halkın seçtiği yerel yönetici
+  example: Muhtar, mahalle sakinlerinin sorunlarını dinlemek için toplantı düzenledi.
+  en: headman   | alternatives: village head / neighborhood head
+  de: Ortsvorsteher   | alternatives: Dorfvorsteher  <- CHECK
+
+## WORD: muhtaç
+[muhtaç:in_need_of] adjective · B1
+  gloss: needing something; lacking something necessary
+  definition: bir şeye gereksinim duyan, ondan yoksun olan
+  example: Yaşlı komşumuz bazen yardıma muhtaç kalıyor.
+  en: in need   | alternatives: in need of
+  de: angewiesen   | alternatives: bedürftig  <- CHECK
+[muhtaç:poor_destitute] adjective · B2
+  gloss: very poor, lacking money and basic means
+  definition: geçinmek için gerekli parası ve imkânları olmayan, çok yoksul
+  example: Savaştan sonra birçok aile muhtaç duruma düştü.
+  en: destitute   | alternatives: needy / impoverished
+  de: bedürftig   | alternatives: arm / mittellos  <- CHECK
+
+## WORD: muhtaç olmak
+[muhtaç olmak:need_or_depend_on] verb · A2
+  gloss: to need someone or something, or rely on them for support
+  definition: bir şeye veya birine ihtiyaç duymak
+  example: Yaşlı komşumuz yardıma muhtaç olmak istemiyor.
+  en: to need   | alternatives: to depend on
+  de: angewiesen sein auf   | alternatives: brauchen / benötigen  <- CHECK
+
+## WORD: muhtelif
+[muhtelif:various_miscellaneous] adjective · B2
+  gloss: of several different kinds; assorted
+  definition: birbirinden farklı birçok türü olan, çeşit çeşit
+  example: Dükkânda muhtelif renklerde kumaşlar satılıyor.
+  en: various   | alternatives: assorted / different
+  de: verschieden   | alternatives: verschiedenartig  <- CHECK
+
+## WORD: muhtemel
+[muhtemel:possible_likely] adjective · A2
+  gloss: that may happen or be true; probable
+  definition: olması beklenen
+  example: Yarın yağmur yağması muhtemel görünüyor.
+  en: likely   | alternatives: probable / possible
+  de: wahrscheinlich   | alternatives: möglich  <- CHECK
+
+## WORD: muhtemelen
+[muhtemelen:probably] adverb · A2
+  gloss: used to say something is likely to be true or happen
+  definition: büyük olasılıkla, galiba
+  example: Otobüs muhtemelen birkaç dakika içinde gelir.
+  en: probably   | alternatives: likely
+  de: wahrscheinlich   | alternatives: vermutlich  <- CHECK
+
+## WORD: muhteva
+[muhteva:content] noun · B2
+  gloss: the information or material contained in something
+  definition: bir kitapta veya belgede bulunan bilgi ve düşünceler
+  example: Raporun muhtevası toplantıda uzun süre konuşuldu.
+  en: content
+  de: Inhalt  <- CHECK
+
+## WORD: muhteşem
+[muhteşem:magnificent] adjective · B1
+  gloss: extremely good, beautiful or impressive
+  definition: çok güzel veya etkileyici olduğu için insanı hayran bırakan
+  example: Dün akşam gökyüzü muhteşem görünüyordu.
+  en: magnificent   | alternatives: splendid / wonderful
+  de: großartig   | alternatives: wunderschön  <- CHECK
+
+## WORD: muhtıra
+[muhtıra:memorandum] noun · C1
+  gloss: a written note or official memorandum
+  definition: bir konuda bilgi vermek için yazılan resmî kısa yazı
+  example: Müdür, toplantı kararlarını bir muhtıra ile çalışanlara duyurdu.
+  en: memo   | alternatives: memorandum / note
+  de: Memorandum   | alternatives: Denkschrift  <- CHECK
+[muhtıra:military_ultimatum] noun · C1
+  gloss: a formal warning or demand issued by the military to a government
+  definition: ordunun yönetime, isteği kabul edilmezse sonuç doğuracağını belirten resmî ve ciddi bildirim
+  example: Hükümet, ordunun verdiği muhtıraya yanıt hazırladı.
+  en: ultimatum
+  de: Ultimatum  <- CHECK
+
+## WORD: mukaddes
+[mukaddes:holy_sacred] adjective · B2
+  gloss: holy, sacred; worthy of religious reverence
+  definition: dinî açıdan çok değerli görülüp saygı duyulan
+  example: Bu türbeyi birçok kişi mukaddes kabul ediyor.
+  en: sacred   | alternatives: holy
+  de: heilig   | alternatives: sakral  <- CHECK
+
+## WORD: mukavele
+[mukavele:contract_agreement] noun · B2
+  gloss: a formal written agreement between parties
+  definition: iki veya daha fazla tarafın üzerinde anlaştığı resmî belge
+  example: Yeni iş için mukaveleyi yarın imzalayacağız.
+  en: contract   | alternatives: agreement
+  de: Vertrag  <- CHECK
+
+## WORD: mukavemet
+[mukavemet:resistance_force] noun · B2
+  gloss: the ability to oppose or withstand a force or pressure
+  definition: bir güce veya basınca karşı koyabilme gücü
+  example: Bu malzeme yüksek mukavemet gösteriyor.
+  en: strength   | alternatives: resistance
+  de: Festigkeit   | alternatives: Widerstandskraft / Widerstandsfähigkeit  <- CHECK
+
+## WORD: mukayese
+[mukayese:comparison] noun · C1
+  gloss: the act of comparing two things to see similarities or differences
+  definition: iki şeyi benzerlik ve farklarını görmek için yan yana ele alma
+  example: Bu iki raporu mukayese edince sonuçların çok farklı olduğunu gördük.
+  en: comparison
+  de: Vergleich  <- CHECK
+
+## WORD: mukoza
+[mukoza:mucous_membrane] noun · C1
+  gloss: the moist lining inside the nose, mouth and other body passages
+  definition: vücudun iç boşluklarını kaplayan nemli koruyucu tabaka
+  example: Doktor burnun içindeki mukoza tabakasının iltihaplandığını söyledi.
+  en: mucous membrane
+  de: Schleimhaut  <- CHECK
+
+## WORD: muktedir
+[muktedir:capable_able] adjective · B2
+  gloss: having the power or ability to do something
+  definition: bir işi yapmaya gücü yeten, becerikli
+  example: Bu görevi başarmaya muktedir olduğunu herkese gösterdi.
+  en: capable   | alternatives: able
+  de: fähig   | alternatives: imstande  <- CHECK
+
+## WORD: mum
+[mum:candle] noun · A2
+  gloss: a stick of wax with a wick that burns to give light
+  definition: karanlıkta ışık vermesi için yakılan, ortasında ip bulunan balmumu parçası
+  example: Elektrikler kesilince masaya bir mum koyduk.
+  en: candle
+  de: Kerze  <- CHECK
+[mum:wax] noun · B2
+  gloss: a solid, waxy substance used to make candles and other products
+  definition: ısıtılınca yumuşayan ve çeşitli ürünlerin yapımında kullanılan katı madde
+  example: Heykeltıraş, kalıbı hazırlarken mum kullandı.
+  en: wax
+  de: Wachs  <- CHECK
+
+## WORD: mumya
+[mumya:preserved_body] noun · B2
+  gloss: a dead body preserved by embalming, as in ancient Egypt
+  definition: özel işlemlerle çürümeden saklanmış ölü insan bedeni
+  example: Müzede antik Mısır'dan kalma bir mumya gördük.
+  en: mummy
+  de: Mumie  <- CHECK
+
+## WORD: murat
+[murat:wish_desire] noun · B1
+  gloss: a wish or desire for something to happen
+  definition: bir şeyin olmasını isteme, dilek
+  example: Sonunda muradına erdi ve istediği işi buldu.
+  en: wish   | alternatives: desire
+  de: Wunsch   | alternatives: Verlangen / Begehren  <- CHECK
+
+## WORD: musallat
+[musallat:pest_annoying_person] adjective · B2
+  gloss: constantly bothering or pestering someone; a nuisance
+  definition: birini rahat bırakmayıp sürekli huzurunu kaçıran
+  example: Bu çocuk yine kardeşime musallat oldu.
+  en: pestering   | alternatives: bothersome / harassing
+  de: lästig   | alternatives: aufdringlich  <- CHECK
+
+## WORD: musibet
+[musibet:calamity] noun · B2
+  gloss: a disaster or misfortune that causes great harm
+  definition: büyük zarar ve sıkıntı getiren kötü olay
+  example: Köyü vuran bu musibet herkesi derinden sarstı.
+  en: disaster   | alternatives: calamity / misfortune
+  de: Katastrophe   | alternatives: Unglück  <- CHECK
+
+## WORD: musiki
+[musiki:music_art] noun · C1
+  gloss: the art of music; musical composition
+  definition: sesleri düzenli biçimde bir araya getiren sanat dalı
+  example: Üniversitede musiki eğitimi almak istiyor.
+  en: music
+  de: Musik  <- CHECK
+
+## WORD: muska
+[muska:amulet_charm] noun · B1
+  gloss: a small object worn to protect against evil or bad luck
+  definition: kötülükten koruduğuna inanılan küçük nesne
+  example: Bebeğin yastığının altına bir muska koymuşlar.
+  en: amulet   | alternatives: charm
+  de: Amulett   | alternatives: Talisman  <- CHECK
+
+## WORD: musluk
+[musluk:water_tap] noun · A2
+  gloss: device that controls the flow of water from a pipe
+  definition: borudan gelen suyu açıp kapatan araç
+  example: Dişlerimi fırçalarken musluğu kapatırım.
+  en: tap   | alternatives: faucet
+  de: Wasserhahn   | alternatives: Hahn  <- CHECK
+
+## WORD: muson
+[muson:monsoon_wind] noun · B2
+  gloss: a seasonal wind bringing heavy rain, especially in South Asia
+  definition: yılın belirli dönemlerinde yön değiştiren ve çok yağmur getiren rüzgâr
+  example: Muson başlayınca köy yolları çamur oldu.
+  en: monsoon
+  de: Monsun  <- CHECK
+
+## WORD: mutabakat
+[mutabakat:agreement_consensus] noun · B2
+  gloss: state of agreeing or being in harmony with someone
+  definition: bir konuda kişilerin aynı düşünceyi paylaşması
+  example: Bu konuda aramızda tam bir mutabakat var.
+  en: agreement   | alternatives: consensus
+  de: Einigkeit   | alternatives: Übereinstimmung  <- CHECK
+
+## WORD: mutabık
+[mutabık:in_agreement] adjective · C1
+  gloss: having the same opinion; in agreement with someone
+  definition: aynı görüşte olan, bir konuda anlaşmış bulunan
+  example: Toplantı sonunda herkes bu konuda mutabık kaldı.
+  en: in agreement   | alternatives: agreed
+  de: einig   | alternatives: übereinstimmend  <- CHECK
+
+## WORD: mutasyon
+[mutasyon:genetic_mutation] noun · B2
+  gloss: a change in the genetic material of a living thing
+  definition: bir canlının kalıtsal bilgisinde oluşan değişiklik
+  example: Bilim insanları bu canlıdaki mutasyonu laboratuvarda inceledi.
+  en: mutation
+  de: Mutation  <- CHECK
+
+## WORD: mutfak
+[mutfak:kitchen] noun · A1
+  gloss: the room where food is prepared and cooked
+  definition: yemek hazırlanan ve pişirilen oda
+  example: Annem mutfakta çorba pişiriyor.
+  en: kitchen
+  de: Küche  <- CHECK
+[mutfak:cuisine] noun · B1
+  gloss: a style or tradition of cooking, as of a country
+  definition: bir ülkenin veya yörenin kendine özgü yemek yapma biçimi
+  example: Türk mutfağı dünyada çok sevilir.
+  en: cuisine
+  de: Küche  <- CHECK
+
+## WORD: mutlak
+[mutlak:absolute_total] adjective · B1
+  gloss: complete, total, without any limit or exception
+  definition: hiçbir sınır veya istisna taşımayan, bütünü kapsayan
+  example: Bu konuda mutlak yetki yalnızca müdürdedir.
+  en: absolute   | alternatives: total
+  de: absolut   | alternatives: uneingeschränkt  <- CHECK
+[mutlak:certain_sure] adjective · B2
+  gloss: certain, sure to happen or be true
+  definition: olacağı ya da doğru olduğu kesin olan
+  example: Bu sonuç henüz mutlak değil.
+  en: certain   | alternatives: definite
+  de: sicher   | alternatives: gewiss  <- CHECK
+
+## WORD: mutlaka
+[mutlaka:certainly] adverb · B1
+  gloss: without fail; definitely, for sure
+  definition: kuşkuya yer bırakmayacak biçimde
+  example: Yarın toplantıya mutlaka zamanında gel.
+  en: definitely   | alternatives: without fail / for sure
+  de: unbedingt   | alternatives: auf jeden Fall  <- CHECK
+[mutlaka:necessarily] adverb · B1
+  gloss: as an unavoidable consequence; inevitably
+  definition: kaçınılmaz bir sonuç olarak, her durumda gerçekleşecek biçimde
+  example: Bu kadar hızlı giderse mutlaka bir kaza olur.
+  en: inevitably   | alternatives: necessarily
+  de: unweigerlich   | alternatives: zwangsläufig  <- CHECK
+
+## WORD: mutlu
+[mutlu:happy_glad] adjective · A1
+  gloss: feeling pleasure or joy; glad
+  definition: iyi şeyler olduğu için sevinç duyan
+  example: Sınavı geçince çok mutlu oldum.
+  en: happy   | alternatives: glad
+  de: glücklich   | alternatives: froh  <- CHECK
+
+## WORD: mutluluk
+[mutluluk:happiness] noun · A2
+  gloss: the feeling of being happy; joy
+  definition: iyi ve güzel duygular içinde olma durumu
+  example: Yeni bir iş bulunca büyük bir mutluluk duydu.
+  en: happiness   | alternatives: joy
+  de: Glück   | alternatives: Freude  <- CHECK
+
+## WORD: mutsuz
+[mutsuz:unhappy] adjective · A1
+  gloss: feeling sad or not pleased; not happy
+  definition: iyi şeyler olmadığı için üzgün olan
+  example: Arkadaşım taşınınca çok mutsuz oldu.
+  en: unhappy   | alternatives: sad / miserable
+  de: unglücklich   | alternatives: traurig  <- CHECK
+
+## WORD: muvaffak
+[muvaffak:successful] adjective · B2
+  gloss: having achieved a goal; successful
+  definition: istediği sonuca ulaşmış olan, başarılı
+  example: Bu zor projede muvaffak olmak için çok çalıştı.
+  en: successful   | alternatives: accomplished
+  de: erfolgreich  <- CHECK
+
+## WORD: muvaffakiyet
+[muvaffakiyet:success] noun · C1
+  gloss: the achievement of a goal or desired result
+  definition: bir işi istenen biçimde sonuçlandırma, hedefe ulaşma durumu
+  example: Bu projedeki muvaffakiyet, bütün ekibin emeği sayesinde elde edildi.
+  en: success   | alternatives: achievement / accomplishment
+  de: Erfolg   | alternatives: Gelingen  <- CHECK
+
+## WORD: muz
+[muz:banana_fruit] noun · A1
+  gloss: the long curved yellow fruit
+  definition: sarı renkli, uzun ve kıvrık bir meyve
+  example: Her sabah kahvaltıda bir muz yerim.
+  en: banana
+  de: Banane  <- CHECK
+
+## WORD: muzaffer
+[muzaffer:victorious] adjective · B2
+  gloss: having won a victory or battle; triumphant
+  definition: bir savaşı veya mücadeleyi kazanmış olan
+  example: Muzaffer ordular şehre büyük bir sevinçle girdi.
+  en: victorious   | alternatives: triumphant
+  de: siegreich   | alternatives: triumphierend  <- CHECK
+
+## WORD: muzdarip
+[muzdarip:suffering_from_illness] adjective · B1
+  gloss: suffering from an illness or ailment
+  definition: bir hastalıktan acı çeken, rahatsız olan
+  example: Yıllardır midesinden muzdarip olduğu için dikkatli yemek yiyor.
+  en: suffering from   | alternatives: ailing / afflicted with
+  de: krank   | alternatives: leidend  <- CHECK
+
+## WORD: mâni olmak
+[mâni olmak:prevent_hinder] verb · B2
+  gloss: to stop something from happening; to get in the way of
+  definition: bir olayın gerçekleşmesini engellemek ya da bir işe engel çıkarmak
+  example: Yoğun trafik toplantıya yetişmeme mâni oldu.
+  en: to prevent   | alternatives: to hinder / to stop
+  de: verhindern   | alternatives: hindern  <- CHECK
+
+## WORD: mü
+[mü:question_particle] particle · A2
+  gloss: Forms yes-or-no questions, with its vowel matching the preceding word
+  definition: kendinden önceki kelimeye göre biçimi değişen, evet veya hayır cevabı isteyen soru sözü
+  example: Kardeşin bugün biraz üzgün mü?
+  en: question particle
+  de: Fragepartikel  <- CHECK
+
+## WORD: mübadele
+[mübadele:exchange] noun · C1
+  gloss: the act of giving something and receiving something else in return
+  definition: bir şey verip karşılığında başka bir şey alma işi
+  example: Eski kitaplarla yenilerini mübadele ettik.
+  en: exchange   | alternatives: swap
+  de: Austausch   | alternatives: Tausch  <- CHECK
+[mübadele:population_exchange] noun · C1
+  gloss: the mutual transfer of populations between two countries
+  definition: iki ülkenin halklarının karşılıklı olarak başka ülkelere gönderilmesi
+  example: Ailemizin geçmişinde mübadele önemli bir yer tutar.
+  en: population exchange   | alternatives: exchange of populations
+  de: Bevölkerungsaustausch   | alternatives: Bevölkerungstransfer  <- CHECK
+
+## WORD: mübah
+[mübah:religiously_permissible] adjective · C1
+  gloss: allowed or permitted under Islamic law; neither forbidden nor required
+  definition: din açısından yapılmasında sakınca bulunmayan, serbest bırakılmış
+  example: Bu konuda dinimizde bir yasak yok, yemek mübahtır.
+  en: permissible   | alternatives: allowed
+  de: erlaubt   | alternatives: zulässig  <- CHECK
+
+## WORD: mübarek
+[mübarek:blessed_holy] adjective · B1
+  gloss: holy, blessed, sacred (of days, places, people)
+  definition: dinî açıdan kutsal sayılan, saygı duyulan
+  example: Bu mübarek günde ailece dua ettik.
+  en: blessed   | alternatives: holy / sacred
+  de: heilig   | alternatives: gesegnet  <- CHECK
+
+## WORD: mücadele
+[mücadele:struggle_fight] noun · A2
+  gloss: a fight or effort against difficulty, an opponent or a problem
+  definition: bir zorluğu, rakibi veya sorunu yenmek için verilen çaba
+  example: Takımımız son dakikaya kadar mücadele etti.
+  en: struggle   | alternatives: fight / battle
+  de: Kampf   | alternatives: Ringen  <- CHECK
+
+## WORD: mücevher
+[mücevher:jewelry_piece] noun · A2
+  gloss: a valuable ornament such as a ring or necklace, set with gems
+  definition: değerli taşlarla süslenmiş, takı olarak kullanılan değerli eşya
+  example: Anneannem bu mücevheri özel günlerde takar.
+  en: jewel   | alternatives: piece of jewelry
+  de: Schmuckstück   | alternatives: Juwel / Schmuck  <- CHECK
+[mücevher:gemstone] noun · B1
+  gloss: a precious stone such as a diamond or ruby
+  definition: elmas, yakut gibi değerli ve parlak taş
+  example: Bu yüzükteki mücevher çok parlak görünüyor.
+  en: gemstone   | alternatives: gem / jewel
+  de: Edelstein  <- CHECK
+
+## WORD: mücevherat
+[mücevherat:jewelry] noun · C1
+  gloss: ornaments such as rings and necklaces made with precious stones
+  definition: değerli taşlar kullanılarak yapılan yüzük, kolye gibi süs eşyalarının tümü
+  example: Mücevherat koleksiyonunu müzede sergileyecekler.
+  en: jewelry
+  de: Schmuck   | alternatives: Juwelen  <- CHECK
+
+## WORD: müdafaa
+[müdafaa:defense_protection] noun · B2
+  gloss: the act of defending against attack or criticism
+  definition: bir saldırıya ya da eleştiriye karşı koyma işi
+  example: Avukat, mahkemede müvekkilinin müdafaasını yaptı.
+  en: defense
+  de: Verteidigung  <- CHECK
+
+## WORD: müdahale
+[müdahale:intervention] noun · B1
+  gloss: the act of getting involved to change or stop something
+  definition: bir durumu değiştirmek ya da durdurmak için araya girme
+  example: Görevlinin müdahalesiyle maç kısa süre durdu.
+  en: intervention
+  de: Eingreifen   | alternatives: Intervention / Einschreiten  <- CHECK
+
+## WORD: müdahil olmak
+[müdahil olmak:intervene_participate] verb · B2
+  gloss: to take part in or get involved in something
+  definition: bir işe veya olaya katılmak, içinde yer almak
+  example: Tartışmaya kimse müdahil olmak istemedi.
+  en: to get involved   | alternatives: to take part
+  de: sich beteiligen   | alternatives: teilnehmen  <- CHECK
+[müdahil olmak:interfere_meddle] verb · B2
+  gloss: to interfere in someone else's affairs
+  definition: başkasının işlerine karışmak
+  example: Komşuların aile sorunlarına müdahil olma.
+  en: to interfere   | alternatives: to meddle
+  de: sich einmischen  <- CHECK
+
+## WORD: müddet
+[müddet:period_of_time] noun · B1
+  gloss: a length or span of time
+  definition: bir olayın sürdüğü zaman aralığı
+  example: Bu müddet içinde sana haber vereceğim.
+  en: period   | alternatives: duration
+  de: Zeitraum   | alternatives: Zeitspanne / Dauer  <- CHECK
+
+## WORD: müdür
+[müdür:director_manager] noun · A2
+  gloss: the person in charge of a company, school or office
+  definition: bir şirketi, okulu veya daireyi yöneten kişi
+  example: Müdür bugün yeni çalışanlarla toplantı yaptı.
+  en: manager   | alternatives: director / head
+  de: Leiter   | alternatives: Direktor  <- CHECK
+
+## WORD: müebbet
+[müebbet:life_imprisonment] noun · B2
+  gloss: a prison sentence lasting for the rest of a person's life
+  definition: ömür boyu cezaevinde kalmayı gerektiren ceza
+  example: Mahkeme sonunda sanığa müebbet verdi.
+  en: life imprisonment
+  de: lebenslange Freiheitsstrafe   | alternatives: lebenslange Haftstrafe / lebenslänglich  <- CHECK
+
+## WORD: müellif
+[müellif:author_writer] noun · C1
+  gloss: a person who writes books or texts; author
+  definition: kitap ya da başka metinler yazan kişi
+  example: Müellif, söyleşide kitabının nasıl ortaya çıktığını anlattı.
+  en: author
+  de: Autor   | alternatives: Verfasser  <- CHECK
+
+## WORD: müessese
+[müessese:institution_organization] noun · C1
+  gloss: an established organization such as a company, school or hospital
+  definition: belirli bir amaç için kurulmuş, düzenli çalışan kuruluş veya organizasyon
+  example: Bu müessese yıllardır bölgeye hizmet veriyor.
+  en: institution   | alternatives: establishment / organization
+  de: Institution   | alternatives: Einrichtung / Organisation  <- CHECK
+
+## WORD: müfettiş
+[müfettiş:inspector_official] noun · B2
+  gloss: official who checks that rules and laws are obeyed
+  definition: kurumlarda kurallara ve yasalara uyulup uyulmadığını kontrol eden görevli
+  example: Müfettiş okula gelip belgeleri inceledi.
+  en: inspector   | alternatives: auditor
+  de: Inspektor   | alternatives: Prüfer  <- CHECK
+
+## WORD: müfredat
+[müfredat:curriculum] noun · B1
+  gloss: the subjects and content taught in a course or school
+  definition: bir okulda öğretilen derslerin ve konuların bütünü
+  example: Yeni müfredat gelecek yıl uygulanacak.
+  en: curriculum   | alternatives: syllabus
+  de: Lehrplan   | alternatives: Curriculum  <- CHECK
+
+## WORD: müfreze
+[müfreze:military_detachment] noun · B2
+  gloss: a small military unit separated from a larger force
+  definition: büyük birlikten ayrılan küçük askerî birlik
+  example: Komutan küçük bir müfreze gönderdi.
+  en: detachment   | alternatives: squad / unit
+  de: Trupp   | alternatives: Abteilung  <- CHECK
+
+## WORD: müftü
+[müftü:religious_legal_scholar] noun · C1
+  gloss: Islamic legal scholar who issues religious rulings in a region
+  definition: İslam hukukuna göre bir bölgede dinî konularda görüş bildiren kişi
+  example: Müftü, yeni sorular için halka açık bir toplantı düzenledi.
+  en: mufti
+  de: Mufti  <- CHECK
+
+## WORD: mühendis
+[mühendis:engineer] noun · B1
+  gloss: a person who designs or builds machines, structures, or systems
+  definition: makine, yapı veya sistem tasarlayıp kuran uzman kişi
+  example: Köprüyü inşa eden mühendis ekibiyle tanıştık.
+  en: engineer
+  de: Ingenieur  <- CHECK
+
+## WORD: mühendislik
+[mühendislik:engineering_profession] noun · B1
+  gloss: the profession or work of designing and building machines, structures, etc.
+  definition: makine ve yapı tasarlama, yapma ve geliştirme işi
+  example: Mühendislik okumak için üniversiteye başvurdu.
+  en: engineering
+  de: Ingenieurwesen   | alternatives: Ingenieurwissenschaft  <- CHECK
+
+## WORD: mühim
+[mühim:important] adjective · B1
+  gloss: having great significance or value; not trivial
+  definition: değeri büyük olan, önemsiz sayılmayan
+  example: Bu konu hakkında mühim bir karar vermeliyiz.
+  en: important   | alternatives: significant / major
+  de: wichtig   | alternatives: bedeutend / wesentlich  <- CHECK
+
+## WORD: mühimmat
+[mühimmat:ammunition] noun · B1
+  gloss: military supplies such as bullets, shells and bombs
+  definition: silahlarda kullanılan kurşun, bomba gibi askeri malzemeler
+  example: Askerler cephaneliğe yeni mühimmat taşıdı.
+  en: ammunition
+  de: Munition  <- CHECK
+
+## WORD: mühür
+[mühür:official_seal] noun · B1
+  gloss: a stamp or mark used to authenticate or secure something
+  definition: bir belgenin onaylandığını gösteren özel işaret
+  example: Görevli, belgeye kırmızı mührü bastı.
+  en: seal   | alternatives: stamp
+  de: Siegel   | alternatives: Stempel  <- CHECK
+
+## WORD: mühürlemek
+[mühürlemek:stamp_seal] verb · B2
+  gloss: to put an official stamp or mark on something
+  definition: bir belgeye resmî damga basmak
+  example: Memur belgeyi imzaladı ve mühürledi.
+  en: to stamp   | alternatives: to seal
+  de: stempeln   | alternatives: siegeln  <- CHECK
+[mühürlemek:seal_close] verb · B2
+  gloss: to close something securely by applying a seal
+  definition: bir şeyi kapatıp üzerine resmî bir işaret basarak güvenceye almak
+  example: Memur, belgeleri koyduğu kutuyu mühürledi.
+  en: to seal
+  de: versiegeln  <- CHECK
+
+## WORD: müjde
+[müjde:good_news] noun · B2
+  gloss: news that brings happiness or announces something welcome
+  definition: insanı sevindiren veya beklenen güzel bir haber
+  example: Sonunda vize çıktı; bu hepimiz için müjdeydi.
+  en: good news
+  de: gute Nachricht   | alternatives: erfreuliche Nachricht  <- CHECK

@@ -1,0 +1,2257 @@
+## WORD: çıkarmak
+[çıkarmak:remove] verb · A2
+  gloss: to take something out of a place or away from somewhere
+  definition: bir şeyi bulunduğu yerden dışarı almak
+  example: Lütfen anahtarı çantandan çıkar.
+  en: to take out   | alternatives: to remove
+  de: herausnehmen  <- CHECK
+[çıkarmak:subtract] verb · A2
+  gloss: to take one number or amount away from another
+  definition: bir sayıdan başka bir sayıyı eksiltmek
+  example: Öğretmen tahtada ondan üç çıkarmamızı istedi.
+  en: to subtract
+  de: abziehen   | alternatives: subtrahieren  <- CHECK
+[çıkarmak:take_off_clothes] verb · A2
+  gloss: to remove a piece of clothing from your body
+  definition: giysiyi üzerinden almak
+  example: Eve girince montumu çıkardım.
+  en: to take off
+  de: ausziehen  <- CHECK
+[çıkarmak:publish] verb · B1
+  gloss: to make a book, film, or product available to the public
+  definition: bir kitabı, filmi ya da ürünü herkesin kullanabileceği veya alabileceği duruma getirmek
+  example: Şirket yeni filmi gelecek ay çıkaracak.
+  en: to release   | alternatives: to publish
+  de: herausbringen   | alternatives: veröffentlichen  <- CHECK
+
+## WORD: çıkarım
+[çıkarım:inference] noun · B2
+  gloss: a conclusion reached by reasoning from evidence
+  definition: eldeki bilgiler üzerinde düşünerek ulaşılan sonuç
+  example: Bu çıkarımı hangi kanıtlara dayanarak yaptın?
+  en: inference   | alternatives: deduction / conclusion
+  de: Schlussfolgerung   | alternatives: Folgerung  <- CHECK
+
+## WORD: çıkmak
+[çıkmak:go_out_exit] verb · A2
+  gloss: to leave or exit a place
+  definition: bulunulan bir yerden dışarı gitmek
+  example: Ders bitince sınıftan çıktık.
+  en: to leave   | alternatives: to go out / to exit
+  de: verlassen   | alternatives: hinausgehen  <- CHECK
+[çıkmak:go_up_ascend] verb · A2
+  gloss: to move upward, such as climbing stairs or a hill
+  definition: daha yüksek bir yere doğru ilerlemek
+  example: Yokuşu çıkarken biraz dinlendik.
+  en: to go up   | alternatives: to climb
+  de: hinaufgehen  <- CHECK
+[çıkmak:appear_emerge] verb · B1
+  gloss: to appear, emerge, or become visible
+  definition: görünür hale gelmek, ortaya belirmek
+  example: Güneş bulutların arkasından yavaşça çıktı.
+  en: to appear   | alternatives: to emerge
+  de: hervorkommen   | alternatives: erscheinen  <- CHECK
+[çıkmak:turn_out_result] verb · B2
+  gloss: to turn out or result in a certain way
+  definition: bir işin sonunda belli bir biçimde sonuçlanmak
+  example: Yolculuk düşündüğümüzden daha rahat çıktı.
+  en: to turn out   | alternatives: to end up
+  de: sich herausstellen   | alternatives: sich erweisen  <- CHECK
+
+## WORD: çıkmaz
+[çıkmaz:dead_end] noun · B2
+  gloss: a street closed at one end; a situation with no way out
+  definition: sonunda geçiş olmayan, kapalı sokak
+  example: Araba bu çıkmazda geri dönmek zorunda kaldı.
+  en: dead end
+  de: Sackgasse  <- CHECK
+[çıkmaz:inescapable] adjective · B2
+  gloss: having no solution or way out; hopeless
+  definition: içinden kurtulmak ya da çözüm bulmak mümkün olmayan
+  example: Bu iş gerçekten çıkmaz bir duruma dönüştü.
+  en: hopeless   | alternatives: inescapable
+  de: ausweglos   | alternatives: hoffnungslos  <- CHECK
+
+## WORD: çıkrık
+[çıkrık:winch_windlass] noun · C1
+  gloss: a wheel-operated device for winding rope or thread or raising loads
+  definition: ip sarmaya ya da ağır yük kaldırmaya yarayan kollu düzenek
+  example: Kuyudan su çekmek için çıkrık kullandık.
+  en: winch   | alternatives: windlass
+  de: Winde   | alternatives: Haspel  <- CHECK
+
+## WORD: çıktı
+[çıktı:printed_output] noun · B2
+  gloss: a document or result produced by a computer or printer
+  definition: bilgisayarın veya yazıcının hazırladığı basılı belge
+  example: Yazıcıdan aldığım çıktıyı toplantıya götürdüm.
+  en: printout   | alternatives: output
+  de: Ausdruck  <- CHECK
+[çıktı:result_outcome] noun · B2
+  gloss: the result or outcome of a process or effort
+  definition: bir işin sonunda elde edilen sonuç
+  example: Bu projenin çıktısı beklediğimizden çok daha iyi oldu.
+  en: outcome   | alternatives: result
+  de: Ergebnis   | alternatives: Resultat  <- CHECK
+
+## WORD: çıkıntı
+[çıkıntı:protrusion] noun · B2
+  gloss: a part that sticks out from a surface
+  definition: bir yüzeyden dışarı doğru uzanan küçük parça
+  example: Duvarın ortasındaki çıkıntıya bir lamba asmışlar.
+  en: protrusion   | alternatives: projection / bump
+  de: Vorsprung   | alternatives: Vorwölbung / Ausbuchtung  <- CHECK
+[çıkıntı:ledge] noun · B2
+  gloss: a narrow shelf-like part sticking out of a wall or rock
+  definition: duvardan ya da kayadan dışarı doğru uzanan dar, raf gibi bölüm
+  example: Dağcı, mola vermek için dar bir çıkıntıya tutundu.
+  en: ledge
+  de: Vorsprung  <- CHECK
+
+## WORD: çıkış
+[çıkış:exit_way_out] noun · A2
+  gloss: a way or door for leaving a place
+  definition: bir yerden dışarı gitmek için kullanılan kapı veya yol
+  example: Acil durumda bu çıkışı kullanın.
+  en: exit   | alternatives: way out
+  de: Ausgang  <- CHECK
+[çıkış:departure_leaving] noun · A2
+  gloss: the act or time of leaving a place
+  definition: bir yerden ayrılma işi veya zamanı
+  example: Akşam işten çıkışta markete uğradım.
+  en: departure   | alternatives: leaving
+  de: Verlassen  <- CHECK
+[çıkış:rise_increase] noun · B2
+  gloss: an increase or upward movement in level, value, or intensity
+  definition: bir değerin ya da düzeyin yukarı doğru artması
+  example: Bu yıl satışlarda beklenmedik bir çıkış yaşandı.
+  en: rise   | alternatives: increase
+  de: Anstieg   | alternatives: Zunahme  <- CHECK
+
+## WORD: çıkışmak
+[çıkışmak:scold_reprimand] verb · B2
+  gloss: to speak angrily to someone because of a fault
+  definition: birinin hatası yüzünden ona öfkeyle konuşmak
+  example: Müdür, geç kalan işçiye sertçe çıkıştı.
+  en: to scold   | alternatives: to reprimand / to tell off
+  de: zurechtweisen   | alternatives: schelten / ausschimpfen  <- CHECK
+
+## WORD: çıldırmak
+[çıldırmak:go_mad] verb · A2
+  gloss: to lose one's sanity or become mentally unbalanced
+  definition: aklını yitirmek, düşünme yetisini kaybetmek
+  example: Ağır hastalık yüzünden yavaş yavaş çıldırdı.
+  en: to go mad   | alternatives: to go crazy
+  de: verrückt werden   | alternatives: den Verstand verlieren  <- CHECK
+[çıldırmak:become_furious] verb · A2
+  gloss: to become extremely angry or lose emotional control
+  definition: çok kızıp kendini kontrol edemez hâle gelmek
+  example: Haksız suçlamaları duyunca çıldırdı.
+  en: to go mad   | alternatives: to go crazy
+  de: ausrasten   | alternatives: wütend werden / in Rage geraten  <- CHECK
+
+## WORD: çılgın
+[çılgın:wild_uninhibited] adjective · A2
+  gloss: extremely energetic, uncontrolled, uninhibited, or unconventional
+  definition: çok hareketli, kontrolsüz ve kurallara uymayan
+  example: Düğündeki çılgın dans herkesi güldürdü.
+  en: wild   | alternatives: crazy
+  de: wild   | alternatives: ausgelassen / verrückt  <- CHECK
+[çılgın:enthusiastic_about] adjective · B1
+  gloss: extremely enthusiastic about something
+  definition: bir şeye çok ilgi duyan ve onu çok seven
+  example: Kardeşim futbol çılgını, hiçbir maçı kaçırmaz.
+  en: crazy about   | alternatives: mad about / wild about
+  de: verrückt   | alternatives: begeistert  <- CHECK
+[çılgın:mentally_unbalanced] adjective · B1
+  gloss: mentally unbalanced or behaving irrationally
+  definition: aklı yerinde olmayan ya da mantıklı davranmayan
+  example: Filmdeki çılgın karakter herkese farklı şeyler söylüyordu.
+  en: crazy   | alternatives: mad
+  de: verrückt   | alternatives: wahnsinnig  <- CHECK
+
+## WORD: çınar
+[çınar:plane_tree] noun · B2
+  gloss: a large tree with broad leaves and mottled bark
+  definition: geniş yapraklı, kalın gövdeli ve uzun ömürlü büyük bir ağaç türü
+  example: Köyün meydanındaki çınar yazın gölge verir.
+  en: plane tree
+  de: Platane  <- CHECK
+
+## WORD: çıngırak
+[çıngırak:rattle_or_small_bell] noun · B1
+  gloss: a small bell or toy shaken to make a rattling sound
+  definition: sallandığında ses çıkaran küçük metal nesne veya oyuncak
+  example: Bebek çıngırağını sallayınca neşeyle güldü.
+  en: rattle
+  de: Rassel   | alternatives: Glöckchen  <- CHECK
+
+## WORD: çınlamak
+[çınlamak:ring_sound] verb · B2
+  gloss: to make a clear ringing sound, like a bell or metal
+  definition: metal ya da çan gibi tiz ve net bir ses çıkarmak
+  example: Rüzgâr estikçe bahçedeki çan çınlıyor.
+  en: to ring   | alternatives: to chime
+  de: klingen   | alternatives: läuten  <- CHECK
+[çınlamak:ears_ringing] verb · B2
+  gloss: of the ears: to buzz or ring
+  definition: kulakta sürekli bir ses duyulmak
+  example: Yüksek müzikten sonra kulaklarım hâlâ çınlıyor.
+  en: to ring   | alternatives: to buzz
+  de: klingeln  <- CHECK
+
+## WORD: çıplak
+[çıplak:naked_without_clothes] adjective · B1
+  gloss: not wearing any clothes
+  definition: üzerinde hiçbir giysi olmayan
+  example: Bebek banyodan sonra çıplak durdu.
+  en: naked
+  de: nackt   | alternatives: unbekleidet  <- CHECK
+[çıplak:bare_uncovered] adjective · B1
+  gloss: not covered, protected, decorated, or otherwise added to
+  definition: üzerinde örtü ya da kaplama bulunmayan, açık olan
+  example: Kışın çıplak ayakla dışarı çıkmamalısın.
+  en: bare   | alternatives: uncovered
+  de: bloß   | alternatives: unbedeckt  <- CHECK
+
+## WORD: çıra
+[çıra:pine_kindling] noun · C1
+  gloss: thin dry pieces of pine wood used to light a fire
+  definition: ateşi tutuşturmak için kullanılan ince, kuru çam parçaları
+  example: Odunları yakmadan önce ocağa biraz çıra koydu.
+  en: kindling
+  de: Anzündholz   | alternatives: Anmachholz  <- CHECK
+
+## WORD: çırak
+[çırak:apprentice] noun · B2
+  gloss: a person learning a trade from a skilled worker
+  definition: bir mesleği deneyimli bir kişinin yanında öğrenen kişi
+  example: Çırak, ustasının her dediğini dikkatle dinliyordu.
+  en: apprentice
+  de: Lehrling   | alternatives: Auszubildender  <- CHECK
+
+## WORD: çırpmak
+[çırpmak:whisk_mixture] verb · A2
+  gloss: to beat eggs or another mixture rapidly until smooth or frothy
+  definition: yumurta gibi malzemeleri hızlıca karıştırıp köpürtmek
+  example: Kek için yumurtaları bir kasede çırpıyorum.
+  en: to whisk   | alternatives: to beat
+  de: verquirlen   | alternatives: schlagen  <- CHECK
+[çırpmak:shake_out_dust] verb · B1
+  gloss: to shake or beat fabric to remove dust
+  definition: bir kumaşı silkeleyerek üzerindeki tozu gidermek
+  example: Halıyı balkondan çırpıp içeri getirdi.
+  en: to shake out   | alternatives: to beat out
+  de: ausklopfen   | alternatives: ausschütteln  <- CHECK
+[çırpmak:flap_wings] verb · B1
+  gloss: to move wings rapidly up and down
+  definition: kuşun kanatlarını hızlıca aşağı yukarı hareket ettirmek
+  example: Yaralı kuş yerde kanat çırpmaya çalışıyordu.
+  en: to flap
+  de: flattern  <- CHECK
+
+## WORD: çırpı
+[çırpı:twig_brushwood] noun · B2
+  gloss: small dry twigs or branches, often used as kindling
+  definition: ateş yakmak için kullanılan ince, kuru dal parçaları
+  example: Bahçedeki kuru çırpıyı toplayıp sobaya attık.
+  en: twigs   | alternatives: kindling / brushwood
+  de: Reisig  <- CHECK
+
+## WORD: çırpınmak
+[çırpınmak:struggle_or_thrash] verb · B2
+  gloss: to move wildly while struggling, often because trapped or distressed
+  definition: kurtulmaya çalışırken kontrolsüz biçimde hareket etmek
+  example: Ağa takılan balık bir süre çırpındı.
+  en: to thrash   | alternatives: to struggle / to flail
+  de: zappeln   | alternatives: sich winden  <- CHECK
+[çırpınmak:flap_wings_or_limbs] verb · B2
+  gloss: to beat wings or limbs rapidly
+  definition: kanatları veya kolları hızlı hızlı hareket ettirmek
+  example: Yaralı kuş yerde çırpınarak uçmaya çalışıyordu.
+  en: to flap   | alternatives: to flutter
+  de: flattern   | alternatives: schlagen  <- CHECK
+
+## WORD: çırılçıplak
+[çırılçıplak:completely_naked] adjective · B2
+  gloss: having no clothes on at all; stark naked
+  definition: üzerinde hiçbir giysi bulunmayan, tamamen soyunmuş
+  example: Küçük çocuk havuzda çırılçıplak oynuyordu.
+  en: stark naked   | alternatives: naked
+  de: splitternackt  <- CHECK
+
+## WORD: çıt
+[çıt:snapping_sound] noun · B2
+  gloss: a brief, sharp clicking or cracking sound
+  definition: kısa ve keskin bir kırılma veya tıklama sesi
+  example: Karanlıkta bir çıt duyup hemen başımı çevirdim.
+  en: snap   | alternatives: crack / click
+  de: Knacken   | alternatives: Knacks / Klicken  <- CHECK
+
+## WORD: çıta
+[çıta:thin_strip] noun · C1
+  gloss: a long, narrow strip of wood or other material
+  definition: uzun ve dar biçimde kesilmiş ince parça
+  example: Rafın kenarına ince bir çıta çaktı.
+  en: strip   | alternatives: slat
+  de: Leiste   | alternatives: Latte  <- CHECK
+[çıta:standard_level] noun · B2
+  gloss: a standard or level used to measure quality or achievement
+  definition: bir şeyin niteliğini ölçmek için kullanılan ölçü veya düzey
+  example: Bu yıl takımın başarı çıtası çok yükseldi.
+  en: standard   | alternatives: bar / benchmark
+  de: Maßstab  <- CHECK
+
+## WORD: çıtlamak
+[çıtlamak:make_cracking_sound] verb · C1
+  gloss: to make a short sharp cracking or snapping sound
+  definition: kısa ve keskin bir ses çıkarmak
+  example: Merdivenlerdeki eski tahtalar her adımda çıtlıyor.
+  en: to crack   | alternatives: to snap
+  de: knacken  <- CHECK
+
+## WORD: çıtır
+[çıtır:crispy] adjective · B1
+  gloss: crisp and crunchy, as of fried food
+  definition: yenirken kolayca kırılan ve ağızda ses çıkaran
+  example: Patatesler tavada güzelce çıtır oldu.
+  en: crispy   | alternatives: crunchy
+  de: knusprig   | alternatives: kross  <- CHECK
+
+## WORD: çığ
+[çığ:avalanche] noun · B1
+  gloss: a mass of snow sliding down a mountain
+  definition: dağdan aşağı hızla kayan büyük kar kütlesi
+  example: Yoğun kar yağışından sonra çığ yolu kapattı.
+  en: avalanche
+  de: Lawine  <- CHECK
+
+## WORD: çığlık
+[çığlık:scream] noun · A2
+  gloss: a loud, sharp cry expressing fear, pain, or strong emotion
+  definition: korku ya da acıyla atılan yüksek ve keskin ses
+  example: Karanlık koridorda bir çığlık duyduk.
+  en: scream   | alternatives: shriek
+  de: Schrei   | alternatives: Aufschrei  <- CHECK
+
+## WORD: öbek
+[öbek:group_cluster] noun · B2
+  gloss: a group or cluster of similar things together
+  definition: bir arada bulunan benzer şeylerin topluluğu
+  example: Bahçenin ortasında bir öbek çiçek vardı.
+  en: cluster   | alternatives: group / clump
+  de: Gruppe   | alternatives: Ansammlung  <- CHECK
+
+## WORD: öbür
+[öbür:the_other] adjective · A1
+  gloss: the other one, different from or distinct from the one mentioned
+  definition: bahsedilen şeyden ayrı olan, öteki
+  example: Bu ayakkabı dar, öbür ayakkabıyı deneyeyim.
+  en: other   | alternatives: the other
+  de: andere  <- CHECK
+
+## WORD: öcü
+[öcü:bogeyman] noun · B1
+  gloss: imaginary frightening creature used to scare children
+  definition: çocukları korkutmak için anlatılan hayalî yaratık
+  example: Küçük kardeşim karanlıkta öcüden korkuyor.
+  en: bogeyman
+  de: Butzemann   | alternatives: der Butzemann  <- CHECK
+
+## WORD: ödemek
+[ödemek:pay_money] verb · A1
+  gloss: to give money for something you buy or owe
+  definition: bir şey için para vermek
+  example: Marketteki alışverişi kartla ödedim.
+  en: to pay
+  de: bezahlen   | alternatives: zahlen  <- CHECK
+
+## WORD: ödenek
+[ödenek:budget_allocation] noun · B2
+  gloss: money officially set aside in a budget for a purpose
+  definition: bütçede belirli bir iş için ayrılan para
+  example: Projeyi tamamlamak için ödeneği yıl sonuna kadar kullanmalıyız.
+  en: allocation   | alternatives: budget allocation / appropriation
+  de: Haushaltsmittel   | alternatives: Mittel  <- CHECK
+
+## WORD: ödev
+[ödev:homework] noun · A1
+  gloss: schoolwork assigned to be done outside class
+  definition: öğrencinin okul dışında tamamlaması gereken çalışma
+  example: Ödevimi akşam yemeğinden sonra yapacağım.
+  en: homework
+  de: Hausaufgabe  <- CHECK
+[ödev:duty] noun · B2
+  gloss: a task or responsibility someone is expected to perform
+  definition: bir kişinin yapması beklenen iş veya sorumluluk
+  example: Çevreyi korumak hepimizin ödevidir.
+  en: duty   | alternatives: responsibility / task
+  de: Pflicht   | alternatives: Aufgabe / Verantwortung  <- CHECK
+
+## WORD: ödeşmek
+[ödeşmek:settle_accounts] verb · C1
+  gloss: to settle debts with someone so neither owes anything afterward
+  definition: bir borcu karşılıklı olarak kapatıp kimsenin kimseye borcu kalmamasını sağlamak
+  example: Sonunda bütün hesapları konuşup ödeştik.
+  en: to settle up   | alternatives: to settle accounts
+  de: miteinander abrechnen   | alternatives: sich ausgleichen  <- CHECK
+
+## WORD: ödlek
+[ödlek:cowardly] adjective · B2
+  gloss: easily frightened; lacking courage
+  definition: korkak, kolayca korkan ve cesareti olmayan
+  example: Herkes onu ödlek biri olarak tanıyordu.
+  en: cowardly   | alternatives: timid
+  de: feige   | alternatives: ängstlich  <- CHECK
+
+## WORD: ödül
+[ödül:prize_award] noun · A2
+  gloss: something given to reward a winner or good achievement
+  definition: başarı kazanan kişiye teşekkür veya değer vermek için verilen şey
+  example: Yarışmayı kazandığı için ödül aldı.
+  en: prize   | alternatives: award
+  de: Preis   | alternatives: Auszeichnung / Belohnung  <- CHECK
+
+## WORD: ödün
+[ödün:concession_compromise] noun · B2
+  gloss: a concession or compromise made to reach agreement
+  definition: anlaşmaya varmak için isteklerinin bir kısmından vazgeçme
+  example: Toplantıda herkes biraz ödün verdi.
+  en: compromise   | alternatives: concession
+  de: Zugeständnis   | alternatives: Kompromiss  <- CHECK
+
+## WORD: ödünç
+[ödünç:borrowed_thing] adjective · A2
+  gloss: given or taken temporarily and to be returned later
+  definition: bir süre kullanılıp sonra geri verilmek üzere alınan
+  example: Komşudan ödünç bir merdiven aldık.
+  en: borrowed   | alternatives: on loan
+  de: geliehen   | alternatives: ausgeliehen  <- CHECK
+
+## WORD: ödünç almak
+[ödünç almak:borrow] verb · A1
+  gloss: to take something from someone temporarily and give it back later
+  definition: bir şeyi daha sonra geri vermek koşuluyla bir başkasından geçici süreyle edinmek
+  example: Kalemim yazmıyor, senden bir kalem ödünç alabilir miyim?
+  en: to borrow
+  de: leihen   | alternatives: ausleihen  <- CHECK
+
+## WORD: ödünç vermek
+[ödünç vermek:lend] verb · A2
+  gloss: to give something to someone for a time, expecting it back
+  definition: bir şeyi geri almak üzere birine kısa süreliğine bırakmak
+  example: Arkadaşıma kalemimi ödünç verdim, yarın geri getirecek.
+  en: to lend
+  de: leihen   | alternatives: verleihen  <- CHECK
+
+## WORD: öfke
+[öfke:anger] noun · B1
+  gloss: a strong feeling of being upset or annoyed
+  definition: bir şey ters gittiğinde ya da biri kötü davrandığında duyulan güçlü kızgınlık
+  example: Haksız kararı duyunca öfkesini gizleyemedi.
+  en: anger   | alternatives: rage / fury
+  de: Wut   | alternatives: Zorn / Ärger  <- CHECK
+
+## WORD: öfkelenmek
+[öfkelenmek:become_angry] verb · B1
+  gloss: to start feeling anger; to get angry
+  definition: bir şeye karşı içinde kızgınlık duymaya başlamak
+  example: Kardeşim oyuncağını kırınca çok öfkelendi.
+  en: to get angry   | alternatives: to become angry
+  de: wütend werden   | alternatives: sich ärgern  <- CHECK
+
+## WORD: öfkeli
+[öfkeli:angry] adjective · A1
+  gloss: feeling or showing anger
+  definition: bir şey yüzünden çok sinirli olan
+  example: Babam toplantıdan sonra çok öfkeli görünüyordu.
+  en: angry
+  de: wütend   | alternatives: verärgert  <- CHECK
+
+## WORD: öge
+[öge:element_component] noun · B1
+  gloss: one of the parts that make up a whole
+  definition: bir bütünü oluşturan parçalardan her biri
+  example: Bu öge tasarımın dengesini bozuyor.
+  en: element   | alternatives: component / part
+  de: Element   | alternatives: Bestandteil  <- CHECK
+
+## WORD: öksürmek
+[öksürmek:cough] verb · A2
+  gloss: to force air out of the throat with a sudden noise
+  definition: boğazdan aniden ses çıkararak hava vermek
+  example: Soğuk havada dışarı çıkınca öksürmeye başladı.
+  en: to cough
+  de: husten  <- CHECK
+
+## WORD: öksürük
+[öksürük:cough] noun · A2
+  gloss: the act or sound of coughing; an illness that makes you cough
+  definition: akciğerlerden gelen havanın boğazdan ses çıkararak dışarı atılması
+  example: Soğuk aldığım için gece boyunca öksürük beni uyutmadı.
+  en: cough
+  de: Husten  <- CHECK
+
+## WORD: öksüz
+[öksüz:orphaned_motherless] adjective · B1
+  gloss: having lost one's mother; motherless
+  definition: annesi ölmüş olan, annesiz kalmış
+  example: Küçük çocuk çok erken yaşta öksüz kaldı.
+  en: motherless   | alternatives: orphaned
+  de: mutterlos   | alternatives: verwaist  <- CHECK
+
+## WORD: öküz
+[öküz:ox_bull] noun · B2
+  gloss: a castrated male cow used for farm work
+  definition: tarlada çalıştırılan, kısırlaştırılmış erkek sığır
+  example: Öküzler sabah erkenden tarlayı sürdü.
+  en: ox
+  de: Ochse  <- CHECK
+
+## WORD: öldüresiye
+[öldüresiye:to_death] adverb · B2
+  gloss: to an extreme degree, often to the point of death or exhaustion
+  definition: kişiyi çok yoracak kadar aşırı biçimde
+  example: Sınav haftasında öldüresiye çalıştım.
+  en: to death
+  de: bis zum Umfallen   | alternatives: bis zur Erschöpfung  <- CHECK
+
+## WORD: öldürmek
+[öldürmek:kill_deprive_life] verb · A1
+  gloss: to cause someone or something to die
+  definition: bir canlının yaşamına son vermek
+  example: Bahçedeki böcekleri öldürmek istemiyorum.
+  en: to kill
+  de: töten   | alternatives: umbringen  <- CHECK
+
+## WORD: ölesiye
+[ölesiye:to_death] adverb · B2
+  gloss: to the point of dying; extremely, mortally
+  definition: ölüm derecesinde, aşırı biçimde
+  example: Bu işten ölesiye sıkıldım, artık bırakmak istiyorum.
+  en: to death   | alternatives: mortally
+  de: zu Tode  <- CHECK
+
+## WORD: ölmek
+[ölmek:die] verb · A2
+  gloss: to stop living; to lose one's life
+  definition: yaşamı sona ermek
+  example: Dedem uzun bir hastalıktan sonra öldü.
+  en: to die
+  de: sterben   | alternatives: versterben  <- CHECK
+[ölmek:wither_plant] verb · B1
+  gloss: of a plant or part of it, to dry up and die
+  definition: bitkinin suyu çekilip kuruyarak canlılığını yitirmek
+  example: Sulama yapmadığımız için saksıdaki çiçekler öldü.
+  en: to wither   | alternatives: to die
+  de: eingehen   | alternatives: verwelken / absterben  <- CHECK
+
+## WORD: ölmez
+[ölmez:immortal] adjective · B1
+  gloss: that never dies; living forever
+  definition: hiçbir zaman hayatını kaybetmeyen
+  example: Bu hikâyede ölmez bir kahraman var.
+  en: immortal
+  de: unsterblich  <- CHECK
+
+## WORD: ölçek
+[ölçek:scale_measure] noun · B1
+  gloss: a system or range used to measure or compare something
+  definition: karşılaştırma veya değerlendirme için kullanılan sayı düzeni
+  example: Bu sınavda başarıyı onluk ölçekle gösteriyoruz.
+  en: scale
+  de: Skala  <- CHECK
+
+## WORD: ölçer
+[ölçer:measuring_instrument] noun · B1
+  gloss: a device or instrument used to measure something
+  definition: bir şeyin sayısal değerini bulmaya yarayan alet
+  example: Elektrikçi, prize bir ölçer bağlayarak voltajı kontrol etti.
+  en: measuring instrument   | alternatives: meter / gauge
+  de: Messgerät   | alternatives: Messinstrument  <- CHECK
+
+## WORD: ölçmek
+[ölçmek:measure_size] verb · B1
+  gloss: to find the size, amount or degree of something
+  definition: bir şeyin boyutunu, miktarını veya derecesini belirlemek
+  example: Terzinin belimi ölçmesi için randevu aldım.
+  en: to measure
+  de: messen  <- CHECK
+
+## WORD: ölçü
+[ölçü:measurement] noun · A1
+  gloss: a size, amount, or quantity determined by measuring
+  definition: bir şeyin uzunluğunu, genişliğini veya miktarını gösteren sayı
+  example: Perde için pencerenin ölçüsünü aldım.
+  en: measurement   | alternatives: measure
+  de: Maß   | alternatives: Abmessung  <- CHECK
+[ölçü:criterion_standard] noun · B1
+  gloss: a standard, limit, or criterion used to judge something
+  definition: bir şeyi değerlendirirken kullanılan kural veya sınır
+  example: Başvuruları değerlendirirken deneyimi temel ölçü aldık.
+  en: standard   | alternatives: criterion / measure
+  de: Maßstab   | alternatives: Kriterium  <- CHECK
+
+## WORD: ölçüm
+[ölçüm:measurement_act] noun · B1
+  gloss: the act or result of measuring something
+  definition: bir şeyin miktarını veya boyutunu belirleme işi ya da bunun sonucu
+  example: Ölçüm sonuçlarını rapora ekledim.
+  en: measurement
+  de: Messung  <- CHECK
+
+## WORD: ölçüt
+[ölçüt:criterion] noun · B2
+  gloss: a standard or principle used for judging or comparing
+  definition: bir şeyi değerlendirmek veya başkalarıyla karşılaştırmak için kullanılan kural
+  example: Bu ölçüt, adayları seçerken bize yardımcı oldu.
+  en: criterion   | alternatives: standard
+  de: Kriterium   | alternatives: Maßstab  <- CHECK
+
+## WORD: ölçüşmek
+[ölçüşmek:compete_measure] verb · C1
+  gloss: to compete with someone to see who is better or stronger
+  definition: bir alanda kimin daha iyi ya da güçlü olduğunu anlamak için yarışmak
+  example: Bu turnuvada ülkenin en iyileriyle ölçüştü.
+  en: to compete
+  de: sich messen   | alternatives: wetteifern / konkurrieren  <- CHECK
+
+## WORD: ölü
+[ölü:not_alive] adjective · A2
+  gloss: no longer alive
+  definition: artık hayatta olmayan
+  example: Bahçede ölü bir kuş bulduk.
+  en: dead
+  de: tot  <- CHECK
+
+## WORD: ölüm
+[ölüm:death_end_of_life] noun · A2
+  gloss: the end of a person's or living being's life
+  definition: bir canlının yaşamının sona ermesi
+  example: Dedemin ölümü bütün aileyi çok üzdü.
+  en: death
+  de: Tod  <- CHECK
+
+## WORD: ölümcül
+[ölümcül:deadly_fatal] adjective · B1
+  gloss: causing death; able to kill
+  definition: bir canlının yaşamını sona erdirebilen, çok tehlikeli
+  example: Doktor, bu hastalığın ölümcül olmadığını söyledi.
+  en: deadly   | alternatives: fatal
+  de: tödlich  <- CHECK
+
+## WORD: ömür
+[ömür:lifetime] noun · A2
+  gloss: the period of time a person is alive; lifespan
+  definition: bir kişinin doğumundan ölümüne kadar geçen zaman
+  example: Dedem uzun bir ömür sürdü ve çok mutlu oldu.
+  en: life   | alternatives: lifetime / lifespan
+  de: Lebenszeit   | alternatives: Leben / Lebensdauer  <- CHECK
+
+## WORD: ön
+[ön:front_side] noun · A1
+  gloss: the front part or side of something
+  definition: bir şeyin bakılan ya da kullanılan ilk tarafı
+  example: Arabanın önünde küçük bir çizik var.
+  en: front
+  de: Vorderseite   | alternatives: Front / Vorderteil  <- CHECK
+[ön:before_in_time] adjective · B1
+  gloss: coming before something in time or order
+  definition: zaman ya da sıra bakımından daha erken gelen
+  example: Ön toplantı saat ikide başlayacak.
+  en: preliminary
+  de: vorherig  <- CHECK
+
+## WORD: ön cam
+[ön cam:windshield] noun · A2
+  gloss: the front window of a car or vehicle
+  definition: aracın sürücüsünün dışarıyı gördüğü geniş saydam bölüm
+  example: Yağmur başlayınca ön camı hemen sildim.
+  en: windshield   | alternatives: windscreen
+  de: Windschutzscheibe  <- CHECK
+
+## WORD: ön taraf
+[ön taraf:front_side] noun · A2
+  gloss: the front part or side of something
+  definition: bir şeyin arka kısmının karşısında kalan bölümü
+  example: Arabanın ön tarafında küçük bir çizik var.
+  en: front   | alternatives: front side
+  de: Vorderseite  <- CHECK
+
+## WORD: önbellek
+[önbellek:computer_cache] noun · C1
+  gloss: a fast memory area that stores data for quick access
+  definition: verilere hızlı ulaşmak için kullanılan küçük ve hızlı hafıza alanı
+  example: Program, sık kullandığı verileri önbellekte tutuyor.
+  en: cache
+  de: Cache   | alternatives: Zwischenspeicher  <- CHECK
+
+## WORD: önce
+[önce:before_in_time] adverb · A1
+  gloss: earlier than now or than a given time
+  definition: belirli bir zamandan daha erken bir anda
+  example: Ben okula senden önce geldim.
+  en: before   | alternatives: earlier
+  de: vorher   | alternatives: zuvor  <- CHECK
+[önce:first_in_order] adverb · A1
+  gloss: first, before doing anything else
+  definition: başka bir işten daha erken olarak
+  example: Önce ödevini yap, sonra oyun oynarsın.
+  en: first
+  de: zuerst   | alternatives: erst  <- CHECK
+
+## WORD: önceden
+[önceden:beforehand] adverb · B1
+  gloss: before a particular time or event; in advance
+  definition: bir iş ya da olay başlamadan daha erken bir zamanda
+  example: Konser için biletini önceden almayı unutma.
+  en: in advance   | alternatives: beforehand
+  de: vorher   | alternatives: im Voraus  <- CHECK
+[önceden:formerly] adverb · B1
+  gloss: in the past; previously
+  definition: geçmişte, şu an olmayan bir zamanda
+  example: Dedem önceden burada çalışıyordu.
+  en: formerly   | alternatives: previously
+  de: früher   | alternatives: vorher  <- CHECK
+
+## WORD: önceleri
+[önceleri:in_the_past] adverb · B1
+  gloss: at first, in earlier times, formerly
+  definition: geçmişte, şimdiki zamandan daha eski dönemlerde
+  example: Önceleri burada küçük bir dükkân vardı.
+  en: in the past   | alternatives: formerly / previously
+  de: früher  <- CHECK
+
+## WORD: öncelik
+[öncelik:priority_precedence] noun · B1
+  gloss: the state of being more important or coming before others
+  definition: bir işin veya kişinin diğerlerinden daha önemli sayılması
+  example: Bu projede güvenliğe öncelik vermeliyiz.
+  en: priority   | alternatives: precedence
+  de: Priorität   | alternatives: Vorrang  <- CHECK
+
+## WORD: öncesinde
+[öncesinde:before_in_time] adverb · A2
+  gloss: before that time; prior to something
+  definition: bir olaydan daha erken bir zamanda
+  example: Toplantı öncesinde kısa bir kahve içtik.
+  en: before   | alternatives: beforehand / previously
+  de: vorher   | alternatives: davor / zuvor  <- CHECK
+
+## WORD: öncü
+[öncü:pioneer_leader] noun · B2
+  gloss: person who leads the way or is first in a field
+  definition: bir konuda ilk adımı atan ve başkalarına yol gösteren kişi
+  example: Bu bilim insanı, alanında gerçek bir öncü oldu.
+  en: pioneer   | alternatives: trailblazer
+  de: Pionier   | alternatives: Vorreiter  <- CHECK
+[öncü:leading_innovative] adjective · B2
+  gloss: being ahead of others, innovative and leading
+  definition: başkalarından ileride olan, yeni yollar açan
+  example: Bu öncü fikirler sayesinde şirket hızla büyüdü.
+  en: pioneering   | alternatives: groundbreaking / innovative
+  de: wegweisend   | alternatives: bahnbrechend / führend  <- CHECK
+
+## WORD: öncül
+[öncül:premise] noun · B2
+  gloss: a statement or idea assumed true as a basis for reasoning
+  definition: bir düşünceyi kanıtlamak için doğru kabul edilen temel ifade
+  example: Bu öncül doğruysa sonuç da kaçınılmaz olarak doğrudur.
+  en: premise   | alternatives: assumption
+  de: Prämisse   | alternatives: Voraussetzung  <- CHECK
+
+## WORD: önde
+[önde:in_front] adverb · A2
+  gloss: at or in the front, ahead of others
+  definition: başkalarından ileride bulunan yerde
+  example: Yarışta en hızlı koşucu hep önde gidiyordu.
+  en: in front   | alternatives: at the front
+  de: vorn   | alternatives: vorne / voraus  <- CHECK
+
+## WORD: önder
+[önder:leader] noun · B2
+  gloss: a person who leads or guides a group, movement or country
+  definition: bir gruba yol gösteren ve onu yöneten kişi
+  example: Halk, yeni önderinin etrafında toplandı.
+  en: leader
+  de: Anführer   | alternatives: Führer / Leiter  <- CHECK
+
+## WORD: öne sürmek
+[öne sürmek:put_forward_claim] verb · B1
+  gloss: to suggest or propose an idea, claim or theory
+  definition: bir düşünceyi doğru olduğunu söyleyerek ortaya koymak
+  example: Toplantıda yeni bir çözüm öne sürdü.
+  en: to put forward   | alternatives: to propose / to suggest
+  de: vorschlagen   | alternatives: vorbringen  <- CHECK
+
+## WORD: önem
+[önem:importance] noun · A2
+  gloss: the quality of being important or significant
+  definition: bir şeyin insanlar için ne kadar değerli olduğunu gösteren özellik
+  example: Bu konuda güvenliğin önemi çok büyük.
+  en: importance
+  de: Bedeutung   | alternatives: Wichtigkeit  <- CHECK
+
+## WORD: önem taşımak
+[önem taşımak:be_important] verb · A2
+  gloss: to be important or significant; to matter
+  definition: bir konu için gerekli veya değerli olmak
+  example: Bu sınavın sonucu benim için önem taşıyor.
+  en: to matter   | alternatives: to be important
+  de: wichtig sein   | alternatives: von Bedeutung sein  <- CHECK
+
+## WORD: önemli
+[önemli:important] adjective · A1
+  gloss: having great value, significance or effect
+  definition: değeri veya etkisi büyük olan
+  example: Bu sınav benim için çok önemli.
+  en: important
+  de: wichtig  <- CHECK
+
+## WORD: önemli olmak
+[önemli olmak:be_important] verb · A2
+  gloss: to matter, to be of importance
+  definition: bir kişi veya şey için değer taşımak
+  example: Bu sınavın benim için önemli olduğunu biliyorsun.
+  en: to matter   | alternatives: to be important
+  de: wichtig sein   | alternatives: von Bedeutung sein  <- CHECK
+
+## WORD: önemsemek
+[önemsemek:consider_important] verb · A2
+  gloss: to regard something as important or worth attention
+  definition: bir şeyi değerli bulup ona dikkat etmek
+  example: Bu konuda herkesin fikrini önemsiyorum.
+  en: to care about   | alternatives: to value / to consider important
+  de: wichtig nehmen   | alternatives: ernst nehmen  <- CHECK
+
+## WORD: önemsiz
+[önemsiz:unimportant] adjective · A2
+  gloss: not important; of little value or significance
+  definition: dikkat etmeye veya üzerinde durmaya değmeyecek kadar küçük
+  example: Bu hata önemsiz, sınav sonucunu etkilemez.
+  en: unimportant   | alternatives: insignificant / minor
+  de: unwichtig   | alternatives: unbedeutend / belanglos  <- CHECK
+
+## WORD: önerge
+[önerge:formal_proposal] noun · B2
+  gloss: a formal proposal submitted for discussion or a vote
+  definition: bir konuda görüşülmek üzere resmi olarak sunulan yazılı teklif
+  example: Milletvekili yeni bir önerge verdi.
+  en: motion   | alternatives: proposal
+  de: Antrag   | alternatives: Vorschlag  <- CHECK
+
+## WORD: öneri
+[öneri:suggestion] noun · A2
+  gloss: an idea or plan put forward for someone to consider
+  definition: birine düşünmesi için sunulan fikir veya plan
+  example: Toplantıda yeni bir öneri sundu.
+  en: suggestion   | alternatives: proposal / recommendation
+  de: Vorschlag  <- CHECK
+
+## WORD: önermek
+[önermek:suggest_propose] verb · A2
+  gloss: to put forward an idea or plan for consideration
+  definition: bir düşünceyi ya da planı başkalarının değerlendirmesi için söylemek
+  example: Toplantıda yeni bir plan önerdi.
+  en: to suggest   | alternatives: to propose
+  de: vorschlagen   | alternatives: anregen  <- CHECK
+[önermek:recommend] verb · A2
+  gloss: to advise someone to choose or try something
+  definition: birine bir şeyi seçmesi veya denemesi için tavsiyede bulunmak
+  example: Doktor bana daha çok su içmemi önerdi.
+  en: to recommend   | alternatives: to advise
+  de: empfehlen   | alternatives: raten  <- CHECK
+
+## WORD: öngörmek
+[öngörmek:foresee_predict] verb · B1
+  gloss: to predict or expect something before it happens
+  definition: bir şeyin ileride olacağını şimdiden tahmin etmek
+  example: Uzmanlar bu yıl havaların sıcak geçeceğini öngörüyor.
+  en: to predict   | alternatives: to foresee / to expect
+  de: vorhersagen   | alternatives: vorhersehen / voraussehen  <- CHECK
+[öngörmek:stipulate_provide] verb · C1
+  gloss: to state or arrange something in advance, as a rule or plan
+  definition: bir düzenlemede bir şeyi kural ya da plan olarak belirlemek
+  example: Yeni düzenleme, çalışanlar için ek izin günü öngörüyor.
+  en: to provide for   | alternatives: to stipulate
+  de: vorsehen   | alternatives: festlegen / bestimmen  <- CHECK
+
+## WORD: öngörü
+[öngörü:foresight] noun · B1
+  gloss: the ability to anticipate future events, needs, or consequences
+  definition: ileride ortaya çıkabilecek durumları zamanında fark edip hazırlık yapma yeteneği
+  example: Onun öngörüsü sayesinde ekip hazırlıksız yakalanmadı.
+  en: foresight
+  de: Weitsicht   | alternatives: Voraussicht  <- CHECK
+[öngörü:prediction] noun · B2
+  gloss: an estimate or statement about what is likely to happen
+  definition: henüz gerçekleşmemiş bir durumun nasıl sonuçlanacağına dair tahmin
+  example: Uzmanların öngörüsü, konut fiyatlarının gelecek yıl artacağı yönünde.
+  en: prediction   | alternatives: forecast
+  de: Prognose   | alternatives: Vorhersage / Voraussage  <- CHECK
+
+## WORD: önlem
+[önlem:precaution] noun · B1
+  gloss: an action taken to prevent something bad from happening
+  definition: kötü bir şey olmasını engellemek için alınan tedbir
+  example: Kaza olmasın diye gerekli önlemleri aldık.
+  en: precaution   | alternatives: measure
+  de: Vorsichtsmaßnahme  <- CHECK
+
+## WORD: önlemek
+[önlemek:prevent] verb · A2
+  gloss: to stop something from happening
+  definition: bir şeyin olmasını engellemek
+  example: Kazaları önlemek için yavaş sürmelisin.
+  en: to prevent
+  de: verhindern  <- CHECK
+
+## WORD: önlük
+[önlük:apron] noun · A1
+  gloss: a garment worn over the front of clothes to keep them clean
+  definition: giysileri kirletmemek için bele bağlanan kumaş parçası
+  example: Mutfakta çalışırken annem bana bir önlük verdi.
+  en: apron
+  de: Schürze  <- CHECK
+[önlük:school_uniform_smock] noun · A2
+  gloss: a light coat worn by schoolchildren over their clothes
+  definition: öğrencilerin okulda kendi giysilerinin üzerine giydiği hafif giysi
+  example: Okulda önlüğümün cebinde kalemlerim vardı.
+  en: smock   | alternatives: school smock
+  de: Schulkittel  <- CHECK
+[önlük:lab_coat] noun · B1
+  gloss: a white coat worn by doctors or laboratory workers
+  definition: doktorların veya laboratuvarda çalışanların giydiği beyaz giysi
+  example: Doktor, hastasını muayene etmeden önce önlüğünü giydi.
+  en: lab coat
+  de: Kittel   | alternatives: Arztkittel / Laborkittel  <- CHECK
+
+## WORD: önsezi
+[önsezi:intuition_hunch] noun · B2
+  gloss: a feeling about something before you have proof
+  definition: bir şeyin doğru olduğunu kanıt olmadan hissetme durumu
+  example: Bu konuda kötü bir önsezim var ama nedenini bilmiyorum.
+  en: hunch   | alternatives: intuition
+  de: Bauchgefühl   | alternatives: Vorahnung / Intuition  <- CHECK
+[önsezi:premonition] noun · C1
+  gloss: a feeling that something, often bad, will happen
+  definition: bir şeyin olacağını, daha olmadan hissetme duygusu
+  example: İçimde kötü bir önsezi vardı, o yüzden gitmedim.
+  en: premonition   | alternatives: foreboding
+  de: Vorahnung   | alternatives: Ahnung  <- CHECK
+
+## WORD: önyargı
+[önyargı:prejudice] noun · B2
+  gloss: an unfair opinion formed without enough knowledge
+  definition: bir kişi veya konu hakkında yeterli bilgi olmadan oluşan haksız düşünce
+  example: Yeni komşularımıza karşı önyargı beslememeliyiz.
+  en: prejudice
+  de: Vorurteil  <- CHECK
+
+## WORD: önümüzdeki
+[önümüzdeki:upcoming] adjective · A2
+  gloss: coming or happening next in time
+  definition: gelecek olan, hemen sonra gelen
+  example: Önümüzdeki hafta sınavlarımız başlıyor.
+  en: next   | alternatives: upcoming
+  de: nächste   | alternatives: kommende  <- CHECK
+
+## WORD: öpmek
+[öpmek:kiss] verb · A1
+  gloss: to touch someone with the lips as a sign of love or greeting
+  definition: sevgi veya selam göstermek için dudakları birine dokundurmak
+  example: Annem beni yanağımdan öpmek istedi.
+  en: to kiss
+  de: küssen  <- CHECK
+
+## WORD: öpücük
+[öpücük:kiss] noun · A1
+  gloss: a touch with the lips to show affection
+  definition: sevgi göstermek için dudakları birine değdirme
+  example: Annem yatmadan önce bana bir öpücük verdi.
+  en: kiss
+  de: Kuss  <- CHECK
+
+## WORD: öpüşmek
+[öpüşmek:kiss_each_other] verb · A2
+  gloss: to kiss one another
+  definition: iki kişinin dudaklarını birbirine değdirmek
+  example: Çift, kapının önünde uzun uzun öpüştü.
+  en: to kiss
+  de: sich küssen  <- CHECK
+
+## WORD: ördek
+[ördek:duck_bird] noun · A2
+  gloss: a water bird with a broad flat beak
+  definition: suda yüzen, geniş ve yassı gagası olan bir kuş
+  example: Göletteki ördek yavrularını ekmekle besledik.
+  en: duck
+  de: Ente  <- CHECK
+
+## WORD: ören
+[ören:ruins] noun · B2
+  gloss: remains of an ancient building or settlement
+  definition: eski bir yapıdan ya da yerleşim yerinden geriye kalan taş ve duvarlar
+  example: Yaz tatilinde bu ören yerini gezdik.
+  en: ruins   | alternatives: remains
+  de: Ruine  <- CHECK
+
+## WORD: örf
+[örf:custom_tradition] noun · C1
+  gloss: long-established customs and traditions of a community
+  definition: bir topluluğun kuşaklar boyunca sürdürdüğü ortak davranış biçimleri
+  example: Bu bölgede örf ve gelenekler hâlâ önemlidir.
+  en: custom   | alternatives: tradition
+  de: Brauch   | alternatives: Sitte / Tradition  <- CHECK
+
+## WORD: örgü
+[örgü:knitting] noun · B1
+  gloss: the activity or craft of making fabric from yarn with needles
+  definition: iple şiş veya tığ kullanarak kumaş yapma işi
+  example: Kışın akşamları annem koltukta örgü yapar.
+  en: knitting
+  de: Stricken  <- CHECK
+[örgü:braid_plait] noun · B1
+  gloss: hair or threads woven together in a braid
+  definition: saç tellerinin ya da ipliklerin birbirinin içinden geçirilmesiyle oluşan biçim
+  example: Saçını iki örgü yapıp okula gitti.
+  en: braid   | alternatives: plait
+  de: Zopf  <- CHECK
+
+## WORD: örgün
+[örgün:formal_education] adjective · C1
+  gloss: regular, formal (of education given in schools)
+  definition: okulda düzenli olarak sürdürülen, belirli bir programa bağlı
+  example: Örgün eğitim almayan çocuklar için özel kurslar açıldı.
+  en: formal
+  de: schulisch   | alternatives: formal  <- CHECK
+
+## WORD: örgüt
+[örgüt:organization_group] noun · B1
+  gloss: an organized group of people with a shared purpose
+  definition: ortak bir amaç için düzenli biçimde çalışan insan topluluğu
+  example: Örgüt, mahalledeki çocuklara kitap dağıttı.
+  en: organization   | alternatives: group
+  de: Organisation   | alternatives: Verband  <- CHECK
+
+## WORD: örgütlemek
+[örgütlemek:organize_group] verb · B2
+  gloss: to arrange or set up a group, activity or event in an organized way
+  definition: insanları veya işleri belirli bir amaç için bir araya getirip düzenlemek
+  example: Mahalle sakinleri çocuklar için bir yardım gecesi örgütledi.
+  en: to organize   | alternatives: to arrange / to set up
+  de: organisieren   | alternatives: veranstalten  <- CHECK
+
+## WORD: örnek
+[örnek:example] noun · A1
+  gloss: a case that illustrates something or shows how it should be done
+  definition: bir şeyi anlatmaya yardım eden durum veya kişi
+  example: Öğretmen tahtaya bir örnek yazdı.
+  en: example   | alternatives: instance
+  de: Beispiel  <- CHECK
+[örnek:sample_specimen] noun · A2
+  gloss: a representative piece or item taken from a larger whole
+  definition: bir bütünün özelliklerini göstermek için ondan alınan küçük parça
+  example: Laboratuvarda bu örneği dikkatle inceledik.
+  en: sample   | alternatives: specimen
+  de: Probe   | alternatives: Muster  <- CHECK
+[örnek:exemplary] adjective · B1
+  gloss: worthy of imitation; serving as a model
+  definition: başkalarının da benzemesi istenen, davranışları beğenilen
+  example: Örnek bir öğrenci olduğu için ödül aldı.
+  en: model   | alternatives: exemplary
+  de: vorbildlich   | alternatives: beispielhaft / mustergültig  <- CHECK
+
+## WORD: örneklem
+[örneklem:statistical_sample] noun · C1
+  gloss: a selected group of items or people studied to represent a whole
+  definition: bir bütünü temsil etmek için seçilen küçük grup
+  example: Araştırmacılar örneklemi rastgele yöntemle belirledi.
+  en: sample
+  de: Stichprobe  <- CHECK
+
+## WORD: örneklemek
+[örneklemek:illustrate_with_example] verb · B2
+  gloss: to illustrate or demonstrate by giving an example
+  definition: bir konuyu somut bir durumla açıklamak veya göstermek
+  example: Öğretmen konuyu günlük hayattan bir olayla örnekledi.
+  en: to illustrate   | alternatives: to exemplify
+  de: veranschaulichen  <- CHECK
+
+## WORD: örneğin
+[örneğin:for_example] conjunction · A2
+  gloss: used to introduce an example
+  definition: bir konuyu açıklarken ardından bir durumu gösteren söz
+  example: Bazı meyveler, örneğin elma ve armut, kışın da bulunur.
+  en: for example   | alternatives: for instance
+  de: zum Beispiel   | alternatives: beispielsweise  <- CHECK
+
+## WORD: örs
+[örs:anvil] noun · C1
+  gloss: heavy iron block on which metal is hammered
+  definition: demir dövülürken üzerine konulan ağır metal blok
+  example: Demirci kızgın metali örsün üzerine koydu.
+  en: anvil
+  de: Amboss  <- CHECK
+
+## WORD: örtbas etmek
+[örtbas etmek:cover_up] verb · B2
+  gloss: to hide a mistake or wrongdoing to avoid blame
+  definition: bir yanlışı veya suçu gizleyip kimseye duyurmamak
+  example: Yöneticiler hatayı örtbas etmek için raporu değiştirdi.
+  en: to cover up   | alternatives: to conceal
+  de: vertuschen   | alternatives: verheimlichen  <- CHECK
+
+## WORD: örtmek
+[örtmek:cover_with_something] verb · A2
+  gloss: to put something over a thing or person to hide or protect it
+  definition: bir şeyin üzerine başka bir şey koyarak gizlemek veya korumak
+  example: Hasta çocuğun üstünü battaniyeyle örttü.
+  en: to cover
+  de: zudecken   | alternatives: bedecken  <- CHECK
+
+## WORD: örtü
+[örtü:cloth_covering] noun · A2
+  gloss: a cloth used to cover furniture, a table or an object
+  definition: eşyaların veya masanın üstüne serilen kumaş parçası
+  example: Misafirler gelmeden masaya temiz bir örtü serdik.
+  en: cover   | alternatives: cloth
+  de: Tuch   | alternatives: Tischdecke / Decke  <- CHECK
+[örtü:veil] noun · B1
+  gloss: a cloth worn to cover the head or face
+  definition: başı veya yüzü kapatmak için kullanılan kumaş parçası
+  example: Gelinin başındaki beyaz örtü çok güzeldi.
+  en: veil
+  de: Schleier   | alternatives: Kopftuch  <- CHECK
+
+## WORD: örtüşmek
+[örtüşmek:coincide_agree] verb · B1
+  gloss: to be the same or in agreement, of ideas or views
+  definition: düşünce ya da görüş olarak birbiriyle aynı olmak
+  example: Senin fikirlerin benimkilerle tamamen örtüşmek zorunda değil.
+  en: to agree   | alternatives: to coincide
+  de: übereinstimmen  <- CHECK
+[örtüşmek:overlap] verb · B1
+  gloss: to partly cover the same area or period
+  definition: aynı alanın ya da zamanın bir bölümünü paylaşmak
+  example: İki toplantının saatleri yarım saat örtüşüyor.
+  en: to overlap   | alternatives: to coincide
+  de: sich überschneiden   | alternatives: überlappen  <- CHECK
+
+## WORD: örümcek
+[örümcek:spider_animal] noun · A1
+  gloss: a small eight-legged creature that spins webs
+  definition: sekiz bacağı olan ve ağ ören küçük bir hayvan
+  example: Bahçedeki ağda büyük bir örümcek var.
+  en: spider
+  de: Spinne  <- CHECK
+
+## WORD: örüntü
+[örüntü:pattern_arrangement] noun · B2
+  gloss: a repeated or regular arrangement of shapes, numbers or events
+  definition: şekillerin, sayıların veya olayların düzenli biçimde tekrarlanması
+  example: Bu örüntüde her şekil sırayla değişiyor.
+  en: pattern
+  de: Muster   | alternatives: Anordnung  <- CHECK
+
+## WORD: ötanazi
+[ötanazi:euthanasia] noun · C1
+  gloss: the act of ending a person's life to relieve suffering
+  definition: acı çeken bir hastanın yaşamına acıyı dindirmek amacıyla son verme
+  example: Ağır hastalık çeken bazı insanlar ötanazi hakkını tartışıyor.
+  en: euthanasia
+  de: Sterbehilfe   | alternatives: Euthanasie  <- CHECK
+
+## WORD: öte
+[öte:the_other_side] noun · A2
+  gloss: the other or far side of something
+  definition: bir şeyin karşısındaki ya da uzak tarafı
+  example: Nehrin ötesinde küçük bir köy var.
+  en: other side   | alternatives: far side
+  de: andere Seite   | alternatives: jenseitige Seite  <- CHECK
+[öte:beyond] preposition · A2
+  gloss: further than or at the far side of a place or point
+  definition: bir yerin ilerisinde ya da karşı tarafında
+  example: Okulun ötesinde küçük bir park var.
+  en: beyond   | alternatives: past
+  de: jenseits   | alternatives: hinter  <- CHECK
+
+## WORD: öteye
+[öteye:to_the_far_side] adverb · A2
+  gloss: to a place further away, to the other side
+  definition: daha uzak bir yere veya karşı tarafa doğru
+  example: Biraz öteye geç, kapının önü boş kalsın.
+  en: further away
+  de: weiter   | alternatives: weiter weg / hinüber  <- CHECK
+
+## WORD: ötürü
+[ötürü:because_of] preposition · A2
+  gloss: as a result of; due to (used with ablative)
+  definition: bir şeyin sebebiyle, ondan dolayı
+  example: Yağmurdan ötürü maç iptal oldu.
+  en: because of   | alternatives: due to / owing to
+  de: wegen   | alternatives: aufgrund / infolge  <- CHECK
+
+## WORD: övgü
+[övgü:praise] noun · B1
+  gloss: words expressing approval or admiration for someone
+  definition: bir kişinin iyi yönlerini anlatan beğenme sözleri
+  example: Öğretmenimiz projemiz için bize övgü dolu sözler söyledi.
+  en: praise   | alternatives: commendation / compliment
+  de: Lob   | alternatives: Anerkennung  <- CHECK
+
+## WORD: övünmek
+[övünmek:boast] verb · B1
+  gloss: to talk proudly about oneself or one's achievements
+  definition: başarılarını veya sahip olduklarını gururla anlatmak
+  example: Sınavdan sonra aldığı yüksek notla övündü.
+  en: to boast   | alternatives: to brag
+  de: prahlen   | alternatives: angeben / sich rühmen  <- CHECK
+
+## WORD: öykü
+[öykü:narrative_story] noun · A1
+  gloss: a written or told account of events; a short story
+  definition: kişilerin ve olayların anlatıldığı kısa yazı
+  example: Akşam kardeşime güzel bir öykü okudum.
+  en: story   | alternatives: tale
+  de: Geschichte   | alternatives: Erzählung  <- CHECK
+
+## WORD: öyle
+[öyle:in_that_way] adverb · A2
+  gloss: in that manner; like that
+  definition: belirtilen biçimde, o tarzda
+  example: Bana nasıl yaptığını göster, ben de öyle yapayım.
+  en: like that   | alternatives: that way
+  de: so   | alternatives: auf diese Weise  <- CHECK
+[öyle:that_kind_of] adjective · A2
+  gloss: of that kind or degree; such
+  definition: o türden olan, o biçimdeki
+  example: Öyle günleri çok severim.
+  en: such   | alternatives: that kind of
+  de: solch  <- CHECK
+[öyle:thats_right] interjection · A2
+  gloss: used to agree that something is right or exact
+  definition: bir sözün doğru olduğunu onaylamak için söylenen kısa cevap
+  example: Öyle, bu konuda tamamen haklısın.
+  en: that's right   | alternatives: exactly
+  de: Genau   | alternatives: Stimmt  <- CHECK
+
+## WORD: öyle mi
+[öyle mi:is_that_so] interjection · A2
+  gloss: expression showing surprise or interest: really? is that so?
+  definition: duyulan bir şeye şaşırınca söylenen söz
+  example: Öyle mi, bunu gerçekten bilmiyordum.
+  en: really?   | alternatives: is that so
+  de: Ach wirklich?  <- CHECK
+[öyle mi:question_tag] particle · B1
+  gloss: tag question asking for confirmation: right? isn't it?
+  definition: söylenen bir şeyin doğru olup olmadığını sormak için kullanılan söz
+  example: Yarın burada buluşacağız, öyle mi?
+  en: right?
+  de: oder?   | alternatives: nicht wahr  <- CHECK
+
+## WORD: öylesine
+[öylesine:just_because] adverb · B2
+  gloss: for no particular reason; without a special purpose
+  definition: özel bir sebebi veya amacı olmadan, rastgele
+  example: Canım sıkıldığı için öylesine dışarı çıktım.
+  en: just because   | alternatives: just like that / for no reason
+  de: einfach so  <- CHECK
+[öylesine:to_such_degree] adverb · B2
+  gloss: to such a degree; very or so
+  definition: bir şeyin derecesini çok yüksek gösteren biçimde
+  example: Hava öylesine sıcaktı ki hepimiz gölgeye kaçtık.
+  en: so   | alternatives: so much
+  de: so   | alternatives: dermaßen / derart  <- CHECK
+
+## WORD: öyleyse
+[öyleyse:in_that_case] conjunction · A2
+  gloss: used to introduce a conclusion: if that is so, then
+  definition: bu durumda, o zaman anlamında sonuç belirten söz
+  example: Öyleyse yarın hep birlikte sinemaya gidelim.
+  en: then   | alternatives: in that case
+  de: dann   | alternatives: also / in dem Fall  <- CHECK
+
+## WORD: öz
+[öz:core_essence] noun · B1
+  gloss: the essential nature or core of something
+  definition: bir şeyin en temel ve değişmeyen niteliği
+  example: Bu hikâyenin özü sevgi ve dostluktur.
+  en: essence   | alternatives: core
+  de: Kern   | alternatives: Wesen  <- CHECK
+[öz:own] adjective · B1
+  gloss: belonging to oneself; one's own
+  definition: kişinin kendisine ait olan
+  example: Bu kararı öz iradesiyle verdi.
+  en: own
+  de: eigen  <- CHECK
+[öz:genuine] adjective · B2
+  gloss: native, original, or not mixed with something else
+  definition: içine başka bir madde katılmamış, doğal ve gerçek olan
+  example: Arıcıdan aldığımız öz bal sofraya çok yakıştı.
+  en: pure   | alternatives: genuine
+  de: echt   | alternatives: rein  <- CHECK
+
+## WORD: özdeş
+[özdeş:identical] adjective · B2
+  gloss: exactly the same as something else
+  definition: başka bir şeyle tüm özellikleri aynı olan
+  example: Karıştırmamak için iki özdeş dosyaya etiket koydum.
+  en: identical   | alternatives: the same / exactly alike
+  de: identisch   | alternatives: gleich  <- CHECK
+
+## WORD: özel
+[özel:not_general] adjective · A1
+  gloss: not public or general; belonging to one person or group
+  definition: yalnızca bir kişiye ya da belirli bir gruba ait olan
+  example: Bu özel bilgiyi kimseyle paylaşma.
+  en: private
+  de: privat   | alternatives: persönlich  <- CHECK
+[özel:special_particular] adjective · A1
+  gloss: different from the usual; particular or distinctive
+  definition: her zamankinden farklı olan
+  example: Bu gün bizim için çok özel.
+  en: special   | alternatives: particular / distinctive
+  de: besonders   | alternatives: speziell  <- CHECK
+
+## WORD: özellik
+[özellik:characteristic_feature] noun · A2
+  gloss: a quality or feature that belongs to someone or something
+  definition: bir kişiyi ya da şeyi başkalarından ayıran nitelik
+  example: Bu telefonun en sevdiğim özelliği kamerası.
+  en: feature   | alternatives: characteristic / quality
+  de: Eigenschaft   | alternatives: Merkmal  <- CHECK
+
+## WORD: özellikle
+[özellikle:especially_particularly] adverb · A2
+  gloss: more than others; above all
+  definition: her şeyden çok, en çok
+  example: Özellikle sabahları kahve içmeyi severim.
+  en: especially   | alternatives: particularly / above all
+  de: besonders   | alternatives: vor allem / insbesondere  <- CHECK
+[özellikle:specifically_in_particular] adverb · A2
+  gloss: used to single out one particular thing
+  definition: birini ya da bir şeyi diğerlerinden ayrı olarak belirtmek için
+  example: Bu soruya özellikle sen cevap ver.
+  en: specifically   | alternatives: in particular
+  de: speziell   | alternatives: gerade / insbesondere  <- CHECK
+
+## WORD: özen
+[özen:care_attention] noun · A2
+  gloss: care and attention taken to do something well
+  definition: bir işi doğru ve güzel yapmak için gösterilen dikkat
+  example: Bu resmi büyük bir özenle hazırladı.
+  en: care   | alternatives: attention
+  de: Sorgfalt  <- CHECK
+
+## WORD: özenle
+[özenle:with_care] adverb · A2
+  gloss: in a careful, attentive way
+  definition: her ayrıntıya dikkat ederek
+  example: Bu resmi özenle boyadı.
+  en: carefully   | alternatives: with care / attentively
+  de: sorgfältig   | alternatives: mit Sorgfalt  <- CHECK
+
+## WORD: özerk
+[özerk:self_governing] adjective · B1
+  gloss: having the power to govern itself; self-governing
+  definition: kendi kendini yönetme yetkisi olan
+  example: Bu bölge uzun yıllardır özerk bir yapıyla idare ediliyor.
+  en: autonomous   | alternatives: self-governing
+  de: autonom   | alternatives: selbstverwaltet / eigenständig  <- CHECK
+
+## WORD: özet
+[özet:summary] noun · A2
+  gloss: a short statement of the main points of something
+  definition: bir şeyin en önemli noktalarını kısaca anlatan metin
+  example: Kitabın sonundaki özeti okuyunca konuyu anladım.
+  en: summary   | alternatives: synopsis
+  de: Zusammenfassung  <- CHECK
+
+## WORD: özgeçmiş
+[özgeçmiş:curriculum_vitae] noun · B1
+  gloss: a written summary of a person's education and work experience
+  definition: bir kişinin eğitim ve iş hayatını anlatan yazılı belge
+  example: İş başvurusu için özgeçmişimi güncelledim.
+  en: CV
+  de: Lebenslauf  <- CHECK
+
+## WORD: özgü
+[özgü:peculiar_to] adjective · B1
+  gloss: belonging or specific to someone or something
+  definition: yalnızca bir kişiye veya yere ait olan
+  example: Bu bölgeye özgü bitkiler burada yetişiyor.
+  en: specific to   | alternatives: peculiar to
+  de: eigen   | alternatives: typisch / spezifisch  <- CHECK
+
+## WORD: özgün
+[özgün:original_creative] adjective · B1
+  gloss: new and different, not copied from others; creative
+  definition: başkalarına benzemeyen, kendi kendine yeni bir şey ortaya koyan
+  example: Bu sanatçının özgün bir tarzı var.
+  en: original   | alternatives: creative
+  de: originell   | alternatives: eigenständig  <- CHECK
+[özgün:authentic_genuine] adjective · B2
+  gloss: genuine, true to its own nature, not fake
+  definition: sahte olmayan, gerçek
+  example: Bu el yapımı halı gerçekten özgün bir sanat eseri.
+  en: authentic   | alternatives: genuine
+  de: authentisch   | alternatives: echt  <- CHECK
+
+## WORD: özgür
+[özgür:free_not_enslaved] adjective · A2
+  gloss: not controlled or restricted; able to act as one wishes
+  definition: kendi kararlarını verebilen ve istediği gibi davranabilen
+  example: Artık kendimi daha özgür hissediyorum.
+  en: free
+  de: frei   | alternatives: unabhängig / ungebunden  <- CHECK
+
+## WORD: özgürlük
+[özgürlük:freedom_liberty] noun · A2
+  gloss: the state of being free, not controlled or restricted
+  definition: istediğini engelsiz yapabilme durumu
+  example: Herkes özgürlük içinde yaşamak ister.
+  en: freedom   | alternatives: liberty
+  de: Freiheit  <- CHECK
+
+## WORD: özgüven
+[özgüven:self_confidence] noun · B1
+  gloss: belief in one's own abilities and worth
+  definition: kişinin kendi yapabileceklerine ve değerine inanması
+  example: Topluluk önünde konuşurken özgüvenim arttı.
+  en: self-confidence   | alternatives: confidence
+  de: Selbstvertrauen   | alternatives: Selbstsicherheit  <- CHECK
+
+## WORD: özgüvenli
+[özgüvenli:self_confident] adjective · A2
+  gloss: having belief in one's own abilities and worth
+  definition: kendi gücüne ve yapabileceklerine inanan
+  example: Sınavdan önce kendimi özgüvenli hissediyorum.
+  en: confident   | alternatives: self-confident
+  de: selbstbewusst   | alternatives: selbstsicher  <- CHECK
+
+## WORD: özlem
+[özlem:longing] noun · B2
+  gloss: a strong feeling of missing someone or something
+  definition: uzakta olan bir kişiyi ya da şeyi yeniden görme veya yaşama isteği
+  example: Yıllar sonra memleket özlemi daha da arttı.
+  en: longing   | alternatives: yearning
+  de: Sehnsucht  <- CHECK
+
+## WORD: özlemek
+[özlemek:miss_long_for] verb · A2
+  gloss: to feel sad because someone or something is absent
+  definition: yanında olmayan birini ya da bir şeyi yeniden görmeyi çok istemek
+  example: Uzun zamandır ailemi görmedim, onları çok özlüyorum.
+  en: to miss
+  de: vermissen   | alternatives: sich sehnen nach  <- CHECK
+
+## WORD: özne
+[özne:grammar_subject] noun · B1
+  gloss: the person or thing that performs the action in a sentence
+  definition: cümlede işi yapan kişi ya da şey
+  example: Öğretmen, öznenin altını kırmızıyla çizdi.
+  en: subject
+  de: Subjekt   | alternatives: Satzgegenstand  <- CHECK
+
+## WORD: öznel
+[öznel:subjective] adjective · B2
+  gloss: based on personal opinion or feelings, not objective
+  definition: kişinin kendi düşüncesine ve duygularına dayanan
+  example: Bu konudaki görüşün oldukça öznel; herkes aynı şeyi düşünmüyor.
+  en: subjective
+  de: subjektiv  <- CHECK
+
+## WORD: özveri
+[özveri:self_sacrifice] noun · B1
+  gloss: giving up one's own interests for others; dedication
+  definition: kendi çıkarından vazgeçip başkaları için çaba gösterme
+  example: Annem bizi büyütmek için büyük özveri gösterdi.
+  en: self-sacrifice   | alternatives: dedication / devotion
+  de: Aufopferung   | alternatives: Selbstaufopferung / Hingabe  <- CHECK
+
+## WORD: özünde
+[özünde:in_essence] adverb · B2
+  gloss: fundamentally; when you consider the true nature of something
+  definition: temel yönleri düşünüldüğünde
+  example: Bu iki öneri özünde aynı şeyi söylüyor.
+  en: essentially   | alternatives: in essence / fundamentally
+  de: im Grunde   | alternatives: im Wesentlichen  <- CHECK
+
+## WORD: özür
+[özür:apology] noun · A1
+  gloss: words expressing regret for a mistake or inconvenience
+  definition: bir hata için pişmanlık bildiren söz
+  example: Geç kaldığım için özür diledim.
+  en: apology
+  de: Entschuldigung  <- CHECK
+[özür:excuse_reason] noun · B1
+  gloss: a reason given to explain or justify a fault or absence
+  definition: bir kusuru veya gelmemeyi açıklamak için öne sürülen sebep
+  example: Hastalığını özür olarak gösterip toplantıya katılmadı.
+  en: excuse   | alternatives: reason
+  de: Entschuldigung   | alternatives: Ausrede / Begründung  <- CHECK
+
+## WORD: özür dilemek
+[özür dilemek:apologize] verb · A2
+  gloss: to say sorry for something you did wrong
+  definition: yanlış yaptığını kabul edip üzgün olduğunu söylemek
+  example: Geç kaldığım için öğretmenimden özür diledim.
+  en: to apologize   | alternatives: to say sorry
+  de: sich entschuldigen   | alternatives: um Entschuldigung bitten  <- CHECK
+
+## WORD: özür dilerim
+[özür dilerim:apology] interjection · A1
+  gloss: a polite phrase used to say sorry
+  definition: bir hata veya kırgınlık için söylenen nezaket sözü
+  example: Geç kaldığım için özür dilerim, trafik çok yoğundu.
+  en: I'm sorry   | alternatives: sorry
+  de: Entschuldigung  <- CHECK
+
+## WORD: özürlü
+[özürlü:disabled_person] adjective · B2
+  gloss: having a physical or mental disability
+  definition: bedensel ya da zihinsel bir engeli bulunan
+  example: Özürlü yolcular için girişte özel bir rampa var.
+  en: disabled
+  de: behindert  <- CHECK
+
+## WORD: öğe
+[öğe:element_component] noun · A2
+  gloss: one part or item that makes up a larger whole, set, or list
+  definition: bir bütünü oluşturan parçalardan her biri
+  example: Bu listenin her öğesini tek tek kontrol ettim.
+  en: element   | alternatives: item / component
+  de: Element   | alternatives: Bestandteil / Punkt  <- CHECK
+
+## WORD: öğle
+[öğle:midday_noon] noun · A2
+  gloss: the middle of the day, around 12 o'clock
+  definition: günün ortasına denk gelen, saat on iki civarındaki zaman
+  example: Öğle saatlerinde dışarısı çok sıcak oluyor.
+  en: noon   | alternatives: midday
+  de: Mittag   | alternatives: Mittagszeit  <- CHECK
+
+## WORD: öğle vakti
+[öğle vakti:noon_time] noun · A2
+  gloss: the middle of the day, around twelve o'clock
+  definition: günün ortası, saatin on iki civarında olduğu zaman
+  example: Öğle vakti yemek için eve döneriz.
+  en: noon   | alternatives: midday
+  de: Mittag   | alternatives: Mittagszeit  <- CHECK
+
+## WORD: öğle yemeği
+[öğle yemeği:midday_meal] noun · A1
+  gloss: the meal eaten in the middle of the day
+  definition: günün ortasında tüketilen ana öğün
+  example: Bugün öğle yemeğini okulda yiyeceğim.
+  en: lunch
+  de: Mittagessen  <- CHECK
+
+## WORD: öğleden sonra
+[öğleden sonra:afternoon] noun · A1
+  gloss: the time of day between noon and evening
+  definition: günün orta saatlerinden akşama kadar süren zaman
+  example: Öğleden sonra parka gidebilir miyiz?
+  en: afternoon
+  de: Nachmittag  <- CHECK
+
+## WORD: öğlen
+[öğlen:midday] noun · A2
+  gloss: the middle of the day, around 12 o'clock
+  definition: günün ortası, saat on ikiye yakın zaman
+  example: Bugün öğlen annemle pazara gideceğim.
+  en: noon   | alternatives: midday
+  de: Mittag  <- CHECK
+
+## WORD: öğleyin
+[öğleyin:at_noon] adverb · A2
+  gloss: at midday, around twelve o'clock
+  definition: gün ortasında, saat on iki sularında
+  example: Öğleyin işten çıkıp eve gidiyorum.
+  en: at noon
+  de: mittags  <- CHECK
+
+## WORD: öğrenci
+[öğrenci:pupil_student] noun · A1
+  gloss: a person who studies at a school or course
+  definition: okulda veya bir kursta ders alan kişi
+  example: Sınıftaki öğrenciler öğretmeni dikkatle dinliyor.
+  en: student   | alternatives: pupil
+  de: Schüler  <- CHECK
+
+## WORD: öğrenim
+[öğrenim:education_learning] noun · A2
+  gloss: the process of studying and being educated, especially formally
+  definition: okulda bilgi ve beceri kazanma süreci
+  example: Öğrenim hayatım boyunca birçok arkadaş edindim.
+  en: education   | alternatives: studies / schooling
+  de: Bildung   | alternatives: Ausbildung / Studium  <- CHECK
+
+## WORD: öğrenmek
+[öğrenmek:acquire_knowledge] verb · A1
+  gloss: to gain knowledge or a skill by study or experience
+  definition: bilgi veya bir beceriyi çalışma ya da deneyimle kazanmak
+  example: Her gün yeni kelimeler öğreniyorum.
+  en: to learn
+  de: lernen  <- CHECK
+[öğrenmek:find_out] verb · A2
+  gloss: to come to know a fact; to find out
+  definition: bir gerçeği veya bilgiyi ilk kez duyup bilir olmak
+  example: Toplantının saatini sonunda öğrendim.
+  en: to find out   | alternatives: to learn
+  de: erfahren   | alternatives: herausfinden  <- CHECK
+
+## WORD: öğreti
+[öğreti:doctrine_teaching] noun · B2
+  gloss: a set of principles or ideas taught by a school or thinker
+  definition: bir okulun veya düşünürün benimsettiği ilkeler bütünü
+  example: Bu okulun öğretisi yüzyıllardır değişmeden sürüyor.
+  en: doctrine   | alternatives: teaching
+  de: Lehre   | alternatives: Doktrin  <- CHECK
+
+## WORD: öğretim
+[öğretim:teaching_instruction] noun · B1
+  gloss: the activity or process of teaching, especially in an organized setting
+  definition: bilgi ve beceri kazandırmak için yapılan düzenli çalışma
+  example: Bu okulda öğretim sabah saatlerinde yapılıyor.
+  en: teaching   | alternatives: instruction
+  de: Unterricht   | alternatives: Lehre  <- CHECK
+
+## WORD: öğretmek
+[öğretmek:teach_instruct] verb · A1
+  gloss: to help someone learn knowledge or a skill
+  definition: birine bilgi veya beceri kazandırmak
+  example: Babam bana bisiklet sürmeyi öğretti.
+  en: to teach
+  de: beibringen   | alternatives: lehren / unterrichten  <- CHECK
+
+## WORD: öğretmen
+[öğretmen:teacher] noun · A1
+  gloss: a person whose job is to teach students
+  definition: okulda çocuklara ders veren kişi
+  example: Öğretmenimiz bugün bize yeni bir şarkı öğretti.
+  en: teacher
+  de: Lehrer   | alternatives: Lehrkraft  <- CHECK
+
+## WORD: öğretmenlik
+[öğretmenlik:teaching_profession] noun · A2
+  gloss: the profession or job of being a teacher
+  definition: okulda bilgi ve beceri kazandıran kişinin mesleği
+  example: Öğretmenlik için üniversitede dört yıl okudu.
+  en: teaching
+  de: Lehrerberuf   | alternatives: Lehrertätigkeit  <- CHECK
+
+## WORD: öğretmenlik yapmak
+[öğretmenlik yapmak:work_as_teacher] verb · A2
+  gloss: to work professionally as a teacher
+  definition: geçimini ders vererek kazanmak
+  example: Abim bu okulda öğretmenlik yapıyor.
+  en: to teach
+  de: als Lehrer arbeiten   | alternatives: unterrichten  <- CHECK
+
+## WORD: öğün
+[öğün:meal] noun · A2
+  gloss: an occasion when food is eaten, e.g. breakfast or dinner
+  definition: gün içinde yemek yenilen zamanlardan her biri
+  example: Günde üç öğün yemek yiyoruz.
+  en: meal
+  de: Mahlzeit  <- CHECK
+
+## WORD: öğüt
+[öğüt:advice] noun · A2
+  gloss: a suggestion about what someone should do
+  definition: bir kişinin ne yapmasının iyi olacağını söyleyen söz
+  example: Babamın öğüdünü dinleyip erken yattım.
+  en: advice   | alternatives: suggestion
+  de: Rat   | alternatives: Ratschlag / Empfehlung  <- CHECK
+
+## WORD: öğüt vermek
+[öğüt vermek:give_advice] verb · A2
+  gloss: to tell someone what you think they should do
+  definition: birine ne yapması gerektiğini söylemek
+  example: Dedem bana her zaman doğruyu söylemem için öğüt verir.
+  en: to advise   | alternatives: to give advice
+  de: raten   | alternatives: jemandem raten  <- CHECK
+
+## WORD: öğütlemek
+[öğütlemek:give_advice] verb · C1
+  gloss: to tell someone what they should do; to advise
+  definition: birine nasıl davranması veya ne yapması gerektiğini söylemek
+  example: Babası ona her zaman sabırlı olmayı öğütledi.
+  en: to advise   | alternatives: to counsel
+  de: raten   | alternatives: empfehlen / beraten  <- CHECK
+
+## WORD: öğütmek
+[öğütmek:grind_crush] verb · B2
+  gloss: to crush something into powder or small pieces, as in a mill
+  definition: bir şeyi değirmen gibi araçlarla toz ya da küçük parçalar hâline getirmek
+  example: Kahve çekirdeklerini makinede öğütür müsün?
+  en: to grind   | alternatives: to crush
+  de: mahlen   | alternatives: zerkleinern / zermahlen  <- CHECK
+
+## WORD: ücra
+[ücra:remote_faraway] adjective · B2
+  gloss: far from inhabited places or other centers; remote and isolated
+  definition: yerleşim yerlerinden ve merkezlerden çok uzakta bulunan
+  example: Ücra bir köyde küçük bir ev kiraladık.
+  en: remote   | alternatives: isolated / secluded
+  de: abgelegen   | alternatives: entlegen / einsam  <- CHECK
+
+## WORD: ücret
+[ücret:payment_fee] noun · A1
+  gloss: money paid for a service, work, admission, or use of something
+  definition: bir hizmet veya iş için ödenen para
+  example: Otobüs ücretini şoföre nakit ödedim.
+  en: fee   | alternatives: charge / fare
+  de: Gebühr   | alternatives: Entgelt  <- CHECK
+[ücret:salary_wage] noun · A2
+  gloss: money paid to someone for their work
+  definition: bir kişinin yaptığı iş karşılığında düzenli olarak aldığı para
+  example: Ücretim her ayın sonunda hesabıma yatıyor.
+  en: wage   | alternatives: salary / pay
+  de: Gehalt   | alternatives: Lohn  <- CHECK
+
+## WORD: ücretsiz
+[ücretsiz:free_of_charge] adjective · A1
+  gloss: costing nothing; not requiring payment
+  definition: para ödemeden kullanılabilen veya alınabilen
+  example: Bu otopark ilk iki saat için ücretsiz.
+  en: free   | alternatives: free of charge
+  de: kostenlos   | alternatives: gratis  <- CHECK
+
+## WORD: üflemek
+[üflemek:blow_air] verb · A2
+  gloss: to send out air from the mouth
+  definition: ağızdan hava çıkarmak
+  example: Çorban çok sıcak, biraz üfle.
+  en: to blow
+  de: pusten   | alternatives: blasen  <- CHECK
+[üflemek:play_wind_instrument] verb · B1
+  gloss: to play a wind instrument by blowing into it
+  definition: nefes vererek bir müzik aletinden ses çıkarmak
+  example: Konserde flüt üfledi ve herkesi etkiledi.
+  en: to play   | alternatives: to blow
+  de: spielen   | alternatives: blasen  <- CHECK
+
+## WORD: ülke
+[ülke:country_nation] noun · A2
+  gloss: a nation with its own government and territory
+  definition: kendi yönetimi ve sınırları olan büyük yer
+  example: Bu ülke, komşularıyla yeni bir anlaşma yaptı.
+  en: country
+  de: Land   | alternatives: Staat  <- CHECK
+
+## WORD: ülser
+[ülser:stomach_ulcer] noun · B2
+  gloss: a painful sore on the skin or inside the body, especially the stomach
+  definition: mide veya deri üzerinde oluşan ağrılı yara
+  example: Doktor, midesindeki ülser için ilaç verdi.
+  en: ulcer
+  de: Geschwür   | alternatives: Magengeschwür / Ulkus  <- CHECK
+
+## WORD: ültimatom
+[ültimatom:final_demand] noun · C1
+  gloss: a final demand with a threat of consequences if not met
+  definition: kabul edilmezse kötü sonuç olacağı söylenen son istek
+  example: Patron çalışanlara bir ültimatom verdi ve süre tanıdı.
+  en: ultimatum
+  de: Ultimatum  <- CHECK
+
+## WORD: ümit
+[ümit:hope] noun · A1
+  gloss: a feeling of wanting something to happen
+  definition: bir şeyin olmasını isteme duygusu
+  example: Sınavdan iyi not alma ümidim var.
+  en: hope
+  de: Hoffnung  <- CHECK
+
+## WORD: ümmet
+[ümmet:religious_community] noun · C1
+  gloss: the community of believers of a religion, especially Muslims
+  definition: aynı dine inanan insanların oluşturduğu topluluk
+  example: Bu cami, geniş bir ümmetin buluşma noktasıdır.
+  en: community of believers   | alternatives: faith community / religious community / ummah
+  de: Glaubensgemeinschaft   | alternatives: Gemeinde  <- CHECK
+
+## WORD: üniforma
+[üniforma:uniform] noun · A2
+  gloss: distinctive clothing worn by members of an organization
+  definition: bir kurumun üyelerinin giydiği özel giysi
+  example: Askerler tören için üniforma giydi.
+  en: uniform
+  de: Uniform  <- CHECK
+
+## WORD: ünite
+[ünite:teaching_unit] noun · A2
+  gloss: one of the parts a textbook or course is divided into
+  definition: kitapta ya da derste bir arada öğrenilen konuların her bölümü
+  example: Öğretmen bugün üçüncü üniteye geçti.
+  en: unit
+  de: Lektion   | alternatives: Einheit / Kapitel  <- CHECK
+
+## WORD: üniter
+[üniter:centralized_state] adjective · C1
+  gloss: of a state, governed as one unified whole from a central authority
+  definition: tek bir merkezden yönetilen, bölünmemiş devlet yapısıyla ilgili
+  example: Ülkenin üniter yapısı, tüm illerin aynı kurallarla yönetilmesini sağlar.
+  en: unitary   | alternatives: centralized
+  de: zentralistisch   | alternatives: einheitlich  <- CHECK
+
+## WORD: üniversite
+[üniversite:university] noun · A1
+  gloss: an institution of higher education where students study and conduct research
+  definition: liseden sonra eğitim verilen ve araştırma yapılan büyük okul
+  example: Ablam bu yıl üniversiteye başladı.
+  en: university
+  de: Universität   | alternatives: Hochschule  <- CHECK
+
+## WORD: ünlem
+[ünlem:exclamation_interjection] noun · B2
+  gloss: a word or sound expressing strong emotion, like 'oh!' or 'wow!'
+  definition: şaşkınlık, sevinç veya korku gibi güçlü duyguları anlatan kısa söz
+  example: Haberi duyunca ağzından bir ünlem çıktı.
+  en: exclamation   | alternatives: interjection
+  de: Ausruf   | alternatives: Interjektion  <- CHECK
+[ünlem:exclamation_mark] noun · A2
+  gloss: the punctuation mark (!) used after an emphatic statement or command
+  definition: duygu veya emir bildiren cümlenin sonuna konan işaret
+  example: Metindeki ünlemi yanlış yere koymuşum.
+  en: exclamation mark
+  de: Ausrufezeichen  <- CHECK
+
+## WORD: ünlemek
+[ünlemek:call_out_to] verb · B2
+  gloss: to call out to someone, to shout to attract attention
+  definition: birine seslenerek dikkatini çekmeye çalışmak
+  example: Yolda gördüğü arkadaşına uzaktan ünledi.
+  en: to call out
+  de: zurufen   | alternatives: rufen  <- CHECK
+
+## WORD: ünlü
+[ünlü:famous] adjective · A1
+  gloss: known by many people; well-known
+  definition: çok kişi tarafından tanınan, herkesin bildiği
+  example: Bu ünlü şarkıcı yarın şehrimize geliyor.
+  en: famous   | alternatives: well-known
+  de: berühmt   | alternatives: bekannt  <- CHECK
+
+## WORD: üremek
+[üremek:reproduce_multiply] verb · B1
+  gloss: to reproduce, breed or multiply (of living things)
+  definition: kendine benzer yeni canlılar meydana getirmek
+  example: Balıklar ilkbaharda sıcak sularda daha hızlı ürer.
+  en: to reproduce   | alternatives: to breed / to multiply
+  de: sich vermehren   | alternatives: sich fortpflanzen  <- CHECK
+
+## WORD: üretici
+[üretici:producer_manufacturer] noun · A2
+  gloss: a person or company that makes or grows goods
+  definition: eşya yapan veya ekin yetiştiren kişi ya da şirket
+  example: Bu üretici, tarlasında elma ve armut yetiştiriyor.
+  en: producer   | alternatives: manufacturer
+  de: Hersteller   | alternatives: Erzeuger / Produzent  <- CHECK
+
+## WORD: üretim
+[üretim:production_manufacturing] noun · A2
+  gloss: the process of making goods, especially in large amounts
+  definition: fabrikada çok sayıda eşya hazırlama işi
+  example: Bu fabrikada ayakkabı üretimi hızla artıyor.
+  en: production   | alternatives: manufacturing
+  de: Produktion   | alternatives: Herstellung  <- CHECK
+
+## WORD: üretken
+[üretken:productive] adjective · B1
+  gloss: able to produce a lot; fruitful or prolific
+  definition: çok fazla şey ortaya koyabilen, verimli olan
+  example: Bu üretken çiftçi her yıl bol sebze yetiştirir.
+  en: productive   | alternatives: prolific / fruitful
+  de: produktiv   | alternatives: fruchtbar  <- CHECK
+
+## WORD: üretmek
+[üretmek:produce_manufacture] verb · A2
+  gloss: to make or manufacture goods, grow crops, create something
+  definition: satılmak veya kullanılmak için ürün hazırlamak ya da yetiştirmek
+  example: Bu fabrika her gün binlerce şişe üretiyor.
+  en: to produce   | alternatives: to manufacture / to make
+  de: produzieren   | alternatives: herstellen  <- CHECK
+[üretmek:generate_create] verb · B1
+  gloss: to generate or create something such as ideas or energy
+  definition: yeni bir şey ortaya çıkarmak veya meydana getirmek
+  example: Bu proje için çok sayıda yeni fikir ürettik.
+  en: to generate   | alternatives: to produce / to create
+  de: erzeugen   | alternatives: hervorbringen  <- CHECK
+
+## WORD: ürkek
+[ürkek:timid_fearful] adjective · B1
+  gloss: easily frightened; shy and lacking confidence
+  definition: kolayca korkan ve kendine güveni olmayan
+  example: Küçük çocuk kalabalıkta ürkek davranıyordu.
+  en: timid   | alternatives: shy / fearful
+  de: scheu   | alternatives: schüchtern / ängstlich  <- CHECK
+
+## WORD: ürkmek
+[ürkmek:be_frightened] verb · B2
+  gloss: to be startled or frightened, especially by something sudden
+  definition: ani bir ses veya hareketle korkuya kapılmak
+  example: Karanlıkta duyduğu sesle hemen ürktü.
+  en: to be startled   | alternatives: to be frightened
+  de: erschrecken   | alternatives: sich erschrecken  <- CHECK
+[ürkmek:shy_away] verb · B2
+  gloss: to shy away from or be wary of something
+  definition: bir şeyden çekinip ona yaklaşmaktan kaçınmak
+  example: Yeni insanlarla tanışırken biraz ürküyor.
+  en: to be wary   | alternatives: to shy away
+  de: scheuen   | alternatives: zurückscheuen / zurückschrecken  <- CHECK
+
+## WORD: ürkütmek
+[ürkütmek:frighten_scare] verb · B1
+  gloss: to make someone feel fear or alarm; to scare
+  definition: birinin korku veya kaygı duymasına neden olmak
+  example: Ani sesler küçük çocuğu ürküttü.
+  en: to frighten   | alternatives: to scare
+  de: erschrecken   | alternatives: verängstigen  <- CHECK
+
+## WORD: ürpermek
+[ürpermek:shiver_tremble] verb · B1
+  gloss: to shake or shudder from cold, fear, or strong emotion
+  definition: soğuk, korku ya da güçlü bir duygu nedeniyle istemsizce titremek
+  example: Karanlık sokakta yürürken korkudan ürperdim.
+  en: to shiver   | alternatives: to shudder / to tremble
+  de: schaudern   | alternatives: zittern  <- CHECK
+
+## WORD: ürün
+[ürün:product_goods] noun · A2
+  gloss: something made or grown to be sold or used
+  definition: satılmak veya kullanılmak için yapılan ya da yetiştirilen şey
+  example: Bu ürün markette çok uygun fiyata satılıyor.
+  en: product   | alternatives: goods
+  de: Produkt   | alternatives: Ware  <- CHECK
+[ürün:output_result] noun · B2
+  gloss: the result or output of an activity or process
+  definition: bir çalışma ya da işlemin sonunda ortaya çıkan şey
+  example: Bu araştırmanın ürünleri konferansta sunuldu.
+  en: product   | alternatives: result / output
+  de: Ergebnis   | alternatives: Resultat  <- CHECK
+
+## WORD: üs
+[üs:military_base] noun · A2
+  gloss: a military or naval centre where troops are stationed
+  definition: askerlerin kalıp görev yaptığı yer
+  example: Askerler üsten sabah erkenden ayrıldı.
+  en: base   | alternatives: military base
+  de: Stützpunkt   | alternatives: Basis  <- CHECK
+[üs:math_exponent] noun · B1
+  gloss: the power to which a number is raised in mathematics
+  definition: bir sayının kaç kez kendisiyle çarpılacağını gösteren sayı
+  example: Bu sayının üssünü iki olarak bulduk.
+  en: exponent   | alternatives: power
+  de: Exponent   | alternatives: Hochzahl  <- CHECK
+
+## WORD: üslup
+[üslup:style_of_expression] noun · B1
+  gloss: a person's way of expressing themselves in speech or writing
+  definition: bir kişinin konuşurken ya da yazarken kendine özgü anlatım biçimi
+  example: Yazarın sade üslubu okurları hemen etkiliyor.
+  en: style
+  de: Ausdrucksweise   | alternatives: Stil  <- CHECK
+
+## WORD: üst
+[üst:top_surface] noun · A1
+  gloss: the upper surface or top part of something
+  definition: bir şeyin yukarıya bakan yüzeyi
+  example: Kitabı masanın üstüne koydum.
+  en: top   | alternatives: surface
+  de: Oberseite   | alternatives: Oberfläche  <- CHECK
+[üst:upper_part] adjective · A1
+  gloss: located above or higher than something else
+  definition: başka bir şeyden daha yukarıda bulunan
+  example: Üst raftaki kutuyu bana verir misin?
+  en: upper
+  de: ober   | alternatives: obere  <- CHECK
+
+## WORD: üst düzey
+[üst düzey:high_level_rank] adjective · B2
+  gloss: of the highest rank or importance, e.g. senior officials
+  definition: en yüksek makamda veya en önemli konumda olan
+  example: Toplantıya üst düzey yöneticiler de katıldı.
+  en: senior   | alternatives: high-level
+  de: hochrangig   | alternatives: führend  <- CHECK
+[üst düzey:advanced_quality] adjective · B2
+  gloss: of very high quality or advanced standard
+  definition: çok yüksek nitelikte olan, ileri seviyede bulunan
+  example: Bu üniversite üst düzey bir eğitim sunuyor.
+  en: high-quality   | alternatives: high-level
+  de: hochwertig   | alternatives: erstklassig  <- CHECK
+
+## WORD: üst katta
+[üst katta:upper_floor] adverb · A2
+  gloss: on the floor above; upstairs
+  definition: binanın giriş bölümünden bir seviye yukarıdaki yerde
+  example: Misafirler üst katta oturuyor, aşağıda kimse yok.
+  en: upstairs
+  de: oben  <- CHECK
+
+## WORD: üstat
+[üstat:master_expert] noun · B2
+  gloss: a highly skilled and respected expert in a field, especially art or science
+  definition: bir alanda çok başarılı ve deneyimli, saygı gören kişi
+  example: Resim sergisinde üstat, genç sanatçılara öneriler verdi.
+  en: master   | alternatives: expert
+  de: Meister   | alternatives: Koryphäe  <- CHECK
+
+## WORD: üstel
+[üstel:exponential_math] adjective · C1
+  gloss: relating to a mathematical exponent; growing by powers
+  definition: değişkenin kuvvetlerinin yer aldığı veya bu biçimde artan
+  example: Nüfus son yıllarda üstel biçimde arttı.
+  en: exponential
+  de: exponentiell  <- CHECK
+
+## WORD: üstelik
+[üstelik:moreover] adverb · A2
+  gloss: in addition to what has been said; besides
+  definition: söylenenlere ek olarak, bir de
+  example: Yemek çok güzeldi, üstelik hesap da çok az geldi.
+  en: besides   | alternatives: moreover / what's more
+  de: außerdem   | alternatives: zudem / obendrein  <- CHECK
+
+## WORD: üstlenmek
+[üstlenmek:take_responsibility] verb · B1
+  gloss: to accept responsibility for something or take on a task
+  definition: bir işin sorumluluğunu kabul etmek
+  example: Bu projenin yönetimini tek başıma üstlenmek istemiyorum.
+  en: to take on   | alternatives: to undertake
+  de: übernehmen  <- CHECK
+
+## WORD: üstün
+[üstün:superior] adjective · B1
+  gloss: better, more capable, or higher in quality than others
+  definition: başkalarından daha iyi, güçlü veya kaliteli olan
+  example: Bu model, dayanıklılık bakımından diğerlerinden üstün.
+  en: better   | alternatives: superior
+  de: überlegen   | alternatives: besser / höherwertig  <- CHECK
+
+## WORD: üstünde
+[üstünde:on_top_of] noun · A1
+  gloss: on, on top of, above a surface or object
+  definition: bir şeyin en üst kısmına değecek biçimde
+  example: Kitap masanın üstünde duruyor.
+  en: on   | alternatives: on top of
+  de: auf   | alternatives: oben auf  <- CHECK
+[üstünde:about_concerning] noun · B1
+  gloss: on the subject of, concerning something
+  definition: bir konu veya kişi hakkında, onunla ilgili olarak
+  example: Bu konu üstünde daha sonra konuşalım.
+  en: about   | alternatives: on / concerning
+  de: über   | alternatives: zu / bezüglich  <- CHECK
+
+## WORD: üstüne
+[üstüne:on_top_of] adverb · A2
+  gloss: on top of something, onto something
+  definition: bir şeyin en üst bölümüne doğru veya orada
+  example: Kitabı masanın üstüne koyar mısın?
+  en: on top of   | alternatives: onto
+  de: auf  <- CHECK
+[üstüne:in_addition_to] adverb · B1
+  gloss: in addition to, on top of that
+  definition: bir şeyin yanında başka bir şeyin de bulunduğunu veya eklendiğini anlatan söz
+  example: Üstüne bir de otobüsü kaçırdım.
+  en: on top of that   | alternatives: in addition
+  de: obendrein   | alternatives: zusätzlich  <- CHECK
+
+## WORD: üstünkörü
+[üstünkörü:superficial_cursory] adjective · C1
+  gloss: done quickly and without care or detail
+  definition: ayrıntılara dikkat edilmeden, hızlıca ve özensizce yapılan
+  example: Raporu üstünkörü bir incelemeden sonra onayladı.
+  en: cursory   | alternatives: superficial / hasty
+  de: flüchtig   | alternatives: oberflächlich / nachlässig  <- CHECK
+[üstünkörü:carelessly_cursorily] adverb · C1
+  gloss: in a quick, careless, superficial way
+  definition: ayrıntılara inmeden, çok çabuk ve özensiz bir biçimde
+  example: Raporu üstünkörü okuyup hemen imzaladı.
+  en: cursorily   | alternatives: carelessly / superficially
+  de: flüchtig   | alternatives: oberflächlich / nachlässig  <- CHECK
+
+## WORD: üstünlük
+[üstünlük:superiority] noun · B1
+  gloss: the state of being better or greater than others
+  definition: başkalarından daha iyi veya daha güçlü olma durumu
+  example: Bu takım, rakiplerine karşı üstünlük kurdu.
+  en: superiority   | alternatives: dominance
+  de: Überlegenheit  <- CHECK
+[üstünlük:advantage] noun · B1
+  gloss: a quality or condition that gives one an edge over others
+  definition: bir kişiyi başkalarından daha iyi duruma getiren özellik
+  example: Hızlı okuma, sınavda ona büyük bir üstünlük sağladı.
+  en: advantage
+  de: Vorteil   | alternatives: Überlegenheit / Vorzug  <- CHECK
+
+## WORD: ütopya
+[ütopya:ideal_society] noun · B2
+  gloss: an imagined perfect society or ideal world
+  definition: hayal edilen, kusursuz ve ideal toplum düzeni
+  example: Roman, gelecekte kurulmuş bir ütopya içinde geçiyor.
+  en: utopia   | alternatives: ideal society
+  de: Utopie  <- CHECK
+
+## WORD: ütü
+[ütü:clothes_iron] noun · A2
+  gloss: an electrical device used to press wrinkles out of clothes
+  definition: kırışık giysileri düzeltmek için ısıtılan elektrikli araç
+  example: Gömleğimi ütüyle düzeltmem gerekiyor.
+  en: iron
+  de: Bügeleisen  <- CHECK
+[ütü:ironing_activity] noun · A2
+  gloss: the activity or process of pressing clothes with a hot iron
+  definition: giysilerdeki kırışıklıkları sıcak bir aletle giderme işi
+  example: Ütü yaparken televizyon izlemeyi seviyorum.
+  en: ironing
+  de: Bügeln  <- CHECK
+
+## WORD: ütülemek
+[ütülemek:iron_clothes] verb · A2
+  gloss: to smooth clothes with a hot iron
+  definition: sıcak bir araçla giysilerdeki kırışıklıkları gidermek
+  example: Yarın giyeceğim gömleği akşam ütüleyeceğim.
+  en: to iron
+  de: bügeln  <- CHECK
+
+## WORD: üvey
+[üvey:step_relative] adjective · A2
+  gloss: Related through a parent's remarriage rather than by blood
+  definition: anne ya da babanın yeni eşinden olan, kan bağı olmayan
+  example: Üvey kardeşimle aynı odada kalıyoruz.
+  en: step
+  de: Stief-  <- CHECK
+
+## WORD: üvey anne
+[üvey anne:stepmother] noun · A2
+  gloss: the woman married to your father who is not your mother
+  definition: babanla evli olan ama seni doğurmamış kadın
+  example: Üvey annemle hafta sonu pazara gittik.
+  en: stepmother
+  de: Stiefmutter  <- CHECK
+
+## WORD: üvey baba
+[üvey baba:stepfather] noun · A2
+  gloss: a man married to your mother but not your biological father
+  definition: annesi başka bir erkekle evlenmiş olan çocuğa göre o erkek
+  example: Üvey babam bana bisiklet sürmeyi öğretti.
+  en: stepfather
+  de: Stiefvater  <- CHECK
+
+## WORD: üye
+[üye:member_of_group] noun · A2
+  gloss: a person who belongs to a group, club or organization
+  definition: bir topluluğa veya kuruluşa katılmış olan kişi
+  example: Kütüphaneye üye olmak için form doldurdum.
+  en: member
+  de: Mitglied  <- CHECK
+
+## WORD: üye olmak
+[üye olmak:become_member] verb · A2
+  gloss: to join a group, club or organization as a member
+  definition: bir topluluğa ya da kuruluşa resmi olarak katılmak
+  example: Yeni açılan spor kulübüne hemen üye oldum.
+  en: to join
+  de: beitreten   | alternatives: Mitglied werden  <- CHECK
+[üye olmak:sign_up] verb · A2
+  gloss: to register as a user of a service or website
+  definition: bir internet sitesini veya hizmeti kullanmak için kayıt yapmak
+  example: Bu siteye üye olmak çok kolay.
+  en: to sign up   | alternatives: to register
+  de: sich anmelden   | alternatives: sich registrieren  <- CHECK
+
+## WORD: üzere
+[üzere:in_order_to] preposition · A2
+  gloss: with the purpose of; so that something happens
+  definition: bir işi yapmak veya bir sonuca ulaşmak amacıyla
+  example: Annemle alışveriş yapmak üzere çarşıya gittik.
+  en: in order to   | alternatives: to
+  de: um zu  <- CHECK
+[üzere:about_to] preposition · A2
+  gloss: on the point of doing something, nearly
+  definition: bir işi yapmasına çok az zaman kalmış olmak
+  example: Tren kalkmak üzere, hemen binelim.
+  en: about to
+  de: kurz davor   | alternatives: im Begriff  <- CHECK
+[üzere:as_agreed] preposition · B2
+  gloss: in the way that was agreed or required
+  definition: önceden belirlenen kurala veya koşula uygun biçimde
+  example: Toplantı, konuştuğumuz üzere saat üçte başlayacak.
+  en: as agreed   | alternatives: as arranged
+  de: wie vereinbart   | alternatives: wie abgesprochen  <- CHECK
+
+## WORD: üzeri
+[üzeri:top_surface] noun · B1
+  gloss: the upper surface or top of something
+  definition: bir şeyin en üstte kalan yüzeyi
+  example: Masanın üzeri tozlanmış, hemen silelim.
+  en: top   | alternatives: surface
+  de: Oberfläche   | alternatives: Oberseite  <- CHECK
+
+## WORD: üzerinde
+[üzerinde:on_top_of] adverb · A1
+  gloss: on the surface of something, resting on it
+  definition: bir şeyin en dış yüzeyine dokunan konumda
+  example: Kitabım masanın üzerinde kaldı.
+  en: on   | alternatives: on top of
+  de: auf  <- CHECK
+[üzerinde:about_concerning] adverb · B1
+  gloss: concerning a subject or topic
+  definition: bir konu veya durum hakkında, o konuya dair
+  example: Bu konu üzerinde uzun uzun konuştuk.
+  en: about   | alternatives: on
+  de: über   | alternatives: zu  <- CHECK
+
+## WORD: üzerinden
+[üzerinden:over_across_surface] preposition · A2
+  gloss: from over or across a surface; via the top of something
+  definition: bir şeyin dış kısmına değerek bir yandan öbür yana doğru
+  example: Kedi çitin üzerinden bahçeye atladı.
+  en: over
+  de: über  <- CHECK
+[üzerinden:by_means_of] preposition · B1
+  gloss: by means of; through the agency of something
+  definition: bir şeyi araç olarak kullanarak, onun yardımıyla
+  example: Bu haberi internet üzerinden öğrendik.
+  en: through   | alternatives: via
+  de: über   | alternatives: durch  <- CHECK
+
+## WORD: üzerine
+[üzerine:on_top_of] adverb · A1
+  gloss: on, onto or over something
+  definition: bir şeyin başka bir şeyin en yüksek bölümünde ya da ona değerek
+  example: Kitabı masanın üzerine koy.
+  en: onto   | alternatives: on
+  de: auf   | alternatives: darauf  <- CHECK
+[üzerine:about_concerning] adverb · B1
+  gloss: on the subject of, concerning something
+  definition: bir konu veya kişi hakkında, o konuyla ilgili olarak
+  example: Bu konu üzerine düşüncelerini yarın anlatacak.
+  en: about   | alternatives: on / concerning
+  de: über   | alternatives: zu  <- CHECK
+[üzerine:after_upon] adverb · B1
+  gloss: immediately after something happens
+  definition: bir şeyin hemen ardından, ondan sonra
+  example: Yağmur başladı, bunun üzerine herkes içeri kaçtı.
+  en: after that   | alternatives: thereupon / upon that
+  de: daraufhin   | alternatives: danach  <- CHECK
+
+## WORD: üzgün
+[üzgün:sad_unhappy] adjective · A1
+  gloss: feeling unhappy or sorrowful
+  definition: mutlu olmayan, kendini kötü hisseden
+  example: Kardeşim bugün çok üzgün görünüyor.
+  en: sad   | alternatives: unhappy
+  de: traurig  <- CHECK
+
+## WORD: üzgünüm
+[üzgünüm:sorry_apology] interjection · A2
+  gloss: used to apologize or express regret
+  definition: yaptığın bir şey için özür dileme sözü
+  example: Geç kaldığım için çok üzgünüm, beni affet.
+  en: sorry   | alternatives: I'm sorry
+  de: Tut mir leid   | alternatives: Entschuldigung / Verzeihung  <- CHECK

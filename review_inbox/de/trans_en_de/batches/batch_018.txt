@@ -1,0 +1,2151 @@
+## WORD: frustration
+[frustration:annoyed_feeling] noun · B1
+  gloss: the feeling of being annoyed because you cannot do something
+  definition: an unhappy feeling when something you want to do is difficult or impossible
+  example: Her frustration grew as the printer kept stopping.
+  tr: hayal kırıklığı
+  de: Frust   | alternatives: Frustration / Ärger  <- CHECK
+
+## WORD: fry
+[fry:cook_in_oil] verb · A2
+  gloss: to cook food in hot oil or fat
+  definition: to cook food in hot oil or fat
+  example: She will fry two eggs for breakfast.
+  tr: kızartmak
+  de: braten   | alternatives: frittieren  <- CHECK
+
+## WORD: fuel
+[fuel:energy_source] noun · B1
+  gloss: a material burned to produce heat or power
+  definition: a material burned to make heat or power
+  example: The car ran out of fuel on the highway.
+  tr: yakıt
+  de: Kraftstoff   | alternatives: Treibstoff  <- CHECK
+
+## WORD: fulfill
+[fulfill:achieve_goal] verb · B2
+  gloss: to achieve a wish, ambition, or personal goal
+  definition: to make a personal wish or ambition come true
+  example: After years of training, she fulfilled her dream of becoming a pilot.
+  tr: gerçekleştirmek
+  de: erfüllen   | alternatives: verwirklichen  <- CHECK
+[fulfill:satisfy_requirement] verb · B2
+  gloss: to satisfy a need or do what is required or promised
+  definition: to do what is required or promised, or satisfy a need
+  example: She worked hard to fulfill all the requirements of the course.
+  tr: yerine getirmek   | alternatives: karşılamak
+  de: erfüllen  <- CHECK
+
+## WORD: full
+[full:containing_all] adjective · A1
+  gloss: holding or containing as much as possible; not empty
+  definition: holding as much as possible, with no space left
+  example: The glass is full, so please do not add more.
+  tr: dolu
+  de: voll  <- CHECK
+[full:complete_whole] adjective · A2
+  gloss: complete, with nothing missing; including all parts or details
+  definition: having every part or detail, with nothing missing
+  example: Please give me the full address before I leave.
+  tr: tam   | alternatives: eksiksiz / bütün
+  de: vollständig   | alternatives: komplett  <- CHECK
+
+## WORD: fully
+[fully:completely] adverb · A2
+  gloss: completely, to the greatest possible degree
+  definition: completely, with nothing missing or left out
+  example: The hotel is fully booked for the whole weekend.
+  tr: tamamen
+  de: völlig   | alternatives: vollständig / komplett / ganz  <- CHECK
+
+## WORD: fume
+[fume:smoke_gas] noun · B2
+  gloss: smoke or strong-smelling gas, often harmful
+  definition: smoke or strong-smelling gas that is often harmful
+  example: Thick fumes from the factory filled the air around our house.
+  tr: duman   | alternatives: gaz
+  de: Dämpfe   | alternatives: Rauch / Abgase  <- CHECK
+
+## WORD: fun
+[fun:enjoyment] noun · A1
+  gloss: enjoyment or pleasure from doing something
+  definition: a happy feeling from doing something you like
+  example: We had fun playing games after school.
+  tr: eğlence   | alternatives: keyif / zevk
+  de: Spaß   | alternatives: Vergnügen  <- CHECK
+[fun:enjoyable] adjective · A1
+  gloss: enjoyable, making you feel happy
+  definition: pleasant and making you feel happy
+  example: We had a fun day at the beach.
+  tr: eğlenceli   | alternatives: keyifli / zevkli
+  de: spaßig   | alternatives: schön / unterhaltsam / lustig  <- CHECK
+
+## WORD: function
+[function:purpose_role] noun · B1
+  gloss: the purpose or role that something has
+  definition: the purpose or job that something is meant to do
+  example: The main function of a heart is to pump blood.
+  tr: işlev   | alternatives: görev
+  de: Funktion   | alternatives: Aufgabe / Zweck  <- CHECK
+[function:work_operate] verb · B2
+  gloss: to work or operate properly
+  definition: to work in the way that is expected
+  example: The old printer still functions well after many years.
+  tr: çalışmak   | alternatives: işlemek / faaliyet göstermek
+  de: funktionieren   | alternatives: arbeiten  <- CHECK
+[function:official_event] noun · B2
+  gloss: a formal social or official event
+  definition: a formal social or official event held for a special occasion
+  example: She wore a long dress to the charity function.
+  tr: etkinlik   | alternatives: davet / resepsiyon
+  de: Veranstaltung   | alternatives: Empfang  <- CHECK
+[function:mathematical_relation] noun · B2
+  gloss: a mathematical relationship between inputs and outputs
+  definition: a rule that gives each allowed input exactly one output
+  example: We graphed the function and checked its value at three points.
+  tr: fonksiyon   | alternatives: işlev
+  de: Funktion  <- CHECK
+
+## WORD: functional
+[functional:working_properly] adjective · B2
+  gloss: working correctly or designed for practical use
+  definition: working correctly and in good condition
+  example: The old machine is still functional after many years.
+  tr: çalışır durumda   | alternatives: işlevsel
+  de: funktionsfähig   | alternatives: funktionstüchtig  <- CHECK
+[functional:practical_useful] adjective · B2
+  gloss: designed to be practical and useful rather than attractive
+  definition: made to be useful for everyday tasks rather than beautiful
+  example: The kitchen is small but functional.
+  tr: kullanışlı   | alternatives: işlevsel
+  de: funktional   | alternatives: zweckmäßig / praktisch  <- CHECK
+
+## WORD: functionality
+[functionality:useful_ability] noun · B2
+  gloss: the quality of being useful or able to work well
+  definition: the quality of being useful or working well
+  example: The new software's functionality makes daily tasks much easier.
+  tr: işlevsellik   | alternatives: kullanışlılık
+  de: Funktionsfähigkeit   | alternatives: Funktionalität / Nützlichkeit  <- CHECK
+[functionality:available_features] noun · B2
+  gloss: the set of features a device or program offers
+  definition: the set of things a device or program can do
+  example: This app's functionality includes maps, alarms, and a camera.
+  tr: özellikler   | alternatives: işlevler / işlevsellik
+  de: Funktionsumfang   | alternatives: Funktionalität  <- CHECK
+
+## WORD: fund
+[fund:money_for_purpose] noun · B1
+  gloss: money saved or available for a particular purpose
+  definition: money kept or collected for a particular need or activity
+  example: The school used the fund to buy new computers.
+  tr: fon   | alternatives: kaynak
+  de: Fonds  <- CHECK
+[fund:provide_money] verb · B1
+  gloss: to provide money for a person, organization, or activity
+  definition: to give money to pay for something
+  example: The city will fund a new library next year.
+  tr: finanse etmek   | alternatives: fon sağlamak
+  de: finanzieren   | alternatives: fördern  <- CHECK
+
+## WORD: fundamental
+[fundamental:basic_essential] adjective · B2
+  gloss: forming the basis of something; most important and necessary
+  definition: most important and needed as the starting point for something
+  example: Trust is fundamental to a good working relationship.
+  tr: temel
+  de: grundlegend   | alternatives: wesentlich / fundamental  <- CHECK
+
+## WORD: funding
+[funding:financial_support] noun · B2
+  gloss: money provided for a project, organization or activity
+  definition: money given to help a project or organization pay its costs
+  example: The museum is seeking funding to restore its old building.
+  tr: finansman   | alternatives: fon / maddi destek
+  de: Finanzierung  <- CHECK
+
+## WORD: funeral
+[funeral:funeral_ceremony] noun · B1
+  gloss: a ceremony held after someone dies, usually before burial or cremation
+  definition: a ceremony for remembering someone who has died
+  example: The family gathered quietly at the funeral on Friday.
+  tr: cenaze   | alternatives: cenaze töreni
+  de: Beerdigung   | alternatives: Begräbnis / Trauerfeier  <- CHECK
+
+## WORD: fungus
+[fungus:organism] noun · B2
+  gloss: a living thing such as a mushroom or mould
+  definition: a living thing that grows like a mushroom or mold and is not a plant
+  example: This white fungus grows on old bread in warm, wet places.
+  tr: mantar
+  de: Pilz  <- CHECK
+
+## WORD: funk
+[funk:music_style] noun · B2
+  gloss: a style of dance music with a strong rhythm
+  definition: a style of dance music with a strong, heavy rhythm
+  example: The band played funk all night and everyone danced.
+  tr: funk
+  de: Funk  <- CHECK
+
+## WORD: funky
+[funky:stylish_modern] adjective · B2
+  gloss: modern, stylish and unusual in an attractive way
+  definition: attractive in a bold, unusual, modern way
+  example: She wore a funky jacket to the gallery opening.
+  tr: havalı
+  de: ausgefallen   | alternatives: schick / originell  <- CHECK
+[funky:strange_smell] adjective · B2
+  gloss: having a strong unpleasant smell
+  definition: having a strong, unpleasant smell
+  example: The cheese smelled funky after sitting out all day.
+  tr: kötü kokulu   | alternatives: kokuşmuş / pis kokulu
+  de: muffig  <- CHECK
+
+## WORD: funny
+[funny:amusing] adjective · A1
+  gloss: making you laugh or smile; humorous
+  definition: making you laugh or smile
+  example: The clown made a funny face at the children.
+  tr: komik   | alternatives: eğlenceli
+  de: lustig   | alternatives: komisch / witzig  <- CHECK
+[funny:strange] adjective · A2
+  gloss: strange or difficult to explain; odd
+  definition: unusual in a way that is hard to understand
+  example: There was a funny smell coming from the kitchen.
+  tr: garip   | alternatives: tuhaf / acayip
+  de: komisch   | alternatives: seltsam  <- CHECK
+
+## WORD: fur
+[fur:animal_hair] noun · B1
+  gloss: the soft, thick hair covering an animal, or the material made from it
+  definition: the soft thick hair that covers some animals
+  example: The cat has soft white fur on its back.
+  tr: tüy   | alternatives: kürk
+  de: Fell  <- CHECK
+[fur:fur_garment] noun · B1
+  gloss: a coat or other clothing made from animal fur
+  definition: a warm outer garment made from the thick hair of animals
+  example: She wore her fur to the winter concert.
+  tr: kürk
+  de: Pelz   | alternatives: Pelzmantel  <- CHECK
+
+## WORD: furious
+[furious:very_angry] adjective · B2
+  gloss: extremely angry
+  definition: feeling very strong anger
+  example: She was furious when the train left without her.
+  tr: öfkeli   | alternatives: hiddetli
+  de: wütend  <- CHECK
+
+## WORD: furiously
+[furiously:with_anger] adverb · B2
+  gloss: in a very angry way
+  definition: in a way that shows very strong displeasure
+  example: She furiously denied taking the money.
+  tr: öfkeyle   | alternatives: hiddetle / sinirle
+  de: wütend   | alternatives: zornig  <- CHECK
+[furiously:with_great_energy] adverb · B2
+  gloss: with great speed, energy or intensity
+  definition: with very strong effort and energy
+  example: She worked furiously to finish the report before lunch.
+  tr: harıl harıl
+  de: fieberhaft   | alternatives: mit Hochdruck / energisch  <- CHECK
+
+## WORD: furnace
+[furnace:heating_device] noun · B2
+  gloss: a device producing strong heat for heating a building or system
+  definition: a machine that produces strong heat to warm a building
+  example: The old furnace broke down, so the house was freezing.
+  tr: kalorifer kazanı   | alternatives: ısıtıcı / kazan
+  de: Heizung  <- CHECK
+
+## WORD: furnish
+[furnish:supply_provide] verb · C1
+  gloss: to supply something needed, such as information or evidence
+  definition: to give someone something they need, like facts or proof
+  example: Please furnish the police with details of the accident.
+  tr: sağlamak   | alternatives: sunmak / vermek
+  de: liefern   | alternatives: bereitstellen / versorgen  <- CHECK
+[furnish:furnish_room] verb · B1
+  gloss: to put furniture and necessary equipment in a room or building
+  definition: to put tables, chairs and other things into a room
+  example: They will furnish the new flat before they move in.
+  tr: döşemek
+  de: einrichten   | alternatives: möblieren  <- CHECK
+
+## WORD: furniture
+[furniture:movable_objects] noun · A2
+  gloss: movable objects like tables, chairs and beds in a room
+  definition: large objects in a room that people sit on, sleep in, or use
+  example: We bought new furniture for the living room.
+  tr: mobilya
+  de: Möbel  <- CHECK
+
+## WORD: furor
+[furor:public_excitement] noun · B2
+  gloss: strong public excitement or anger about something
+  definition: strong public excitement or anger about something
+  example: The new law caused a furor among local residents.
+  tr: infial   | alternatives: öfke
+  de: Aufregung   | alternatives: Aufruhr / Empörung  <- CHECK
+
+## WORD: further
+[further:additional] adjective · A2
+  gloss: extra or more in addition to what exists
+  definition: more than what already exists or has been done
+  example: We need further help to finish this big project.
+  tr: ek   | alternatives: ilave
+  de: weitere   | alternatives: zusätzlich  <- CHECK
+[further:more_distant] adjective · A2
+  gloss: at a greater distance away
+  definition: located a greater distance away
+  example: We swam to the further side of the lake.
+  tr: daha uzak   | alternatives: daha uzaktaki
+  de: entfernter   | alternatives: weiter entfernt  <- CHECK
+[further:at_greater_distance] adverb · B1
+  gloss: at or to a greater distance
+  definition: at or toward a place that is more distant
+  example: We walked further along the path before stopping.
+  tr: daha uzağa
+  de: weiter  <- CHECK
+[further:to_greater_extent] adverb · B1
+  gloss: to a greater degree or extent
+  definition: to a greater degree or amount than before
+  example: We need to discuss this problem further before deciding.
+  tr: daha fazla
+  de: weiter  <- CHECK
+
+## WORD: furthermore
+[furthermore:in_addition] adverb · B1
+  gloss: in addition to what has just been said
+  definition: also, used to add another fact or reason
+  example: The room is bright; furthermore, it has a lovely view.
+  tr: ayrıca   | alternatives: üstelik / dahası
+  de: außerdem   | alternatives: darüber hinaus / zudem  <- CHECK
+
+## WORD: furthest
+[furthest:greatest_distance] adverb · B1
+  gloss: at the greatest distance away
+  definition: at the largest distance from a place or point
+  example: The cabin furthest from the road is very quiet.
+  tr: en uzakta   | alternatives: en uzak
+  de: am weitesten  <- CHECK
+[furthest:to_greatest_degree] adverb · B2
+  gloss: to the greatest degree or extent
+  definition: to the highest level or greatest extent
+  example: Her latest proposal goes furthest in addressing the problem.
+  tr: en fazla   | alternatives: en çok / en ileri
+  de: am weitesten   | alternatives: am stärksten  <- CHECK
+
+## WORD: fury
+[fury:extreme_anger] noun · B2
+  gloss: a very strong feeling of anger
+  definition: a very strong feeling of anger
+  example: She left the room in a fury after the meeting.
+  tr: öfke   | alternatives: hiddet
+  de: Wut   | alternatives: Zorn  <- CHECK
+
+## WORD: fuse
+[fuse:electrical_safety_device] noun · B1
+  gloss: a small part that stops too much electricity flowing
+  definition: a small safety part that stops too much electricity from flowing
+  example: The lights went out because the fuse had blown.
+  tr: sigorta
+  de: Sicherung   | alternatives: Schmelzsicherung  <- CHECK
+[fuse:join_together] verb · B2
+  gloss: to join two things together into one
+  definition: to join two separate things so they become one
+  example: The artist fuses glass and metal in her sculptures.
+  tr: birleştirmek   | alternatives: kaynaştırmak
+  de: verschmelzen   | alternatives: verbinden  <- CHECK
+
+## WORD: fusion
+[fusion:combining_into_one] noun · C1
+  gloss: the process of joining two or more things into one
+  definition: the process of bringing separate things together to form a single whole
+  example: The restaurant's menu reflects a fusion of local and Asian cooking.
+  tr: birleşim   | alternatives: kaynaşma / birleşme
+  de: Verschmelzung  <- CHECK
+[fusion:nuclear_reaction] noun · C1
+  gloss: a reaction in which atomic nuclei join and release energy
+  definition: a reaction where the centers of atoms join and release energy
+  example: Scientists study fusion as a possible source of clean energy.
+  tr: füzyon   | alternatives: çekirdek kaynaşması
+  de: Kernfusion   | alternatives: Fusion  <- CHECK
+
+## WORD: fuss
+[fuss:unnecessary_excitement] noun · B1
+  gloss: unnecessary excitement or worry about something small
+  definition: a lot of attention or worry about something unimportant
+  example: There was a fuss when the café ran out of tea.
+  tr: telaş   | alternatives: yaygara
+  de: Aufhebens   | alternatives: Aufregung  <- CHECK
+
+## WORD: future
+[future:time_ahead] noun · A1
+  gloss: the time that will come after now
+  definition: the time that comes after the present
+  example: We are saving money for the future.
+  tr: gelecek
+  de: Zukunft  <- CHECK
+[future:coming_after] adjective · B1
+  gloss: happening or existing at a later time
+  definition: planned to happen or exist after the present time
+  example: We discussed our future plans during lunch.
+  tr: gelecek   | alternatives: ilerideki
+  de: zukünftig   | alternatives: künftig  <- CHECK
+
+## WORD: gag
+[gag:joke] noun · B2
+  gloss: a joke or funny story, especially one told by a comedian
+  definition: a short funny thing someone says or does to make people laugh
+  example: The comedian opened the show with a clever gag.
+  tr: espri   | alternatives: şaka / fıkra
+  de: Witz   | alternatives: Scherz / Gag  <- CHECK
+[gag:mouth_cover] noun · C1
+  gloss: a piece of cloth put over someone's mouth to stop them speaking
+  definition: a cloth tied over the mouth to keep a person from speaking
+  example: The kidnappers removed the gag so the hostage could drink water.
+  tr: ağız bağı   | alternatives: ağız tıkacı
+  de: Knebel  <- CHECK
+[gag:choke] verb · C1
+  gloss: to choke or feel you are going to vomit
+  definition: to feel unable to breathe and as if you might vomit
+  example: The smell was so awful that she started to gag.
+  tr: öğürmek
+  de: würgen  <- CHECK
+
+## WORD: gaiety
+[gaiety:cheerfulness] noun · B2
+  gloss: a feeling or state of happiness and cheerfulness
+  definition: a feeling of being happy and full of life
+  example: The room was filled with gaiety after the good news.
+  tr: neşe   | alternatives: şenlik
+  de: Fröhlichkeit   | alternatives: Heiterkeit  <- CHECK
+
+## WORD: gain
+[gain:obtain] verb · B1
+  gloss: to get or acquire something useful or wanted
+  definition: to get something useful or wanted
+  example: She hopes to gain new skills at her job.
+  tr: kazanmak   | alternatives: elde etmek
+  de: erwerben   | alternatives: gewinnen  <- CHECK
+[gain:increase] verb · B1
+  gloss: to become greater in amount, level, or strength
+  definition: to become larger in amount, level, or strength
+  example: The house has gained in value over the last ten years.
+  tr: artmak   | alternatives: çoğalmak
+  de: steigen   | alternatives: zunehmen / wachsen  <- CHECK
+[gain:increase_amount] noun · B1
+  gloss: an increase in amount, level, or strength
+  definition: a rise in how much or how strong something is
+  example: The company reported a small gain in sales this year.
+  tr: artış   | alternatives: yükseliş
+  de: Zunahme   | alternatives: Zuwachs / Anstieg  <- CHECK
+[gain:benefit] noun · B1
+  gloss: money or another advantage gained from an activity
+  definition: a benefit or profit that you get from doing something
+  example: The main gain from the project was better teamwork.
+  tr: kazanç   | alternatives: fayda / getiri
+  de: Vorteil   | alternatives: Gewinn / Nutzen  <- CHECK
+
+## WORD: galaxy
+[galaxy:star_system] noun · B2
+  gloss: a very large group of stars in space
+  definition: a huge group of stars, gas, and dust held together in space
+  example: Scientists used a powerful telescope to study the distant galaxy.
+  tr: galaksi   | alternatives: gökada
+  de: Galaxie   | alternatives: Sternsystem  <- CHECK
+
+## WORD: gall
+[gall:impudence] noun · C1
+  gloss: rude or shocking boldness; shameless behaviour
+  definition: rude confidence that makes someone act without shame
+  example: He had the gall to ask for more money.
+  tr: cüret   | alternatives: arsızlık / yüzsüzlük
+  de: Dreistigkeit   | alternatives: Frechheit / Unverschämtheit  <- CHECK
+
+## WORD: gallery
+[gallery:art_gallery] noun · A2
+  gloss: a room or building where works of art are displayed
+  definition: a place where people go to look at paintings and other art
+  example: The gallery is open late on Fridays.
+  tr: galeri   | alternatives: sanat galerisi
+  de: Galerie   | alternatives: Kunstgalerie  <- CHECK
+[gallery:upper_theatre_seating] noun · B1
+  gloss: an upper level of seats in a theatre or large hall
+  definition: the upper level of seats in a theater or large hall
+  example: Our seats were in the gallery, high above the stage.
+  tr: balkon   | alternatives: üst kat
+  de: Rang   | alternatives: Galerie  <- CHECK
+
+## WORD: gallon
+[gallon:unit_of_volume] noun · B1
+  gloss: a unit for measuring liquid, about 4.5 litres in the UK
+  definition: a unit for measuring liquid, about 3.8 liters in the US
+  example: We bought a gallon of milk for the whole family.
+  tr: galon
+  de: Gallone  <- CHECK
+
+## WORD: gamble
+[gamble:bet_money] verb · B1
+  gloss: to risk money or something valuable on an uncertain result
+  definition: to risk money by choosing who will win a game or event
+  example: He gambled ten dollars on the final match.
+  tr: bahse girmek   | alternatives: kumar oynamak
+  de: wetten   | alternatives: setzen  <- CHECK
+[gamble:risky_action] verb · B2
+  gloss: a risky action done hoping for a good result
+  definition: to take a big risk hoping things will turn out well
+  example: She decided to gamble on a new career at forty.
+  tr: risk almak   | alternatives: riske girmek
+  de: riskieren   | alternatives: wagen  <- CHECK
+[gamble:bet] noun · B1
+  gloss: an act of betting money on a result
+  definition: an act of risking money on the result of a game or event
+  example: His gamble on the final score won him fifty dollars.
+  tr: bahis
+  de: Wette  <- CHECK
+[gamble:risky_attempt] noun · B2
+  gloss: a risky action or decision with an uncertain outcome
+  definition: a risky choice that may succeed or fail
+  example: Quitting her job to start a café was a gamble.
+  tr: risk   | alternatives: riskli girişim
+  de: Risiko   | alternatives: Wagnis  <- CHECK
+
+## WORD: gambling
+[gambling:betting_money] noun · B2
+  gloss: the activity of risking money on games or races
+  definition: the activity of risking money on the result of a game or race
+  example: He lost his savings through gambling.
+  tr: kumar   | alternatives: bahis
+  de: Glücksspiel  <- CHECK
+
+## WORD: game
+[game:activity_with_rules] noun · A1
+  gloss: an activity with rules that people play for fun or competition
+  definition: an activity with rules that people do for fun
+  example: The children played a fun game in the park.
+  tr: oyun
+  de: Spiel  <- CHECK
+[game:sports_match] noun · A2
+  gloss: a single sports match or competition
+  definition: a single sports match or competition
+  example: Our team won the game by two goals.
+  tr: maç   | alternatives: karşılaşma
+  de: Spiel   | alternatives: Wettkampf  <- CHECK
+
+## WORD: gang
+[gang:criminal_group] noun · B2
+  gloss: an organized group of criminals
+  definition: an organized group of people who commit crimes together
+  example: Police arrested members of a gang involved in robberies.
+  tr: çete
+  de: Bande   | alternatives: Gang  <- CHECK
+[gang:group_of_people] noun · B2
+  gloss: a group of young people or friends who go around together
+  definition: a group of young people who often spend time together
+  example: The gang met at the park after school.
+  tr: arkadaş grubu   | alternatives: grup
+  de: Clique   | alternatives: Gruppe  <- CHECK
+
+## WORD: gangster
+[gangster:gang_member] noun · B2
+  gloss: a member of a criminal gang
+  definition: a person who belongs to an organized group that commits crimes
+  example: The gangster was arrested after the police found stolen goods.
+  tr: çete üyesi   | alternatives: gangster
+  de: Gangster  <- CHECK
+
+## WORD: gap
+[gap:space_between] noun · B1
+  gloss: an empty space between two things or in a surface
+  definition: an empty space between two things or in a surface
+  example: There is a small gap between the door and the floor.
+  tr: boşluk   | alternatives: aralık
+  de: Spalt   | alternatives: Lücke  <- CHECK
+[gap:difference] noun · B2
+  gloss: a difference or lack of balance between two things
+  definition: a difference or lack of balance between two things
+  example: There is a growing gap between the rich and the poor.
+  tr: fark   | alternatives: uçurum / eşitsizlik
+  de: Unterschied   | alternatives: Kluft / Gefälle  <- CHECK
+[gap:period_of_time] noun · B1
+  gloss: a period of time when something is missing or absent
+  definition: a time when something does not happen or is not available
+  example: There was a long gap between the two concerts.
+  tr: ara   | alternatives: boşluk
+  de: Pause   | alternatives: Lücke  <- CHECK
+
+## WORD: garage
+[garage:building_for_cars] noun · A2
+  gloss: a building where you keep a car
+  definition: a building where you keep a car
+  example: He parked his car in the garage and closed the door.
+  tr: garaj
+  de: Garage  <- CHECK
+[garage:repair_shop] noun · A2
+  gloss: a place where cars are repaired or sold
+  definition: a place where workers fix cars or sell them
+  example: We took the car to the garage after the engine stopped.
+  tr: oto tamircisi   | alternatives: tamirci
+  de: Werkstatt   | alternatives: Autowerkstatt  <- CHECK
+
+## WORD: garbage
+[garbage:waste_material] noun · A1
+  gloss: waste material that people throw away
+  definition: things people no longer want and put in a bin
+  example: Please take the garbage out after dinner.
+  tr: çöp   | alternatives: atık
+  de: Müll   | alternatives: Abfall  <- CHECK
+[garbage:nonsense] noun · B1
+  gloss: something that is stupid or not true
+  definition: ideas or statements that are foolish or completely untrue
+  example: He said the report was garbage and walked away.
+  tr: saçmalık   | alternatives: zırva
+  de: Unsinn   | alternatives: Quatsch / Blödsinn  <- CHECK
+
+## WORD: garden
+[garden:outdoor_plot] noun · A1
+  gloss: an area of land where flowers or vegetables are grown
+  definition: an outdoor area where people grow flowers or vegetables
+  example: We planted tomatoes in the garden this spring.
+  tr: bahçe
+  de: Garten  <- CHECK
+
+## WORD: gardener
+[gardener:person_who_grows_plants] noun · A2
+  gloss: a person who takes care of a garden
+  definition: a person who looks after plants in an outdoor area
+  example: The gardener comes every Friday to cut the grass.
+  tr: bahçıvan
+  de: Gärtner  <- CHECK
+
+## WORD: gardening
+[gardening:activity_of_growing_plants] noun · B1
+  gloss: the activity of growing and caring for plants
+  definition: the activity of planting and looking after flowers, vegetables, or other plants
+  example: Gardening is my favorite way to relax on weekends.
+  tr: bahçecilik   | alternatives: bahçıvanlık / bahçe işleri
+  de: Gärtnern   | alternatives: Gartenarbeit  <- CHECK
+
+## WORD: garlic
+[garlic:bulb_plant] noun · A2
+  gloss: a strong-smelling plant bulb used to flavour food
+  definition: a small white bulb with a strong smell, used in cooking
+  example: Add some garlic to the sauce for a stronger taste.
+  tr: sarımsak
+  de: Knoblauch  <- CHECK
+
+## WORD: garment
+[garment:piece_of_clothing] noun · B1
+  gloss: a piece of clothing, such as a shirt or dress
+  definition: an item that someone wears on their body
+  example: She packed several garments for her trip.
+  tr: giysi   | alternatives: kıyafet
+  de: Kleidungsstück  <- CHECK
+
+## WORD: gas
+[gas:gas] noun · A2
+  gloss: a substance like air that spreads to fill its space
+  definition: a substance with no fixed shape that spreads through available space
+  example: The balloon slowly filled with gas during the experiment.
+  tr: gaz
+  de: Gas  <- CHECK
+
+## WORD: gasoline
+[gasoline:gasoline_fuel] noun · A2
+  gloss: a liquid fuel used in cars and other engines
+  definition: a liquid that makes cars and engines run
+  example: We stopped at the station to buy gasoline for the car.
+  tr: benzin
+  de: Benzin  <- CHECK
+
+## WORD: gasp
+[gasp:sudden_intake_of_breath] noun · B2
+  gloss: a sudden audible breath drawn in from surprise, pain, or difficulty
+  definition: a sudden loud breath taken in because of surprise or shock
+  example: She gave a loud gasp when she saw the huge spider.
+  tr: nefesini içine çekme
+  de: Aufkeuchen   | alternatives: Keuchen  <- CHECK
+
+## WORD: gate
+[gate:entrance_barrier] noun · A2
+  gloss: a door or barrier in a fence or wall
+  definition: a door in a fence or wall that can open and close
+  example: Please close the gate so the dog cannot run out.
+  tr: kapı   | alternatives: bahçe kapısı / geçit
+  de: Tor   | alternatives: Pforte  <- CHECK
+[gate:airport_boarding] noun · A2
+  gloss: the area where passengers board a plane
+  definition: the place at an airport where you get on a plane
+  example: Our flight leaves from gate twelve in ten minutes.
+  tr: kapı
+  de: Gate  <- CHECK
+
+## WORD: gateway
+[gateway:entrance_opening] noun · B2
+  gloss: an opening with a gate that you go through
+  definition: a passage in a wall or fence, usually closed by a movable barrier
+  example: We entered the garden through the stone gateway.
+  tr: kapı   | alternatives: giriş kapısı / geçit
+  de: Tor  <- CHECK
+[gateway:means_of_access] noun · B2
+  gloss: a way of reaching or getting into something
+  definition: a way of reaching or getting into something
+  example: Learning English can be a gateway to better job opportunities.
+  tr: kapı   | alternatives: geçit
+  de: Zugang   | alternatives: Weg / Einstieg  <- CHECK
+
+## WORD: gather
+[gather:come_together] verb · A2
+  gloss: to come together or bring people together in one place
+  definition: to meet in one place, or bring people there
+  example: Families gather in the park for the summer concert.
+  tr: toplanmak   | alternatives: bir araya gelmek
+  de: sich versammeln   | alternatives: versammeln / zusammenkommen  <- CHECK
+[gather:collect_things] verb · A2
+  gloss: to collect things or bring them together in one place
+  definition: to bring things together in one place
+  example: She gathered all the papers and put them in a box.
+  tr: toplamak   | alternatives: bir araya getirmek
+  de: sammeln   | alternatives: zusammenbringen / zusammentragen  <- CHECK
+[gather:infer] verb · B2
+  gloss: to understand or conclude something from what you know
+  definition: to form an opinion based on information you have
+  example: From the figures, we can gather that sales fell.
+  tr: anlamak   | alternatives: çıkarmak / sonucuna varmak
+  de: schließen   | alternatives: folgern / entnehmen  <- CHECK
+
+## WORD: gathering
+[gathering:social_meeting] noun · B1
+  gloss: an event or group of people who have come together
+  definition: a meeting of people who come together for a shared reason
+  example: There was a small family gathering at our house last Sunday.
+  tr: toplantı   | alternatives: buluşma
+  de: Treffen   | alternatives: Zusammenkunft / Versammlung  <- CHECK
+[gathering:collecting] noun · B2
+  gloss: the act of collecting things together over time
+  definition: the process of bringing items together gradually
+  example: The gathering of old photographs took several months.
+  tr: toplama
+  de: Sammeln   | alternatives: Sammlung  <- CHECK
+
+## WORD: gaudy
+[gaudy:tastelessly_showy] adjective · B2
+  gloss: too brightly colored or decorated in a showy, tasteless way
+  definition: too brightly colored or decorated in a showy, tasteless way
+  example: She wore a gaudy dress covered in shiny gold flowers.
+  tr: cafcaflı   | alternatives: zevksiz / rüküş
+  de: kitschig   | alternatives: grell / geschmacklos / schrill  <- CHECK
+
+## WORD: gauge
+[gauge:measuring_instrument] noun · B2
+  gloss: a device used to measure the amount, level, or size of something
+  definition: a device that shows the amount or level of something
+  example: The gauge on the dashboard showed the tire pressure was low.
+  tr: ölçüm cihazı   | alternatives: ölçü aleti / gösterge
+  de: Messgerät   | alternatives: Anzeige  <- CHECK
+[gauge:sign_of_level] noun · B2
+  gloss: something that helps you judge a situation or someone's feelings
+  definition: a sign that helps you understand a situation or how someone feels
+  example: Her smile was a good gauge of how the interview went.
+  tr: gösterge   | alternatives: ölçüt / belirti
+  de: Indikator   | alternatives: Maßstab / Anzeichen  <- CHECK
+
+## WORD: gay
+[gay:homosexual] adjective · B1
+  gloss: attracted to people of the same sex
+  definition: attracted to people of the same sex
+  example: He told his family that he is gay.
+  tr: eşcinsel
+  de: schwul   | alternatives: homosexuell  <- CHECK
+
+## WORD: gaze
+[gaze:steady_look] noun · B2
+  gloss: a long steady look at someone or something
+  definition: a long, steady look at someone or something
+  example: She fixed her gaze on the painting for several minutes.
+  tr: bakış
+  de: Blick  <- CHECK
+
+## WORD: gazelle
+[gazelle:antelope_animal] noun · C1
+  gloss: a small graceful antelope that runs fast
+  definition: a slender wild animal with long legs and curved horns
+  example: We watched a gazelle leap across the open grassland.
+  tr: ceylan
+  de: Gazelle  <- CHECK
+
+## WORD: gear
+[gear:equipment] noun · B2
+  gloss: tools, clothing, or other things needed for an activity
+  definition: the things you need for a particular activity or job
+  example: We packed all our climbing gear before leaving for the mountains.
+  tr: ekipman   | alternatives: malzeme / donanım
+  de: Ausrüstung   | alternatives: Ausrüstungsgegenstände  <- CHECK
+[gear:machine_gear] noun · B2
+  gloss: a machine part or system that transfers motion or changes speed
+  definition: a wheel with teeth that turns another wheel in a machine
+  example: The mechanic replaced a worn gear in the engine.
+  tr: dişli
+  de: Zahnrad   | alternatives: Getriebe  <- CHECK
+
+## WORD: gee
+[gee:surprise_exclamation] interjection · B1
+  gloss: used to show surprise or enthusiasm
+  definition: used to show you are surprised or excited
+  example: Gee, that was a really great movie!
+  tr: vay   | alternatives: vay canına
+  de: Mensch!  <- CHECK
+
+## WORD: gel
+[gel:thick_gel_substance] noun · B1
+  gloss: a thick, smooth substance used on hair, skin, or in food
+  definition: a thick, smooth substance put on hair or skin, or used in food
+  example: He put some gel on his hair before the party.
+  tr: jel
+  de: Gel  <- CHECK
+[gel:take_shape] verb · B2
+  gloss: to develop into a clear, successful, or unified form
+  definition: to gradually become clear and work well as a group or plan
+  example: After a few meetings, our ideas finally gelled.
+  tr: şekillenmek   | alternatives: oturmak / bütünleşmek
+  de: Gestalt annehmen   | alternatives: Form annehmen / sich formen  <- CHECK
+
+## WORD: gem
+[gem:precious_stone] noun · B1
+  gloss: a precious stone, especially one cut and used in jewellery
+  definition: a valuable stone that is cut and used in jewelry
+  example: She wore a small gem on a silver chain.
+  tr: değerli taş   | alternatives: mücevher / kıymetli taş
+  de: Edelstein   | alternatives: Juwel  <- CHECK
+[gem:something_special] noun · B2
+  gloss: a person or thing that is especially good, valuable, or pleasing
+  definition: a person or thing that is especially good or valuable
+  example: Her new assistant is a real gem who solves every problem.
+  tr: hazine   | alternatives: cevher / mücevher
+  de: Schatz   | alternatives: Juwel / Perle  <- CHECK
+
+## WORD: gender
+[gender:social_category] noun · A2
+  gloss: whether someone is male, female, or another identity
+  definition: a person's identity as male, female, or something else
+  example: Please include your gender on the form if you wish.
+  tr: cinsiyet
+  de: Geschlecht  <- CHECK
+
+## WORD: gene
+[gene:hereditary_unit] noun · B1
+  gloss: a unit in cells that passes features from parents to children
+  definition: a part of a cell that passes features from parents to children
+  example: Scientists found a gene that decides a person's eye color.
+  tr: gen
+  de: Gen  <- CHECK
+
+## WORD: general
+[general:not_specific] adjective · B1
+  gloss: not detailed or specific; relating to the whole rather than details
+  definition: about the whole subject, not particular parts or exact details
+  example: Could you give me a general idea of the plan?
+  tr: genel
+  de: allgemein   | alternatives: grob / ungefähr  <- CHECK
+[general:military_rank] noun · B1
+  gloss: a very high-ranking officer in the army
+  definition: a senior army officer who commands many soldiers
+  example: The general met the troops before they left camp.
+  tr: general
+  de: General  <- CHECK
+
+## WORD: generalization
+[generalization:general_statement] noun · B2
+  gloss: a general statement based on a few cases, not details
+  definition: a broad statement drawn from only a few examples
+  example: That generalization about young people is not supported by the facts.
+  tr: genelleme
+  de: Verallgemeinerung  <- CHECK
+
+## WORD: generalize
+[generalize:form_general_rule] verb · B2
+  gloss: to make a general statement from particular facts
+  definition: to make a rule about many cases based on a few facts
+  example: It is risky to generalize from such a small study.
+  tr: genellemek   | alternatives: genelleme yapmak
+  de: verallgemeinern  <- CHECK
+
+## WORD: generally
+[generally:usually] adverb · B1
+  gloss: in most cases; usually
+  definition: in most situations or cases, but not always
+  example: I generally get up early on weekdays.
+  tr: genellikle   | alternatives: çoğunlukla
+  de: meistens   | alternatives: normalerweise / in der Regel / gewöhnlich  <- CHECK
+[generally:broadly] adverb · B1
+  gloss: in a general way, without details
+  definition: in a way that covers the main points, not small details
+  example: The book generally covers the history of the island.
+  tr: genel olarak
+  de: allgemein   | alternatives: im Allgemeinen  <- CHECK
+
+## WORD: generate
+[generate:produce_create] verb · B1
+  gloss: to produce or create something
+  definition: to make something such as electricity, heat, or ideas
+  example: This small turbine can generate enough power for the cabin.
+  tr: üretmek   | alternatives: oluşturmak / meydana getirmek
+  de: erzeugen   | alternatives: produzieren  <- CHECK
+[generate:cause_arise] verb · B2
+  gloss: to cause something to exist or happen
+  definition: to make something start to exist or happen
+  example: The new factory will generate many jobs for local people.
+  tr: yaratmak   | alternatives: oluşturmak / meydana getirmek
+  de: schaffen   | alternatives: erzeugen / hervorbringen  <- CHECK
+
+## WORD: generation
+[generation:people_of_same_age] noun · A2
+  gloss: all the people born around the same time
+  definition: all the people born around the same time
+  example: My grandmother's generation grew up without smartphones.
+  tr: kuşak   | alternatives: nesil
+  de: Generation  <- CHECK
+[generation:producing_energy] noun · B2
+  gloss: the production of electricity, heat or power
+  definition: the process of making electricity, heat or power
+  example: Solar panels are used for the generation of clean electricity.
+  tr: üretim
+  de: Erzeugung   | alternatives: Produktion  <- CHECK
+
+## WORD: generator
+[generator:machine_producing_power] noun · B2
+  gloss: a machine that produces electricity or another form of power
+  definition: a machine that makes electricity or another kind of power
+  example: When the storm cut the power, we started the generator.
+  tr: jeneratör
+  de: Generator  <- CHECK
+[generator:thing_that_produces] noun · C1
+  gloss: a person or thing that produces or creates something
+  definition: a person or thing that makes or creates something
+  example: Her ideas were the main generator of new projects.
+  tr: üretici   | alternatives: kaynak / yaratıcı
+  de: Erzeuger   | alternatives: Quelle / Urheber  <- CHECK
+
+## WORD: generic
+[generic:general_not_specific] adjective · C1
+  gloss: relating to a whole class rather than a particular person or thing
+  definition: describing a whole group rather than one particular member
+  example: The report gives only a generic description of the problem.
+  tr: genel
+  de: allgemein   | alternatives: generisch  <- CHECK
+[generic:unbranded_product] noun · B2
+  gloss: a product, especially a medicine, sold without a specific brand name
+  definition: a product sold without a company name, often a medicine
+  example: The pharmacist offered a generic because it cost less.
+  tr: jenerik ilaç   | alternatives: jenerik / markasız ürün
+  de: Generikum  <- CHECK
+
+## WORD: generosity
+[generosity:willingness_to_give] noun · B2
+  gloss: the quality of being willing to give money, help, or time
+  definition: the quality of being willing to give money, help, or time
+  example: Her generosity helped many poor families in our town.
+  tr: cömertlik   | alternatives: eli açıklık
+  de: Großzügigkeit   | alternatives: Freigebigkeit  <- CHECK
+
+## WORD: generous
+[generous:willing_to_give] adjective · B1
+  gloss: willing to give money, help, or time to others
+  definition: willing to give money, help, or time to other people
+  example: My generous neighbor gave me a ride to work.
+  tr: cömert
+  de: großzügig  <- CHECK
+[generous:large_amount] adjective · B2
+  gloss: larger or more plentiful than usual
+  definition: larger in amount or size than is usual
+  example: She added a generous layer of cheese to the pie.
+  tr: bol
+  de: reichlich   | alternatives: großzügig  <- CHECK
+
+## WORD: generously
+[generously:in_large_amounts] adverb · B2
+  gloss: in a large or plentiful amount; more than usual or expected
+  definition: in large amounts, often more than is usual or needed
+  example: She poured the sauce generously over the whole plate of pasta.
+  tr: bolca   | alternatives: bol bol / cömertçe
+  de: reichlich   | alternatives: großzügig  <- CHECK
+[generously:giving_freely] adverb · B2
+  gloss: in a kind, willing way that freely gives or shares
+  definition: in a kind way that gives freely and willingly
+  example: She generously shared her lunch with the new student.
+  tr: cömertçe
+  de: großzügig   | alternatives: freigebig  <- CHECK
+
+## WORD: genetic
+[genetic:relating_to_genes] adjective · B1
+  gloss: relating to genes or features passed from parents to children
+  definition: relating to features passed from parents to their children
+  example: The doctor said my illness is genetic and runs in families.
+  tr: genetik   | alternatives: kalıtsal
+  de: genetisch  <- CHECK
+
+## WORD: genetically
+[genetically:by_genes] adverb · B1
+  gloss: in a way that relates to genes or heredity
+  definition: in a way related to traits passed from parents to children
+  example: The two plants are genetically very similar.
+  tr: genetik olarak
+  de: genetisch  <- CHECK
+
+## WORD: genetics
+[genetics:study_of_heredity] noun · B1
+  gloss: the scientific study of genes and how characteristics pass from parents to children
+  definition: the science that studies how family traits pass from parents to children
+  example: She chose genetics because she enjoys working in a science lab.
+  tr: genetik
+  de: Genetik  <- CHECK
+[genetics:hereditary_features] noun · B2
+  gloss: the features or genes a living thing inherits from its parents
+  definition: the qualities a living thing gets from its parents
+  example: His genetics may explain his unusually curly hair.
+  tr: genetik
+  de: Erbgut   | alternatives: genetische Veranlagung  <- CHECK
+
+## WORD: genius
+[genius:exceptional_ability] noun · B2
+  gloss: exceptional natural ability or intelligence
+  definition: a very high level of natural skill or intelligence
+  example: Her genius for solving puzzles helped the team finish early.
+  tr: deha   | alternatives: dahilik / üstün yetenek
+  de: Begabung   | alternatives: Genie / Talent  <- CHECK
+
+## WORD: genocide
+[genocide:genocide] noun · C1
+  gloss: the deliberate destruction of a national, ethnic, racial, or religious group
+  definition: the planned destruction of people because of their shared national, ethnic, racial, or religious identity
+  example: The museum opened a new exhibit about genocide last year.
+  tr: soykırım
+  de: Völkermord   | alternatives: Genozid  <- CHECK
+
+## WORD: genome
+[genome:complete_genetic_material] noun · C1
+  gloss: the complete set of genes in a living thing
+  definition: all the hereditary information in a living thing's cells
+  example: Scientists have mapped the complete genome of the honeybee.
+  tr: genom
+  de: Genom  <- CHECK
+
+## WORD: genre
+[genre:artistic_category] noun · B2
+  gloss: a category of art, music, film, or writing with shared features
+  definition: a type of art, music, or writing with shared features
+  example: My favorite genre of film is science fiction.
+  tr: tür   | alternatives: tarz
+  de: Genre   | alternatives: Gattung  <- CHECK
+
+## WORD: gentle
+[gentle:kind_considerate] adjective · A2
+  gloss: kind, calm, and careful not to upset or hurt others
+  definition: kind and careful with other people's feelings
+  example: He was gentle with his younger brother after the mistake.
+  tr: nazik   | alternatives: yumuşak
+  de: rücksichtsvoll   | alternatives: sanft / behutsam / einfühlsam  <- CHECK
+[gentle:mild_soft] adjective · A2
+  gloss: not strong, rough, or severe; soft and gradual
+  definition: not strong, rough, or sudden; soft and calm
+  example: She gave the baby a gentle kiss on the head.
+  tr: yumuşak   | alternatives: hafif / nazik
+  de: sanft   | alternatives: zart / mild  <- CHECK
+
+## WORD: gentleman
+[gentleman:polite_man] noun · B1
+  gloss: a polite, well-mannered man
+  definition: a man who behaves with respect and good manners
+  example: The gentleman held the door open for everyone.
+  tr: beyefendi
+  de: Gentleman  <- CHECK
+[gentleman:formal_address] noun · B2
+  gloss: polite word used to address or talk about a man
+  definition: a polite, formal way to speak to or about a man
+  example: This gentleman would like to speak to the manager.
+  tr: beyefendi
+  de: Herr  <- CHECK
+
+## WORD: gently
+[gently:in_soft_way] adverb · B2
+  gloss: in a soft, careful, or mild way
+  definition: in a soft, careful, or mild way
+  example: She closed the door gently so as not to wake the baby.
+  tr: usulca   | alternatives: yavaşça / nazikçe
+  de: sanft   | alternatives: vorsichtig / behutsam  <- CHECK
+[gently:kindly] adverb · B2
+  gloss: in a kind, caring, or tender way
+  definition: in a caring way that shows concern for another person
+  example: She gently reassured the nervous child before the test.
+  tr: nazikçe   | alternatives: şefkatle
+  de: liebevoll   | alternatives: zärtlich / sanft  <- CHECK
+
+## WORD: genuine
+[genuine:real_not_fake] adjective · B2
+  gloss: real and not fake or artificial
+  definition: real and not a copy or a fake
+  example: The dealer promised that the painting was genuine.
+  tr: gerçek   | alternatives: hakiki / sahici
+  de: echt   | alternatives: original  <- CHECK
+[genuine:sincere] adjective · B2
+  gloss: honest and sincere in feelings or intentions
+  definition: honest and sincere in what you feel or intend
+  example: Her smile seemed genuine, so I trusted her at once.
+  tr: samimi   | alternatives: içten
+  de: aufrichtig   | alternatives: ehrlich / echt  <- CHECK
+
+## WORD: genuinely
+[genuinely:truly_sincerely] adverb · B2
+  gloss: in a sincere, honest way; not pretending
+  definition: in a way that is honest and comes from real feelings
+  example: She genuinely thanked everyone after the event.
+  tr: içtenlikle   | alternatives: samimiyetle / gerçekten
+  de: aufrichtig   | alternatives: ehrlich  <- CHECK
+
+## WORD: genus
+[genus:biological_genus] noun · C1
+  gloss: a scientific group of closely related species
+  definition: a scientific category containing several closely related kinds of living things
+  example: The genus includes several species found only on this island.
+  tr: cins
+  de: Gattung  <- CHECK
+
+## WORD: geographic
+[geographic:related_to_geography] adjective · B2
+  gloss: relating to the physical features, location, or distribution of places
+  definition: relating to the land, position, or spread of places
+  example: The report compares geographic patterns across the two regions.
+  tr: coğrafi
+  de: geografisch   | alternatives: geographisch  <- CHECK
+
+## WORD: geographical
+[geographical:relating_to_geography] adjective · B1
+  gloss: relating to the earth, its physical features, or places
+  definition: relating to the Earth's land, water, climate, and places
+  example: We studied the geographical features before planning our hike.
+  tr: coğrafi
+  de: geografisch  <- CHECK
+
+## WORD: geography
+[geography:study_of_earth] noun · B1
+  gloss: the study of Earth’s places, environments, and how people live in them
+  definition: the study of places, land, weather, and how people live
+  example: We used a map during our geography lesson yesterday.
+  tr: coğrafya
+  de: Erdkunde   | alternatives: Geografie  <- CHECK
+
+## WORD: geological
+[geological:relating_to_geology] adjective · C1
+  gloss: relating to the study of Earth's structure, materials, and history
+  definition: connected with the rocks, landforms, and past development of the Earth
+  example: The team prepared a geological report before drilling began.
+  tr: jeolojik
+  de: geologisch  <- CHECK
+
+## WORD: geology
+[geology:study_of_earth] noun · B1
+  gloss: the scientific study of Earth, including its rocks, structure, and history
+  definition: the science that examines rocks and how our planet formed and changed
+  example: She chose geology because she enjoys working outdoors.
+  tr: jeoloji
+  de: Geologie  <- CHECK
+[geology:geological_features] noun · B2
+  gloss: the rocks and structure of a particular area
+  definition: the rocks and physical structure of a particular area of land
+  example: The geology of this valley includes layers of volcanic rock.
+  tr: jeolojik yapı   | alternatives: jeoloji
+  de: Geologie  <- CHECK
+
+## WORD: geometry
+[geometry:geometry_as_mathematics] noun · C1
+  gloss: the branch of mathematics dealing with shapes, sizes, and their properties
+  definition: the area of mathematics about lines, angles, shapes and their measurements
+  example: She studied geometry to understand the properties of triangles and circles.
+  tr: geometri
+  de: Geometrie  <- CHECK
+[geometry:shape_arrangement] noun · C1
+  gloss: the shape and arrangement of the parts of something
+  definition: the shape and arrangement of the parts of a thing
+  example: The geometry of the garden makes it feel larger than it is.
+  tr: biçim
+  de: Form   | alternatives: Anordnung / Gestaltung  <- CHECK
+
+## WORD: germ
+[germ:microorganism] noun · B2
+  gloss: a very small living thing that can cause disease
+  definition: a tiny living thing that can make people or animals ill
+  example: Wash your hands to remove germs before eating.
+  tr: mikrop   | alternatives: mikroorganizma
+  de: Keim   | alternatives: Krankheitserreger  <- CHECK
+[germ:beginning] noun · C1
+  gloss: the earliest stage or beginning of an idea or development
+  definition: the earliest stage from which something bigger can develop
+  example: The germ of her novel began as a short dream.
+  tr: tohum   | alternatives: çekirdek / başlangıç
+  de: Keim   | alternatives: Ansatz  <- CHECK
+
+## WORD: gesture
+[gesture:body_movement] noun · B1
+  gloss: a hand or body movement that communicates an idea or feeling
+  definition: a movement of your hands or body used to show what you mean or feel
+  example: She made a small gesture toward the empty chair.
+  tr: jest   | alternatives: hareket / işaret
+  de: Geste  <- CHECK
+
+## WORD: get
+[get:receive_obtain] verb · A1
+  gloss: to receive or obtain something
+  definition: to receive or obtain something
+  example: I got a letter from my friend today.
+  tr: almak   | alternatives: edinmek
+  de: bekommen   | alternatives: erhalten / kriegen  <- CHECK
+[get:become] verb · A2
+  gloss: to become or start to be in a state
+  definition: to start to be in a different condition or way
+  example: It gets cold here after sunset.
+  tr: olmak
+  de: werden  <- CHECK
+[get:arrive_reach] verb · A2
+  gloss: to arrive at or reach a place
+  definition: to arrive at or reach a place
+  example: We got to the station just before the train left.
+  tr: varmak   | alternatives: ulaşmak
+  de: ankommen   | alternatives: erreichen  <- CHECK
+[get:understand] verb · A2
+  gloss: to understand something
+  definition: to know what someone means or how something works
+  example: I didn't get the joke until she explained it.
+  tr: anlamak   | alternatives: kavramak
+  de: verstehen  <- CHECK
+
+## WORD: getaway
+[getaway:escape_act] noun · B2
+  gloss: an act of escaping from a place or situation
+  definition: an act of escaping from a place or situation
+  example: The thieves made a quick getaway before the police arrived.
+  tr: kaçış   | alternatives: kaçma
+  de: Flucht   | alternatives: Entkommen  <- CHECK
+[getaway:short_holiday] noun · B2
+  gloss: a short holiday away from home
+  definition: a brief trip taken to relax somewhere away from home
+  example: We booked a quiet cabin for a weekend getaway.
+  tr: kısa tatil   | alternatives: kaçamak
+  de: Kurzurlaub   | alternatives: Auszeit  <- CHECK
+
+## WORD: ghetto
+[ghetto:segregated_area] noun · B2
+  gloss: an area where a minority group lives, often separated from the wider community
+  definition: an area where a minority group lives, apart from the wider community
+  example: Many immigrant families settled in the ghetto on the city's edge.
+  tr: getto
+  de: Ghetto  <- CHECK
+
+## WORD: ghost
+[ghost:spirit_of_dead] noun · A1
+  gloss: the spirit of a dead person that appears to the living
+  definition: a spirit of a dead person that people sometimes see
+  example: She says she saw a ghost in the old house.
+  tr: hayalet   | alternatives: ruh
+  de: Geist   | alternatives: Gespenst  <- CHECK
+
+## WORD: giant
+[giant:very_large] adjective · B1
+  gloss: extremely large in size or amount
+  definition: extremely big in size or amount
+  example: They ordered a giant pizza for the whole team.
+  tr: kocaman   | alternatives: devasa / dev / çok büyük
+  de: riesig   | alternatives: gigantisch  <- CHECK
+
+## WORD: gift
+[gift:present] noun · A1
+  gloss: something you give to someone as a present
+  definition: something you give someone, often on a special day
+  example: She opened her gift after dinner.
+  tr: hediye   | alternatives: armağan
+  de: Geschenk  <- CHECK
+[gift:natural_talent] noun · B1
+  gloss: a natural ability or talent for something
+  definition: a special ability to do something well without being taught
+  example: Her gift for music helped the band sound wonderful.
+  tr: yetenek   | alternatives: kabiliyet
+  de: Begabung   | alternatives: Talent  <- CHECK
+
+## WORD: gifted
+[gifted:talented] adjective · B1
+  gloss: having a natural ability to do something well
+  definition: naturally able to do something very well
+  example: The gifted pianist played at the school concert.
+  tr: yetenekli   | alternatives: kabiliyetli
+  de: begabt   | alternatives: talentiert  <- CHECK
+
+## WORD: gigantic
+[gigantic:extremely_large] adjective · B1
+  gloss: extremely large in size or amount
+  definition: extremely big in size or amount
+  example: A gigantic wave crashed against the small boat.
+  tr: devasa   | alternatives: kocaman / çok büyük
+  de: riesig   | alternatives: gigantisch / gewaltig  <- CHECK
+
+## WORD: giggle
+[giggle:light_laugh] noun · B1
+  gloss: a small, light laugh
+  definition: a small, quiet laugh that shows you are amused
+  example: She let out a giggle when she saw the funny photo.
+  tr: kıkırdama
+  de: Kichern   | alternatives: Lachen  <- CHECK
+
+## WORD: gin
+[gin:alcoholic_spirit] noun · B1
+  gloss: a strong clear alcoholic drink flavoured with juniper berries
+  definition: a strong, clear alcoholic drink with a sharp, herbal taste
+  example: She ordered gin with tonic water at the bar.
+  tr: cin
+  de: Gin  <- CHECK
+
+## WORD: ginger
+[ginger:spice_root] noun · B1
+  gloss: a spicy root used in cooking and baking
+  definition: a spicy root used to add flavor to food and drinks
+  example: She adds fresh ginger to the soup for extra flavor.
+  tr: zencefil
+  de: Ingwer  <- CHECK
+[ginger:reddish_hair_color] noun · B1
+  gloss: a reddish-orange colour of hair
+  definition: a reddish-orange shade found in some people's hair
+  example: She dyed her hair ginger for the party.
+  tr: kızıl
+  de: Rot   | alternatives: rotblond / Kupferrot  <- CHECK
+
+## WORD: giraffe
+[giraffe:tall_african_animal] noun · A1
+  gloss: a tall African animal with a very long neck
+  definition: a very tall animal from Africa with a long neck
+  example: The giraffe ate leaves from the top of the tree.
+  tr: zürafa
+  de: Giraffe  <- CHECK
+
+## WORD: girl
+[girl:female_child] noun · A1
+  gloss: a female child or young woman
+  definition: a female child or a young woman
+  example: The girl next door plays football every afternoon.
+  tr: kız
+  de: Mädchen  <- CHECK
+
+## WORD: girlfriend
+[girlfriend:romantic_partner] noun · A1
+  gloss: a woman or girl someone is in a romantic relationship with
+  definition: a woman you have a romantic relationship with
+  example: He bought flowers for his girlfriend on her birthday.
+  tr: kız arkadaş
+  de: Freundin   | alternatives: Partnerin  <- CHECK
+[girlfriend:female_friend] noun · B1
+  gloss: a female friend, especially a girl or young woman
+  definition: a female friend, especially a young one
+  example: I met three girlfriends from my old school for coffee yesterday.
+  tr: kız arkadaş
+  de: Freundin  <- CHECK
+
+## WORD: give
+[give:hand_over] verb · A1
+  gloss: to hand something to someone
+  definition: to put something into another person's hand
+  example: Please give me the keys before you leave.
+  tr: vermek
+  de: geben   | alternatives: übergeben / reichen  <- CHECK
+[give:provide] verb · A2
+  gloss: to provide or supply something to someone
+  definition: to let someone have something they need or want
+  example: The teacher gave us more time to finish the test.
+  tr: vermek   | alternatives: sunmak / sağlamak
+  de: geben  <- CHECK
+[give:perform] verb · B1
+  gloss: to perform or present something to an audience
+  definition: to present a show, speech, or performance for people to watch or hear
+  example: Our class will give a concert at the school next week.
+  tr: vermek   | alternatives: sunmak / sergilemek
+  de: geben   | alternatives: aufführen  <- CHECK
+
+## WORD: giveaway
+[giveaway:accidental_revelation] noun · B2
+  gloss: something that accidentally reveals a secret or truth
+  definition: something that accidentally shows a secret or hidden truth
+  example: His nervous laugh was a giveaway that he knew the truth.
+  tr: ele veren şey   | alternatives: açık verme
+  de: verräterisches Zeichen   | alternatives: Indiz  <- CHECK
+[giveaway:free_item] noun · B2
+  gloss: something given away free, often as a promotion
+  definition: a free item offered by a company to attract customers
+  example: The store offered a small giveaway with every purchase.
+  tr: promosyon ürünü   | alternatives: promosyon
+  de: Werbegeschenk  <- CHECK
+
+## WORD: given
+[given:specified] adjective · A2
+  gloss: already stated or decided; fixed in advance
+  definition: already decided or stated, not chosen by you
+  example: We must finish the work by the given date.
+  tr: belirtilen   | alternatives: verilen
+  de: vorgegeben   | alternatives: festgelegt  <- CHECK
+
+## WORD: glacier
+[glacier:ice_mass] noun · B2
+  gloss: a large mass of ice that moves slowly down a mountain
+  definition: a huge body of ice that slowly moves down a mountain
+  example: We watched the glacier from a safe distance during our hike.
+  tr: buzul
+  de: Gletscher  <- CHECK
+
+## WORD: glad
+[glad:pleased] adjective · A1
+  gloss: happy or pleased about something
+  definition: feeling happy about something that happened
+  example: I am glad you came to my party.
+  tr: memnun   | alternatives: sevinçli / mutlu
+  de: froh   | alternatives: erfreut / glücklich  <- CHECK
+[glad:willing] adjective · A2
+  gloss: willing and happy to do something
+  definition: willing and happy to do something
+  example: I am glad to help you with your homework.
+  tr: memnun
+  de: gern bereit   | alternatives: bereit  <- CHECK
+
+## WORD: gladly
+[gladly:willingly] adverb · B1
+  gloss: in a happy, willing way; without being forced
+  definition: in a happy way because you choose to do something
+  example: She gladly helped her neighbor carry the boxes.
+  tr: memnuniyetle   | alternatives: seve seve
+  de: gern   | alternatives: gerne / bereitwillig  <- CHECK
+
+## WORD: glamorous
+[glamorous:glamorous_attractive_stylish] adjective · B2
+  gloss: attractive and exciting, associated with wealth, beauty, or fame
+  definition: attractive and exciting in a way linked with wealth or fame
+  example: She wore a glamorous dress to the awards dinner.
+  tr: göz alıcı   | alternatives: çekici
+  de: glamourös   | alternatives: elegant  <- CHECK
+
+## WORD: glance
+[glance:look_quickly] verb · B1
+  gloss: to look at something quickly and briefly
+  definition: to look at something for a very short time
+  example: She glanced at her watch and hurried to the door.
+  tr: göz atmak   | alternatives: bakmak
+  de: blicken   | alternatives: einen Blick werfen  <- CHECK
+[glance:quick_look] noun · B1
+  gloss: a quick, brief look at something
+  definition: a quick, short look at someone or something
+  example: She gave the letter a quick glance before leaving.
+  tr: bakış   | alternatives: göz atma
+  de: Blick   | alternatives: kurzer Blick  <- CHECK
+
+## WORD: gland
+[gland:body_organ] noun · C1
+  gloss: an organ in the body that produces a substance
+  definition: an organ that makes and releases a substance in the body
+  example: The doctor said a small gland controls his energy levels.
+  tr: bez   | alternatives: salgı bezi
+  de: Drüse  <- CHECK
+
+## WORD: glare
+[glare:angry_stare] noun · B2
+  gloss: an angry or fierce look at someone
+  definition: an angry, fierce look directed at someone
+  example: She gave him a glare and walked out of the room.
+  tr: sert bakış   | alternatives: ters bakış / öfkeli bakış
+  de: finsterer Blick   | alternatives: böser Blick  <- CHECK
+[glare:harsh_light] noun · B2
+  gloss: strong, unpleasant light that hurts the eyes
+  definition: strong, unpleasant light that hurts your eyes
+  example: The glare of the sun made it hard to drive.
+  tr: göz kamaştırıcı ışık   | alternatives: parlaklık
+  de: Blendung   | alternatives: grelles Licht  <- CHECK
+
+## WORD: glass
+[glass:drinking_vessel] noun · A1
+  gloss: a container you drink from, usually made of glass
+  definition: a container you drink from, often clear and open at the top
+  example: She poured water into a glass and drank it.
+  tr: bardak
+  de: Glas  <- CHECK
+[glass:transparent_material] noun · A1
+  gloss: a hard transparent material used for windows and bottles
+  definition: a hard clear material used to make windows and bottles
+  example: The window is made of glass, so light comes in.
+  tr: cam
+  de: Glas  <- CHECK
+
+## WORD: glasses
+[glasses:eyewear] noun · A1
+  gloss: lenses in frames worn to help you see clearly
+  definition: things you wear over your eyes to help you see
+  example: I cannot read the small words without my glasses.
+  tr: gözlük
+  de: Brille  <- CHECK
+
+## WORD: gleam
+[gleam:soft_light] noun · B2
+  gloss: a small, faint light or reflection
+  definition: a small, faint light or reflection
+  example: We noticed a gleam on the lake at dusk.
+  tr: parıltı
+  de: Schimmer   | alternatives: Glanz  <- CHECK
+[gleam:brief_expression] noun · B2
+  gloss: a brief sign of feeling visible in someone's eyes
+  definition: a brief look in someone's eyes that shows how they feel
+  example: There was a gleam in his eyes as he opened the gift.
+  tr: parıltı   | alternatives: pırıltı
+  de: Funkeln   | alternatives: Glanz  <- CHECK
+
+## WORD: glee
+[glee:great_joy] noun · B2
+  gloss: a feeling of great happiness and excitement
+  definition: a feeling of great happiness and excitement
+  example: The children shouted with glee when the snow started falling.
+  tr: sevinç   | alternatives: neşe / coşku
+  de: Freude   | alternatives: Begeisterung / Jubel  <- CHECK
+
+## WORD: glide
+[glide:smooth_movement] noun · B1
+  gloss: a smooth, continuous movement without effort
+  definition: a smooth, easy movement that seems to need no effort
+  example: The dancer crossed the stage with a graceful glide.
+  tr: süzülüş   | alternatives: süzülme / kayma
+  de: Gleiten   | alternatives: Gleitbewegung  <- CHECK
+
+## WORD: glimpse
+[glimpse:brief_view] noun · B1
+  gloss: a quick, incomplete look at someone or something
+  definition: a very short look at someone or something
+  example: We caught a glimpse of the fox before it disappeared.
+  tr: kısa bakış   | alternatives: bakış / göz ucuyla görme
+  de: Blick   | alternatives: Anblick / flüchtiger Blick  <- CHECK
+[glimpse:small_idea] noun · B1
+  gloss: a short experience that shows what something is like
+  definition: a brief experience that gives you a little understanding of something
+  example: Working in the café gave me a glimpse of restaurant life.
+  tr: fikir   | alternatives: izlenim
+  de: Einblick   | alternatives: Eindruck  <- CHECK
+
+## WORD: glint
+[glint:flash_of_light] noun · B1
+  gloss: a brief flash of light reflected off a surface
+  definition: a brief, bright light reflected from a smooth surface
+  example: A glint of sunlight appeared on the lake.
+  tr: parıltı
+  de: Lichtreflex   | alternatives: Aufblitzen / Glitzern  <- CHECK
+
+## WORD: glitter
+[glitter:sparkling_light] noun · B2
+  gloss: a bright, sparkling light or appearance
+  definition: a bright, sparkling appearance that catches the eye
+  example: The glitter of the chandelier caught everyone's attention.
+  tr: parıltı   | alternatives: pırıltı / ışıltı
+  de: Funkeln   | alternatives: Glitzern / Schimmer  <- CHECK
+[glitter:shine_sparkle] verb · B2
+  gloss: to shine with small bright flashes of light
+  definition: to give off tiny, bright flashes of light
+  example: The stars glittered above the quiet lake.
+  tr: parıldamak   | alternatives: pırıldamak / ışıldamak
+  de: funkeln   | alternatives: glitzern  <- CHECK
+[glitter:decorative_sparkles] noun · B1
+  gloss: tiny shiny pieces used for decoration
+  definition: very small shiny pieces used to make things look bright and pretty
+  example: She covered the card with glitter and tiny stars.
+  tr: sim
+  de: Glitzer  <- CHECK
+
+## WORD: global
+[global:worldwide] adjective · B1
+  gloss: relating to the whole world; happening everywhere
+  definition: relating to the whole world
+  example: Climate change is a global problem that affects everyone.
+  tr: küresel   | alternatives: dünya çapında
+  de: global   | alternatives: weltweit  <- CHECK
+
+## WORD: globally
+[globally:worldwide] adverb · B2
+  gloss: in or affecting all parts of the world
+  definition: in or affecting every part of the world
+  example: The company sells its products globally through many websites.
+  tr: dünya çapında   | alternatives: küresel olarak
+  de: weltweit   | alternatives: global  <- CHECK
+
+## WORD: globe
+[globe:world_earth] noun · A2
+  gloss: the world; the planet we live on
+  definition: the planet we live on; the world
+  example: People from all over the globe speak different languages.
+  tr: dünya
+  de: Erde   | alternatives: Welt  <- CHECK
+[globe:world_sphere] noun · A2
+  gloss: a spherical model of Earth, showing its countries and oceans
+  definition: a round model of the Earth with countries and oceans
+  example: The teacher pointed to Africa on the globe.
+  tr: yer küresi   | alternatives: küre
+  de: Globus  <- CHECK
+
+## WORD: gloomy
+[gloomy:dark_dim] adjective · B2
+  gloss: dark or badly lit, especially of a place
+  definition: with little or no light, making it hard to see
+  example: The cellar was so gloomy that we could barely see.
+  tr: karanlık   | alternatives: loş
+  de: schummrig   | alternatives: düster / dunkel / finster  <- CHECK
+[gloomy:sad_depressed] adjective · B2
+  gloss: feeling sad and without hope
+  definition: feeling sad and without hope
+  example: After losing the match, he felt gloomy for days.
+  tr: üzgün   | alternatives: kederli
+  de: bedrückt   | alternatives: niedergeschlagen  <- CHECK
+[gloomy:pessimistic] adjective · B2
+  gloss: suggesting that things will be bad
+  definition: showing that someone expects a situation to turn out badly
+  example: The forecast gave a gloomy picture of next year's economy.
+  tr: karamsar   | alternatives: kötümser
+  de: düster   | alternatives: pessimistisch  <- CHECK
+
+## WORD: glorify
+[glorify:praise_highly] verb · B2
+  gloss: to praise someone or something greatly, often publicly
+  definition: to praise someone or something greatly, often in public
+  example: The speech glorified the brave soldiers who fought for freedom.
+  tr: yüceltmek   | alternatives: övmek
+  de: verherrlichen   | alternatives: preisen / rühmen  <- CHECK
+[glorify:make_seem_better] verb · B2
+  gloss: to present something as better or more admirable than it really is
+  definition: to present something as more impressive or worthwhile than it really is
+  example: Some ads glorify expensive lifestyles that most people cannot afford.
+  tr: yüceltmek
+  de: verherrlichen   | alternatives: idealisieren  <- CHECK
+
+## WORD: glorious
+[glorious:wonderful] adjective · B1
+  gloss: extremely good, beautiful, or enjoyable
+  definition: very beautiful, enjoyable, or impressive
+  example: We had a glorious day at the beach together.
+  tr: harika   | alternatives: muhteşem
+  de: herrlich   | alternatives: wunderbar / großartig  <- CHECK
+[glorious:deserving_praise] adjective · B2
+  gloss: deserving great praise or honour
+  definition: worthy of great respect and admiration for excellent actions
+  example: The soldiers returned home after a glorious victory.
+  tr: şanlı   | alternatives: şerefli / övgüye değer
+  de: ruhmreich   | alternatives: ehrenvoll / glorreich  <- CHECK
+
+## WORD: glory
+[glory:praise_honour] noun · B1
+  gloss: great praise, honour and admiration, often earned through achievement
+  definition: great praise and respect earned by doing something important
+  example: The team won great glory by beating the champions.
+  tr: şan   | alternatives: şeref
+  de: Ruhm   | alternatives: Ehre  <- CHECK
+[glory:splendor] noun · B2
+  gloss: impressive beauty or magnificence
+  definition: impressive beauty that makes something seem grand
+  example: We watched the mountains in all their glory at sunrise.
+  tr: görkem   | alternatives: ihtişam
+  de: Pracht   | alternatives: Herrlichkeit / Glanz  <- CHECK
+
+## WORD: glove
+[glove:hand_covering] noun · A2
+  gloss: a piece of clothing that covers your hand
+  definition: a piece of clothing that covers your hand
+  example: She wore a warm glove on each hand in winter.
+  tr: eldiven
+  de: Handschuh  <- CHECK
+
+## WORD: glow
+[glow:soft_light] noun · B2
+  gloss: a steady soft light coming from something
+  definition: a soft steady light coming from something
+  example: The glow of the candles filled the small room.
+  tr: ışık   | alternatives: parıltı / ışıltı
+  de: Schein   | alternatives: Leuchten  <- CHECK
+[glow:healthy_appearance] noun · B2
+  gloss: a healthy warm colour or brightness of the skin
+  definition: a warm, healthy look on someone's skin, especially the face
+  example: After weeks outdoors, his face had a healthy glow.
+  tr: ışıltı   | alternatives: canlılık / parlaklık
+  de: Frische   | alternatives: Ausstrahlung  <- CHECK
+[glow:warm_pleasure] noun · B2
+  gloss: a warm feeling of happiness or pride
+  definition: a warm feeling of happiness or pride
+  example: She felt a glow of pride after finishing the race.
+  tr: sevinç   | alternatives: mutluluk / gurur
+  de: Glücksgefühl   | alternatives: Freude / Stolz  <- CHECK
+
+## WORD: glue
+[glue:adhesive_substance] noun · A2
+  gloss: a sticky substance used to join things together
+  definition: a sticky liquid used to make things stay together
+  example: Use some glue to fix the broken cup.
+  tr: yapıştırıcı   | alternatives: tutkal
+  de: Klebstoff   | alternatives: Kleber / Leim  <- CHECK
+[glue:stick_with_adhesive] verb · B1
+  gloss: to join things together using a sticky substance
+  definition: to fix two things together with a sticky substance
+  example: She glued the broken handle back onto the cup.
+  tr: yapıştırmak
+  de: kleben  <- CHECK
+
+## WORD: go
+[go:move_travel] verb · A1
+  gloss: to move or travel from one place to another
+  definition: to travel from one place to another
+  example: We go to school by bus every morning.
+  tr: gitmek
+  de: gehen   | alternatives: fahren  <- CHECK
+[go:leave_depart] verb · A2
+  gloss: to leave a place or a person
+  definition: to stop staying in a place or being with someone
+  example: Please go now; the shop is closing.
+  tr: ayrılmak   | alternatives: gitmek
+  de: gehen   | alternatives: weggehen  <- CHECK
+[go:happen_proceed] verb · B1
+  gloss: to happen or develop in a particular way
+  definition: to happen or develop in a certain way
+  example: The meeting went well, so we finished early.
+  tr: geçmek   | alternatives: gitmek
+  de: verlaufen   | alternatives: laufen / gehen  <- CHECK
+[go:attempt_try] noun · B1
+  gloss: an attempt to do something
+  definition: an attempt to do something
+  example: She had a go at fixing the broken chair.
+  tr: deneme   | alternatives: girişim / teşebbüs
+  de: Versuch   | alternatives: Anlauf  <- CHECK
+
+## WORD: goal
+[goal:aim_target] noun · A1
+  gloss: something you want to achieve; an aim or target
+  definition: something you want to do or achieve
+  example: Our goal is to finish the work by Friday.
+  tr: hedef   | alternatives: amaç / gaye
+  de: Ziel  <- CHECK
+[goal:sports_score] noun · A1
+  gloss: a point scored in games like football or hockey
+  definition: a point scored in games like football or hockey
+  example: He kicked the ball into the net for a goal.
+  tr: gol
+  de: Tor   | alternatives: Treffer  <- CHECK
+
+## WORD: goalkeeper
+[goalkeeper:sports_player] noun · B1
+  gloss: the player who stops the ball from entering the goal
+  definition: the player on a team who guards the net during a game
+  example: Our goalkeeper made three great saves during the match.
+  tr: kaleci
+  de: Torwart   | alternatives: Torhüter / Keeper  <- CHECK
+
+## WORD: goat
+[goat:animal] noun · A2
+  gloss: a farm animal with horns that gives milk
+  definition: a farm animal with horns that people also keep for milk
+  example: The goat ate leaves beside the fence.
+  tr: keçi
+  de: Ziege  <- CHECK
+
+## WORD: god
+[god:deity] noun · B2
+  gloss: a being or spirit that is worshipped as having power
+  definition: a powerful spirit that people worship and pray to
+  example: The ancient Greeks believed in many gods who lived on Olympus.
+  tr: tanrı   | alternatives: ilah
+  de: Gott   | alternatives: Gottheit  <- CHECK
+[god:supreme_being] noun · B2
+  gloss: the single supreme being in religions like Christianity
+  definition: the single all-powerful being worshipped in some religions
+  example: Many people believe that God created the universe.
+  tr: Tanrı   | alternatives: Allah
+  de: Gott  <- CHECK
+
+## WORD: goddess
+[goddess:female_deity] noun · B1
+  gloss: a female god in a religion or myth
+  definition: a female being worshipped in a religion or story
+  example: The ancient Greeks built a temple to the goddess.
+  tr: tanrıça
+  de: Göttin  <- CHECK
+[goddess:adored_woman] noun · B2
+  gloss: a woman who is greatly admired or loved
+  definition: a woman greatly admired or loved by many people
+  example: Fans treated the singer like a goddess wherever she went.
+  tr: tanrıça
+  de: Göttin  <- CHECK
+
+## WORD: godly
+[godly:devout] adjective · B2
+  gloss: showing deep respect for God and living a good religious life
+  definition: deeply religious and living in a good, moral way
+  example: She lived a godly life, helping the poor and praying daily.
+  tr: dindar
+  de: fromm   | alternatives: gottesfürchtig  <- CHECK
+
+## WORD: gold
+[gold:precious_metal] noun · A2
+  gloss: a valuable yellow metal used for jewellery and coins
+  definition: a valuable yellow metal used to make jewelry and coins
+  example: She wore her gold necklace to the wedding.
+  tr: altın
+  de: Gold  <- CHECK
+[gold:made_of_gold] adjective · A1
+  gloss: made of or looking like the yellow metal gold
+  definition: made of the yellow metal or having its color or appearance
+  example: She wore a gold ring on her finger.
+  tr: altın
+  de: golden   | alternatives: aus Gold  <- CHECK
+
+## WORD: golden
+[golden:gold_coloured] adjective · A2
+  gloss: having the yellow or yellow-brown color of gold
+  definition: having a warm, shiny yellow-brown color
+  example: She wore a golden scarf to the winter party.
+  tr: altın rengi   | alternatives: altın
+  de: golden   | alternatives: goldfarben  <- CHECK
+
+## WORD: golf
+[golf:sport_game] noun · A2
+  gloss: a game in which players hit a small ball into holes
+  definition: a game where players use clubs to hit a ball into holes
+  example: We played golf at the course on Saturday.
+  tr: golf
+  de: Golf  <- CHECK
+
+## WORD: golfer
+[golfer:person_who_plays_golf] noun · B1
+  gloss: a person who plays the sport of golf
+  definition: a person who hits a small ball toward holes using special clubs
+  example: The golfer practiced her swing before the weekend tournament.
+  tr: golfçü   | alternatives: golf oyuncusu
+  de: Golfspieler   | alternatives: Golfer  <- CHECK
+
+## WORD: good
+[good:positive_quality] adjective · A1
+  gloss: having desirable quality, behavior, or results
+  definition: having qualities that people like or that make something work well
+  example: The soup tastes good, so I had another bowl.
+  tr: iyi   | alternatives: güzel
+  de: gut  <- CHECK
+[good:benefit] noun · B2
+  gloss: something helpful or useful, or an advantage
+  definition: something that helps people or improves a situation
+  example: The new bus service has done a lot of good.
+  tr: fayda   | alternatives: yarar
+  de: Gutes   | alternatives: Nutzen / Vorteil  <- CHECK
+
+## WORD: goodbye
+[goodbye:farewell] interjection · A1
+  gloss: said when you leave or end a conversation
+  definition: something you say when you leave someone or finish talking
+  example: She waved and said goodbye before getting on the bus.
+  tr: hoşça kal   | alternatives: güle güle
+  de: Tschüss   | alternatives: auf Wiedersehen  <- CHECK
+[goodbye:act_of_leaving] noun · A2
+  gloss: an occasion of saying farewell when someone leaves
+  definition: an occasion when you say farewell to someone who is leaving
+  example: We said our goodbyes at the airport before her flight.
+  tr: veda   | alternatives: vedalaşma
+  de: Abschied   | alternatives: Verabschiedung  <- CHECK
+
+## WORD: goodness
+[goodness:quality_of_being_good] noun · B2
+  gloss: the quality of being good, kind, or morally right
+  definition: the quality of behaving kindly and choosing what is morally right
+  example: Her goodness was clear when she stayed to help.
+  tr: iyilik
+  de: Güte  <- CHECK
+[goodness:exclamation_surprise] interjection · B1
+  gloss: used to express surprise or strong feeling
+  definition: an expression used when something surprises or strongly affects you
+  example: Goodness, I didn't expect the train to be this late!
+  tr: aman   | alternatives: vay canına
+  de: Mensch   | alternatives: Meine Güte  <- CHECK
+
+## WORD: goods
+[goods:merchandise] noun · B1
+  gloss: things made or grown to be sold
+  definition: things made or grown for people to buy
+  example: The shop receives new goods every Monday morning.
+  tr: mal   | alternatives: ürünler / emtia
+  de: Waren   | alternatives: Ware / Güter  <- CHECK
+
+## WORD: goodwill
+[goodwill:kindness_friendly_feeling] noun · B2
+  gloss: kind, friendly feelings towards other people
+  definition: a positive feeling of care and respect for other people
+  example: The agreement helped build goodwill between the two teams.
+  tr: iyi niyet
+  de: Wohlwollen   | alternatives: Sympathie  <- CHECK
+
+## WORD: goose
+[goose:bird] noun · A2
+  gloss: a large water bird with a long neck
+  definition: a large bird with a long neck that often lives near water
+  example: A goose crossed the path while we walked by the lake.
+  tr: kaz
+  de: Gans  <- CHECK
+[goose:meat] noun · B1
+  gloss: the meat of this bird eaten as food
+  definition: the meat of a large water bird with a long neck, eaten as food
+  example: We had roast goose with apples for dinner on Sunday.
+  tr: kaz eti
+  de: Gänsefleisch   | alternatives: Gans  <- CHECK
+
+## WORD: gorge
+[gorge:narrow_valley] noun · B2
+  gloss: a deep narrow valley with steep rocky sides
+  definition: a long, narrow area of land between high, steep rock walls
+  example: We stopped to photograph the river flowing through the gorge.
+  tr: boğaz   | alternatives: kanyon
+  de: Schlucht  <- CHECK
+
+## WORD: gorgeous
+[gorgeous:very_beautiful] adjective · B1
+  gloss: extremely beautiful or attractive
+  definition: extremely beautiful or attractive to look at
+  example: She wore a gorgeous red dress to the party.
+  tr: muhteşem   | alternatives: göz alıcı / çok güzel
+  de: wunderschön   | alternatives: umwerfend  <- CHECK
+[gorgeous:very_pleasant] adjective · B1
+  gloss: extremely pleasant or enjoyable
+  definition: extremely pleasant or enjoyable
+  example: We had a gorgeous day at the beach yesterday.
+  tr: harika   | alternatives: muhteşem
+  de: wunderbar   | alternatives: wunderschön / herrlich  <- CHECK
+
+## WORD: gorilla
+[gorilla:gorilla_ape] noun · B1
+  gloss: a very large African ape with black fur and no tail
+  definition: a very large black African ape with no tail
+  example: The gorilla sat quietly and ate leaves in the forest.
+  tr: goril
+  de: Gorilla  <- CHECK
+
+## WORD: gossip
+[gossip:idle_talk] noun · B1
+  gloss: informal talk about other people's private lives, often unkind
+  definition: informal conversation about other people's private lives, often in an unkind way
+  example: There was a lot of gossip at lunch today.
+  tr: dedikodu
+  de: Klatsch   | alternatives: Tratsch  <- CHECK
+[gossip:spread_rumors] verb · B2
+  gloss: to talk about other people's private lives
+  definition: to talk about other people's private lives, often unkindly
+  example: The neighbors gossip about the new family on our street.
+  tr: dedikodu yapmak
+  de: tratschen   | alternatives: klatschen  <- CHECK
+[gossip:person_who_talks] noun · B2
+  gloss: a person who often talks about others' private lives
+  definition: a person who often discusses other people's private matters
+  example: She is a gossip, so I never share personal news with her.
+  tr: dedikoducu
+  de: Klatschbase   | alternatives: Klatschtante / Tratschtante  <- CHECK
+
+## WORD: govern
+[govern:rule_country] verb · B1
+  gloss: to control and run a country or state
+  definition: to lead a country and make decisions about how it is run
+  example: The elected party will govern for four years.
+  tr: yönetmek   | alternatives: hüküm sürmek
+  de: regieren  <- CHECK
+[govern:control_influence] verb · B2
+  gloss: to control or strongly influence something
+  definition: to control or strongly influence how something happens or develops
+  example: Strong emotions often govern the choices we make.
+  tr: yönlendirmek   | alternatives: belirlemek / etkilemek
+  de: bestimmen   | alternatives: beeinflussen  <- CHECK
+
+## WORD: governance
+[governance:governing_process] noun · C1
+  gloss: the process of directing and controlling a country, organization, or system
+  definition: the process of guiding and overseeing a country, group, or system
+  example: The report examines governance during the country's economic crisis.
+  tr: yönetim   | alternatives: idare / yönetişim
+  de: Führung   | alternatives: Steuerung  <- CHECK
+[governance:system_of_rules] noun · C1
+  gloss: the rules and structures by which an organization is controlled
+  definition: the rules and structures that control how an organization is run
+  example: The board promised to improve governance after the financial scandal.
+  tr: yönetişim
+  de: Unternehmensführung   | alternatives: Governance  <- CHECK
+
+## WORD: government
+[government:ruling_body] noun · A2
+  gloss: the group or authority that governs a country or area
+  definition: the group of people who rule a country
+  example: The government promised to build more schools this year.
+  tr: hükümet   | alternatives: yönetim
+  de: Regierung   | alternatives: Staatsführung  <- CHECK
+[government:governance] noun · B2
+  gloss: the system or process of governing a country or area
+  definition: the way a country is run and decisions are made
+  example: Good government requires clear rules and public trust.
+  tr: yönetim   | alternatives: idare
+  de: Regierung   | alternatives: Staatsführung  <- CHECK
+
+## WORD: governmental
+[governmental:relating_to_government] adjective · B2
+  gloss: relating to or belonging to a government
+  definition: connected with the people and offices that run a country
+  example: The report compares governmental policies in three neighboring countries.
+  tr: hükümet   | alternatives: hükümetle ilgili / hükümete ait / devletle ilgili
+  de: staatlich  <- CHECK
+
+## WORD: governor
+[governor:state_governor] noun · B1
+  gloss: an elected or appointed leader of a state or region
+  definition: a person chosen to lead a state or region
+  example: The governor visited our town to open the new school.
+  tr: vali
+  de: Gouverneur  <- CHECK
+[governor:institution_governor] noun · B2
+  gloss: a member of a group that governs an institution
+  definition: a member of a group that controls a school, bank, or similar organization
+  example: The school governors met to discuss the new building plans.
+  tr: yönetim kurulu üyesi   | alternatives: kurul üyesi
+  de: Vorstandsmitglied   | alternatives: Mitglied des Leitungsgremiums  <- CHECK
+
+## WORD: gown
+[gown:formal_dress] noun · B1
+  gloss: a long formal dress worn on special occasions
+  definition: a long, formal dress worn for special events
+  example: She wore a beautiful silk gown to the awards ceremony.
+  tr: abiye   | alternatives: gece elbisesi
+  de: Abendkleid   | alternatives: Festkleid  <- CHECK
+[gown:hospital_garment] noun · B1
+  gloss: a loose garment worn by doctors or patients in hospital
+  definition: a loose piece of clothing worn by doctors or patients in a hospital
+  example: The doctor put on a clean gown before seeing the patient.
+  tr: önlük   | alternatives: hastane önlüğü
+  de: Kittel  <- CHECK
+[gown:academic_robe] noun · B1
+  gloss: a long loose robe worn at graduation ceremonies
+  definition: a long, loose piece of clothing worn by students at a graduation ceremony
+  example: She wore her gown proudly as she received her degree.
+  tr: cübbe   | alternatives: mezuniyet cübbesi / akademik cübbe
+  de: Talar   | alternatives: Akademikerrobe  <- CHECK
+
+## WORD: grab
+[grab:seize_suddenly] verb · B1
+  gloss: to take hold of something suddenly and roughly
+  definition: to take hold of something quickly and roughly
+  example: She grabbed my arm and pulled me away.
+  tr: kapmak   | alternatives: yakalamak / kavramak / tutmak
+  de: packen   | alternatives: greifen / ergreifen  <- CHECK
+[grab:attract_attention] verb · B2
+  gloss: to attract someone's attention or interest
+  definition: to make someone notice or feel interested in something
+  example: The bright poster grabbed my attention on the way home.
+  tr: dikkatini çekmek   | alternatives: çekmek
+  de: auf sich ziehen   | alternatives: fesseln  <- CHECK
+
+## WORD: grace
+[grace:elegance] noun · B2
+  gloss: beauty and ease in the way someone moves or behaves
+  definition: smooth, attractive ease in someone's movements or manner
+  example: Her grace on the dance floor impressed everyone.
+  tr: zarafet   | alternatives: incelik
+  de: Anmut   | alternatives: Eleganz  <- CHECK
+[grace:divine_favour] noun · B1
+  gloss: kindness or help believed to be given by God
+  definition: kindness or help that believers think God gives
+  example: They thanked God for His grace during the difficult year.
+  tr: lütuf
+  de: Gnade   | alternatives: Gunst  <- CHECK
+
+## WORD: graceful
+[graceful:elegant_movement] adjective · B1
+  gloss: moving in a smooth, attractive, elegant way
+  definition: moving in a smooth and attractive way
+  example: The dancer made a graceful turn and bowed to the crowd.
+  tr: zarif
+  de: anmutig   | alternatives: elegant / graziös  <- CHECK
+[graceful:polite_behavior] adjective · B2
+  gloss: polite and pleasant in a difficult situation
+  definition: polite and calm when dealing with a difficult situation
+  example: She was graceful when the customer complained about the delay.
+  tr: nazik   | alternatives: zarif
+  de: taktvoll   | alternatives: souverän  <- CHECK
+
+## WORD: gracefulness
+[gracefulness:elegant_movement] noun · B2
+  gloss: smooth, attractive way of moving or behaving
+  definition: a smooth and attractive way of moving or behaving
+  example: She danced with such gracefulness that everyone watched in silence.
+  tr: zarafet   | alternatives: incelik
+  de: Anmut   | alternatives: Grazie / Eleganz  <- CHECK
+
+## WORD: grade
+[grade:school_mark] noun · A1
+  gloss: a mark or score showing how well a student performed
+  definition: a mark showing how well a student did in a test
+  example: She got a good grade on her math test.
+  tr: not   | alternatives: puan
+  de: Note   | alternatives: Zensur  <- CHECK
+[grade:school_year] noun · A2
+  gloss: a class or year level in a school
+  definition: a level in school that students enter as they get older
+  example: My sister is in fifth grade this year.
+  tr: sınıf
+  de: Klasse   | alternatives: Klassenstufe  <- CHECK
+[grade:quality_level] noun · B1
+  gloss: a level or category of quality, rank, or importance
+  definition: a level showing how good or important something is
+  example: The shop sells tea in several grades.
+  tr: kalite   | alternatives: derece / sınıf
+  de: Qualitätsstufe   | alternatives: Güteklasse  <- CHECK
+[grade:evaluate_work] verb · B2
+  gloss: to judge or assign a score to someone's work
+  definition: to judge how good or correct a piece of work is
+  example: The teacher will grade our essays over the weekend.
+  tr: notlandırmak   | alternatives: not vermek / değerlendirmek
+  de: benoten   | alternatives: bewerten  <- CHECK
+
+## WORD: gradual
+[gradual:happening_slowly] adjective · B2
+  gloss: happening slowly over a long period of time
+  definition: happening slowly in small amounts over a long time
+  example: The patient made a gradual recovery after the operation.
+  tr: kademeli   | alternatives: aşamalı
+  de: allmählich   | alternatives: schrittweise  <- CHECK
+
+## WORD: gradually
+[gradually:slowly_over_time] adverb · A2
+  gloss: happening slowly over a period of time
+  definition: little by little as time passes
+  example: The sky gradually became darker as evening came.
+  tr: giderek   | alternatives: kademeli olarak / yavaş yavaş
+  de: allmählich   | alternatives: nach und nach / schrittweise  <- CHECK
+
+## WORD: graduate
+[graduate:complete_studies] verb · A2
+  gloss: to complete a course of study and receive a qualification
+  definition: to finish your studies and get a qualification
+  example: She will graduate from university next June.
+  tr: mezun olmak
+  de: abschließen   | alternatives: absolvieren  <- CHECK
+[graduate:degree_holder] noun · B1
+  gloss: a person who has completed a course of study, especially at university
+  definition: a person who has finished their studies at a school or university
+  example: She is a graduate of a famous university in London.
+  tr: mezun
+  de: Absolvent   | alternatives: Hochschulabsolvent  <- CHECK
+
+## WORD: graduation
+[graduation:completing_studies] noun · B1
+  gloss: the successful completion of a course of study
+  definition: the successful finishing of a course of study
+  example: After graduation, she found a job in another city.
+  tr: mezuniyet
+  de: Abschluss   | alternatives: Studienabschluss  <- CHECK
+[graduation:graduation_ceremony] noun · B1
+  gloss: a formal ceremony where students receive their degrees
+  definition: a formal event where students are given their university degrees
+  example: We took many photos after the graduation at the university.
+  tr: mezuniyet töreni   | alternatives: mezuniyet
+  de: Abschlussfeier   | alternatives: Graduierungsfeier  <- CHECK

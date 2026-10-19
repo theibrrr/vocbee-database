@@ -1,0 +1,2229 @@
+## WORD: delik
+[delik:hole_opening] noun · A1
+  gloss: an opening or gap in something
+  definition: bir şeyin içinden geçmeye yarayan boşluk
+  example: Top duvardaki delikten bahçeye çıktı.
+  en: hole   | alternatives: opening / gap
+  de: Loch  <- CHECK
+[delik:perforated] adjective · A2
+  gloss: having a hole or holes through it
+  definition: içinden geçilebilecek bir ya da daha fazla boşluğu olan
+  example: Eski çoraplarım delik olduğu için yenisini aldım.
+  en: holey   | alternatives: perforated
+  de: löchrig   | alternatives: durchlöchert  <- CHECK
+
+## WORD: delikanlı
+[delikanlı:young_man] noun · A2
+  gloss: a young man, especially a teenager or young adult
+  definition: genç yaşta olan erkek kişi
+  example: Delikanlı bisikletiyle her sabah okula gider.
+  en: young man   | alternatives: youth / lad
+  de: junger Mann   | alternatives: Junge / Jugendlicher  <- CHECK
+[delikanlı:honorable_person] adjective · B2
+  gloss: honest, decent and brave in character
+  definition: sözüne güvenilen, dürüst ve yürekli olan
+  example: Komşumuz çok delikanlı bir adamdır, herkese yardım eder.
+  en: honorable   | alternatives: decent / upright
+  de: anständig   | alternatives: ehrenhaft  <- CHECK
+
+## WORD: delil
+[delil:evidence_proof] noun · A2
+  gloss: something that shows or proves that something is true
+  definition: bir şeyin doğru olduğunu gösteren işaret veya belge
+  example: Polis, olay yerinde önemli bir delil buldu.
+  en: evidence   | alternatives: proof
+  de: Beweis   | alternatives: Beweismittel  <- CHECK
+
+## WORD: delirmek
+[delirmek:go_mad] verb · A2
+  gloss: to become mentally ill or lose one's mind
+  definition: akıl sağlığını yitirerek doğru düşünemez duruma gelmek
+  example: Yaşadığı olaylardan sonra delirdiğini düşündüler.
+  en: to go mad
+  de: verrückt werden   | alternatives: wahnsinnig werden  <- CHECK
+[delirmek:go_crazy_annoyed] verb · B1
+  gloss: to become very angry or frustrated
+  definition: çok sinirlenmek veya bunalmak
+  example: Bu gürültü yüzünden neredeyse delireceğim.
+  en: to go crazy   | alternatives: to go mad / to lose it
+  de: verrückt werden   | alternatives: ausrasten / die Nerven verlieren  <- CHECK
+
+## WORD: delmek
+[delmek:pierce_hole] verb · B1
+  gloss: to make a hole through something with a sharp tool
+  definition: sivri bir araçla bir şeyin içinden geçecek boşluk açmak
+  example: Usta, tahtayı matkapla deldi.
+  en: to drill   | alternatives: to pierce / to bore
+  de: durchbohren   | alternatives: bohren  <- CHECK
+
+## WORD: delta
+[delta:river_delta] noun · B2
+  gloss: low, often triangular land formed where a river meets a larger body of water
+  definition: bir akarsuyun deniz ya da göle döküldüğü yerde biriken alçak toprak parçası
+  example: Kuş gözlemcileri deltada birçok kuş türü gördü.
+  en: delta
+  de: Flussdelta   | alternatives: Delta  <- CHECK
+
+## WORD: dem
+[dem:tea_brew] noun · B2
+  gloss: tea's brewed strength or the infusion itself
+  definition: çay yapraklarının sıcak suda beklemesiyle oluşan koyu sıvı veya bu sıvının yoğunluğu
+  example: Bu çayın demi biraz hafif kalmış.
+  en: brew   | alternatives: strength / infusion
+  de: Aufguss   | alternatives: Teeaufguss  <- CHECK
+
+## WORD: demek
+[demek:say] verb · A1
+  gloss: to express something in words
+  definition: düşünceleri sözlerle anlatmak
+  example: Babam bana önemli bir şey dedi.
+  en: to say
+  de: sagen  <- CHECK
+[demek:mean] verb · A1
+  gloss: to have a particular meaning
+  definition: bir söz için belirli bir anlama gelmek
+  example: Bu kelime İngilizcede ne demek?
+  en: to mean
+  de: bedeuten  <- CHECK
+[demek:call_name] verb · A2
+  gloss: to refer to someone or something by a particular name
+  definition: bir kişiye veya şeye belirli bir ad vermek
+  example: Herkes ona kısaca Ali der.
+  en: to call   | alternatives: to name
+  de: nennen   | alternatives: heißen  <- CHECK
+[demek:that_is_to_say] adverb · B2
+  gloss: used to introduce an explanation or restatement
+  definition: söylenenden bir sonuç çıkarırken kullanılan söz, öyleyse
+  example: Otobüs gelmeyecek, demek başka bir yol bulmalıyız.
+  en: so   | alternatives: that means / then
+  de: das heißt   | alternatives: also  <- CHECK
+
+## WORD: demet
+[demet:bunch_bundle] noun · B1
+  gloss: a bunch or bundle of things tied or held together
+  definition: bir arada bağlanmış veya tutulmuş şeylerin topluluğu
+  example: Pazardan bir demet maydanoz aldım.
+  en: bunch   | alternatives: bundle
+  de: Bund   | alternatives: Bündel  <- CHECK
+
+## WORD: demeç
+[demeç:public_statement] noun · C1
+  gloss: a formal statement made publicly, especially to the press
+  definition: bir konuda yetkili kişinin basına yaptığı resmî açıklama
+  example: Bakan, gazetecilere kısa bir demeç verdi.
+  en: statement
+  de: Erklärung   | alternatives: Stellungnahme / Presseerklärung  <- CHECK
+
+## WORD: demin
+[demin:a_short_while_ago] adverb · A2
+  gloss: a short time ago, just now
+  definition: çok kısa bir süre önce
+  example: Demin burada bir kedi vardı.
+  en: just now   | alternatives: a moment ago
+  de: vorhin   | alternatives: gerade  <- CHECK
+
+## WORD: demir
+[demir:metal_iron] noun · B1
+  gloss: the strong grey metal used to make tools and buildings
+  definition: araç ve yapı yapımında kullanılan sert, gri renkli maden
+  example: Köprüyü sağlam demirden yapmışlar.
+  en: iron
+  de: Eisen  <- CHECK
+
+## WORD: demirlemek
+[demirlemek:moor_anchor] verb · C1
+  gloss: to secure a boat or ship with an anchor or ropes
+  definition: bir tekneyi kıyıda ya da açıkta sabit tutmak için halatla bağlamak veya çapa atmak
+  example: Kaptan, tekneyi gece boyunca koyda demirledi.
+  en: to moor   | alternatives: to anchor
+  de: festmachen   | alternatives: ankern / vertäuen  <- CHECK
+
+## WORD: demlemek
+[demlemek:brew_tea] verb · B1
+  gloss: to make tea or coffee by steeping or brewing it
+  definition: çay veya kahveyi sıcak suyla içmeye hazır hâle getirmek
+  example: Misafirler gelmeden önce çayı demledim.
+  en: to brew   | alternatives: to make
+  de: aufbrühen  <- CHECK
+
+## WORD: demlik
+[demlik:teapot] noun · A2
+  gloss: a container with a lid and spout used for brewing and serving tea
+  definition: çay yapmak için kullanılan, kapağı ve ağzı olan kap
+  example: Çay demlikte beş dakika beklesin, sonra içelim.
+  en: teapot
+  de: Teekanne  <- CHECK
+
+## WORD: demo
+[demo:demonstration_version] noun · B2
+  gloss: a sample or preliminary version used to show how something works
+  definition: bir şeyin nasıl çalıştığını göstermek için hazırlanan örnek sürüm
+  example: Yeni oyunun demosunu indirip hemen denedim.
+  en: demo   | alternatives: trial version
+  de: Demo   | alternatives: Demoversion  <- CHECK
+
+## WORD: demode
+[demode:out_of_fashion] adjective · B2
+  gloss: no longer fashionable or modern; old-fashioned
+  definition: artık yeni ve beğenilen tarzlara uygun olmayan
+  example: Bu ceket artık bana biraz demode geliyor.
+  en: old-fashioned   | alternatives: outdated
+  de: altmodisch  <- CHECK
+
+## WORD: demografik
+[demografik:population_related] adjective · C1
+  gloss: relating to the characteristics and statistics of a population
+  definition: bir toplumun nüfus yapısı ve sayılarıyla ilgili olan
+  example: Ülkenin demografik yapısı son yıllarda hızla değişiyor.
+  en: demographic
+  de: demografisch  <- CHECK
+
+## WORD: demokrasi
+[demokrasi:system_of_government] noun · B1
+  gloss: a system of government in which people elect their leaders
+  definition: halkın yöneticilerini seçimle belirlediği yönetim biçimi
+  example: Demokrasi sayesinde seçimde istediğimiz adaya oy verebiliriz.
+  en: democracy
+  de: Demokratie  <- CHECK
+
+## WORD: demokratik
+[demokratik:relating_to_democracy] adjective · B1
+  gloss: based on democracy or supporting democratic principles
+  definition: halkın seçimlerle yönetime katılmasına dayanan veya bunu destekleyen
+  example: Yeni kurallar daha demokratik bir ortam oluşturdu.
+  en: democratic
+  de: demokratisch  <- CHECK
+
+## WORD: denek
+[denek:test_subject] noun · B2
+  gloss: a person or animal used in a scientific experiment
+  definition: bilimsel bir araştırmada üzerinde işlem yapılan kişi veya hayvan
+  example: Araştırma için gönüllü bir denek arıyorlar.
+  en: test subject   | alternatives: subject / experimental subject
+  de: Versuchsperson   | alternatives: Testperson  <- CHECK
+
+## WORD: deneme
+[deneme:attempt] noun · B1
+  gloss: an effort to do or achieve something
+  definition: bir işi başarmak için gösterilen çaba
+  example: Dağa tırmanmak için ikinci denememiz başarılı oldu.
+  en: attempt   | alternatives: try
+  de: Versuch  <- CHECK
+[deneme:essay] noun · B1
+  gloss: a short piece of writing discussing a subject
+  definition: bir konuyu kişisel görüşlerle anlatan kısa yazı
+  example: Öğretmenimiz bu hafta bir deneme yazmamızı istedi.
+  en: essay
+  de: Aufsatz   | alternatives: Essay  <- CHECK
+[deneme:practice_test] noun · B1
+  gloss: an exam taken to prepare for a real exam
+  definition: gerçek sınava hazırlanmak için önceden çözülen sınav
+  example: Denemede matematik sorularını yetiştiremedim.
+  en: practice test   | alternatives: mock exam / practice exam
+  de: Probeklausur   | alternatives: Probetest  <- CHECK
+
+## WORD: denemek
+[denemek:try_attempt] verb · A2
+  gloss: to make an attempt to do something
+  definition: bir işi yapabilmek için çaba göstermek
+  example: Bu soruyu tek başıma deneyeceğim.
+  en: to try   | alternatives: to attempt
+  de: versuchen   | alternatives: probieren  <- CHECK
+[denemek:test_try_out] verb · A2
+  gloss: to test something to see if it works or suits
+  definition: bir şeyin işe yarayıp yaramadığını kontrol etmek
+  example: Yeni ayakkabıları mağazada denedim.
+  en: to try   | alternatives: to test
+  de: ausprobieren   | alternatives: testen / probieren  <- CHECK
+
+## WORD: denetim
+[denetim:official_inspection] noun · B1
+  gloss: official checking or supervision to ensure rules or standards are followed
+  definition: kurallara uyulup uyulmadığını görmek için yapılan resmi kontrol
+  example: Fabrikada yapılan denetim sabah erken başladı.
+  en: inspection
+  de: Kontrolle   | alternatives: Inspektion / Überprüfung  <- CHECK
+[denetim:financial_audit] noun · B2
+  gloss: an official examination of financial accounts
+  definition: bir kurumun gelir ve gider kayıtlarının doğru olup olmadığını resmî olarak inceleme
+  example: Şirketin yıllık denetimi gelecek hafta başlayacak.
+  en: audit
+  de: Prüfung   | alternatives: Revision  <- CHECK
+
+## WORD: denetlemek
+[denetlemek:inspect_check] verb · A2
+  gloss: to examine or oversee something to ensure it is correct or properly done
+  definition: bir işin doğru yapılıp yapılmadığını kontrol etmek
+  example: Öğretmen sınav kâğıtlarını dikkatle denetledi.
+  en: to check   | alternatives: to inspect
+  de: prüfen   | alternatives: kontrollieren / überprüfen  <- CHECK
+[denetlemek:audit_accounts] verb · C1
+  gloss: to officially examine financial accounts and records
+  definition: bir kurumun gelir ve gider belgelerini resmî olarak incelemek
+  example: Uzmanlar şirketin hesaplarını geçen ay denetledi.
+  en: to audit
+  de: prüfen   | alternatives: kontrollieren  <- CHECK
+
+## WORD: deney
+[deney:scientific_experiment] noun · B1
+  gloss: a scientific test done to discover or prove something
+  definition: bir düşüncenin doğru olup olmadığını anlamak için yapılan bilimsel çalışma
+  example: Öğrenciler laboratuvarda basit bir deney yaptı.
+  en: experiment
+  de: Experiment  <- CHECK
+
+## WORD: deneyim
+[deneyim:experience_knowledge] noun · A2
+  gloss: knowledge or skill gained from doing something over time
+  definition: bir işi uzun süre yaparak kazanılan bilgi veya beceri
+  example: Bu işte deneyim kazanmak istiyorum.
+  en: experience
+  de: Erfahrung  <- CHECK
+
+## WORD: denge
+[denge:balance_equilibrium] noun · B1
+  gloss: a steady state of equilibrium between opposing forces or elements
+  definition: karşıt güçlerin birbirini eşitlediği kararlı durum
+  example: İki taraf arasında hassas bir denge kuruldu.
+  en: balance   | alternatives: equilibrium
+  de: Gleichgewicht   | alternatives: Balance  <- CHECK
+[denge:harmony_proportion] noun · B2
+  gloss: a pleasing, proportionate arrangement of parts
+  definition: parçaların birbirine uygun ve güzel bir oran içinde bulunması
+  example: Odanın renklerinde güzel bir denge var.
+  en: balance   | alternatives: harmony
+  de: Harmonie   | alternatives: Ausgewogenheit / Gleichgewicht  <- CHECK
+
+## WORD: dengelemek
+[dengelemek:balance_equilibrium] verb · B2
+  gloss: to keep something steady or in equilibrium
+  definition: bir şeyi sarsılmadan düzgün durumda tutmak
+  example: Dansçı, vücudunu tek ayağı üzerinde dengelemeyi başardı.
+  en: to balance
+  de: balancieren   | alternatives: ausbalancieren / im Gleichgewicht halten  <- CHECK
+[dengelemek:compensate_offset] verb · B2
+  gloss: to offset or make up for something with an opposite effect
+  definition: bir şeyin etkisini ters yönde bir etkiyle eşitlemek
+  example: Fazla tuzu dengelemek için yemeğe biraz su ekledi.
+  en: to offset   | alternatives: to counterbalance / to compensate for
+  de: ausgleichen   | alternatives: kompensieren  <- CHECK
+
+## WORD: deniz
+[deniz:sea] noun · A1
+  gloss: the large body of salt water covering much of the earth
+  definition: tuzlu suyla dolu çok büyük su alanı
+  example: Yazın ailemle denize gidiyoruz.
+  en: sea
+  de: Meer   | alternatives: See  <- CHECK
+
+## WORD: deniz kenarı
+[deniz kenarı:seaside] noun · A2
+  gloss: the land along the edge of the sea; the coast
+  definition: sahil boyunca uzanan kara şeridi
+  example: Akşamları deniz kenarında yürüyüş yapıyoruz.
+  en: seaside   | alternatives: coast
+  de: Küste   | alternatives: Meeresufer  <- CHECK
+
+## WORD: deniz ürünleri
+[deniz ürünleri:seafood] noun · A2
+  gloss: fish and shellfish eaten as food
+  definition: yemek olarak yenilen balık ve kabuklu canlılar
+  example: Bu restoranda taze deniz ürünleri servis ediyorlar.
+  en: seafood
+  de: Meeresfrüchte   | alternatives: Fisch und Meeresfrüchte  <- CHECK
+
+## WORD: denizaltı
+[denizaltı:submarine_vessel] noun · B1
+  gloss: a ship that travels under the water
+  definition: suyun altında gidebilen büyük bir gemi
+  example: Denizaltı saatlerce suyun altında kaldı.
+  en: submarine
+  de: U-Boot   | alternatives: Unterseeboot  <- CHECK
+
+## WORD: denizaşırı
+[denizaşırı:overseas] adjective · B1
+  gloss: located or happening across the sea, in a foreign country
+  definition: suların ötesindeki yabancı ülkede bulunan veya gerçekleşen
+  example: Ağabeyim denizaşırı bir ülkede çalışıyor.
+  en: overseas
+  de: überseeisch   | alternatives: Übersee-  <- CHECK
+
+## WORD: denizci
+[denizci:sailor] noun · A1
+  gloss: a person who works on a ship or boat
+  definition: gemide çalışan kişi
+  example: Babam yazın bir gemide denizci olarak çalışıyor.
+  en: sailor
+  de: Seemann   | alternatives: Matrose  <- CHECK
+
+## WORD: denk
+[denk:equal_equivalent] adjective · B1
+  gloss: equal in value, amount or quality; matching
+  definition: değer, miktar ya da özellik bakımından aynı olan
+  example: Bu iki ürünün fiyatı birbirine denk.
+  en: equal   | alternatives: equivalent
+  de: gleich   | alternatives: gleichwertig  <- CHECK
+[denk:counterpart] noun · B2
+  gloss: a person or thing equal to another; counterpart
+  definition: bir başkasıyla aynı değerde, aynı güçte olan kişi veya şey
+  example: Bu konuda ona denk birini bulmak zor.
+  en: match   | alternatives: equal / counterpart
+  de: Gegenstück   | alternatives: Ebenbürtige / Pendant  <- CHECK
+
+## WORD: denklem
+[denklem:mathematical_equation] noun · B2
+  gloss: a mathematical statement that two expressions are equal
+  definition: iki matematiksel ifadenin eşit olduğunu gösteren yazılı ifade
+  example: Öğretmen tahtaya zor bir denklem yazdı.
+  en: equation
+  de: Gleichung  <- CHECK
+
+## WORD: denli
+[denli:as_much_as] adverb · B2
+  gloss: to the extent that; used in comparisons like 'o denli'
+  definition: bir şeyin derecesini başka bir şeyle karşılaştırırken kullanılan ölçü sözü
+  example: Hava o denli sıcaktı ki herkes gölgeye kaçtı.
+  en: so
+  de: so   | alternatives: derart / dermaßen  <- CHECK
+
+## WORD: deodorant
+[deodorant:body_odor_product] noun · A2
+  gloss: a product that removes or hides body smell
+  definition: vücut kokusunu azaltmak ya da gizlemek için kullanılan ürün
+  example: Duştan sonra deodorant kullanıyorum.
+  en: deodorant
+  de: Deodorant   | alternatives: Deo  <- CHECK
+
+## WORD: departman
+[departman:organizational_department] noun · B1
+  gloss: a division of an organization with a particular function
+  definition: bir kurum içinde belirli bir işi yapan bölüm
+  example: Yeni işe satış departmanında başladım.
+  en: department
+  de: Abteilung   | alternatives: Bereich / Ressort  <- CHECK
+
+## WORD: deplasman
+[deplasman:away_game] noun · B1
+  gloss: a sports match played at the opponent's ground
+  definition: rakip takımın sahasında oynanan spor karşılaşması
+  example: Takımımız bu hafta deplasmanda zorlu bir maç oynayacak.
+  en: away game   | alternatives: away match
+  de: Auswärtsspiel  <- CHECK
+
+## WORD: depo
+[depo:storage_place] noun · B1
+  gloss: a place where goods or supplies are kept
+  definition: eşya veya ürünlerin kullanılmadan önce tutulduğu yer
+  example: Yeni ürünleri arka depoya koyduk.
+  en: warehouse   | alternatives: storeroom / depot
+  de: Lager   | alternatives: Lagerraum  <- CHECK
+[depo:fuel_tank] noun · B1
+  gloss: a tank or container for storing fuel or liquid
+  definition: yakıt ya da sıvı saklamak için kullanılan büyük kap
+  example: Yolculuktan önce aracın deposunu doldurduk.
+  en: tank   | alternatives: fuel tank
+  de: Tank  <- CHECK
+
+## WORD: depolamak
+[depolamak:store_goods] verb · B2
+  gloss: to keep goods or things in a place until needed
+  definition: bir şeyleri gerektiğinde kullanmak üzere bir yerde tutmak
+  example: Kış için odunları bodrumda depoluyoruz.
+  en: to store
+  de: lagern   | alternatives: aufbewahren / einlagern  <- CHECK
+[depolamak:store_data] verb · B2
+  gloss: to keep information or data in a computer or memory
+  definition: bilgiyi bilgisayarda veya bellekte saklamak
+  example: Şirket, müşteri bilgilerini güvenli bir sunucuda depolar.
+  en: to store
+  de: speichern  <- CHECK
+
+## WORD: depozito
+[depozito:security_deposit] noun · B2
+  gloss: Money paid in advance as security or to reserve something, usually returned later.
+  definition: bir şeyi kiralarken veya ayırırken önceden verilen ve sonra geri alınan para
+  example: Ev sahibi bizden iki aylık kira kadar depozito istedi.
+  en: deposit   | alternatives: security deposit
+  de: Kaution  <- CHECK
+[depozito:bottle_return] noun · B2
+  gloss: A small refundable charge paid on a returnable bottle or can.
+  definition: geri verilebilir şişe veya kutu için alışta ödenen küçük ek ücret
+  example: Şişeleri geri götürünce depozito parasını geri aldık.
+  en: deposit
+  de: Pfand  <- CHECK
+
+## WORD: deprem
+[deprem:earthquake] noun · A2
+  gloss: a sudden shaking of the ground
+  definition: yerin sarsılmasıyla oluşan doğa olayı
+  example: Gece olan deprem bizi çok korkuttu.
+  en: earthquake
+  de: Erdbeben  <- CHECK
+
+## WORD: depremzede
+[depremzede:earthquake_victim] noun · B1
+  gloss: a person affected by an earthquake, especially someone who has lost their home
+  definition: yerin güçlü biçimde sallanması yüzünden evi zarar gören veya evsiz kalan kişi
+  example: Depremzedeler için mahallede yardım topladık.
+  en: earthquake victim
+  de: Erdbebenopfer  <- CHECK
+
+## WORD: depresif
+[depresif:depressed_person] noun · B1
+  gloss: a person who feels very sad and hopeless
+  definition: çok üzgün ve umutsuz hisseden kimse
+  example: Depresifler bazen yalnız kalmak ister.
+  en: depressive   | alternatives: depressed person
+  de: Depressiver  <- CHECK
+
+## WORD: depresyon
+[depresyon:psychological_condition] noun · B1
+  gloss: a medical condition of persistent sadness and low mood
+  definition: uzun süreli üzüntü ve isteksizlikle görülen ruhsal hastalık
+  example: Doktor, depresyon için yeni bir tedavi önerdi.
+  en: depression
+  de: Depression  <- CHECK
+
+## WORD: derbi
+[derbi:sports_derby] noun · B2
+  gloss: a sports match between closely rival teams, often from the same city
+  definition: aynı şehirden veya yakın yerlerden gelen rakip takımlar arasındaki maç
+  example: Bu hafta sonu oynanacak derbi bütün şehirde heyecan yarattı.
+  en: derby
+  de: Derby  <- CHECK
+
+## WORD: dere
+[dere:stream_creek] noun · B1
+  gloss: a small natural stream of flowing water
+  definition: küçük, doğal bir akarsu
+  example: Köyün yanındaki derede çocuklar balık tutuyordu.
+  en: stream   | alternatives: creek / brook
+  de: Bach  <- CHECK
+
+## WORD: derece
+[derece:level_extent] noun · A2
+  gloss: a level or amount of a quality, condition, or achievement
+  definition: bir şeyin ne kadar güçlü ya da ne kadar ileri olduğunu gösteren ölçü
+  example: Bu işte başarı derecesi herkesi şaşırttı.
+  en: degree   | alternatives: level
+  de: Grad   | alternatives: Ausmaß  <- CHECK
+[derece:academic_degree] noun · B1
+  gloss: a qualification awarded after completing a university course
+  definition: üniversitedeki bir eğitimi tamamlayan kişiye verilen yeterlilik
+  example: Üniversiteden sonra yüksek lisans derecesi aldı.
+  en: degree
+  de: Abschluss  <- CHECK
+
+## WORD: derecelendirme
+[derecelendirme:rating_evaluation] noun · B1
+  gloss: the act of rating or grading something on a scale
+  definition: bir şeyi belirli bir ölçüye göre değerlendirme işi
+  example: Öğrenciler, kursun sonunda bir derecelendirme formu doldurdu.
+  en: rating   | alternatives: grading / evaluation
+  de: Bewertung   | alternatives: Einstufung  <- CHECK
+
+## WORD: dergi
+[dergi:magazine_publication] noun · A1
+  gloss: a periodical publication with articles and pictures
+  definition: belirli aralıklarla çıkan, yazı ve resimler içeren yayın
+  example: Her ay yeni bir dergi alıyorum.
+  en: magazine
+  de: Zeitschrift   | alternatives: Magazin  <- CHECK
+
+## WORD: derhal
+[derhal:immediately] adverb · A2
+  gloss: at once, without delay
+  definition: hiç beklemeden, hemen şimdi
+  example: Yangını görünce derhal itfaiyeyi aradık.
+  en: immediately   | alternatives: at once
+  de: sofort   | alternatives: unverzüglich  <- CHECK
+
+## WORD: deri
+[deri:skin_body] noun · A2
+  gloss: the outer covering of a person's or animal's body
+  definition: insanın ya da hayvanın vücudunu kaplayan dış tabaka
+  example: Güneşte çok kalınca derim kızardı.
+  en: skin
+  de: Haut  <- CHECK
+[deri:leather_material] noun · A2
+  gloss: material made from animal skin, used for shoes and bags
+  definition: hayvan postundan yapılan, ayakkabı ve çanta için kullanılan malzeme
+  example: Bu çanta gerçek deriden yapılmış.
+  en: leather
+  de: Leder  <- CHECK
+
+## WORD: derin
+[derin:deep_not_shallow] adjective · A2
+  gloss: extending far down from the surface or far inward
+  definition: yüzeyden aşağıya doğru çok uzanan
+  example: Bu gölde su çok derin, dikkatli yüzelim.
+  en: deep
+  de: tief  <- CHECK
+[derin:profound_intense] adjective · B1
+  gloss: showing great depth of thought, feeling, or meaning
+  definition: çok güçlü ve anlamlı olan, yüzeysel olmayan
+  example: Kitabı okuyunca yazarın ne kadar derin düşündüğünü anladım.
+  en: profound   | alternatives: deep
+  de: tiefgründig   | alternatives: tief  <- CHECK
+
+## WORD: derinden
+[derinden:deeply_profoundly] adverb · B2
+  gloss: in a deep or profound way, from deep within
+  definition: çok güçlü ve yoğun biçimde, içten gelen bir şekilde
+  example: Bu haber beni derinden etkiledi.
+  en: deeply   | alternatives: profoundly
+  de: tief   | alternatives: zutiefst  <- CHECK
+
+## WORD: derinlemesine
+[derinlemesine:in_depth] adverb · B1
+  gloss: in a thorough, detailed way
+  definition: bir konuyu tüm yönleriyle ve ayrıntılı biçimde ele alarak
+  example: Bu konuyu derinlemesine araştırmamız gerekiyor.
+  en: in depth   | alternatives: thoroughly / in detail
+  de: gründlich   | alternatives: eingehend / ausführlich  <- CHECK
+
+## WORD: derleme
+[derleme:compilation] noun · B2
+  gloss: a collection of texts or works gathered from various sources
+  definition: çeşitli kaynaklardan toplanıp bir araya getirilmiş yazılar bütünü
+  example: Bu derleme, farklı şairlerin en güzel şiirlerini içeriyor.
+  en: anthology   | alternatives: compilation / collection
+  de: Sammlung   | alternatives: Anthologie / Zusammenstellung  <- CHECK
+
+## WORD: derlemek
+[derlemek:collect_gather] verb · B2
+  gloss: to bring things together into one place or group
+  definition: farklı yerlerde bulunan şeyleri bir araya toplamak
+  example: Bahçeden birkaç çiçek derleyip vazoya koydu.
+  en: to collect   | alternatives: to gather
+  de: sammeln   | alternatives: zusammentragen  <- CHECK
+[derlemek:compile] verb · B2
+  gloss: to put together a text, list or work from various sources
+  definition: farklı kaynaklardaki bilgileri bir araya getirip düzenlemek
+  example: Bu kitap için eski mektupları derledim.
+  en: to compile
+  de: zusammenstellen   | alternatives: kompilieren  <- CHECK
+
+## WORD: derman
+[derman:remedy_cure] noun · B2
+  gloss: a cure or remedy for an illness or trouble
+  definition: hastalığı iyileştiren ya da sıkıntıyı gideren şey
+  example: Bu yorgunluğa artık hiçbir derman bulamıyorum.
+  en: remedy   | alternatives: cure
+  de: Heilmittel   | alternatives: Mittel  <- CHECK
+
+## WORD: dermatolog
+[dermatolog:skin_doctor] noun · C1
+  gloss: a doctor who treats skin diseases
+  definition: deriyle ilgili hastalıkları inceleyip tedavi eden hekim
+  example: Kaşıntım geçmeyince bir dermatologdan randevu aldım.
+  en: dermatologist
+  de: Hautarzt   | alternatives: Dermatologe  <- CHECK
+
+## WORD: dernek
+[dernek:association_organization] noun · A2
+  gloss: an organized group of people with a shared purpose
+  definition: aynı amaç için bir araya gelen kişilerden oluşan kuruluş
+  example: Hafta sonu derneğin toplantısına katılacağım.
+  en: association   | alternatives: organization / club
+  de: Verein   | alternatives: Verband / Organisation  <- CHECK
+
+## WORD: ders
+[ders:class_lesson] noun · A1
+  gloss: a period of teaching in a school or course
+  definition: okulda ya da kursta öğretmenin öğrencilere bilgi verdiği zaman
+  example: Bugünkü ders saat üçte bitiyor.
+  en: lesson   | alternatives: class
+  de: Unterrichtsstunde   | alternatives: Unterricht / Stunde  <- CHECK
+[ders:moral_lesson] noun · B1
+  gloss: an experience or story that teaches you something
+  definition: yaşanan bir olaydan çıkarılan öğüt verici sonuç
+  example: Bu olay bana önemli bir ders oldu.
+  en: lesson
+  de: Lehre   | alternatives: Lektion  <- CHECK
+
+## WORD: ders kitabı
+[ders kitabı:textbook] noun · A2
+  gloss: a book used for studying a subject, especially in school
+  definition: okul konularını sırayla açıklayan, öğrencilerin çalıştığı basılı kaynak
+  example: Ders kitabımı her gün çantama koyarım.
+  en: textbook
+  de: Lehrbuch   | alternatives: Schulbuch  <- CHECK
+
+## WORD: ders çalışma
+[ders çalışma:studying] noun · A2
+  gloss: the activity of studying or doing schoolwork
+  definition: okul konularını öğrenmek için harcanan düzenli emek
+  example: Ders çalışma saatim akşam yedide başlıyor.
+  en: studying   | alternatives: study
+  de: Lernen  <- CHECK
+
+## WORD: ders çalışmak
+[ders çalışmak:study_learn] verb · A1
+  gloss: to spend time learning or reviewing school subjects
+  definition: okul konularını öğrenmek veya tekrar etmek için zaman ayırmak
+  example: Sınavdan önce her akşam ders çalışıyorum.
+  en: to study
+  de: lernen  <- CHECK
+
+## WORD: derslik
+[derslik:classroom] noun · B2
+  gloss: a room in a school where lessons are taught
+  definition: öğrencilerin öğretmenle birlikte eğitim gördüğü oda
+  example: Sınav başlamadan önce herkes dersliğe geçti.
+  en: classroom
+  de: Klassenzimmer   | alternatives: Unterrichtsraum  <- CHECK
+
+## WORD: dert
+[dert:problem_trouble] noun · B1
+  gloss: a problem or worry that causes distress
+  definition: insanı üzen ve çözüm bulunması gereken sorun
+  example: Derdini anlatırsan belki birlikte çözüm buluruz.
+  en: trouble   | alternatives: problem / worry
+  de: Problem   | alternatives: Sorge / Kummer  <- CHECK
+
+## WORD: dertleşmek
+[dertleşmek:share_troubles] verb · B2
+  gloss: to talk about one's problems with someone to feel better
+  definition: sıkıntılarını birine anlatıp rahatlamak
+  example: Akşamları arkadaşımla oturup dertleşmeyi severim.
+  en: to confide   | alternatives: to unburden oneself
+  de: sich aussprechen  <- CHECK
+
+## WORD: derviş
+[derviş:sufi_ascetic] noun · B2
+  gloss: a Muslim ascetic or Sufi mystic living a life of poverty
+  definition: dünya malına önem vermeyen, tasavvuf yolunda yaşayan Müslüman kişi
+  example: Derviş, gününü ibadet ve düşünceyle geçirdi.
+  en: dervish
+  de: Derwisch   | alternatives: Sufi  <- CHECK
+
+## WORD: derya
+[derya:sea_ocean] noun · B2
+  gloss: a very large body of salt water; the sea
+  definition: karaları çevreleyen çok büyük tuzlu su alanı
+  example: Gemi uçsuz bucaksız deryada yol alıyordu.
+  en: sea   | alternatives: ocean
+  de: Meer   | alternatives: Ozean  <- CHECK
+
+## WORD: desen
+[desen:decorative_pattern] noun · A2
+  gloss: a repeated decorative pattern on fabric, wallpaper, or another surface
+  definition: kumaş veya duvar üzerinde tekrar eden süsleme şekli
+  example: Bu halının desenini çok beğendim.
+  en: pattern   | alternatives: design
+  de: Muster  <- CHECK
+[desen:drawing] noun · B1
+  gloss: a picture or design made with lines, often as a plan or study
+  definition: bir şeyi göstermek veya incelemek için çizgilerle yapılan resim
+  example: Sergide ressamın karakalem desenleri vardı.
+  en: drawing
+  de: Zeichnung   | alternatives: Skizze  <- CHECK
+
+## WORD: despot
+[despot:tyrant_ruler] noun · B2
+  gloss: a ruler with absolute power who uses it cruelly
+  definition: ülkesini tek başına yöneten ve halka sert davranan kişi
+  example: Despot, halkın kararlarına hiç önem vermedi.
+  en: tyrant   | alternatives: despot
+  de: Despot   | alternatives: Tyrann  <- CHECK
+[despot:tyrannical] adjective · B2
+  gloss: ruling with absolute and cruel power
+  definition: gücünü sınırsızca ve acımasızca kullanan
+  example: Bu despot yönetici, çalışanların fikirlerini hiç dinlemez.
+  en: tyrannical   | alternatives: despotic
+  de: despotisch  <- CHECK
+
+## WORD: destan
+[destan:epic_legend] noun · B2
+  gloss: a long traditional narrative about heroes and great events
+  definition: kahramanları ve büyük olayları anlatan uzun geleneksel hikâye
+  example: Dedem bize eski bir destan okudu.
+  en: epic   | alternatives: legend / saga
+  de: Epos  <- CHECK
+
+## WORD: deste
+[deste:bundle_bunch] noun · B1
+  gloss: a bundle or bunch of similar things tied together
+  definition: birbirine bağlanmış aynı türden şeylerin topluluğu
+  example: Markette bir deste maydanoz aldım.
+  en: bunch   | alternatives: bundle
+  de: Bund   | alternatives: Bündel / Strauß  <- CHECK
+[deste:group_of_ten] noun · B1
+  gloss: a group or set of ten things
+  definition: aynı türden on şeyin bir araya gelmesiyle oluşan grup
+  example: Kırtasiyeden bir deste kalem aldım.
+  en: set of ten   | alternatives: group of ten
+  de: Zehnerpack   | alternatives: Zehnerpackung  <- CHECK
+[deste:deck_cards] noun · B1
+  gloss: a complete set of playing cards
+  definition: oyun oynamak için kullanılan, tüm kartları bir arada bulunan takım
+  example: Deste eksik olduğu için oyuna başlayamadık.
+  en: deck   | alternatives: pack
+  de: Kartenspiel  <- CHECK
+
+## WORD: destek
+[destek:support_help] noun · A2
+  gloss: help or encouragement given to someone
+  definition: birine zor bir işte yardım etme veya onu cesaretlendirme
+  example: Zor günlerimde ailem bana destek oldu.
+  en: support   | alternatives: encouragement
+  de: Unterstützung   | alternatives: Hilfe  <- CHECK
+[destek:physical_prop] noun · B1
+  gloss: a thing that holds something up or keeps it steady
+  definition: bir şeyi ayakta tutan veya sallanmasını önleyen nesne
+  example: Rafın altına sağlam bir destek koyduk.
+  en: support   | alternatives: prop / brace
+  de: Stütze   | alternatives: Halterung  <- CHECK
+
+## WORD: desteklemek
+[desteklemek:give_support] verb · A2
+  gloss: to help or give practical, emotional, or financial assistance
+  definition: birine yardım etmek veya yanında olmak
+  example: Zor günlerinde ailem beni hep destekledi.
+  en: to support   | alternatives: to help
+  de: unterstützen   | alternatives: beistehen / helfen  <- CHECK
+[desteklemek:hold_up_physically] verb · B1
+  gloss: to hold something up so it does not fall
+  definition: düşmesini önlemek için bir şeyi alttan tutmak
+  example: Bu direk çatıyı destekliyor.
+  en: to support   | alternatives: to hold up
+  de: stützen   | alternatives: tragen / abstützen  <- CHECK
+[desteklemek:endorse] verb · B1
+  gloss: to express approval of an idea, plan, or candidate
+  definition: bir düşünceye, plana veya adaya olumlu baktığını açıkça belirtmek
+  example: Toplantıda bu yeni planı destekledim.
+  en: to support   | alternatives: to endorse
+  de: befürworten   | alternatives: unterstützen  <- CHECK
+
+## WORD: detay
+[detay:small_detail] noun · A2
+  gloss: a small individual fact or feature of something
+  definition: bir şeyin küçük bir özelliği ya da bilgisi
+  example: Bu konuda bilmediğim bir detay var mı?
+  en: detail
+  de: Detail   | alternatives: Einzelheit  <- CHECK
+
+## WORD: deterjan
+[deterjan:cleaning_detergent] noun · A2
+  gloss: a substance used for washing and cleaning, such as soap or washing powder
+  definition: kirli çamaşırları veya bulaşıkları temizlemek için kullanılan madde
+  example: Bulaşıkları yıkamak için deterjan aldım.
+  en: detergent
+  de: Reinigungsmittel   | alternatives: Waschmittel  <- CHECK
+
+## WORD: dev
+[dev:huge] adjective · B1
+  gloss: extremely large in size, amount, scale, or importance
+  definition: normalden çok büyük olan
+  example: Şirket bu yıl dev bir yatırım yaptı.
+  en: huge   | alternatives: massive / enormous
+  de: riesig   | alternatives: gewaltig / gigantisch  <- CHECK
+[dev:giant_creature] noun · B1
+  gloss: a mythical or legendary human-like being of enormous size
+  definition: masallarda görülen, insandan çok daha büyük ve güçlü yaratık
+  example: Masaldaki dev, dağları bir adımda geçiyormuş.
+  en: giant   | alternatives: ogre
+  de: Riese  <- CHECK
+
+## WORD: deva
+[deva:cure_remedy] noun · C1
+  gloss: a medicine or treatment that heals an illness
+  definition: bir hastalığı iyileştiren ilaç ya da tedavi yöntemi
+  example: Doktor, bu hastalığın devasının dinlenmek olduğunu söyledi.
+  en: cure   | alternatives: remedy
+  de: Heilmittel   | alternatives: Arznei  <- CHECK
+
+## WORD: devalüasyon
+[devalüasyon:currency_devaluation] noun · C1
+  gloss: official reduction of the value of a country's currency
+  definition: bir ülkenin parasının resmî kararla yabancı paralar karşısındaki değerinin düşürülmesi
+  example: Devalüasyon sonrası ithalat ürünleri daha pahalı oldu.
+  en: devaluation
+  de: Abwertung   | alternatives: Devaluation  <- CHECK
+
+## WORD: devam
+[devam:continuation] noun · A2
+  gloss: the act of continuing or carrying on
+  definition: bir işi bitirmeden sürdürme durumu
+  example: Hikâyenin devamını yarın anlatacağım.
+  en: continuation
+  de: Fortsetzung   | alternatives: Weiterführung  <- CHECK
+[devam:attendance] noun · A2
+  gloss: being present regularly at school or work
+  definition: bir yere düzenli olarak gitme durumu
+  example: Bu derste devam zorunludur.
+  en: attendance
+  de: Anwesenheit   | alternatives: Präsenz  <- CHECK
+
+## WORD: devam etmek
+[devam etmek:continue] verb · A1
+  gloss: to keep going or keep doing something without stopping
+  definition: bir işi bırakmadan sürdürmek
+  example: Yağmur yağınca yürümeye devam ettik.
+  en: to continue
+  de: weitermachen   | alternatives: weitergehen / fortsetzen  <- CHECK
+[devam etmek:attend] verb · A2
+  gloss: to go regularly to a school, course or class
+  definition: bir okula ya da kursa düzenli olarak gitmek
+  example: Kardeşim bu yıl yeni bir okula devam ediyor.
+  en: to attend
+  de: besuchen  <- CHECK
+
+## WORD: devamlı
+[devamlı:continuously] adverb · B1
+  gloss: without stopping; all the time
+  definition: hiç ara vermeden, kesintisiz olarak
+  example: Sınav boyunca devamlı kalemini çevirdi.
+  en: constantly   | alternatives: continuously
+  de: ständig   | alternatives: ununterbrochen  <- CHECK
+[devamlı:regularly] adverb · B1
+  gloss: regularly, at frequent intervals
+  definition: belli aralıklarla, sık sık
+  example: Doktor kontrolüne devamlı gitmelisin.
+  en: regularly
+  de: regelmäßig  <- CHECK
+
+## WORD: devasa
+[devasa:huge] adjective · B1
+  gloss: extremely large in size
+  definition: boyutu çok büyük olan, normalden kat kat fazla yer kaplayan
+  example: Bahçedeki devasa ağaç bütün evi gölgeliyor.
+  en: huge   | alternatives: enormous / massive
+  de: riesig   | alternatives: gewaltig  <- CHECK
+
+## WORD: deve
+[deve:camel_animal] noun · B1
+  gloss: a large desert animal with one or two humps on its back
+  definition: sırtında bir ya da iki hörgücü olan, çölde yaşayan büyük hayvan
+  example: Develer çölde uzun süre susuz kalabilir.
+  en: camel
+  de: Kamel  <- CHECK
+
+## WORD: devekuşu
+[devekuşu:ostrich_bird] noun · B2
+  gloss: a large African bird with a long neck that cannot fly
+  definition: uzun boyunlu, uçamayan, Afrika'da yaşayan çok büyük bir hayvan
+  example: Hayvanat bahçesinde bir devekuşu hızla koşuyordu.
+  en: ostrich
+  de: Strauß  <- CHECK
+
+## WORD: devir
+[devir:period_era] noun · B1
+  gloss: a period of time in history or someone's life
+  definition: tarihte ya da bir kişinin hayatında belirli bir zaman dilimi
+  example: Bu devirde herkes telefonunu sürekli yanında taşıyor.
+  en: era   | alternatives: age / period
+  de: Zeit   | alternatives: Zeitalter / Epoche / Ära  <- CHECK
+[devir:transfer_handover] noun · B2
+  gloss: the act of transferring or handing something over
+  definition: bir şeyi başka birine aktarma veya bırakma işi
+  example: Görevi yeni müdüre devir teslim töreninde verdi.
+  en: handover   | alternatives: transfer
+  de: Übergabe   | alternatives: Übertragung  <- CHECK
+
+## WORD: devirmek
+[devirmek:knock_over] verb · B1
+  gloss: to make something fall over or turn upside down
+  definition: bir şeyi iterek ya da çarparak düşürmek
+  example: Kedi masadaki vazoyu devirdi.
+  en: to knock over
+  de: umstoßen   | alternatives: umwerfen  <- CHECK
+[devirmek:overthrow_government] verb · B2
+  gloss: to remove a government or leader from power
+  definition: bir hükümeti veya lideri zorla görevden uzaklaştırmak
+  example: Halk sokaklara çıkıp eski rejimi devirdi.
+  en: to overthrow   | alternatives: to topple
+  de: stürzen  <- CHECK
+
+## WORD: devlet
+[devlet:state_country] noun · A2
+  gloss: a country as a political entity with its government
+  definition: bir ülkenin hükümetiyle birlikte oluşturduğu siyasi bütün
+  example: Dünyada yaklaşık iki yüz bağımsız devlet var.
+  en: state   | alternatives: country
+  de: Staat   | alternatives: Land  <- CHECK
+[devlet:government] noun · A2
+  gloss: the government and its institutions ruling a country
+  definition: bir ülkeyi yöneten kurumlar ve yetkililer
+  example: Devlet yeni yollar ve okullar yapıyor.
+  en: government
+  de: Staat   | alternatives: Regierung  <- CHECK
+
+## WORD: devlet başkanı
+[devlet başkanı:head_of_state] noun · A2
+  gloss: the official leader of a country, such as a president
+  definition: bir ülkenin en üst düzeydeki resmî yöneticisi
+  example: Devlet başkanı yarın halka bir konuşma yapacak.
+  en: head of state
+  de: Staatsoberhaupt   | alternatives: Staatschef  <- CHECK
+
+## WORD: devralmak
+[devralmak:take_over] verb · B1
+  gloss: to take control of something from someone else
+  definition: bir işin ya da yerin yönetimini başka birinden almak
+  example: Babam emekli olunca dükkânı ben devralacağım.
+  en: to take over
+  de: übernehmen  <- CHECK
+[devralmak:inherit] verb · B1
+  gloss: to receive something passed on from a predecessor
+  definition: bir işi veya görevi önceki kişiden alıp sürdürmek
+  example: Yeni yönetim eskisinden büyük borçlar devraldı.
+  en: to inherit
+  de: übernehmen   | alternatives: erben  <- CHECK
+
+## WORD: devre
+[devre:electrical_circuit] noun · B1
+  gloss: a closed path through which electric current flows
+  definition: elektrik akımının içinden geçtiği kapalı yol
+  example: Teknisyen bozuk elektrik devresini tamir etti.
+  en: circuit
+  de: Stromkreis  <- CHECK
+[devre:match_half] noun · B1
+  gloss: one of the two parts of a sports match
+  definition: bir spor karşılaşmasının iki eşit bölümünden her biri
+  example: İlk devrede iki takım da gol atamadı.
+  en: half
+  de: Halbzeit  <- CHECK
+[devre:activity_round] noun · B2
+  gloss: a round or period in an activity, game, or process
+  definition: bir etkinlikte, oyunda ya da süreçte tamamlanan aşamalardan biri
+  example: Yarışmanın ikinci devresinde sorular zorlaştı.
+  en: period   | alternatives: round / phase
+  de: Runde   | alternatives: Phase  <- CHECK
+[devre:historical_period] noun · B2
+  gloss: a distinct period or phase in history or life
+  definition: tarihte belirli özellikleri olan ayrı bir zaman dilimi
+  example: Bu dönem, sanatın altın devrelerinden biriydi.
+  en: period   | alternatives: era
+  de: Epoche   | alternatives: Periode  <- CHECK
+
+## WORD: devretmek
+[devretmek:transfer_property] verb · B2
+  gloss: to transfer ownership of property or rights to someone
+  definition: bir malın veya hakkın sahipliğini başka birine geçirmek
+  example: Babam dükkânı yıllar önce kardeşime devretti.
+  en: to transfer   | alternatives: to convey
+  de: übertragen   | alternatives: übereignen / abtreten  <- CHECK
+[devretmek:hand_over_power] verb · B2
+  gloss: to hand over power, duty or a task to someone else
+  definition: bir yetkiyi, görevi ya da işi başka birine bırakmak
+  example: Müdür, görevi yardımcısına devretti.
+  en: to hand over   | alternatives: to delegate
+  de: übergeben   | alternatives: übertragen / abgeben  <- CHECK
+
+## WORD: devrim
+[devrim:radical_change] noun · B2
+  gloss: a complete change in a system, ideas or society
+  definition: bir toplumda düzenin, düşüncelerin kökten ve hızlı biçimde değişmesi
+  example: Sanayideki bu gelişme toplumda büyük bir devrim başlattı.
+  en: revolution
+  de: Revolution   | alternatives: Umwälzung / Wandel  <- CHECK
+
+## WORD: devriye
+[devriye:patrol] noun · B1
+  gloss: a group or act of guarding and moving around an area
+  definition: bir bölgeyi korumak için düzenli olarak dolaşan görevli grup
+  example: Askerler gece boyunca sınırda devriye gezdi.
+  en: patrol
+  de: Patrouille  <- CHECK
+
+## WORD: devşirme
+[devşirme:ottoman_levy] noun · C1
+  gloss: the Ottoman system of recruiting Christian boys for state service
+  definition: erkek çocukların Osmanlı devlet hizmetine alınması için uygulanan sistem
+  example: Tarih dersinde devşirme sisteminin nasıl işlediğini öğrendik.
+  en: devshirme   | alternatives: boy levy / child levy
+  de: Knabenlese  <- CHECK
+
+## WORD: devşirmek
+[devşirmek:collect_gather] verb · C1
+  gloss: to collect or gather things or people together from various places
+  definition: çeşitli yerlerden bir araya toplamak
+  example: Köydeki eski eşyaları devşirip bir sergi açtılar.
+  en: to gather   | alternatives: to collect
+  de: zusammentragen   | alternatives: sammeln / zusammenbringen  <- CHECK
+[devşirmek:recruit_conscript] verb · C1
+  gloss: to recruit or conscript people into an army or organization
+  definition: insanları bir orduya veya kuruma katılmaları için seçip almak
+  example: Komutan, sınır köylerinden asker devşirdi.
+  en: to recruit   | alternatives: to conscript
+  de: rekrutieren   | alternatives: anwerben / einziehen  <- CHECK
+
+## WORD: deyim
+[deyim:idiom] noun · B1
+  gloss: a fixed expression whose meaning differs from its words’ literal meanings
+  definition: anlamı sözcüklerin tek tek anlamından farklı olan kalıplaşmış söz
+  example: Bu deyimin anlamını sözlükten bakıp öğrendim.
+  en: idiom
+  de: Redewendung   | alternatives: Idiom  <- CHECK
+
+## WORD: deyiş
+[deyiş:way_of_saying] noun · B1
+  gloss: a particular way of expressing something in words
+  definition: bir düşünceyi anlatmak için kullanılan özel söz biçimi
+  example: Bu deyiş kulağıma biraz sert geldi.
+  en: expression   | alternatives: way of saying / phrasing
+  de: Formulierung   | alternatives: Ausdrucksweise  <- CHECK
+
+## WORD: dezavantaj
+[dezavantaj:disadvantage] noun · A2
+  gloss: an unfavourable condition or drawback that puts someone at a disadvantage
+  definition: bir kişiyi başkalarından geri bırakan kötü durum
+  example: Küçük bir kasabada yaşamak iş bulmak için dezavantaj olabilir.
+  en: disadvantage   | alternatives: drawback
+  de: Nachteil  <- CHECK
+
+## WORD: dezenfektan
+[dezenfektan:disinfectant_substance] adjective · B1
+  gloss: a substance that kills germs on surfaces or skin
+  definition: mikropları öldüren temizlik maddesi
+  example: Ellerimi yıkamadan önce dezenfektan kullandım.
+  en: disinfectant
+  de: Desinfektionsmittel  <- CHECK
+
+## WORD: değer
+[değer:worth_value] noun · A2
+  gloss: the monetary or material worth of something
+  definition: bir şeyin para ile ölçülen karşılığı
+  example: Bu eski saatin değeri oldukça yüksek.
+  en: value   | alternatives: worth
+  de: Wert  <- CHECK
+[değer:importance_significance] noun · B1
+  gloss: the importance or significance of something
+  definition: bir şeyin insanlar için taşıdığı önem ve anlam
+  example: Bu başarı, ekip için büyük bir değer taşıyor.
+  en: importance   | alternatives: significance / value
+  de: Bedeutung   | alternatives: Wichtigkeit  <- CHECK
+[değer:principles] noun · B2
+  gloss: beliefs and principles considered important by a person or society
+  definition: bir kişinin ya da toplumun önemli saydığı inanç ve ilkeler
+  example: Ailemizde dürüstlük en önemli değerdir.
+  en: value   | alternatives: principle
+  de: Wert  <- CHECK
+
+## WORD: değerlendirmek
+[değerlendirmek:evaluate_assess] verb · A2
+  gloss: to judge or assess the value or quality of something
+  definition: bir şeyin iyi mi kötü mü olduğunu düşünüp karar vermek
+  example: Öğretmen sınav kâğıtlarını değerlendirmek için zaman ayırdı.
+  en: to evaluate   | alternatives: to assess / to judge
+  de: bewerten   | alternatives: beurteilen  <- CHECK
+[değerlendirmek:make_use_of] verb · B1
+  gloss: to put something to good use, take advantage of an opportunity
+  definition: bir şeyden veya fırsattan en iyi şekilde yararlanmak
+  example: Tatilde boş zamanımı kitap okuyarak değerlendirdim.
+  en: to make use of
+  de: nutzen   | alternatives: ausnutzen  <- CHECK
+
+## WORD: değerli
+[değerli:valuable_worth] adjective · A1
+  gloss: worth a lot of money; having high monetary value
+  definition: çok para eden
+  example: Değerli saatini kasada saklıyor.
+  en: valuable   | alternatives: precious
+  de: wertvoll   | alternatives: kostbar  <- CHECK
+[değerli:dear_esteemed] adjective · B1
+  gloss: important and respected; held in high regard
+  definition: önem verilen ve saygı duyulan
+  example: Değerli konuklarımızı kapıda karşıladık.
+  en: esteemed   | alternatives: respected / valued
+  de: geschätzt  <- CHECK
+
+## WORD: değersiz
+[değersiz:worthless_no_value] adjective · B1
+  gloss: having little or no value or usefulness
+  definition: hiçbir işe yaramayan ya da çok az önemi olan
+  example: Bu eski telefon artık tamamen değersiz.
+  en: worthless
+  de: wertlos   | alternatives: nutzlos  <- CHECK
+[değersiz:insignificant_person] adjective · B1
+  gloss: not important or respected; of low standing
+  definition: saygı görmeyen, önemi olmayan kimse için kullanılır
+  example: Kendini bu kadar değersiz hissetmene gerek yok.
+  en: unimportant   | alternatives: insignificant / lowly
+  de: unbedeutend   | alternatives: wertlos  <- CHECK
+
+## WORD: değil
+[değil:negation_copula_not] adverb · A1
+  gloss: used to negate a noun or adjective: is not, not
+  definition: bir kişinin ya da şeyin bu durumda olmadığını anlatan söz
+  example: Bu çanta benim değil, kardeşimin.
+  en: not   | alternatives: is not
+  de: nicht  <- CHECK
+
+## WORD: değin
+[değin:until_up_to] preposition · B2
+  gloss: up to a point in time or place; as far as
+  definition: bir zaman veya yere kadar olan sınırı belirten söz
+  example: Sabaha değin çalıştık ve çok yorulduk.
+  en: until   | alternatives: up to
+  de: bis  <- CHECK
+
+## WORD: değinmek
+[değinmek:mention_touch_on] verb · B1
+  gloss: to mention or briefly refer to a topic
+  definition: bir konudan kısaca söz açmak
+  example: Toplantıda bu soruna da kısaca değindi.
+  en: to mention   | alternatives: to touch on / to refer to
+  de: erwähnen   | alternatives: ansprechen  <- CHECK
+
+## WORD: değirmen
+[değirmen:mill_grinding] noun · B2
+  gloss: building or machine that grinds grain into flour
+  definition: tahılı un hâline getiren yapı veya makine
+  example: Köylüler buğdayı değirmene götürdü.
+  en: mill
+  de: Mühle  <- CHECK
+
+## WORD: değiş tokuş
+[değiş tokuş:exchange_barter] noun · A2
+  gloss: the act of giving one thing and receiving another in return
+  definition: bir şey verip karşılığında başka bir şey alma işi
+  example: İki arkadaş kitap değiş tokuşu yaptı.
+  en: exchange   | alternatives: swap / barter
+  de: Tausch   | alternatives: Austausch / Tauschhandel  <- CHECK
+
+## WORD: değişik
+[değişik:different_varied] adjective · A2
+  gloss: not the same; other than what is usual
+  definition: alışılmış olandan farklı olan, başka türlü olan
+  example: Bu mağazada değişik ürünler satılıyor.
+  en: different   | alternatives: unusual
+  de: anders   | alternatives: verschieden  <- CHECK
+[değişik:varied_assorted] adjective · A2
+  gloss: of several kinds; varied or assorted
+  definition: birden fazla türü veya çeşidi olan
+  example: Pazardan değişik meyveler aldık.
+  en: various   | alternatives: assorted / different
+  de: verschieden   | alternatives: verschiedenartig  <- CHECK
+
+## WORD: değişiklik
+[değişiklik:change_alteration] noun · A2
+  gloss: the act or result of becoming different
+  definition: bir şeyin önceki durumundan farklı olması
+  example: Hayatımda büyük bir değişiklik yapmak istiyorum.
+  en: change   | alternatives: alteration
+  de: Veränderung   | alternatives: Änderung / Wandel  <- CHECK
+
+## WORD: değişim
+[değişim:change_process] noun · A2
+  gloss: the act or process of becoming different
+  definition: bir şeyin başka bir duruma geçmesi
+  example: Son yıllarda şehirde büyük bir değişim oldu.
+  en: change
+  de: Veränderung   | alternatives: Wandel  <- CHECK
+
+## WORD: değişken
+[değişken:changeable_variable] adjective · B1
+  gloss: likely to change; not staying the same
+  definition: sık sık farklı duruma gelen, aynı kalmayan
+  example: Bu şehirde hava çok değişken, yanına şemsiye al.
+  en: changeable   | alternatives: variable
+  de: wechselhaft   | alternatives: veränderlich  <- CHECK
+
+## WORD: değişmek
+[değişmek:become_different] verb · A1
+  gloss: to become different, to change
+  definition: öncekinden başka bir duruma gelmek
+  example: Hava akşama doğru çok değişti.
+  en: to change
+  de: sich ändern   | alternatives: sich verändern  <- CHECK
+
+## WORD: değişmez
+[değişmez:unchangeable] adjective · B2
+  gloss: that does not change; constant, fixed
+  definition: her zaman aynı kalan, başka bir duruma dönüşmeyen
+  example: Bu kural, herkes için değişmez bir ilkedir.
+  en: unchangeable   | alternatives: unchanging / fixed / constant
+  de: unveränderlich   | alternatives: konstant / fest  <- CHECK
+
+## WORD: değiştirmek
+[değiştirmek:change_make_different] verb · A1
+  gloss: to make something different in form, condition, or character
+  definition: bir şeyi başka bir duruma getirmek
+  example: Saç rengini değiştirmek istiyor.
+  en: to change
+  de: ändern   | alternatives: verändern  <- CHECK
+[değiştirmek:replace_swap] verb · A2
+  gloss: to put one thing in place of another
+  definition: bir şeyin yerine başka bir şeyi koymak
+  example: Bozulan ampulü yenisiyle değiştirmek gerekiyor.
+  en: to replace   | alternatives: to swap
+  de: ersetzen   | alternatives: austauschen  <- CHECK
+
+## WORD: değmek
+[değmek:touch] verb · B1
+  gloss: to come into physical contact with something
+  definition: bir şeye fiziksel olarak temas etmek
+  example: Sıcak sobaya elin değmesin.
+  en: to touch
+  de: berühren  <- CHECK
+[değmek:be_worth] verb · B1
+  gloss: to be worth a certain value or price
+  definition: belirli bir fiyatı veya karşılığı olmak
+  example: Bu eski araba gerçekten bu kadar paraya değer mi?
+  en: to be worth
+  de: wert sein  <- CHECK
+
+## WORD: değnek
+[değnek:stick_rod] noun · B1
+  gloss: a long thin piece of wood used for support or hitting
+  definition: destek olmak veya vurmak için kullanılan uzun ve ince tahta parçası
+  example: Yürüyüşte yorulunca değneğe yaslandı.
+  en: stick   | alternatives: staff
+  de: Stock   | alternatives: Stab  <- CHECK
+
+## WORD: deşifre etmek
+[deşifre etmek:decode_decipher] verb · B2
+  gloss: to decode or decipher a coded text or message
+  definition: gizli işaretlerle yazılmış bir metni anlaşılır hâle getirmek
+  example: Bilgisayar bu kısa mesajı hemen deşifre etti.
+  en: to decode   | alternatives: to decipher
+  de: entschlüsseln   | alternatives: decodieren  <- CHECK
+[deşifre etmek:reveal_expose] verb · B2
+  gloss: to reveal or expose something hidden to the public
+  definition: gizli kalmış bir şeyi herkesin önünde açığa çıkarmak
+  example: Gazeteci, şirketin gizli planlarını deşifre etti.
+  en: to expose   | alternatives: to reveal
+  de: aufdecken   | alternatives: enthüllen  <- CHECK
+[deşifre etmek:transcribe] verb · B2
+  gloss: to write down speech or audio as text
+  definition: konuşulanları veya ses kaydını yazılı metne dönüştürmek
+  example: Toplantının ses kaydını bugün deşifre edeceğim.
+  en: to transcribe
+  de: transkribieren   | alternatives: verschriftlichen  <- CHECK
+
+## WORD: deşmek
+[deşmek:dig_into_ground] verb · C1
+  gloss: to dig or scratch into soil or ground
+  definition: toprağı bir aletle kazıp açmak
+  example: Bahçıvan sert toprağı deşerek fidan dikti.
+  en: to dig   | alternatives: to scratch
+  de: aufgraben   | alternatives: umgraben  <- CHECK
+[deşmek:reopen_topic] verb · C1
+  gloss: to bring up an old or unpleasant issue again
+  definition: eski ve üzücü bir konuyu yeniden açmak
+  example: Lütfen geçmişteki tartışmaları deşmeyi bırak.
+  en: to dredge up   | alternatives: to bring up / to reopen
+  de: wieder aufwärmen   | alternatives: aufwühlen  <- CHECK
+
+## WORD: diaspora
+[diaspora:scattered_community] noun · C1
+  gloss: people of one origin living scattered outside their homeland
+  definition: aynı kökenden gelip anavatanı dışında dağınık yaşayan topluluk
+  example: Bu diaspora, kendi kültürünü yeni nesillere aktarmaya çalışıyor.
+  en: diaspora
+  de: Diaspora  <- CHECK
+
+## WORD: didişmek
+[didişmek:quarrel_bicker] verb · C1
+  gloss: to argue or squabble with someone over small things
+  definition: küçük şeyler yüzünden biriyle sürekli tartışmak
+  example: Kardeşlerim oyuncak yüzünden yine didişmeye başladı.
+  en: to bicker   | alternatives: to squabble / to quarrel
+  de: streiten   | alternatives: sich zanken  <- CHECK
+
+## WORD: diferansiyel
+[diferansiyel:car_gear] noun · B2
+  gloss: a gear mechanism that lets wheels turn at different speeds
+  definition: aracın tekerleklerinin farklı hızlarda dönmesini sağlayan dişli düzeni
+  example: Usta, bozulan diferansiyeli tamir etmek için altına girdi.
+  en: differential
+  de: Differential  <- CHECK
+
+## WORD: dijital
+[dijital:digital_technology] adjective · B1
+  gloss: relating to computer technology or electronic information represented as numbers
+  definition: bilgisayar ve elektronik araçlarla ilgili olan
+  example: Dijital saatler artık çok yaygın.
+  en: digital
+  de: digital  <- CHECK
+
+## WORD: dik
+[dik:vertical_steep] adjective · A2
+  gloss: rising straight up; steep, not sloping
+  definition: yukarı doğru neredeyse düz bir çizgi gibi yükselen, eğimi çok fazla olan
+  example: Bu dik yokuşu çıkmak çok zor.
+  en: steep
+  de: steil  <- CHECK
+[dik:upright_vertical] adjective · A2
+  gloss: standing straight up, vertical rather than horizontal
+  definition: yere göre yukarı doğru duran, yatay olmayan
+  example: Bu direk bahçenin ortasında dik duruyor.
+  en: upright
+  de: aufrecht   | alternatives: senkrecht  <- CHECK
+
+## WORD: dikdörtgen
+[dikdörtgen:rectangle_shape] noun · B2
+  gloss: a flat shape with four straight sides and four right angles
+  definition: karşılıklı kenarları eşit ve bütün köşeleri doksan derece olan şekil
+  example: Bahçeye dikdörtgen bir havuz yaptırdılar.
+  en: rectangle
+  de: Rechteck  <- CHECK
+[dikdörtgen:rectangular] adjective · B2
+  gloss: having the shape of a rectangle
+  definition: karşılıklı kenarları eşit, bütün köşeleri doksan derece olan
+  example: Masanın üzerine dikdörtgen bir örtü serdi.
+  en: rectangular
+  de: rechteckig  <- CHECK
+
+## WORD: diken
+[diken:plant_thorn] noun · B1
+  gloss: a sharp pointed part on a plant stem
+  definition: bitkilerin gövdesinde bulunan sivri ve batıcı küçük çıkıntı
+  example: Gülü tutarken parmağıma bir diken battı.
+  en: thorn   | alternatives: prickle
+  de: Dorn   | alternatives: Stachel  <- CHECK
+[diken:animal_spine] noun · B1
+  gloss: a sharp pointed structure on an animal such as a hedgehog
+  definition: kirpi gibi bazı hayvanların derisinde bulunan sert ve sivri çıkıntı
+  example: Kirpi tehlike hissedince dikenlerini kabarttı.
+  en: spine   | alternatives: quill
+  de: Stachel  <- CHECK
+
+## WORD: dikey
+[dikey:vertical] adjective · B1
+  gloss: going straight up and down, at a right angle to the ground
+  definition: yere göre doksan derecelik açı yapan, yukarıdan aşağıya doğru giden
+  example: Bu çizgiyi dikey olarak çizmelisin.
+  en: vertical
+  de: senkrecht   | alternatives: vertikal  <- CHECK
+
+## WORD: dikili
+[dikili:planted] adjective · B2
+  gloss: set upright in the ground, especially a plant or tree
+  definition: toprağa yerleştirilip ayakta duran, özellikle bitki veya ağaç için
+  example: Bahçede dikili iki elma ağacı var.
+  en: planted
+  de: gepflanzt   | alternatives: eingepflanzt  <- CHECK
+
+## WORD: dikim
+[dikim:planting] noun · B2
+  gloss: the act of planting trees or crops in the ground
+  definition: ağaç veya bitkileri toprağa yerleştirme işi
+  example: Bu yıl dikim zamanı erken geldi.
+  en: planting
+  de: Pflanzung   | alternatives: Anpflanzung  <- CHECK
+
+## WORD: dikine
+[dikine:vertically] adverb · B2
+  gloss: in a vertical or upright direction
+  definition: yukarıdan aşağıya doğru, düşey biçimde
+  example: Duvarı dikine çizilen bir çizgiyle ikiye ayırdı.
+  en: vertically   | alternatives: upright
+  de: senkrecht   | alternatives: vertikal  <- CHECK
+[dikine:lengthwise] adverb · B2
+  gloss: along the length of something, not across it
+  definition: bir şeyin uzun kenarı boyunca, enine değil
+  example: Kumaşı dikine kesip uzun bir şerit elde ettik.
+  en: lengthwise   | alternatives: longitudinally
+  de: der Länge nach   | alternatives: längs  <- CHECK
+
+## WORD: dikiş
+[dikiş:sewing_seam] noun · B2
+  gloss: the act or result of joining pieces of fabric with thread
+  definition: kumaş parçalarını iplikle birleştirme işi veya bu birleşme yeri
+  example: Bu ceketin dikişi birkaç yerden açılmış.
+  en: seam   | alternatives: stitching / sewing
+  de: Naht  <- CHECK
+[dikiş:surgical_stitch] noun · B2
+  gloss: a stitch used to close a wound or surgical cut
+  definition: yarayı kapatmak için deriye atılan iplikli tutturma
+  example: Doktor dikişleri yarın alacağını söyledi.
+  en: stitch   | alternatives: suture
+  de: Naht   | alternatives: Stich  <- CHECK
+
+## WORD: dikiş dikmek
+[dikiş dikmek:sew] verb · A2
+  gloss: to join or make fabric using stitches
+  definition: iğne ve iplikle kumaşı birleştirmek veya ona biçim vermek
+  example: Annem akşamları oturup dikiş dikiyor.
+  en: to sew   | alternatives: to stitch
+  de: nähen  <- CHECK
+
+## WORD: dikkat
+[dikkat:attention_care] noun · A2
+  gloss: careful attention paid to something to avoid mistakes
+  definition: bir işi yanlış yapmamak için gösterilen özen
+  example: Sınavda soruları büyük bir dikkatle okudum.
+  en: care   | alternatives: attention
+  de: Sorgfalt   | alternatives: Aufmerksamkeit  <- CHECK
+[dikkat:warning_exclamation] interjection · A2
+  gloss: exclamation warning someone of danger or to be careful
+  definition: tehlike karşısında birini uyarmak için söylenen söz
+  example: Dikkat, yerler ıslak ve çok kaygan!
+  en: careful   | alternatives: watch out
+  de: Achtung!   | alternatives: Vorsicht  <- CHECK
+
+## WORD: dikkat etmek
+[dikkat etmek:pay_attention] verb · A2
+  gloss: to pay attention, be careful about something
+  definition: bir şeye karşı uyanık olmak ve özen göstermek
+  example: Yolda yürürken arabalara dikkat et.
+  en: to pay attention   | alternatives: to be careful
+  de: aufpassen  <- CHECK
+
+## WORD: dikkatle
+[dikkatle:carefully] adverb · A2
+  gloss: in a careful, attentive way
+  definition: bir şeye odaklanarak ve özen göstererek
+  example: Sınav sorularını dikkatle okumalısın.
+  en: carefully   | alternatives: attentively
+  de: sorgfältig   | alternatives: aufmerksam / genau  <- CHECK
+
+## WORD: dikkatli
+[dikkatli:careful] adjective · A1
+  gloss: giving attention to avoid mistakes or danger
+  definition: hata veya tehlike olmasın diye özen gösteren
+  example: Sınavda dikkatli ol, soruları yavaş oku.
+  en: careful
+  de: vorsichtig   | alternatives: aufmerksam / sorgfältig  <- CHECK
+[dikkatli:attentively] adverb · A1
+  gloss: in a careful, attentive manner
+  definition: özen göstererek, hata yapmamaya çalışarak
+  example: Karşıdan karşıya dikkatli geç.
+  en: carefully   | alternatives: attentively
+  de: aufmerksam   | alternatives: vorsichtig  <- CHECK
+
+## WORD: dikkatlice
+[dikkatlice:carefully] adverb · A1
+  gloss: in a careful, attentive way
+  definition: bir şeye odaklanarak ve hata yapmamaya çalışarak
+  example: Bardakları dikkatlice masaya koydu.
+  en: carefully
+  de: sorgfältig   | alternatives: vorsichtig / achtsam  <- CHECK
+
+## WORD: dikmek
+[dikmek:plant_put_in_ground] verb · A2
+  gloss: to put a plant or seed in the ground so it grows
+  definition: bir bitkiyi toprağa koyup büyümesini sağlamak
+  example: Bahçeye iki elma ağacı diktik.
+  en: to plant
+  de: pflanzen  <- CHECK
+[dikmek:sew_stitch] verb · A2
+  gloss: to join or make fabric using a needle and thread
+  definition: iğne ve iplikle kumaşları birleştirmek veya giysi yapmak
+  example: Yırtılan gömleğimi akşam dikmem gerekiyor.
+  en: to sew   | alternatives: to stitch
+  de: nähen  <- CHECK
+[dikmek:erect_stand_upright] verb · B1
+  gloss: to set something upright in position
+  definition: bir şeyi yere ayakta duracak biçimde koymak
+  example: Bahçeye yeni bir direk diktik.
+  en: to erect   | alternatives: to put up
+  de: aufstellen   | alternatives: aufrichten  <- CHECK
+
+## WORD: diksiyon
+[diksiyon:speech_diction] noun · C1
+  gloss: clear and distinct pronunciation when speaking
+  definition: konuşurken sözcükleri açık ve doğru biçimde söyleme becerisi
+  example: Sunucunun diksiyonu sayesinde herkes onu rahatça anladı.
+  en: diction   | alternatives: enunciation
+  de: Aussprache   | alternatives: Artikulation  <- CHECK
+
+## WORD: diktatör
+[diktatör:absolute_ruler] noun · B2
+  gloss: a ruler with total power over a country
+  definition: bir ülkede bütün kararları tek başına veren kişi
+  example: Kitapta diktatörün ülkeyi nasıl yönettiği anlatılıyor.
+  en: dictator
+  de: Diktator   | alternatives: Alleinherrscher  <- CHECK
+[diktatör:tyrannical] adjective · B2
+  gloss: acting like a dictator; tyrannical
+  definition: başkalarının kararlarına saygı göstermeyen ve onları zorla yöneten
+  example: Yönetici, toplantıda yine diktatör tavırlar sergiledi.
+  en: dictatorial   | alternatives: tyrannical
+  de: diktatorisch   | alternatives: tyrannisch  <- CHECK
+
+## WORD: dikte
+[dikte:dictation_exercise] noun · B1
+  gloss: an exercise where learners write down spoken words
+  definition: söylenen sözleri dinleyip deftere geçirme çalışması
+  example: Bugünkü dikte çalışmasında birçok yeni kelime öğrendik.
+  en: dictation
+  de: Diktat  <- CHECK
+[dikte:imposition_force] noun · C1
+  gloss: forcing someone to accept something; imposition
+  definition: birine kendi isteğini zorla kabul ettirme
+  example: Halk, bu kuralların dikte edilmesine karşı çıktı.
+  en: imposition
+  de: Auferlegung   | alternatives: Diktat / Aufzwingen  <- CHECK
+
+## WORD: dil
+[dil:tongue_body_part] noun · A1
+  gloss: the organ in the mouth used for tasting and speaking
+  definition: ağızda bulunan, tat almaya ve konuşmaya yarayan organ
+  example: Çorbayı içerken dilimi yaktım.
+  en: tongue
+  de: Zunge  <- CHECK
+[dil:language] noun · A1
+  gloss: a system of communication used by a people
+  definition: bir toplumun konuşmak ve anlaşmak için kullandığı söz sistemi
+  example: Evde hangi dili konuşuyorsun?
+  en: language
+  de: Sprache  <- CHECK
+
+## WORD: dil bilgisi
+[dil bilgisi:grammar] noun · A2
+  gloss: the rules of a language, or the study of them
+  definition: sözcüklerin ve cümlelerin nasıl kullanılacağını anlatan kurallar
+  example: Bu konuda dil bilgisi kitabı kullanıyorum.
+  en: grammar
+  de: Grammatik  <- CHECK
+
+## WORD: dilbilgisel
+[dilbilgisel:grammatical] noun · B2
+  gloss: relating to grammar; concerning the rules of a language
+  definition: söz dizimi ve çekim kurallarıyla ilgili olan
+  example: Öğretmen bu cümledeki dilbilgisel hatayı tahtada gösterdi.
+  en: grammatical
+  de: grammatisch   | alternatives: grammatikalisch  <- CHECK
+
+## WORD: dilbilim
+[dilbilim:study_of_language] noun · B1
+  gloss: the scientific study of language
+  definition: insanların sözlü ve yazılı iletişim sistemlerinin yapısını inceleyen araştırma alanı
+  example: Üniversitede dilbilim dersleri almayı çok istiyorum.
+  en: linguistics
+  de: Linguistik   | alternatives: Sprachwissenschaft  <- CHECK
+
+## WORD: dilek
+[dilek:wish_desire] noun · A1
+  gloss: a wish or desire for something to happen
+  definition: gerçekleşmesini istediğin şey
+  example: Bugün doğum günümde bir dilek tuttum.
+  en: wish   | alternatives: desire
+  de: Wunsch  <- CHECK
+
+## WORD: dilekçe
+[dilekçe:written_application] noun · B1
+  gloss: a formal written request or application to an authority
+  definition: bir kurumdan bir şey istemek için yetkili kişiye verilen resmî yazı
+  example: Başvurumu tamamlamak için dilekçeyi bugün teslim ettim.
+  en: application   | alternatives: petition / written request
+  de: Antrag   | alternatives: Gesuch  <- CHECK
+
+## WORD: dilemek
+[dilemek:wish_request] verb · A2
+  gloss: to wish for something or ask for it politely
+  definition: bir şeyin olmasını istemek veya onu nazikçe istemek
+  example: Yeni yılda sağlık ve mutluluk diledik.
+  en: to wish
+  de: wünschen   | alternatives: sich wünschen / erbitten  <- CHECK
+
+## WORD: dilenci
+[dilenci:beggar] noun · B1
+  gloss: a person who asks others for money or food
+  definition: geçinmek için başkalarından para veya yiyecek isteyen kişi
+  example: Kapının önünde yaşlı bir dilenci duruyordu.
+  en: beggar
+  de: Bettler  <- CHECK
+
+## WORD: dilenmek
+[dilenmek:beg_for_money] verb · A2
+  gloss: to ask people for money or food as charity
+  definition: yiyecek veya para için insanlardan yardım istemek
+  example: Sokakta yaşlı bir adam dileniyordu.
+  en: to beg
+  de: betteln  <- CHECK
+[dilenmek:plead_request] verb · B2
+  gloss: to ask for something earnestly or humbly
+  definition: birinden bir şeyi çok içten ve alçak gönüllü biçimde istemek
+  example: Ondan beni affetmesi için adeta dilendim.
+  en: to beg   | alternatives: to plead
+  de: flehen   | alternatives: anflehen  <- CHECK
+
+## WORD: dilim
+[dilim:slice_piece] noun · A2
+  gloss: a thin flat piece cut from bread, fruit, meat or cake
+  definition: ekmek, meyve veya pastadan kesilmiş ince parça
+  example: Kahvaltıda bir dilim ekmek yedim.
+  en: slice   | alternatives: piece
+  de: Scheibe   | alternatives: Stück  <- CHECK
+[dilim:portion_share] noun · B2
+  gloss: a portion or share of something divided up
+  definition: bir bütünün içinden bir kişiye veya gruba düşen pay
+  example: Bu bütçeden her aileye eşit bir dilim ayrıldı.
+  en: share   | alternatives: portion
+  de: Anteil   | alternatives: Portion  <- CHECK
+
+## WORD: dilimlemek
+[dilimlemek:cut_into_slices] verb · B1
+  gloss: to cut something into slices or pieces
+  definition: bir şeyi ince ince parçalara ayırmak
+  example: Ekmeği dilimleyip tabağa koydu.
+  en: to slice
+  de: in Scheiben schneiden   | alternatives: schneiden  <- CHECK
+
+## WORD: dimdik
+[dimdik:upright_standing] adjective · B2
+  gloss: standing or positioned very straight and upright
+  definition: hiç eğilmeden, tamamen düz ve ayakta duran
+  example: Yaşlı adam kapının önünde dimdik duruyordu.
+  en: upright   | alternatives: straight / erect
+  de: aufrecht   | alternatives: kerzengerade  <- CHECK
+
+## WORD: din
+[din:religion] noun · A2
+  gloss: a system of belief in and worship of a god or gods
+  definition: bir veya birden çok tanrıya inanma ve tapınma sistemi
+  example: Herkesin kendi dinine saygı göstermeliyiz.
+  en: religion
+  de: Religion   | alternatives: Glaube  <- CHECK
+
+## WORD: dinamik
+[dinamik:energetic_person] adjective · B2
+  gloss: full of energy and activity; lively and forceful
+  definition: çok enerjisi olan ve sürekli hareket eden, canlı
+  example: Yeni müdür çok dinamik bir insan, herkesi motive ediyor.
+  en: energetic   | alternatives: dynamic / lively
+  de: dynamisch   | alternatives: energiegeladen / tatkräftig  <- CHECK
+
+## WORD: dinamit
+[dinamit:explosive] noun · B2
+  gloss: a powerful explosive substance
+  definition: patlayıcı gücü çok yüksek olan bir madde
+  example: İnşaatçılar kayaları kırmak için dinamit kullandı.
+  en: dynamite
+  de: Dynamit  <- CHECK
+
+## WORD: dinamo
+[dinamo:electrical_generator] noun · C1
+  gloss: a machine that converts motion into electrical energy
+  definition: hareket enerjisini elektrik enerjisine çeviren makine
+  example: Köydeki eski dinamo artık su türbiniyle çalışıyor.
+  en: generator   | alternatives: dynamo
+  de: Generator   | alternatives: Dynamo  <- CHECK
+
+## WORD: dinar
+[dinar:currency_unit] noun · B2
+  gloss: the basic monetary unit of several countries, especially in the Arab world
+  definition: bazı ülkelerde kullanılan temel para birimi
+  example: Ürdün’de bu kahve iki dinar tutuyor.
+  en: dinar
+  de: Dinar  <- CHECK
+
+## WORD: dindar
+[dindar:religious_person] adjective · B1
+  gloss: believing in and practising a religion; devout
+  definition: bir inancı benimseyip gereklerini yerine getiren
+  example: Dedem çok dindar bir insandır, her gün dua eder.
+  en: religious   | alternatives: devout
+  de: religiös   | alternatives: fromm  <- CHECK
+
+## WORD: dingil
+[dingil:axle] noun · C1
+  gloss: the rod or shaft on which a wheel turns
+  definition: tekerleklerin döndüğü, aracın altındaki uzun demir çubuk
+  example: Tamirci kırılan dingili yenisiyle değiştirdi.
+  en: axle
+  de: Achse  <- CHECK
+
+## WORD: dingin
+[dingin:calm_quiet] adjective · B2
+  gloss: calm, quiet and peaceful; free from disturbance
+  definition: huzurlu ve sakin, hiçbir rahatsızlık duyulmayan
+  example: Gölün yüzeyi sabahın erken saatlerinde çok dingindi.
+  en: calm   | alternatives: peaceful / still
+  de: ruhig   | alternatives: still  <- CHECK
+
+## WORD: dinlemek
+[dinlemek:listen] verb · A1
+  gloss: to pay attention to sounds or to someone speaking
+  definition: bir sesi ya da konuşan birini dikkatle duymaya çalışmak
+  example: Her akşam annemle birlikte müzik dinleriz.
+  en: to listen   | alternatives: to listen to
+  de: hören   | alternatives: zuhören / anhören  <- CHECK
+[dinlemek:obey_follow] verb · B1
+  gloss: to follow someone's advice or orders
+  definition: birinin söylediklerine uyup onun istediği gibi davranmak
+  example: Doktorun tavsiyelerini dinle ve her gün yürüyüş yap.
+  en: to follow   | alternatives: to heed / to listen to
+  de: befolgen  <- CHECK
+
+## WORD: dinlenmek
+[dinlenmek:rest_relax] verb · A2
+  gloss: to rest or relax after activity
+  definition: bir işten sonra durup güç toplamak
+  example: Çok yoruldum, biraz dinlenmek istiyorum.
+  en: to rest   | alternatives: to relax
+  de: sich ausruhen   | alternatives: sich erholen  <- CHECK
+[dinlenmek:be_listened_to] verb · B1
+  gloss: to have someone listen to you or to something
+  definition: söylediklerine başkaları tarafından kulak verilmek
+  example: Toplantıda önerilerimin dinlenmesini istiyorum.
+  en: to be heard
+  de: angehört werden   | alternatives: gehört werden  <- CHECK
+
+## WORD: dinleyici
+[dinleyici:listener] noun · A2
+  gloss: a person who listens to something
+  definition: bir şeyi işitmek için kulak veren kişi
+  example: Dinleyiciler şarkıyı dikkatle dinledi.
+  en: listener
+  de: Zuhörer   | alternatives: Hörer  <- CHECK
+
+## WORD: dinmek
+[dinmek:stop_raining] verb · A2
+  gloss: of rain, wind or noise: to stop, to die down
+  definition: yağmur, rüzgâr veya ses için kesilmek ya da azalmak
+  example: Yağmur birazdan diner, sonra dışarı çıkarız.
+  en: to stop   | alternatives: to die down / to let up
+  de: aufhören   | alternatives: nachlassen  <- CHECK
+[dinmek:calm_down] verb · A2
+  gloss: of a feeling or pain: to subside, to ease
+  definition: ağrı veya duygunun şiddeti azalmak, hafiflemek
+  example: İlaç içince baş ağrım yavaş yavaş dindi.
+  en: to subside   | alternatives: to ease
+  de: nachlassen   | alternatives: abklingen  <- CHECK
+
+## WORD: dinozor
+[dinozor:extinct_reptile] noun · A2
+  gloss: a large prehistoric reptile that lived millions of years ago
+  definition: milyonlarca yıl önce yaşamış, artık dünyada bulunmayan büyük sürüngen
+  example: Müzede büyük bir dinozor iskeleti gördük.
+  en: dinosaur
+  de: Dinosaurier  <- CHECK
+
+## WORD: dinç
+[dinç:energetic_vigorous] adjective · B1
+  gloss: full of energy and strength, healthy and fit
+  definition: enerjisi ve gücü yerinde olan, sağlıklı ve güçlü
+  example: Düzenli yürüyüşler sayesinde kendimi dinç hissediyorum.
+  en: energetic   | alternatives: vigorous / fit
+  de: fit   | alternatives: vital / energiegeladen / kräftig  <- CHECK
+[dinç:fresh_rested] adjective · B1
+  gloss: feeling refreshed and rested, not tired
+  definition: dinlenmiş olduğu için yorgunluk hissetmeyen
+  example: İyi uyudum, bugün kendimi çok dinç hissediyorum.
+  en: refreshed   | alternatives: rested
+  de: ausgeruht  <- CHECK
+
+## WORD: dinî
+[dinî:religious] adjective · B1
+  gloss: relating to religion or faith
+  definition: inanç ve ibadetle ilgili olan
+  example: Bayramda dinî törenlere katılmayı sever.
+  en: religious
+  de: religiös  <- CHECK
+
+## WORD: dioksit
+[dioksit:dioxide_compound] noun · B1
+  gloss: a chemical compound containing two oxygen atoms
+  definition: iki oksijen atomu içeren kimyasal madde
+  example: Bu gazın içinde dioksit oranı ölçüldü.
+  en: dioxide
+  de: Dioxid  <- CHECK
+
+## WORD: dip
+[dip:bottom_base] noun · A1
+  gloss: the lowest part or base of something
+  definition: bir şeyin en aşağıda kalan kısmı
+  example: Bardağın dibinde biraz çay kaldı.
+  en: bottom   | alternatives: base
+  de: Boden   | alternatives: Grund  <- CHECK
+[dip:sea_floor] noun · B1
+  gloss: the ground at the bottom of the sea or a lake
+  definition: denizin veya gölün en altındaki zemin
+  example: Bu koyda denizin dibi kumla kaplı.
+  en: bottom   | alternatives: seabed / lakebed
+  de: Grund   | alternatives: Meeresboden / Seegrund  <- CHECK
+
+## WORD: diploma
+[diploma:educational_credential] noun · A2
+  gloss: an official document showing completion of a course of study
+  definition: bir okulun veya eğitimin tamamlandığını gösteren resmî belge
+  example: Üniversiteyi bitirince diplomamı aldım.
+  en: diploma
+  de: Abschlusszeugnis   | alternatives: Diplom  <- CHECK
+
+## WORD: diplomasi
+[diplomasi:international_relations] noun · B1
+  gloss: the management of relations between countries
+  definition: ülkeler arasındaki ilişkileri yönetme işi
+  example: İki ülke arasında diplomasi sayesinde savaş önlendi.
+  en: diplomacy
+  de: Diplomatie  <- CHECK
+[diplomasi:tactfulness] noun · B2
+  gloss: skill in handling people sensitively without offending them
+  definition: insanları kırmadan, incelikle idare etme becerisi
+  example: Bu hassas konuda büyük bir diplomasi gösterdi.
+  en: tact   | alternatives: diplomacy
+  de: Takt   | alternatives: Diplomatie  <- CHECK
+
+## WORD: diplomat
+[diplomat:official_representative] noun · B2
+  gloss: an official who represents a country in relations with other countries
+  definition: ülkesinin başka ülkelerle ilişkilerini yürütmek için görevlendirilen kişi
+  example: Diplomat, toplantıda ülkesinin görüşlerini açıkça anlattı.
+  en: diplomat
+  de: Diplomat  <- CHECK
+
+## WORD: diplomatik
+[diplomatik:relating_to_diplomacy] adjective · B1
+  gloss: relating to diplomacy or relations between countries
+  definition: ülkeler arasındaki resmi ilişkilerle ilgili olan
+  example: İki ülke arasında diplomatik görüşmeler başladı.
+  en: diplomatic
+  de: diplomatisch  <- CHECK
+[diplomatik:tactful] adjective · B2
+  gloss: careful and skilled in dealing with people without causing offense
+  definition: başkalarını kırmadan, dikkatli ve ölçülü davranan
+  example: Eleştirisini oldukça diplomatik bir dille yaptı.
+  en: tactful   | alternatives: diplomatic
+  de: diplomatisch   | alternatives: taktvoll  <- CHECK
+
+## WORD: dipnot
+[dipnot:footnote] noun · B2
+  gloss: a note at the bottom of a page giving extra information
+  definition: sayfanın altına yazılan, metni açıklayan kısa ek bilgi
+  example: Bu bilginin kaynağını dipnotta belirttim.
+  en: footnote
+  de: Fußnote  <- CHECK
+
+## WORD: direk
+[direk:upright_pole] noun · B1
+  gloss: a tall upright post or shaft used for support or as a marker
+  definition: bir şeyi taşımak için ya da işaret olarak dikilen uzun çubuk
+  example: Bayrağı bahçedeki direğe bağladık.
+  en: pole   | alternatives: post
+  de: Mast   | alternatives: Pfosten  <- CHECK
+
+## WORD: direksiyon
+[direksiyon:steering_wheel] noun · A2
+  gloss: the wheel in a vehicle used to control its direction
+  definition: aracın yönünü değiştirmek için çevrilen yuvarlak parça
+  example: Sürücü viraja girerken direksiyonu yavaşça çevirdi.
+  en: steering wheel
+  de: Lenkrad  <- CHECK
+[direksiyon:vehicle_steering] noun · B1
+  gloss: the system or act of controlling a vehicle's direction
+  definition: aracın yönünü kontrol etme işi veya bu kontrolü sağlayan düzenek
+  example: Uzun süre direksiyon başında kalmak insanı yorabilir.
+  en: steering
+  de: Lenkung  <- CHECK
+
+## WORD: direkt
+[direkt:direct_straight] adjective · A2
+  gloss: going straight, without stopping or turning
+  definition: durmadan ya da dönmeden düz giden
+  example: Ankara'ya direkt bir uçuş bulduk.
+  en: direct   | alternatives: straight
+  de: direkt  <- CHECK
+[direkt:directly_without_intermediary] adverb · A2
+  gloss: immediately or without anything in between
+  definition: araya başka bir şey ya da kişi girmeden
+  example: Otobüsten inince direkt eve gittim.
+  en: straight   | alternatives: directly
+  de: direkt   | alternatives: sofort / unmittelbar  <- CHECK
+
+## WORD: direktif
+[direktif:instruction_directive] noun · C1
+  gloss: an official instruction or order telling someone what to do
+  definition: bir işin nasıl yapılacağını resmi biçimde bildiren emir veya talimat
+  example: Müdür, yeni direktifleri tüm çalışanlara yazılı olarak gönderdi.
+  en: directive   | alternatives: instruction / order
+  de: Anweisung   | alternatives: Direktive / Weisung  <- CHECK
+
+## WORD: direktör
+[direktör:company_director] noun · A2
+  gloss: a senior person who manages a company or organization
+  definition: bir şirketin veya kurumun işlerini yöneten üst düzey kişi
+  example: Direktör bugün yeni çalışanlarla toplantı yaptı.
+  en: director   | alternatives: manager
+  de: Direktor   | alternatives: Geschäftsführer  <- CHECK
+
+## WORD: direnmek
+[direnmek:resist_oppose] verb · B1
+  gloss: to oppose or fight against something, not give in
+  definition: bir şeye karşı koymak, boyun eğmemek
+  example: Baskılara rağmen direnmekten hiç vazgeçmedi.
+  en: to resist
+  de: sich widersetzen   | alternatives: widerstehen  <- CHECK
+
+## WORD: direnç
+[direnç:resistance_opposition] noun · B2
+  gloss: the act of opposing something or refusing to accept it
+  definition: bir şeyi kabul etmeyip ona karşı çıkma durumu
+  example: Yeni kurallara karşı halkın direnç göstermesi bekleniyor.
+  en: resistance   | alternatives: opposition
+  de: Widerstand   | alternatives: Gegenwehr / Ablehnung  <- CHECK
+[direnç:physical_strength] noun · B2
+  gloss: physical strength or endurance to withstand hardship
+  definition: zorluklara ve yorgunluğa karşı dayanma gücü
+  example: Uzun yolculuk boyunca gösterdiği direnç herkesi şaşırttı.
+  en: endurance   | alternatives: stamina / resilience
+  de: Ausdauer   | alternatives: Widerstandskraft  <- CHECK
+
+## WORD: diri
+[diri:alive_living] adjective · A2
+  gloss: living, not dead
+  definition: yaşamaya devam eden, ölü olmayan
+  example: Kazadan sonra kediyi diri bulduk.
+  en: alive   | alternatives: living
+  de: lebendig  <- CHECK
+[diri:fresh_not_stale] adjective · B1
+  gloss: fresh, not stale or dried out (of food)
+  definition: bayatlamamış ve kurumamış, hâlâ taze olan
+  example: Salataya diri marul yaprakları ekledim.
+  en: fresh   | alternatives: crisp
+  de: frisch  <- CHECK
+
+## WORD: dirilmek
+[dirilmek:come_back_to_life] verb · B2
+  gloss: to return to life after being dead; to revive
+  definition: ölümden sonra yeniden canlı hale gelmek
+  example: Eski efsaneye göre kahraman, yıllar sonra dirilir.
+  en: to come back to life   | alternatives: to resurrect / to revive
+  de: wiederauferstehen   | alternatives: auferstehen  <- CHECK
+[dirilmek:recover_revive] verb · B2
+  gloss: to regain strength, energy, or liveliness
+  definition: yeniden güç ve canlılık kazanmak
+  example: Biraz dinlenince yeniden dirildim.
+  en: to perk up   | alternatives: to revive / to recover
+  de: sich erholen   | alternatives: aufleben  <- CHECK
+
+## WORD: dirlik
+[dirlik:peace_and_wellbeing] noun · C1
+  gloss: peace, order, and well-being in a place or society
+  definition: insanların güven içinde, düzenli ve rahat yaşadığı durum
+  example: Uzun süren çatışmalardan sonra kasabaya yeniden dirlik geldi.
+  en: peace   | alternatives: order / well-being / stability
+  de: Frieden   | alternatives: Ordnung  <- CHECK
+
+## WORD: dirsek
+[dirsek:elbow_joint] noun · A2
+  gloss: the joint in the middle of the arm
+  definition: kolun üst ve alt bölümlerini birleştiren eklem
+  example: Düşerken dirseğimi masaya çarptım.
+  en: elbow
+  de: Ellbogen  <- CHECK
+
+## WORD: disiplin
+[disiplin:self_control] noun · B2
+  gloss: the ability to control your behaviour and follow rules or a plan
+  definition: kendi davranışlarını kontrol etme ve kurallara uyma yeteneği
+  example: Sınavlara hazırlanırken disiplin çok önemlidir.
+  en: discipline   | alternatives: self-discipline
+  de: Disziplin   | alternatives: Selbstdisziplin  <- CHECK
+
+## WORD: disk
+[disk:flat_round_object] noun · B1
+  gloss: a flat circular object
+  definition: ince ve yuvarlak biçimli düz nesne
+  example: Çocuk parkta uçan diski yakalamaya çalıştı.
+  en: disc   | alternatives: disk
+  de: Scheibe   | alternatives: Diskus  <- CHECK
+[disk:computer_storage_medium] noun · B1
+  gloss: a medium for storing computer data, such as a hard disk
+  definition: bilgisayardaki bilgileri saklamak için kullanılan araç
+  example: Dosyalarımı eski diskten yeni bilgisayara aktardım.
+  en: disk   | alternatives: drive
+  de: Datenträger   | alternatives: Festplatte  <- CHECK
+
+## WORD: diskalifiye etmek
+[diskalifiye etmek:disqualify] verb · B2
+  gloss: to exclude someone from a competition for breaking the rules
+  definition: kurallara uymayan bir yarışmacıyı yarışmanın dışında bırakmak
+  example: Hakem, kuralları çiğneyen sporcuyu yarışmadan diskalifiye etti.
+  en: to disqualify
+  de: disqualifizieren  <- CHECK
+
+## WORD: disko
+[disko:dance_music_genre] noun · A2
+  gloss: a style of dance music with a strong beat
+  definition: güçlü ritmi olan bir dans müziği türü
+  example: Bu şarkının disko ritmi çok güzel.
+  en: disco
+  de: Disco  <- CHECK
+[disko:dance_venue] noun · A2
+  gloss: a club or party where people dance to such music
+  definition: insanların müzik eşliğinde dans edip eğlendiği yer
+  example: Arkadaşlarımla cuma akşamı diskoya gittik.
+  en: disco
+  de: Disco   | alternatives: Diskothek / Club  <- CHECK
+
+## WORD: diskotek
+[diskotek:dance_venue] noun · A2
+  gloss: a place where people go to dance to recorded music
+  definition: insanların müzik eşliğinde dans ettiği eğlence yeri
+  example: Cumartesi gecesi arkadaşlarımla diskoteğe gittik.
+  en: nightclub   | alternatives: disco / dance club
+  de: Diskothek   | alternatives: Disco  <- CHECK
+
+## WORD: disleksi
+[disleksi:dyslexia] noun · C1
+  gloss: a learning difficulty that makes reading and spelling hard
+  definition: okuma ve yazmada güçlük çekmeye yol açan öğrenme bozukluğu
+  example: Disleksi tanısı konan çocuk özel eğitimle okumayı öğrendi.
+  en: dyslexia
+  de: Legasthenie   | alternatives: Dyslexie  <- CHECK
+
+## WORD: divan
+[divan:council_assembly] noun · C1
+  gloss: a council or assembly of officials who advise a ruler
+  definition: bir hükümdara öğüt veren görevlilerden oluşan kurul
+  example: Divan, yeni vergileri görüşmek için toplandı.
+  en: council   | alternatives: assembly
+  de: Rat   | alternatives: Ratsversammlung / Staatsrat  <- CHECK
+[divan:sofa_couch] noun · A2
+  gloss: a long low sofa without a back, often along a wall
+  definition: üzerinde oturulan, uzun ve alçak, sırt dayama yeri olmayan mobilya
+  example: Misafirler salondaki divanda oturup çay içti.
+  en: divan   | alternatives: couch / sofa
+  de: Couch   | alternatives: Sofa  <- CHECK
+
+## WORD: divane
+[divane:crazy_mad] adjective · C1
+  gloss: mad, insane; wildly foolish
+  definition: aklı başında olmayan veya çok düşüncesiz olan
+  example: Bu divane çocuk yine yağmurda dans ediyor.
+  en: crazy   | alternatives: mad / foolish
+  de: verrückt   | alternatives: wahnsinnig  <- CHECK
+
+## WORD: diyabet
+[diyabet:diabetes_disease] noun · B1
+  gloss: a disease in which the body cannot control blood sugar
+  definition: vücudun kandaki şekeri ayarlayamadığı uzun süreli bir hastalık
+  example: Doktor, diyabet hastalarının tatlıyı az yemesini önerdi.
+  en: diabetes
+  de: Diabetes   | alternatives: Zuckerkrankheit  <- CHECK
+
+## WORD: diyabetik
+[diyabetik:related_to_diabetes] adjective · B2
+  gloss: relating to diabetes or affected by diabetes
+  definition: şeker hastalığıyla ilgili olan veya bu hastalıktan etkilenen
+  example: Diyabetik hastalar için özel bir yemek listesi hazırladık.
+  en: diabetic
+  de: diabetisch  <- CHECK
+
+## WORD: diyafram
+[diyafram:anatomy_muscle] noun · C1
+  gloss: the muscle separating the chest from the abdomen, used in breathing
+  definition: göğüs boşluğu ile karın boşluğunu ayıran ve nefes almayı sağlayan kas
+  example: Derin nefes alırken diyafram da çalışır.
+  en: diaphragm
+  de: Zwerchfell  <- CHECK
+
+## WORD: diyagonal
+[diyagonal:diagonal_line] noun · C1
+  gloss: a straight line joining two opposite corners of a shape
+  definition: bir şeklin karşılıklı iki köşesini birleştiren düz çizgi
+  example: Öğretmen tahtaya karenin bir diyagonalini çizdi.
+  en: diagonal
+  de: Diagonale  <- CHECK
+
+## WORD: diyagram
+[diyagram:chart_diagram] noun · B1
+  gloss: a simple drawing showing how parts relate or how something works
+  definition: parçaların ilişkisini veya bir şeyin çalışma biçimini gösteren basit çizim
+  example: Sunumda bu diyagram işimizi çok kolaylaştırdı.
+  en: diagram   | alternatives: chart
+  de: Diagramm   | alternatives: Schaubild  <- CHECK
+
+## WORD: diyalekt
+[diyalekt:language_variety] noun · C1
+  gloss: a regional or social variety of a language
+  definition: bir dilin bölgeye veya topluma göre değişen konuşma biçimi
+  example: Bu köyde konuşulan diyalekt, şehirdekinden oldukça farklı.
+  en: dialect   | alternatives: variety
+  de: Dialekt   | alternatives: Mundart  <- CHECK
+
+## WORD: diyalektik
+[diyalektik:philosophical_method] noun · C1
+  gloss: philosophical method of reasoning through opposing ideas
+  definition: bir konuyu karşıt görüşleri inceleyerek anlama yöntemi
+  example: Seminerde diyalektik üzerine uzun bir tartışma yaptık.
+  en: dialectic
+  de: Dialektik  <- CHECK
+
+## WORD: diyaliz
+[diyaliz:medical_treatment] noun · C1
+  gloss: medical treatment that filters waste from the blood
+  definition: kandaki atık maddelerin özel bir yöntemle temizlenmesi
+  example: Babam haftada üç gün diyalize giriyor.
+  en: dialysis
+  de: Dialyse  <- CHECK
+
+## WORD: diyalog
+[diyalog:conversation_between_people] noun · B1
+  gloss: a conversation between two or more people
+  definition: iki veya daha çok kişinin karşılıklı konuşması
+  example: Öğrenciler arasında kısa bir diyalog başladı.
+  en: conversation   | alternatives: dialogue
+  de: Dialog   | alternatives: Gespräch  <- CHECK
+
+## WORD: diyar
+[diyar:region_land] noun · B1
+  gloss: a region, country or land, often used in a literary or formal way
+  definition: belirli özellikleri olan geniş bir yer veya ülke
+  example: Yıllar sonra doğduğu diyara geri döndü.
+  en: land   | alternatives: region / country
+  de: Land   | alternatives: Gegend / Region  <- CHECK
+
+## WORD: diye
+[diye:quoted_content] conjunction · A1
+  gloss: introduces words or thoughts someone says, thinks, or knows
+  definition: birinin söylediği veya düşündüğü sözleri aktaran bağlaç
+  example: Annem “erken gel” diye mesaj attı.
+  en: saying   | alternatives: that
+  de: dass  <- CHECK
+[diye:purpose] conjunction · A2
+  gloss: expresses purpose, meaning so that or in order to
+  definition: bir işin hangi amaçla yapıldığını anlatan söz
+  example: Erken çıktım, otobüse yetişeyim diye.
+  en: so that   | alternatives: in order to
+  de: damit  <- CHECK
+[diye:called_named] preposition · A2
+  gloss: means called or named, introducing a name or label
+  definition: bir kişiye veya şeye verilen adı göstermek için kullanılan söz
+  example: Bu yemeğin adı evde anne köftesi diye geçiyor.
+  en: called   | alternatives: named
+  de: genannt   | alternatives: bezeichnet / namens  <- CHECK
+[diye:reason] conjunction · B1
+  gloss: introduces a reason or assumption for an action
+  definition: bir işin nedenini veya varsayımını belirten bağlaç
+  example: Hasta diye bugün okula gelmedi.
+  en: because
+  de: weil   | alternatives: da  <- CHECK
+
+## WORD: diyet
+[diyet:weight_loss_diet] noun · A2
+  gloss: a special way of eating to lose weight or for health
+  definition: kilo vermek için uygulanan özel beslenme düzeni
+  example: Doktor bana yeni bir diyet önerdi.
+  en: diet
+  de: Diät  <- CHECK
+
+## WORD: diyetisyen
+[diyetisyen:nutrition_expert] noun · C1
+  gloss: a person who gives advice about food and healthy eating
+  definition: beslenme ve sağlıklı yemek konusunda uzman olan kişi
+  example: Doktorum beni bir diyetisyene yönlendirdi.
+  en: dietitian   | alternatives: nutritionist
+  de: Ernährungsberater   | alternatives: Diätassistent  <- CHECK
+
+## WORD: diz
+[diz:knee] noun · A1
+  gloss: the joint in the middle of the leg
+  definition: bacağın ortasındaki eklem yeri
+  example: Düştüm ve dizim çok acıyor.
+  en: knee
+  de: Knie  <- CHECK
+
+## WORD: dizayn
+[dizayn:design_style] noun · A2
+  gloss: the way something is planned and made to look
+  definition: bir şeyin görünüşünü ve düzenini oluşturma biçimi
+  example: Bu kafenin dizaynı çok sade ve güzel.
+  en: design
+  de: Design   | alternatives: Gestaltung  <- CHECK
+
+## WORD: dize
+[dize:line_of_verse] noun · B2
+  gloss: a single line of a poem or song
+  definition: şiirde veya şarkıda alt alta yazılan satırlardan her biri
+  example: Şair bu dizede denizi anlatıyor.
+  en: line   | alternatives: verse
+  de: Verszeile   | alternatives: Vers  <- CHECK

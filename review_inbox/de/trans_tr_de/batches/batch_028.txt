@@ -1,0 +1,2277 @@
+## WORD: profil
+[profil:outline_side_view] noun · B2
+  gloss: the outline or shape of something viewed from the side
+  definition: bir şeyin yandan bakıldığında görünen dış çizgisi
+  example: Dağların profili gün batımında çok net görünüyordu.
+  en: profile   | alternatives: silhouette
+  de: Profil   | alternatives: Silhouette / Umriss  <- CHECK
+
+## WORD: program
+[program:schedule_plan] noun · A1
+  gloss: a plan of activities or events and when they happen
+  definition: bir günde yapılacak işlerin ve saatlerinin listesi
+  example: Gezi programı saat sekizde başlıyor.
+  en: schedule   | alternatives: itinerary
+  de: Programm  <- CHECK
+[program:computer_software] noun · A2
+  gloss: a set of instructions that makes a computer work
+  definition: bilgisayarın çalışmasını sağlayan komutlar bütünü
+  example: Bilgisayarıma yeni bir program kurdum.
+  en: program   | alternatives: software / application
+  de: Programm   | alternatives: Software  <- CHECK
+[program:tv_show] noun · A2
+  gloss: a broadcast show on television or radio
+  definition: televizyon veya radyoda izlenen ya da dinlenen yayın
+  example: Akşam bu programı ailemle izleyeceğim.
+  en: show   | alternatives: program / TV show
+  de: Sendung   | alternatives: Programm  <- CHECK
+
+## WORD: programlamak
+[programlamak:write_computer_code] verb · B1
+  gloss: to write or develop computer software by entering code
+  definition: bilgisayarda çalışan bir uygulama için komutlar yazmak
+  example: Yeni oyunu programlamak için bilgisayarını açtı.
+  en: to program   | alternatives: to code
+  de: programmieren  <- CHECK
+[programlamak:plan_schedule] verb · B2
+  gloss: to plan or arrange something in advance
+  definition: bir işin ne zaman ve nasıl yapılacağını önceden kararlaştırmak
+  example: Toplantıları gelecek hafta için programladık.
+  en: to schedule   | alternatives: to plan
+  de: planen   | alternatives: einplanen  <- CHECK
+
+## WORD: proje
+[proje:plan_project] noun · A2
+  gloss: a planned piece of work with a specific goal
+  definition: belirli bir amaca ulaşmak için planlanan çalışma
+  example: Okulda yeni bir proje üzerinde çalışıyoruz.
+  en: project
+  de: Projekt   | alternatives: Vorhaben  <- CHECK
+[proje:draft_design] noun · B2
+  gloss: a preliminary design or plan for a building or product
+  definition: bir yapı ya da ürün için hazırlanan ilk taslak çizim
+  example: Mimar yeni binanın projesini müşteriye gösterdi.
+  en: design   | alternatives: plan
+  de: Entwurf   | alternatives: Plan  <- CHECK
+
+## WORD: projeksiyon
+[projeksiyon:projector_device] noun · B2
+  gloss: a device that projects images onto a screen
+  definition: görüntüyü bir perdeye yansıtan elektronik cihaz
+  example: Sunum için projeksiyonu toplantı odasına kurduk.
+  en: projector
+  de: Projektor  <- CHECK
+[projeksiyon:projected_image] noun · B2
+  gloss: an image displayed on a screen or surface by a projector
+  definition: bir cihazın perdeye yansıttığı görüntü
+  example: Sunum sırasında projeksiyon duvarda net görünmüyordu.
+  en: projection   | alternatives: projected image
+  de: Projektion   | alternatives: Projektionsbild  <- CHECK
+
+## WORD: promosyon
+[promosyon:sales_promotion] noun · B1
+  gloss: a special offer or campaign intended to increase sales
+  definition: satışları artırmak için belirli süreyle sunulan özel fiyat veya kampanya
+  example: Bu hafta mağazada promosyon var.
+  en: promotion   | alternatives: special offer
+  de: Sonderangebot   | alternatives: Aktion  <- CHECK
+[promosyon:free_promotional_gift] noun · B1
+  gloss: a free item given to attract customers or advertise a product
+  definition: müşteri çekmek için bedava verilen küçük hediye
+  example: Mağaza her alışverişte bir promosyon veriyor.
+  en: freebie   | alternatives: giveaway
+  de: Werbegeschenk  <- CHECK
+
+## WORD: propaganda
+[propaganda:biased_promotion] noun · B1
+  gloss: information spread to make people support a particular idea or group
+  definition: bir düşünceyi veya grubu destekletmek için yayılan taraflı bilgi
+  example: Seçim öncesinde her parti yoğun propaganda yaptı.
+  en: propaganda
+  de: Propaganda  <- CHECK
+
+## WORD: prosedür
+[prosedür:official_procedure] noun · B1
+  gloss: the official steps or process for doing something
+  definition: bir işin resmi olarak yapılması için izlenen belirli adımlar
+  example: Başvuru için gerekli prosedür oldukça uzun sürüyor.
+  en: procedure   | alternatives: process
+  de: Verfahren   | alternatives: Prozedur  <- CHECK
+
+## WORD: proses
+[proses:process] noun · C1
+  gloss: a series of actions or steps leading to a result
+  definition: bir sonuca ulaşmak için sırayla yapılan işlem ve aşamaların bütünü
+  example: Bu proses, ürünün kalitesini doğrudan etkiliyor.
+  en: process
+  de: Prozess   | alternatives: Ablauf  <- CHECK
+
+## WORD: prospektüs
+[prospektüs:product_information_leaflet] noun · C1
+  gloss: a printed leaflet giving information about a product, especially medicine
+  definition: bir ürünle, özellikle ilaçla ilgili bilgileri içeren basılı kâğıt
+  example: Doktor, ilacın prospektüsünü dikkatlice okumamı söyledi.
+  en: package insert   | alternatives: leaflet / patient information leaflet
+  de: Beipackzettel   | alternatives: Packungsbeilage  <- CHECK
+
+## WORD: prostat
+[prostat:prostate_gland] noun · B2
+  gloss: the small gland in men near the bladder
+  definition: erkeklerde, idrar torbasının yakınında bulunan küçük salgı bezi
+  example: Doktor, prostat için düzenli kontrol önerdi.
+  en: prostate
+  de: Prostata  <- CHECK
+
+## WORD: protein
+[protein:nutrient_macromolecule] noun · B1
+  gloss: a nutrient found in foods like meat, eggs and beans
+  definition: vücudun gelişmesi ve sağlıklı kalması için gereken besin maddesi
+  example: Spor yaptıktan sonra protein içeren bir öğün yedim.
+  en: protein
+  de: Protein   | alternatives: Eiweiß  <- CHECK
+
+## WORD: protesto
+[protesto:protest] noun · B1
+  gloss: an expression or action showing strong disagreement or opposition
+  definition: bir duruma ya da karara karşı duyulan güçlü karşı çıkışı gösteren söz veya eylem
+  example: Öğrenciler yeni kurallara karşı protesto düzenledi.
+  en: protest   | alternatives: demonstration
+  de: Protest   | alternatives: Demonstration  <- CHECK
+
+## WORD: protez
+[protez:artificial_body_part] noun · B2
+  gloss: an artificial body part that replaces a missing or damaged one
+  definition: eksik veya hasarlı bir vücut bölümünün yerine kullanılan yapay parça
+  example: Kaza sonrası bacağına takılan protezle yeniden yürümeye başladı.
+  en: prosthesis   | alternatives: artificial limb
+  de: Prothese  <- CHECK
+
+## WORD: protokol
+[protokol:official_protocol_rules] noun · B1
+  gloss: formal rules or procedures for official events and communication
+  definition: resmî tören ve görüşmelerde izlenen düzen ve kurallar
+  example: Tören başlamadan önce protokol kurallarını kontrol ettiler.
+  en: protocol
+  de: Protokoll  <- CHECK
+
+## WORD: proton
+[proton:subatomic_particle] noun · B1
+  gloss: a positively charged particle in the nucleus of an atom
+  definition: atomun merkezinde bulunan ve artı elektrik yükü taşıyan çok küçük parçacık
+  example: Bu atomda üç proton ve dört nötron var.
+  en: proton
+  de: Proton  <- CHECK
+
+## WORD: prototip
+[prototip:prototype] noun · B2
+  gloss: an early model used to test or develop a product
+  definition: bir ürünün nasıl çalıştığını denemek için hazırlanan ilk örnek
+  example: Yeni cihazın prototipini fuardan önce müşterilere gösterdik.
+  en: prototype
+  de: Prototyp  <- CHECK
+
+## WORD: prova
+[prova:rehearsal] noun · B2
+  gloss: a practice session for a play, concert, or other performance
+  definition: bir gösteri öncesinde, herkesin nasıl hareket edeceğini ve ne yapacağını çalıştığı hazırlık çalışması
+  example: Konserden önce son provamızı yaptık.
+  en: rehearsal
+  de: Probe  <- CHECK
+[prova:clothing_fitting] noun · B2
+  gloss: trying on clothing to check or adjust how it fits
+  definition: bir giysiyi üzerinde deneyerek uygunluğunu kontrol etme işi
+  example: Düğün elbisemin provası yarın terzi dükkânında yapılacak.
+  en: fitting
+  de: Anprobe  <- CHECK
+
+## WORD: provokasyon
+[provokasyon:provocation] noun · C1
+  gloss: the act of provoking someone or stirring up trouble
+  definition: birini kızdırmak veya olay çıkarmak için yapılan kışkırtma
+  example: Polis, kalabalığın arasındaki provokasyonu hemen fark etti.
+  en: provocation   | alternatives: incitement
+  de: Provokation  <- CHECK
+
+## WORD: psikanaliz
+[psikanaliz:psychoanalysis] noun · C1
+  gloss: a method of treating mental disorders developed by Freud
+  definition: ruhsal sorunları konuşarak çözmeyi amaçlayan bir tedavi yöntemi
+  example: Doktoru, haftada üç gün psikanaliz tedavisi görmesini önerdi.
+  en: psychoanalysis
+  de: Psychoanalyse  <- CHECK
+
+## WORD: psikiyatr
+[psikiyatr:psychiatrist] noun · C1
+  gloss: a doctor who treats mental illnesses
+  definition: ruh sağlığı sorunlarını inceleyip ilaçla tedavi edebilen tıp doktoru
+  example: Psikiyatr, tedavi planını hastasıyla birlikte gözden geçirdi.
+  en: psychiatrist
+  de: Psychiater  <- CHECK
+
+## WORD: psikiyatri
+[psikiyatri:medical_field] noun · B1
+  gloss: the branch of medicine dealing with mental disorders
+  definition: ruhsal sorunları inceleyen ve tedavi eden tıp dalı
+  example: Doktorum beni psikiyatri bölümüne yönlendirdi.
+  en: psychiatry
+  de: Psychiatrie  <- CHECK
+
+## WORD: psikolog
+[psikolog:psychologist] noun · A2
+  gloss: a person trained to study the mind and treat mental problems
+  definition: akıl ve duygular üzerine eğitim almış, ruhsal sorunlara yardım eden uzman
+  example: Zor günlerinde bir psikologdan yardım istemeye karar verdi.
+  en: psychologist
+  de: Psychologe   | alternatives: Psychologin  <- CHECK
+
+## WORD: psikoloji
+[psikoloji:study_of_mind] noun · B1
+  gloss: the scientific study of the mind and behaviour
+  definition: insanın düşünce ve davranışlarını inceleyen bilim dalı
+  example: Üniversitede psikoloji okumak istiyor.
+  en: psychology
+  de: Psychologie  <- CHECK
+
+## WORD: psikolojik
+[psikolojik:psychological_mental] adjective · B1
+  gloss: relating to the mind or mental processes
+  definition: insanın düşünce ve duygularıyla ilgili olan
+  example: Sınav stresi onun üzerinde psikolojik bir baskı oluşturdu.
+  en: psychological
+  de: psychisch   | alternatives: psychologisch / seelisch  <- CHECK
+
+## WORD: psikopat
+[psikopat:psychopath_person] noun · B2
+  gloss: a person with a severe personality disorder, lacking empathy
+  definition: başkalarının duygularını önemsemeyen ve ciddi kişilik sorunları olan kişi
+  example: Filmdeki katil, gerçek bir psikopat olarak gösteriliyordu.
+  en: psychopath
+  de: Psychopath   | alternatives: Psychopathin  <- CHECK
+
+## WORD: psikoterapi
+[psikoterapi:psychotherapy] noun · B2
+  gloss: treatment of mental or emotional problems using psychological methods
+  definition: ruhsal ya da duygusal sorunları konuşma ve davranış temelli yöntemlerle tedavi etme
+  example: Zor bir dönemden geçtiği için haftada bir psikoterapi alıyor.
+  en: psychotherapy
+  de: Psychotherapie  <- CHECK
+
+## WORD: psişik
+[psişik:psychic_paranormal] adjective · B2
+  gloss: relating to the mind or to paranormal mental powers
+  definition: zihin ve doğaüstü zihinsel güçlerle ilgili olan
+  example: Bazı insanlar psişik yeteneklere sahip olduklarına inanıyor.
+  en: psychic
+  de: übersinnlich   | alternatives: psychisch  <- CHECK
+
+## WORD: puan
+[puan:score_points] noun · A1
+  gloss: points scored in a game, sport, test, or competition
+  definition: bir oyun, spor ya da sınavda başarıyı gösteren sayı
+  example: Son soruyu doğru cevaplayıp iki puan aldım.
+  en: point
+  de: Punkt   | alternatives: Punktzahl  <- CHECK
+[puan:rating_score] noun · A2
+  gloss: a mark or rating used to assess performance or quality
+  definition: bir başarıyı veya niteliği değerlendirmek için verilen sayı
+  example: Film için beş puan verdim.
+  en: rating   | alternatives: score / mark
+  de: Punktzahl   | alternatives: Bewertung  <- CHECK
+
+## WORD: puanlamak
+[puanlamak:assign_score] verb · B2
+  gloss: to give points or a score to something
+  definition: bir şeye sayısal değer vererek not vermek
+  example: Jüri her yarışmacıyı ayrı ayrı puanladı.
+  en: to score   | alternatives: to grade / to rate
+  de: bewerten   | alternatives: benoten  <- CHECK
+
+## WORD: puding
+[puding:dessert_pudding] noun · A2
+  gloss: a sweet soft dessert made with milk, sugar and starch
+  definition: süt, şeker ve nişastayla yapılan yumuşak tatlı
+  example: Akşam yemeğinden sonra çocuklara puding hazırladım.
+  en: pudding
+  de: Pudding  <- CHECK
+
+## WORD: pudra
+[pudra:cosmetic_powder] noun · B1
+  gloss: fine cosmetic powder for the skin or face
+  definition: cilt bakımında kullanılan çok ince toz
+  example: Yüzüne biraz pudra sürüp dışarı çıktı.
+  en: powder   | alternatives: face powder
+  de: Puder  <- CHECK
+
+## WORD: pul
+[pul:postage_stamp] noun · A2
+  gloss: a small label attached to a letter to pay for postage
+  definition: mektubun gönderilmesi için ücret ödendiğini gösteren küçük kâğıt
+  example: Zarfın üzerine pulu yapıştırıp postaneye gittim.
+  en: stamp
+  de: Briefmarke  <- CHECK
+
+## WORD: pulluk
+[pulluk:plough_farm_tool] noun · B1
+  gloss: a farm tool used to turn and break up soil
+  definition: toprağı çevirip havalandırmak için traktörün arkasına takılan tarım aleti
+  example: Çiftçi tarlayı sürmek için pulluğu traktöre bağladı.
+  en: plow
+  de: Pflug  <- CHECK
+
+## WORD: puma
+[puma:cougar_animal] noun · B2
+  gloss: a large wild cat of the Americas; also its fur
+  definition: Amerika kıtasında yaşayan, aslanı andıran büyük bir yaban kedisi
+  example: Belgeselde bir puma yavrusunu annesiyle gördük.
+  en: cougar   | alternatives: puma / mountain lion
+  de: Puma   | alternatives: Berglöwe  <- CHECK
+
+## WORD: pupa
+[pupa:insect_pupa] noun · C1
+  gloss: the insect life stage between larva and adult
+  definition: larvadan sonra ve yetişkin böcekten önceki gelişim evresi
+  example: Bu böceğin pupası yaprağın altında duruyor.
+  en: pupa
+  de: Puppe  <- CHECK
+
+## WORD: puro
+[puro:cigar] noun · B1
+  gloss: a roll of dried tobacco leaves for smoking
+  definition: kurutulmuş tütün yapraklarından yapılan, içilen kalın bir tütün ürünü
+  example: Dedesinin elinde her akşam bir puro olurdu.
+  en: cigar
+  de: Zigarre  <- CHECK
+
+## WORD: puslu
+[puslu:hazy_misty] adjective · A2
+  gloss: covered with mist or haze; not clear to see
+  definition: üzerinde hafif sis olan, net görülmeyen
+  example: Sabah dağlar puslu görünüyordu.
+  en: misty   | alternatives: hazy
+  de: dunstig   | alternatives: neblig  <- CHECK
+[puslu:blurred_unclear] adjective · B1
+  gloss: unclear, vague, not sharply defined
+  definition: net olmayan, sınırları veya ayrıntıları kolayca seçilemeyen
+  example: Anlattığı plan hâlâ biraz puslu görünüyor.
+  en: vague   | alternatives: hazy / blurred
+  de: unklar   | alternatives: verschwommen / vage  <- CHECK
+
+## WORD: pusu
+[pusu:ambush] noun · B1
+  gloss: a hidden position from which to attack by surprise
+  definition: birine ansızın saldırmak için gizlenerek beklenen yer
+  example: Askerler yolun kenarında pusu kurmuştu.
+  en: ambush
+  de: Hinterhalt  <- CHECK
+
+## WORD: pusula
+[pusula:compass] noun · B2
+  gloss: a device with a needle that shows direction, especially north
+  definition: yönleri bulmaya yarayan, ibresi kuzeyi gösteren araç
+  example: Dağda kaybolunca pusulaya bakıp yönümüzü bulduk.
+  en: compass
+  de: Kompass  <- CHECK
+[pusula:short_note] noun · B2
+  gloss: a brief written message on paper, often left for someone
+  definition: birine bilgi vermek için kısa olarak kâğıda yazılan mesaj
+  example: Kapının yanına sana bir pusula bıraktım.
+  en: note   | alternatives: message
+  de: Notiz   | alternatives: Zettel  <- CHECK
+
+## WORD: put
+[put:idol_statue] noun · B1
+  gloss: a statue or image worshipped as a god
+  definition: tanrı sayılıp önünde ibadet edilen heykel veya resim
+  example: Eski tapınakta büyük bir put vardı.
+  en: idol
+  de: Götzenbild   | alternatives: Götze  <- CHECK
+
+## WORD: putperest
+[putperest:idolater] noun · C1
+  gloss: a person who worships idols or images
+  definition: ilah olarak gördüğü nesnelere veya tasvirlere tapınan kişi
+  example: Eski çağlarda bu bölgede putperestler yaşıyordu.
+  en: idolater
+  de: Götzendiener  <- CHECK
+[putperest:pagan] adjective · C1
+  gloss: worshipping idols; heathen, not believing in one God
+  definition: birden çok tanrıya inanan ve onlara tapınan
+  example: Eski kavimler putperest inançlara sahipti.
+  en: pagan   | alternatives: heathen / idolatrous
+  de: heidnisch   | alternatives: götzendienerisch  <- CHECK
+
+## WORD: pürdikkat
+[pürdikkat:fully_attentive] adjective · C1
+  gloss: paying complete, focused attention; all ears
+  definition: bütün zihnini bir şeye vermiş
+  example: Öğrenciler öğretmeni pürdikkat dinleyerek notlar aldı.
+  en: attentive   | alternatives: rapt / all ears
+  de: aufmerksam  <- CHECK
+
+## WORD: püre
+[püre:puree] noun · A2
+  gloss: food mashed or blended into a smooth, soft mixture
+  definition: ezilerek yumuşak ve pürüzsüz hale getirilmiş yiyecek
+  example: Annem akşam yemeği için patates püresi hazırladı.
+  en: puree
+  de: Püree  <- CHECK
+
+## WORD: pürüz
+[pürüz:roughness_surface] noun · B2
+  gloss: a rough spot or unevenness on a surface
+  definition: bir yüzeyde çevresinden yüksek ya da alçak kalan küçük bölüm
+  example: Ustanın zımparası tahtadaki pürüzleri giderdi.
+  en: roughness   | alternatives: rough spot / unevenness
+  de: Unebenheit   | alternatives: Rauheit  <- CHECK
+[pürüz:complication_problem] noun · B2
+  gloss: a small problem or complication that spoils something
+  definition: bir işi bozan küçük sorun veya engel
+  example: Projede birkaç pürüz çıktı ama hepsini çözdük.
+  en: hitch   | alternatives: snag
+  de: Problem   | alternatives: Problemchen / Schwierigkeit / Haken  <- CHECK
+
+## WORD: pürüzsüz
+[pürüzsüz:smooth_surface] adjective · A2
+  gloss: having an even surface, without roughness or bumps
+  definition: yüzeyi düz olan, çıkıntısı ya da engebesi bulunmayan
+  example: Bebeğin cildi çok pürüzsüz ve yumuşacık.
+  en: smooth
+  de: glatt   | alternatives: eben  <- CHECK
+[pürüzsüz:flawless] adjective · B2
+  gloss: without problems or faults; perfect and unblemished
+  definition: hiçbir kusuru veya eksiği olmayan, kusursuz
+  example: Sunumun pürüzsüz geçmesi için saatlerce çalıştık.
+  en: flawless   | alternatives: perfect
+  de: einwandfrei   | alternatives: reibungslos / makellos  <- CHECK
+
+## WORD: püskürmek
+[püskürmek:spurt_out] verb · B2
+  gloss: to send out liquid, gas or powder in a sudden stream
+  definition: sıvı, gaz veya toz olarak birden güçlüce dışarı fırlamak
+  example: Hortumdan su birden yüzüme püskürdü.
+  en: to spurt   | alternatives: to spray
+  de: spritzen   | alternatives: herausspritzen  <- CHECK
+[püskürmek:erupt_volcano] verb · B2
+  gloss: of a volcano, to throw out lava and ash
+  definition: yanardağ gibi, içinden lav ve kül fırlatmak
+  example: Yanardağ yüz yıldır sessizdi ama dün yeniden püskürmeye başladı.
+  en: to erupt
+  de: ausbrechen  <- CHECK
+
+## WORD: pıhtı
+[pıhtı:blood_clot] noun · B2
+  gloss: a thickened lump of blood in the body
+  definition: damarda oluşan koyulaşmış kan kütlesi
+  example: Doktor, bacaktaki damarda bir pıhtı olduğunu söyledi.
+  en: clot   | alternatives: blood clot
+  de: Blutgerinnsel  <- CHECK
+
+## WORD: pınar
+[pınar:spring_water_source] noun · B1
+  gloss: a natural source where water flows out of the ground
+  definition: yer altındaki suyun kendiliğinden yeryüzüne çıktığı yer
+  example: Yürüyüş sırasında pınardan su içtik.
+  en: spring
+  de: Quelle  <- CHECK
+
+## WORD: pısırık
+[pısırık:timid_person] adjective · B2
+  gloss: lacking courage and confidence; shy and easily intimidated
+  definition: korkak ve çekingen davranan, kendine güveni olmayan
+  example: Toplantıda hiç konuşmadı, çok pısırık davrandı.
+  en: timid   | alternatives: shy / meek
+  de: schüchtern   | alternatives: ängstlich  <- CHECK
+
+## WORD: radar
+[radar:radar_detection_system] noun · B2
+  gloss: a system using radio waves to detect and locate objects
+  definition: radyo dalgalarıyla uzaktaki nesneleri bulup yerini belirleyen cihaz
+  example: Gemi kaptanı sisli havada radar sayesinde kayaları fark etti.
+  en: radar
+  de: Radar  <- CHECK
+
+## WORD: radikal
+[radikal:fundamental_change] adjective · B2
+  gloss: favoring or involving far-reaching, fundamental change
+  definition: bir konuda büyük ve temel değişiklikleri savunan
+  example: Komite, radikal değişiklikler için yeni bir plan hazırladı.
+  en: radical   | alternatives: far-reaching
+  de: radikal   | alternatives: grundlegend  <- CHECK
+
+## WORD: radyasyon
+[radyasyon:radiation_energy] noun · B1
+  gloss: energy sent out as rays or waves, e.g. from nuclear sources
+  definition: bazı kaynaklardan ışınlar veya dalgalar hâlinde yayılan enerji
+  example: Uzmanlar, bölgede radyasyon ölçümü yaptı.
+  en: radiation
+  de: Strahlung  <- CHECK
+
+## WORD: radyatör
+[radyatör:heating_device] noun · B2
+  gloss: a device that heats a room
+  definition: bir odayı ısıtan, genellikle metalden yapılmış araç
+  example: Kışın odayı ısıtmak için radyatörü açtık.
+  en: radiator   | alternatives: heater
+  de: Heizkörper  <- CHECK
+
+## WORD: radyo
+[radyo:radio_device] noun · A1
+  gloss: a device that receives broadcast sound signals
+  definition: uzaktaki sesleri havadan alıp dinlemeyi sağlayan araç
+  example: Yemek yaparken radyoyu açıp müzik dinlerim.
+  en: radio
+  de: Radio  <- CHECK
+
+## WORD: radyoaktif
+[radyoaktif:radioactive] adjective · B2
+  gloss: emitting harmful energy from atomic nuclei
+  definition: atom çekirdeklerinden canlılara zarar verebilen ışınlar yayan
+  example: Bu bölgede radyoaktif madde bulunup bulunmadığı ölçülüyor.
+  en: radioactive
+  de: radioaktiv  <- CHECK
+
+## WORD: radyum
+[radyum:chemical_element] noun · B2
+  gloss: a radioactive chemical element that glows and was once used in medicine
+  definition: karanlıkta ışık veren ve geçmişte tedavide kullanılan bir element
+  example: Eski saatlerin kadranında radyum kullanılmış.
+  en: radium
+  de: Radium  <- CHECK
+
+## WORD: raf
+[raf:shelf] noun · A1
+  gloss: a flat board or level for putting things on
+  definition: eşya koymak için kullanılan düz tahta
+  example: Kitapları üst rafa koydum.
+  en: shelf
+  de: Regalbrett   | alternatives: Ablage / Bord  <- CHECK
+
+## WORD: rafine
+[rafine:refined_purified] adjective · C1
+  gloss: purified or processed, especially of oil, sugar or metals
+  definition: istenmeyen maddeleri ayrılarak daha saf hâle getirilmiş
+  example: Bu rafine yağla sebzeleri tavada kavurabilirsin.
+  en: refined   | alternatives: purified / processed
+  de: raffiniert  <- CHECK
+
+## WORD: rafineri
+[rafineri:refinery] noun · B2
+  gloss: a factory that purifies raw materials such as oil or sugar
+  definition: ham petrolü veya şekeri işleyip temizleyen büyük fabrika
+  example: Petrol, boru hatlarıyla rafineriye taşındı.
+  en: refinery
+  de: Raffinerie  <- CHECK
+
+## WORD: rafting
+[rafting:whitewater_rafting] noun · C1
+  gloss: the sport of traveling down a river in an inflatable raft
+  definition: hızlı akan nehirlerde şişme bir botla yapılan spor
+  example: Tatilimizde rafting yapmak için nehre gittik.
+  en: rafting
+  de: Rafting  <- CHECK
+
+## WORD: ragbi
+[ragbi:sport_rugby] noun · B1
+  gloss: a team sport played with an oval ball
+  definition: oval bir topla oynanan, iki takımın karşılaştığı bir spor
+  example: Okul takımımız ragbi turnuvasına katıldı.
+  en: rugby
+  de: Rugby  <- CHECK
+
+## WORD: rahat
+[rahat:comfortable] adjective · A2
+  gloss: giving physical ease; not causing pain or discomfort
+  definition: vücuda kolaylık veren, acı ya da sıkıntı vermeyen
+  example: Bu koltuk çok rahat, bütün gün oturabilirim.
+  en: comfortable
+  de: bequem   | alternatives: komfortabel  <- CHECK
+[rahat:relaxed_calm] adjective · A2
+  gloss: free from worry or stress; calm
+  definition: kaygı ya da gerginlik duymayan, sakin
+  example: Sınavdan önce rahat görünüyordu.
+  en: relaxed   | alternatives: calm
+  de: entspannt   | alternatives: gelassen / ruhig  <- CHECK
+[rahat:comfortably] adverb · A2
+  gloss: in a comfortable or easy manner, without difficulty
+  definition: zorlanmadan, kolay ve uygun bir biçimde
+  example: Bu koltukta saatlerce rahat oturabilirim.
+  en: comfortably   | alternatives: easily
+  de: bequem  <- CHECK
+
+## WORD: rahatlamak
+[rahatlamak:become_relaxed] verb · A2
+  gloss: to become calm or less tense
+  definition: gerginliği ve sıkıntısı azalıp sakin bir duruma gelmek
+  example: Sınavdan sonra biraz rahatlamak için parka gittim.
+  en: to relax
+  de: sich entspannen  <- CHECK
+[rahatlamak:feel_relief] verb · B1
+  gloss: to feel relief after a worry or difficulty is gone
+  definition: bir sorun bitince kaygı duymayı bırakmak
+  example: Sonuçları öğrenince rahatladım, artık endişelenmiyorum.
+  en: to feel relieved   | alternatives: to be relieved
+  de: erleichtert sein   | alternatives: aufatmen  <- CHECK
+
+## WORD: rahatlık
+[rahatlık:comfort_ease] noun · A2
+  gloss: the state of being comfortable or at ease
+  definition: kişinin kendini iyi hissettiği ve zorlanmadığı durum
+  example: Bu koltukta uzun süre oturmak büyük rahatlık.
+  en: comfort   | alternatives: ease
+  de: Bequemlichkeit   | alternatives: Komfort  <- CHECK
+[rahatlık:relief] noun · B1
+  gloss: the feeling of being free from worry or burden
+  definition: endişe ve sorumluluklar azalınca oluşan iyi duygu
+  example: Sonuçları öğrenince büyük bir rahatlık hissettim.
+  en: relief
+  de: Erleichterung  <- CHECK
+
+## WORD: rahatsız
+[rahatsız:unwell_ill] adjective · A2
+  gloss: feeling ill or not healthy
+  definition: sağlığı iyi olmayan, kendini hasta hisseden
+  example: Ateşim var, bugün kendimi rahatsız hissediyorum.
+  en: unwell   | alternatives: ill / sick
+  de: unwohl   | alternatives: krank  <- CHECK
+[rahatsız:disturbed_bothered] adjective · B1
+  gloss: annoyed or bothered by something
+  definition: bir şeyden hoşlanmayan, ondan huzursuz olan
+  example: Yüksek sesten çok rahatsız oldum.
+  en: annoyed   | alternatives: bothered / disturbed
+  de: genervt   | alternatives: gestört / verärgert  <- CHECK
+[rahatsız:uncomfortable] adjective · A2
+  gloss: not physically comfortable
+  definition: oturunca veya yatınca bedeni yoran, iyi gelmeyen
+  example: Bu sandalye saatlerce oturmak için çok rahatsız.
+  en: uncomfortable
+  de: unbequem  <- CHECK
+
+## WORD: rahatsız edici
+[rahatsız edici:disturbing] adjective · A2
+  gloss: causing annoyance or inconvenience to someone
+  definition: başkasına sorun çıkaran ya da canını sıkan
+  example: Yan daireden gelen yüksek ses çok rahatsız edici.
+  en: annoying   | alternatives: bothersome
+  de: störend   | alternatives: lästig  <- CHECK
+[rahatsız edici:uncomfortable_uneasy] adjective · B1
+  gloss: making someone feel uneasy or worried
+  definition: bir kişide huzursuzluk veya endişe yaratan
+  example: Bu sessizlik bana rahatsız edici geliyor.
+  en: unsettling
+  de: beunruhigend   | alternatives: unangenehm  <- CHECK
+
+## WORD: rahatsız etmek
+[rahatsız etmek:disturb_bother] verb · A2
+  gloss: to interrupt or annoy someone, make them uncomfortable
+  definition: birinin işini bölmek veya onu huzursuz etmek
+  example: Lütfen uyuyan bebeği rahatsız etmeyin.
+  en: to disturb   | alternatives: to bother / to annoy
+  de: stören   | alternatives: belästigen  <- CHECK
+[rahatsız etmek:make_ill] verb · B1
+  gloss: to make someone feel unwell or sick
+  definition: birinin sağlığını bozmak, kendini kötü hissetmesine yol açmak
+  example: Ağır yemekler midesini rahatsız ediyor.
+  en: to upset
+  de: krank machen   | alternatives: bekommen  <- CHECK
+
+## WORD: rahatsız olmak
+[rahatsız olmak:feel_unwell] verb · A2
+  gloss: to feel ill or physically unwell
+  definition: kendini iyi hissetmemek
+  example: Bugün biraz rahatsız oldum, işe gitmedim.
+  en: to feel unwell   | alternatives: to feel ill
+  de: sich unwohl fühlen  <- CHECK
+
+## WORD: rahatça
+[rahatça:comfortably] adverb · A2
+  gloss: in a comfortable, relaxed way
+  definition: sıkıntı duymadan, huzurlu ve kolay bir biçimde
+  example: Koltukta rahatça oturup kitabımı okudum.
+  en: comfortably
+  de: bequem   | alternatives: gemütlich  <- CHECK
+[rahatça:easily_freely] adverb · A2
+  gloss: without difficulty or restriction; freely
+  definition: engel olmadan, kolay bir biçimde
+  example: Bahçede rahatça koşup oynayabilirsin.
+  en: freely   | alternatives: easily
+  de: ungehindert   | alternatives: frei  <- CHECK
+
+## WORD: rahibe
+[rahibe:nun] noun · B1
+  gloss: a woman who lives in a convent and devotes her life to religion
+  definition: manastırda yaşayan ve hayatını dine adayan kadın
+  example: Rahibe her sabah kilisede dua eder.
+  en: nun
+  de: Nonne  <- CHECK
+
+## WORD: rahim
+[rahim:uterus] noun · B1
+  gloss: the organ in which a baby develops before birth
+  definition: kadın vücudunda bebeğin doğmadan önce geliştiği organ
+  example: Doktor, bebeğin rahim içinde sağlıklı geliştiğini söyledi.
+  en: uterus   | alternatives: womb
+  de: Gebärmutter   | alternatives: Uterus  <- CHECK
+
+## WORD: rahip
+[rahip:priest] noun · B1
+  gloss: a man who is a religious leader in a Christian church
+  definition: Hristiyan kilisesinde törenleri yöneten erkek din görevlisi
+  example: Rahip bugün kilisede evlilik törenini yönetti.
+  en: priest
+  de: Priester  <- CHECK
+[rahip:monk] noun · B1
+  gloss: a man who lives in a monastery and devotes himself to religion
+  definition: bir manastırda yaşayan ve kendini dine adayan erkek
+  example: Rahip, dağdaki manastırda sessiz bir hayat sürüyor.
+  en: monk
+  de: Mönch  <- CHECK
+
+## WORD: rahmet
+[rahmet:mercy_compassion] noun · B2
+  gloss: mercy, compassion, especially from God
+  definition: kullara Tanrı'nın gösterdiği şefkat ve bağışlama
+  example: Dedesinin ardından Allah'tan rahmet diledi.
+  en: mercy   | alternatives: compassion
+  de: Barmherzigkeit   | alternatives: Erbarmen / Gnade  <- CHECK
+
+## WORD: rahmetli
+[rahmetli:deceased_person] noun · B2
+  gloss: a person who has died, used respectfully before or after their name
+  definition: artık hayatta olmayan kişi için saygıyla söylenen söz
+  example: Rahmetli dedem bu evi kırk yıl önce yaptırmış.
+  en: late   | alternatives: deceased
+  de: Verstorbener  <- CHECK
+
+## WORD: rakam
+[rakam:digit_numeral] noun · A2
+  gloss: a written symbol for a number, such as 0–9
+  definition: sayıları yazmak için kullanılan işaret, örneğin 0'dan 9'a kadar olanlar
+  example: Telefon numaramı bir kâğıda rakamlarla yazdım.
+  en: digit
+  de: Ziffer  <- CHECK
+[rakam:number_figure] noun · B1
+  gloss: a number or amount expressed as a figure
+  definition: bir miktarı veya sonucu sayıyla gösteren bilgi
+  example: Bu yılın satış rakamları geçen yıldan yüksek.
+  en: figure   | alternatives: number
+  de: Zahl   | alternatives: Ziffer  <- CHECK
+
+## WORD: raket
+[raket:sports_racket] noun · A2
+  gloss: a bat with strings used to hit the ball in tennis, badminton, etc.
+  definition: tenis gibi oyunlarda topa vurmak için kullanılan araç
+  example: Yeni raketimle bahçede tenis oynadık.
+  en: racket
+  de: Schläger  <- CHECK
+
+## WORD: rakibe
+[rakibe:female_rival] noun · B2
+  gloss: a female competitor or opponent
+  definition: aynı hedefe ulaşmaya çalışan kadınlardan her biri
+  example: Final maçında rakibesini iki sette yendi.
+  en: rival   | alternatives: opponent
+  de: Rivalin   | alternatives: Konkurrentin / Gegnerin  <- CHECK
+
+## WORD: rakip
+[rakip:competitor_rival] noun · B1
+  gloss: a person or team competing against you
+  definition: aynı amaç için seninle yarışan kişi veya takım
+  example: Final maçında rakibimizi yendik.
+  en: opponent   | alternatives: rival / competitor
+  de: Gegner   | alternatives: Konkurrent  <- CHECK
+
+## WORD: rakı
+[rakı:anise_spirit] noun · B1
+  gloss: a clear Turkish alcoholic drink flavoured with anise
+  definition: anasonla tatlandırılan, su katınca bulanıklaşan bir içki
+  example: Misafirlere akşam yemeğinde rakı ikram ettiler.
+  en: raki
+  de: Raki   | alternatives: Anisschnaps  <- CHECK
+
+## WORD: rakım
+[rakım:elevation_altitude] noun · B2
+  gloss: height of a place above sea level
+  definition: bir yerin deniz seviyesinden yüksekliği
+  example: Bu dağ köyünün rakımı iki bin metredir.
+  en: altitude   | alternatives: elevation
+  de: Höhe   | alternatives: Höhenlage  <- CHECK
+
+## WORD: ralli
+[ralli:car_race] noun · B2
+  gloss: a motor race on public roads or rough terrain
+  definition: sürücülerin arabalarla yollarda veya engebeli arazide hızla yarıştığı spor etkinliği
+  example: Bu hafta sonu ralli için kasabaya çok sayıda izleyici geldi.
+  en: rally
+  de: Rallye  <- CHECK
+
+## WORD: rampa
+[rampa:slope_incline] noun · B1
+  gloss: a sloping surface or incline, such as on a road
+  definition: iki farklı yüksekliği birleştiren eğimli yol bölümü
+  example: Bisikletle rampayı çıkarken yavaşladım.
+  en: slope   | alternatives: incline
+  de: Steigung   | alternatives: Anstieg  <- CHECK
+[rampa:loading_ramp] noun · B1
+  gloss: a sloping surface used for access or loading
+  definition: yük taşımak veya araçların geçişini sağlamak için kullanılan eğimli yüzey
+  example: Kamyon, depodaki rampaya yanaştı.
+  en: ramp   | alternatives: loading ramp
+  de: Rampe  <- CHECK
+
+## WORD: randevu
+[randevu:appointment_meeting] noun · A2
+  gloss: an arranged meeting at a fixed time, e.g. with a doctor
+  definition: biriyle belirli bir saatte buluşmak için önceden yapılan plan
+  example: Doktorla randevum saat üçte.
+  en: appointment   | alternatives: meeting
+  de: Termin   | alternatives: Verabredung  <- CHECK
+
+## WORD: ranza
+[ranza:bunk_bed] noun · B2
+  gloss: a bed with another bed stacked above or below it
+  definition: biri diğerinin üstünde duran iki yataktan oluşan mobilya
+  example: Yatakhanede herkes kendi ranzasında uyuyordu.
+  en: bunk bed
+  de: Etagenbett   | alternatives: Stockbett  <- CHECK
+
+## WORD: rap
+[rap:rap_music] noun · B1
+  gloss: a style of music with rhythmic spoken or rhyming lyrics over a beat
+  definition: ritimli müzik eşliğinde kafiyeli sözlerin söylendiği müzik türü
+  example: Bu rap parçasının sözlerini hemen ezberledim.
+  en: rap
+  de: Rap  <- CHECK
+
+## WORD: rapor
+[rapor:written_report] noun · A2
+  gloss: a written or spoken account of a situation or event
+  definition: bir durum veya olay hakkında verilen bilgi
+  example: Toplantıdan sonra kısa bir rapor hazırladım.
+  en: report
+  de: Bericht   | alternatives: Report  <- CHECK
+[rapor:medical_report] noun · A2
+  gloss: a doctor's official document about a patient's health
+  definition: doktorun kişinin sağlığı hakkında hazırladığı resmî belge
+  example: Hastalandığım için doktordan üç günlük rapor aldım.
+  en: medical report   | alternatives: medical certificate / doctor's note
+  de: Attest   | alternatives: ärztliches Attest  <- CHECK
+
+## WORD: rasathane
+[rasathane:observatory] noun · C1
+  gloss: a building with instruments for watching the stars and sky
+  definition: gök cisimlerini incelemek için özel araçların bulunduğu yapı
+  example: Gece gökyüzünü incelemek için rasathaneye gittik.
+  en: observatory
+  de: Sternwarte   | alternatives: Observatorium  <- CHECK
+
+## WORD: rassal
+[rassal:random] noun · C1
+  gloss: happening by chance, without a plan or pattern
+  definition: belli bir düzeni veya planı olmayan, şansa bağlı olarak gerçekleşen
+  example: Seçilen sayılar tamamen rassal olduğu için kimse sonucu tahmin edemedi.
+  en: random   | alternatives: chance
+  de: zufällig  <- CHECK
+
+## WORD: rastgele
+[rastgele:random] adjective · B1
+  gloss: chosen or happening without a plan or pattern
+  definition: önceden belirli bir düzene göre seçilmemiş veya oluşmamış
+  example: Bilgisayar rastgele bir sayı üretti.
+  en: random
+  de: zufällig  <- CHECK
+[rastgele:at_random] adverb · B1
+  gloss: in a random way, without order or purpose
+  definition: belli bir düzen veya amaç olmadan, gelişigüzel bir biçimde
+  example: Kutudan rastgele bir kart seçip bana gösterdi.
+  en: randomly   | alternatives: at random
+  de: zufällig   | alternatives: willkürlich  <- CHECK
+
+## WORD: rastlamak
+[rastlamak:encounter_by_chance] verb · A2
+  gloss: to come across someone or something by chance
+  definition: bir şeyle veya biriyle beklenmedik bir anda karşılaşmak
+  example: Yolda eski bir arkadaşıma rastladım.
+  en: to come across   | alternatives: to run into / to bump into
+  de: begegnen   | alternatives: zufällig treffen  <- CHECK
+
+## WORD: rastlantı
+[rastlantı:chance_coincidence] noun · B1
+  gloss: something that happens by chance, without being planned
+  definition: önceden düşünülmeden ve planlanmadan gerçekleşen olay
+  example: Onunla aynı trende karşılaşmamız güzel bir rastlantıydı.
+  en: coincidence   | alternatives: chance
+  de: Zufall  <- CHECK
+
+## WORD: rasyonel
+[rasyonel:logical_reasonable] adjective · B2
+  gloss: based on reason and logic rather than emotion
+  definition: duyguya değil, akla ve mantığa dayanan
+  example: Bu konuda rasyonel bir karar vermemiz gerekiyor.
+  en: rational   | alternatives: reasonable / logical
+  de: rational   | alternatives: vernünftig / logisch  <- CHECK
+
+## WORD: raunt
+[raunt:boxing_round] noun · B2
+  gloss: a timed period of a boxing match
+  definition: boks maçında belirli süreli bölümlerden her biri
+  example: Boksör üçüncü rauntta rakibini yere düşürdü.
+  en: round
+  de: Runde  <- CHECK
+
+## WORD: ray
+[ray:railway_track] noun · A2
+  gloss: a metal bar that guides or supports trains or moving objects
+  definition: trenlerin üzerinde hareket ettiği uzun metal çubuk
+  example: Tren raydan çıktı ama kimse yaralanmadı.
+  en: rail   | alternatives: track
+  de: Schiene  <- CHECK
+
+## WORD: razı
+[razı:agreeing_willing] adjective · B1
+  gloss: willing to accept or agree to something
+  definition: bir şeyi kabul etmeye veya yapmaya istekli
+  example: Babam bu evliliğe hâlâ razı değil.
+  en: willing   | alternatives: agreeable
+  de: einverstanden   | alternatives: bereit  <- CHECK
+
+## WORD: razı olmak
+[razı olmak:agree_accept] verb · A2
+  gloss: to agree to something or accept it willingly
+  definition: bir şeyi kabul etmek ve buna karşı çıkmamak
+  example: Sonunda bu teklife razı oldu.
+  en: to agree   | alternatives: to accept
+  de: zustimmen   | alternatives: einverstanden sein / sich einverstanden erklären  <- CHECK
+[razı olmak:be_content] verb · B1
+  gloss: to be satisfied with one's situation or what one has
+  definition: elindeki durumdan memnun olmak
+  example: Az kazanca razı olup mutlu yaşamayı öğrendi.
+  en: to be content   | alternatives: to be satisfied
+  de: zufrieden sein   | alternatives: sich zufriedengeben  <- CHECK
+
+## WORD: rağbet
+[rağbet:interest_demand] noun · B2
+  gloss: strong interest in or demand for something
+  definition: bir şeye karşı duyulan büyük ilgi ve istek
+  example: Bu ürün son günlerde büyük rağbet görüyor.
+  en: demand   | alternatives: interest / popularity
+  de: Nachfrage   | alternatives: Interesse / Beliebtheit  <- CHECK
+
+## WORD: rağmen
+[rağmen:despite] preposition · A2
+  gloss: in spite of; notwithstanding
+  definition: bir durumun olumsuz etkisine karşın
+  example: Yağmur yağmasına rağmen maç devam etti.
+  en: despite   | alternatives: in spite of
+  de: trotz  <- CHECK
+
+## WORD: reaksiyon
+[reaksiyon:response_reaction] noun · B2
+  gloss: a response or way of reacting to something
+  definition: bir olay ya da söz karşısında gösterilen tepki
+  example: Bu karara verdiği reaksiyon beni şaşırttı.
+  en: reaction   | alternatives: response
+  de: Reaktion  <- CHECK
+
+## WORD: reaktör
+[reaktör:nuclear_reactor] noun · B2
+  gloss: a facility where nuclear reactions produce energy
+  definition: nükleer tepkimelerle enerji üreten büyük tesis
+  example: Reaktörün çevresinde güvenlik önlemleri artırıldı.
+  en: reactor   | alternatives: nuclear reactor
+  de: Reaktor   | alternatives: Kernreaktor  <- CHECK
+
+## WORD: realist
+[realist:realistic_practical] adjective · C1
+  gloss: seeing things as they really are; practical and sensible
+  definition: durumu olduğu gibi görüp uygulanabilir kararlar veren
+  example: Bütçemizi düşününce realist bir plan hazırladık.
+  en: realistic   | alternatives: practical / sensible
+  de: realistisch  <- CHECK
+
+## WORD: reddetmek
+[reddetmek:refuse_reject] verb · A2
+  gloss: to refuse an offer, request, or proposal
+  definition: bir öneriyi, isteği ya da teklifi kabul etmemek
+  example: İş teklifini hemen reddetti.
+  en: to refuse   | alternatives: to reject
+  de: ablehnen   | alternatives: zurückweisen  <- CHECK
+[reddetmek:deny_accusation] verb · B1
+  gloss: to say that an accusation, claim, or fact is not true
+  definition: bir suçlamanın veya iddianın doğru olmadığını söylemek
+  example: Sanık mahkemede bütün suçlamaları reddetti.
+  en: to deny   | alternatives: to reject
+  de: bestreiten   | alternatives: abstreiten / leugnen  <- CHECK
+
+## WORD: reel
+[reel:actual_real] adjective · B2
+  gloss: existing in fact, not imaginary or merely theoretical
+  definition: gerçek hayatta var olan, yalnızca düşüncede ya da kuramda bulunmayan
+  example: Bu planın reel sonuçlarını gelecek ay göreceğiz.
+  en: real   | alternatives: actual
+  de: real   | alternatives: tatsächlich / wirklich  <- CHECK
+
+## WORD: reenkarnasyon
+[reenkarnasyon:rebirth_of_soul] noun · C1
+  gloss: the belief that a soul is born again in a new body
+  definition: ruhun ölümden sonra yeni bir bedende tekrar doğduğuna inanma
+  example: Bazı inanışlara göre reenkarnasyon ruhun yolculuğunun bir parçasıdır.
+  en: reincarnation   | alternatives: rebirth
+  de: Reinkarnation   | alternatives: Wiedergeburt  <- CHECK
+
+## WORD: refah
+[refah:prosperity] noun · B1
+  gloss: state of being wealthy and comfortable; well-being
+  definition: bolluk ve rahatlık içinde yaşama durumu
+  example: Ülkenin refahı son yıllarda belirgin biçimde arttı.
+  en: prosperity   | alternatives: wealth / well-being
+  de: Wohlstand   | alternatives: Wohlergehen  <- CHECK
+
+## WORD: refakat etmek
+[refakat etmek:accompany_person] verb · B2
+  gloss: to go somewhere together with someone
+  definition: bir kişiyle birlikte bir yere gitmek
+  example: Yaşlı komşuma hastaneye kadar refakat ettim.
+  en: to accompany   | alternatives: to go with
+  de: begleiten  <- CHECK
+
+## WORD: referandum
+[referandum:public_vote] noun · B2
+  gloss: a public vote on a single political question
+  definition: ülkeyi ilgilendiren tek bir konuda halkın karar vermek için oy kullanması
+  example: Ülkenin geleceği için referandum düzenlenecek.
+  en: referendum   | alternatives: plebiscite
+  de: Volksabstimmung   | alternatives: Referendum  <- CHECK
+
+## WORD: referans
+[referans:recommendation] noun · B2
+  gloss: a statement about someone's character or work, often for a job
+  definition: bir kişinin işi veya karakteri hakkında olumlu görüş bildiren yazı
+  example: Yeni iş başvurusu için eski müdürümden referans aldım.
+  en: reference   | alternatives: recommendation
+  de: Referenz   | alternatives: Empfehlung  <- CHECK
+
+## WORD: refleks
+[refleks:involuntary_response] noun · B2
+  gloss: an automatic bodily response to a stimulus
+  definition: vücudun bir uyarana istem dışı verdiği otomatik tepki
+  example: Doktor dizime vurduğunda bacağım refleks olarak hareket etti.
+  en: reflex
+  de: Reflex  <- CHECK
+[refleks:quick_reaction_ability] noun · B2
+  gloss: the ability to react quickly
+  definition: bir duruma kısa sürede karşılık verebilme yeteneği
+  example: Kalecinin refleksleri sayesinde takım gol yemedi.
+  en: reflexes
+  de: Reaktionsvermögen   | alternatives: Reaktionsfähigkeit / Reflexe / Reaktionsschnelligkeit  <- CHECK
+
+## WORD: reform
+[reform:improvement_change] noun · B1
+  gloss: a change made to improve a system, law or institution
+  definition: bir düzeni daha iyi duruma getirmek için yapılan değişiklik
+  example: Hükümet eğitim alanında büyük bir reform başlattı.
+  en: reform
+  de: Reform  <- CHECK
+
+## WORD: rehabilitasyon
+[rehabilitasyon:medical_recovery] noun · B2
+  gloss: treatment to help someone recover skills after illness or injury
+  definition: hastalık veya yaralanmadan sonra becerileri yeniden kazanmak için uygulanan tedavi
+  example: Kazadan sonra rehabilitasyon sürecine hemen başladı.
+  en: rehabilitation
+  de: Rehabilitation   | alternatives: Reha  <- CHECK
+[rehabilitasyon:social_reintegration] noun · B2
+  gloss: helping someone return to normal life and work in society
+  definition: kişinin topluma ve iş hayatına yeniden katılmasını sağlayan süreç
+  example: Cezaevinden çıkanlar için yeni bir rehabilitasyon programı başladı.
+  en: rehabilitation
+  de: Resozialisierung   | alternatives: Wiedereingliederung / Rehabilitation  <- CHECK
+
+## WORD: rehavet
+[rehavet:languor_listlessness] noun · C1
+  gloss: a state of low energy, sluggishness, or pleasant tiredness
+  definition: enerjinin azaldığı ve kişinin ağır hareket ettiği durum
+  example: Öğle yemeğinden sonra üzerime bir rehavet çöktü.
+  en: lethargy   | alternatives: sluggishness / languor
+  de: Trägheit  <- CHECK
+
+## WORD: rehber
+[rehber:guide_person] noun · A2
+  gloss: a person who shows the way or leads tourists
+  definition: turistlere yol gösteren ve gezdiren kişi
+  example: Rehber bize eski şehrin tarihini anlattı.
+  en: guide   | alternatives: tour guide
+  de: Reiseführer   | alternatives: Fremdenführer / Guide  <- CHECK
+[rehber:guidebook] noun · A2
+  gloss: a book giving information about a place or subject
+  definition: bir yer veya konu hakkında bilgi veren kitap
+  example: Gezi için şehir rehberini yanıma aldım.
+  en: guidebook   | alternatives: guide
+  de: Reiseführer  <- CHECK
+
+## WORD: rehin
+[rehin:pledge_collateral] noun · B1
+  gloss: something given as security for a debt or loan
+  definition: borç ödenene kadar güvence olarak bırakılan şey
+  example: Bankaya evini rehin vererek kredi aldı.
+  en: collateral   | alternatives: security / pledge
+  de: Pfand   | alternatives: Sicherheit  <- CHECK
+[rehin:hostage] noun · B1
+  gloss: a person held captive to force another party to do something
+  definition: bir şey yaptırmak için zorla tutulan kişi
+  example: Soyguncular bankadaki müşterileri rehin aldı.
+  en: hostage
+  de: Geisel  <- CHECK
+
+## WORD: rehine
+[rehine:hostage] noun · B1
+  gloss: a person held captive until demands are met
+  definition: istekler yerine getirilene kadar zorla tutulan kişi
+  example: Polis, rehineyi güvenli bir şekilde kurtardı.
+  en: hostage
+  de: Geisel  <- CHECK
+
+## WORD: reis
+[reis:captain_leader] noun · B2
+  gloss: the captain of a ship or the leader of a group
+  definition: bir geminin veya bir topluluğun başındaki kişi
+  example: Balıkçı teknesinin reisi tayfaya emir verdi.
+  en: captain   | alternatives: leader
+  de: Kapitän   | alternatives: Anführer  <- CHECK
+
+## WORD: rejenerasyon
+[rejenerasyon:regeneration_renewal] noun · C1
+  gloss: the process of being renewed or growing again
+  definition: yeniden oluşma veya büyüme süreci
+  example: Orman yangınından sonra rejenerasyon yıllar sürdü.
+  en: regeneration   | alternatives: renewal
+  de: Regeneration   | alternatives: Erneuerung  <- CHECK
+
+## WORD: rejim
+[rejim:political_system] noun · B2
+  gloss: a system or form of government of a country
+  definition: ülkenin yönetilme biçimini belirleyen düzen
+  example: Ülkede rejim değişikliği tartışmaları sürüyor.
+  en: regime   | alternatives: political system / form of government
+  de: Regime  <- CHECK
+[rejim:diet_regimen] noun · B1
+  gloss: a prescribed diet or course of treatment for health
+  definition: sağlık için uzman tarafından belirlenen beslenme ve iyileşme planı
+  example: Doktor, iyileşmem için özel bir rejim önerdi.
+  en: diet   | alternatives: regimen
+  de: Diät   | alternatives: Kur  <- CHECK
+
+## WORD: rekabet
+[rekabet:competition_rivalry] noun · B1
+  gloss: the act of competing; rivalry between people or firms
+  definition: aynı şeyi kazanmak veya elde etmek isteyen kişiler ya da şirketler arasındaki yarış
+  example: İki şirket arasındaki rekabet her yıl artıyor.
+  en: competition   | alternatives: rivalry
+  de: Konkurrenz   | alternatives: Wettbewerb  <- CHECK
+
+## WORD: reklam
+[reklam:advertisement] noun · A2
+  gloss: a public notice promoting a product or service
+  definition: insanlara bir ürünü veya hizmeti tanıtan kısa duyuru
+  example: Televizyondaki reklam yeni bir telefonu gösteriyor.
+  en: advertisement   | alternatives: ad
+  de: Werbung   | alternatives: Anzeige / Reklame  <- CHECK
+
+## WORD: reklamcılık
+[reklamcılık:advertising_industry] noun · B1
+  gloss: the business or activity of advertising products
+  definition: ürünleri tanıtmak için yapılan iş ve bu alandaki çalışmalar
+  example: Kardeşim üniversitede reklamcılık okuyor ve bu alanı çok seviyor.
+  en: advertising   | alternatives: advertising industry
+  de: Werbung   | alternatives: Werbebranche  <- CHECK
+
+## WORD: rekor
+[rekor:best_achievement] noun · B1
+  gloss: the best result ever achieved in a sport or activity
+  definition: bir spor ya da etkinlikte şimdiye kadar elde edilen en iyi sonuç
+  example: Takımımız dün yeni bir rekor kırdı.
+  en: record
+  de: Rekord   | alternatives: Bestleistung  <- CHECK
+
+## WORD: rekreasyon
+[rekreasyon:leisure_activity] noun · B2
+  gloss: activities done for enjoyment and relaxation in free time
+  definition: boş zamanda dinlenmek ve eğlenmek için yapılan etkinlikler
+  example: Belediye yazın çocuklar için rekreasyon etkinlikleri düzenliyor.
+  en: recreation   | alternatives: leisure activities
+  de: Freizeitaktivität   | alternatives: Freizeitgestaltung  <- CHECK
+
+## WORD: rektör
+[rektör:university_head] noun · B2
+  gloss: the head of a university
+  definition: bir üniversitenin yönetiminden sorumlu en üst görevli
+  example: Rektör, yeni akademik yılın açılışında konuştu.
+  en: rector   | alternatives: vice-chancellor
+  de: Rektor  <- CHECK
+
+## WORD: rencide etmek
+[rencide etmek:offend_hurt_feelings] verb · B2
+  gloss: to hurt or insult someone’s feelings
+  definition: birinin duygularını kırmak veya onu küçük düşürmek
+  example: Söylediği sert sözlerle arkadaşını rencide etti.
+  en: to offend   | alternatives: to hurt / to insult
+  de: kränken   | alternatives: verletzen / beleidigen  <- CHECK
+
+## WORD: rende
+[rende:kitchen_grater] noun · A2
+  gloss: kitchen tool with a rough surface for grating food
+  definition: yiyecekleri küçük parçalara ayırmak için kullanılan delikli mutfak aleti
+  example: Bu rende peynir için çok kullanışlı.
+  en: grater
+  de: Reibe   | alternatives: Küchenreibe  <- CHECK
+
+## WORD: rendelemek
+[rendelemek:grate_food] verb · B1
+  gloss: to rub food against a grater into small pieces
+  definition: bir yiyeceği delikli ve keskin yüzeyli bir gereç üzerinde sürterek küçük parçalara ayırmak
+  example: Salataya koymak için havucu ince ince rendeledi.
+  en: to grate
+  de: reiben   | alternatives: raspeln  <- CHECK
+
+## WORD: renk
+[renk:color] noun · A1
+  gloss: the quality such as red, blue or green that we see
+  definition: kırmızı, mavi gibi şeyleri birbirinden ayıran görünüm özelliği
+  example: Bu elbisenin rengi çok güzel.
+  en: color
+  de: Farbe  <- CHECK
+
+## WORD: renklendirmek
+[renklendirmek:add_color] verb · A2
+  gloss: to give color to something; to make colorful
+  definition: bir şeye boya veya kalemle canlı tonlar katmak
+  example: Çocuklar duvarları boyayla renklendirdi.
+  en: to color
+  de: färben   | alternatives: einfärben / bunt machen  <- CHECK
+[renklendirmek:make_lively] verb · B2
+  gloss: to make something more lively or interesting
+  definition: bir şeyi daha canlı ve ilgi çekici hâle getirmek
+  example: Sunumu kısa videolarla renklendirmek iyi bir fikirdi.
+  en: to liven up   | alternatives: to enliven
+  de: beleben   | alternatives: auflockern  <- CHECK
+
+## WORD: renkli
+[renkli:having_color] adjective · A2
+  gloss: having a color, not black, white or gray
+  definition: siyah, beyaz veya gri olmayan bir renge sahip
+  example: Çocuklar renkli kalemlerle resim yaptı.
+  en: colored   | alternatives: colorful
+  de: farbig   | alternatives: bunt  <- CHECK
+[renkli:vivid_lively] adjective · B1
+  gloss: full of variety and interest; lively
+  definition: ilgi çekici ve canlı olan, sıkıcı olmayan
+  example: Çocukluğu çok renkli bir mahallede geçti.
+  en: colorful   | alternatives: vibrant / lively
+  de: bunt   | alternatives: abwechslungsreich / lebhaft  <- CHECK
+
+## WORD: repertuvar
+[repertuvar:list_of_works] noun · B2
+  gloss: the set of pieces a performer or company can perform
+  definition: bir sanatçının veya topluluğun hazır olarak sunabildiği eserlerin tümü
+  example: Orkestranın repertuvarında bu yıl birçok yeni parça var.
+  en: repertoire
+  de: Repertoire  <- CHECK
+
+## WORD: replik
+[replik:spoken_line] noun · B2
+  gloss: a line spoken by an actor or as a reply in conversation
+  definition: bir oyuncunun sahnede söylediği söz ya da verilen karşılık
+  example: Oyuncu son repliğini söyleyince perde kapandı.
+  en: line
+  de: Replik   | alternatives: Antwort  <- CHECK
+
+## WORD: resepsiyon
+[resepsiyon:hotel_front_desk] noun · A2
+  gloss: the hotel desk or area where guests are welcomed and served
+  definition: otelde konukların karşılandığı ve yardım aldığı bölüm
+  example: Otele gelince resepsiyona adımı söyledim.
+  en: reception   | alternatives: front desk / reception desk
+  de: Rezeption   | alternatives: Empfang  <- CHECK
+
+## WORD: reseptör
+[reseptör:receptor_biology] noun · C1
+  gloss: a cell or nerve structure that detects and responds to stimuli
+  definition: uyarıları algılayıp tepki veren hücre veya sinir yapısı
+  example: Bu ilaç, hücredeki reseptörlere bağlanarak etki gösterir.
+  en: receptor
+  de: Rezeptor  <- CHECK
+
+## WORD: resif
+[resif:coral_reef] noun · B1
+  gloss: a ridge of rock or coral near the sea surface
+  definition: deniz yüzeyine yakın, kaya veya mercanlardan oluşan uzun yükselti
+  example: Dalgıçlar kıyıdaki resifi dikkatle inceledi.
+  en: reef   | alternatives: coral reef
+  de: Riff   | alternatives: Korallenriff  <- CHECK
+
+## WORD: resim
+[resim:picture_image] noun · A1
+  gloss: a painting, drawing or photograph of something
+  definition: bir şeyin çizilmiş, boyanmış ya da fotoğrafı çekilmiş görüntüsü
+  example: Duvarda güzel bir resim asılı.
+  en: picture   | alternatives: image
+  de: Bild  <- CHECK
+[resim:art_painting] noun · A2
+  gloss: the art of painting and drawing
+  definition: kalem veya fırçayla görüntü oluşturma sanatı
+  example: Küçük kardeşim resim dersinde çok mutlu oluyor.
+  en: art   | alternatives: painting
+  de: Malerei  <- CHECK
+
+## WORD: resim yapmak
+[resim yapmak:make_picture] verb · A1
+  gloss: to create a picture or painting
+  definition: kalem veya boya ile kâğıda bir şey çizmek
+  example: Küçük kız kardeşim boyalarıyla resim yapmayı çok sever.
+  en: to paint   | alternatives: to draw
+  de: malen   | alternatives: zeichnen  <- CHECK
+
+## WORD: resimlemek
+[resimlemek:illustrate_with_pictures] verb · B2
+  gloss: to add pictures or drawings to a book or text
+  definition: bir kitaba veya metne görseller eklemek
+  example: Yayınevi çocuk kitabını renkli çizimlerle resimledi.
+  en: to illustrate
+  de: bebildern   | alternatives: illustrieren  <- CHECK
+[resimlemek:depict] verb · B2
+  gloss: to show or represent something in a picture
+  definition: bir kişi ya da şeyi çizgi ve renklerle göstermek
+  example: Sanatçı, eski kenti tablosunda resimledi.
+  en: to depict   | alternatives: to portray
+  de: darstellen   | alternatives: abbilden  <- CHECK
+
+## WORD: resital
+[resital:musical_recital] noun · B2
+  gloss: a public performance of music by one musician or a small group
+  definition: tek bir sanatçının veya küçük bir topluluğun halka açık müzik dinletisi
+  example: Piyanistin resitalini dinlemek için salona erken girdik.
+  en: recital
+  de: Konzert   | alternatives: Recital  <- CHECK
+
+## WORD: resmen
+[resmen:officially] adverb · B1
+  gloss: in an official way, formally, by official authority
+  definition: bir kurumun kurallarına ve yetkili kararına uygun biçimde
+  example: Başvurunuz resmen kabul edildi, tebrikler.
+  en: officially   | alternatives: formally
+  de: offiziell   | alternatives: förmlich / amtlich  <- CHECK
+[resmen:really_truly] adverb · B1
+  gloss: used to emphasize that something is really the case
+  definition: gerçekten, tam anlamıyla olduğunu vurgulamak için kullanılan söz
+  example: Bu sınav resmen çok zordu, hiçbir soruyu yapamadım.
+  en: really   | alternatives: truly
+  de: wirklich   | alternatives: echt / tatsächlich  <- CHECK
+
+## WORD: resmetmek
+[resmetmek:depict_draw] verb · B2
+  gloss: to draw or paint a picture of something
+  definition: bir şeyin görüntüsünü kalem veya boyayla kâğıda geçirmek
+  example: Öğrenciler sınıfta dağ manzarasını resmetti.
+  en: to depict   | alternatives: to portray / to draw / to paint
+  de: malen   | alternatives: zeichnen / abbilden  <- CHECK
+
+## WORD: resmi
+[resmi:official_formal] adjective · A2
+  gloss: relating to an authority or done by the state; formal
+  definition: devletle veya yetkili bir kurumla ilgili olan
+  example: Bu belge için resmî bir imza gerekiyor.
+  en: official   | alternatives: formal
+  de: offiziell   | alternatives: amtlich  <- CHECK
+[resmi:ceremonial_formal] adjective · B1
+  gloss: formal, according to ceremony or convention
+  definition: törene ya da kurallara uygun olan, ciddi biçimde yapılan
+  example: Düğün için resmî bir kıyafet giymesi gerekiyordu.
+  en: formal   | alternatives: ceremonial
+  de: festlich   | alternatives: feierlich  <- CHECK
+
+## WORD: resmiyet
+[resmiyet:formality_officialdom] noun · B2
+  gloss: the quality of being official or formal
+  definition: kurallara bağlı ve ciddi olma durumu
+  example: Toplantıda resmiyet korunmalı, şakalar sona bırakılmalı.
+  en: formality
+  de: Förmlichkeit   | alternatives: Formalität  <- CHECK
+
+## WORD: resmî
+[resmî:official_formal] adjective · A2
+  gloss: relating to an authority or done in a formal, official way
+  definition: bir kurum veya yetkili tarafından yapılan, ciddi ve kurallara uygun olan
+  example: Bu belge için resmî bir imza gerekiyor.
+  en: official   | alternatives: formal
+  de: offiziell   | alternatives: amtlich  <- CHECK
+
+## WORD: resmî tatil
+[resmî tatil:public_holiday] noun · A2
+  gloss: an official day off from work or school, set by the state
+  definition: devletin belirlediği, iş ve okulların kapalı olduğu gün
+  example: Resmî tatilde ailemi ziyaret edeceğim.
+  en: public holiday   | alternatives: national holiday
+  de: Feiertag   | alternatives: gesetzlicher Feiertag  <- CHECK
+
+## WORD: ressam
+[ressam:painter_artist] noun · A2
+  gloss: a person who paints pictures as an artist
+  definition: boya ve fırça kullanarak sanat eserleri yapan kişi
+  example: Bu ressamın eserleri müzede sergileniyor.
+  en: painter   | alternatives: artist
+  de: Maler   | alternatives: Künstler  <- CHECK
+
+## WORD: restoran
+[restoran:eating_establishment] noun · A1
+  gloss: a place where you buy and eat meals
+  definition: yemek yenen ve yemek için ödeme yapılan yer
+  example: Akşam ailecek bir restoranda yemek yedik.
+  en: restaurant
+  de: Restaurant  <- CHECK
+
+## WORD: restorasyon
+[restorasyon:restoration_repair] noun · B2
+  gloss: repairing and returning something to its former condition
+  definition: bir şeyi eski durumuna getirmek için yapılan onarım
+  example: Tarihi konağın restorasyonu gelecek ay başlayacak.
+  en: restoration   | alternatives: renovation
+  de: Restaurierung   | alternatives: Instandsetzung / Wiederherstellung  <- CHECK
+
+## WORD: restore etmek
+[restore etmek:repair_renovate] verb · B1
+  gloss: to repair and renew an old building or object
+  definition: eski bir yapıyı veya eşyayı onarıp yenilemek
+  example: Köşkü restore etmek için çok para gerekiyor.
+  en: to restore   | alternatives: to renovate
+  de: restaurieren   | alternatives: renovieren / instand setzen  <- CHECK
+
+## WORD: resul
+[resul:prophet_messenger] noun · C1
+  gloss: a prophet or messenger sent by God
+  definition: Tanrı'nın insanlara mesajını ulaştırması için seçtiği kişi
+  example: Bu konuda resulün sözleri sıkça anılır.
+  en: messenger   | alternatives: prophet / apostle
+  de: Gesandter   | alternatives: Prophet  <- CHECK
+
+## WORD: ret
+[ret:refusal_rejection] noun · B1
+  gloss: an act of refusing or turning something down
+  definition: bir isteği ya da öneriyi kabul etmeme durumu
+  example: Başvurum için ret kararı çıktı.
+  en: rejection   | alternatives: refusal / denial
+  de: Ablehnung   | alternatives: Absage / Zurückweisung  <- CHECK
+
+## WORD: retina
+[retina:eye_retina] noun · B2
+  gloss: light-sensitive layer at the back of the eye
+  definition: gözün arka bölümünde ışığa duyarlı tabaka
+  example: Doktor, retinanın sağlıklı olduğunu söyledi.
+  en: retina
+  de: Netzhaut  <- CHECK
+
+## WORD: retorik
+[retorik:persuasive_speech] noun · B2
+  gloss: the art of speaking or writing persuasively
+  definition: dinleyicileri ya da okuyucuları etkilemek için sözleri etkili biçimde kullanma sanatı
+  example: Retorik dersinde etkili konuşma tekniklerini öğrendik.
+  en: rhetoric
+  de: Rhetorik  <- CHECK
+
+## WORD: revak
+[revak:arcade_portico] noun · C1
+  gloss: a covered walkway supported by arches or columns
+  definition: bir yapının önünde, kemerler ya da sütunlarla taşınan üstü kapalı geçit
+  example: Yağmur başlayınca revakta biraz bekledik.
+  en: arcade   | alternatives: colonnade
+  de: Arkade   | alternatives: Säulengang  <- CHECK
+
+## WORD: revaç
+[revaç:popularity_demand] noun · C1
+  gloss: state of being in demand or widely favoured
+  definition: çok kişi tarafından beğenilme ve tercih edilme durumu
+  example: Bu model bu yıl yeniden revaçta.
+  en: popularity   | alternatives: demand / vogue
+  de: Beliebtheit   | alternatives: Nachfrage  <- CHECK
+
+## WORD: revir
+[revir:infirmary] noun · B1
+  gloss: a room or small facility where sick or injured people receive basic medical care
+  definition: hasta veya yaralı kişilere ilk yardım yapılan küçük sağlık odası
+  example: Ateşi çıkınca öğrenciyi hemen revire götürdüler.
+  en: infirmary   | alternatives: sick bay / clinic
+  de: Krankenstation   | alternatives: Sanitätsraum  <- CHECK
+
+## WORD: revize etmek
+[revize etmek:revise_amend] verb · B2
+  gloss: to change and improve a text, plan or figure
+  definition: bir metni, planı ya da sayıyı daha iyi duruma getirmek için değiştirmek
+  example: Gelen yorumlardan sonra raporu yeniden revize ettik.
+  en: to revise   | alternatives: to amend
+  de: überarbeiten  <- CHECK
+
+## WORD: revizyon
+[revizyon:revision_review] noun · B1
+  gloss: the act of reviewing and changing something to improve it
+  definition: bir şeyi daha iyi yapmak için yeniden gözden geçirip değiştirme işi
+  example: Öğretmen metnim için birkaç revizyon istedi.
+  en: revision   | alternatives: review
+  de: Überarbeitung   | alternatives: Revision / Korrektur  <- CHECK
+
+## WORD: reyon
+[reyon:store_department] noun · B1
+  gloss: a section of a large shop selling a particular type of goods
+  definition: büyük bir mağazada aynı tür ürünlerin bulunduğu bölüm
+  example: Bu reyonda indirimli ayakkabılar var.
+  en: department   | alternatives: section
+  de: Abteilung  <- CHECK
+
+## WORD: rezalet
+[rezalet:disgrace] noun · B2
+  gloss: a shameful or embarrassing situation; a disgrace
+  definition: utanç verici ve kötü bir durum
+  example: Bu kadar kötü bir sonuç gerçekten rezalet.
+  en: disgrace   | alternatives: shame
+  de: Blamage   | alternatives: Schande / Skandal  <- CHECK
+[rezalet:disaster_mess] noun · B2
+  gloss: something done very badly; a complete mess
+  definition: çok kötü yapılmış iş veya berbat durum
+  example: Bu düğün salonunun hali tam bir rezalet.
+  en: disaster   | alternatives: mess / shambles
+  de: Katastrophe   | alternatives: Desaster  <- CHECK
+
+## WORD: rezerv
+[rezerv:supply_reserve] noun · B1
+  gloss: a store of something kept for future use
+  definition: ileride kullanmak için saklanan mal veya miktar
+  example: Kış için su ve yiyecek rezervi oluşturduk.
+  en: reserve   | alternatives: supply / stock
+  de: Vorrat   | alternatives: Reserve  <- CHECK
+
+## WORD: rezervasyon
+[rezervasyon:booking_reservation] noun · A2
+  gloss: an arrangement to keep a seat, room or table for you
+  definition: bir masa, oda veya koltuğu önceden ayırma işi
+  example: Akşam için iki kişilik masa rezervasyonumuz var.
+  en: reservation   | alternatives: booking
+  de: Reservierung   | alternatives: Buchung  <- CHECK
+
+## WORD: rezervasyon yapmak
+[rezervasyon yapmak:make_reservation] verb · A2
+  gloss: to arrange for a seat, room or table to be kept for you
+  definition: bir yer veya masayı önceden ayırtmak
+  example: Akşam yemeği için restoranda rezervasyon yaptık.
+  en: to book
+  de: reservieren   | alternatives: buchen  <- CHECK
+
+## WORD: rezerve etmek
+[rezerve etmek:book_reserve] verb · A2
+  gloss: to arrange in advance for something to be kept or available
+  definition: bir şeyin daha sonra kullanılabilmesi için önceden yer ayırtmak
+  example: Akşam yemeği için iki kişilik masa rezerve ettik.
+  en: to book   | alternatives: to reserve
+  de: reservieren   | alternatives: buchen  <- CHECK
+
+## WORD: rezervuar
+[rezervuar:water_tank] noun · B2
+  gloss: a container or tank for storing water or other liquid
+  definition: su veya başka bir sıvıyı kullanmak üzere içinde tutan kap
+  example: Yakıt rezervuarı yol boyunca sızdırmaya başladı.
+  en: tank   | alternatives: reservoir
+  de: Tank   | alternatives: Behälter  <- CHECK
+[rezervuar:toilet_cistern] noun · B2
+  gloss: the tank that stores water for flushing a toilet
+  definition: tuvaleti temizlemek için suyun biriktiği kap
+  example: Rezervuar su kaçırınca tesisatçıyı aradık.
+  en: cistern   | alternatives: toilet tank
+  de: Spülkasten  <- CHECK
+[rezervuar:artificial_lake] noun · B2
+  gloss: an artificial lake where water is collected and stored
+  definition: suyu toplayıp saklamak için yapılan yapay göl
+  example: Kuraklık yüzünden rezervuardaki su seviyesi çok düştü.
+  en: reservoir
+  de: Stausee  <- CHECK
+
+## WORD: rezil
+[rezil:shameful_despicable] adjective · B1
+  gloss: so bad or dishonest as to cause shame; despicable
+  definition: utanç verici, ahlakça çok kötü olan
+  example: Böyle rezil bir davranışı kimse kabul etmez.
+  en: shameful   | alternatives: despicable / disgraceful
+  de: schändlich  <- CHECK
+[rezil:terrible] adjective · B1
+  gloss: very bad in quality or condition
+  definition: çok kötü durumda olan, nitelik bakımından berbat
+  example: Bu rezil yolda araba sürmek çok zor.
+  en: terrible   | alternatives: awful
+  de: miserabel   | alternatives: schrecklich / furchtbar  <- CHECK
+[rezil:humiliated] adjective · B1
+  gloss: made to feel ashamed or embarrassed in front of others
+  definition: başkalarının önünde yaptığı bir şey yüzünden utanan
+  example: Yanlış cevabımı herkes duyunca kendimi rezil hissettim.
+  en: humiliated   | alternatives: embarrassed
+  de: blamiert   | alternatives: gedemütigt / beschämt  <- CHECK
+
+## WORD: rezonans
+[rezonans:physics_resonance] noun · C1
+  gloss: the strengthening of vibration at a particular frequency
+  definition: bir cismin belirli bir titreşim hızında daha güçlü titreşmesi
+  example: Bu köprü rüzgârla rezonansa girdi ve sallandı.
+  en: resonance
+  de: Resonanz  <- CHECK
+[rezonans:medical_scan] noun · B2
+  gloss: an MRI scan used to image the inside of the body
+  definition: güçlü bir mıknatısla vücudun içini görüntüleyen tıbbi inceleme
+  example: Doktor dizimdeki sorunu görmek için rezonans istedi.
+  en: MRI   | alternatives: MRI scan
+  de: MRT   | alternatives: Magnetresonanztomografie / Kernspintomografie  <- CHECK
+
+## WORD: reçel
+[reçel:fruit_jam] noun · A2
+  gloss: sweet spread made by cooking fruit with sugar
+  definition: meyvenin şekerle kaynatılmasıyla yapılan tatlı yiyecek
+  example: Kahvaltıda ekmeğe çilek reçeli sürdüm.
+  en: jam
+  de: Marmelade   | alternatives: Konfitüre  <- CHECK
+
+## WORD: reçete
+[reçete:medical_prescription] noun · B1
+  gloss: a doctor's written order for medicine
+  definition: doktorun, hastaya hangi ilacı alacağını bildiren yazılı belge
+  example: Eczacı, reçeteme göre ilaçlarımı hazırladı.
+  en: prescription
+  de: Rezept  <- CHECK
+[reçete:recipe] noun · B1
+  gloss: instructions for cooking a dish
+  definition: bir yemeği hazırlamak için gereken malzemeleri ve yapılacak işleri anlatan metin
+  example: Bu reçeteyle çok güzel bir çorba yaptım.
+  en: recipe
+  de: Rezept  <- CHECK
+
+## WORD: reçine
+[reçine:resin_substance] noun · B2
+  gloss: a sticky substance produced by trees, used in varnishes and glues
+  definition: ağaçların salgıladığı, yapıştırıcılarda ve cilalarda kullanılan yapışkan madde
+  example: Atölyede eski masanın çatlaklarını reçineyle kapattı.
+  en: resin
+  de: Harz  <- CHECK
+
+## WORD: reşit
+[reşit:of_legal_age] adjective · B1
+  gloss: having reached the legal age of adulthood
+  definition: kanunen yetişkin sayılan yaşa gelmiş olan
+  example: On sekiz yaşını doldurunca reşit sayılırsın.
+  en: of age   | alternatives: of legal age
+  de: volljährig  <- CHECK
+
+## WORD: riayet etmek
+[riayet etmek:comply_with] verb · C1
+  gloss: to obey or follow a rule, law or principle
+  definition: bir kurala veya yasaya uygun davranmak
+  example: Sürücüler trafik kurallarına riayet etmek zorundadır.
+  en: to comply with   | alternatives: to obey
+  de: befolgen  <- CHECK
+
+## WORD: ribaund
+[ribaund:basketball_rebound] noun · C1
+  gloss: in basketball, a ball bounced back off the rim or backboard
+  definition: basketbolda potadan veya çemberden geri seken top
+  example: Pivot oyuncusu maç boyunca on iki ribaund aldı.
+  en: rebound
+  de: Rebound  <- CHECK
+
+## WORD: rica
+[rica:request] noun · A2
+  gloss: an act of asking for something politely
+  definition: bir şeyi nazikçe isteme veya dileme
+  example: Küçük bir ricam var, yardım eder misin?
+  en: request   | alternatives: favor
+  de: Bitte  <- CHECK
+
+## WORD: rica etmek
+[rica etmek:request_ask] verb · A1
+  gloss: to ask someone politely to do something
+  definition: birinden nazikçe bir şey istemek
+  example: Senden bir konuda yardım rica ediyorum.
+  en: to ask   | alternatives: to request
+  de: bitten  <- CHECK
+
+## WORD: ring
+[ring:boxing_arena] noun · B1
+  gloss: a raised, roped area where boxing matches take place
+  definition: boks maçlarının yapıldığı, çevresi iplerle sınırlı yüksek alan
+  example: Boksörler maçtan önce ringe çıktı.
+  en: ring   | alternatives: boxing ring
+  de: Ring   | alternatives: Boxring  <- CHECK
+
+## WORD: ringa
+[ringa:herring_fish] noun · B2
+  gloss: a small silvery sea fish eaten as food
+  definition: soğuk denizlerde yaşayan, eti yenilen küçük ve gümüş renkli bir balık
+  example: Ringa, soframızda patatesle birlikte servis edildi.
+  en: herring
+  de: Hering  <- CHECK
+
+## WORD: risale
+[risale:treatise_pamphlet] noun · C1
+  gloss: a short written work on a particular subject
+  definition: belirli bir konu hakkında bilgi veren kısa metin
+  example: Kütüphanede eski bir risale buldum.
+  en: pamphlet   | alternatives: treatise / tract
+  de: Abhandlung   | alternatives: Schrift / Traktat  <- CHECK
+
+## WORD: risk
+[risk:possibility_of_danger] noun · A2
+  gloss: the possibility of harm, loss, or another undesirable outcome
+  definition: kötü bir şeyin olma ihtimali
+  example: Bu yolda araba kullanmak büyük risk taşıyor.
+  en: risk   | alternatives: danger
+  de: Risiko  <- CHECK
+
+## WORD: ritim
+[ritim:rhythm_music] noun · A2
+  gloss: a regular repeated pattern of sounds in music
+  definition: müzikte seslerin düzenli biçimde yinelenmesi
+  example: Bu parçanın ritmi bana çok hızlı geldi.
+  en: rhythm
+  de: Rhythmus  <- CHECK
+
+## WORD: ritmik
+[ritmik:rhythmic] adjective · B2
+  gloss: having a regular repeated pattern of movement or sound
+  definition: düzenli aralıklarla tekrarlanan hareket veya ses özelliği taşıyan
+  example: Müzik başlayınca ritmik hareketlerle dans ettiler.
+  en: rhythmic   | alternatives: rhythmical
+  de: rhythmisch  <- CHECK
+
+## WORD: ritüel
+[ritüel:ceremony] noun · B2
+  gloss: a set of fixed actions performed as a ceremony
+  definition: belirli adımların sırayla yapıldığı tören
+  example: Köyde her bahar bereket için eski bir ritüel düzenlenir.
+  en: ritual   | alternatives: ceremony
+  de: Ritual   | alternatives: Zeremonie  <- CHECK
+[ritüel:habitual_routine] noun · B2
+  gloss: a habitual repeated way of doing something
+  definition: bir işi düzenli olarak aynı biçimde yapma alışkanlığı
+  example: Kahve içmek sabah ritüelimin bir parçası oldu.
+  en: routine   | alternatives: ritual
+  de: Routine   | alternatives: Gewohnheit / Ritual  <- CHECK
+
+## WORD: rivayet
+[rivayet:hearsay_rumor] noun · B2
+  gloss: something heard from others but not verified
+  definition: başkalarından duyulan ama doğruluğu bilinmeyen söz
+  example: Bu rivayete kimse inanmadı, çünkü hiçbir kanıt yoktu.
+  en: rumor   | alternatives: hearsay
+  de: Gerücht   | alternatives: Hörensagen  <- CHECK
+[rivayet:narration_account] noun · B2
+  gloss: a story or report passed down or retold
+  definition: birinden duyulup başkalarına aktarılan anlatı veya haber
+  example: Köyde bu olayla ilgili eski bir rivayet anlatılır.
+  en: story   | alternatives: tale / account
+  de: Überlieferung   | alternatives: Erzählung / Bericht  <- CHECK
+
+## WORD: robot
+[robot:robot_machine] noun · B1
+  gloss: a machine programmed to perform tasks automatically
+  definition: belirli işleri kendi kendine yapmak için programlanan makine
+  example: Robot, depodaki kutuları taşıyor.
+  en: robot
+  de: Roboter  <- CHECK
+
+## WORD: robotik
+[robotik:robotics_field] noun · B2
+  gloss: the science and technology of robots
+  definition: belirli görevleri kendi başına yapan makinelerin tasarımı, üretimi ve kullanımıyla ilgili bilim ve teknoloji alanı
+  example: Üniversitede robotik üzerine yüksek lisans yapıyor.
+  en: robotics
+  de: Robotik  <- CHECK
+
+## WORD: rock
+[rock:rock_music] noun · A2
+  gloss: a popular music genre with amplified guitars and a strong beat
+  definition: elektrikli gitarların ve güçlü ritmin öne çıktığı bir müzik türü
+  example: Yol boyunca arabada rock dinledik.
+  en: rock
+  de: Rock  <- CHECK
+
+## WORD: rock müzik
+[rock müzik:rock_music] noun · A2
+  gloss: a popular music genre characterized by amplified guitars and a strong beat
+  definition: elektrikli gitarların ve güçlü ritmin öne çıktığı popüler tür
+  example: Yol boyunca rock müzik dinledik.
+  en: rock music
+  de: Rockmusik   | alternatives: Rock  <- CHECK
+
+## WORD: roket
+[roket:rocket_vehicle] noun · B2
+  gloss: a vehicle or projectile propelled by a rocket engine
+  definition: motorunun itmesiyle hızla yükselen araç veya mermi
+  example: Uzay aracı, güçlü bir roketle yörüngeye fırlatıldı.
+  en: rocket
+  de: Rakete  <- CHECK
+
+## WORD: rol
+[rol:role] noun · A2
+  gloss: the part someone plays or function they have in a situation
+  definition: bir işte veya durumda bir kişinin üstlendiği görev
+  example: Bu projede herkesin önemli bir rolü var.
+  en: role
+  de: Rolle  <- CHECK
+
+## WORD: rom
+[rom:alcoholic_spirit] noun · B2
+  gloss: a strong alcoholic drink made from sugarcane
+  definition: şeker kamışından yapılan sert bir alkollü içki
+  example: Barda bir bardak rom istedi.
+  en: rum
+  de: Rum  <- CHECK
+
+## WORD: roman
+[roman:novel_book] noun · A2
+  gloss: a long written story about imaginary people and events
+  definition: hayal ürünü kişilerin başından geçen uzun bir hikâye anlatan kitap
+  example: Bu romanı iki günde okuyup bitirdim.
+  en: novel
+  de: Roman  <- CHECK
+
+## WORD: romantik
+[romantik:romantic_loving] adjective · A2
+  gloss: expressing love or tender affection
+  definition: sevgi ve şefkat gösteren, duygusal
+  example: Eşim bana romantik bir mektup yazdı.
+  en: romantic
+  de: romantisch  <- CHECK
+
+## WORD: romantizm
+[romantizm:artistic_movement] noun · B1
+  gloss: an artistic movement emphasizing emotion, imagination, and nature
+  definition: duygu, hayal gücü ve doğaya önem veren sanat akımı
+  example: Bu ressam romantizm döneminin en önemli isimlerinden biridir.
+  en: Romanticism
+  de: Romantik  <- CHECK
+[romantizm:romantic_feeling] noun · B1
+  gloss: a loving or idealistic romantic attitude or atmosphere
+  definition: aşka ve duygulara önem veren, hayalleri öne çıkaran anlayış
+  example: Akşam yemeğinde biraz romantizm olsun istedik.
+  en: romance
+  de: Romantik  <- CHECK
+
+## WORD: romatizma
+[romatizma:rheumatism] noun · C1
+  gloss: a disease causing pain and stiffness in joints and muscles
+  definition: eklemlerde ve kaslarda ağrıya ve hareket güçlüğüne yol açan hastalık
+  example: Doktor, romatizma için düzenli egzersiz önerdi.
+  en: rheumatism
+  de: Rheuma   | alternatives: Rheumatismus  <- CHECK
+
+## WORD: rosto
+[rosto:roast_meat] noun · C1
+  gloss: meat cooked as a roast, often served in slices
+  definition: fırında bütün olarak pişirilmiş et
+  example: Düğün yemeğinde rosto dilimleri servis edildi.
+  en: roast
+  de: Braten  <- CHECK
+
+## WORD: rota
+[rota:route_course] noun · B1
+  gloss: the path or course followed to reach a destination
+  definition: bir yere varmak için izlenen yol veya yön
+  example: Gemi sabah erkenden yeni rotasını izledi.
+  en: route   | alternatives: course
+  de: Route   | alternatives: Kurs / Weg  <- CHECK
+
+## WORD: rotor
+[rotor:rotating_part] noun · C1
+  gloss: a rotating part of a machine, especially a helicopter blade assembly
+  definition: bir makinede dönen hareketli parça, özellikle helikopterin dönen kanat takımı
+  example: Helikopterin rotoru yavaşça dönmeye başladı.
+  en: rotor
+  de: Rotor  <- CHECK
+
+## WORD: roze
+[roze:rose_wine] noun · C1
+  gloss: pink wine made from red grapes
+  definition: kırmızı üzümden yapılan açık pembe renkli bir şarap türü
+  example: Yaz akşamlarında roze içmeyi tercih ediyoruz.
+  en: rosé   | alternatives: pink wine
+  de: Roséwein   | alternatives: Rosé  <- CHECK
+
+## WORD: rozet
+[rozet:badge_pin] noun · B2
+  gloss: a small pin or badge worn on clothing to show membership or rank
+  definition: bir gruba üyeliği veya bir görevdeki yeri gösteren küçük metal işaret
+  example: Kulübün rozetini ceketimin yakasına taktım.
+  en: badge   | alternatives: pin
+  de: Anstecknadel   | alternatives: Abzeichen  <- CHECK
+
+## WORD: ruble
+[ruble:russian_currency] noun · B2
+  gloss: the basic unit of currency in Russia and some other countries
+  definition: Rusya'da ve bazı başka ülkelerde kullanılan para birimi
+  example: Bu kitap Rusya'da yüz rubleye satılıyor.
+  en: ruble
+  de: Rubel  <- CHECK
+
+## WORD: ruh
+[ruh:spirit_soul] noun · B1
+  gloss: the non-physical part of a person; soul
+  definition: insanın bedeninden ayrı, görünmeyen öz varlığı
+  example: Zor günlerde müzik onun ruhuna iyi geliyor.
+  en: soul   | alternatives: spirit
+  de: Seele   | alternatives: Geist  <- CHECK
+[ruh:mood_atmosphere] noun · B1
+  gloss: the general feeling or atmosphere of a place or situation
+  definition: bir yerin ya da durumun insanlarda bıraktığı genel duygu
+  example: Bu şarkı odanın ruhunu hemen değiştirdi.
+  en: atmosphere   | alternatives: mood
+  de: Stimmung   | alternatives: Atmosphäre  <- CHECK
+[ruh:ghost] noun · B1
+  gloss: the spirit of a dead person appearing to the living
+  definition: ölmüş bir kişinin insanlara görünen hayaleti
+  example: Eski evde dolaşan bir ruh gördüğünü söyledi.
+  en: ghost   | alternatives: spirit
+  de: Geist   | alternatives: Gespenst  <- CHECK
+
+## WORD: ruh hali
+[ruh hali:mood_state] noun · A2
+  gloss: a person's temporary emotional state or frame of mind
+  definition: kişinin o sırada kendini nasıl hissettiği
+  example: Bugün onun ruh hali hiç iyi değil.
+  en: mood   | alternatives: frame of mind
+  de: Stimmung   | alternatives: Gemütszustand  <- CHECK
+
+## WORD: ruhen
+[ruhen:mentally] adverb · B2
+  gloss: in terms of the mind or spirit, rather than the body
+  definition: kişinin düşünce ve duyguları açısından, bedeniyle ilgili olmadan
+  example: Uzun yolculuktan sonra ruhen çok yorulmuştu.
+  en: mentally
+  de: seelisch   | alternatives: geistig  <- CHECK
+
+## WORD: ruhsat
+[ruhsat:official_permit] noun · B2
+  gloss: an official document allowing you to do something
+  definition: bir işi yapmaya izin veren resmi belge
+  example: Belediyeden inşaat için gerekli ruhsatı aldık.
+  en: permit   | alternatives: license
+  de: Genehmigung   | alternatives: Erlaubnis  <- CHECK
+
+## WORD: ruj
+[ruj:lipstick] noun · B1
+  gloss: coloured cosmetic for the lips
+  definition: dudaklara renk vermek için sürülen renkli kozmetik ürün
+  example: Davete gitmeden önce dudaklarına kırmızı ruj sürdü.
+  en: lipstick
+  de: Lippenstift  <- CHECK
+
+## WORD: rulet
+[rulet:roulette_wheel] noun · C1
+  gloss: a gambling game with a spinning wheel and a ball
+  definition: dönen bir çark ve top ile oynanan kumar oyunu
+  example: Kumarhanede bütün gece rulet oynadılar.
+  en: roulette
+  de: Roulette  <- CHECK
+
+## WORD: rulo
+[rulo:roll_cylinder] noun · B1
+  gloss: a cylindrical object made by rolling paper, fabric, or similar material
+  definition: kâğıt veya kumaşın sarılmasıyla oluşan silindir biçimli nesne
+  example: Duvara asmak için büyük bir kâğıt rulo aldım.
+  en: roll
+  de: Rolle  <- CHECK
+[rulo:paint_roller] noun · B1
+  gloss: a tool with a roller for painting walls
+  definition: duvara boya sürmek için kullanılan, dönen silindirli araç
+  example: Duvarı boyamak için yeni bir rulo aldık.
+  en: paint roller
+  de: Farbroller   | alternatives: Malroller  <- CHECK
+
+## WORD: rumuz
+[rumuz:pseudonym] noun · C1
+  gloss: a false or invented name used instead of a real one
+  definition: gerçek adın yerine kullanılan uydurma isim
+  example: Yazar, romanlarını bir rumuz kullanarak yayımladı.
+  en: pseudonym   | alternatives: pen name
+  de: Pseudonym   | alternatives: Deckname  <- CHECK
+
+## WORD: rupi
+[rupi:currency_rupee] noun · C1
+  gloss: the basic monetary unit of India and some other countries
+  definition: birkaç ülkede, özellikle Hindistan’da kullanılan temel para birimi
+  example: Hindistan gezisinde yanına biraz rupi almayı unutma.
+  en: rupee
+  de: Rupie  <- CHECK
+
+## WORD: rutin
+[rutin:usual_practice] noun · B1
+  gloss: the usual order or way of doing things
+  definition: bir işin her zaman yapıldığı alışılmış düzen
+  example: Sabah rutinimi bozmadan erken kalkarım.
+  en: routine
+  de: Routine   | alternatives: Gewohnheit  <- CHECK
+[rutin:regular_habitual] adjective · B1
+  gloss: usual and repeated as part of a normal pattern
+  definition: sık sık aynı biçimde yapılan, alışılmış
+  example: Her yıl rutin kontrollerimi yaptırırım.
+  en: regular   | alternatives: routine
+  de: regelmäßig   | alternatives: routinemäßig  <- CHECK
+
+## WORD: rutubet
+[rutubet:moisture_dampness] noun · B2
+  gloss: slight wetness in the air or on surfaces; damp
+  definition: havada ya da bir yüzeyde bulunan az miktarda su
+  example: Bu odadaki rutubet kitaplara zarar verdi.
+  en: damp   | alternatives: dampness
+  de: Feuchtigkeit   | alternatives: Nässe  <- CHECK
+[rutubet:humidity] noun · B2
+  gloss: moisture in the air or a place
+  definition: havada veya bir yerde bulunan su buharı miktarı
+  example: Yazın bu şehirde rutubet çok yüksek oluyor.
+  en: humidity
+  de: Feuchtigkeit   | alternatives: Luftfeuchtigkeit  <- CHECK
+
+## WORD: römork
+[römork:trailer_vehicle] noun · B2
+  gloss: an unpowered vehicle towed behind a car or tractor
+  definition: bir aracın arkasına bağlanıp onunla birlikte çekilen motorsuz taşıt
+  example: Çiftçi, römorku traktörün arkasına taktı.
+  en: trailer
+  de: Anhänger   | alternatives: Trailer  <- CHECK
+
+## WORD: röntgen
+[röntgen:x_ray_image] noun · B1
+  gloss: a medical image showing the inside of the body
+  definition: vücudun içini gösteren tıbbi görüntü
+  example: Doktor kırık kemiği görmek için röntgen istedi.
+  en: x-ray   | alternatives: X-ray image / radiograph
+  de: Röntgenbild   | alternatives: Röntgenaufnahme  <- CHECK
+
+## WORD: röportaj
+[röportaj:interview_journalism] noun · A2
+  gloss: a conversation with someone published or broadcast as news
+  definition: haber olarak yayımlanan, bir kişiyle yapılmış konuşma
+  example: Gazeteci ünlü şarkıcıyla kısa bir röportaj yaptı.
+  en: interview
+  de: Interview  <- CHECK
+[röportaj:reportage] noun · B2
+  gloss: a written or broadcast report on a place or event
+  definition: bir yerin ya da olayın özelliklerini anlatan yazı veya yayın
+  example: Kasabadaki seli anlatan röportajı dün izledim.
+  en: report   | alternatives: reportage / feature
+  de: Reportage   | alternatives: Bericht  <- CHECK
+
+## WORD: rötuş
+[rötuş:retouching_photo] noun · B2
+  gloss: small corrections made to a photo or image to improve it
+  definition: bir fotoğraftaki küçük kusurları düzeltme işlemi
+  example: Fotoğrafçı düğün resimlerine rötuş yaptı.
+  en: retouching   | alternatives: touch-up
+  de: Retusche  <- CHECK
+[rötuş:final_touch] noun · B2
+  gloss: a small finishing change to improve something
+  definition: bir şeyi daha iyi göstermek için yapılan küçük son düzeltme
+  example: Sunuma son bir rötuş yapıp bitirdim.
+  en: finishing touch   | alternatives: final touch
+  de: Feinschliff  <- CHECK
+
+## WORD: rövanş
+[rövanş:rematch] noun · B2
+  gloss: a second game played to decide the winner after a loss
+  definition: bir maçtan sonra kazananı belirlemek için yapılan ikinci karşılaşma
+  example: Takımımız geçen hafta kaybetti, bu hafta rövanş var.
+  en: rematch
+  de: Rückspiel  <- CHECK
+
+## WORD: röveşata
+[röveşata:bicycle_kick] noun · C1
+  gloss: an overhead kick in football, striking the ball in mid-air
+  definition: futbolda topa havada ters takla atarak vurma hareketi
+  example: Maçın son dakikasında yaptığı röveşata gol oldu.
+  en: bicycle kick   | alternatives: overhead kick
+  de: Fallrückzieher  <- CHECK
+
+## WORD: rütbe
+[rütbe:military_rank] noun · B1
+  gloss: a level of position in the army or police
+  definition: ordu ya da polis teşkilatında kişinin yetki ve görev düzeyini gösteren basamak
+  example: Yeni rütbesini tören sırasında ailesiyle kutladı.
+  en: rank
+  de: Dienstgrad   | alternatives: Rang  <- CHECK
+
+## WORD: rüya
+[rüya:dream_sleep] noun · A1
+  gloss: images and events experienced while sleeping
+  definition: uyurken zihinde beliren görüntüler ve olaylar
+  example: Gece garip bir rüya gördüm ve korktum.
+  en: dream
+  de: Traum  <- CHECK
+
+## WORD: rüya görmek
+[rüya görmek:have_a_dream] verb · A1
+  gloss: to see events in your mind while sleeping
+  definition: uyurken zihninde olaylar yaşamak
+  example: Dün gece güzel bir rüya gördüm.
+  en: to dream
+  de: träumen  <- CHECK
+
+## WORD: rüzgar
+[rüzgar:wind] noun · A1
+  gloss: moving air, especially outdoors
+  definition: dışarıda hareket eden hava
+  example: Bugün rüzgar çok güçlü esiyor.
+  en: wind
+  de: Wind  <- CHECK
+
+## WORD: rüzgarlı
+[rüzgarlı:windy] adjective · A2
+  gloss: with a lot of wind blowing
+  definition: havanın güçlü biçimde estiği
+  example: Bugün sahilde hava çok rüzgarlı.
+  en: windy
+  de: windig  <- CHECK
+
+## WORD: rüzgâr
+[rüzgâr:moving_air] noun · A2
+  gloss: natural movement of air outdoors
+  definition: dışarıda havanın bir yerden başka bir yere doğru hareket etmesi
+  example: Rüzgâr yüzünden şemsiyemi açamadım.
+  en: wind
+  de: Wind  <- CHECK
+
+## WORD: rüşt
+[rüşt:legal_adulthood] noun · C1
+  gloss: the age at which a person legally becomes an adult
+  definition: kanunen yetişkin sayılmaya başlanan yaş
+  example: Rüşt yaşını doldurunca kendi kararlarını verebilir.
+  en: age of majority   | alternatives: majority
+  de: Volljährigkeit   | alternatives: Volljährigkeitsalter  <- CHECK
+
+## WORD: rüşvet
+[rüşvet:bribe] noun · B1
+  gloss: money or gifts given illegally to get someone to act in your favour
+  definition: bir işi yaptırmak için gizlice verilen para veya hediye
+  example: Memura rüşvet vermeye çalışan adam tutuklandı.
+  en: bribe
+  de: Bestechungsgeld   | alternatives: Bestechung / Schmiergeld  <- CHECK
+
+## WORD: rıhtım
+[rıhtım:quay_dock] noun · B2
+  gloss: a platform beside water where ships load, unload, or moor
+  definition: gemilerin yanaştığı, yük indirip bindirdiği su kenarındaki sağlam yapı
+  example: Yükleri sabah erkenden rıhtıma taşıdılar.
+  en: quay   | alternatives: wharf / dock
+  de: Kai   | alternatives: Anlegestelle  <- CHECK
+
+## WORD: rıza
+[rıza:consent_approval] noun · B2
+  gloss: agreement or approval given to something
+  definition: bir şeyin yapılmasına gönüllü olarak verilen onay
+  example: Bu işlem için hastanın rızasını aldık.
+  en: consent   | alternatives: approval / agreement
+  de: Einwilligung   | alternatives: Zustimmung  <- CHECK
+
+## WORD: saadet
+[saadet:happiness] noun · B1
+  gloss: a state of being happy and content
+  definition: mutlu ve huzurlu olma durumu
+  example: Ailesiyle yaşamak onun için büyük bir saadet.
+  en: happiness   | alternatives: bliss / contentment
+  de: Glück   | alternatives: Glückseligkeit / Zufriedenheit  <- CHECK
+
+## WORD: saat
+[saat:clock_watch] noun · A1
+  gloss: a device that shows the time, such as a clock or watch
+  definition: zamanı gösteren duvar veya kol aygıtı
+  example: Saatim durmuş, şimdi kaç olduğunu bilmiyorum.
+  en: watch   | alternatives: clock
+  de: Uhr  <- CHECK
+[saat:hour_time_unit] noun · A1
+  gloss: a period of sixty minutes
+  definition: altmış dakika süren zaman aralığı
+  example: Toplantı yaklaşık bir saat sürdü.
+  en: hour
+  de: Stunde  <- CHECK
+[saat:time_of_day] noun · A1
+  gloss: the point in time shown by a clock
+  definition: günün hangi bölümünde olduğunu gösteren zaman
+  example: Toplantı saat üçte başlayacak.
+  en: time
+  de: Uhrzeit  <- CHECK
+
+## WORD: saatlerce
+[saatlerce:for_hours] adverb · A2
+  gloss: for many hours; over a long period of hours
+  definition: çok uzun bir süre boyunca
+  example: Çocuklar parkta saatlerce oyun oynadı.
+  en: for hours
+  de: stundenlang  <- CHECK
+
+## WORD: sabah
+[sabah:morning] noun · A1
+  gloss: the early part of the day, from sunrise until noon
+  definition: güneşin doğduğu zamandan öğleye kadar olan gün bölümü
+  example: Sabah işe gitmeden kahvaltı yaparım.
+  en: morning
+  de: Morgen  <- CHECK
+[sabah:in_the_morning] adverb · A1
+  gloss: during the morning
+  definition: öğle olmadan önceki saatlerde
+  example: Sabah işe otobüsle gidiyorum.
+  en: in the morning
+  de: morgens   | alternatives: am Morgen  <- CHECK
+
+## WORD: sabahleyin
+[sabahleyin:in_the_morning] adverb · A2
+  gloss: during the morning, in the morning time
+  definition: günün erken saatlerinde, öğleden önce
+  example: Sabahleyin erken kalkıp kahvaltı hazırlarım.
+  en: in the morning
+  de: morgens   | alternatives: am Morgen  <- CHECK
+
+## WORD: saban
+[saban:plough_farm_tool] noun · B2
+  gloss: a farm tool used to turn over soil before planting
+  definition: ekimden önce toprağı altüst etmek için kullanılan tarım aracı
+  example: Çiftçi, tarlayı sürmek için sabanı traktöre bağladı.
+  en: plow
+  de: Pflug  <- CHECK
+
+## WORD: sabit
+[sabit:fixed_unchanging] adjective · B1
+  gloss: fixed in place or staying the same; not changing
+  definition: yeri veya durumu değişmeyen, hep aynı kalan
+  example: Bu masanın fiyatı iki yıldır sabit kaldı.
+  en: fixed
+  de: fest   | alternatives: unverändert / konstant  <- CHECK
+
+## WORD: sabotaj
+[sabotaj:deliberate_sabotage] noun · B2
+  gloss: deliberate damage or disruption intended to hinder or weaken something
+  definition: bir işi veya çalışmayı bilerek bozma, zarar verme
+  example: Şirketteki sabotaj üretimi günlerce durdurdu.
+  en: sabotage
+  de: Sabotage  <- CHECK
+
+## WORD: sabote etmek
+[sabote etmek:deliberately_undermine] verb · B2
+  gloss: to deliberately damage or obstruct something or someone
+  definition: bir işi veya çabayı bilerek bozmak ya da engellemek
+  example: Rakip takım maçı sabote etmek için her şeyi yaptı.
+  en: to sabotage
+  de: sabotieren  <- CHECK
+
+## WORD: sabretmek
+[sabretmek:be_patient] verb · B1
+  gloss: to wait calmly and not give up when things are difficult
+  definition: zor bir durumda sakin kalıp beklemeye devam etmek
+  example: Biraz daha sabret, otobüs yakında gelir.
+  en: to be patient   | alternatives: to wait patiently
+  de: sich gedulden   | alternatives: Geduld haben  <- CHECK
+
+## WORD: sabun
+[sabun:cleaning_soap] noun · A1
+  gloss: a substance used with water for washing and cleaning
+  definition: suyla kullanılarak temizlik yapmaya yarayan madde
+  example: Ellerimi sabun ile iyice yıkadım.
+  en: soap
+  de: Seife  <- CHECK
