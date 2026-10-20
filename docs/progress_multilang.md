@@ -149,4 +149,11 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     2. uygulamada 8–9 harfli çark;
     3. `publish_to_app`;
     4. isteğe bağlı: EN ve TR bulmacalarını yeni kurallarla yeniden üretmek (ID'ler değişir).
+- **2026-10-20 (devam 19) — Bulmacalar yeniden üretildi (karar 72).**
+  - EN 4.162, TR 3.991, DE 2.889 bulmaca; her seviyede 150'nin üstünde. content.db: 48 MB.
+  - **Kalan:**
+    1. uygulamada 8–9 harflik çark (vocbee-app);
+    2. `python tools/publish_to_app.py`;
+    3. push (kullanıcı isterse).
+  - Sonra sıradaki dil: ES.
 

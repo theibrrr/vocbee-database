@@ -447,6 +447,24 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Bulutun EN-DE partileriyle birlikte, incelenen Almanca karşılık sayısı 7.954 (anlaşılan grubun %7'si örneklem). Uygulanan düzeltme: 547, kuyruklardan 11.
       - Dosyalar: `reports/claude_fixes_en_trans_de_part1.jsonl`, `claude_fixes_en_trans_de_part2.jsonl`, `claude_fixes_tr_trans_de.jsonl`.
 
+72. **EN, TR ve DE bulmacaları karar 70 kurallarıyla yeniden üretildi; EN ve TR bulmaca ID'leri değişti** (2026-10-20, kullanıcı: "ID'lerin değişmesi sorun değil").
+    - **EN ve TR'de uzun kelimeler açıldı:** `tools/refresh_game_length.py --target en|tr`.
+      - EN: 1.924 kelime, 2.762 anlam. TR: 1.410 kelime, 1.524 anlam.
+      - Claude'un game_eligible düzeltmeleri (TR'de 3) yeniden uygulandı; zaten aynıydılar.
+      - Yedekler: `build/pipeline_{v2,tr}.backup_before_len9_2026-10-20.db`.
+    - **`puzzles --force` sonucu (bulmaca sayısı):**
+
+      | | A1 | A2 | B1 | B2 | C1 | Toplam |
+      |---|---|---|---|---|---|---|
+      | EN | 285 | 774 | 1.414 | 1.277 | 412 | 4.162 (önce 1.227) |
+      | TR | 278 | 934 | 1.322 | 1.124 | 333 | 3.991 (önce 1.614) |
+      | DE | 216 | 691 | 1.096 | 706 | 180 | 2.889 |
+
+      Toplam 11.042 bulmaca.
+    - **Kontroller:** atlanan bulmaca yok; integrity=ok; foreign_key_check=0. Her ızgara kelimesinin anlamı aktif ve oyuna uygun, `answer` her yerde `play_form` ile aynı.
+    - **Karar 59'daki kalıcı ID kuralı:** EN ve TR'nin eski ID'leri geçersiz. Uygulama henüz yayımlanmadığı için sorun değil. Bundan sonra `puzzles` bu dosyaları korur.
+    - **Uygulamaya almadan önce** uygulamada 8–9 harflik çark desteği gerekir (karar 70; `docs/findings/puzzles_len9_2026-10-19.md`). İstatistikler: `docs/findings/puzzle_stats_2026-10-20.md`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
