@@ -440,10 +440,12 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - EN-DE: bulutun 4 partisi (doğrulandı, 30 düzeltme) ve seçici partiler 1, 2, 4 (54 düzeltme).
       - Dosyalar: `reports/claude_fixes_de_queue*.jsonl`, `claude_fixes_en_queue_de.jsonl`, `claude_fixes_tr_queue_de.jsonl`, `claude_fixes_en_trans_de_part1.jsonl`.
     - **Bulgu:** Seçici partilerde düzeltme önerisi oranı %5–13 (ortalama yaklaşık %8). Doğrulayıcı önerilerin %95'ini kabul etti.
-    - **Kalan:**
-      - EN-DE 3, 5 ve 6. partilerin doğrulaması; 7–12. partilerin incelemesi ve doğrulaması.
-      - TR-DE 1. partinin doğrulaması; 2–12. partilerin incelemesi ve doğrulaması.
-      - Çalışma klasörleri `review_work_en_de/` ve `review_work_tr_de/` yerelde duruyor, git'e girmiyor.
+    - **Bölüm 2 (2026-10-20, tam yöntem: doğrulayıcı da partinin tamamını okudu; kullanıcı: "kaliteden ödün vermek istemiyorum"):**
+      - Seçici partilerin hepsi incelendi ve doğrulandı. Toplam 48 ajan.
+      - EN-DE: 12 parti, 3.424 karşılık. 260 öneriden 241 kabul, 10 düzeltilerek kabul, 9 red. 251 düzeltme uygulandı.
+      - TR-DE: 12 parti, 3.332 karşılık. 276 öneriden 256 kabul, 12 düzeltilerek kabul, 8 red. 266 düzeltme uygulandı. Virgül veya üç nokta içeren 2 öneri alfabe kontrolünden geçmedi.
+      - Bulutun EN-DE partileriyle birlikte, incelenen Almanca karşılık sayısı 7.954 (anlaşılan grubun %7'si örneklem). Uygulanan düzeltme: 547, kuyruklardan 11.
+      - Dosyalar: `reports/claude_fixes_en_trans_de_part1.jsonl`, `claude_fixes_en_trans_de_part2.jsonl`, `claude_fixes_tr_trans_de.jsonl`.
 
 ## Uygulanan yorumlar
 

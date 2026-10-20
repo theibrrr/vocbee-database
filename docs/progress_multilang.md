@@ -140,4 +140,13 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     3. `puzzles --force --lang de`;
     4. kullanıcı `publish_to_app` çalıştırır.
   - **Karar (2026-10-20):** her seviyede çark 9 harfe kadar. Kuru prova (DE): A1 216, A2 691, B1 1.096, B2 706, C1 180.
+- **2026-10-20 (devam 18) — Almanca çevirilerin seçici incelemesi bitti (karar 71, bölüm 2).**
+  - EN-DE: 251 düzeltme uygulandı. TR-DE: 266 düzeltme uygulandı.
+  - Export temiz; DE 11.592 anlam.
+  - Almanca için Claude incelemesi tamam.
+  - **Kalan:**
+    1. `puzzles --force --lang de` (her seviyede 9 harf);
+    2. uygulamada 8–9 harfli çark;
+    3. `publish_to_app`;
+    4. isteğe bağlı: EN ve TR bulmacalarını yeni kurallarla yeniden üretmek (ID'ler değişir).
 
