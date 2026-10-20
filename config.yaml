@@ -64,14 +64,12 @@ puzzle:
   borrow: {lower_share: 0.25, upper_share: 0.25}     # seviyenin N anlamının en fazla %25'i alttan, %25'i üstten
   per_puzzle: {min_target_words: 2, max_upper_words: 1}
   max_uses_per_level: 5                     # bir kelime aynı seviyede en fazla 5 bulmacada (karar 7: 3 idi)
-  wheel_sizes: [5, 6, 7]                    # karar 59: çark 5–7 harf (A1–A2)
+  wheel_sizes: [5, 6, 7, 8, 9]              # karar 70: her seviyede çark 5–9 harf (kolaydan zora: önce küçük çark)
   min_words: {5: 4, 6: 4, 7: 4, 8: 4, 9: 4} # bulmaca başına 4–8 kelime
   max_words: {5: 6, 6: 7, 7: 8, 8: 8, 9: 8}
   max_grid: 9                               # ızgara en fazla 9 × 9 (uygulamada hücre ≈ 34 pt)
-  levels:                                   # karar 70: B1–C1 çark 9 harfe kadar (ızgara 9 × 9 kalır)
-    B1: {wheel_sizes: [5, 6, 7, 8, 9]}
-    B2: {wheel_sizes: [5, 6, 7, 8, 9]}
-    C1: {wheel_sizes: [5, 6, 7, 8, 9], borrow: {lower_share: 0.5}, per_puzzle: {min_target_words: 1}}
+  levels:                                   # karar 70: seviyeye özel kurallar (ızgara her seviyede 9 × 9)
+    C1: {borrow: {lower_share: 0.5}, per_puzzle: {min_target_words: 1}}
   blocklist: languages/{lang}_game_blocklist.txt
   # ESKİ kural — sadece puzzle/validator.py ve testleri kullanıyor; puzzles aşamasında kaldırılacak.
   level_mix: {target: 0.75, neighbor: 0.25, max_upper_words: 1}

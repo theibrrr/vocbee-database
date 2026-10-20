@@ -46,10 +46,10 @@ class LevelRules(unittest.TestCase):
         cfg = load_config(ROOT / "config.yaml", root=ROOT)
         self.assertEqual(cfg.word_max_len, 9)
         r = rules_by_level(cfg.raw["puzzle"], ["A1", "A2", "B1", "B2", "C1"])
-        for lv in ("A1", "A2"):
-            self.assertEqual(max(r[lv].wheel_sizes), 7)
-        for lv in ("B1", "B2", "C1"):
-            self.assertEqual(max(r[lv].wheel_sizes), 9)
+        for lv in r:   # decision 70 (2026-10-20): every level up to 9 letters
+            self.assertEqual(r[lv].wheel_sizes, (5, 6, 7, 8, 9))
+        self.assertEqual((r["C1"].borrow_share, r["C1"].min_target_words), (0.5, 1))
+        self.assertEqual((r["A1"].borrow_share, r["A1"].min_target_words), (0.25, 2))
         for lv in r:
             self.assertEqual(r[lv].max_dim, 9)
             self.assertLessEqual(max(dict(r[lv].max_words).values()), 8)  # app contract: 4–8 words

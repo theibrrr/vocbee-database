@@ -1,7 +1,7 @@
 """Puzzle stage: crossword puzzles built from content.db (no API, deterministic).
 
 Rules (docs/decisions.md 7, 10, 13, 14, 59 and 70; config.yaml → puzzle, per-level overrides in puzzle.levels):
-  * wheel 5–7 letters (decision 70: B1–C1 up to 9); 4–8 grid words per puzzle; grid at most 9 × 9
+  * wheel 5–9 letters (decision 70; 5–7 before); 4–8 grid words per puzzle; grid at most 9 × 9
   * at least 2 target-level words (C1: 1) and at most 1 upper-level word per puzzle
   * a level may borrow at most 25 % × N distinct words from each neighbouring
     level (N = the level's own words; C1: 50 %)

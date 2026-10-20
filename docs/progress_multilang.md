@@ -139,5 +139,5 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     2. `export`;
     3. `puzzles --force --lang de`;
     4. kullanıcı `publish_to_app` çalıştırır.
-  - **Açık karar:** A1–A2'de de çark 9 harfe kadar mı olsun? (DE A1 151 → 215, A2 437 → 696)
+  - **Karar (2026-10-20):** her seviyede çark 9 harfe kadar. Kuru prova (DE): A1 216, A2 691, B1 1.096, B2 706, C1 180.
 

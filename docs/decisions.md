@@ -415,6 +415,11 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Simülasyonda EN ve TR'de de her seviye 150'yi geçiyor (EN 3.890, TR 3.773). Ancak bunlar dondurulmuş dosyalar; yeniden üretilirse ID'ler değişir, ayrı karar gerekir.
     - **Uygulama tarafı:** 8–9 harflik çark için `letter_wheel.dart` harf boyutu ayarlanmalı ve sözleşmede (`puzzle_data_contract.md`) çark ile kelime uzunluğu 3–9 olmalı. Not: `docs/findings/puzzles_len9_2026-10-19.md`.
     - **Son DE üretimi:** kuyruk ve çeviri incelemesi bittikten sonra yapılır.
+    - **Güncelleme (2026-10-20, kullanıcı kararı):**
+      - Her seviyede çark 9 harfe kadar, A1–A2 dahil. Sıralama kolaydan zora: önce küçük çark ve az kelime.
+      - Kuru prova (DE): A1 216, A2 691, B1 1.096, B2 706, C1 180; toplam 2.889.
+      - Bulmaca başına ortalama 5,3–6,3 kelime. Çark boyuna göre ortalama: 5 harf 4,4 · 7 harf 5,1 · 9 harf 6,6 kelime.
+      - `puzzle.levels` altında yalnızca C1 kuralı kaldı.
 
 71. **Almanca çevirilerin seçici incelemesi ve DE kuyruğu** (2026-10-19, kullanıcı onayı: "kuyruk + seçici çeviri incelemesine başla"). Yerel Claude, Opus ajanları.
     - **Kapsam (EN-DE ve TR-DE):**
