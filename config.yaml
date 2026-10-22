@@ -165,6 +165,15 @@ providers:
       reasoning_effort: high
       max_completion_tokens: 8000
     pricing: {input: 0.10, cached_input: 0.01, output: 0.50, cache_write: 1.25}
+  reviewer:                           # karar 73: tools/deepseek_review.py (sadece rapor, düzeltme yok)
+    provider: deepseek                # base_url / anahtar / indirimli saatler deepseek'ten gelir
+    model: deepseek-v4-pro
+    params:
+      thinking: {type: enabled}
+      reasoning_effort: high
+      max_tokens: 32000               # düşünme + cevap
+    timeout_s: 900
+    pricing: {input: 1.32, cached_input: 0.044, output: 3.96}   # yoğun saat tarifesi (2026-10-22)
 
 pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
 merge_role: openai                    # belirsiz sense birleştirmede tek çağrı
@@ -180,6 +189,7 @@ prompts:                              # prompt sürümleri (prompts/<ad>.<sürü
   content_generate: v3                # v3: örnek tanımı tekrar etmez, kelime 1 kez, nötr din/siyaset cümlesi serbest
   content_audit: v3
   content_arbiter: v3                 # v3: otomatik kontrol hatalarını mutlaka düzeltir, anlamı değiştirmez
+  content_review: v1                  # karar 73: son içerik incelemesi, sadece sorun listesi
 
 llm:
   max_retries: 5

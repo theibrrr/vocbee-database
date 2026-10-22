@@ -1,0 +1,56 @@
+# DeepSeek Pro inceleme pilotu (2026-10-22, karar 73)
+
+Hedef: content.db'nin tamamını (EN, TR, DE hedef; 6 çift) DeepSeek ile **sadece raporlayarak** incelemek. Düzeltme yapılmıyor; liste kullanıcıya gidiyor, kullanıcı elle kontrol edip düzeltiyor.
+
+- Araç: `tools/deepseek_review.py`. Prompt: `prompts/content_review.v1.md`. Rol: `providers.reviewer` (deepseek-v4-pro, thinking açık, reasoning_effort high).
+- Çağrılar `build/deepseek_review.db` dosyasına yazılıyor. Pipeline DB'lerine dokunulmuyor.
+- Çıktı: `reports/deepseek_review/<ad>.csv`. Ayraç `;`, kodlama UTF-8 BOM; Türkçe Excel doğrudan açar. Kullanıcının dolduracağı `verdict` ve `note` kolonları boş geliyor.
+
+## Pilot
+
+- 202 anlam: hedef dil başına ~67, kelimeler bütün (tohum 73). 12 çağrı (parti başına en fazla 20 anlam).
+- Çalışma zamanı: perşembe 10:39 UTC, indirimli saat.
+- **Maliyet $0,4304** (≈ €0,37). Tahmin $0,07'ydi; aradaki fark düşünme token'larından geliyor.
+
+| | Token | Anlam başına | Fiyat (indirimli, 1M) | Tutar |
+|---|---|---|---|---|
+| Giriş, önbellekten | 8.064 | – | $0,022 | ~$0 |
+| Giriş, normal | 48.826 | ~242 | $0,66 | $0,032 |
+| Çıkış, düşünme | 200.054 | ~990 | $1,98 | $0,396 |
+| Çıkış, cevap | 968 | ~5 | $1,98 | $0,002 |
+
+- Maliyetin %93'ü düşünme token'ı. Parti başına düşünme 7.900–26.800 token; anlam başına 540–1.550 token, ortalama ~1.000.
+- Pilotta sistem mesajı 12 çağrının sadece 3'ünde önbellekten geldi, çünkü hepsi aynı anda başladı. Tam çalıştırmada neredeyse hepsi önbellekten gelir. Sabit kısım çağrı başına ~2.700 token.
+- Süre: çağrı başına 100–330 sn, ortalama ~217 sn.
+
+## Bulgular
+
+12 bulgu, 12 anlamda (anlamların %5,9'u). EN 4, TR 4, DE 5. Claude'un ön değerlendirmesi:
+
+| Durum | Sayı | Örnekler |
+|---|---|---|
+| Gerçek sorun | 7 | korrigieren tanımı küçük harfle "fehler"; untereinander TR "üst üste" yanlış; gün tanımında "güneş" (aynı kök); tümgeneral tanımında tuğgeneral/korgeneral; photographic (hafıza) DE "bildhaft" yanlış; Magister tanımı çok genel; capitalist tanımı örnekle uyuşmuyor |
+| Makul, tartışılabilir | 2 | Kies C1 → B1 (B2 daha doğru olabilir); birkaç "ikiden fazla" → "birden fazla" |
+| Muhtemelen yanlış alarm | 3 | aufeinander "on top of each other" (sadece 3 kelime kuralına takıldı, önerisi daha kötü); photographic TR birincil (zevk meselesi); şımarmak ikinci anlam (TDK'de ayrı anlam var) |
+
+Yaklaşık değerlendirme: bulguların %60–75'i işe yarıyor.
+
+## Tam veritabanına ölçekleme (37.423 anlam, ~1.909 çağrı, indirimli saat)
+
+| Kalem | Hesap | Tutar |
+|---|---|---|
+| Sabit sistem mesajı (önbellekten) | 1.909 × ~2.700 = 5,2M × $0,022 | $0,11 |
+| Anlam girdisi | 37.423 × ~122 = 4,6M × $0,66 | $3,0 |
+| Çıkış, düşünme dahil | 37.423 × ~995 = 37,2M × $1,98 | $73,7 |
+| **Toplam** | | **~$77 ≈ €66** (yoğun saatte ~$154) |
+
+- Aralık: anlam başına düşünme 540–1.550 token olursa toplam ~€37–99.
+- Beklenen liste uzunluğu ~2.200 satır (%5,9).
+- Süre: 8 paralel çağrıyla ~14 saat, 32 paralel çağrıyla ~3,6 saat. Pro'nun eşzamanlılık sınırı 500.
+- Önceki ilk tahmin (Pro thinking ~€10) anlam başına 120 düşünme token'ı varsayıyordu. Ölçülen değer bunun ~8 katı.
+
+## Ucuzlatma seçenekleri (ölçülmedi)
+
+- `reasoning_effort: low`. Aynı 202 anlamla bir pilot ~$0,1–0,2 tutar.
+- Flash, thinking açık. Düşünme benzer kalırsa ~$23 ≈ €20.
+- Pro, thinking kapalı: ~€4–5, ancak kalite düşük olabilir.

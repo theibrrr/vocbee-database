@@ -204,3 +204,17 @@ SCHEMAS["senses_vote.v7"] = SCHEMAS["senses_vote.v6"]
 SCHEMAS["content_generate.v5"] = SCHEMAS["content_generate.v4"]
 SCHEMAS["content_audit.v5"] = SCHEMAS["content_audit.v4"]
 SCHEMAS["translate.v5"] = SCHEMAS.get("translate.v4", SCHEMAS["translate"])
+
+# decision 73: report-only review of the finished content (tools/deepseek_review.py); nothing is applied
+REVIEW_FIELDS = ["sense", "cefr", "gender", "definition", "example",
+                 "translation_en", "translation_tr", "translation_de", "game"]
+SCHEMAS["content_review"] = obj(
+    issues=arr(obj(
+        id={"type": "integer"},
+        field={"type": "string", "enum": REVIEW_FIELDS},
+        severity={"type": "string", "enum": ["error", "improvement"]},
+        confidence={"type": "string", "enum": ["high", "medium"]},
+        problem=NESTR,
+        suggestion=STR,
+    )),
+)

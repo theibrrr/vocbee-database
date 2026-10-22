@@ -465,6 +465,18 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Karar 59'daki kalıcı ID kuralı:** EN ve TR'nin eski ID'leri geçersiz. Uygulama henüz yayımlanmadığı için sorun değil. Bundan sonra `puzzles` bu dosyaları korur.
     - **Uygulamaya almadan önce** uygulamada 8–9 harflik çark desteği gerekir (karar 70; `docs/findings/puzzles_len9_2026-10-19.md`). İstatistikler: `docs/findings/puzzle_stats_2026-10-20.md`.
 
+73. **DeepSeek ile yalnızca raporlayan son inceleme** (2026-10-22, kullanıcı: "full veritabanını … deepseek review yaptırmak istiyorum. Ama fix yok. Bana uygun bulmadıklarının listesini versin. Ben manual verify edip fixlemek istiyorum"; "pro thinking modunda hazırla pilotu").
+    - **Araç:** `tools/deepseek_review.py`. Prompt `content_review.v1`, şema `content_review`.
+      - Rol `providers.reviewer`: deepseek-v4-pro, thinking açık, reasoning_effort high.
+      - Bir partide tek hedef dil ve en fazla 20 anlam; bir kelimenin anlamları aynı partide.
+      - Her anlam için tanım, örnek, cinsiyet, CEFR, gloss ve bütün ana dil çevirileri gönderilir. İpuçları gönderilmez, çünkü bunlardan türetiliyor.
+      - Sistem mesajı her partide aynı (EN/TR/DE kuralları ve 3 çalışılmış örnek), bu yüzden DeepSeek önbelleğinden gelir. Örnek kelimeler pilot listelerinde yok (testli).
+    - **Hiçbir şey uygulanmaz:** çağrılar ayrı bir DB'ye (`build/deepseek_review.db`) yazılır, liste `reports/deepseek_review/<ad>.csv` dosyasına. Kullanıcı elle doğrular. Düzeltmeler sonra mevcut `apply-fixes` yolundan girer.
+    - **Yoğun saat koruması:** yoğun saatte çalışmaz; zorlamak için `--allow-peak`.
+    - **Pilot (202 anlam, $0,43):** 12 bulgu (%5,9). Claude'un ön değerlendirmesi: 7'si gerçek, 2'si tartışılabilir, 3'ü yanlış alarm.
+      - Maliyetin %93'ü düşünme token'ı (anlam başına ~1.000).
+      - Tam veritabanı tahmini ~$77 ≈ €66 (indirimli saat). Ayrıntı: `docs/findings/deepseek_review_pilot_2026-10-22.md`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
