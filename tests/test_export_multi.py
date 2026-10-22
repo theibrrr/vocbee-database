@@ -35,6 +35,7 @@ class ExportMulti(unittest.TestCase):
         raw = yaml.safe_load((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"))
         raw["run"]["concurrency"] = 1
         raw["export"]["targets"] = {"tr": {"natives": ["en"]}, "de": {"natives": ["en", "tr"]}}
+        raw["export"]["upcoming"] = ["es", "de", "fr"]     # de has data: stays a real language (decision 76)
         (self.tmp / "config.yaml").write_text(yaml.safe_dump(raw, allow_unicode=True), encoding="utf-8")
         for t, natives in (("tr", ["en"]), ("de", ["en", "tr"])):
             cfg = load_config(self.tmp / "config.yaml", root=self.tmp, target=t)
@@ -55,7 +56,12 @@ class ExportMulti(unittest.TestCase):
         self.assertEqual(run_export_multi(self.cfg), 0)
         c = sqlite3.connect(self.tmp / "dist/content.db")
         langs = {r[0]: (r[1], r[2]) for r in c.execute("SELECT code, is_target, is_native FROM languages")}
-        self.assertEqual(langs, {"tr": (1, 1), "de": (1, 0), "en": (0, 1)})
+        self.assertEqual(langs, {"tr": (1, 1), "de": (1, 0), "en": (0, 1), "es": (0, 0), "fr": (0, 0)})
+        # decision 76: "coming soon" languages come last (the app lists languages by rowid)
+        order = [r[0] for r in c.execute("SELECT code FROM languages ORDER BY rowid")]
+        self.assertEqual(order[-2:], ["es", "fr"])
+        meta = dict(c.execute("SELECT key, value FROM meta"))
+        self.assertEqual(json.loads(meta["upcoming_langs"]), ["es", "fr"])
         words = {r[0]: r for r in c.execute("SELECT lemma, lang, play_form, freq_rank FROM words")}
         self.assertNotIn("kitap", words)                                  # inactive word left out
         self.assertEqual(words["gelmek"][2], "GEL")                        # Turkish verb stem on the wheel

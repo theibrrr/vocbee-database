@@ -513,6 +513,13 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Gerçek sorunların birleşimindeki 11 sorunun 9'unu Pro low, 4'ünü Flash buldu.
       - Model seçimi ve tam çalıştırma kullanıcıda, beklemede.
 
+76. **"Yakında" dilleri doğrudan content.db'de** (2026-10-22, kullanıcı: "content.db'yi yayınlarken ES ve FR'nin 'yakında' satırlarını doğrudan onun içine koyarsa … tek dosyayla çalışırız").
+    - **Ayar:** `config.yaml → export.upcoming: [es, fr]`.
+    - **Export:** verisi olmayan bu dilleri `languages` tablosuna `is_target=0, is_native=0` olarak, listenin sonuna yazar. Uygulama bunları "yakında" gösterir (dil listesi veriden okunuyor). `meta.upcoming_langs` alanı bu dillerin listesini tutar.
+    - **Veri gelince:** dil hedef ya da ana dil olarak eklenince kendiliğinden gerçek dil sayılır, export bir uyarı satırı basar. Dili `upcoming` listesinden çıkarmak yeterli.
+    - **Sonuç:** üretilen dil satırları, uygulamadaki dev kopyasıyla (`tools/add_upcoming_langs.py` ile üretilen `content_dev.db`) birebir aynı. Başka hiçbir tablo değişmedi.
+    - **Uygulama tarafı** (kullanıcıda): `content_dev.db` artık gerekmiyor. pubspec'ten ve uygulamanın iki dosyalı yükleme yolundan çıkarılabilir.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

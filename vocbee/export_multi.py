@@ -238,6 +238,15 @@ def run_export_multi(cfg: Config) -> int:
             is_target = bool(out.execute("SELECT 1 FROM words WHERE lang=? LIMIT 1", (code,)).fetchone())
             out.execute("UPDATE languages SET is_target=?, is_native=? WHERE code=?", (int(is_target), int(is_native), code))
         out.execute("DELETE FROM languages WHERE is_target=0 AND is_native=0")
+        # decision 76: languages without data yet are listed as "coming soon" (is_target=0, is_native=0), last
+        upcoming = []
+        for code in ecfg.get("upcoming") or []:
+            if out.execute("SELECT 1 FROM languages WHERE code=?", (code,)).fetchone():
+                print(f"  upcoming {code}: verisi var, gerçek dil olarak kaldı")
+                continue
+            lp = load_language(code, cfg.path("languages_dir"))
+            out.execute("INSERT INTO languages VALUES (?,?,?,?,0,0)", (code, lp.name, lp.name_en, lp.alphabet))
+            upcoming.append(code)
         for a in ecfg.get("attributions") or []:
             out.execute("INSERT INTO attributions VALUES (?,?,?,?,?)", tuple(a.get(k) for k in ATTRIBUTION_FIELDS))
         cj = cfg.root / "data" / "raw" / "cefrj" / "cefrj-vocabulary-profile-1.5.csv"
@@ -269,6 +278,7 @@ def run_export_multi(cfg: Config) -> int:
             "target_lang": ",".join(t for t in targets if t in all_stats),   # several targets (decision 65)
             "target_langs": json.dumps([t for t in targets if t in all_stats]),
             "native_langs": json.dumps(sorted({p["native"] for p in pairs})),
+            "upcoming_langs": json.dumps(upcoming),
             "pairs": json.dumps(pairs, ensure_ascii=False),
             "prompt_versions": json.dumps({t: target_config(cfg, t).raw.get("prompts", {}) for t in all_stats}, sort_keys=True),
             "models": json.dumps({k: v.get("model") for k, v in cfg.raw.get("providers", {}).items()}, sort_keys=True),
