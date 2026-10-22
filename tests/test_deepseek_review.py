@@ -1,6 +1,6 @@
 """Decision 73: report-only DeepSeek review (tools/deepseek_review.py).
 
-* the worked-example outputs in content_review.v1 match the schema and their ids exist in the example input;
+* the worked-example outputs in content_review.v1 and v2 match the schema and their ids exist in the example input;
 * the example words are not pilot words of any target;
 * batches keep the senses of a word together, one target language per batch;
 * the system message is the same for every batch (DeepSeek prefix cache)."""
@@ -18,7 +18,8 @@ from vocbee.llm.schemas import schema_for
 sys.path.insert(0, str(PROJECT_ROOT / "tools"))
 import deepseek_review as dr  # noqa: E402
 
-PROMPT = load_prompt(PROJECT_ROOT / "prompts", "content_review", "v1")
+PROMPTS = [load_prompt(PROJECT_ROOT / "prompts", "content_review", v) for v in ("v1", "v2")]   # v2: meaning only
+PROMPT = PROMPTS[-1]
 
 
 def row(lang, wid, sid):
@@ -27,17 +28,18 @@ def row(lang, wid, sid):
 
 class ContentReviewPrompt(unittest.TestCase):
     def test_example_outputs_match_schema(self):
-        schema = schema_for("content_review", "v1")
-        inputs = re.findall(r"^Input .*?:\n(\[.*?\])\nOutput:\n(\{.*?\n\]\})", PROMPT.system, re.S | re.M)
-        self.assertEqual(len(inputs), 3)
-        for inp, out in inputs:
-            entries, parsed = json.loads(inp), json.loads(out)
-            validate(parsed, schema)
-            ids = {e["id"] for e in entries}
-            self.assertTrue(all(i["id"] in ids for i in parsed["issues"]))
+        for prompt in PROMPTS:
+            schema = schema_for("content_review", prompt.version)
+            inputs = re.findall(r"^Input .*?:\n(\[.*?\])\nOutput:\n(\{.*?\n\]\})", prompt.system, re.S | re.M)
+            self.assertEqual(len(inputs), 3, prompt.id)
+            for inp, out in inputs:
+                entries, parsed = json.loads(inp), json.loads(out)
+                validate(parsed, schema)
+                ids = {e["id"] for e in entries}
+                self.assertTrue(all(i["id"] in ids for i in parsed["issues"]))
 
     def test_example_words_not_in_pilot_lists(self):
-        words = set(re.findall(r'"word": "([^"]+)"', PROMPT.system))
+        words = {w for p in PROMPTS for w in re.findall(r'"word": "([^"]+)"', p.system)}
         pilot = set()
         for f in (PROJECT_ROOT / "data" / "pilot").glob("pilot_words*.txt"):
             for line in f.read_text(encoding="utf-8").splitlines():

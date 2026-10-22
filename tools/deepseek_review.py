@@ -64,8 +64,9 @@ def load_entries(content_db: Path) -> list[dict]:
     return out
 
 
-def pick_pilot(rows: list[dict], n: int, seed: int) -> list[dict]:
-    """About n senses, an equal share per target language, whole words in random order."""
+def pick_pilot(rows: list[dict], n: int, seed: int, unit: str = "senses") -> list[dict]:
+    """About n senses (unit "senses") or exactly n words (unit "words"), an equal share per target language,
+    whole words in random order."""
     rng = random.Random(seed)
     by_lang: dict[str, dict[int, list[dict]]] = defaultdict(lambda: defaultdict(list))
     for r in rows:
@@ -80,7 +81,7 @@ def pick_pilot(rows: list[dict], n: int, seed: int) -> list[dict]:
             if got >= share:
                 break
             picked += by_lang[lang][wid]
-            got += len(by_lang[lang][wid])
+            got += len(by_lang[lang][wid]) if unit == "senses" else 1
     return picked
 
 
@@ -120,10 +121,10 @@ def reviewer_spec(cfg, role: str, effort: str | None):
     return spec
 
 
-def estimate(cfg, spec, batches: list[dict], out_per_entry: float) -> None:
-    prompt = load_prompt(cfg.path("prompts_dir"), PROMPT, cfg.raw["prompts"][PROMPT])
+def estimate(cfg, spec, batches: list[dict], out_per_entry: float, version: str) -> None:
+    prompt = load_prompt(cfg.path("prompts_dir"), PROMPT, version)
     system = prompt.render({"target": "", "natives": "", "count": "", "entries": ""})[0]["content"]
-    system += json.dumps(schema_for(PROMPT, cfg.raw["prompts"][PROMPT]))
+    system += json.dumps(schema_for(PROMPT, version))
     sys_tok = len(system) / CHARS_PER_TOKEN
     n = sum(len(b["rows"]) for b in batches)
     user_tok = sum(len(json.dumps(variables(b), ensure_ascii=False)) for b in batches) / CHARS_PER_TOKEN + 30 * len(batches)
@@ -150,7 +151,9 @@ def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--pilot", type=int, help="about N senses, equal share per target language")
+    ap.add_argument("--pilot-words", type=int, help="exactly N words, equal share per target language")
     ap.add_argument("--seed", type=int, default=73)
+    ap.add_argument("--version", help="content_review prompt version (default: config.yaml → prompts)")
     ap.add_argument("--langs", help="only these target languages, e.g. de,tr")
     ap.add_argument("--role", default="reviewer", help="config providers.<role>: reviewer | reviewer_flash")
     ap.add_argument("--effort", choices=["low", "high", "max"], help="override reasoning_effort")
@@ -171,9 +174,12 @@ def main() -> None:
         rows = [r for r in rows if r["lang"] in a.langs.split(",")]
     if a.pilot:
         rows = pick_pilot(rows, a.pilot, a.seed)
+    elif a.pilot_words:
+        rows = pick_pilot(rows, a.pilot_words, a.seed, unit="words")
+    version = a.version or cfg.raw["prompts"][PROMPT]
     batches = make_batches(rows, a.batch)
     spec = reviewer_spec(cfg, a.role, a.effort)
-    estimate(cfg, spec, batches, a.out_per_entry)
+    estimate(cfg, spec, batches, a.out_per_entry, version)
     if a.estimate_only:
         return
     if spec.pricing.is_peak(datetime.now(timezone.utc)) and not a.allow_peak:
@@ -181,7 +187,7 @@ def main() -> None:
     if not a.yes and input("Çalıştırılsın mı? [e/H] ").strip().lower() not in ("e", "evet", "y", "yes"):
         return
 
-    name = a.name or (f"pilot{a.pilot}" if a.pilot else "full")
+    name = a.name or (f"pilot{a.pilot}" if a.pilot else f"pilot{a.pilot_words}w" if a.pilot_words else "full")
     conn = connect(ROOT / a.db)
     gw = LLMGateway(cfg, conn, providers={a.role: HttpChatProvider(spec)})
     by_id = {r["entry"]["id"]: r for r in rows}
@@ -189,7 +195,8 @@ def main() -> None:
     done = 0
 
     def run(b):
-        return b, gw.call(a.role, PROMPT, variables(b), stage="review", entity="batch", entity_id=b["no"])
+        return b, gw.call(a.role, PROMPT, variables(b), stage="review", entity="batch", entity_id=b["no"],
+                          version=version)
 
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
         futs = [ex.submit(run, b) for b in batches]

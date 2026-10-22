@@ -197,7 +197,7 @@ prompts:                              # prompt sürümleri (prompts/<ad>.<sürü
   content_generate: v3                # v3: örnek tanımı tekrar etmez, kelime 1 kez, nötr din/siyaset cümlesi serbest
   content_audit: v3
   content_arbiter: v3                 # v3: otomatik kontrol hatalarını mutlaka düzeltir, anlamı değiştirmez
-  content_review: v1                  # karar 73: son içerik incelemesi, sadece sorun listesi
+  content_review: v2                  # karar 73: son içerik incelemesi, sadece sorun listesi; v2 (karar 75): yalnızca anlam sorunları
 
 llm:
   max_retries: 5

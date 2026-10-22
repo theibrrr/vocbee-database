@@ -490,6 +490,24 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Bizim listemizde isim ya da fiil olmayan kelimeler ("etwas", "ein") isim sayılmaz; bu kelimeyle başlayan tanım yine küçük harfe çevrilir.
     - **Sonuç:** export'ta 71 tanım ve onların ipucu kopyaları düzeldi, başka hiçbir satır değişmedi. Büyük harfle başlayan 571 Almanca tanımın hepsi isimle başlıyor. EN ve TR etkilenmedi.
 
+75. **DeepSeek incelemesi yalnızca anlam sorunlarına bakar: `content_review.v2`** (2026-10-22, kullanıcı: "büyük küçük harf gibi sorunlardan ziyade anlam problemlerini yakalamak istiyorum … o şekilde kalsa da olur").
+    - **v2 neyi raporluyor:**
+      - yanlış ya da gereksiz anlam;
+      - iki ve daha fazla seviyelik CEFR hatası;
+      - yanlış cinsiyet;
+      - başka bir anlamı anlatan, çok genel ya da çok dar tanım;
+      - anlama uymayan, saçma ya da dilbilgisi açıkça bozuk örnek;
+      - anlamı yanlış, ters yönde ya da farklı türden çeviri;
+      - oyuna uygun olmayan anlam.
+    - **v2 neyi raporlamıyor:** büyük/küçük harf, noktalama, bitişik/ayrı yazım, biçim kuralları, kelime ailesi kuralı, zevk meselesi.
+    - **Diğer değişiklikler:**
+      - Çalışılmış örnekler, biçim hatalı ama anlamı doğru kayıtların raporlanmadığını da gösteriyor.
+      - `config.yaml → prompts.content_review: v2`. v1 `--version v1` ile çalıştırılabilir.
+      - Araçta yeni seçenek: `--pilot-words N` (dil başına eşit sayıda rastgele kelime).
+    - **Pilot (Flash thinking, 201 kelime, 312 anlam, $0,086):**
+      - 10 bulgu, hiçbiri biçim. Claude'un ön değerlendirmesi: 4'ü gerçek, 5'i tartışılabilir, 1'i yanlış alarm.
+      - Tam veritabanı tahmini ~€9, ~1.200 satır. Ayrıntı: `docs/findings/deepseek_review_pilot_2026-10-22.md`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

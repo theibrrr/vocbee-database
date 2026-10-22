@@ -89,3 +89,30 @@ Listeler: `reports/deepseek_review/pilot200*.csv`.
 - **1'i bekleyen DE çeviri kısmında:** stajyer → "Auszubildender".
 - **1'i export hatası:** korrigieren. Claude doğru düzeltmişti, export ilk harfi küçültüyordu; 71 Almanca tanım etkilenmişti. Düzeltildi (karar 74).
 - **15'i tam incelenmiş kısımda gözden kaçmış.** İki model hemfikir olsa da hata kalabiliyor; Claude incelemesi de her şeyi yakalamıyor. Kalan oran ~%5–7 (küçük örneklem).
+
+## Yalnızca anlam: content_review.v2 + Flash thinking (karar 75)
+
+Kullanıcı: "büyük küçük harf gibi sorunlardan ziyade anlam problemlerini yakalamak istiyorum".
+- v2'nin raporlamadıkları: büyük/küçük harf, noktalama, bitişik/ayrı yazım, biçim kuralları (kelime sayısı, "to", artikel), kelime ailesi kuralı, zevk meselesi, bir seviyelik CEFR farkı.
+- Komut: `--pilot-words 200 --seed 75 --role reviewer_flash --name pilot200w_flash_v2`.
+- Örneklem: önceki pilottan farklı. Dil başına 67 rastgele kelime; toplam 201 kelime, 312 anlam, 18 çağrı.
+
+**Maliyet ve token**
+- Toplam $0,086. Giriş 81.780 token; hepsi aynı anda başladığı için önbellekten hiç gelmedi. Çıkış 122.835 token, bunun 121.932'si düşünme.
+- Anlam başına ~390 düşünme token'ı; v1 Flash pilotunda ~980'di.
+- Çağrı başına ortalama 34 sn.
+
+**Bulgular:** 10 anlam (%3,2). Biçim bulgusu yok. Claude'un ön değerlendirmesi:
+
+| Durum | Sayı | Bulgular |
+|---|---|---|
+| Gerçek | 4 | koruyucu: sıfat diye işaretli ama anlam, tanım ve çeviriler isim (koruyan kişi); Manuskript TR "taslak" (draft) dar, "el yazması / müsvedde" daha doğru; Tradition tanımı sadece aileleri sayıyor; girmek DE alternatif "kommen" tek başına anlamı vermiyor |
+| Tartışılabilir | 5 | verändern A1 → B1; lack A2 → B2; competitor DE "Konkurrent"; broker tanımı dar mı; oynak "şakacı" anlamı |
+| Yanlış alarm | 1 | rumänisch: tanım "Rumänien" demiyor, ama bu kasıtlı (kelime ailesi kuralı); model bunu bilmiyor |
+
+**Tam veritabanına ölçekleme**
+- 37.423 anlam × $0,000276 ≈ $10,3 ≈ €9 (indirimli saat).
+- ~1.200 satır.
+- 24 paralel çağrıyla ~45 dakika.
+
+**Uyarı:** v1 Flash pilotuyla örneklem farklı olduğu için birebir karşılaştırma değil. Tek geçiş sorunların bir kısmını kaçırır (yukarıdaki karşılaştırma).
