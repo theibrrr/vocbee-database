@@ -34,7 +34,7 @@ from vocbee.llm.prompts import load_prompt  # noqa: E402
 from vocbee.llm.providers import HttpChatProvider, provider_spec  # noqa: E402
 from vocbee.llm.schemas import schema_for  # noqa: E402
 
-ROLE, PROMPT = "reviewer", "content_review"
+PROMPT = "content_review"
 LANG_ORDER = ["en", "tr", "de", "es", "fr"]
 CHARS_PER_TOKEN = 3.85        # measured on 20k DeepSeek calls of this project (2026-10-22)
 EUR_PER_USD = 0.86
@@ -112,8 +112,15 @@ def variables(batch: dict) -> dict:
             "entries": f"[{lines}]"}
 
 
-def estimate(cfg, batches: list[dict], out_per_entry: float) -> None:
-    spec = provider_spec(cfg, ROLE)
+def reviewer_spec(cfg, role: str, effort: str | None):
+    """providers.<role> (reviewer = v4-pro, reviewer_flash = flash); --effort overrides reasoning_effort."""
+    spec = provider_spec(cfg, role)
+    if effort:
+        spec.params = {**spec.params, "reasoning_effort": effort}
+    return spec
+
+
+def estimate(cfg, spec, batches: list[dict], out_per_entry: float) -> None:
     prompt = load_prompt(cfg.path("prompts_dir"), PROMPT, cfg.raw["prompts"][PROMPT])
     system = prompt.render({"target": "", "natives": "", "count": "", "entries": ""})[0]["content"]
     system += json.dumps(schema_for(PROMPT, cfg.raw["prompts"][PROMPT]))
@@ -124,7 +131,7 @@ def estimate(cfg, batches: list[dict], out_per_entry: float) -> None:
     p = spec.pricing
     usd = (len(batches) * sys_tok * p.cached_input + user_tok * p.input + out_tok * p.output) / 1e6
     off = usd * (p.offpeak_discount or 1)
-    print(f"{spec.model}: {n} anlam, {len(batches)} çağrı. Sistem mesajı ~{sys_tok:,.0f} token (önbellekten), "
+    print(f"{spec.model} ({spec.params.get('reasoning_effort', '-')}): {n} anlam, {len(batches)} çağrı. Sistem mesajı ~{sys_tok:,.0f} token (önbellekten), "
           f"giriş ~{user_tok / 1e6:.2f}M token, çıkış (düşünme dahil, varsayım {out_per_entry:.0f}/anlam) ~{out_tok / 1e6:.2f}M token")
     print(f"Tahmin: indirimli ${off:.2f} (≈ €{off * EUR_PER_USD:.2f}), yoğun saat ${usd:.2f}")
 
@@ -145,6 +152,8 @@ def main() -> None:
     ap.add_argument("--pilot", type=int, help="about N senses, equal share per target language")
     ap.add_argument("--seed", type=int, default=73)
     ap.add_argument("--langs", help="only these target languages, e.g. de,tr")
+    ap.add_argument("--role", default="reviewer", help="config providers.<role>: reviewer | reviewer_flash")
+    ap.add_argument("--effort", choices=["low", "high", "max"], help="override reasoning_effort")
     ap.add_argument("--batch", type=int, default=20, help="senses per call (whole words)")
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--out-per-entry", type=float, default=1000,
@@ -163,10 +172,10 @@ def main() -> None:
     if a.pilot:
         rows = pick_pilot(rows, a.pilot, a.seed)
     batches = make_batches(rows, a.batch)
-    estimate(cfg, batches, a.out_per_entry)
+    spec = reviewer_spec(cfg, a.role, a.effort)
+    estimate(cfg, spec, batches, a.out_per_entry)
     if a.estimate_only:
         return
-    spec = provider_spec(cfg, ROLE)
     if spec.pricing.is_peak(datetime.now(timezone.utc)) and not a.allow_peak:
         sys.exit("DeepSeek yoğun saatlerinde (01–04, 06–10 UTC, hafta içi). Durduruldu; --allow-peak ile zorlanabilir.")
     if not a.yes and input("Çalıştırılsın mı? [e/H] ").strip().lower() not in ("e", "evet", "y", "yes"):
@@ -174,13 +183,13 @@ def main() -> None:
 
     name = a.name or (f"pilot{a.pilot}" if a.pilot else "full")
     conn = connect(ROOT / a.db)
-    gw = LLMGateway(cfg, conn, providers={ROLE: HttpChatProvider(spec)})
+    gw = LLMGateway(cfg, conn, providers={a.role: HttpChatProvider(spec)})
     by_id = {r["entry"]["id"]: r for r in rows}
     issues, failed, stray = [], [], 0
     done = 0
 
     def run(b):
-        return b, gw.call(ROLE, PROMPT, variables(b), stage="review", entity="batch", entity_id=b["no"])
+        return b, gw.call(a.role, PROMPT, variables(b), stage="review", entity="batch", entity_id=b["no"])
 
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
         futs = [ex.submit(run, b) for b in batches]

@@ -476,6 +476,11 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Pilot (202 anlam, $0,43):** 12 bulgu (%5,9). Claude'un ön değerlendirmesi: 7'si gerçek, 2'si tartışılabilir, 3'ü yanlış alarm.
       - Maliyetin %93'ü düşünme token'ı (anlam başına ~1.000).
       - Tam veritabanı tahmini ~$77 ≈ €66 (indirimli saat). Ayrıntı: `docs/findings/deepseek_review_pilot_2026-10-22.md`.
+    - **Karşılaştırma (aynı 202 anlam):** yeni rol `providers.reviewer_flash` ve `--effort` seçeneği eklendi.
+      - Maliyet: Pro low $0,154, Flash high $0,126, Pro high $0,430.
+      - Tam veritabanı tahmini: Pro low ~€24, Flash ~€20, Pro high ~€66.
+      - Modellerin bulguları az örtüşüyor; tek bir model gerçek sorunların ~%35–55'ini buluyor.
+      - Model seçimi kullanıcıda.
 
 ## Uygulanan yorumlar
 

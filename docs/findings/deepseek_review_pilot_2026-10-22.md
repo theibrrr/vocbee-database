@@ -54,3 +54,31 @@ Yaklaşık değerlendirme: bulguların %60–75'i işe yarıyor.
 - `reasoning_effort: low`. Aynı 202 anlamla bir pilot ~$0,1–0,2 tutar.
 - Flash, thinking açık. Düşünme benzer kalırsa ~$23 ≈ €20.
 - Pro, thinking kapalı: ~€4–5, ancak kalite düşük olabilir.
+
+## Karşılaştırma: Pro high, Pro low, Flash high (aynı 202 anlam, 2026-10-22 ~10:55 UTC, indirimli saat)
+
+Komutlar:
+- `--effort low --name pilot200_pro_low`
+- `--role reviewer_flash --name pilot200_flash`
+
+Listeler: `reports/deepseek_review/pilot200*.csv`.
+
+| | Pro high | Pro low | Flash high |
+|---|---|---|---|
+| Maliyet (202 anlam) | $0,430 | $0,154 | $0,126 |
+| Düşünme, anlam başına | ~990 (540–1.540) | ~300 (2–464) | ~980 (358–1.995) |
+| Çağrı süresi, ortalama | 217 sn | 61 sn | 76 sn |
+| Bulgu (anlam) | 12 (12) | 11 (10) | 15 (15) |
+| Gerçek / tartışılabilir / yanlış alarm (Claude'un ön değerlendirmesi) | 7 / 2 / 3 | 6 / 4 / 1 | 9 / 5 / 1 |
+| **Tam veritabanı (×185), indirimli** | **~$77 ≈ €66** | **~$28 ≈ €24** | **~$23 ≈ €20** |
+| Tam veritabanı, liste satırı | ~2.200 | ~2.000 | ~2.800 |
+
+- **Örtüşme çok düşük.** Üç modelin birlikte bulduğu tek sorun korrigieren. Pro low ve Flash'ın ortak bulguları: erkenden, irisch. Pro high ve Flash'ın ortak bulguları: tümgeneral, photographic TR.
+- Üçünün bulduğu gerçek sorunların birleşimi 17. Tek başına bir model bunun 6–9'unu buluyor, yani yakalama oranı ~%35–55. Tek bir geçiş sorunların yarısını kaçırıyor.
+- **Flash + Pro low birleşimi:** 17 gerçek sorunun 12'sini buluyor. Tam veritabanında ~$51 ≈ €44 ve ~4.300 satır.
+- **Sadece bir modelin bulduğu gerçek sorunlar:**
+  - Pro low: Rohstoff "ham madde" (TDK'ye göre "hammadde"); antun EN "to do to" ve TR "yapmak | etmek". (irisch TR birincil "İrlanda" ülke adı; bunu Flash da buldu.)
+  - Flash: baş örneği mantıksız; fail tanımında "suçu yapan"; istek EN "ask" (fiil); stajyer DE "Auszubildender"; Vaterland tanımında "Land" geçiyor.
+- **Uyarı:**
+  - Örneklem küçük (202 anlam). Değerlendirme Claude'un, anadil konuşanın değil.
+  - Aynı model tekrar çalıştırılsa da farklı bulgular çıkabilir; düşük örtüşmenin bir kısmı rastlantı.
