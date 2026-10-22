@@ -307,14 +307,18 @@ def check_spelling(text: str, *, lang, lemma: str) -> list[str]:
     return []
 
 
-def tidy_definition(text: str, known_words: set[str] | None = None) -> str:
+def tidy_definition(text: str, known_words: set[str] | None = None, nouns: set[str] | None = None) -> str:
     """Dictionary style: no final period; first letter lower case when the first word is an
-    ordinary word ('Much better than others.' -> 'much better than others')."""
+    ordinary word ('Much better than others.' -> 'much better than others').
+    nouns (German): forms of capitalized nouns keep their capital even when the same spelling is also a form of an
+    ordinary word ('Waren' goods / 'waren' were, 'Fehler' / 'fehl'; 71 DE definitions, decision 74)."""
     t = " ".join(text.split()).strip()
     while t.endswith(".") and not t.endswith(".."):
         t = t[:-1].rstrip()
     if t and t[0].isupper():
         first = tokens(t[:40])[:1]
+        if first and nouns and first[0] in nouns:
+            return t
         if first and first[0] != "i" and (known_words is None or first[0] in known_words):
             t = t[0].lower() + t[1:]
     return t

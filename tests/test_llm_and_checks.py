@@ -235,6 +235,15 @@ class Consistency(unittest.TestCase):
         self.assertEqual(checks.tidy_definition("English used in the US.", {"much"}), "English used in the US")
         self.assertEqual(checks.tidy_definition("a flat dish"), "a flat dish")
 
+    def test_tidy_definition_keeps_german_noun(self):
+        # decision 74: 'Waren' (goods) is also a form of 'sein'; 'Fehler' a form of 'fehl'
+        known, nouns = {"waren", "fehler", "ein", "etwas"}, {"waren", "fehler", "ware"}
+        self.assertEqual(checks.tidy_definition("Waren, die man kauft.", known, nouns), "Waren, die man kauft")
+        self.assertEqual(checks.tidy_definition("Fehler suchen und verbessern", known, nouns),
+                         "Fehler suchen und verbessern")
+        self.assertEqual(checks.tidy_definition("Ein Gerät zum Kochen", known, nouns), "ein Gerät zum Kochen")
+        self.assertEqual(checks.tidy_definition("Etwas sauber machen", known, nouns), "etwas sauber machen")
+
 
 class IdRegistryTest(unittest.TestCase):
     def test_stable_and_never_reused(self):

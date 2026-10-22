@@ -27,6 +27,7 @@ from vocbee.config import Config, apply_target
 from vocbee.export import CONTENT_SCHEMA, CONTENT_SCHEMA_VERSION, write_summary
 from vocbee.ids import IdRegistry
 from vocbee.lang import load_language
+from vocbee.morph import wikidata
 from vocbee.sources.base import read_source_meta
 
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -94,10 +95,17 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
     senses, skipped = exportable(conn, target, natives, levels, tlang.content_skip)
     # ordinary words (not German nouns): tidy_definition lower-cases a definition that starts with one
     known: set[str] = set()
-    for (lemma,) in conn.execute("SELECT lemma FROM words WHERE lang=?", (target,)):
+    nouns: set[str] = set()     # decision 74: a noun form keeps its capital even if it is also an ordinary word's form
+    function_words: set[str] = set()   # ours, neither noun nor verb ("etwas", "ein"): never a noun at the start
+    for lemma, pos_list in conn.execute("SELECT lemma, pos_list FROM words WHERE lang=?", (target,)):
         if tlang.nouns_capitalized and lemma[:1].isupper():
+            nouns |= {f.lower() for f in morph.forms(target, lemma, "noun")}
             continue
         known |= {f.lower() for f in morph.forms(target, lemma, None)}
+        if not {p.get("pos") for p in json.loads(pos_list or "[]")} & {"noun", "verb"}:
+            function_words.add(lemma.lower())
+    if tlang.nouns_capitalized:   # nouns outside our list ("Essen und Trinken …", "Ausruf, mit dem …")
+        nouns |= wikidata.nouns(target) - function_words
     st = {"senses": 0, "words": 0, "concepts": 0, "examples": 0, "translations": 0, "hints": 0,
           "hints_gives_away": 0, "cloze_missing": [], "skipped": skipped, "highlight_missing": 0,
           "not_on_wheel_other_reading": 0, "primary_promoted": []}
@@ -140,7 +148,7 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
 
             sid = r["sense_id"]
             d = checks.tidy_definition(conn.execute(
-                "SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, target)).fetchone()[0], known)
+                "SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, target)).fetchone()[0], known, nouns)
             out.execute("INSERT INTO definitions VALUES (?,?,?)", (sid_out, target, d))
             ex = conn.execute("SELECT * FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id",
                               (sid, target)).fetchall()

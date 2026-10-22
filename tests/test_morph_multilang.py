@@ -56,6 +56,12 @@ class WikidataForms(unittest.TestCase):
         self.assertTrue(morph.is_form("fr", "yeux", "œil"))
         self.assertTrue(morph.is_form("de", "rufe", "anrufen"))   # separable verb: "ich rufe dich an"
 
+    def test_german_nouns(self):
+        # decision 74: definitions starting "Essen …", "Ausruf, …", "Waren …" keep their capital in the export
+        n = wikidata.nouns("de")
+        self.assertTrue({"essen", "ausruf", "waren"} <= n)
+        self.assertNotIn("schnell", n)
+
 
 @unittest.skipUnless(HAVE_ZEYREK, "zeyrek kurulu değil (requirements-multilang.txt)")
 class Turkish(unittest.TestCase):

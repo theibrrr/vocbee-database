@@ -482,6 +482,14 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Modellerin bulguları az örtüşüyor; tek bir model gerçek sorunların ~%35–55'ini buluyor.
       - Model seçimi kullanıcıda.
 
+74. **Export Almanca tanımların baş harfindeki ismi küçültmüyor** (2026-10-22, kullanıcı: "tidy_definition hatasını düzelt"). DeepSeek pilotunda bulundu (korrigieren, karar 73).
+    - **Hata:** `checks.tidy_definition`, tanımın ilk kelimesi bilinen sıradan bir kelimenin biçimiyse onu küçük harfe çeviriyor. Almanca isimler küçük harfli başka kelimelerin biçimleriyle çakışıyordu: "Waren" (mallar) ile "sein" fiilinin "waren" biçimi, "Fehler" ile "fehl", "Arbeit" ile "arbeiten", "Essen" ile "essen". Claude'un ve modellerin doğru yazdığı **71 Almanca tanım** content.db'ye küçük harfle girmişti. Pipeline DB'leri doğruydu.
+    - **Düzeltme:** İsimleri büyük harfle yazan dillerde (`nouns_capitalized`) ilk kelime bir isim biçimiyse büyük harf korunur.
+      - Kaynak 1: bizim kelime listemizdeki isimlerin biçimleri.
+      - Kaynak 2: Wikidata'daki Almanca isimler (`morph.wikidata.nouns`).
+      - Bizim listemizde isim ya da fiil olmayan kelimeler ("etwas", "ein") isim sayılmaz; bu kelimeyle başlayan tanım yine küçük harfe çevrilir.
+    - **Sonuç:** export'ta 71 tanım ve onların ipucu kopyaları düzeldi, başka hiçbir satır değişmedi. Büyük harfle başlayan 571 Almanca tanımın hepsi isimle başlıyor. EN ve TR etkilenmedi.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

@@ -82,3 +82,10 @@ Listeler: `reports/deepseek_review/pilot200*.csv`.
 - **Uyarı:**
   - Örneklem küçük (202 anlam). Değerlendirme Claude'un, anadil konuşanın değil.
   - Aynı model tekrar çalıştırılsa da farklı bulgular çıkabilir; düşük örtüşmenin bir kısmı rastlantı.
+
+## Bulguların kaynağı (2026-10-22)
+
+17 gerçek sorunun nereden geldiği:
+- **1'i bekleyen DE çeviri kısmında:** stajyer → "Auszubildender".
+- **1'i export hatası:** korrigieren. Claude doğru düzeltmişti, export ilk harfi küçültüyordu; 71 Almanca tanım etkilenmişti. Düzeltildi (karar 74).
+- **15'i tam incelenmiş kısımda gözden kaçmış.** İki model hemfikir olsa da hata kalabiliyor; Claude incelemesi de her şeyi yakalamıyor. Kalan oran ~%5–7 (küçük örneklem).
