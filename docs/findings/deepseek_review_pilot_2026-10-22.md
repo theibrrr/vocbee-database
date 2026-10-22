@@ -116,3 +116,33 @@ Kullanıcı: "büyük küçük harf gibi sorunlardan ziyade anlam problemlerini 
 - 24 paralel çağrıyla ~45 dakika.
 
 **Uyarı:** v1 Flash pilotuyla örneklem farklı olduğu için birebir karşılaştırma değil. Tek geçiş sorunların bir kısmını kaçırır (yukarıdaki karşılaştırma).
+
+## v2: Pro low ve Flash karşılaştırması (aynı 312 anlam, tohum 75, 11:42 UTC, indirimli saat)
+
+Komut: `--pilot-words 200 --seed 75 --effort low --name pilot200w_pro_low_v2`.
+
+| | Flash high | Pro low |
+|---|---|---|
+| Maliyet (312 anlam) | $0,086 | $0,218 |
+| Düşünme, anlam başına | ~391 | ~257 |
+| Çağrı süresi, ortalama | 34 sn | 55 sn |
+| Bulgu (anlam) | 10 (10) | 30 (27) |
+| Gerçek / tartışılabilir / yanlış alarm (Claude'un ön değerlendirmesi) | 4 / 5 / 1 | 9 / 12 / 9 |
+| **Tam veritabanı, indirimli** | **~$9,5 ≈ €8, ~1.200 satır** | **~$23 ≈ €20, ~3.600 satır** |
+
+- **Örtüşme:** 4 bulgu ortak (koruyucu, Manuskript, rumänisch, broker). 6 bulguyu yalnızca Flash, 26 bulguyu yalnızca Pro low buldu.
+- **Gerçek sorunların birleşimi 11.** Pro low bunların 9'unu buldu, Flash 4'ünü.
+  - Yalnızca Pro low: Zahnarzt tanımında "Medizinstudium" (diş hekimleri Zahnmedizin okur); compromise DE "nachgeben" (boyun eğmek); then DE yalnızca "damals" (anlam gelecek zamanı da kapsıyor); Kind tanımı "oğul/kız" anlamını dışarıda bırakıyor, örnek ise bu anlamda; verändern tanımı dar; olarak tanımı yalnızca kişilerden söz ediyor; Radfahren TR birincil "bisiklet sürmek" fiil, kelime ise isim.
+  - Yalnızca Flash: Tradition tanımı dar; girmek DE "kommen".
+- **Pro low'un yanlış alarmları:**
+  - seat (siyasi) TR "sandalye": Türkçede meclis sandalyesi denir, doğru;
+  - seat TR "yer": "yerimizi bulduk" doğal;
+  - shadow DE "beschatten": gölge vermek anlamı da var;
+  - süslemek EN "to exaggerate" ve DE "aufbauschen": anlam zaten abartılı ayrıntı eklemek;
+  - yığın EN "crowd": örnek "bir yığın insan";
+  - auflegen EN ve TR: zevk meselesi.
+- **Tartışılabilir olanlar** çoğunlukla "tanım ya da birincil karşılık biraz dar/genel" türünden (beauty, share, paste, raw, sporcu, auffordern, Pariser).
+- **Sonuç:**
+  - Pro low gerçek sorunların ~2 katını buluyor, ama liste ~3 kat uzun ve isabet oranı daha düşük (gerçek %30, Flash'ta %40; yanlış alarm %30, Flash'ta %10).
+  - Flash daha temiz bir liste veriyor ama daha çok sorun kaçırıyor.
+  - Örneklem küçük. Değerlendirme Claude'un, anadil konuşanın değil.

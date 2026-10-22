@@ -507,6 +507,11 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Pilot (Flash thinking, 201 kelime, 312 anlam, $0,086):**
       - 10 bulgu, hiçbiri biçim. Claude'un ön değerlendirmesi: 4'ü gerçek, 5'i tartışılabilir, 1'i yanlış alarm.
       - Tam veritabanı tahmini ~€9, ~1.200 satır. Ayrıntı: `docs/findings/deepseek_review_pilot_2026-10-22.md`.
+    - **Aynı 312 anlam Pro low ile ($0,218):**
+      - 30 bulgu. Claude'un ön değerlendirmesi: 9'u gerçek, 12'si tartışılabilir, 9'u yanlış alarm.
+      - Tam veritabanı tahmini ~€20, ~3.600 satır.
+      - Gerçek sorunların birleşimindeki 11 sorunun 9'unu Pro low, 4'ünü Flash buldu.
+      - Model seçimi ve tam çalıştırma kullanıcıda, beklemede.
 
 ## Uygulanan yorumlar
 
