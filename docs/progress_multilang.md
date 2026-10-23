@@ -157,3 +157,9 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     3. push (kullanıcı isterse).
   - Sonra sıradaki dil: ES.
 
+- **2026-10-23 (devam 20) — EN-DE ve TR-DE kalan karşılıklar incelendi (karar 77).**
+  - EN-DE 8.945/8.945, TR-DE 8.932/8.932 anlam incelendi; her partideki öneriler ayrı doğrulandı.
+  - 104 öneriden 103'ü uygulandı (EN 52, TR 51); `am ...-sten / ...-ste` biçimsel önerisi alfabe denetimi nedeniyle atlandı.
+  - Export temiz: integrity ve foreign-key kontrolleri geçti, bulmacalarda atlanan yok, yeni ID yok. Testler 166/166.
+  - Sonraki adım: kullanıcı `python tools/publish_to_app.py` ile güncel `dist/content.db` dosyasını uygulamaya kopyalar. Ardından sıradaki dil ES.
+

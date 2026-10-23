@@ -520,6 +520,20 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Sonuç:** üretilen dil satırları, uygulamadaki dev kopyasıyla (`tools/add_upcoming_langs.py` ile üretilen `content_dev.db`) birebir aynı. Başka hiçbir tablo değişmedi.
     - **Uygulama tarafı** (kullanıcıda): `content_dev.db` artık gerekmiyor. pubspec'ten ve uygulamanın iki dosyalı yükleme yolundan çıkarılabilir.
 
+77. **Kalan EN-DE ve TR-DE karşılıklarının tam incelemesi tamamlandı** (2026-10-23).
+    - **Kapsam:** EN-DE 8.945, TR-DE 8.932; toplam 17.877 anlam, 30'ar parti. Her parti baştan sona incelendi; öneri olan partiler ayrı ve şüpheci doğrulama turundan geçti.
+    - **Sonuçlar:**
+      | | İncelenen | Öneri | Kabul | Düzeltilerek kabul | Red | Uygulandı | Atlandı |
+      |---|---:|---:|---:|---:|---:|---:|---:|
+      | EN-DE | 8.945 | 52 | 52 | 0 | 0 | 52 | 0 |
+      | TR-DE | 8.932 | 52 | 52 | 0 | 0 | 51 | 1 |
+      | Toplam | 17.877 | 104 | 104 | 0 | 0 | 103 | 1 |
+    - TR'deki atlanan öneri `en:most_superlative` için `am ...-sten / ...-ste` biçimiydi. Deterministik alfabe denetimi tire ve üç noktayı kabul etmedi; genel sözlük karşılığı bu işaretler olmadan korunamadığı için mevcut değer bırakıldı.
+    - **Uygulanan dosyalar:** `reports/claude_fixes_en_trans_de_full.jsonl` (52), `reports/claude_fixes_tr_trans_de_full.jsonl` (51). Her iki pipeline DB dışa aktarıldı.
+    - **Export:** `integrity=ok`, `foreign_key_check=0`, yeni ID 0; EN 4.162, TR 3.991 ve DE 2.889 bulmaca, her dilde `atlanan 0`. TR dışarıda sayımında 1 içeriği tamamlanmamış kayıt vardı.
+    - **Testler:** `python -m unittest discover -s tests` — 166 test OK. İlk deneme sandbox geçici dizin izinlerine takıldı; yazılabilir geçici dizine yönlendirilen tekrar başarılı oldu.
+    - Bulmaca üretimi tekrarlanmadı; mevcut bulmaca ID'leri ve dosyaları korundu.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
