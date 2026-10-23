@@ -18,7 +18,7 @@ app = Path(args[0]) if args else ROOT.parent / "vocbee-app"
 dst = app / "assets" / "db" / name
 
 if not src.exists():
-    sys.exit(f"{src} yok. Önce: " + ("python tools/make_dev_fixture.py" if name == "content_dev.db" else "python -m vocbee export"))
+    sys.exit(f"{src} yok. Önce: " + ("python tools/add_upcoming_langs.py" if name == "content_dev.db" else "python -m vocbee export"))
 if not (app / "CLAUDE.md").exists() and not (app / "pubspec.yaml").exists():
     sys.exit(f"{app} bir vocbee-app klasörüne benzemiyor. Yolu argüman olarak ver.")
 
@@ -37,7 +37,7 @@ if ok != "ok":
 if dst.exists():
     _, old_ver, old_built, old_n = info(dst)
     print(f"Uygulamadaki: {old_ver} ({old_built}) {old_n}")
-    if old_built == built:
+    if old_built == built and old_ver == ver:
         print("Aynı export zaten uygulamada; kopyalanmadı.")
         sys.exit(0)
 dst.parent.mkdir(parents=True, exist_ok=True)
