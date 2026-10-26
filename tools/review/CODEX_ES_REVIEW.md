@@ -7,6 +7,41 @@ Same method as `tools/review/CODEX_DE_TRANSLATIONS.md` (decision 77). This task 
 
 Talk to the user (İbrahim) in short Turkish messages.
 
+## Update 2026-10-26 (after batch 031): your scope is review only
+
+Your usage limit will not cover all 217 batches. So:
+
+- **Do only steps 2–3 (review and verify).** Do NOT do steps 4–6: no backups, no apply-fixes, no export, no puzzles, no decision, no commit. Claude takes over from the result files: it merges what you finished, checks it, applies it and finishes the rest.
+- **Your record is the result files**, written right after each batch, never batched up for later:
+  - `review_work_<x>/results/<batch>.review.json`;
+  - `<batch>.verify.json` when there were proposals;
+  - for the queue, `review_work_es_queue/results/<batch>.json`.
+
+  Also update `review_work/es_2026-10-26/STATE.md` after every batch: last finished batch, totals, open questions. Keep `review_work_es/pos_issues.txt` (part-of-speech errors, see below) up to date. When the limit stops you, everything finished must already be on disk.
+- **Field names: only these.** Anything else is rejected later.
+  - `review_work_es` (Spanish words):
+    - `definition`, `example` (+ `form_used`);
+    - `translation` (= English), `translation_tr`, `translation_de` (each with the complete `alternatives` list);
+    - `cefr`, `gender`, `game_eligible`, `drop_sense`.
+    - Never `definition_es` or `example_es`.
+  - `review_work_<en|tr|de>_es`: only `translation_es`.
+  - Fix any already written proposals that used other names (batch_006: `definition_es`, `example_es` → `definition`, `example`) in their review and verify files.
+- **Before writing each proposal**, re-read that key's lines in the batch file and make sure the value you change is under that key. In batch 032, the Turkish line of `egipcio` was attributed to `ecuatoriano`.
+- **Read every entry carefully; your proposal rate is too low.** Batches 001–031 have 27 proposals in 4,784 senses (0.6 %).
+  - The German review with the same rules found about 13 % (about 15–20 per 150-batch).
+  - A blind check of 50 Spanish pilot senses found 2 real errors (4 %).
+  - Typical misses to look for:
+    - meanings borrowed from another language (honorar "pay a fee" from German honorieren; desenvolver "develop a project" is Portuguese/English, Spanish says desarrollar: the sense should be dropped, not given a new example);
+    - a translation that is a country name for an adjective;
+    - a definition that is too narrow or too vague;
+    - an example that does not show THIS sense;
+    - a wrong gender;
+    - a translation narrowed to the example.
+
+  Do not invent problems either: report what is really wrong.
+- **Part of speech** stays out of scope. Keep listing errors in `review_work_es/pos_issues.txt` (key, current pos, correct pos, gender, reason). Claude fixes them.
+- After batch 032, continue in the order of section 3.
+
 ## 0. Rules and context
 
 All rules of `CLAUDE.md` apply to you as written ("Claude" means the agent):
