@@ -20,7 +20,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 
 | Konu | Dosya |
 |---|---|
-| **Yeni oturum: önce bunu oku (durum, sıradaki işler, yöntem, dersler)** | `docs/handoff_2026-10-21.md` |
+| **Yeni oturum: önce bunu oku (durum, plan, yöntem, dersler)** | `docs/handoff_2026-10-26.md` (öncesi: `docs/handoff_2026-10-21.md`) |
 | Pipeline uçtan uca (komutlar, pilot yöntemi, doğrulama, Claude incelemesi, yeni diller) | `docs/pipeline_guide.md` |
 | **ANA GÖREV: 5 dilli son veritabanı (A1–C1, ticari kaynaklar)** | `docs/task_full_multilang_db.md` (ilerleme: `docs/progress_multilang.md`) |
 | **A1 çok dilli plan (sıradaki iş)** | `docs/plan_a1_multilang.md` |
@@ -33,7 +33,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 | Bulmaca prototipleri ve son tahmin | `puzzle_investigate/` |
 | İlk brief (tarihsel) | `docs/original_brief.md` |
 
-## Durum (2026-10-21; güncel ayrıntı `docs/handoff_2026-10-21.md`)
+## Durum (2026-10-26; güncel ayrıntı `docs/handoff_2026-10-26.md`)
 
 - **TR→EN tamam:** content.db 1.0.0-en-tr — 6.682 kelime, 11.132 anlam (A1–B2), 20.417 çeviri, 33.396 ipucu. Toplam API maliyeti $10,99. Tüm anlamlar Claude ile incelendi (1.220 düzeltme).
 - **content.db 2.0.0-en-tr (2026-10-18, karar 65–66):** tek dosya, TR↔EN A1–C1 — EN hedef 13.567 anlam / 1.227 bulmaca, TR hedef 12.263 anlam / 1.614 bulmaca; tüm yeni anlamlar Claude ile incelendi (TR 1.627 + kuyruk, EN 261 düzeltme). Uygulamaya kopyalama kullanıcıda (`python tools/publish_to_app.py`). DE/ES/FR sonra.
