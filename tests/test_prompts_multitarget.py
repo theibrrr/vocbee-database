@@ -24,6 +24,7 @@ OLD = {"senses_propose": "v5", "senses_vote": "v4", "content_generate": "v3", "c
        "content_arbiter": "v3", "translate": "v3", "translate_check": "v4", "translate_arbiter": "v3"}
 TARGETS = ["tr", "de", "es", "fr"]
 # decision 68: German gets worked examples (static system message > 1,024 tokens for the OpenAI prompt cache)
+WORKED = ("de", "es")   # decision 78: Spanish uses the same versions with its own worked examples
 DE_NEW = {**NEW, "senses_propose": "v7", "senses_vote": "v7", "content_generate": "v5", "content_audit": "v5",
           "translate": "v5"}
 
@@ -61,7 +62,7 @@ class NewPromptsRender(unittest.TestCase):
 
     def test_targets_use_new_versions_english_keeps_old(self):
         for target in TARGETS:
-            want = DE_NEW if target == "de" else NEW
+            want = DE_NEW if target in WORKED else NEW
             self.assertEqual({k: load_config(target=target).raw["prompts"][k] for k in NEW}, want)
         for t in (None, "en"):
             self.assertEqual({k: load_config(target=t).raw["prompts"][k] for k in OLD}, OLD)
@@ -138,59 +139,64 @@ if __name__ == "__main__":
     unittest.main()
 
 
-class WorkedExamplesGerman(unittest.TestCase):
-    """Decision 68: the German prompts carry worked examples; the system message is static (identical for every
-    word, so the OpenAI prompt cache can read it) and longer than the 1,024-token cache minimum."""
+class WorkedExamples(unittest.TestCase):
+    """Decisions 68 and 78: the German and Spanish prompts carry worked examples; the system message is static
+    (identical for every word, so the OpenAI prompt cache can read it) and longer than the 1,024-token cache minimum."""
 
     def test_static_long_and_complete(self):
-        for native in load_config(target="de").native_langs:
-            v1 = variables("de", native)
-            v2 = {**v1, "lemma": "Tisch", "pos_list": "noun (B1)", "gloss": "a table", "example": "Der Tisch ist neu.",
-                  "other_senses": ["x"], "candidates": ["y"], "definition": "z", "sense_key": "table_furniture"}
-            for name, ver in DE_NEW.items():
-                if ver == NEW[name]:
-                    continue
-                with self.subTest(native=native, prompt=f"{name}.{ver}"):
-                    p = load_prompt(PROMPTS, name, ver)
-                    a, b = p.render(v1), p.render(v2)
-                    self.assertEqual(a[0]["content"], b[0]["content"])          # static system message
-                    self.assertNotEqual(a[1]["content"], b[1]["content"])
-                    self.assertNotIn("{{", a[0]["content"] + a[1]["content"])
-                    self.assertGreater(len(a[0]["content"]) / 3.6, 1100)         # ~tokens, with margin
-                    self.assertIn("Worked examples for German", a[0]["content"])
+        for target in WORKED:
+            for native in load_config(target=target).native_langs:
+                v1 = variables(target, native)
+                v2 = {**v1, "lemma": "Tisch", "pos_list": "noun (B1)", "gloss": "a table", "example": "Der Tisch ist neu.",
+                      "other_senses": ["x"], "candidates": ["y"], "definition": "z", "sense_key": "table_furniture"}
+                for name, ver in DE_NEW.items():
+                    if ver == NEW[name]:
+                        continue
+                    with self.subTest(target=target, native=native, prompt=f"{name}.{ver}"):
+                        p = load_prompt(PROMPTS, name, ver)
+                        a, b = p.render(v1), p.render(v2)
+                        self.assertEqual(a[0]["content"], b[0]["content"])          # static system message
+                        self.assertNotEqual(a[1]["content"], b[1]["content"])
+                        self.assertNotIn("{{", a[0]["content"] + a[1]["content"])
+                        self.assertGreater(len(a[0]["content"]) / 3.6, 1100)         # ~tokens, with margin
+                        self.assertIn(f"Worked examples for {lang_name(target)}", a[0]["content"])
 
     def test_outputs_match_schemas_and_checks(self):
         from vocbee import checks
         from vocbee.stages.content import example_length_for
-        de = load_language("de")
-        we = de.prompt["worked_examples"]
-        fp = load_config(target="de").raw["senses"]["fingerprint_langs"]
-        for line in prompt_vars.worked_propose(we["senses_propose"], fp).splitlines()[1::2]:
-            validate(json.loads(line.split("Output: ", 1)[1]), schema_for("senses_propose", "v7"))
-        for line in prompt_vars.worked_vote(we["senses_vote"]).splitlines()[1::2]:
-            validate(json.loads(line.split("Output: ", 1)[1]), schema_for("senses_vote", "v7"))
-        for line in prompt_vars.worked_audit(we["content_audit"]).splitlines()[1::2]:
-            validate(json.loads(line.split("Output: ", 1)[1]), schema_for("content_audit", "v5"))
-        for native in ("en", "tr", "es", "fr"):
-            nat = load_language(native)
-            for line in prompt_vars.worked_translate(we["translate"], native).splitlines()[1::2]:
-                out = json.loads(line.split("Output: ", 1)[1])
-                validate(out, schema_for("translate", "v5"))
-                self.assertEqual(checks.check_translation(out["translation"], max_words=4, lang=nat), [], out)
-        lo, hi = example_length_for(de)
-        for it in we["content_generate"]:
-            with self.subTest(word=it["word"]):
-                validate({k: it[k] for k in ("definition", "example", "form_used", "gender")},
-                         schema_for("content_generate", "v5"))
-                self.assertEqual(checks.check_definition(it["definition"], lang="de", lemma=it["word"]), [])
-                self.assertEqual(checks.check_definition_form(it["definition"], pos=it["pos"], profile=de), [])
-                self.assertEqual(checks.check_example(it["example"], lang="de", lemma=it["word"], min_words=lo,
-                                                      max_words=hi), [])
+        for target in WORKED:
+            prof = load_language(target)
+            we = prof.prompt["worked_examples"]
+            fp = load_config(target=target).raw["senses"]["fingerprint_langs"]
+            for line in prompt_vars.worked_propose(we["senses_propose"], fp).splitlines()[1::2]:
+                validate(json.loads(line.split("Output: ", 1)[1]), schema_for("senses_propose", "v7"))
+            for line in prompt_vars.worked_vote(we["senses_vote"]).splitlines()[1::2]:
+                validate(json.loads(line.split("Output: ", 1)[1]), schema_for("senses_vote", "v7"))
+            for line in prompt_vars.worked_audit(we["content_audit"]).splitlines()[1::2]:
+                validate(json.loads(line.split("Output: ", 1)[1]), schema_for("content_audit", "v5"))
+            for native in [c for c in ("en", "tr", "de", "es", "fr") if c != target]:
+                nat = load_language(native)
+                lines = prompt_vars.worked_translate(we["translate"], native).splitlines()[1::2]
+                self.assertTrue(lines, (target, native))
+                for line in lines:
+                    out = json.loads(line.split("Output: ", 1)[1])
+                    validate(out, schema_for("translate", "v5"))
+                    self.assertEqual(checks.check_translation(out["translation"], max_words=4, lang=nat), [], out)
+            lo, hi = example_length_for(prof)
+            for it in we["content_generate"]:
+                with self.subTest(target=target, word=it["word"]):
+                    validate({k: it[k] for k in ("definition", "example", "form_used", "gender")},
+                             schema_for("content_generate", "v5"))
+                    self.assertEqual(checks.check_definition(it["definition"], lang=target, lemma=it["word"]), [])
+                    self.assertEqual(checks.check_definition_form(it["definition"], pos=it["pos"], profile=prof), [])
+                    self.assertEqual(checks.check_example(it["example"], lang=target, lemma=it["word"], min_words=lo,
+                                                          max_words=hi), [])
 
     def test_example_words_not_in_pilot(self):
-        de = load_language("de")
-        words = {it["word"] for items in de.prompt["worked_examples"].values() for it in items}
-        pilot = {ln.split("#")[0].strip() for ln in
-                 (PROJECT_ROOT / "data/pilot/pilot_words_de.txt").read_text(encoding="utf-8").splitlines()}
-        self.assertEqual(words & pilot, set())
+        for target in WORKED:
+            prof = load_language(target)
+            words = {it["word"] for items in prof.prompt["worked_examples"].values() for it in items}
+            pilot = {ln.split("#")[0].strip() for ln in
+                     (PROJECT_ROOT / f"data/pilot/pilot_words_{target}.txt").read_text(encoding="utf-8").splitlines()}
+            self.assertEqual(words & pilot, set(), target)
 

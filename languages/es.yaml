@@ -54,6 +54,232 @@ prompt:
   gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (el) or "f" (la; also feminine nouns that take "el", like agua). Empty string for every other part of speech.'
   content_example: {word: banco, sense_key: money_institution, cefr: A1, definition: "empresa donde la gente guarda dinero y pide préstamos",
                     example: "Cada mes llevo mi sueldo al banco.", form_used: banco, gender: m}
+  # Decision 78 (2026-10-26): worked examples as for German (decision 68): senses_propose.v7, senses_vote.v7,
+  # content_generate.v5, content_audit.v5, translate.v5. Static system message > 1,024 tokens (OpenAI prompt cache).
+  # Words not in the ES pilot list.
+  worked_examples:
+    senses_propose:
+      - word: muñeca
+        pos_list: "noun (A1)"
+        why: "two clearly different meanings that other languages translate with different words → 2 senses"
+        senses:
+          - {sense_key: doll_toy, pos: noun, gloss: "a toy in the shape of a small person or baby",
+             fingerprint: {en: doll, tr: oyuncak bebek, de: Puppe, fr: poupée}}
+          - {sense_key: wrist_body, pos: noun, gloss: "the joint between the hand and the arm",
+             fingerprint: {en: wrist, tr: bilek, de: Handgelenk, fr: poignet}}
+      - word: botella
+        pos_list: "noun (A1)"
+        why: "one everyday meaning → 1 sense"
+        senses:
+          - {sense_key: bottle_container, pos: noun, gloss: "a container with a narrow neck for liquids",
+             fingerprint: {en: bottle, tr: şişe, de: Flasche, fr: bouteille}}
+      - word: rápido
+        pos_list: "adjective (A1)"
+        why: "the adverb use (corre rápido) is the same meaning in another part of speech → 1 sense"
+        senses:
+          - {sense_key: fast_quick, pos: adjective, gloss: "moving or happening at high speed",
+             fingerprint: {en: fast, tr: hızlı, de: schnell, fr: rapide}}
+      - word: mano
+        pos_list: "noun (A1)"
+        why: 'fixed phrases such as "echar una mano" or "de segunda mano" are not senses of the word → 1 sense'
+        senses:
+          - {sense_key: body_part_hand, pos: noun, gloss: "the part of the body at the end of the arm",
+             fingerprint: {en: hand, tr: el, de: Hand, fr: main}}
+      - word: fui
+        pos_list: "verb (A1)"
+        why: "an inflected form, not a dictionary form → unsuitable"
+        unsuitable_reason: "Past tense of the verbs ir and ser; the dictionary forms are ir and ser."
+    senses_vote:
+      - word: muñeca
+        pos_list: "noun (A1)"
+        candidates: ["doll_toy — a toy in the shape of a small person or baby",
+                     "wrist_body — the joint between the hand and the arm"]
+        votes:
+          - {sense_key: doll_toy, keep: true, cefr: A2, game_eligible: true, commonness_rank: 1,
+             reason: "Common concrete meaning for children's toys."}
+          - {sense_key: wrist_body, keep: true, cefr: B1, game_eligible: true, commonness_rank: 2,
+             reason: "Clearly different everyday meaning with its own word in other languages."}
+      - word: hoja
+        pos_list: "noun (A1)"
+        candidates: ["leaf_plant — a flat green part of a plant or tree",
+                     "sheet_paper — a single piece of paper",
+                     "blade_knife — the flat cutting part of a knife",
+                     "form_document — a printed form to fill in"]
+        votes:
+          - {sense_key: leaf_plant, keep: true, cefr: A2, game_eligible: true, commonness_rank: 1,
+             reason: "Core concrete meaning."}
+          - {sense_key: sheet_paper, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (school, office)."}
+          - {sense_key: blade_knife, keep: true, cefr: B2, game_eligible: true, commonness_rank: 3,
+             reason: "Real, less frequent meaning with its own word in other languages."}
+          - {sense_key: form_document, keep: false, cefr: B2, game_eligible: true, commonness_rank: 4,
+             reason: "Near-duplicate of the sheet of paper sense; the form itself is formulario."}
+      - word: piso
+        pos_list: "noun (A1)"
+        candidates: ["flat_apartment — a set of rooms for living in, in a larger building",
+                     "storey_level — one level of a building",
+                     "housing_living — living somewhere; housing in general"]
+        votes:
+          - {sense_key: flat_apartment, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1,
+             reason: "Core everyday meaning at the anchor level."}
+          - {sense_key: storey_level, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (vivo en el tercer piso)."}
+          - {sense_key: housing_living, keep: false, cefr: B2, game_eligible: true, commonness_rank: 3,
+             reason: "Near-duplicate of the main sense; the general idea belongs to vivienda."}
+    content_generate:
+      - {word: botella, pos: noun, sense_key: bottle_container, cefr: A1, other_senses: [],
+         definition: "recipiente de vidrio o plástico con cuello estrecho para líquidos",
+         example: "¿Me traes una botella de agua, por favor?", form_used: botella, gender: f,
+         why: "simple words for A1; the example shows a real situation instead of repeating the definition"}
+      - {word: rápido, pos: adjective, sense_key: fast_quick, cefr: A1, other_senses: [],
+         definition: "que se mueve o pasa en poco tiempo",
+         example: "Mi hermano siempre conduce demasiado rápido.", form_used: rápido, gender: "",
+         why: "not a noun, so the gender is an empty string"}
+      - {word: ordenar, pos: verb, sense_key: tidy_up, cefr: A2, other_senses: [],
+         definition: "poner las cosas en su sitio",
+         example: "Esta tarde tengo que ordenar mi habitación.", form_used: ordenar, gender: "",
+         why: "a verb definition is an infinitive phrase; it avoids orden, which shares the root"}
+      - {word: muñeca, pos: noun, sense_key: wrist_body, cefr: B1, other_senses: [doll_toy],
+         definition: "parte del cuerpo que une la mano con el brazo",
+         example: "Me caí jugando al fútbol y me duele la muñeca.", form_used: muñeca, gender: f,
+         why: "describes only this sense, not the doll; avoids muñeco, which shares the root"}
+      - {word: llave, pos: noun, sense_key: door_key, cefr: A1, other_senses: [],
+         definition: "pieza de metal que sirve para abrir y cerrar una puerta",
+         example: "No encuentro las llaves de casa por ninguna parte.", form_used: llaves, gender: f,
+         why: "an inflected form (plural) is fine in the example; form_used is the exact form in the sentence; avoids llavero"}
+    content_audit:
+      - word: botella
+        pos: noun
+        sense_key: bottle_container
+        cefr: A1
+        definition: "recipiente de vidrio o plástico con cuello estrecho para líquidos"
+        example: "¿Me traes una botella de agua, por favor?"
+        gender: f
+        failed: []
+        feedback: ""
+      - word: conductor
+        pos: noun
+        sense_key: driver_person
+        cefr: A2
+        definition: "persona que conduce un coche"
+        example: "El conductor del autobús fue muy amable con nosotros."
+        gender: m
+        failed: [definition_avoids_lemma]
+        feedback: 'conduce is a form of conducir, the same word family as conductor. Describe it without it, e.g. "persona cuyo trabajo es llevar un coche o un autobús".'
+      - word: muñeca
+        pos: noun
+        sense_key: wrist_body
+        cefr: B1
+        definition: "parte del cuerpo que une la mano con el brazo"
+        example: "Mi hija juega todos los días con su muñeca nueva."
+        gender: m
+        failed: [example_matches_sense, gender_ok]
+        feedback: "The example shows the doll sense, not the wrist; write a sentence about a wrist (a watch, an injury). The gender of muñeca is f (la muñeca), not m."
+    translate:
+      - word: muñeca
+        pos: noun
+        sense_key: wrist_body
+        gloss: "the joint between the hand and the arm"
+        cefr: B1
+        example: "Me caí jugando al fútbol y me duele la muñeca."
+        other_senses: [doll_toy]
+        why: "the doll sense has a different word in every language, so the general equivalent of this sense is right"
+        answers:
+          en: {translation: wrist, alternatives: []}
+          tr: {translation: bilek, alternatives: []}
+          de: {translation: Handgelenk, alternatives: []}
+          fr: {translation: poignet, alternatives: []}
+      - word: ordenar
+        pos: verb
+        sense_key: tidy_up
+        gloss: "to put things back where they belong"
+        cefr: A2
+        example: "Esta tarde tengo que ordenar mi habitación."
+        other_senses: []
+        why: "a general verb equivalent, not one narrowed to the room in the example"
+        answers:
+          en: {translation: to tidy up, alternatives: [to clean up]}
+          tr: {translation: toplamak, alternatives: [düzenlemek]}
+          de: {translation: aufräumen, alternatives: []}
+          fr: {translation: ranger, alternatives: []}
+      - word: rápido
+        pos: adjective
+        sense_key: fast_quick
+        gloss: "moving or happening at high speed"
+        cefr: A1
+        example: "Mi hermano siempre conduce demasiado rápido."
+        other_senses: []
+        why: "one equivalent that fits both the adjective and the adverb use in the example"
+        answers:
+          en: {translation: fast, alternatives: [quick]}
+          tr: {translation: hızlı, alternatives: [çabuk]}
+          de: {translation: schnell, alternatives: []}
+          fr: {translation: rapide, alternatives: [vite]}
+      - word: botella
+        pos: noun
+        sense_key: bottle_container
+        gloss: "a container with a narrow neck for liquids"
+        cefr: A1
+        example: "¿Me traes una botella de agua, por favor?"
+        other_senses: []
+        why: "a noun without an article, in the native language's dictionary form"
+        answers:
+          en: {translation: bottle, alternatives: []}
+          tr: {translation: şişe, alternatives: []}
+          de: {translation: Flasche, alternatives: []}
+          fr: {translation: bouteille, alternatives: []}
+      - word: suerte
+        pos: noun
+        sense_key: luck_chance
+        gloss: "good things that happen by chance"
+        cefr: A1
+        example: "¡Mucha suerte en tu examen de mañana!"
+        other_senses: [fate_destiny]
+        why: "the other sense (fate) has its own word in most languages, so give the word for this sense"
+        answers:
+          en: {translation: luck, alternatives: []}
+          tr: {translation: şans, alternatives: []}
+          de: {translation: Glück, alternatives: []}
+          fr: {translation: chance, alternatives: []}
+      - word: excursión
+        pos: noun
+        sense_key: day_trip
+        gloss: "a short journey for pleasure, usually for one day"
+        cefr: B1
+        example: "El domingo vamos de excursión al lago."
+        other_senses: []
+        why: "an everyday word, not a description such as a short journey for fun"
+        answers:
+          en: {translation: trip, alternatives: [outing, excursion]}
+          tr: {translation: gezi, alternatives: [gezinti]}
+          de: {translation: Ausflug, alternatives: []}
+          fr: {translation: excursion, alternatives: [sortie]}
+      - word: nevera
+        pos: noun
+        sense_key: refrigerator
+        gloss: "an electric cupboard that keeps food cold"
+        cefr: A1
+        example: "La leche está en la nevera."
+        other_senses: []
+        why: "the everyday word first, the formal one as an alternative"
+        answers:
+          en: {translation: fridge, alternatives: [refrigerator]}
+          tr: {translation: buzdolabı, alternatives: []}
+          de: {translation: Kühlschrank, alternatives: []}
+          fr: {translation: frigo, alternatives: [réfrigérateur]}
+      - word: acogedor
+        pos: adjective
+        sense_key: cosy_comfortable
+        gloss: "warm, comfortable and pleasant to be in"
+        cefr: B1
+        example: "La pequeña cafetería de la esquina es muy acogedora."
+        other_senses: []
+        why: "an adjective in its basic form; the alternatives are other natural equivalents of the same sense"
+        answers:
+          en: {translation: cozy, alternatives: [comfortable]}
+          tr: {translation: rahat, alternatives: [sıcacık]}
+          de: {translation: gemütlich, alternatives: []}
+          fr: {translation: douillet, alternatives: [confortable]}
 translation:
   form_note: "No article (mesa, not la mesa). Verbs in the infinitive; add -se only when the meaning needs it (quejarse)."
   examples: 'washing in the sense of cleaning (example: washing dishes) → "lavar", not "fregar los platos" (narrowed to the example''s object); peeling fruit → "pelar", not "quitar la piel" (a description); a strap (example: around a wrist) → "correa", not "correa del reloj" (only one use)'

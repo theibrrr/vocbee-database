@@ -27,6 +27,9 @@ prompts_de: &prompts_de
   content_generate: v5
   content_audit: v5
   translate: v5
+# karar 78: ES aynı sürümleri kullanır (örnekler languages/es.yaml → prompt.worked_examples)
+prompts_es: &prompts_es
+  <<: *prompts_de
 targets:
   en: {pipeline_db: build/pipeline_v2.db, natives: [tr, de, es, fr], fingerprint_langs: [tr, de, es, fr], fingerprint_required: [tr],
        # karar 65: EN→TR eski translate.v3'te kalır (önbellek + incelenmiş veri); yeni ana diller parametreli sürümleri kullanır
@@ -36,7 +39,7 @@ targets:
   de: {pipeline_db: build/pipeline_de.db, pilot_list: data/pilot/pilot_words_de.txt, natives: [en, tr, es, fr], fingerprint_langs: [en, tr, es, fr], fingerprint_required: [en],
        prompts: *prompts_de}
   es: {pipeline_db: build/pipeline_es.db, pilot_list: data/pilot/pilot_words_es.txt, natives: [en, tr, de, fr], fingerprint_langs: [en, tr, de, fr], fingerprint_required: [en],
-       prompts: *prompts_multitarget}
+       prompts: *prompts_es}
   fr: {pipeline_db: build/pipeline_fr.db, pilot_list: data/pilot/pilot_words_fr.txt, natives: [en, tr, de, es], fingerprint_langs: [en, tr, de, es], fingerprint_required: [en],
        prompts: *prompts_multitarget}
 cefr_levels: [A1, A2, B1, B2, C1]
