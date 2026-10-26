@@ -61,3 +61,4 @@ data/derived/freq/ngram_parts/
 
 # Claude incelemesi çalışma klasörleri (karar 65)
 review_work*/
+review_inbox/
