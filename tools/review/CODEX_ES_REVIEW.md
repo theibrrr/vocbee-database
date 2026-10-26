@@ -36,18 +36,15 @@ Environment (Windows):
 - `PYTHONIOENCODING=utf-8` for every Python command.
 - `review_work*/` folders are git-ignored on purpose.
 
-## 1. Write the Spanish rules (commit them before reviewing)
+## 1. The Spanish rules are ready (read them; do not change them)
 
-- `tools/review/RULES_es.md`: like `RULES_de.md`, for a Spanish target with en/tr/de natives.
-  - Fields: `translation` (English), `translation_tr`, `translation_de`, `gender` (m/f), plus the usual ones.
-  - Spanish specifics:
-    - RAE spelling with accents (accents stay in text, only the wheel drops them);
-    - regional words: prefer pan-Hispanic usage, mark words that are vulgar in Latin America (coger, concha, pisto …) `game_eligible` false;
-    - reflexive verbs (-se) only when the meaning needs it;
-    - inflected forms are not headwords.
-- `tools/review/RULES_translation_es.md`: like `RULES_translation_de.md`, for checking only the Spanish line (`<- CHECK`) of English, Turkish and German words.
-  - Spanish primary: the everyday pan-Hispanic dictionary equivalent of THIS sense, 1–3 words, no article, infinitive for verbs, RAE spelling.
-  - Field `translation_es`.
+The rules were written for you and approved by the user:
+- `tools/review/RULES_es.md`: full review of Spanish words.
+  - Fields: `translation` (English), `translation_tr`, `translation_de`, `gender` (m/f) and the usual ones.
+  - Covers pan-Hispanic usage, words that are vulgar in a large region (`game_eligible` false), reflexive verbs and inflected headwords.
+- `tools/review/RULES_translation_es.md`: only the Spanish line (`<- CHECK`) of English, Turkish and German words, field `translation_es`.
+
+If a rule seems wrong or missing while you work, do not edit the file. Ask the user and say why.
 
 ## 2. Build the batches (no API)
 
@@ -158,11 +155,10 @@ After each batch, one short Turkish line, for example: `ES batch_012: 150 kontro
 ## 5. Record and commit (no push)
 
 - `docs/decisions.md`: decision 79 in the style of 77.
-  - Rules files, counts per folder (reviewed, proposed, accepted / amended / rejected, applied, skipped), the queue result, typical errors, new puzzle counts per level.
+  - Counts per folder (reviewed, proposed, accepted / amended / rejected, applied, skipped), the queue result, typical errors, new puzzle counts per level.
   - Update the counter in `CLAUDE.md`, and the ES line in its status section.
 - `docs/progress_multilang.md`: entry "devam 22".
 - Commit with a Turkish message:
-  - the rules files;
   - `reports/claude_fixes_*es*.jsonl`;
   - `data/puzzles/es.json`, `data/id_registry.tsv`;
   - the docs.
