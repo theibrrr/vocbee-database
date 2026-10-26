@@ -534,6 +534,38 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Testler:** `python -m unittest discover -s tests` — 166 test OK. İlk deneme sandbox geçici dizin izinlerine takıldı; yazılabilir geçici dizine yönlendirilen tekrar başarılı oldu.
     - Bulmaca üretimi tekrarlanmadı; mevcut bulmaca ID'leri ve dosyaları korundu.
 
+78. **ES hedef dil ve ana dil olarak eklendi; content.db 2.2.0-dev** (2026-10-26, kullanıcı: "ES dilini ekleyelim … API ile yapacağız her zaman yaptığımız gibi. Çalışmayı başlat").
+    - **Hazırlık (API yok):**
+      - ES ingest'i karar 70'ten önce yapılmıştı. Yeniden ingest edildi: 8–9 harfli 2.881 kelime çarka açıldı. Yedek: `build/pipeline_es.backup_before_reingest_2026-10-26.db`.
+      - DE ile aynı prompt sürümleri (`prompts_es` = `prompts_de`). Çalışılmış örnekler `languages/es.yaml → prompt.worked_examples` altında; ES pilot listesinde olmayan kelimelerden (testli).
+      - Testler DE ve ES'yi birlikte kapsıyor.
+    - **Pilot ($0,18):**
+      - 90 kelime, 144 anlam. Uyuşma %93,1.
+      - OpenAI önbelleği %86–92.
+      - Elle kontrol 48/50: honorar (pay_fee) yanlış, coger Latin Amerika'da kaba.
+      - Bulgu: `docs/findings/es_pilot_worked_examples_2026-10-26.md`.
+    - **Tam çalıştırma ($14,95):**
+      - 8.903 kelime → 8.918 kelime ve 13.384 anlam. Uyuşma %93,8. Çağrı hatası yok.
+      - İnceleme kuyruğu: content 44, gender 63, translation 44. İçeriği kuyrukta olan 84 anlam export'a girmedi.
+    - **Mevcut hedeflere ES ana dili (aşama 3b, $6,48):** EN 13.567 anlam ($2,38), TR 12.269 ($2,31), DE 11.595 ($1,79). Mevcut anlam ve içeriğe dokunulmadı.
+    - **Toplam API maliyeti:** $21,61. Tahmin ~$20,6'ydı.
+    - **Bütçe sınırı:** `run.max_cost_usd` 25'ten 40'a çıktı (kullanıcı: "durmasın devam etsin"). Bu çalıştırmalar sınıra ulaşmadı.
+    - **Export:**
+      - `export.targets` içine es eklendi (natives en, tr, de); en, tr ve de'nin ana dillerine es eklendi.
+      - `upcoming` listesinde yalnızca fr kaldı. Sürüm 2.2.0-dev.
+      - 12 çift (EN, TR, DE ve ES her yönde).
+      - ES: 8.891 kelime, 13.300 anlam, 67.996 çeviri.
+      - Kontroller: integrity=ok, foreign_key_check=0, 48.791 yeni ID (yalnızca ES). EN, TR ve DE bulmacalarında atlanan 0.
+      - Eski content.db ile satır satır karşılaştırıldı: silinen ya da değişen satır yok. Eklenenlerin hepsi ES kelimeleri ya da ES ana dili satırları. EN/TR/DE içeriği birebir aynı.
+      - Önceki dosyanın kopyası: `build/content_2.1.0-dev_2026-10-26_before_es.db`.
+    - **Bulmacalar:** `python -m vocbee puzzles --lang es` → `data/puzzles/es.json`. Diğer dillerin dosyaları ve ID'leri korundu.
+      - Bulmaca sayısı: A1 239, A2 841, B1 1.330, B2 1.186, C1 284; toplam 3.880.
+      - Çark boyu: 5 harf 12, 6 harf 142, 7 harf 753, 8 harf 1.424, 9 harf 1.549. Ñ 59 çarkta var, aksanlı harf hiç yok (karar 58).
+      - Izgara en fazla 9×9, bulmaca başına 4–8 kelime (ortalama 6,2).
+    - **Kalan:**
+      - ES'nin tam Claude incelemesi, kuyruk dahil (~9 pencere), kullanıcı haber verince.
+      - Kullanıcı `python tools/publish_to_app.py` çalıştırır.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

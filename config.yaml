@@ -213,7 +213,7 @@ content:
 run:
   limit: null                         # pilot için 100
   concurrency: 24                     # paralel kelime (6 → 10 → 16 → 24: TR+EN tam çalıştırma 2026-10-17; 429 gelirse gateway bekleyip tekrar dener)
-  max_cost_usd: 25.0                  # sert bütçe sınırı (çalıştırma başına); TR tam çalıştırma tahmini ~$17 (2026-10-17, kullanıcı onayı)
+  max_cost_usd: 40.0                  # sert bütçe sınırı (çalıştırma başına); 2026-10-26: 25 → 40, kullanıcı: "durmasın devam etsin" (ES tam çalıştırma ~$18)
   use_batch_api: false                # henüz desteklenmiyor
   deepseek_offpeak_only: false        # true: yoğun saatlerde çalıştırmayı reddet
 
@@ -223,16 +223,17 @@ pilot:
   word_list: data/pilot/pilot_words_v1.txt
 
 export:
-  content_version: 2.1.0-dev       # 2.1: + DE (DE↔EN, DE↔TR); DE Claude incelemesi bekliyor. Yayımlanan son sürüm 2.0.0-en-tr
+  content_version: 2.2.0-dev       # 2.2: + ES (ES↔EN, ES↔TR, ES↔DE; karar 78), ES Claude incelemesi bekliyor. 2.1: + DE. Yayımlanan son sürüm 2.0.0-en-tr
   # Karar 65: `export` (--target olmadan) bu hedeflerin çalışma DB'lerini tek dist/content.db'ye yazar.
   # Şimdilik TR↔EN (kullanıcı kararı 2026-10-17); DE/ES/FR veri gelince buraya eklenir.
   targets:
-    en: {natives: [tr, de], levels: [A1, A2, B1, B2, C1]}
-    tr: {natives: [en, de], levels: [A1, A2, B1, B2, C1]}
-    de: {natives: [en, tr], levels: [A1, A2, B1, B2, C1]}   # 2026-10-19
+    en: {natives: [tr, de, es], levels: [A1, A2, B1, B2, C1]}
+    tr: {natives: [en, de, es], levels: [A1, A2, B1, B2, C1]}
+    de: {natives: [en, tr, es], levels: [A1, A2, B1, B2, C1]}   # 2026-10-19
+    es: {natives: [en, tr, de], levels: [A1, A2, B1, B2, C1]}   # 2026-10-26 (karar 78)
   # Karar 76: verisi henüz olmayan diller content.db'de "yakında" satırı olarak durur (is_target=0, is_native=0).
   # Veri gelince (targets'a ya da natives'e eklenince) kendiliğinden gerçek dil olur; listeden çıkarmak yeterli.
-  upcoming: [es, fr]
+  upcoming: [fr]
   attributions:                     # credits ekranı (content.db attributions); CEFR-J satırı SOURCE.json'dan gelir
     - {source: tatoeba, name: Tatoeba, url: "https://tatoeba.org", license: "CC BY 2.0 FR",
        citation: "Word frequencies computed from Tatoeba sentences (tatoeba.org), CC BY 2.0 FR."}

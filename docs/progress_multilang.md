@@ -162,4 +162,14 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - 104 öneriden 103'ü uygulandı (EN 52, TR 51); `am ...-sten / ...-ste` biçimsel önerisi alfabe denetimi nedeniyle atlandı.
   - Export temiz: integrity ve foreign-key kontrolleri geçti, bulmacalarda atlanan yok, yeni ID yok. Testler 166/166.
   - Sonraki adım: kullanıcı `python tools/publish_to_app.py` ile güncel `dist/content.db` dosyasını uygulamaya kopyalar. Ardından sıradaki dil ES.
-
+- **2026-10-26 (devam 21) — ES eklendi (karar 78).**
+  - Yeniden ingest (9 harf) ve ES çalışılmış örnekleri.
+  - Pilot $0,18: uyuşma %93,1, elle kontrol 48/50.
+  - Tam çalıştırma $14,95: 13.384 anlam, uyuşma %93,8.
+  - EN, TR ve DE'ye ES ana dili eklendi: $6,48. Toplam $21,61.
+  - Export 2.2.0-dev: 12 çift; EN/TR/DE satır satır aynı kaldı.
+  - ES bulmacaları: 3.880.
+  - **Kalan:**
+    1. ES'nin Claude incelemesi (kuyruk 151 kayıt dahil), kullanıcı haber verince;
+    2. `publish_to_app`;
+    3. sonra FR.
