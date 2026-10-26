@@ -173,3 +173,8 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     1. ES'nin Claude incelemesi (kuyruk 151 kayıt dahil), kullanıcı haber verince;
     2. `publish_to_app`;
     3. sonra FR.
+- **2026-10-26 (devam 22) — Codex'in DE düzeltmeleri kontrol edildi, ES Codex incelemesi iptal (karar 79).**
+  - 103 düzeltmenin 49'u kaldı, 39'u geri alındı, 15'i düzeltildi.
+  - Export temiz; yalnızca 54 anlamın Almanca karşılıkları değişti.
+  - ES tam incelemesi Claude ile, kullanıcı haber verince.
+

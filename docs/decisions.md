@@ -566,6 +566,22 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - ES'nin tam Claude incelemesi, kuyruk dahil (~9 pencere), kullanıcı haber verince.
       - Kullanıcı `python tools/publish_to_app.py` çalıştırır.
 
+79. **Codex'in Almanca düzeltmeleri Claude ile kontrol edildi; Codex'in ES incelemesi iptal** (2026-10-26, kullanıcı: "benim codex'e olan güvenim kalmadı … Codex'in etkilerini silmek istiyorum"; "103 düzeltmeyi kontrol et").
+    - **DE (karar 77):** Codex'in uyguladığı 103 düzeltme tek tek kontrol edildi.
+      - 49'u kaldı.
+      - 39'u geri alındı: eski değer geri yazıldı.
+      - 15'i düzeltildi: sorun gerçekti ama Codex'in değeri kötüydü; doğru değer yazıldı.
+      - Dosyalar: `reports/claude_fixes_{en,tr}_trans_de_full_recheck.jsonl`.
+      - Export'ta yalnızca 54 anlamın Almanca karşılıkları değişti.
+    - **Birleşik kelime ön ekleri kuralı:** Almanca sıfat karşılığı olarak birleşik kelime ön eki (`Küsten-`, `Haupt-`, `Lieblings-`) kabul edilir. Doğal bir bağımsız sıfat yoksa tercih edilen biçim de budur. Veritabanında 85 birincil karşılık bu biçimde.
+      - Ön ekin tiresi eksikse (`Notfall`, `Sport`, `Miet`) eksik sayılır, tire eklenir.
+    - **Codex'in kapsamı:** EN-DE `review_work_en_de_full` (30 parti, 8.945 anlam) ve TR-DE `review_work_tr_de_full` (30 parti, 8.932 anlam).
+      - Öneri oranı %0,6 (Claude'un seçici incelemesinde %5–13). Bu kapsamda kaçırılmış hata olabilir; ileride yeniden bakılacak.
+    - **ES:** Codex 31 parti inceledi (4.784 anlam), hiçbir şey uygulamadı. Klasörler `build/codex_es_review_archive_2026-10-26/` altına taşındı.
+      - ES tam incelemesi Claude ile yapılacak. Kurallar: `tools/review/RULES_es.md`, `RULES_translation_es.md`.
+      - `tools/review/CODEX_*.md` dosyaları yalnızca tarihçe olarak duruyor.
+    - Ayrıntı ve 103 kaydın tam listesi: `docs/findings/codex_de_recheck_2026-10-26.md`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
