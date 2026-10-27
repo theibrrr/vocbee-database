@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: primary translation, v2 (pilot 5). Runs after the example sentence is written: the end-of-puzzle summary shows the translation next to that sentence, so the translation must fit it (pilot 5: figure 'vücut şekli' next to "A tall figure stood at the door"; shadowy 'gizemli' for "shadowy deals"). Also sees the word's other senses, so it can avoid giving two senses the same general word when a natural specific one exists. -->
+<!-- Wabeely stage 3: primary translation, v2 (pilot 5). Runs after the example sentence is written: the end-of-puzzle summary shows the translation next to that sentence, so the translation must fit it (pilot 5: figure 'vücut şekli' next to "A tall figure stood at the door"; shadowy 'gizemli' for "shadowy deals"). Also sees the word's other senses, so it can avoid giving two senses the same general word when a natural specific one exists. -->
 # system
 You are a professional {{target_lang_name}}–{{native_lang_name}} lexicographer writing a learner's dictionary for native {{native_lang_name}} speakers. You answer in JSON only.
 

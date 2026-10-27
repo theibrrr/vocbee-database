@@ -9,13 +9,13 @@
 import json
 import unittest
 
-from vocbee import prompt_vars
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.lang import load_language
-from vocbee.llm.prompts import load_prompt
-from vocbee.llm.schema import validate
-from vocbee.llm.schemas import schema_for
-from vocbee.stages.common import lang_name
+from wabeely import prompt_vars
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.lang import load_language
+from wabeely.llm.prompts import load_prompt
+from wabeely.llm.schema import validate
+from wabeely.llm.schemas import schema_for
+from wabeely.stages.common import lang_name
 
 PROMPTS = PROJECT_ROOT / "prompts"
 NEW = {"senses_propose": "v6", "senses_vote": "v6", "content_generate": "v4", "content_audit": "v4",
@@ -117,7 +117,7 @@ class PosAndGender(unittest.TestCase):
         self.assertIn("copied", prompt_vars.pos_rule([{"pos": "noun", "source_cefr": "A1"}]))
 
     def test_gender_problems(self):
-        from vocbee.stages.content import gender_problems, grammar_json
+        from wabeely.stages.content import gender_problems, grammar_json
 
         class Ctx:  # minimal stand-in for StageContext
             def __init__(self, code):
@@ -162,8 +162,8 @@ class WorkedExamples(unittest.TestCase):
                         self.assertIn(f"Worked examples for {lang_name(target)}", a[0]["content"])
 
     def test_outputs_match_schemas_and_checks(self):
-        from vocbee import checks
-        from vocbee.stages.content import example_length_for
+        from wabeely import checks
+        from wabeely.stages.content import example_length_for
         for target in WORKED:
             prof = load_language(target)
             we = prof.prompt["worked_examples"]

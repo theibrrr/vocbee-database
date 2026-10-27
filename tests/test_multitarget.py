@@ -7,11 +7,11 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import db
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.ingest import R_MULTIWORD, R_PROPER_NOUN, build_candidates, normalize_headword, run_ingest
-from vocbee.lang import load_language
-from vocbee.sources import RawEntry, get_adapter
+from wabeely import db
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.ingest import R_MULTIWORD, R_PROPER_NOUN, build_candidates, normalize_headword, run_ingest
+from wabeely.lang import load_language
+from wabeely.sources import RawEntry, get_adapter
 
 DE, ES, FR, TR, EN = (load_language(c) for c in ("de", "es", "fr", "tr", "en"))
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -166,7 +166,7 @@ class SingleRunLock(unittest.TestCase):
     def test_second_run_is_refused(self):
         import tempfile
         from pathlib import Path
-        from vocbee.stages.run import RunLock, RunLocked
+        from wabeely.stages.run import RunLock, RunLocked
         d = Path(tempfile.mkdtemp())
         db_path = d / "pipeline_x.db"
         with RunLock(db_path):

@@ -16,10 +16,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from vocbee.config import load_config  # noqa: E402
-from vocbee.lang import load_language  # noqa: E402
-from vocbee.puzzle.generate import Rules, generate  # noqa: E402
-from vocbee.puzzle.stage import blocklist_for  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
+from wabeely.puzzle.generate import Rules, generate  # noqa: E402
+from wabeely.puzzle.stage import blocklist_for  # noqa: E402
 
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 

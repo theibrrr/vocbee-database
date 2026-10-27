@@ -1,6 +1,6 @@
 # puzzle_investigate — bulmaca prototipleri
 
-Bulmaca aşaması henüz pipeline'a (`vocbee/puzzle/`) yazılmadı. Bu klasör o işin hazırlığı:
+Bulmaca aşaması henüz pipeline'a (`wabeely/puzzle/`) yazılmadı. Bu klasör o işin hazırlığı:
 
 | Dosya | Ne |
 |---|---|

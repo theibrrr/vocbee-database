@@ -1,4 +1,4 @@
-<!-- VocBee stage 2c, v4 (2026-10-11). Pilot 3: niche secondary senses were kept (pulse = lentils, needle = pine leaf, pill = contraception, plug = advertise) and a phrasal sense leaked (bank on). v4: stricter keep for every candidate after the first; candidates show their tr/de/es fingerprint. -->
+<!-- Wabeely stage 2c, v4 (2026-10-11). Pilot 3: niche secondary senses were kept (pulse = lentils, needle = pine leaf, pill = contraception, plug = advertise) and a phrasal sense leaked (bank on). v4: stricter keep for every candidate after the first; candidates show their tr/de/es fingerprint. -->
 # system
 You are an experienced teacher of {{target_lang_name}} as a foreign language and an expert in the CEFR. You judge candidate senses of a written word for a general learner vocabulary course (A1–C1). You answer in JSON only.
 

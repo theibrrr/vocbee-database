@@ -26,7 +26,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from vocbee.puzzle.generate import ACROSS, DOWN, FUNCTION_POS, Grid, quality, signature, spellable  # noqa: E402
+from wabeely.puzzle.generate import ACROSS, DOWN, FUNCTION_POS, Grid, quality, signature, spellable  # noqa: E402
 
 SAMPLE_PUZZLE_BASE = 9_100_000   # mini puzzles built here: 9 100 001 … (v1 copies keep 9 000 00x)
 MIN_GRID_WORDS = 2

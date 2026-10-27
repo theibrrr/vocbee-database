@@ -1,9 +1,9 @@
-# VocBee pipeline config. Bu dosya repo'ya girer; API anahtarı İÇERMEZ (anahtarlar .env'de).
+# Wabeely pipeline config. Bu dosya repo'ya girer; API anahtarı İÇERMEZ (anahtarlar .env'de).
 languages:
   target: en
   natives: [tr]
 
-# Çok hedefli çalışma (karar 60): `python -m vocbee --target <dil> <komut>`. Her hedefin kendi çalışma DB'si,
+# Çok hedefli çalışma (karar 60): `python -m wabeely --target <dil> <komut>`. Her hedefin kendi çalışma DB'si,
 # ana dilleri ve parmak izi dilleri var. --target verilmezse yukarıdaki tek hedefli ayarlar (en, tr) kullanılır.
 # EN'in DB'si eski pipeline_v2.db (LLM önbelleği orada; adı değişmez). Parmak izinde zorunlu dil: EN hedefinde
 # tr (karar 36); diğer hedeflerde en — kavram anahtarları İngilizce, İngilizce ayırıyorsa iki ayrı anlamdır.
@@ -62,7 +62,7 @@ senses:
   fingerprint_required: [tr]
 
 puzzle:
-  # Kararlar 2026-10-11 ve 59 (2026-10-17). `python -m vocbee puzzles` kullanır (vocbee/puzzle/generate.py).
+  # Kararlar 2026-10-11 ve 59 (2026-10-17). `python -m wabeely puzzles` kullanır (wabeely/puzzle/generate.py).
   # Karar 70 (2026-10-19): her seviyede en az 150 bulmaca. Ortak kurallar + seviyeye göre `levels` (üstüne yazar).
   borrow: {lower_share: 0.25, upper_share: 0.25}     # seviyenin N anlamının en fazla %25'i alttan, %25'i üstten
   per_puzzle: {min_target_words: 2, max_upper_words: 1}

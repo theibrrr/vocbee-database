@@ -9,13 +9,13 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import db
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.export_multi import run_export_multi
-from vocbee.ingest import run_ingest
-from vocbee.llm import FakeProvider, provider_spec
-from vocbee.puzzle.stage import run_puzzles_multi
-from vocbee.stages.run import run_ai
+from wabeely import db
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.export_multi import run_export_multi
+from wabeely.ingest import run_ingest
+from wabeely.llm import FakeProvider, provider_spec
+from wabeely.puzzle.stage import run_puzzles_multi
+from wabeely.stages.run import run_ai
 from test_pipeline_e2e_multitarget import DATA, HEADER, make_responder
 
 
@@ -83,7 +83,7 @@ class ExportMulti(unittest.TestCase):
                        "WHERE w.lemma='yardım etmek' AND h.hint_type='cloze'").fetchone()[0]
         self.assertEqual(cz, "Dün arkadaşıma ödevinde ____.")
         attrib = {r[0] for r in c.execute("SELECT source FROM attributions")}
-        self.assertTrue({"tatoeba", "google_books_ngram", "vocbee"} <= attrib)
+        self.assertTrue({"tatoeba", "google_books_ngram", "wabeely"} <= attrib)
         self.assertNotIn("openjam", attrib)
         self.assertEqual(c.execute("PRAGMA foreign_key_check").fetchall(), [])
         c.close()

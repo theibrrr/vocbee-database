@@ -5,9 +5,9 @@ import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vocbee.config import load_config
-from vocbee.lang import load_language
-from vocbee.fixes import check_fix
+from wabeely.config import load_config
+from wabeely.lang import load_language
+from wabeely.fixes import check_fix
 
 results = json.load(open(sys.argv[1], encoding='utf-8'))
 entries = json.load(open(sys.argv[2], encoding='utf-8'))

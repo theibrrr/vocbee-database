@@ -53,7 +53,7 @@ CEFRLex indirme sayfaları bağlantıları değiştirebilir; script sayfadaki .c
   - `languages.targets: [en, tr, de, es, fr]`
   - her hedef için `natives` ve `levels`, örneğin `en: {natives: [tr, de, es, fr], levels: {tr: [A1, A2, B1, B2], default: [A1]}}`.
 - CLI: `--target <dil>` (varsayılan en). Her hedefin kendi çalışma DB'si: `build/pipeline_<hedef>.db`. Mevcut `pipeline_v2.db` = en; adı değişmez, LLM önbelleği korunur.
-- `ingest --target de --source a1_de`: kaynak adaptörleri (`vocbee/sources/`): `goethe_pdf`, `cefrlex` (FLELex/ELELex/DAFlex: A1 frekansı > 0 olan lemma; DAFlex/FLELex en çok A1+A2 sütununa göre), `bridge` (`data/derived/bridge/<dil>_from_en.tsv`, `min_cefr = A1`), `ocr_tr_pdf`, `thelernen_csv`. Birleştirme: aynı lemma tek kayıt, `source_cefr = A1`, kaynak listesi saklanır.
+- `ingest --target de --source a1_de`: kaynak adaptörleri (`wabeely/sources/`): `goethe_pdf`, `cefrlex` (FLELex/ELELex/DAFlex: A1 frekansı > 0 olan lemma; DAFlex/FLELex en çok A1+A2 sütununa göre), `bridge` (`data/derived/bridge/<dil>_from_en.tsv`, `min_cefr = A1`), `ocr_tr_pdf`, `thelernen_csv`. Birleştirme: aynı lemma tek kayıt, `source_cefr = A1`, kaynak listesi saklanır.
 - `run --target de --levels A1`: sadece A1 adayları.
 - `export`: birden çok çalışma DB'sini tek `content.db`'de birleştirir (`words.lang`, `translations.native_lang`); `languages` tablosuna 5 dil; `meta.pairs` = `[{"target": "en", "native": "tr", "levels": ["A1", "A2", "B1", "B2"]}, …]` (uygulama seviye listesini buradan da okuyabilir).
 - Kalıcı ID'ler: `id_registry.tsv` dil kodunu içerir (`de.Tisch.furniture`). Mevcut EN ID'leri değişmez.
@@ -83,7 +83,7 @@ CEFRLex indirme sayfaları bağlantıları değiştirebilir; script sayfadaki .c
 
 ## D4 — Deterministik kontroller (morfoloji)
 
-- `vocbee/morph/<dil>.py`: çekim biçimleri ve kelime ailesi.
+- `wabeely/morph/<dil>.py`: çekim biçimleri ve kelime ailesi.
   - DE/ES/FR: UniMorph tabloları + simplemma + wiktextract biçimleri.
   - TR: zeyrek (eklerle boşluklu cümle: "Ankara'ya" → `____'ya` değil, kelime + ek birlikte boşluk).
 - Tanımda kelime ailesi yasağı her dilde.
@@ -97,7 +97,7 @@ pip install -r requirements-multilang.txt pdfplumber
 python tools/fetch_sources.py a1
 python tools/fetch_sources.py tatoeba --langs de es fr tr      # sıklıkla eleme/sıralama için
 python tools/bridge_candidates.py                               # de/es/fr köprüsü (pipeline_v2.db)
-python -m vocbee ingest --target de --source a1                 # D1'de yazılacak
+python -m wabeely ingest --target de --source a1                 # D1'de yazılacak
 ```
 
 Beklenen A1 kelime sayısı hedef başına ~600–1.000. Kontrol: özel isim yok, çok kelimeli ifadeler ayrı işaretli, çarka uygun oran.

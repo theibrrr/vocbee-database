@@ -27,12 +27,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from vocbee.config import load_config  # noqa: E402
-from vocbee.db import connect  # noqa: E402
-from vocbee.llm import LLMError, LLMGateway  # noqa: E402
-from vocbee.llm.prompts import load_prompt  # noqa: E402
-from vocbee.llm.providers import HttpChatProvider, provider_spec  # noqa: E402
-from vocbee.llm.schemas import schema_for  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
+from wabeely.db import connect  # noqa: E402
+from wabeely.llm import LLMError, LLMGateway  # noqa: E402
+from wabeely.llm.prompts import load_prompt  # noqa: E402
+from wabeely.llm.providers import HttpChatProvider, provider_spec  # noqa: E402
+from wabeely.llm.schemas import schema_for  # noqa: E402
 
 PROMPT = "content_review"
 LANG_ORDER = ["en", "tr", "de", "es", "fr"]

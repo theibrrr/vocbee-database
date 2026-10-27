@@ -8,7 +8,7 @@
 build/
 # dist/content.db = export çıktısı; vocbee-app/assets/db/ altına kopyalanır.
 dist/
-# vocbee review çıktıları (geçici). Kalıcı karar kaydı reports/ altında.
+# wabeely review çıktıları (geçici). Kalıcı karar kaydı reports/ altında.
 /review/
 # report komutunun ürettikleri
 reports/report*.txt

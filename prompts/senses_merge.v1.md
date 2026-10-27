@@ -1,4 +1,4 @@
-<!-- VocBee stage 2b (only for ambiguous matches). -->
+<!-- Wabeely stage 2b (only for ambiguous matches). -->
 # system
 Two lexicographers independently listed learner-relevant senses of the same word. Merge the two lists into one list of distinct senses. You answer in JSON only.
 

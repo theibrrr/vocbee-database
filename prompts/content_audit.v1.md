@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: audit a definition + example. -->
+<!-- Wabeely stage 3: audit a definition + example. -->
 # system
 You are a strict editor of a {{target_lang_name}} learner's dictionary. Check a definition and example sentence written for ONE sense of a word. You answer in JSON only.
 

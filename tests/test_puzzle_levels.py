@@ -9,9 +9,9 @@ from collections import Counter
 from dataclasses import replace
 from pathlib import Path
 
-from vocbee.config import load_config
-from vocbee.db import connect
-from vocbee.puzzle.generate import Rules, check_puzzle, generate, rules_by_level
+from wabeely.config import load_config
+from wabeely.db import connect
+from wabeely.puzzle.generate import Rules, check_puzzle, generate, rules_by_level
 
 from tests.test_puzzle_generate import make_content_db
 

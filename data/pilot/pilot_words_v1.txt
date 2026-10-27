@@ -1,5 +1,5 @@
 # Pilot kelimeleri (pilot 1–2'deki 100 lexeme'in 92 yazılışı, 2026-09-26 seçimi).
-# `python -m vocbee run --pilot` bu listeyi kullanır. Bir satıra bir kelime.
+# `python -m wabeely run --pilot` bu listeyi kullanır. Bir satıra bir kelime.
 adjective
 annoy
 autumn

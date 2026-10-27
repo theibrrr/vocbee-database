@@ -1,7 +1,7 @@
 # Review-queue agent instructions (Claude Code subagents; decision 65)
 
 You are given WORK (e.g. review_work_tr_queue), BATCH (e.g. queue_001) and RULES (e.g. tools\review\RULES_tr.md).
-Paths are relative to the repo root C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database.
+Paths are relative to the repo root C:\Users\ibrahim\Desktop\projects\msi_git\wabeely\vocbee-database.
 
 These are dictionary entries (words of the target language, with their translations) that two models and an arbiter could not settle.
 They are NOT published until you decide. You are an expert lexicographer of the target language and of the translation languages; decide each one

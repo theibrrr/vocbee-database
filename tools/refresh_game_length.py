@@ -7,7 +7,7 @@ kendi oyu (aile dostu mu, özel isim mi) sense_candidates.vote_a / vote_b / arbi
      anlaşmaysa iki modelin ortak oyu (aşama 2c ile aynı: ikisi de evet derse evet). Claude kuyruğundan geçmiş
      (decided_by = review) anlamlara dokunmaz.
 Sonra Claude düzeltmeleri yeniden uygulanmalı (game_eligible düzeltmeleri modellerin oyunu ezer):
-  python -m vocbee --target <dil> apply-fixes <reports/claude_fixes_<dil>.jsonl ...>
+  python -m wabeely --target <dil> apply-fixes <reports/claude_fixes_<dil>.jsonl ...>
 
 Kullanım (repo kökünden): python tools/refresh_game_length.py --target de [--dry-run]
 """
@@ -20,9 +20,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vocbee.config import load_config  # noqa: E402
-from vocbee.ingest import fits_wheel  # noqa: E402
-from vocbee.lang import load_language  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
+from wabeely.ingest import fits_wheel  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
 
 
 def model_vote(decided_by: str, vote_a: str | None, vote_b: str | None, arbiter: str | None) -> bool | None:
@@ -85,7 +85,7 @@ def main() -> int:
         conn.close()
     print(f"{db.name} (word_max_len {cfg.word_max_len}{', dry run' if args.dry_run else ''}): {dict(st)}")
     if st["senses_eligible"] and not args.dry_run:
-        print(f"Sonra: python -m vocbee --target {args.target} apply-fixes <Claude düzeltme dosyaları>, ardından export")
+        print(f"Sonra: python -m wabeely --target {args.target} apply-fixes <Claude düzeltme dosyaları>, ardından export")
     return 0
 
 

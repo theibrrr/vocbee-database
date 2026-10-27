@@ -65,7 +65,7 @@ Kod kısmı API'siz. Ücretli komutları kullanıcı çalıştırır ya da onay 
      - `content_*.v4`: dile özgü tanım kuralları;
      - `translate*`: ana dile özgü hata örnekleri.
    - Export: birden çok çalışma DB'sini tek content.db'de birleştirir; `meta.pairs` yazar; kalıcı ID'ler `data/id_registry.tsv` (dil önekli; mevcut EN ID'leri değişmez).
-   - **Bulmaca aşaması:** EN için hazır (karar 59: `python -m vocbee puzzles`, `data/puzzles/en.json`, `config.yaml → puzzle`). Aynı üreteç hedef diller üzerinden döner; kurallar karar 59'daki gibi (2 bulmaca : 1 eşleştirme, çark 5–7 harf, bulmaca başına 4–8 kelime, ızgara ≤ 9×9, her kelime ≥ 3 kez esnek hedef).
+   - **Bulmaca aşaması:** EN için hazır (karar 59: `python -m wabeely puzzles`, `data/puzzles/en.json`, `config.yaml → puzzle`). Aynı üreteç hedef diller üzerinden döner; kurallar karar 59'daki gibi (2 bulmaca : 1 eşleştirme, çark 5–7 harf, bulmaca başına 4–8 kelime, ızgara ≤ 9×9, her kelime ≥ 3 kez esnek hedef).
      - Harfler her zaman `play_form` (karar 58); Türkçe fiil kökü, DE Ä Ö Ü, ES Ñ.
      - Kalıcı bulmaca ID'si: `dil_no × 1.000.000 + seviye_no × 10.000 + sıra` (tr = 2, de = 3, es = 4, fr = 5); her dil `data/puzzles/<dil>.json`'da dondurulur. EN bulmacaları yeniden üretilmez; sadece C1 eklenir.
      - Her dil için `languages/<dil>_game_blocklist.txt` ve dilbilgisi kelimesi listesi. Türkçe listeyi gözden geçir (ekler, zamirler, edatlar).

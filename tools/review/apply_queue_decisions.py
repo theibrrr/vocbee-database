@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
-from vocbee.review import COLUMNS  # noqa: E402
+from wabeely.review import COLUMNS  # noqa: E402
 
 work, fixes_out, csv_out = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
 items = json.loads((work / "queue_items.json").read_text(encoding="utf-8"))

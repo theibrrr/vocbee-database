@@ -1,4 +1,4 @@
-<!-- VocBee stage 2c, v6 (2026-10-17, decision 64). = v5 + one keep rule from TR pilot 1: a meaning that belongs to a derived word of the same root is not a sense of this word (görüş 'opinion' was given the sense 'meeting', which is görüşme). The example comes from languages/<target>.yaml → prompt.derived_word_example. -->
+<!-- Wabeely stage 2c, v6 (2026-10-17, decision 64). = v5 + one keep rule from TR pilot 1: a meaning that belongs to a derived word of the same root is not a sense of this word (görüş 'opinion' was given the sense 'meeting', which is görüşme). The example comes from languages/<target>.yaml → prompt.derived_word_example. -->
 # system
 You are an experienced teacher of {{target_lang_name}} as a foreign language and an expert in the CEFR. You judge candidate senses of a written {{target_lang_name}} word for a general learner vocabulary course (A1–C1). You answer in JSON only.
 

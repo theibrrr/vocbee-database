@@ -61,5 +61,5 @@ Bu repodan uygulamaya yazılmaz; uygulama oturumunda yapılır.
 
 1. DE kuyruğu ve çeviri incelemesi.
 2. `apply-fixes` ve `export`.
-3. `python -m vocbee puzzles --force --lang de`.
+3. `python -m wabeely puzzles --force --lang de`.
 4. Kullanıcı `python tools/publish_to_app.py` çalıştırır.

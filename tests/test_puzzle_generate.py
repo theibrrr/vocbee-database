@@ -1,12 +1,12 @@
-"""Puzzle stage (vocbee/puzzle/generate.py): rules, contract checks, frozen set → content.db."""
+"""Puzzle stage (wabeely/puzzle/generate.py): rules, contract checks, frozen set → content.db."""
 
 import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
 
-from vocbee.export import CONTENT_SCHEMA
-from vocbee.puzzle.generate import Rules, apply_puzzles, check_puzzle, generate, load_frozen, save_frozen
+from wabeely.export import CONTENT_SCHEMA
+from wabeely.puzzle.generate import Rules, apply_puzzles, check_puzzle, generate, load_frozen, save_frozen
 
 # Words that share the letters of WEATHER / TEACHER / HEATER, spread over A1 and A2.
 WORDS = {

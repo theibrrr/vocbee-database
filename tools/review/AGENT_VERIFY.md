@@ -1,7 +1,7 @@
 # Verifier agent instructions (Claude Code subagents; decision 65)
 
 You are given: WORK, BATCH and RULES (as for the reviewer). Paths are relative to the repo root
-C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database.
+C:\Users\ibrahim\Desktop\projects\msi_git\wabeely\vocbee-database.
 
 You are a second, skeptical reviewer of a learner's dictionary (Turkish and English).
 

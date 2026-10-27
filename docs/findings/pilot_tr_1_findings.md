@@ -1,6 +1,6 @@
 # TR hedef pilot 1 — 2026-10-17
 
-`python -m vocbee --target tr run --pilot --yes` (kullanıcı onayı). 90 kelime: `data/pilot/pilot_words_tr.txt`, seviye başına 18 (karar 63). Prompt'lar: `senses_propose.v6`, `senses_vote.v5`, `content_*.v4`, `translate.v4`, `translate_check.v5` (karar 62). Ana diller en/de/es/fr.
+`python -m wabeely --target tr run --pilot --yes` (kullanıcı onayı). 90 kelime: `data/pilot/pilot_words_tr.txt`, seviye başına 18 (karar 63). Prompt'lar: `senses_propose.v6`, `senses_vote.v5`, `content_*.v4`, `translate.v4`, `translate_check.v5` (karar 62). Ana diller en/de/es/fr.
 
 Öncesinde `smoke` çalıştı. Komut `translate.v2`'den beri eksik olan `example` / `other_senses` değişkenleri yüzünden çağrı yapmadan durdu; düzeltildi. Maliyet $0,00024.
 

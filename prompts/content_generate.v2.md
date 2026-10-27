@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: definition + example, v2 (2026-10-11): the definition is shown as a HINT before the word is found (no word-family members), the example is also used as a fill-in-the-blank hint and in the end-of-puzzle summary (context must make the word guessable). -->
+<!-- Wabeely stage 3: definition + example, v2 (2026-10-11): the definition is shown as a HINT before the word is found (no word-family members), the example is also used as a fill-in-the-blank hint and in the end-of-puzzle summary (context must make the word guessable). -->
 # system
 You write entries for a learner's dictionary of {{target_lang_name}}. For ONE sense of a word, write a definition and an example sentence. You answer in JSON only.
 

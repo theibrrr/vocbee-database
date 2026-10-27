@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: audit a definition + example, v3 (500-word scale test): checks that the example does not restate the definition; the cloze-context check is relaxed (the cloze is the third hint); neutral, factual religious/political sentences are allowed when the word belongs to that area (v2 rejected monk, Christianity, revelation). -->
+<!-- Wabeely stage 3: audit a definition + example, v3 (500-word scale test): checks that the example does not restate the definition; the cloze-context check is relaxed (the cloze is the third hint); neutral, factual religious/political sentences are allowed when the word belongs to that area (v2 rejected monk, Christianity, revelation). -->
 # system
 You are a strict editor of a {{target_lang_name}} learner's dictionary. Check a definition and example sentence written for ONE sense of a word. You answer in JSON only.
 

@@ -90,7 +90,7 @@ Ayrıntılar `docs/findings/puzzle_feasibility_findings.md` dosyasında.
 22. **Çalışma veritabanı** `build/pipeline_v2.db`. Eski `build/pipeline.db` (pilot 1–2) dokunulmadan duruyor; kod eski şemalı dosyayı açmayı reddeder.
 23. **Kalıcı ID'ler:** `data/id_registry.tsv` (word / sense / concept / example). `content.db`'deki ID'ler buradan gelir, asla değişmez ve tekrar kullanılmaz. Yayından önce sense ID'si sense_key'e bağlı; yayından sonra yayınlanmış anlam silinmez, `retired` olur.
 24. **`export` komutu:** `dist/content.db` (içerik şeması v2) ve `dist/content_summary.txt` yazar. Sadece içerik aşaması `done` olan ve tanım + örnek + her ana dil için birincil karşılığı olan anlamlar girer. Curricula ve puzzles tabloları şimdilik boş oluşturulur.
-25. **Pilot 3 = aynı 92 kelime** (`data/pilot/pilot_words_v1.txt`, pilot 1–2'deki 100 lexeme'in yazılışları). Komut: `python -m vocbee run --pilot`.
+25. **Pilot 3 = aynı 92 kelime** (`data/pilot/pilot_words_v1.txt`, pilot 1–2'deki 100 lexeme'in yazılışları). Komut: `python -m wabeely run --pilot`.
 
 ## Pilot 3 sonrası — 2026-10-11 (kullanıcı onayı, koda geçti)
 
@@ -206,7 +206,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
 
 55. **Bitmiş veri seti Claude ile tam incelendi.**
     - 11.310 anlam, inceleyici ve ikinci kontrol ajanları.
-    - 1.220 düzeltme `vocbee apply-fixes` ile uygulandı; her düzeltme deterministik kontrolden geçti ve `manual_fixes` tablosuna kaydedildi (`decided_by='claude_review'`).
+    - 1.220 düzeltme `wabeely apply-fixes` ile uygulandı; her düzeltme deterministik kontrolden geçti ve `manual_fixes` tablosuna kaydedildi (`decided_by='claude_review'`).
     - Düzeltme dosyaları (`reports/claude_fixes*.jsonl`) kalıcı kayıttır; `run --redo` sonrasında tekrar uygulanır.
     - Model kaymaları için ek onarım: `senses_vote`'ta fazladan anahtar.
     - Sonuç: 6.682 kelime, 11.132 anlam (A1–B2). İnceleme kuyruğu 0. Toplam API maliyeti $10,99.
@@ -274,7 +274,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - `translate.v4`, `translate_check.v5`, `translate_arbiter.v4`.
       - `senses_merge.v2` ve `senses_arbiter.v1` dilden bağımsız olduğu için aynen kalır.
     - **EN hedefi eski sürümlerde kalır** (v5/v4/v3). Aşamalar yeni değişkenleri her zaman verir, ama eski prompt'larda bu yer tutucular yok. İşlenmiş metin, dolayısıyla `pipeline_v2.db` önbellek anahtarı değişmez (`tests/test_prompts_multitarget.py`).
-    - **Dile özgü metinler** kodda değil, `languages/<dil>.yaml` içinde (`vocbee/prompt_vars.py` okur):
+    - **Dile özgü metinler** kodda değil, `languages/<dil>.yaml` içinde (`wabeely/prompt_vars.py` okur):
       - `prompt` (hedef dil olarak): örnek kelime ve çıktı, CEFR rehberi, tanım kuralları, kelime ailesi örnekleri, kötü/iyi örnek cümleler, örnek uzunluğu (TR 4–10, diğerleri 5–12), cinsiyet kuralı;
       - `translation` (ana dil olarak): biçim notu ve tipik hatalar.
     - `sense_key` ve `gloss` her dilde İngilizce kalır; diller arası ortak kavram anahtarı bunlar.
@@ -291,12 +291,12 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Parmak izinde zorunlu dil** (G1): EN hedefinde tr (karar 36), diğer hedeflerde en. Kullanıcı onayı bekliyor.
 
 63. **Çok dilli morfoloji, deterministik kontroller, pilot listeleri** (Görev 2 / G5–G6, 2026-10-17; kullanıcı kararı: "UniMorph yerine Wikidata biçimleri (CC0)").
-    - **Morfoloji** (`vocbee/morph/`):
+    - **Morfoloji** (`wabeely/morph/`):
       - DE/ES/FR: Wikidata Lexeme biçimleri (CC0, `data/derived/wikidata/<dil>_forms.tsv`) + kurala dayalı yedek. DE'de çoğul/ümlaut, çekim, ayrılabilen önek; ES'te -ar/-er/-ir tabloları ve enklitikler; FR'de -er/-ir/-re ve dişil/çoğul.
       - TR: Zemberek çözümleyicisi (zeyrek, MIT). Yedek kural: ünsüz yumuşaması, ünlü düşmesi, fiil kökü.
       - UniMorph ve Vikisözlük (CC BY-SA) hiç kullanılmıyor. Böylece derleme kontrollerinde de share-alike kaynak kalmadı.
       - Arayüz `morph.is_form(dil, token, lemma)`: Türkçede biçimler listelenemediği için kontroller bu soruyu soruyor. EN davranışı aynı.
-    - **Kontroller** (`vocbee/checks.py`):
+    - **Kontroller** (`wabeely/checks.py`):
       - FR elizyonda kelime kesme işaretinden sonra gelir (l'eau → eau); EN ve TR'de önce.
       - DE birleşik kelimeler aynı aile sayılır (Klassenzimmer ~ Klasse/Zimmer, Bankkonto ~ Bank).
       - Fiil tanımı biçimi `languages/<dil>.yaml → definition`: TR -mak/-mek, DE -en/-n ile biter; ES/FR mastarla başlar.
@@ -305,7 +305,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - EN'in 11.132 örneğinde cloze çıktısı eski fonksiyonla birebir aynı (regresyon kontrolü yapıldı).
       - Pipeline `examples.highlight_start` / `highlight_end`: karakter konumu, 0 tabanlı, bitiş hariç.
       - **content.db ve uygulama sözleşmesine eklenmesi G8'de.** `vocbee-app/docs/content_db.md` güncellemesini uygulama tarafı yapar (bu repo vocbee-app'e yazmaz). Dart UTF-16 kullanıyor; bu dillerde BMP dışı karakter olmadığı için konumlar aynı.
-    - **Cinsiyet ipucu:** aday listesindeki cinsiyet ve sıra ingest ile `words.extra`'ya taşınır. Model cinsiyeti ipucuyla uyuşmazsa `gender_hint` karşılaştırması kaydedilir ve inceleme kuyruğuna `gender` türünde bir satır eklenir (`vocbee review`: accept = modelinki, edit = `translation` sütununa m/f/n). Belirsiz ipucu (der/die/das Band) kullanılmaz.
+    - **Cinsiyet ipucu:** aday listesindeki cinsiyet ve sıra ingest ile `words.extra`'ya taşınır. Model cinsiyeti ipucuyla uyuşmazsa `gender_hint` karşılaştırması kaydedilir ve inceleme kuyruğuna `gender` türünde bir satır eklenir (`wabeely review`: accept = modelinki, edit = `translation` sütununa m/f/n). Belirsiz ipucu (der/die/das Band) kullanılmaz.
     - **Kelime düzeyi play_form** (`LanguageProfile.word_play`): TR'de en yaygın anlam fiilse kök (KAY), isimse tam kelime (KAYMAK). Diğer okumanın anlamları çarka girmez. Export'ta kullanılacak (G8).
     - **Hedef başına rapor:** `reports/report_<dil>.txt`, `check_50_senses_<dil>.csv`. EN dosyaları değişmez.
     - **Pilot listeleri** `data/pilot/pilot_words_<dil>.txt` (`tools/make_pilot_lists.py`):
@@ -331,7 +331,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Eksik ana dil çevirisi (aşama 3b, `run --natives`):** var olan anlamlara sadece eksik ana dillerin çevirisi eklenir; anlam ve içerik yeniden üretilmez. Prompt sürümü ana dile göre seçilir (`targets.en.prompts_by_native`: EN→TR v3 kalır, EN→DE/ES/FR v4).
     - **Kapatılan kaynak:** ingest, devre dışı kaynağın `lexeme_sources` satırlarını siler. Kaynağı kalmayan kelime export'a girmez; ID'ler silinmez.
     - **Yayımlanmış EN kelimeleri korunur:** 1.x'te yayımlanmış ama yalnızca Openjam'den gelen EN kelimeleri (`data/id_registry.tsv`) lisanslı bir sıklık kaynağında (Tatoeba / Common Voice / Ngram) geçiyorsa aday listesine `published` olarak geri girer; bu 148 kelimedir. Kaynağı olmayan 23 kelime düşer (halloween, promising, thai, swiss, thanksgiving …); bunları kullanan dondurulmuş bulmacalar export'ta atlanır. C1 kotası (1.500) bu kelimelerden sonra doldurulur.
-    - **Export (`vocbee/export_multi.py`):** `export.targets` doluysa ve `--target` verilmemişse kullanılır. Her hedefin pipeline DB'si salt okunur açılır.
+    - **Export (`wabeely/export_multi.py`):** `export.targets` doluysa ve `--target` verilmemişse kullanılır. Her hedefin pipeline DB'si salt okunur açılır.
       - Kalıcı ID'ler dil önekli tek `data/id_registry.tsv`'den gelir; EN ID'leri değişmez.
       - content.db'ye yazılanlar: `meta.pairs` (çift başına seviyeler), `languages.is_target` / `is_native`, `attributions` (`export.attributions`: tatoeba, google_books_ngram, common_voice, wikidata; Openjam yok), `words.freq_rank`, `senses.grammar` (cinsiyet), `examples.highlight_start` / `highlight_end`.
       - Eski tek hedefli yol (`export.targets` yok) aynen çalışır (testli).
@@ -370,7 +370,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
 
 68. **DE prompt sürümleri: çalışılmış örnekler** (2026-10-19, kullanıcı isteği: "DE için yeni prompt sürümlerini hazırla (sabit kısım 1.024 tokenın üstünde, daha fazla çalışılmış örnekle)").
     - **Yeni sürümler:** `senses_propose.v7`, `senses_vote.v7`, `content_generate.v5`, `content_audit.v5`, `translate.v5`. Her biri önceki sürümle aynı, sadece sistem mesajının sonuna "Worked examples" bölümü eklendi. Çıktı şemaları değişmedi.
-    - **Örneklerin kaynağı:** `languages/de.yaml → prompt.worked_examples`, metne `vocbee/prompt_vars.py` (`worked_*`) çeviriyor.
+    - **Örneklerin kaynağı:** `languages/de.yaml → prompt.worked_examples`, metne `wabeely/prompt_vars.py` (`worked_*`) çeviriyor.
       - Kullanılan kelimeler: Schloss, Flasche, schnell, Hand, ging (uygunsuz), Blatt, Wohnung, aufräumen, Fahrer, Glück, Ausflug, Kühlschrank, gemütlich. Hiçbiri DE pilot listesinde yok (testli).
       - Çeviri örneklerinde ana dile göre (en/tr/es/fr) cevap var.
       - İçerik örnekleri deterministik kontrollerden geçiyor (testli).
@@ -408,7 +408,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - `tools/refresh_game_length.py --target <dil>` bu oyu geri yazar: anlaşma varsa iki modelin ortak oyu, hakem kararıysa hakemin oyu. Claude kuyruğundan geçmiş anlamlara dokunmaz.
       - Ardından Claude düzeltmeleri yeniden uygulanır (`apply-fixes`).
       - Uzun kelimelerin tanım, örnek, çeviri ve ipuçları zaten vardı ve Claude tarafından incelenmişti (DE: 3.224 anlam açıldı).
-    - **Tek dil yeniden üretimi:** `python -m vocbee puzzles --force --lang de`. EN ve TR'nin dondurulmuş bulmacaları ve ID'leri korunur.
+    - **Tek dil yeniden üretimi:** `python -m wabeely puzzles --force --lang de`. EN ve TR'nin dondurulmuş bulmacaları ve ID'leri korunur.
     - **Kuru prova (DE, incelenmiş veri, dosyaya yazılmadı):** A1 151, A2 437, B1 1.096, B2 703, C1 179; toplam 2.566.
       - Çark boyu dağılımı: 5 harf 20, 6 harf 203, 7 harf 632, 8 harf 640, 9 harf 1.035.
       - Ortalama kalite 0,67–0,73 (önce 0,73).
@@ -558,7 +558,7 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Kontroller: integrity=ok, foreign_key_check=0, 48.791 yeni ID (yalnızca ES). EN, TR ve DE bulmacalarında atlanan 0.
       - Eski content.db ile satır satır karşılaştırıldı: silinen ya da değişen satır yok. Eklenenlerin hepsi ES kelimeleri ya da ES ana dili satırları. EN/TR/DE içeriği birebir aynı.
       - Önceki dosyanın kopyası: `build/content_2.1.0-dev_2026-10-26_before_es.db`.
-    - **Bulmacalar:** `python -m vocbee puzzles --lang es` → `data/puzzles/es.json`. Diğer dillerin dosyaları ve ID'leri korundu.
+    - **Bulmacalar:** `python -m wabeely puzzles --lang es` → `data/puzzles/es.json`. Diğer dillerin dosyaları ve ID'leri korundu.
       - Bulmaca sayısı: A1 239, A2 841, B1 1.330, B2 1.186, C1 284; toplam 3.880.
       - Çark boyu: 5 harf 12, 6 harf 142, 7 harf 753, 8 harf 1.424, 9 harf 1.549. Ñ 59 çarkta var, aksanlı harf hiç yok (karar 58).
       - Izgara en fazla 9×9, bulmaca başına 4–8 kelime (ortalama 6,2).

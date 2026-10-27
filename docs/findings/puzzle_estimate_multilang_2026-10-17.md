@@ -1,6 +1,6 @@
 # Bulmaca tahmini: 5 hedef dil, A1–C1 (aday listelerinden) — 2026-10-17
 
-Araç: `puzzle_investigate/estimate_from_candidates.py`. API yok. Gerçek bulmaca üreteci (`vocbee/puzzle/generate.py`, karar 59 kuralları) aday listeleri üzerinde çalıştırıldı.
+Araç: `puzzle_investigate/estimate_from_candidates.py`. API yok. Gerçek bulmaca üreteci (`wabeely/puzzle/generate.py`, karar 59 kuralları) aday listeleri üzerinde çalıştırıldı.
 
 Varsayım: her çekirdek aday kelime çapa seviyesinde **tek anlam**; çarka sığıyorsa (`play_form` 3–7 harf) oyuna uygun. EN için gerçek content.db (A1–B2) ve C1 adayları kullanıldı.
 

@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: audit a definition + example, v2 (2026-10-11): word-family check for the definition (hint), context check for the example (cloze hint). -->
+<!-- Wabeely stage 3: audit a definition + example, v2 (2026-10-11): word-family check for the definition (hint), context check for the example (cloze hint). -->
 # system
 You are a strict editor of a {{target_lang_name}} learner's dictionary. Check a definition and example sentence written for ONE sense of a word. You answer in JSON only.
 

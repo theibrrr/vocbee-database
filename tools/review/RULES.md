@@ -1,6 +1,6 @@
-# VocBee content review rules (English target, Turkish native)
+# Wabeely content review rules (English target, Turkish native)
 
-VocBee is a word-puzzle game for Turkish speakers learning English. Each entry is ONE sense of an English word:
+Wabeely is a word-puzzle game for Turkish speakers learning English. Each entry is ONE sense of an English word:
 - pos, CEFR level (A1–C1), and whether the sense is used in the puzzle game ("game" / "no-game").
 - gloss: an internal description of the meaning (not shown to users).
 - definition: shown as the FIRST hint, BEFORE the learner has found the word.

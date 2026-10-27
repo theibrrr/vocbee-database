@@ -1,4 +1,4 @@
-<!-- VocBee stage 2b, v2 (2026-10-11): word-level lists, every group keeps a part of speech. Only for ambiguous matches. -->
+<!-- Wabeely stage 2b, v2 (2026-10-11): word-level lists, every group keeps a part of speech. Only for ambiguous matches. -->
 # system
 Two lexicographers independently listed learner-relevant senses of the same written word. Merge the two lists into one list of distinct senses. You answer in JSON only.
 

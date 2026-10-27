@@ -12,7 +12,7 @@
 
 > Dear Professor François,
 >
-> I am [ad soyad], the developer of VocBee, an offline word-puzzle app for language learners (no accounts, no data collection). The app teaches vocabulary at CEFR levels A1–C1 in English, Turkish, German, Spanish and French. It will be published on Google Play and the App Store, with [ücretsiz + reklam / ücretli / uygulama içi satın alma].
+> I am [ad soyad], the developer of Wabeely, an offline word-puzzle app for language learners (no accounts, no data collection). The app teaches vocabulary at CEFR levels A1–C1 in English, Turkish, German, Spanish and French. It will be published on Google Play and the App Store, with [ücretsiz + reklam / ücretli / uygulama içi satın alma].
 >
 > We would like to use the CEFR level distributions of **FLELex, ELELex and DAFlex** as one signal when assigning levels to our own word lists. Specifically:
 >
@@ -37,7 +37,7 @@
 
 > Dear Leipzig Corpora Collection team,
 >
-> I am [ad soyad], the developer of VocBee, an offline vocabulary-learning puzzle app (English, Turkish, German, Spanish, French; CEFR A1–C1) that will be sold/monetised on Google Play and the App Store.
+> I am [ad soyad], the developer of Wabeely, an offline vocabulary-learning puzzle app (English, Turkish, German, Spanish, French; CEFR A1–C1) that will be sold/monetised on Google Play and the App Store.
 >
 > Your terms of usage state that the downloadable corpora are available under CC BY, and that commercial use of the data requires the written consent of the project management. We would like to request that consent for the following limited use:
 >
@@ -62,7 +62,7 @@ GerVLPro (LREC 2026; DE A1–C2, 4.015 lemma, öğrenici üretimine dayalı) dep
 
 > Dear Mr Michael, Ms Hülsing, Dr Horbach,
 >
-> I read your LREC 2026 paper on GerVLPro with great interest. I develop VocBee, a commercial offline vocabulary-learning app (CEFR A1–C1). The GerVLPro repository does not state a licence yet. Would you consider releasing it under an open licence such as CC BY 4.0, or could you grant permission to use the level labels as one signal for our German word list (no redistribution of the list itself; credit in the app)?
+> I read your LREC 2026 paper on GerVLPro with great interest. I develop Wabeely, a commercial offline vocabulary-learning app (CEFR A1–C1). The GerVLPro repository does not state a licence yet. Would you consider releasing it under an open licence such as CC BY 4.0, or could you grant permission to use the level labels as one signal for our German word list (no redistribution of the list itself; credit in the app)?
 >
 > Kind regards,
 > [ad soyad]

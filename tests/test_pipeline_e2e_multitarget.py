@@ -9,11 +9,11 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import db
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.ingest import run_ingest
-from vocbee.llm import FakeProvider, provider_spec
-from vocbee.stages.run import run_ai
+from wabeely import db
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.ingest import run_ingest
+from wabeely.llm import FakeProvider, provider_spec
+from wabeely.stages.run import run_ai
 
 HEADER = "lemma\tanchor_cefr\tbridge_cefr\tfreq_cefr\tfreq_rank\tpos\tgender\tplay_len\tsources\tflags\tkeep\ttier\ten_senses\n"
 
@@ -160,7 +160,7 @@ class MultiTargetE2E(unittest.TestCase):
         p = json.loads(rq[0]["payload"])
         self.assertEqual((p["lemma"], p["model"], p["hint"]), ("Tisch", "f", "m"))
         # decision 69: review fixes for the second native language and for the gender
-        from vocbee.fixes import apply_fixes
+        from wabeely.fixes import apply_fixes
         keys = {r[0]: r[1] for r in conn.execute("SELECT w.lemma, s.sense_key FROM senses s JOIN words w USING(word_id)")}
         conn.close()
         path = Path(cfg.path("pipeline_db")).parent / "fixes_de.jsonl"

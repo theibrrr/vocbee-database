@@ -152,15 +152,15 @@ After each batch, one short Turkish line, for example: `ES batch_012: 150 kontro
    ```
    python tools/review/merge_agent_results.py review_work_es
    python tools/collect_review.py review_work_es/results.json review_work_es/entries.json reports/claude_fixes_es.jsonl review_work_es/fixes_bad.jsonl es en
-   python -m vocbee --target es apply-fixes reports/claude_fixes_es.jsonl
+   python -m wabeely --target es apply-fixes reports/claude_fixes_es.jsonl
    ```
 
 3. **Queue:**
 
    ```
    python tools/review/apply_queue_decisions.py review_work_es_queue reports/claude_fixes_es_queue.jsonl review_work_es_queue/queue_es.csv
-   python -m vocbee --target es apply-fixes reports/claude_fixes_es_queue.jsonl
-   python -m vocbee --target es review --import review_work_es_queue/queue_es.csv
+   python -m wabeely --target es apply-fixes reports/claude_fixes_es_queue.jsonl
+   python -m wabeely --target es review --import review_work_es_queue/queue_es.csv
    ```
 
    apply-fixes first, then `review --import`.
@@ -178,8 +178,8 @@ After each batch, one short Turkish line, for example: `ES batch_012: 150 kontro
 6. **Rebuild:**
 
    ```
-   python -m vocbee export
-   python -m vocbee puzzles --force --lang es
+   python -m wabeely export
+   python -m wabeely puzzles --force --lang es
    python -m unittest discover -s tests
    ```
 

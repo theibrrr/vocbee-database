@@ -1,4 +1,4 @@
-# VocBee Database — ilk proje brief'i (2026-09-26, tarihsel)
+# Wabeely Database — ilk proje brief'i (2026-09-26, tarihsel)
 
 > Bu dosya projenin ilk brief'idir; birçok kısmı sonradan değişti. Güncel kurallar `docs/decisions.md` ve `docs/pipeline_guide.md`'dedir.
 > **Not (2026-10-11, v2 tasarım):** Güncel kararlar `docs/decisions.md` dosyasındadır; çelişki olursa o geçerlidir. Bu brief'te değişenler:
@@ -6,7 +6,7 @@
 > - Anlam bölme kuralı: karşılık değişmiyorsa bölme (needle tek anlam, bank iki anlam).
 > - Her onaylı anlam bir `concepts` satırına bağlanır.
 > - Seviye karışımı: bulmaca başına %75 kuralı yok; alt ve üst komşudan seviyenin %15'i kadar ödünç, bulmaca başına en az 2 hedef ve en fazla 1 üst seviye kelime.
-> - Yıldız = ipucu (tarif → karşılık → boşluklu cümle); bulmaca sonunda özet ekranı. `content.db` şeması v2 için `vocbee/export.py`'ye bakın.
+> - Yıldız = ipucu (tarif → karşılık → boşluklu cümle); bulmaca sonunda özet ekranı. `content.db` şeması v2 için `wabeely/export.py`'ye bakın.
 > - Çalışma veritabanı `build/pipeline_v2.db`; ID'ler `data/id_registry.tsv`'de kalıcı.
 
 Bu repo, bir dil öğrenme bulmaca oyununun (Word of Wonders tarzı) **offline içerik veritabanını** üreten Python pipeline'ıdır. Mobil uygulama bu repoda DEĞİL. Burada tek hedef: uygulamaya gömülecek `content.db` (SQLite) dosyasını üretmek.
@@ -183,13 +183,13 @@ DEEPSEEK_API_KEY=...
 ## CLI
 
 ```
-python -m vocbee ingest
-python -m vocbee run --limit 100      # aşama 2–3, sadece seçilen lexeme'ler
-python -m vocbee report               # uyuşma oranları, hakem/kuyruk sayıları, maliyet
-python -m vocbee review [--import file.csv]
-python -m vocbee curriculum
-python -m vocbee puzzles
-python -m vocbee export
+python -m wabeely ingest
+python -m wabeely run --limit 100      # aşama 2–3, sadece seçilen lexeme'ler
+python -m wabeely report               # uyuşma oranları, hakem/kuyruk sayıları, maliyet
+python -m wabeely review [--import file.csv]
+python -m wabeely curriculum
+python -m wabeely puzzles
+python -m wabeely export
 ```
 
 ## Pilot (100 lemma)

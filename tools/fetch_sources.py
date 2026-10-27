@@ -23,7 +23,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
-UA = {"User-Agent": "vocbee-database/0.1 (language-learning content pipeline)"}
+UA = {"User-Agent": "wabeely/0.1 (language-learning content pipeline)"}
 
 LANGS3 = {"de": "deu", "es": "spa", "fr": "fra", "tr": "tur", "en": "eng"}
 

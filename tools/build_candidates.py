@@ -700,7 +700,7 @@ def main() -> int:
 
 
 def write_source_meta() -> None:
-    """data/derived/candidates/SOURCE.json — provenance for `ingest` (vocbee/sources/candidates.py)."""
+    """data/derived/candidates/SOURCE.json — provenance for `ingest` (wabeely/sources/candidates.py)."""
     import hashlib  # noqa: PLC0415
     import json  # noqa: PLC0415
     from datetime import datetime, timezone  # noqa: PLC0415

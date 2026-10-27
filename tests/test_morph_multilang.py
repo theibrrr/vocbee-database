@@ -9,11 +9,11 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import checks, db, hints, morph
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.ingest import run_ingest
-from vocbee.lang import load_language
-from vocbee.morph import wikidata
+from wabeely import checks, db, hints, morph
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.ingest import run_ingest
+from wabeely.lang import load_language
+from wabeely.morph import wikidata
 
 HAVE_WD = {l: bool(wikidata.table(l)) for l in ("de", "es", "fr")}
 try:
@@ -76,8 +76,8 @@ class Turkish(unittest.TestCase):
         self.assertFalse(checks.is_form_token("yüzük", "tr", "yüz"))
 
     def test_fix_example_length_follows_target(self):
-        from vocbee.fixes import check_fix
-        from vocbee.lang import load_language
+        from wabeely.fixes import check_fix
+        from wabeely.lang import load_language
         tr, en = load_language("tr"), load_language("en")
         fix = {"field": "example", "new_value": "Toplantıya gelmemesini saygısızlık addettiler.", "form_used": "addettiler"}
         self.assertEqual(check_fix(fix, {"pos": "verb"}, "addetmek", tr, en, ["A1", "C1"]), [])
@@ -158,7 +158,7 @@ class WordPlay(unittest.TestCase):
 
 class TargetPlumbing(unittest.TestCase):
     def test_pilot_and_report_per_target(self):
-        from vocbee.report import target_suffix
+        from wabeely.report import target_suffix
         cfg = load_config(target="de")
         self.assertEqual(cfg.raw["pilot"]["word_list"], "data/pilot/pilot_words_de.txt")
         self.assertEqual(cfg.raw["pilot"]["must_include"], [])
@@ -188,7 +188,7 @@ class TargetPlumbing(unittest.TestCase):
             extra = {r["lemma"]: json.loads(r["extra"]) for r in conn.execute("SELECT lemma, extra FROM words")}
             self.assertEqual(extra["Tisch"], {"gender": "m", "freq_rank": 300})
             self.assertEqual(extra["Band"], {"freq_rank": 900})    # ambiguous gender is not a hint
-            from vocbee.stages.content import gender_hint
+            from wabeely.stages.content import gender_hint
             row = conn.execute("SELECT * FROM words WHERE lemma='Tisch'").fetchone()
             self.assertEqual(gender_hint(row), "m")
             conn.close()

@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from vocbee.config import load_config  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
 
 ACTIVE = ("EXISTS (SELECT 1 FROM lexemes l JOIN lexeme_sources ls ON ls.lexeme_id=l.lexeme_id "
           "WHERE l.word_id = w.word_id)")
@@ -68,7 +68,7 @@ def eta(left: int, per_10min: int) -> str:
 
 def show(targets: list[str]) -> None:
     now = datetime.now(timezone.utc).strftime("%H:%M:%S UTC")
-    print(f"\nVocBee çalıştırma durumu — {now}")
+    print(f"\nWabeely çalıştırma durumu — {now}")
     for t in targets:
         cfg = load_config(target=t)
         path = cfg.path("pipeline_db")

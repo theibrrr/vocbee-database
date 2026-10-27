@@ -1,6 +1,6 @@
 # Full review of the remaining German translations (for Codex, 2026-10-23)
 
-You are reviewing and fixing the German translations of English and Turkish words in VocBee's content database. This
+You are reviewing and fixing the German translations of English and Turkish words in Wabeely's content database. This
 file is the complete task. Follow it step by step and keep the user (İbrahim) informed in short Turkish messages.
 
 ## 0. Get to know the project first (read, do not change)
@@ -10,7 +10,7 @@ Read these before anything else:
 1. `CLAUDE.md`: project rules. They apply to you exactly as written ("Claude" in the file means "the agent").
    Most important:
    - never read, print or commit `.env`;
-   - never run paid commands (`python -m vocbee run`, `smoke`, `tools/deepseek_review.py` without `--estimate-only`);
+   - never run paid commands (`python -m wabeely run`, `smoke`, `tools/deepseek_review.py` without `--estimate-only`);
    - never edit files in `prompts/`;
    - never delete or git-add anything in `build/`;
    - run the tests after code changes;
@@ -21,7 +21,7 @@ Read these before anything else:
 5. `tools/review/AGENT_REVIEW.md` and `AGENT_VERIFY.md`: the result file formats you must write.
 
 What the data is:
-- `dist/content.db` is the app's database. It is built by `python -m vocbee export` from the pipeline databases
+- `dist/content.db` is the app's database. It is built by `python -m wabeely export` from the pipeline databases
   `build/pipeline_v2.db` (English words) and `build/pipeline_tr.db` (Turkish words).
 - Each English or Turkish word sense has a German translation list. The first item is the primary German equivalent,
   shown to German speakers learning English or Turkish. Up to 3 alternatives follow.
@@ -133,15 +133,15 @@ When all batches of a folder are done (do EN and TR separately):
 5. Apply:
 
    ```
-   python -m vocbee --target en apply-fixes reports/claude_fixes_en_trans_de_full.jsonl
-   python -m vocbee --target tr apply-fixes reports/claude_fixes_tr_trans_de_full.jsonl
+   python -m wabeely --target en apply-fixes reports/claude_fixes_en_trans_de_full.jsonl
+   python -m wabeely --target tr apply-fixes reports/claude_fixes_tr_trans_de_full.jsonl
    ```
 
    Then apply the `_manual` files if any.
 6. Rebuild and check:
 
    ```
-   python -m vocbee export
+   python -m wabeely export
    python -m unittest discover -s tests
    ```
 

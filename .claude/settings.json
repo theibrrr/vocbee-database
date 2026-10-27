@@ -13,8 +13,8 @@
       "Bash(set)"
     ],
     "ask": [
-      "Bash(python -m vocbee run:*)",
-      "Bash(python -m vocbee smoke:*)",
+      "Bash(python -m wabeely run:*)",
+      "Bash(python -m wabeely smoke:*)",
       "Bash(git push:*)"
     ]
   }

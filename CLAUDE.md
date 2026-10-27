@@ -1,13 +1,13 @@
-# VocBee Database — Claude Code talimatları
+# Wabeely Database — Claude Code talimatları
 
-VocBee, Words of Wonders tarzı, offline ve hesapsız bir kelime bulmacası + dil öğrenme uygulaması. Bu repo uygulamanın içerik veritabanını (`dist/content.db`) üreten Python pipeline'ı. Flutter uygulaması ayrı repoda: `vocbee-app`.
+Wabeely, Words of Wonders tarzı, offline ve hesapsız bir kelime bulmacası + dil öğrenme uygulaması. Bu repo uygulamanın içerik veritabanını (`dist/content.db`) üreten Python pipeline'ı. Flutter uygulaması ayrı repoda: `vocbee-app`.
 
 Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod, tablo ve kolon adları İngilizce.
 
 ## Değişmez kurallar
 
 1. **`.env` dosyasını asla okuma, yazdırma, loglama, commit etme.** Anahtarlar (`OPENAI_API_KEY`, `DEEPSEEK_API_KEY`) kod tarafından ortamdan alınır. `.claude/settings.json` bunu zaten engelliyor.
-2. **Ücretli komutlar** (`python -m vocbee run ...`, `python -m vocbee smoke`) yalnızca kullanıcı onayıyla çalışır. Önce `run ... --estimate-only` ile tahmini göster. `--yes` sadece kullanıcı açıkça isterse.
+2. **Ücretli komutlar** (`python -m wabeely run ...`, `python -m wabeely smoke`) yalnızca kullanıcı onayıyla çalışır. Önce `run ... --estimate-only` ile tahmini göster. `--yes` sadece kullanıcı açıkça isterse.
 3. **`build/pipeline_v2.db` silinmez ve git'e girmez.** Tüm LLM yanıtları ve önbellek orada (~500 MB); kaybolursa aynı işler tekrar ödenir. `build/pipeline.db` eski pilot DB'si; dokunma.
 4. **Prompt dosyaları değiştirilmez.** Yeni sürüm aç (`prompts/<ad>.v<N+1>.md`), `config.yaml → prompts`'u güncelle, `docs/decisions.md`'ye karar ekle. Prompt örnekleri pilot listesinde olmayan kelimelerden seçilir.
 5. **Kararlar** `docs/decisions.md`'ye numaralı eklenir (şu an 79). Pilot/ölçek bulguları `docs/findings/` altına yazılır.
@@ -40,7 +40,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 - **content.db 2.1.0-dev (2026-10-20, karar 67–72):** EN, TR ve DE hedef; 6 çift (EN↔TR, EN↔DE, TR↔DE), A1–C1. DE 11.592 anlam; Almanca anlamlar ve Almanca çeviriler Claude ile incelendi. Bulmacalar yeni kurallarla (çark 9 harfe kadar): EN 4.162, TR 3.991, DE 2.889. Uygulamaya almadan önce uygulamada 8–9 harflik çark gerekiyor.
 - **content.db 2.2.0-dev (2026-10-26, karar 77–78):** DE çevirilerinin tam incelemesi bitti (Codex, karar 77). ES eklendi: EN, TR, DE ve ES her yönde 12 çift; ES 13.300 anlam ve 3.880 bulmaca, API maliyeti $21,61. ES'nin Claude incelemesi bekliyor. Sıradaki dil FR.
 - **Sırada:**
-  1. ~~Bulmaca dengesi~~ ve **bulmaca aşaması tamam (karar 59, 2026-10-17):** `python -m vocbee puzzles` → `data/puzzles/en.json` (kalıcı) → content.db 1.1.0-en-tr, 1.182 bulmaca. Müfredat (`curriculum`) henüz yok; eşleştirme turlarını uygulama seçiyor.
+  1. ~~Bulmaca dengesi~~ ve **bulmaca aşaması tamam (karar 59, 2026-10-17):** `python -m wabeely puzzles` → `data/puzzles/en.json` (kalıcı) → content.db 1.1.0-en-tr, 1.182 bulmaca. Müfredat (`curriculum`) henüz yok; eşleştirme turlarını uygulama seçiyor.
   3. **A1 geliştirme fazı (karar 57):** EN, TR, DE, ES, FR her biri ana dil + hedef dil; TR→EN A1–B2 kalır, diğer 19 çift sadece A1. **Uygulama önce, veri en son.** Adım adım plan: `docs/plan_a1_multilang.md` (D0 test veritabanı → D1–D4 çok hedefli pipeline, dil profilleri, prompt sürümleri, morfoloji → D5 A1 listeleri → D6–D8 ücretli üretim ~$12). Kaynaklar: `python tools/fetch_sources.py a1` (DEV ONLY listeler) ve `docs/findings/multilang_sources_2026-10-15.md`. **Güncel (2026-10-17): kapsam tüm çiftlerde A1–C1 ve ticari kaynaklar → `docs/task_full_multilang_db.md`.**
 
 ## Hızlı komutlar
@@ -48,9 +48,9 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 ```bash
 .venv\Scripts\activate
 python -m unittest discover -s tests
-python -m vocbee report
-python -m vocbee export                     # → dist/content.db (data/puzzles/*.json da içine yazılır)
-python -m vocbee puzzles                    # bulmacalar: dondurulmuş dosyayı yaz (--force: yeniden üret, ID'ler değişir)
+python -m wabeely report
+python -m wabeely export                     # → dist/content.db (data/puzzles/*.json da içine yazılır)
+python -m wabeely puzzles                    # bulmacalar: dondurulmuş dosyayı yaz (--force: yeniden üret, ID'ler değişir)
 python tools/sql.py dist/content.db "SELECT cefr, count(*) FROM senses GROUP BY 1"
 python puzzle_investigate/estimate_from_content_db.py
 python tools/publish_to_app.py              # dist/content.db → ../vocbee-app/assets/db/

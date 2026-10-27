@@ -1,4 +1,4 @@
-# VocBee içerik pipeline'ı — uçtan uca rehber
+# Wabeely içerik pipeline'ı — uçtan uca rehber
 
 > TR→EN veritabanı bu yöntemle üretildi (2026-09-26 → 2026-10-12). Bu rehberi okuyan Claude oturumu aynı desteği verebilmeli: hangi komutun ne zaman çalışacağı, çıktıların incelenmesi, sorunların kod/prompt düzeltmesiyle giderilmesi, son verinin Claude ajanlarıyla tek tek gözden geçirilmesi.
 > Aynı yöntem yeni dil çiftleri (DE/ES/FR hedef ya da ana dil) için de kullanılacak.
@@ -49,7 +49,7 @@
   data/id_registry.tsv   kalıcı ID'ler (git'e girer; ID asla değişmez/yeniden kullanılmaz)
   data/pilot/pilot_words_v1.txt   92 pilot kelime (bank, light, match, right, plate, late...)
   prompts/<ad>.vN.md     değişmez prompt sürümleri
-  vocbee/
+  wabeely/
     cli.py               komutlar
     ingest.py, sources/  aşama 1
     stages/senses.py     aşama 2 (anlamlar)
@@ -73,7 +73,7 @@
   build/pipeline_v2.db   çalışma veritabanı (~494 MB; tüm LLM çağrıları ve önbellek burada) — AYRICA YEDEKLE
   build/pipeline.db      eski pilot 1–2 DB'si (sadece puzzle_investigate eski scriptleri okur)
   dist/content.db        export çıktısı → vocbee-app/assets/db/content.db'ye kopyalanır
-  review/                `vocbee review` CSV'leri (geçici)
+  review/                `wabeely review` CSV'leri (geçici)
   ```
 
 ---
@@ -93,7 +93,7 @@
 - **Çift doğrulama:** her iş A ve B'ye ayrı ayrı yaptırılır, sonra karşılaştırılır. Uyuşmazlıkta hakem karar verir. Hakem de çözemezse kayıt `review_queue`'ya düşer.
 - **Kabul eşiği:** uyuşma ≥ %85 (`acceptance.min_agreement`). CEFR'de ±1 seviye fark ve çeviride karşılıklı kabul "uyuşma" sayılır.
 
-### Gateway (`vocbee/llm/gateway.py`)
+### Gateway (`wabeely/llm/gateway.py`)
 
 - **Önbellek anahtarı:** `sha256(provider + model + prompt.id + istek gövdesi)`.
   - Aynı çağrı ikinci kez ödenmez.
@@ -142,19 +142,19 @@ Komutlar repo kökünde, venv aktifken çalışır. Ücretli olanlar (`smoke`, `
 
 | # | Komut | Ne zaman | Maliyet |
 |---|---|---|---|
-| 1 | `python -m vocbee ingest` | ilk kurulumda / kaynak değişince | $0 |
-| 2 | `python -m vocbee smoke` | anahtar, model adı ya da parametre değişince | < $0.01 |
-| 3 | `python -m vocbee run --pilot --estimate-only` | pilot öncesi | $0 |
-| 4 | `python -m vocbee run --pilot` | pilot (92 kelime) | ~$0.15 |
-| 5 | `python -m vocbee run --pilot --redo` | prompt/kural değişikliğinden sonra aynı kelimeler | ~$0.1–0.2 |
-| 6 | `python -m vocbee report` | her çalıştırmadan sonra | $0 |
-| 7 | `python -m vocbee export` | inceleme için ve en sonda | $0 |
-| 8 | `python -m vocbee run --limit 500 --redo` | pilotlar bitince ölçek testi (tabakalı 500 kelime) | ~$0.8 |
-| 9 | `python -m vocbee run --redo` | TAM çalıştırma (tüm kelimeler, güncel prompt'lar) | gerçekleşen ~$10 |
-| 10 | `python -m vocbee run` | bütçe sınırına takılınca ya da failed kelimeleri tekrar denemek için | kalan iş |
-| 11 | `python -m vocbee review` → CSV doldur → `python -m vocbee review --import review\review_<ts>.csv` | inceleme kuyruğu boş değilse | $0 |
-| 12 | `python -m vocbee apply-fixes reports\claude_fixes.jsonl` (+ `_queue`, `_final`) | Claude incelemesinden sonra | $0 |
-| 13 | `python -m vocbee export` | son çıktı | $0 |
+| 1 | `python -m wabeely ingest` | ilk kurulumda / kaynak değişince | $0 |
+| 2 | `python -m wabeely smoke` | anahtar, model adı ya da parametre değişince | < $0.01 |
+| 3 | `python -m wabeely run --pilot --estimate-only` | pilot öncesi | $0 |
+| 4 | `python -m wabeely run --pilot` | pilot (92 kelime) | ~$0.15 |
+| 5 | `python -m wabeely run --pilot --redo` | prompt/kural değişikliğinden sonra aynı kelimeler | ~$0.1–0.2 |
+| 6 | `python -m wabeely report` | her çalıştırmadan sonra | $0 |
+| 7 | `python -m wabeely export` | inceleme için ve en sonda | $0 |
+| 8 | `python -m wabeely run --limit 500 --redo` | pilotlar bitince ölçek testi (tabakalı 500 kelime) | ~$0.8 |
+| 9 | `python -m wabeely run --redo` | TAM çalıştırma (tüm kelimeler, güncel prompt'lar) | gerçekleşen ~$10 |
+| 10 | `python -m wabeely run` | bütçe sınırına takılınca ya da failed kelimeleri tekrar denemek için | kalan iş |
+| 11 | `python -m wabeely review` → CSV doldur → `python -m wabeely review --import review\review_<ts>.csv` | inceleme kuyruğu boş değilse | $0 |
+| 12 | `python -m wabeely apply-fixes reports\claude_fixes.jsonl` (+ `_queue`, `_final`) | Claude incelemesinden sonra | $0 |
+| 13 | `python -m wabeely export` | son çıktı | $0 |
 
 Notlar:
 
@@ -243,7 +243,7 @@ Bir kod değişikliği (ör. alternatif filtreleme kuralı) mevcut LLM yanıtlar
 
 ---
 
-## 6. Deterministik kontroller (`vocbee/checks.py`)
+## 6. Deterministik kontroller (`wabeely/checks.py`)
 
 Üretilen içerik ve elle yapılan düzeltmeler aynı kontrollerden geçer:
 
@@ -295,13 +295,13 @@ python tools/sql.py build/pipeline_v2.db "SELECT status, count(*) FROM manual_fi
 
 1. `stage_status.error` okunur.
 2. Model kaymasıysa `REPAIRS` + test eklenir.
-3. Kullanıcı `python -m vocbee run` çalıştırır. Sadece failed olanlar yeniden denenir.
+3. Kullanıcı `python -m wabeely run` çalıştırır. Sadece failed olanlar yeniden denenir.
 
 ### İnceleme kuyruğu (`review_queue`)
 
 Kuyruk boş değilse:
 
-1. `python -m vocbee review` çalıştırılır → `review\review_<ts>.csv`.
+1. `python -m wabeely review` çalıştırılır → `review\review_<ts>.csv`.
 2. Claude her satırı okur ve `decision` sütununu doldurur:
    - sense: `accept` (isteğe göre `cefr` / `game_eligible` ile) ya da `reject`;
    - translation: `accept` ya da `edit` + `translation`;
@@ -358,17 +358,17 @@ Kullanıcı tam veri setinin Claude tarafından baştan sona okunmasını istedi
    ```bash
    python tools/collect_review.py results.json review_work/entries.json fixes_ok.jsonl fixes_bad.jsonl
    ```
-   - `reject` atılır. `amend` değeri kullanılır. Her düzeltme `vocbee.fixes.check_fix` ile kontrol edilir.
+   - `reject` atılır. `amend` değeri kullanılır. Her düzeltme `wabeely.fixes.check_fix` ile kontrol edilir.
    - `fixes_bad` boş olmalı. Değilse Claude elle düzeltir. Örnekler: yanlış anahtar `weekday` → `weekday:working_day`; doğrulanmamış tek düzeltme elle kabul edildi.
 5. **Teslim:**
    - JSONL `reports/claude_fixes.jsonl` olarak commit edilir.
    - İnsan okuması için `reports/claude_fixes_summary.csv` (eski / yeni değer, gerekçe) de commit edilir.
 6. **Uygulama:**
    ```bash
-   python -m vocbee apply-fixes reports\claude_fixes.jsonl
-   python -m vocbee apply-fixes reports\claude_fixes_queue.jsonl
-   python -m vocbee apply-fixes reports\claude_fixes_final.jsonl
-   python -m vocbee export
+   python -m wabeely apply-fixes reports\claude_fixes.jsonl
+   python -m wabeely apply-fixes reports\claude_fixes_queue.jsonl
+   python -m wabeely apply-fixes reports\claude_fixes_final.jsonl
+   python -m wabeely export
    ```
    - `apply-fixes` her düzeltmeyi tekrar kontrol eder ve `manual_fixes` tablosuna yazar (applied / rejected / skipped). `decided_by='claude_review'` olur.
    - İdempotenttir.
@@ -394,7 +394,7 @@ Kullanıcı tam veri setinin Claude tarafından baştan sona okunmasını istedi
 1. `docs/decisions.md` ve `docs/findings/` altındaki ilgili notları oku (özellikle `claude_review_findings.md`, `cost_model_multilang.md`, `puzzle_estimate_2026-10-14.md`).
 2. `python -m unittest discover -s tests` ile ortamın çalıştığını doğrula (API'siz).
 3. Kullanıcının hedefine göre yönlendir:
-   - **Bulmaca aşaması yazıldı (karar 59):** `python -m vocbee puzzles` (kod `vocbee/puzzle/generate.py`, `stage.py`; testler `tests/test_puzzle_generate.py`). Aşağıdaki notlar müfredat (`curriculum`) için hâlâ geçerli:
+   - **Bulmaca aşaması yazıldı (karar 59):** `python -m wabeely puzzles` (kod `wabeely/puzzle/generate.py`, `stage.py`; testler `tests/test_puzzle_generate.py`). Aşağıdaki notlar müfredat (`curriculum`) için hâlâ geçerli:
      - Bu aşama API gerektirmez. Kod yazılır, test edilir, çalıştırılır.
      - Eski `puzzle/validator.py` `level_mix` kuralını kullanır; yeni kurallarla değiştirilecek.
      - Grid motoru `puzzle_investigate/generate_puzzles.py`'de; son tahmin `puzzle_investigate/estimate_from_content_db.py` (~700 bulmaca / ~5.080 eşleştirme).

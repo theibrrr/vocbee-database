@@ -10,14 +10,14 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import db
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.export import run_export
-from vocbee.ingest import run_ingest
-from vocbee.llm import FakeProvider, provider_spec
-from vocbee.report import build_report
-from vocbee.review import export_review, import_review
-from vocbee.stages.run import run_ai
+from wabeely import db
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.export import run_export
+from wabeely.ingest import run_ingest
+from wabeely.llm import FakeProvider, provider_spec
+from wabeely.report import build_report
+from wabeely.review import export_review, import_review
+from wabeely.stages.run import run_ai
 
 def fp(tr: str, de: str, es: str) -> list[dict]:
     return [{"lang": "tr", "word": tr}, {"lang": "de", "word": de}, {"lang": "es", "word": es}]
@@ -233,7 +233,7 @@ class PipelineE2E(unittest.TestCase):
         # review: accept 'late' with A1, then the next run fills its content
         export_review(self.cfg)
         path = next((self.tmp / "review").glob("review_*.csv"))
-        from vocbee.csvio import read_dicts
+        from wabeely.csvio import read_dicts
         rows = read_dicts(path)
         self.assertEqual([r["lemma"] for r in rows], ["late"])
         rows[0]["decision"] = "accept"
@@ -319,7 +319,7 @@ class Redo(PipelineE2E):
         import json
         import sqlite3
 
-        from vocbee.fixes import apply_fixes
+        from wabeely.fixes import apply_fixes
 
         self.run_pipeline().close()
         fixes = [
@@ -362,7 +362,7 @@ class Redo(PipelineE2E):
         st2 = apply_fixes(self.cfg, path)
         self.assertEqual((st2["applied"], st2["skipped"]), (0, 4))
         # export picks the fixes up
-        from vocbee.export import run_export
+        from wabeely.export import run_export
         self.assertEqual(run_export(self.cfg), 0)
         c = sqlite3.connect(self.cfg.path("content_db"))
         d = c.execute("SELECT d.text FROM definitions d JOIN senses s USING(sense_id) JOIN words w USING(word_id) "

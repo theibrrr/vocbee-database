@@ -32,7 +32,7 @@ Sadece 3–7 harfli kelimelerle. Eşleştirmeler çoğunlukla 6 çift.
 
 ## İnceleme notları (2026-09-27)
 
-- Doğrulayıcı (`vocbee/puzzle/validator.py`) hâlâ eski bulmaca başına %75 kuralını uyguluyor; bulmaca aşamasıyla güncellenecek. Bulmaca başına en az 2 hedef kelime kuralı eklenecek.
+- Doğrulayıcı (`wabeely/puzzle/validator.py`) hâlâ eski bulmaca başına %75 kuralını uyguluyor; bulmaca aşamasıyla güncellenecek. Bulmaca başına en az 2 hedef kelime kuralı eklenecek.
 - Bonus havuzu önerisi: blocklist'ten geçmiş, `game_eligible=1`, A1..(hedef+1) seviyesindeki lemmalar (C1/kısaltma gürültüsü olmasın).
 - Sıra: önce tam üretim (bitti), sonra müfredat/üniteler, sonra bulmacalar.
 - Yeni şema ihtiyacı: `units` / `unit_words` tabloları (report_v3 önerisi).

@@ -41,11 +41,11 @@
 | G1 | `--target <dil>` (config `targets`), hedef başına DB (`build/pipeline_<dil>.db`; en = `pipeline_v2.db`), parmak izi dilleri hedefe göre (zorunlu: EN hedefinde tr, diğerlerinde en) | ✅ |
 | G2 | `candidates` kaynak adaptörü; ingest: DE büyük harfli isimler, ek harfler, tire/kesme (`lemma_punct`), çok kelimeli (`allow_multiword`), POS "unknown"; `play_form` (karar 58) dil profilinde | ✅ |
 | G3 | Yeni hedeflerin ingest'i: TR 9.859, DE 9.132, ES 8.993, FR 8.709 kelime (yeni DB'ler; `pipeline_v2.db`'ye dokunulmadı). EN: Openjam kapalı, `candidates_en_c1` eklendi (EN için ingest henüz çalıştırılmadı) | ✅ |
-| G4 | Prompt sürümleri (karar 62): `senses_propose.v6`, `senses_vote.v5`, `content_*.v4` (+ cinsiyet), `translate.v4`/`translate_check.v5`/`translate_arbiter.v4`; metinler `languages/*.yaml → prompt/translation`; `vocbee/prompt_vars.py`; EN eski sürümlerde (önbellek korunur, testli) | ✅ |
+| G4 | Prompt sürümleri (karar 62): `senses_propose.v6`, `senses_vote.v5`, `content_*.v4` (+ cinsiyet), `translate.v4`/`translate_check.v5`/`translate_arbiter.v4`; metinler `languages/*.yaml → prompt/translation`; `wabeely/prompt_vars.py`; EN eski sürümlerde (önbellek korunur, testli) | ✅ |
 | G5 | Cinsiyet ipucu (`words.extra`, `gender_hint`, inceleme türü `gender`), `word_play` (TR fiil kökü), hedef başına `report`, pilot listeleri 4×90 (karar 63) | ✅ |
 | G6 | Morfoloji (Wikidata CC0 + kurallar; TR zeyrek), `morph.is_form`, dile göre kontroller, cloze + vurgu aralığı (`examples.highlight_*`; content.db/sözleşme G8'de) (karar 63) | ✅ |
 | G7 | Eksik ana dil çevirisi (aşama 3b), `run --natives`, ana dile göre prompt sürümü (EN→TR v3, EN→DE/ES/FR v4), kapatılan kaynak (Openjam) ingest'te düşer; EN ingest: 1.385 yeni C1 kelimesi (yedek: build/pipeline_v2.backup_2026-10-17.db) | ✅ |
-| G8 | Export: birden çok DB → tek content.db (`vocbee/export_multi.py`, salt okunur), `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank`, `grammar`, vurgu aralığı (karar 65) | ✅ |
+| G8 | Export: birden çok DB → tek content.db (`wabeely/export_multi.py`, salt okunur), `meta.pairs`, dil önekli kalıcı ID'ler, attributions, `freq_rank`, `grammar`, vurgu aralığı (karar 65) | ✅ |
 | G9 | Bulmacalar hedef dil başına (ID önekleri tr 2, de 3, es 4, fr 5), dondurulmuşa sadece eksik seviye eklenir, `languages/<dil>_game_blocklist.txt` (karar 65) | ✅ |
 | G10 | Testler (dil başına morfoloji + uçtan uca + `test_export_multi`), `report` hedef başına; 148/148 | ✅ |
 
@@ -113,7 +113,7 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - API maliyeti toplam ~$16,0: DE hedef $11,25 (EN+TR ana dil); EN anlamlarına DE çevirisi $2,40; TR anlamlarına DE çevirisi $2,35.
   - Export (content.db 2.1.0-dev): 6 çift. DE 8.952 kelime ve 11.692 anlamla, kuyruktaki 113 anlam hariç.
   - Bulmacalar: DE 686, EN 1.227, TR 1.614.
-  - **`data/puzzles/de.json` geçici:** henüz commit edilmedi ve yayımlanmadı. İnceleme düzeltmeleri uygulandıktan sonra bu dosya silinip `python -m vocbee puzzles` yeniden çalıştırılacak, böylece DE bulmacaları incelenmiş veriden üretilir. EN ve TR dondurulmuş dosyaları değişmez.
+  - **`data/puzzles/de.json` geçici:** henüz commit edilmedi ve yayımlanmadı. İnceleme düzeltmeleri uygulandıktan sonra bu dosya silinip `python -m wabeely puzzles` yeniden çalıştırılacak, böylece DE bulmacaları incelenmiş veriden üretilir. EN ve TR dondurulmuş dosyaları değişmez.
   - **Sıradaki:** Claude incelemesi bulutta, $100 kredi ile.
     - Kapsam: DE tam inceleme (11.692 + kuyruk 148) ve EN-DE/TR-DE çevirileri (~25.700, sadece çeviri kontrolü).
     - İlk iş: Sonnet kalibrasyonu, DE pilotunun Opus kör incelemesiyle karşılaştırılarak.

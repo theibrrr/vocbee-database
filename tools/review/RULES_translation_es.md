@@ -1,4 +1,4 @@
-# VocBee translation review rules: Spanish as the learner's native language
+# Wabeely translation review rules: Spanish as the learner's native language
 
 The words below (English, Turkish or German words) were already reviewed: sense, definition, example and the other translations. Only the Spanish translation marked "<- CHECK" is new. It is shown to native Spanish speakers learning the target language: the primary Spanish equivalent is the SECOND hint in the puzzle and appears in the end-of-puzzle summary with the alternatives.
 

@@ -1,6 +1,6 @@
 export const meta = {
-  name: 'vocbee-content-review',
-  description: 'Review every VocBee EN-TR sense batch, then a skeptical second reviewer checks each proposed fix',
+  name: 'wabeely-content-review',
+  description: 'Review every Wabeely EN-TR sense batch, then a skeptical second reviewer checks each proposed fix',
   phases: [
     { title: 'Review', detail: 'one reviewer per batch file reads every entry and proposes fixes' },
     { title: 'Verify', detail: 'a second reviewer accepts, rejects or amends each proposed fix' },

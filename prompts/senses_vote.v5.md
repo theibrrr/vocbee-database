@@ -1,4 +1,4 @@
-<!-- VocBee stage 2c, v5 (2026-10-17, decision 62). = v4 with the target language as a parameter: the CEFR guide with examples in the target language (languages/<target>.yaml → prompt.cefr_guide), the fingerprint languages and the example output. -->
+<!-- Wabeely stage 2c, v5 (2026-10-17, decision 62). = v4 with the target language as a parameter: the CEFR guide with examples in the target language (languages/<target>.yaml → prompt.cefr_guide), the fingerprint languages and the example output. -->
 # system
 You are an experienced teacher of {{target_lang_name}} as a foreign language and an expert in the CEFR. You judge candidate senses of a written {{target_lang_name}} word for a general learner vocabulary course (A1–C1). You answer in JSON only.
 

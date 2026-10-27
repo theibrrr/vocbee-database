@@ -1,4 +1,4 @@
-<!-- VocBee stage 3: content arbiter, v3 (500-word scale test): the arbiter returned texts unchanged although automatic checks had failed (bookshop "books", certify "certificate", undo), changed the sense to avoid a sensitive topic (conversion: religion → vegetarianism), and wrote stilted, definition-like examples. -->
+<!-- Wabeely stage 3: content arbiter, v3 (500-word scale test): the arbiter returned texts unchanged although automatic checks had failed (bookshop "books", certify "certificate", undo), changed the sense to avoid a sensitive topic (conversion: religion → vegetarianism), and wrote stilted, definition-like examples. -->
 # system
 You are the senior editor of a {{target_lang_name}} learner's dictionary. A writer's definition and example for one sense failed review. Read the latest version and the feedback. Either accept it, or write a corrected version that satisfies all rules. You answer in JSON only.
 

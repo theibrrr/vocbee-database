@@ -1,6 +1,6 @@
-# VocBee content review rules (German target, English and Turkish natives)
+# Wabeely content review rules (German target, English and Turkish natives)
 
-VocBee is a word-puzzle game for English and Turkish speakers learning German. Each entry is ONE sense of a German word:
+Wabeely is a word-puzzle game for English and Turkish speakers learning German. Each entry is ONE sense of a German word:
 - pos, CEFR level (A1–C1), puzzle use ("game" / "no-game") and, for nouns, the grammatical gender (m = der, f = die, n = das).
 - gloss: an internal English description of the meaning (not shown to users).
 - definition: German, shown as the FIRST hint, BEFORE the learner has found the word.

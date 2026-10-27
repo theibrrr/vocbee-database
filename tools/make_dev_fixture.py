@@ -29,7 +29,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vocbee.lang import load_language  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
 
 LANGS = ["en", "tr", "de", "es", "fr"]
 ID_BASE = 9_000_000          # dev ID'leri kalıcı ID kaydıyla çakışmasın
@@ -285,7 +285,7 @@ def main() -> int:
                  "pairs": json.dumps(pairs), "native_langs": json.dumps(LANGS), "target_lang": json.dumps(LANGS)}.items():
         c.execute("INSERT OR REPLACE INTO meta(key, value) VALUES (?,?)", (k, v))
     c.execute("INSERT OR REPLACE INTO attributions(source, name, url, license, citation) VALUES "
-              "('vocbee_dev', 'VocBee dev fixture', '', 'internal, not for release', "
+              "('wabeely_dev', 'Wabeely dev fixture', '', 'internal, not for release', "
               "'Hand-written A1 test data for app development (TR/DE/ES/FR targets). Not part of any release.')")
     c.commit()
     ok = c.execute("PRAGMA integrity_check").fetchone()[0]

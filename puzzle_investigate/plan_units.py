@@ -45,7 +45,7 @@ sys.path.insert(0, str(HERE))
 
 import generate_puzzles as v1  # noqa: E402
 import generate_puzzles_v2 as v2  # noqa: E402
-from vocbee.lang import load_language  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
 
 LEVELS = ["A1", "A2", "B1", "B2"]
 MIN_EXP, MAX_EXP = 3, 4

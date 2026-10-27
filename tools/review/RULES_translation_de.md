@@ -1,4 +1,4 @@
-# VocBee translation review rules: German as the learner's native language
+# Wabeely translation review rules: German as the learner's native language
 
 The words below were already reviewed (sense, definition, example, the other translations). Only the German translation
 marked "<- CHECK" is new. It is shown to native German speakers learning the target language (English or Turkish):

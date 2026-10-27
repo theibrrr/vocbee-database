@@ -19,7 +19,7 @@ from __future__ import annotations
 
 import sys
 
-sys.dont_write_bytecode = True  # do not touch vocbee/__pycache__
+sys.dont_write_bytecode = True  # do not touch wabeely/__pycache__
 
 import argparse
 import json
@@ -38,9 +38,9 @@ sys.path.insert(0, str(ROOT))
 
 import yaml  # noqa: E402
 
-from vocbee.cefr import level_index  # noqa: E402
-from vocbee.lang import load_language  # noqa: E402
-from vocbee.puzzle import (  # noqa: E402
+from wabeely.cefr import level_index  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
+from wabeely.puzzle import (  # noqa: E402
     BonusWord, Puzzle, PuzzleWord, SenseInfo, ValidationContext, validate_puzzle,
 )
 

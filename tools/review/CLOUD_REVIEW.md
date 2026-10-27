@@ -1,9 +1,9 @@
 # Cloud review run (decision 69)
 
-You are the coordinator of a content review for the VocBee learner's dictionary. You run in a cloud session on the
+You are the coordinator of a content review for the Wabeely learner's dictionary. You run in a cloud session on the
 branch you were started on. Review batches are under `review_inbox/<pack>/`; everything you write goes into the
 `results/` folder next to the batches, and nowhere else. Do not edit any other file. Do not run the pipeline, do not call
-any paid API, do not touch `vocbee/` or `config.yaml`.
+any paid API, do not touch `wabeely/` or `config.yaml`.
 
 ## Subagents
 

@@ -17,10 +17,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 
-from vocbee import checks  # noqa: E402
-from vocbee.config import load_config  # noqa: E402
-from vocbee.lang import load_language  # noqa: E402
-from vocbee.stages.content import example_length_for  # noqa: E402
+from wabeely import checks  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
+from wabeely.stages.content import example_length_for  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("target")

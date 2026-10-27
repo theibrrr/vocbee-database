@@ -14,7 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vocbee.config import load_config  # noqa: E402
+from wabeely.config import load_config  # noqa: E402
 
 ap = argparse.ArgumentParser()
 ap.add_argument("config")

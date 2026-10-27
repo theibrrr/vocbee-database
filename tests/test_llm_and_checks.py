@@ -2,15 +2,15 @@ import threading
 import unittest
 from datetime import datetime, timezone
 
-from vocbee import checks, db
-from vocbee.config import load_config
-from vocbee.lang import load_language
-from vocbee.llm import BudgetExceeded, FakeProvider, LLMError, LLMGateway, provider_spec
-from vocbee.llm.providers import Pricing, ProviderError, Usage
-from vocbee.llm.schema import SchemaError, validate
-from vocbee.llm.schemas import SCHEMAS
-from vocbee.morph import en
-from vocbee.stages.senses import decide, merge_sense_lists
+from wabeely import checks, db
+from wabeely.config import load_config
+from wabeely.lang import load_language
+from wabeely.llm import BudgetExceeded, FakeProvider, LLMError, LLMGateway, provider_spec
+from wabeely.llm.providers import Pricing, ProviderError, Usage
+from wabeely.llm.schema import SchemaError, validate
+from wabeely.llm.schemas import SCHEMAS
+from wabeely.morph import en
+from wabeely.stages.senses import decide, merge_sense_lists
 
 TR = load_language("tr")
 
@@ -69,7 +69,7 @@ class HintSafety(unittest.TestCase):
         self.assertEqual(checks.check_definition("a hot drink made from dried leaves", lang="en", lemma="tea"), [])
 
     def test_cloze(self):
-        from vocbee import hints
+        from wabeely import hints
         self.assertEqual(hints.cloze("The cat leaped onto the kitchen table.", "en", "leap", "leaped"),
                          "The cat ____ onto the kitchen table.")
         self.assertEqual(hints.cloze("The body is made of billions of cells.", "en", "cell"),
@@ -78,14 +78,14 @@ class HintSafety(unittest.TestCase):
         self.assertIsNone(hints.cloze("She sat quietly.", "en", "tear"))
 
     def test_gives_away(self):
-        from vocbee import hints
+        from wabeely import hints
         for tr, ans in [("raket", "racket"), ("banka", "bank"), ("panel", "panel"), ("otel", "hotel")]:
             self.assertTrue(hints.translation_gives_away(tr, ans), tr)
         for tr, ans in [("çay", "tea"), ("hücre", "cell"), ("kurul", "panel"), ("gözyaşı", "tear"), ("ceza", "penalty")]:
             self.assertFalse(hints.translation_gives_away(tr, ans), tr)
 
     def test_hint_ladder(self):
-        from vocbee import hints
+        from wabeely import hints
         order = [h[0] for h in sorted(hints.HINT_TYPES, key=lambda h: h[2])]
         self.assertEqual(order, ["definition", "translation", "cloze"])   # cloze last (user decision)
 
@@ -100,7 +100,7 @@ class FingerprintMerge(unittest.TestCase):
                 "fingerprint": [{"lang": l, "word": w} for l, w in zip(["tr", "de", "es"], words)]}
 
     def run_merge(self, groups):
-        from vocbee.stages.senses import merge_by_fingerprint, sense_fingerprint
+        from wabeely.stages.senses import merge_by_fingerprint, sense_fingerprint
         fps = [sense_fingerprint(g, self.L) for g in groups]
         kept, absorbed = merge_by_fingerprint(groups, fps, self.L, 2)
         return [k["sense_key"] for k in kept], [(a["sense_key"], a["merged_into"]) for a in absorbed]
@@ -119,7 +119,7 @@ class FingerprintMerge(unittest.TestCase):
         self.assertEqual(kept, ["a"])
 
     def test_four_languages_avoid_coincidence(self):
-        from vocbee.stages.senses import merge_by_fingerprint, sense_fingerprint
+        from wabeely.stages.senses import merge_by_fingerprint, sense_fingerprint
         L4 = ["tr", "de", "es", "fr"]
 
         def g(key, words):
@@ -135,7 +135,7 @@ class FingerprintMerge(unittest.TestCase):
     def test_native_language_must_agree(self):
         """Pilot 5: free 'available' (müsait) was merged into 'unrestricted' (özgür) because
         de/es/fr say frei/libre/libre for both. The native language must always be shared."""
-        from vocbee.stages.senses import merge_by_fingerprint, sense_fingerprint
+        from wabeely.stages.senses import merge_by_fingerprint, sense_fingerprint
         L4 = ["tr", "de", "es", "fr"]
 
         def g(key, words):
@@ -156,14 +156,14 @@ class FingerprintMerge(unittest.TestCase):
 
     def test_cap_order(self):
         """Pilot 5: right 'exactly' (A2) lost to 'suitable' (B1) at equal commonness."""
-        from vocbee.stages.senses import cap_order
+        from wabeely.stages.senses import cap_order
         rs = [{"sense_key": "suitable", "commonness": 4.0, "cefr": "B1"},
               {"sense_key": "exactly", "commonness": 4.0, "cefr": "A2"},
               {"sense_key": "correct", "commonness": 1.0, "cefr": "A1"}]
         self.assertEqual([r["sense_key"] for r in sorted(rs, key=cap_order)], ["correct", "exactly", "suitable"])
 
     def test_norm(self):
-        from vocbee.stages.senses import fp_norm
+        from wabeely.stages.senses import fp_norm
         self.assertEqual(fp_norm("die Nadel", "de"), "nadel")
         self.assertEqual(fp_norm("IŞIK", "tr"), "ışık")
         self.assertEqual(fp_norm("el banco", "es"), "banco")
@@ -181,7 +181,7 @@ class ExampleLeak(unittest.TestCase):
         self.assertEqual(checks.check_example("She saved her money at the bank.", lang="en", lemma="bank"), [])
 
     def test_hint_flags(self):
-        from vocbee import hints
+        from wabeely import hints
         self.assertTrue(hints.translation_gives_away("türbülans", "turbulence"))
         self.assertTrue(hints.translation_gives_away("inisiyatif", "initiative"))
         self.assertFalse(hints.translation_gives_away("plaka", "plate"))
@@ -250,7 +250,7 @@ class IdRegistryTest(unittest.TestCase):
         import tempfile
         from pathlib import Path
 
-        from vocbee.ids import IdRegistry
+        from wabeely.ids import IdRegistry
         path = Path(tempfile.mkdtemp()) / "ids.tsv"
         r = IdRegistry(path)
         a = r.get("sense", "en:bank:money_institution")
@@ -316,7 +316,7 @@ class Senses2bAnd2c(unittest.TestCase):
 
 class PrimaryTranslation(unittest.TestCase):
     def test_pick_primary(self):
-        from vocbee.stages.content import clean_alternatives, pick_primary
+        from wabeely.stages.content import clean_alternatives, pick_primary
         own = {"acceptable": True, "better": "own"}
         prop = {"acceptable": True, "better": "proposed"}
         eq = {"acceptable": True, "better": "equal"}
@@ -337,7 +337,7 @@ class PrimaryTranslation(unittest.TestCase):
 
     def test_shared_equivalents(self):
         """Pilot 6: an alternative is kept only if both translators proposed it."""
-        from vocbee.stages.content import shared_equivalents
+        from wabeely.stages.content import shared_equivalents
         ra = {"translation": "sinirlendirmek", "alternatives": ["kızdırmak", "rahatsız etmek"]}
         rb = {"translation": "Kızdırmak", "alternatives": ["sinirlendirmek", "canını sıkmak"]}
         self.assertEqual(shared_equivalents(ra, rb, TR), ["sinirlendirmek", "kızdırmak"])
@@ -345,7 +345,7 @@ class PrimaryTranslation(unittest.TestCase):
 
     def test_repair_translate_check(self):
         """500-word scale test: DeepSeek put the translation itself into 'better' six times in a row."""
-        from vocbee.llm.schemas import repair
+        from wabeely.llm.schemas import repair
         v = {"own": "müfettiş", "proposed": "denetçi"}
         self.assertEqual(repair("translate_check", {"acceptable": True, "better": "müfettiş", "reason": "r"}, v)["better"], "own")
         self.assertEqual(repair("translate_check", {"acceptable": True, "better": "Denetçi", "reason": "r"}, v)["better"], "proposed")
@@ -366,7 +366,7 @@ class PrimaryTranslation(unittest.TestCase):
 
     def test_arbiter_alternatives_confirmed(self):
         """Pilot 7: an arbiter-only alternative (the misspelling 'afedersin') is dropped."""
-        from vocbee.stages.content import confirmed_by_translators
+        from wabeely.stages.content import confirmed_by_translators
         ra = {"translation": "üzgün", "alternatives": ["pişman"]}
         rb = {"translation": "özür dilerim", "alternatives": ["Üzgünüm"]}
         self.assertEqual(confirmed_by_translators(["kusura bakma", "afedersin", "üzgünüm", "pişman"], ra, rb, TR),
@@ -375,7 +375,7 @@ class PrimaryTranslation(unittest.TestCase):
     def test_distinct_primaries(self):
         """Pilot 6 export: a less common sibling switches to a validated alternative when its
         primary is already taken (head 'leader': baş → yönetici); no alternative -> unchanged."""
-        from vocbee.export import distinct_primaries
+        from wabeely.export import distinct_primaries
         norm = lambda t: checks.normalize_for_compare(t, TR)  # noqa: E731
         never = lambda t: False  # noqa: E731
         entries = [(1, ["baş"]), (2, ["baş", "yönetici", "başkan"]), (3, ["yönetmek"])]
@@ -429,7 +429,7 @@ class PricingRules(unittest.TestCase):
         self.assertAlmostEqual(p.cost(Usage(input_tokens=1_000_000, cached_tokens=500_000)), 0.55)
 
     def test_openai_prompt_cache(self):
-        from vocbee.llm.providers import Pricing, Usage, parse_usage, with_prompt_cache
+        from wabeely.llm.providers import Pricing, Usage, parse_usage, with_prompt_cache
         body = {"model": "m", "messages": [{"role": "system", "content": "rules"}, {"role": "user", "content": "x"}]}
         out = with_prompt_cache(body, "explicit")
         self.assertEqual(out["prompt_cache_options"], {"mode": "explicit"})

@@ -1,4 +1,4 @@
-<!-- VocBee stage 2a, v6 (2026-10-17, decision 62). = v5 with the target language as a parameter: the fingerprint languages (config targets.<lang>.fingerprint_langs), the example word and a short note on the dictionary form come from languages/<target>.yaml → prompt. sense_key and gloss stay in English: they are the shared concept key across the five languages. A word whose source list gives no part of speech ("unknown") gets it from the model. -->
+<!-- Wabeely stage 2a, v6 (2026-10-17, decision 62). = v5 with the target language as a parameter: the fingerprint languages (config targets.<lang>.fingerprint_langs), the example word and a short note on the dictionary form come from languages/<target>.yaml → prompt. sense_key and gloss stay in English: they are the shared concept key across the five languages. A word whose source list gives no part of speech ("unknown") gets it from the model. -->
 # system
 You are a lexicographer building a vocabulary course for general adult learners of {{target_lang_name}} (CEFR A1–C1).
 You list the meanings (senses) of a written {{target_lang_name}} word that are genuinely useful for a general learner. You answer in JSON only.

@@ -1,7 +1,7 @@
 # Reviewer agent instructions (Claude Code subagents; decision 65)
 
 You are given: WORK (a folder such as review_work_tr), BATCH (such as batch_007) and RULES (a rules file).
-All paths are relative to the repo root C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database.
+All paths are relative to the repo root C:\Users\ibrahim\Desktop\projects\msi_git\wabeely\vocbee-database.
 
 You are an expert lexicographer of Turkish and English reviewing a learner's dictionary.
 

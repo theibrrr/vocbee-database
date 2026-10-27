@@ -7,9 +7,9 @@ from pathlib import Path
 
 import yaml
 
-from vocbee import db
-from vocbee.config import PROJECT_ROOT, load_config
-from vocbee.ingest import (
+from wabeely import db
+from wabeely.config import PROJECT_ROOT, load_config
+from wabeely.ingest import (
     R_ABBREVIATION,
     R_INVALID_CEFR,
     R_LEVEL_OUT_OF_SCOPE,
@@ -21,8 +21,8 @@ from vocbee.ingest import (
     normalize_headword,
     run_ingest,
 )
-from vocbee.lang import load_language
-from vocbee.sources import RawEntry
+from wabeely.lang import load_language
+from wabeely.sources import RawEntry
 
 EN = load_language("en")
 TR = load_language("tr")

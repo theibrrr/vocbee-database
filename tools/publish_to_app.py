@@ -18,7 +18,7 @@ app = Path(args[0]) if args else ROOT.parent / "vocbee-app"
 dst = app / "assets" / "db" / name
 
 if not src.exists():
-    sys.exit(f"{src} yok. Önce: " + ("python tools/add_upcoming_langs.py" if name == "content_dev.db" else "python -m vocbee export"))
+    sys.exit(f"{src} yok. Önce: " + ("python tools/add_upcoming_langs.py" if name == "content_dev.db" else "python -m wabeely export"))
 if not (app / "CLAUDE.md").exists() and not (app / "pubspec.yaml").exists():
     sys.exit(f"{app} bir vocbee-app klasörüne benzemiyor. Yolu argüman olarak ver.")
 

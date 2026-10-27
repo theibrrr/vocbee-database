@@ -11,8 +11,8 @@
 import dataclasses
 import unittest
 
-from vocbee.lang import load_language
-from vocbee.puzzle import BonusWord, Puzzle, PuzzleWord, SenseInfo, ValidationContext, validate_puzzle
+from wabeely.lang import load_language
+from wabeely.puzzle import BonusWord, Puzzle, PuzzleWord, SenseInfo, ValidationContext, validate_puzzle
 
 EN = load_language("en")
 

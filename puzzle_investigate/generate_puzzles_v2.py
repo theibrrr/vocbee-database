@@ -52,8 +52,8 @@ from generate_puzzles import (  # noqa: E402
 
 import yaml  # noqa: E402
 
-from vocbee.lang import load_language  # noqa: E402
-from vocbee.puzzle import BonusWord, Puzzle, PuzzleWord, SenseInfo, ValidationContext, validate_puzzle  # noqa: E402
+from wabeely.lang import load_language  # noqa: E402
+from wabeely.puzzle import BonusWord, Puzzle, PuzzleWord, SenseInfo, ValidationContext, validate_puzzle  # noqa: E402
 
 MAX_USES = 3              # a word appears in at most this many puzzles (grid only)
 NEIGHBOR_SHARE = 0.25     # level-wide cap on neighbour-level grid slots

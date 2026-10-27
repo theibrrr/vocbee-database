@@ -1,6 +1,6 @@
-# VocBee content review rules (Spanish target, English, Turkish and German natives)
+# Wabeely content review rules (Spanish target, English, Turkish and German natives)
 
-VocBee is a word-puzzle game for English, Turkish and German speakers learning Spanish. Each entry is ONE sense of a Spanish word:
+Wabeely is a word-puzzle game for English, Turkish and German speakers learning Spanish. Each entry is ONE sense of a Spanish word:
 - pos, CEFR level (A1–C1), puzzle use ("game" / "no-game") and, for nouns, the grammatical gender (m = el, f = la; feminine nouns that take "el", like agua, are f).
 - gloss: an internal English description of the meaning (not shown to users).
 - definition: Spanish, shown as the FIRST hint, BEFORE the learner has found the word.

@@ -10,10 +10,10 @@ import argparse, shutil, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vocbee.config import load_config
-from vocbee.llm.providers import FakeProvider, ProviderError, provider_spec
-from vocbee.stages.run import run_ai
-from vocbee import export as ex
+from wabeely.config import load_config
+from wabeely.llm.providers import FakeProvider, ProviderError, provider_spec
+from wabeely.stages.run import run_ai
+from wabeely import export as ex
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--pilot", action="store_true"); ap.add_argument("--limit", type=int)

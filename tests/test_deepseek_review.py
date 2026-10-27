@@ -10,10 +10,10 @@ import re
 import sys
 import unittest
 
-from vocbee.config import PROJECT_ROOT
-from vocbee.llm.prompts import load_prompt
-from vocbee.llm.schema import validate
-from vocbee.llm.schemas import schema_for
+from wabeely.config import PROJECT_ROOT
+from wabeely.llm.prompts import load_prompt
+from wabeely.llm.schema import validate
+from wabeely.llm.schemas import schema_for
 
 sys.path.insert(0, str(PROJECT_ROOT / "tools"))
 import deepseek_review as dr  # noqa: E402

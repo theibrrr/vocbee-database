@@ -71,7 +71,7 @@ Kapsam: content.db'ye giren her şey (kelime seçimi, seviyeler, sıklık, cinsi
   - Google Books Ngram: https://creativecommons.org/licenses/by/3.0/
 - **Zemberek:** isteğe bağlı nezaket satırı.
 - **simplemma:** bölüm 3.2.
-- **AI bildirimi:** DeepSeek koşulları ([Open Platform Terms](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), madde 8.1, yürürlük 29 Nisan 2026) son kullanıcıya içeriğin AI ile üretildiğinin açıkça söylenmesini istiyor. Mevcut "vocbee" satırı bunu söylüyor ("two independent AI models + arbiter + Claude review"). Daha açık bir cümle önerilir, örneğin: "Definitions, example sentences, translations and hints are AI-generated and were reviewed."
+- **AI bildirimi:** DeepSeek koşulları ([Open Platform Terms](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), madde 8.1, yürürlük 29 Nisan 2026) son kullanıcıya içeriğin AI ile üretildiğinin açıkça söylenmesini istiyor. Mevcut "wabeely" satırı bunu söylüyor ("two independent AI models + arbiter + Claude review"). Daha açık bir cümle önerilir, örneğin: "Definitions, example sentences, translations and hints are AI-generated and were reviewed."
 
 ## 5. Uygulama tarafı (vocbee-app; bu repodan yazılmadı)
 
