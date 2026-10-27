@@ -581,6 +581,27 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - ES tam incelemesi Claude ile yapılacak. Kurallar: `tools/review/RULES_es.md`, `RULES_translation_es.md`.
       - `tools/review/CODEX_*.md` dosyaları yalnızca tarihçe olarak duruyor.
     - Ayrıntı ve 103 kaydın tam listesi: `docs/findings/codex_de_recheck_2026-10-26.md`.
+80. **FR hedef dil ve ana dil olarak eklendi; content.db 2.3.0-dev** (2026-10-27, kullanıcı: "FR API işini yapacağız"; "Onay: FR tam çalıştırmasını --yes ile arka planda başlat").
+    - **Hazırlık (API yok):**
+      - FR yeniden ingest edildi (9 harf, karar 70): çarka uygun kelime 4.310 → 6.710. Yedek: `build/pipeline_fr.backup_before_reingest_2026-10-27.db`.
+      - DE/ES ile aynı prompt sürümleri (`prompts_fr` = `prompts_de`). Çalışılmış örnekler `languages/fr.yaml → prompt.worked_examples` altında; FR pilot listesinde olmayan kelimelerden (testli).
+    - **Pilot ($0,18):** 90 kelime → 132 anlam, uyuşma %95,2, OpenAI önbelleği %88–94. Elle kontrol 49/50.
+    - **Tam çalıştırma ($16,11):** 8.709 kelime → anlamı olan 8.559 kelime, 12.569 anlam. Uyuşma %93,9. Çağrı hatası yok.
+      - İnceleme kuyruğu 200: content 111, gender 32, translation 57. İçeriği kuyrukta olan 158 anlam export'a girmedi.
+      - `wabeely/db.py`: SQLite bekleme süresi 5 sn'den 120 sn'ye çıktı. `progress.py --watch` okurken commit kilitlenmiş ve çalıştırma durmuştu.
+    - **Mevcut hedeflere FR ana dili (aşama 3b, $9,05):** EN $2,34, TR $2,37, DE $1,94, ES $2,40. Mevcut anlam ve içeriğe dokunulmadı.
+    - **Toplam API maliyeti:** ~$25,6 (FR DB $16,54 + ana dil $9,05). Tahmin ~$25'ti.
+    - **Export:**
+      - `export.targets` içine fr eklendi (natives en, tr, de, es); diğer dört hedefin ana dillerine fr eklendi.
+      - `upcoming` boşaldı. Sürüm 2.3.0-dev: 5 hedef dil, 20 çift.
+      - FR: 8.485 kelime, 12.411 anlam, 84.991 çeviri.
+      - Eski content.db ile satır satır karşılaştırıldı: silinen ya da değişen satır yok. Eklenenlerin hepsi FR kelimeleri ya da FR ana dili satırları.
+      - Önceki dosyanın kopyası: `build/content_2.2.0-dev_before_fr.db`.
+    - **Bulmacalar:** `python -m wabeely puzzles --lang fr` → `data/puzzles/fr.json`. Toplam 3.857: A1 213, A2 794, B1 1.337, B2 1.150, C1 363. Diğer dillerin bulmacaları ve ID'leri korundu.
+    - **Kalan:**
+      - FR'nin tam Claude incelemesi, kuyruk dahil (~11 pencere). Önce `tools/review/RULES_fr.md` ve `RULES_translation_fr.md` yazılmalı.
+      - Kullanıcı `python tools/publish_to_app.py` çalıştırır.
+    - Ayrıntı: `docs/findings/fr_pilot_worked_examples_2026-10-27.md`.
 
 ## Uygulanan yorumlar
 

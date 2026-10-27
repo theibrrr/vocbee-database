@@ -24,7 +24,7 @@ OLD = {"senses_propose": "v5", "senses_vote": "v4", "content_generate": "v3", "c
        "content_arbiter": "v3", "translate": "v3", "translate_check": "v4", "translate_arbiter": "v3"}
 TARGETS = ["tr", "de", "es", "fr"]
 # decision 68: German gets worked examples (static system message > 1,024 tokens for the OpenAI prompt cache)
-WORKED = ("de", "es")   # decision 78: Spanish uses the same versions with its own worked examples
+WORKED = ("de", "es", "fr")   # decisions 78, 80: Spanish and French use the same versions with their own worked examples
 DE_NEW = {**NEW, "senses_propose": "v7", "senses_vote": "v7", "content_generate": "v5", "content_audit": "v5",
           "translate": "v5"}
 

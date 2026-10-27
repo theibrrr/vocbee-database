@@ -178,3 +178,14 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - Export temiz; yalnızca 54 anlamın Almanca karşılıkları değişti.
   - ES tam incelemesi Claude ile, kullanıcı haber verince.
 
+- **2026-10-27 (devam 23) — FR eklendi (karar 80).**
+  - Yeniden ingest (9 harf) ve FR çalışılmış örnekleri.
+  - Pilot $0,18: uyuşma %95,2, elle kontrol 49/50.
+  - Tam çalıştırma $16,11: 12.569 anlam, uyuşma %93,9.
+  - EN, TR, DE ve ES'ye FR ana dili eklendi: $9,05. Toplam ~$25,6.
+  - Export 2.3.0-dev: 20 çift; EN/TR/DE/ES satır satır aynı kaldı.
+  - FR bulmacaları: 3.857.
+  - **Kalan:**
+    1. `publish_to_app`;
+    2. Claude incelemeleri, kullanıcı haber verince: DE (Codex'in kapsamı), ES, FR;
+    3. DeepSeek raporu (önce `content_review.v3`).

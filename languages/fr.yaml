@@ -55,6 +55,234 @@ prompt:
   gender_rule: 'gender: the grammatical gender of the noun in this sense: "m" (le) or "f" (la). Empty string for every other part of speech.'
   content_example: {word: glace, sense_key: ice_cream, cefr: A1, definition: "dessert froid et sucré fait avec du lait ou des fruits",
                     example: "Les enfants mangent une glace au chocolat sur la plage.", form_used: glace, gender: f}
+  # Decision 80 (2026-10-27): worked examples as for German and Spanish (decisions 68, 78): senses_propose.v7,
+  # senses_vote.v7, content_generate.v5, content_audit.v5, translate.v5. Static system message > 1,024 tokens
+  # (OpenAI prompt cache). Words not in the FR pilot list.
+  worked_examples:
+    senses_propose:
+      - word: carte
+        pos_list: "noun (A1)"
+        why: "three clearly different meanings that other languages translate with different words → 3 senses"
+        senses:
+          - {sense_key: map_geography, pos: noun, gloss: "a drawing of a country, a town or an area",
+             fingerprint: {en: map, tr: harita, de: Landkarte, es: mapa}}
+          - {sense_key: card_small, pos: noun, gloss: "a small flat piece of stiff paper or plastic (bank card, playing card)",
+             fingerprint: {en: card, tr: kart, de: Karte, es: tarjeta}}
+          - {sense_key: menu_restaurant, pos: noun, gloss: "the list of dishes in a restaurant",
+             fingerprint: {en: menu, tr: menü, de: Speisekarte, es: carta}}
+      - word: bouteille
+        pos_list: "noun (A1)"
+        why: "one everyday meaning → 1 sense"
+        senses:
+          - {sense_key: bottle_container, pos: noun, gloss: "a container with a narrow neck for liquids",
+             fingerprint: {en: bottle, tr: şişe, de: Flasche, es: botella}}
+      - word: rapide
+        pos_list: "adjective (A1)"
+        why: "one everyday meaning; the adverb rapidement is a separate word → 1 sense"
+        senses:
+          - {sense_key: fast_quick, pos: adjective, gloss: "moving or happening at high speed",
+             fingerprint: {en: fast, tr: hızlı, de: schnell, es: rápido}}
+      - word: main
+        pos_list: "noun (A1)"
+        why: 'fixed phrases such as "donner un coup de main" or "de seconde main" are not senses of the word → 1 sense'
+        senses:
+          - {sense_key: body_part_hand, pos: noun, gloss: "the part of the body at the end of the arm",
+             fingerprint: {en: hand, tr: el, de: Hand, es: mano}}
+      - word: suis
+        pos_list: "verb (A1)"
+        why: "an inflected form, not a dictionary form → unsuitable"
+        unsuitable_reason: "Present tense of the verbs être and suivre; the dictionary forms are être and suivre."
+    senses_vote:
+      - word: carte
+        pos_list: "noun (A1)"
+        candidates: ["map_geography — a drawing of a country, a town or an area",
+                     "card_small — a small flat piece of stiff paper or plastic (bank card, playing card)",
+                     "menu_restaurant — the list of dishes in a restaurant"]
+        votes:
+          - {sense_key: map_geography, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1,
+             reason: "Core concrete meaning at the anchor level."}
+          - {sense_key: card_small, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (carte bancaire, carte postale)."}
+          - {sense_key: menu_restaurant, keep: true, cefr: A2, game_eligible: true, commonness_rank: 3,
+             reason: "Everyday restaurant meaning with its own word in other languages."}
+      - word: feuille
+        pos_list: "noun (A1)"
+        candidates: ["leaf_plant — a flat green part of a plant or tree",
+                     "sheet_paper — a single piece of paper",
+                     "form_document — a printed form to fill in"]
+        votes:
+          - {sense_key: leaf_plant, keep: true, cefr: A2, game_eligible: true, commonness_rank: 1,
+             reason: "Core concrete meaning."}
+          - {sense_key: sheet_paper, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (school, office)."}
+          - {sense_key: form_document, keep: false, cefr: B2, game_eligible: true, commonness_rank: 3,
+             reason: "Near-duplicate of the sheet of paper sense; the form itself is formulaire."}
+      - word: verre
+        pos_list: "noun (A1)"
+        candidates: ["drinking_glass — a container made of glass for drinking",
+                     "glass_material — the hard clear material used for windows and bottles",
+                     "drink_alcohol — a drink, usually alcoholic (prendre un verre)"]
+        votes:
+          - {sense_key: drinking_glass, keep: true, cefr: A1, game_eligible: true, commonness_rank: 1,
+             reason: "Core everyday meaning at the anchor level."}
+          - {sense_key: glass_material, keep: true, cefr: A2, game_eligible: true, commonness_rank: 2,
+             reason: "Common, clearly different meaning (une bouteille en verre)."}
+          - {sense_key: drink_alcohol, keep: false, cefr: B1, game_eligible: true, commonness_rank: 3,
+             reason: "Only the fixed phrase prendre un verre; it is the drinking glass sense used for its contents."}
+    content_generate:
+      - {word: bouteille, pos: noun, sense_key: bottle_container, cefr: A1, other_senses: [],
+         definition: "récipient en verre ou en plastique avec un col étroit pour les liquides",
+         example: "Tu peux m'apporter une bouteille d'eau, s'il te plaît ?", form_used: bouteille, gender: f,
+         why: "simple words for A1; the example shows a real situation instead of repeating the definition"}
+      - {word: rapide, pos: adjective, sense_key: fast_quick, cefr: A1, other_senses: [],
+         definition: "qui se déplace ou se fait en peu de temps",
+         example: "Le train pour Lyon est beaucoup plus rapide que le bus.", form_used: rapide, gender: "",
+         why: "not a noun, so the gender is an empty string"}
+      - {word: ranger, pos: verb, sense_key: tidy_up, cefr: A2, other_senses: [],
+         definition: "remettre les choses à leur place",
+         example: "Ce soir, je dois ranger ma chambre avant le dîner.", form_used: ranger, gender: "",
+         why: "a verb definition is an infinitive phrase; it avoids rangement, which shares the root"}
+      - {word: carte, pos: noun, sense_key: map_geography, cefr: A1, other_senses: [card_small, menu_restaurant],
+         definition: "dessin qui montre un pays, une ville ou une région",
+         example: "Sans carte, nous nous sommes perdus dans la forêt.", form_used: carte, gender: f,
+         why: "describes only this sense, not the bank card or the menu"}
+      - {word: clé, pos: noun, sense_key: door_key, cefr: A1, other_senses: [],
+         definition: "petit objet en métal qui sert à ouvrir et fermer une porte",
+         example: "Je ne trouve plus mes clés nulle part.", form_used: clés, gender: f,
+         why: "an inflected form (plural) is fine in the example; form_used is the exact form in the sentence; avoids porte-clés"}
+    content_audit:
+      - word: bouteille
+        pos: noun
+        sense_key: bottle_container
+        cefr: A1
+        definition: "récipient en verre ou en plastique avec un col étroit pour les liquides"
+        example: "Tu peux m'apporter une bouteille d'eau, s'il te plaît ?"
+        gender: f
+        failed: []
+        feedback: ""
+      - word: conducteur
+        pos: noun
+        sense_key: driver_person
+        cefr: A2
+        definition: "personne qui conduit une voiture"
+        example: "Le conducteur du bus a été très gentil avec nous."
+        gender: m
+        failed: [definition_avoids_lemma]
+        feedback: 'conduit is a form of conduire, the same word family as conducteur. Describe it without it, e.g. "personne dont le métier est de mener une voiture ou un bus".'
+      - word: carte
+        pos: noun
+        sense_key: map_geography
+        cefr: A1
+        definition: "dessin qui montre un pays, une ville ou une région"
+        example: "Je paie toujours avec ma carte au supermarché."
+        gender: m
+        failed: [example_matches_sense, gender_ok]
+        feedback: "The example shows the bank card sense, not the map; write a sentence about finding a place or a road. The gender of carte is f (la carte), not m."
+    translate:
+      - word: carte
+        pos: noun
+        sense_key: map_geography
+        gloss: "a drawing of a country, a town or an area"
+        cefr: A1
+        example: "Sans carte, nous nous sommes perdus dans la forêt."
+        other_senses: [card_small, menu_restaurant]
+        why: "the card and menu senses have different words in every language, so the general equivalent of this sense is right"
+        answers:
+          en: {translation: map, alternatives: []}
+          tr: {translation: harita, alternatives: []}
+          de: {translation: Landkarte, alternatives: [Karte]}
+          es: {translation: mapa, alternatives: []}
+      - word: ranger
+        pos: verb
+        sense_key: tidy_up
+        gloss: "to put things back where they belong"
+        cefr: A2
+        example: "Ce soir, je dois ranger ma chambre avant le dîner."
+        other_senses: []
+        why: "a general verb equivalent, not one narrowed to the room in the example"
+        answers:
+          en: {translation: to tidy up, alternatives: [to put away]}
+          tr: {translation: toplamak, alternatives: [düzenlemek]}
+          de: {translation: aufräumen, alternatives: []}
+          es: {translation: ordenar, alternatives: [recoger]}
+      - word: rapide
+        pos: adjective
+        sense_key: fast_quick
+        gloss: "moving or happening at high speed"
+        cefr: A1
+        example: "Le train pour Lyon est beaucoup plus rapide que le bus."
+        other_senses: []
+        why: "an adjective in its basic form"
+        answers:
+          en: {translation: fast, alternatives: [quick]}
+          tr: {translation: hızlı, alternatives: [çabuk]}
+          de: {translation: schnell, alternatives: []}
+          es: {translation: rápido, alternatives: []}
+      - word: bouteille
+        pos: noun
+        sense_key: bottle_container
+        gloss: "a container with a narrow neck for liquids"
+        cefr: A1
+        example: "Tu peux m'apporter une bouteille d'eau, s'il te plaît ?"
+        other_senses: []
+        why: "a noun without an article, in the native language's dictionary form"
+        answers:
+          en: {translation: bottle, alternatives: []}
+          tr: {translation: şişe, alternatives: []}
+          de: {translation: Flasche, alternatives: []}
+          es: {translation: botella, alternatives: []}
+      - word: chance
+        pos: noun
+        sense_key: luck_fortune
+        gloss: "good things that happen by chance"
+        cefr: A1
+        example: "Bonne chance pour ton examen de demain !"
+        other_senses: [opportunity]
+        why: "the other sense (an opportunity) has its own word in most languages, so give the word for this sense"
+        answers:
+          en: {translation: luck, alternatives: []}
+          tr: {translation: şans, alternatives: []}
+          de: {translation: Glück, alternatives: []}
+          es: {translation: suerte, alternatives: []}
+      - word: excursion
+        pos: noun
+        sense_key: day_trip
+        gloss: "a short journey for pleasure, usually for one day"
+        cefr: B1
+        example: "Dimanche, nous faisons une excursion au bord du lac."
+        other_senses: []
+        why: "an everyday word, not a description such as a short journey for fun"
+        answers:
+          en: {translation: trip, alternatives: [outing, excursion]}
+          tr: {translation: gezi, alternatives: [gezinti]}
+          de: {translation: Ausflug, alternatives: []}
+          es: {translation: excursión, alternatives: []}
+      - word: réfrigérateur
+        pos: noun
+        sense_key: refrigerator
+        gloss: "an electric cupboard that keeps food cold"
+        cefr: A2
+        example: "Le lait est dans le réfrigérateur."
+        other_senses: []
+        why: "the everyday word first, the formal one as an alternative"
+        answers:
+          en: {translation: fridge, alternatives: [refrigerator]}
+          tr: {translation: buzdolabı, alternatives: []}
+          de: {translation: Kühlschrank, alternatives: []}
+          es: {translation: nevera, alternatives: [frigorífico]}
+      - word: douillet
+        pos: adjective
+        sense_key: cosy_comfortable
+        gloss: "warm, soft and pleasant to be in"
+        cefr: B2
+        example: "Après la randonnée, on a retrouvé notre lit douillet."
+        other_senses: []
+        why: "an adjective in its basic form; the alternatives are other natural equivalents of the same sense"
+        answers:
+          en: {translation: cozy, alternatives: [comfortable]}
+          tr: {translation: rahat, alternatives: [sıcacık]}
+          de: {translation: gemütlich, alternatives: [kuschelig]}
+          es: {translation: acogedor, alternatives: [cómodo]}
 translation:
   form_note: "No article (table, not la table). Verbs in the infinitive; a pronominal verb (se laver) only when the meaning needs it."
   examples: 'washing in the sense of cleaning (example: washing dishes) → "laver", not "faire la vaisselle" (narrowed to the example''s object); peeling fruit → "éplucher", not "enlever la peau" (a description); a strap (example: around a wrist) → "sangle", not "bracelet de montre" (only one use)'

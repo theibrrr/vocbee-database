@@ -111,7 +111,7 @@ class MultiTargetE2E(unittest.TestCase):
                                "GROUP BY 1").fetchall())
         self.assertEqual(st, {"done": 3}, st)
         versions = {r[0]: r[1] for r in conn.execute("SELECT DISTINCT prompt_name, prompt_version FROM llm_calls")}
-        de = target in ("de", "es")   # decisions 68, 78: German and Spanish use the versions with worked examples
+        de = target in ("de", "es", "fr")   # decisions 68, 78, 80: German, Spanish and French use the versions with worked examples
         self.assertEqual(versions["senses_propose"], "v7" if de else "v6")
         self.assertEqual(versions["senses_vote"], "v7" if de else "v6")
         self.assertEqual(versions["content_generate"], "v5" if de else "v4")

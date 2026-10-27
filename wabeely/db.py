@@ -281,7 +281,9 @@ def connect(path: str | Path) -> sqlite3.Connection:
     path = Path(path)
     if str(path) != ":memory:":
         path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(path), check_same_thread=False)
+    # 2026-10-27: a reader (tools/progress.py --watch) on a 1.4 GB DB held its lock longer than the default 5 s
+    # and the FR run stopped with "database is locked"; writers wait up to 120 s instead.
+    conn = sqlite3.connect(str(path), check_same_thread=False, timeout=120)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     try:
