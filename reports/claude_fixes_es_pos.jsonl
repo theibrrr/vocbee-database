@@ -1,0 +1,20 @@
+{"key": "canario:canary_bird", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el canario: a bird, a noun", "source": "claude_pos_fix"}
+{"key": "canario:canary_bird", "field": "gender", "new_value": "m", "severity": "error", "reason": "el canario: a bird, a noun", "source": "claude_pos_fix"}
+{"key": "casero:landlord", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el casero (la casera): a person, a noun", "source": "claude_pos_fix"}
+{"key": "casero:landlord", "field": "gender", "new_value": "m", "severity": "error", "reason": "el casero (la casera): a person, a noun", "source": "claude_pos_fix"}
+{"key": "conductor:driver_person", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el conductor (la conductora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "conductor:driver_person", "field": "gender", "new_value": "m", "severity": "error", "reason": "el conductor (la conductora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "corresponsal:journalist_reporter", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el/la corresponsal: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "corresponsal:journalist_reporter", "field": "gender", "new_value": "m", "severity": "error", "reason": "el/la corresponsal: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "acreedor:creditor_person", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el acreedor (la acreedora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "acreedor:creditor_person", "field": "gender", "new_value": "m", "severity": "error", "reason": "el acreedor (la acreedora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "adolescente:teenage_person", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el/la adolescente: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "adolescente:teenage_person", "field": "gender", "new_value": "m", "severity": "error", "reason": "el/la adolescente: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "fundador:founder_person", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el fundador (la fundadora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "fundador:founder_person", "field": "gender", "new_value": "m", "severity": "error", "reason": "el fundador (la fundadora): a person, a noun", "source": "claude_pos_fix"}
+{"key": "gobernante:ruler_person", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el/la gobernante: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "gobernante:ruler_person", "field": "gender", "new_value": "m", "severity": "error", "reason": "el/la gobernante: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "matemático:person_mathematician", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el matemático (la matemática): a person, a noun", "source": "claude_pos_fix"}
+{"key": "matemático:person_mathematician", "field": "gender", "new_value": "m", "severity": "error", "reason": "el matemático (la matemática): a person, a noun", "source": "claude_pos_fix"}
+{"key": "antibiótico:antibiotic_drug", "field": "pos", "new_value": "noun", "severity": "error", "reason": "el antibiótico: a medicine, a noun", "source": "claude_pos_fix"}
+{"key": "antibiótico:antibiotic_drug", "field": "gender", "new_value": "m", "severity": "error", "reason": "el antibiótico: a medicine, a noun", "source": "claude_pos_fix"}

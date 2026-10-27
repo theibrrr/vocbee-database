@@ -181,6 +181,33 @@ class MultiTargetE2E(unittest.TestCase):
         self.assertEqual(tr, ["lamba", "abajur"])
         conn.close()
 
+    def test_pos_fix(self):
+        # decision 81: a noun tagged as another POS gets pos + gender in one file (gender line first on purpose)
+        from wabeely.fixes import apply_fixes
+        cfg, conn = self.run_target("de")
+        keys = {r[0]: r[1] for r in conn.execute("SELECT w.lemma, s.sense_key FROM senses s JOIN words w USING(word_id)")}
+        conn.close()
+        path = Path(cfg.path("pipeline_db")).parent / "fixes_pos.jsonl"
+        fixes = [
+            {"key": f"schlafen:{keys['schlafen']}", "field": "gender", "new_value": "n", "severity": "error", "reason": "x"},
+            {"key": f"schlafen:{keys['schlafen']}", "field": "pos", "new_value": "noun", "severity": "error", "reason": "x"},
+            {"key": f"Lampe:{keys['Lampe']}", "field": "pos", "new_value": "adjective", "severity": "error", "reason": "x"},
+            {"key": f"Tisch:{keys['Tisch']}", "field": "pos", "new_value": "nomen", "severity": "error", "reason": "x"},
+        ]
+        path.write_text("\n".join(json.dumps(f, ensure_ascii=False) for f in fixes) + "\n", encoding="utf-8")
+        st = apply_fixes(cfg, path)
+        self.assertEqual((st["applied"], st["rejected"]), (3, 1))        # unknown POS is refused
+        conn = db.connect(cfg.path("pipeline_db"))
+        rows = {r[0]: (r[1], r[2]) for r in conn.execute(
+            "SELECT w.lemma, s.pos, s.grammar FROM senses s JOIN words w USING(word_id)")}
+        self.assertEqual((rows["schlafen"][0], json.loads(rows["schlafen"][1])), ("noun", {"gender": "n"}))
+        self.assertEqual(rows["Lampe"], ("adjective", None))           # no longer a noun: the gender goes
+        self.assertEqual(conn.execute("SELECT COUNT(*) FROM manual_fixes WHERE field='pos' AND status='applied'")
+                         .fetchone()[0], 2)
+        conn.close()
+        st = apply_fixes(cfg, path)                                    # after run --redo: the same file again
+        self.assertEqual((st["applied"], st["skipped"]), (0, 3))
+
 
 if __name__ == "__main__":
     unittest.main()

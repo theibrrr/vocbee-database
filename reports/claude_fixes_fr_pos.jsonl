@@ -1,0 +1,4 @@
+{"key": "comptable:accountant", "field": "pos", "new_value": "noun", "severity": "error", "reason": "le/la comptable: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "comptable:accountant", "field": "gender", "new_value": "m", "severity": "error", "reason": "le/la comptable: common-gender noun; masculine citation form (decision 81)", "source": "claude_pos_fix"}
+{"key": "générateur:device_generator", "field": "pos", "new_value": "noun", "severity": "error", "reason": "le générateur: a machine, a noun", "source": "claude_pos_fix"}
+{"key": "générateur:device_generator", "field": "gender", "new_value": "m", "severity": "error", "reason": "le générateur: a machine, a noun", "source": "claude_pos_fix"}

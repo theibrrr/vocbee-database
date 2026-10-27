@@ -189,3 +189,11 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     1. `publish_to_app`;
     2. Claude incelemeleri, kullanıcı haber verince: DE (Codex'in kapsamı), ES, FR;
     3. DeepSeek raporu (önce `content_review.v3`).
+
+- **2026-10-27 (devam 24) — ES/FR'de sıfat olarak işaretli isimler düzeltildi (karar 81, API yok).**
+  - apply-fixes'e `pos` alanı eklendi. Önce uygulanıyor; isim olmayan bir POS'a geçen anlamın cinsiyeti siliniyor. Testi var.
+  - 12 anlam `noun` oldu ve cinsiyeti `m`: ES 10, FR 2. İki cinsli isimlerde de `m` (temel madde biçimi).
+  - Export diff: yalnızca bu 12 `senses` satırı değişti. Bulmacalarda atlanan 0; integrity ve foreign_key temiz. Testler 167/167.
+  - **Kalan:**
+    1. `publish_to_app`;
+    2. ES/FR incelemelerinde iki cinsli isimlerin cinsiyetini `m`'ye çekmek (artista, estudiante… şu an `f`).

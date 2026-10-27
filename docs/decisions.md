@@ -602,6 +602,27 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - FR'nin tam Claude incelemesi, kuyruk dahil (~11 pencere). Önce `tools/review/RULES_fr.md` ve `RULES_translation_fr.md` yazılmalı.
       - Kullanıcı `python tools/publish_to_app.py` çalıştırır.
     - Ayrıntı: `docs/findings/fr_pilot_worked_examples_2026-10-27.md`.
+81. **ES/FR'de sıfat olarak işaretli isimler düzeltildi; apply-fixes'e `pos` alanı** (2026-10-27, kullanıcı: "İLK İŞ: ES ve FR'de sıfat olarak işaretli isimlerin POS ve cinsiyet düzeltmesi"; iki cinsli isimler için "sen dilbilimci gözüyle karar vereceksin").
+    - **apply-fixes `pos`:**
+      - Değer `COMMON_POS` içinden olmalı (`unknown` hariç). Mevcut tanım yeni POS'un tanım kalıbından (`check_definition_form`) geçmeli.
+      - Dosyadaki `pos` düzeltmeleri önce uygulanır. Böylece aynı dosyadaki `gender` düzeltmesi, isme dönen anlamda kabul edilir.
+      - İsim olmayan bir POS'a geçen anlamın `grammar` alanı (cinsiyet) silinir.
+      - Değişiklik `manual_fixes`'e yazılır; dosya `run --redo` sonrası tekrar uygulanabilir (kural 7).
+    - **Düzeltmeler** (`source: claude_pos_fix`): `pos → noun` ve cinsiyet, toplam 24 satır.
+      - `reports/claude_fixes_es_pos.jsonl`, 10 anlam: canario, casero (landlord), conductor, corresponsal, acreedor, adolescente, fundador, gobernante, matemático (person), antibiótico. Codex'in 4 bulgusu, Claude sorgusunun 5 bulgusu ve yeni taramadan antibiótico.
+      - `reports/claude_fixes_fr_pos.jsonl`, 2 anlam: comptable (accountant), générateur (device).
+      - Hepsi `m`.
+    - **İki cinsli isimler** (el/la adolescente, gobernante, corresponsal; le/la comptable): `m` yazılır.
+      - Gerekçe: sözlüklerde temel madde biçimi eril. Şema yalnızca m/f taşıyor; yeni bir `mf` değeri uygulamada değişiklik gerektirirdi.
+      - Mevcut veride bu tür isimler tutarsız (ES artista, estudiante, cantante `f`; turista `m`). Bu tutarsızlık ES/FR incelemelerinde aynı kuralla düzeltilecek.
+    - **Tarama:** Sıfat anlamların tanımının ilk kelimesine bakıldı. Kalanlar POS hatası değil:
+      - Tanımı sıfat gibi yazılmış anlamlar (adicto, ahorcado, polaire "fait d'un tissu…").
+      - Belirleyiciler (cualquier, otro, plusieurs, quel).
+      - DE'de sorun bulunmadı.
+    - **Etki:** ES/FR'de `verb_strip_suffixes` yok; `word_play` bütün POS'ları çarka koyar. Bu yüzden game_eligible ve play_form değişmedi. Cinsiyet ipucu yok; hints değişmedi.
+    - **Export:** Eski dosya `build/content_before_pos_fix.db` ile satır satır karşılaştırıldı.
+      - Yalnızca bu 12 anlamın `senses` satırı değişti (pos ve grammar); `meta.built_at` dışında başka fark yok.
+      - Bulmacalarda atlanan 0, integrity=ok, foreign_key_check=0, yeni ID 0.
 
 ## Uygulanan yorumlar
 
