@@ -672,6 +672,27 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **ES pilotunun ilk sonucu** (v3): `docs/findings/azure_es_pilot_2026-10-28.md`.
     - **Tam ES tahmini** (flex, pilotun gerçek maliyetinden): ~$20 (aralık $18–28). Claude son kontrolü ~3.000 öneri ve %5 denetim, ~1–1,5 pencere. Tam çalıştırma kullanıcının nihai onayıyla.
     - **Azure toplam harcama:** $9,25.
+85. **ES ve FR gece planı (A), FR kuralları, gece betiği** (2026-10-28, kullanıcı: "A olsun. Acelemiz yok ama kalite çok önemli. Sen commit edebilirsin ama dikkatli olacaksın").
+    - **Sıra; her adım bir öncekinin bitmesini bekler:**
+      1. FR pilotu;
+      2. ES tam çalıştırma (Sol);
+      3. Claude'un ES son kontrolü (Sol'un kabul ettikleri + %5 rastgele denetim);
+      4. FR tam çalıştırma (Sol);
+      5. Claude'un FR son kontrolü.
+      - Claude son kontrolden sonra dikkatle uygular: yedek, `apply-fixes`, `export`, satır satır fark, bulmacalar, testler, commit. Push yok.
+    - **Bildirimler** yalnızca önemli anlarda: ES bitti, FR başladı, son kontrol sonuçları, sorunlar.
+    - **`tools/review/azure_night.py`:**
+      - Bir dilin bütün setleri için inceleme ve doğrulama; ikişer set yan yana.
+      - Hata veren partiler 3 tura kadar yeniden gönderilir; biten partiler önbellekten okunur, ödenmez.
+      - Her turdan önce maliyet sınırı kontrol edilir (ES $35, FR $40). Durum `WORK/status.txt`'e yazılır.
+      - Önbellekli ES pilotunun kopyasıyla denendi: $0, çıktılar birebir aynı.
+    - **`RULES_fr.md`, `RULES_translation_fr.md`:** `RULES_es.md` yapısında. İki cinsli isimler `m` (karar 81). Fransızcadaki yanıltıcı benzerler (actuel, librairie, éventuellement).
+    - **FR pilotu** (`docs/findings/azure_fr_pilot_2026-10-28.md`):
+      - FR anlamlarında %18, X→FR'de %3,5 öneri; isabet yüksek.
+      - même (sözcük türü), funèbre `traurig`, chanceux `glücklich` ve tanımlarda aynı kökten kelime (raviver `vif`, découpage `couper`) yakalandı.
+      - $0,16.
+    - **Tahminler (flex):** ES ~$20 (37.423 karşılık + 13.300 anlam, 2.064 parti), FR ~$22 (50.723 + 12.411, 2.569 parti). Partiler `review_work_azure_es/` ve `review_work_azure_fr/` altında kurulu.
+    - **Kapsam dışı (sonraya):** ES kuyruğundaki 84 ve FR kuyruğundaki 158 anlam.
 
 ## Uygulanan yorumlar
 
