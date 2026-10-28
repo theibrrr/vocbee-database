@@ -641,6 +641,22 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Tahmin:** DE + ES + FR, flex ~$28 (aralık $20–43), standart ~$56. Bütçe: Azure'da $200.
     - **Testlere harcanan:** $4,91.
     - **Not:** Claude ajanlarıyla tam inceleme (22,5 pencere) yerine Claude'un payı ~2–3 pencere.
+83. **DE karşılıklarının kalan kısmı Sol ile incelendi, Claude son kontrolü yaptı** (2026-10-28, kullanıcı: "commit et ve DE'yi flex ile başlatmayı dene … DE bitince sen DE'de gereken last review/fix yapacaksın").
+    - **Kapsam:** Codex'in kapsamı (karar 77, 79). EN-DE 8.945 ve TR-DE 8.932 anlam; 725 parti × 25; güncel content.db'den. Klasör `review_work_azure_de/` (git dışında).
+    - **Sol (flex, v3 + v3 doğrulama):**
+      - İnceleme 473 öneri (%2,6), doğrulama 395'ini kabul etti.
+      - Maliyet $3,94; çağrı hatası yok.
+      - Flex sık sık 429 verdi (toplam ~450 tekrar), ama hepsi geçti. Sistem mesajı önbellekten okundu.
+    - **Claude son kontrolü:**
+      - Kabul edilen 395 önerinin 66'sı veto edildi (`review_work_azure_de/{en,tr}/claude_veto.txt`), 5'i düzeltildi.
+      - Veto nedenleri: örnek cümleye uyan karşılığın silinmesi (set `decken`, şurup `Hustensaft`, batarya `Akku`, specialist `Facharzt`), tanımlayıcı ifade (`nicht spezialisiert`, `mit Abschluss`), zevk değişikliği, karar 79'da verilmiş değerin bozulması (tire, service, transitional).
+      - Sol'un doğrulayıcısı zevk değişikliklerine fazla izin veriyor (~%17 veto). ES/FR'de de bu son kontrol gerekli.
+      - %5 rastgele denetim: Sol'un işaretlemediği 894 kayıtta kaba anlam hatası 0, küçük kayma 3 (box `Kiste`, remove `entlassen`, hepsi `alles`).
+    - **Uygulama:** `reports/claude_fixes_en_trans_de_azure.jsonl` (184) ve `reports/claude_fixes_tr_trans_de_azure.jsonl` (145; biri zaten aynıydı). Kontrolden geçemeyen 0.
+      - Örnek düzeltmeler: kaçak `Flüchtling` → `Flüchtiger`, moor `Moor` → `Heide`, met `Gezeiten` → `Flut`, don `Frost` → `Reif`, meanwhile `währenddessen` → `hingegen`, dusty (renk) `staubig` → `gedämpft`; yanlış anlamlı alternatifler silindi (korozyon `Rost`, nomad `Wanderer`).
+      - Yedekler: `build/pipeline_{v2,tr}.backup_before_de_azure_2026-10-28.db`, `build/content_before_de_azure_2026-10-28.db`.
+    - **Export:** Yalnızca EN'de 184 ve TR'de 144 anlamın Almanca karşılıkları değişti; bunların 83'ünde Almanca ipucu da değişti. Başka tablo yok (`meta` hariç). Bulmacalarda atlanan 0, integrity=ok, yeni ID 0.
+    - **Azure toplam harcama** (testler dahil): $8,86.
 
 ## Uygulanan yorumlar
 

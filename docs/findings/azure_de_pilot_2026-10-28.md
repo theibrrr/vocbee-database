@@ -190,3 +190,18 @@ Bütün satırlarda eski kurallar kullanıldı, yama kuralları yok.
 - **Öneri:** Sol medium, flex açıksa flex. Önce:
   1. `RULES_translation_de.md`'ye birleşik ön ek kuralını (karar 79) ve ünlem yazımı kuralını ekle; aynı 103 kayıtla tekrar ölç (~$0,12).
   2. Önbelleğin neden çalışmadığına bak.
+
+## DE tam çalıştırması (karar 83)
+
+| | EN-DE | TR-DE | Toplam |
+|---|---|---|---|
+| Kayıt / parti | 8.945 / 364 | 8.932 / 361 | 17.877 / 725 |
+| Sol önerisi | 259 | 214 | 473 (%2,6) |
+| Sol doğrulaması kabul | 214 | 181 | 395 |
+| Claude veto / düzeltme | 30 / 5 | 36 / 0 | 66 / 5 |
+| Uygulanan | 184 | 144 (+1 zaten aynı) | 328 |
+
+- Maliyet $3,94 (flex). Tahmin $2,8'di: flex'teki tekrarlar ücretsiz, fark doğrulama çağrılarından.
+- Flex: ~450 kez 429 (`no_capacity` ve dakikalık token sınırı). Bekleyip tekrar denemek yetti; birkaç parti 15 dk zaman aşımına kadar bekledi.
+- Sol'un doğrulayıcısı, örnek cümleye uyan bir karşılığı "genel anlam" adına silen önerileri sık kabul etti (decken, Hustensaft, Akku, Facharzt, Fahrplan). ES/FR'de Claude'un son kontrolü bu yüzden şart.
+- %5 rastgele denetim (894 kayıt, Sol'un işaretlemedikleri): kaba anlam hatası 0, küçük kayma 3.

@@ -197,3 +197,14 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - **Kalan:**
     1. `publish_to_app`;
     2. ES/FR incelemelerinde iki cinsli isimlerin cinsiyetini `m`'ye çekmek (artista, estudiante… şu an `f`).
+
+- **2026-10-28 (devam 25) — Azure GPT-6.1 Sol ile inceleme; DE kalan kısmı bitti (karar 82–83).**
+  - Sol ile Astra karşılaştırıldı; Sol medium, v3 (anlam önce) + v3 doğrulama seçildi. Bulgu: `docs/findings/azure_de_pilot_2026-10-28.md`.
+  - DE (Codex'in kapsamı, 17.877) Sol ile flex'te incelendi: $3,94.
+  - Claude son kontrolü: 66 veto, 5 düzeltme. %5 denetimde kaba anlam hatası 0.
+  - 328 anlamın Almanca karşılığı düzeldi. Export temiz.
+  - Azure toplam: $8,86.
+  - **Kalan:**
+    1. `publish_to_app`;
+    2. ES incelemesi (Sol): önce anlam incelemesi için küçük pilot, sonra karşılıklar ve anlamlar;
+    3. FR (önce `RULES_fr.md`, `RULES_translation_fr.md`).
