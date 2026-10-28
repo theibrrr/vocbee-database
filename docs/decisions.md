@@ -657,6 +657,21 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Yedekler: `build/pipeline_{v2,tr}.backup_before_de_azure_2026-10-28.db`, `build/content_before_de_azure_2026-10-28.db`.
     - **Export:** Yalnızca EN'de 184 ve TR'de 144 anlamın Almanca karşılıkları değişti; bunların 83'ünde Almanca ipucu da değişti. Başka tablo yok (`meta` hariç). Bulmacalarda atlanan 0, integrity=ok, yeni ID 0.
     - **Azure toplam harcama** (testler dahil): $8,86.
+84. **Talimat v4 ve ES cinsiyet kuralı; ES pilotu** (2026-10-28, kullanıcı: "Yes, improve first").
+    - **v4 = v3 + iki genel ilke** (`azure_review.py → INSTRUCTIONS_V4`, varsayılan):
+      - Örnek cümle bu anlamın gerçek bir kullanımıdır; ona uyan doğru bir karşılık "daha genel" bir kelime için silinmez ya da birincillikten düşürülmez. Genel kelime de doğruysa alternatif olur.
+      - Ana dilde ilk, gündelik anlamı başka olan ve öğreniciyi yanıltan bir karşılık hatadır (Almanca `Gift` zehir demek, hediye değil).
+      - Örnekler test setlerinde olmayan kelimelerden.
+      - Kaynak: DE ve ES pilotundaki vetoların en sık kalıbı (decken, Hustensaft, Facharzt, food poisoning) ve ES pilotunda kaçan creyente `Gläubiger` (Almancada önce "alacaklı").
+    - **`RULES_es.md`:** iki cinsli isimler `m` (karar 81). Örnekler ES pilotunda olmayan kelimelerden.
+    - **Ölçüm:**
+      - DE 103 etiketli kayıt, v4 + v4 doğrulama: anlam hatası 14/25 (v3 ile aynı), gerçek yanlış alarm 1 → 0.
+      - ES pilotu (148 anlam + 200 karşılık): creyente ve artista'nın cinsiyeti yakalandı; intoxicación'ın `food poisoning`'i artık silinmiyor.
+      - Yeni bulgular: sufrir TR `çekmek` → `acı çekmek`, `uğramak` → `maruz kalmak`, cobro alternatifi `payment` silindi.
+      - Kaçanlar: barón `Machtgröße`, piscina `Schwimmbad`.
+    - **ES pilotunun ilk sonucu** (v3): `docs/findings/azure_es_pilot_2026-10-28.md`.
+    - **Tam ES tahmini** (flex, pilotun gerçek maliyetinden): ~$20 (aralık $18–28). Claude son kontrolü ~3.000 öneri ve %5 denetim, ~1–1,5 pencere. Tam çalıştırma kullanıcının nihai onayıyla.
+    - **Azure toplam harcama:** $9,25.
 
 ## Uygulanan yorumlar
 

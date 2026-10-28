@@ -33,6 +33,8 @@ The app teaches general, pan-Hispanic Spanish. Words and meanings that are stand
 3. Gender (field gender; new_value m or f)
    - Nouns only. Must be the correct gender of the noun in this sense (el orden "order, sequence" / la orden "command"; el capital "money" / la capital "city").
    - Feminine nouns that take "el" in the singular because of a stressed a- (el agua, el águila, el hacha) are f.
+   - A noun with one form for both sexes (el/la estudiante, el/la cantante, el/la periodista, el/la adolescente) is m,
+     the base form a dictionary gives first (decision 81). The example may still use "la".
 4. Definition (field definition)
    - Spanish. Describes exactly this sense, in simple Spanish suited to the level, at most 15 words, no full stop at the end.
    - Starts with a lower-case letter. A verb definition is an infinitive phrase that starts with the infinitive ("quitar la suciedad con agua"), not a full sentence.

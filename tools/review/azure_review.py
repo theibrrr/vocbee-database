@@ -133,7 +133,20 @@ How to check each entry:
 
 """ + "The rules below say" + INSTRUCTIONS_V2.split("The rules below say")[1]
 
-INSTRUCTIONS_BY_VERSION = {"v1": INSTRUCTIONS, "v2": INSTRUCTIONS_V2, "v3": INSTRUCTIONS_V3}
+# v4 (2026-10-28, decision 84): v3 plus two general principles from Claude's last review of DE and the ES pilot:
+# correct translations that fit the example were removed for a "more general" word (decken, Hustensaft, Facharzt,
+# food poisoning), and a translation whose first meaning is something else was missed. Examples are not in the test sets.
+INSTRUCTIONS_V4 = INSTRUCTIONS_V3.replace("""   - is offensive or outdated where a neutral everyday word exists.
+""", """   - is offensive or outdated where a neutral everyday word exists;
+   - is a word whose first, everyday meaning in the native language is something else, so a learner would misread it
+     (German "Gift" means poison, not present; Spanish "embarazada" means pregnant, not embarrassed), even if a
+     dictionary also lists this sense for it.
+""").replace("""4. Never report:""", """4. The example sentence is a real use of this sense. Never remove or demote a correct translation that fits the
+   example in favour of a more general word; if the general word is also right, add it as an alternative instead.
+5. Never report:""")
+assert INSTRUCTIONS_V4 != INSTRUCTIONS_V3 and "Gift" in INSTRUCTIONS_V4 and "5. Never report" in INSTRUCTIONS_V4
+
+INSTRUCTIONS_BY_VERSION = {"v1": INSTRUCTIONS, "v2": INSTRUCTIONS_V2, "v3": INSTRUCTIONS_V3, "v4": INSTRUCTIONS_V4}
 
 SCHEMA = {
     "type": "object",
@@ -172,7 +185,7 @@ a short English reason.
 RULES
 =====
 """
-VERIFY_BY_VERSION = {v: INSTRUCTIONS_BY_VERSION[v].split("The rules below say")[0] + VERIFY_TASK for v in ("v2", "v3")}
+VERIFY_BY_VERSION = {v: INSTRUCTIONS_BY_VERSION[v].split("The rules below say")[0] + VERIFY_TASK for v in ("v2", "v3", "v4")}
 
 VERIFY_SCHEMA = {
     "type": "object",
@@ -422,7 +435,7 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--max-output", type=int, default=32000)
     ap.add_argument("--batches", default="", help="comma-separated batch names (default: all)")
-    ap.add_argument("--instructions", default="v3", choices=sorted(INSTRUCTIONS_BY_VERSION))
+    ap.add_argument("--instructions", default="v4", choices=sorted(INSTRUCTIONS_BY_VERSION))
     ap.add_argument("--tag", default="", help="suffix of the results folder, e.g. _v2")
     ap.add_argument("--verify", metavar="RESULTS_DIR", help="verify the proposals in WORK/RESULTS_DIR instead of reviewing "
                     "(with --instructions v2 or v3)")
