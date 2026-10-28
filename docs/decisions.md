@@ -623,6 +623,24 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Export:** Eski dosya `build/content_before_pos_fix.db` ile satır satır karşılaştırıldı.
       - Yalnızca bu 12 anlamın `senses` satırı değişti (pos ve grammar); `meta.built_at` dışında başka fark yok.
       - Bulmacalarda atlanan 0, integrity=ok, foreign_key_check=0, yeni ID 0.
+82. **DE, ES ve FR incelemeleri Azure GPT-6.1 Sol ile, son kontrol Claude'da** (2026-10-28, kullanıcı: "Eğer memnun kalırsak DE ES FR review'lerini bu azure ile yapacağız"; "Stratejimiz belli. DE bitince sen DE'de gereken last review/fix yapacaksın").
+    - **Araç:** `tools/review/azure_review.py`. Azure AI Foundry, Responses API.
+      - Ayarlar `config.yaml → azure_review`; uç nokta ve anahtar `.env`'de.
+      - Varsayılan katman flex: standart fiyatın yarısı, kapasite yoksa 429.
+      - Her çağrı `build/azure_review.db`'ye yazılır; aynı istek iki kez ödenmez.
+      - `prompt_cache_key` ve ilk partinin tek başına gönderilmesiyle sistem mesajı önbellekten okunur.
+    - **Yöntem:** Sol medium, talimat v3 (anlam önce; biçim ikincil; sıra, büyük harf ve zevk yok), parti başına 25 kayıt.
+      - Ardından yalnızca önerilere v3 doğrulama (`--verify`).
+      - Kural dosyaları mevcut `tools/review/RULES_*.md`; yama kuralı eklenmez.
+    - **Son kontrol (Claude):** Sol'un kabul edilen önerileri ve %5 rastgele denetim; gerekirse riskli kısım.
+    - **Gerekçe** (`docs/findings/azure_de_pilot_2026-10-28.md`):
+      - 200 rastgele anlam ve karar 79'un 103 etiketli kaydı üzerinde Sol ile Astra karşılaştırıldı; Astra üstün değil, 4,5–6 kat pahalı.
+      - v3 + v3 doğrulama: 25 anlam hatasından 14'ünü yakaladı, 39 doğru kayıtta 1 yanlış alarm verdi.
+      - Birincil karşılıktaki ince anlam kaymalarında tavan ~%40–50. Bu yüzden Claude denetimi kalıyor.
+      - Codex'e göre (karar 79, isabet ~%48) belirgin biçimde iyi.
+    - **Tahmin:** DE + ES + FR, flex ~$28 (aralık $20–43), standart ~$56. Bütçe: Azure'da $200.
+    - **Testlere harcanan:** $4,91.
+    - **Not:** Claude ajanlarıyla tam inceleme (22,5 pencere) yerine Claude'un payı ~2–3 pencere.
 
 ## Uygulanan yorumlar
 

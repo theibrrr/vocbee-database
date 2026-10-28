@@ -189,6 +189,23 @@ providers:
       max_tokens: 32000
     timeout_s: 900
 
+# 2026-10-28: Azure AI Foundry ile inceleme denemesi (tools/review/azure_review.py). Uç nokta ve anahtar .env'de
+# (<ad>_endpoint, <ad>_key; tam Responses API adresi). Fiyat: standart, 1M token başına (üçüncü taraf listeler,
+# 2026-10-28; Azure faturasıyla doğrulanacak). Astra'nın önbellekli girdi fiyatı bulunamadı: girdinin %10'u varsayıldı.
+azure_review:
+  service_tier: flex                  # --tier ile değişir; flex yavaş olabilir, 429 no_capacity dönebilir (2026-10-28: 16 dk kapalı)
+  flex_discount: 0.5                  # flex = standart fiyatın yarısı
+  timeout_s: 900
+  models:
+    sol:
+      env: gpt_6_1_sol
+      model: gpt-6.1-sol
+      pricing: {input: 2.00, cached_input: 0.10, output: 10.00}
+    astra:
+      env: gpt_6_astra
+      model: gpt-6-astra
+      pricing: {input: 10.00, cached_input: 1.00, output: 50.00}
+
 pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
 merge_role: openai                    # belirsiz sense birleştirmede tek çağrı
 
