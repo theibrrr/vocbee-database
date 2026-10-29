@@ -51,6 +51,21 @@ class NativePilot(unittest.TestCase):
         self.assertEqual(tot["output"], 3 * 4 * np_.EST_OUT_PER_NATIVE + 2 * np_.EST_REASONING["low"])
         self.assertGreater(cost, 0)
 
+    def test_choose_records(self):
+        """Decision 95: the base text unless it fails or is flagged; a passing second opinion replaces it; flags stay."""
+        def rec(text, problems=(), flag="", reason=""):
+            return {"key": "k", "lang": "tr", "out": {"definition": text, "reason": reason}, "problems": list(problems),
+                    "flag": flag}
+        base = {"ok": rec("a"), "bad": rec("b", ["x"]), "flagged": rec("c", flag="ambiguous", reason="primary?"),
+                "lost": rec("d", ["x"])}
+        second = {"bad": rec("b2"), "flagged": rec("c2"), "lost": rec("d2", ["y"])}
+        got = np_.choose_records(base, [second])
+        self.assertEqual(got["ok"]["out"]["definition"], "a")
+        self.assertEqual((got["bad"]["out"]["definition"], got["bad"]["flag"]), ("b2", ""))
+        self.assertEqual((got["flagged"]["out"]["definition"], got["flagged"]["flag"], got["flagged"]["reason"]),
+                         ("c2", "ambiguous", "primary?"))          # Claude still reads it
+        self.assertNotIn("lost", got)                               # fails everywhere: not written
+
 
 if __name__ == "__main__":
     unittest.main()

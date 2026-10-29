@@ -859,6 +859,16 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Önce ücretsiz iki iş: `native_pilot.py`'ye tüm anlamlar kipi ve sonuçları pipeline DB'lerine `native.record` ile yazan içe aktarma.
       - Tam koşu kullanıcının nihai onayıyla.
 
+95. **Ana dil tam koşusu için araç: tüm anlamlar, ikinci görüş, içe aktarma** (2026-10-29, kullanıcı: "Evet yaz"; "Full run sonunda verisetine anadilde definition ve anadilde example cümle eklenecek doğru mu? Her dil için fulli").
+    - **Kapsam:** 5 hedef dilin her anlamı, hedef dil dışındaki 4 ana dilde birer tanım ve örnek: 62.926 anlam × 4 = 251.704 kayıt, 20 çiftin hepsi. Kontrolden geçemeyen ya da işaretli kalan kayıtlar Claude düzeltene kadar yayımlanmaz; yayın öncesi export özetinde eksik / eskimiş / işaretli 0 olmalı.
+    - **`native_pilot.py`:**
+      - `select --all`: tüm anlamlar (örnek kelimeler dahil), parti başına 20 anlam, kelimenin anlamları yan yana → 3.149 parti (`native_work/full/`, git dışında).
+      - `run --second-from <sonuç>`: yalnız o koşunun işaretli/sorunlu kayıtları, başka modelle.
+      - `run --max-cost`: sınıra gelince yeni çağrı gönderilmez.
+      - `import <temel> <ikinci>… --yes`: kontroller içe aktarmada güncel haliyle yeniden çalışır. Temel kayıt geçiyorsa ve işaretsizse o yazılır; değilse geçen ilk ikinci görüş. İşaretler korunur (Claude okur). Hiçbir yerde geçemeyen kayıt yazılmaz. `select`'ten sonra kaynağı değişen kayıt (parmak izi farkı) yazılmaz. Yazım `wabeely.native.record` ile.
+    - **Tahmin** (`--estimate-only`, formül cömert): Luna medium flex ~$8,4 (tekrar dahil ~$9,6); pilottan ölçekle ~$7. Sol flex formülle ~$167, pilottan ölçekle ~$93. Luna ikinci görüş için Sol: işaretli/sorunlu ~%1 → ~$1–2. Süre: 6 paralel çağrıyla ~3,5–4 saat.
+    - **Sıra:** Luna tam koşu → Sol ikinci görüş → DB yedekleri → `import` → `export` → Claude son kontrolü (işaretliler + %2 rastgele, çiftlere eşit) → `apply-fixes` → `export` (eksik/eskimiş/işaretli 0) → `publish_to_app` (uygulamada HintType hazır olunca).
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

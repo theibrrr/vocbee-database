@@ -4,6 +4,10 @@
     python tools/native_pilot.py run native_work/pilot --model sol --effort medium --estimate-only
     python tools/native_pilot.py run native_work/pilot --model luna --effort medium --yes
     python tools/native_pilot.py report native_work/pilot
+    python tools/native_pilot.py select native_work/full --all                       # decision 95: every sense
+    python tools/native_pilot.py run native_work/full --model luna --effort medium --yes --max-cost 15 --workers 6
+    python tools/native_pilot.py run native_work/full --model sol --effort medium --second-from results_luna_medium_v3 --yes
+    python tools/native_pilot.py import native_work/full results_luna_medium_v3 results_sol_medium_v3_second --yes
 
 select  N random words per target (one random sense each) from the pipeline DBs: content done, active word, every
         native equivalent present; the worked-example words of prompts/native_content.v1.md are left out.
@@ -12,6 +16,14 @@ run     Azure Responses API through tools/review/azure_review.py (flex, prompt c
         request already answered is not paid again). Every answer goes through the free checks of wabeely/native.py;
         records that fail are sent back once with their problems. Results: WORK/results_<model>_<effort>/.
         Nothing is written to the pipeline DBs.
+        --second-from RESULTS: only the flagged or failing records of that run (a second model's opinion).
+        --max-cost stops sending new calls once the run has spent that much.
+import  Writes the results into the pipeline DBs (wabeely.native.record: definitions / examples lang=<native>,
+        native_content with the source fingerprint and the flag). The first results folder is the base; a later one
+        replaces a record that failed the checks or was flagged, when its own record passes. A record no folder
+        passes is not written (it stays "missing" in the export summary); a record whose source changed since
+        `select` is not written either. Flagged records are written with their flag, so export leaves them out
+        until Claude accepts or fixes them (apply-fixes native_ok_<lang> / definition_<lang> / example_<lang>).
 report  Per model: check failures, flags, cost; WORK/review/<target>.md for Claude's review: every flagged or failing
         record of any model plus the same random --sample share of the rest, all models side by side.
         If WORK/claude_verdicts.jsonl exists, error rates per model are counted from it.
@@ -83,7 +95,7 @@ def entry_text(it: dict) -> str:
     return "\n".join(lines)
 
 
-def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
+def select(cfg, work: Path, per_lang: int, seed: int, size: int, all_senses: bool = False) -> None:
     rnd = random.Random(seed)
     items: dict[str, dict] = {}
     (work / "batches").mkdir(parents=True, exist_ok=True)
@@ -106,15 +118,21 @@ def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
         siblings: dict[int, list] = {}
         for r in rows:
             siblings.setdefault(r["word_id"], []).append(r)
-            if r["cefr"] not in levels or not r["definition"] or not r["example"] or (target, r["lemma"]) in EXCLUDE:
+            if r["cefr"] not in levels or not r["definition"] or not r["example"]:
+                continue
+            if not all_senses and (target, r["lemma"]) in EXCLUDE:
                 continue
             trs = {n: native.native_translations(c, r["sense_id"], n) for n in natives}
-            if all(trs.values()):
+            if all_senses:
+                trs = {n: v for n, v in trs.items() if v}   # every native that has an equivalent
+            if (all_senses and trs) or all(trs.values()):
                 by_word.setdefault(r["word_id"], []).append((r, trs))
         words = sorted(by_word)
         picked = []
-        for wid in rnd.sample(words, min(per_lang, len(words))):
-            r, trs = rnd.choice(by_word[wid])
+        chosen = ([x for wid in words for x in by_word[wid]] if all_senses
+                  else [rnd.choice(by_word[wid]) for wid in rnd.sample(words, min(per_lang, len(words)))])
+        for r, trs in chosen:
+            wid = r["word_id"]
             key = f"{target}/{r['lemma']}:{r['sense_key']}"
             others = [f"{o['sense_key']} — {o['gloss_en']}" for o in siblings.get(wid, []) if o["sense_id"] != r["sense_id"]]
             items[key] = dict(target=target, sense_id=r["sense_id"], lemma=r["lemma"], sense_key=r["sense_key"],
@@ -125,7 +143,7 @@ def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
         picked.sort()
         for i in range(0, len(picked), size):
             text = "\n\n".join(entry_text(items[k]) for k in picked[i:i + size])
-            (work / "batches" / f"batch_{target}_{i // size + 1:03d}.txt").write_text(text + "\n", encoding="utf-8")
+            (work / "batches" / f"batch_{target}_{i // size + 1:04d}.txt").write_text(text + "\n", encoding="utf-8")
         lv = {lv: sum(items[k]["cefr"] == lv for k in picked) for lv in levels}
         print(f"{target}: {len(picked)} anlam ({len(words)} uygun kelimeden) | seviyeler {lv}")
     (work / "items.json").write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -176,8 +194,9 @@ def estimate(m: dict, jobs: list[tuple[str, str, str]], effort: str, n_natives: 
     return cost, tot
 
 
-def call_batches(m, name, effort, work, jobs, max_out, workers, label):
-    """jobs: (batch name, system, user). Returns {batch: (result dict, usage, cost, from_cache)}."""
+def call_batches(m, name, effort, work, jobs, max_out, workers, label, budget: dict | None = None):
+    """jobs: (batch name, system, user). Returns {batch: (result dict, usage, cost, from_cache)}.
+    budget {"spent": $, "max": $}: no new call is sent once spent reaches max (the batch stays unanswered)."""
     db = az.open_db()
     prepared = []
     for bname, system, user in jobs:
@@ -190,6 +209,8 @@ def call_batches(m, name, effort, work, jobs, max_out, workers, label):
         bname, body, h, cached = job
         if cached is not None:
             return job, cached, 0.0, None
+        if budget and budget["spent"] >= budget["max"]:
+            return job, None, 0.0, f"maliyet sınırı ${budget['max']} aşıldı; gönderilmedi"
         try:
             data, secs = az.call(m, body)
             return job, data, secs, None
@@ -225,23 +246,51 @@ def call_batches(m, name, effort, work, jobs, max_out, workers, label):
                                 usage["output_tokens"], usage["reasoning_tokens"], cost))
                     db.commit()
                 out[bname] = (result, usage, 0.0 if cached else cost, cached is not None)
+                if budget is not None and cached is None:
+                    budget["spent"] += cost
                 print(f"  {label} {bname}: {secs:.0f} sn | tier {data.get('service_tier')} | in {usage['input_tokens']} "
                       f"(önbellek {usage['cached_tokens']}) out {usage['output_tokens']} (düşünme {usage['reasoning_tokens']}) "
                       f"| ${cost:.4f}{' (önbellekten, ödenmedi)' if cached else ''}", flush=True)
     return out
 
 
+def second_batches(work: Path, items: dict, src: str, size: int = 20) -> list[tuple[str, str, dict]]:
+    """(name, batch text, {key: [langs]}) for the flagged or failing records of WORK/src."""
+    recs = json.loads((work / src / "records.json").read_text(encoding="utf-8"))
+    hot: dict[str, dict[str, list]] = {}
+    for r in recs.values():
+        if r["flag"] or r["problems"]:
+            hot.setdefault(items[r["key"]]["target"], {}).setdefault(r["key"], []).append(r["lang"])
+    out = []
+    for target, ks in sorted(hot.items()):
+        keys = sorted(ks)
+        for i in range(0, len(keys), size):
+            part = keys[i:i + size]
+            text = "\n\n".join(entry_text(dict(items[k], natives={n: items[k]["natives"][n] for n in ks[k]})) for k in part)
+            out.append((f"second_{target}_{i // size + 1:04d}", text, {k: ks[k] for k in part}))
+    return out
+
+
 def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int, max_out: int, max_cost: float,
-        estimate_only: bool, yes: bool, prompt: str | None = None) -> int:
+        estimate_only: bool, yes: bool, prompt: str | None = None, second_from: str | None = None) -> int:
     m = az.model_cfg(cfg, name, tier)
     version = prompt or cfg.raw["prompts"][PROMPT_NAME]
     items = json.loads((work / "items.json").read_text(encoding="utf-8"))
-    jobs = []
-    for bf in sorted((work / "batches").glob("batch_*.txt")):
-        system, user = messages(bf.read_text(encoding="utf-8"), version)
-        jobs.append((bf.stem, system, user))
+    jobs, job_keys = [], {}
+    if second_from:
+        for bname, text, keys in second_batches(work, items, second_from):
+            system, user = messages(text, version)
+            jobs.append((bname, system, user))
+            job_keys[bname] = keys
+    else:
+        for bf in sorted((work / "batches").glob("batch_*.txt")):
+            system, user = messages(bf.read_text(encoding="utf-8"), version)
+            jobs.append((bf.stem, system, user))
+            target = bf.stem.split("_")[1]
+            job_keys[bf.stem] = {f"{target}/{k}": list(items[f"{target}/{k}"]["natives"])
+                                 for k in re.findall(r"^\[(.+?)\] ", user, re.MULTILINE)}
     cost, tot = estimate(m, jobs, effort)
-    n_rec = sum(len(it["natives"]) for it in items.values())
+    n_rec = sum(len(langs) for keys in job_keys.values() for langs in keys.values())
     print(f"{name} ({m['model']}, {effort}, {m['tier']}, prompt {version}): {len(jobs)} çağrı, {len(items)} anlam, {n_rec} kayıt")
     print(f"  tahmin: girdi ~{tot['input']:,} token (önbellekten ~{tot['cached']:,}), çıktı ~{tot['output']:,} "
           f"(düşünme payı {EST_REASONING[effort]}/çağrı) → ~${cost:.2f}; tekrar turu dahil ~${cost * 1.15:.2f}")
@@ -250,17 +299,18 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
     if not yes:
         print("Ücretli çalıştırma: --yes ile onayla.")
         return 2
-    out_dir = work / (f"results_{name}_{effort}" if version == "v1" else f"results_{name}_{effort}_{version}")
+    out_dir = work / ((f"results_{name}_{effort}" if version == "v1" else f"results_{name}_{effort}_{version}")
+                      + ("_second" if second_from else ""))
     out_dir.mkdir(exist_ok=True)
-    res = call_batches(m, name, effort, work, jobs, max_out, workers, "1. tur")
+    budget = {"spent": 0.0, "max": max_cost}
+    res = call_batches(m, name, effort, work, jobs, max_out, workers, "1. tur", budget)
     spent = sum(r[2] for r in res.values())
     records = {}
     for bname, _, user in jobs:     # every record of every batch: a failed call leaves them "missing" for the retry
         target = bname.split("_")[1]
         got = by_key(res[bname][0], target) if bname in res else {}
-        for k in re.findall(r"^\[(.+?)\] ", user, re.MULTILINE):
-            key = f"{target}/{k}"
-            for lang in items[key]["natives"]:
+        for key, langs in job_keys[bname].items():
+            for lang in langs:
                 o = got.get((key, lang))
                 records[f"{key}#{lang}"] = dict(key=key, lang=lang, out=o, problems=check_record(items[key], lang, o),
                                                 attempt=1)
@@ -284,7 +334,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
                     parts.append(entry_text(it) + "\n" + notes + "\nWrite these native languages again, fixing the problems.")
                 system, user = messages("\n\n".join(parts), version)
                 retry_jobs.append((f"retry_{target}_{i // 20 + 1:03d}", system, user))
-        rres = call_batches(m, name, effort, work, retry_jobs, max_out, workers, "tekrar")
+        rres = call_batches(m, name, effort, work, retry_jobs, max_out, workers, "tekrar", budget)
         spent += sum(r[2] for r in rres.values())
         for bname, (result, usage, c, cached) in rres.items():
             got = by_key(result, bname.split("_")[1])
@@ -300,6 +350,79 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
     left = sum(bool(r["problems"]) for r in records.values())
     print(f"{name} {effort}: {len(records)} kayıt; tekrar sonrası kontrolden geçemeyen {left}; "
           f"işaretli {sum(bool(r['flag']) for r in records.values())}; bu çalıştırmanın maliyeti ${spent:.4f}")
+    return 0
+
+
+# ── import ────────────────────────────────────────────────────────────────────────────────────────────────
+
+def choose_records(base: dict, overrides: list[dict]) -> dict[str, dict]:
+    """The record each native text is written from: the base one when it passes the checks and has no flag; else
+    the first override that passes. Flags are kept from both (Claude reviews any flagged text). Failing in every
+    folder: left out."""
+    def why(rec: dict) -> str:
+        return (rec["out"] or {}).get("reason", "") or rec["flag"]
+
+    out = {}
+    for rk, r in base.items():
+        passed = not r["problems"]
+        pick, flag, reason = (r, r["flag"], why(r)) if passed else (None, "", "")
+        if not passed or r["flag"]:
+            for ov in overrides:
+                o = ov.get(rk)
+                if o and not o["problems"]:
+                    pick = o
+                    if o["flag"]:                      # the second model's own doubt
+                        flag, reason = o["flag"], why(o)
+                    elif passed and r["flag"]:         # the base flag stays for Claude
+                        flag, reason = r["flag"], why(r)
+                    else:
+                        flag, reason = "", ""
+                    break
+        if pick is not None:
+            out[rk] = dict(pick, flag=flag, reason=reason)
+    return out
+
+
+def import_results(cfg, work: Path, folders: list[str], yes: bool) -> int:
+    from wabeely import db as wdb   # noqa: PLC0415
+    items = json.loads((work / "items.json").read_text(encoding="utf-8"))
+    runs = []
+    for f in folders:
+        recs = json.loads((work / f / "records.json").read_text(encoding="utf-8"))
+        for r in recs.values():
+            r["source_run"] = f[len("results_"):]
+            r["problems"] = check_record(items[r["key"]], r["lang"], r["out"])   # the current checks decide
+        runs.append(recs)
+    chosen = choose_records(runs[0], runs[1:])
+    by_t: dict[str, list] = {}
+    for rk, r in chosen.items():
+        by_t.setdefault(items[r["key"]]["target"], []).append(r)
+    left_out = len(runs[0]) - len(chosen)
+    print(f"{len(runs[0])} kayıt: yazılacak {len(chosen)} (işaretli {sum(bool(r['flag']) for r in chosen.values())}), "
+          f"hiçbir sonuçta kontrolden geçemeyen {left_out}")
+    if not yes:
+        print("Pipeline DB'lerine yazmak için --yes (önce DB'lerin yedeğini al).")
+        return 2
+    for target, recs in sorted(by_t.items()):
+        cfg_t = target_config(cfg, target)
+        conn = wdb.connect(cfg_t.path("pipeline_db"))
+        n = stale = 0
+        with conn:
+            for r in recs:
+                it = items[r["key"]]
+                trs = native.native_translations(conn, it["sense_id"], r["lang"])
+                src = native.fingerprint(it["definition"], it["example"], it["pos"], it["natives"][r["lang"]])
+                if src != native.source_fingerprint(conn, it["sense_id"], target, r["lang"]) or not trs:
+                    stale += 1     # the source changed after `select`: written again by a new run
+                    continue
+                o = r["out"]
+                native.record(conn, it["sense_id"], target, r["lang"], definition=native.tidy(o["definition"], r["lang"]),
+                              example=" ".join(o["example"].split()), form_used=(o.get("form_used") or "").strip() or None,
+                              decided_by=r["source_run"], flag=r["flag"] or None, flag_reason=r["reason"] or None)
+                n += 1
+        conn.close()
+        print(f"  {target}: yazılan {n}, kaynağı değişmiş (yazılmadı) {stale}")
+    print("Sonraki adım: python -m wabeely export (özet: ana dilde tanım + örnek satırları)")
     return 0
 
 
@@ -379,6 +502,7 @@ def main() -> int:
     p.add_argument("--per-lang", type=int, default=100)
     p.add_argument("--seed", type=int, default=91)
     p.add_argument("--size", type=int, default=20, help="anlam / çağrı")
+    p.add_argument("--all", action="store_true", help="tüm anlamlar (tam koşu, karar 95)")
     p = sub.add_parser("run")
     p.add_argument("work")
     p.add_argument("--model", required=True)
@@ -390,6 +514,11 @@ def main() -> int:
     p.add_argument("--estimate-only", action="store_true")
     p.add_argument("--yes", action="store_true")
     p.add_argument("--prompt", help="native_content sürümü (varsayılan: config.yaml)")
+    p.add_argument("--second-from", help="yalnız bu sonuç klasörünün işaretli/sorunlu kayıtları (ikinci görüş)")
+    p = sub.add_parser("import")
+    p.add_argument("work")
+    p.add_argument("folders", nargs="+", help="results_* klasörleri; ilki temel, sonrakiler sorunlu kayıtları değiştirir")
+    p.add_argument("--yes", action="store_true")
     p = sub.add_parser("report")
     p.add_argument("work")
     p.add_argument("--sample", type=float, default=0.10)
@@ -397,11 +526,13 @@ def main() -> int:
     a = ap.parse_args()
     cfg = load_config()
     if a.cmd == "select":
-        select(cfg, Path(a.work), a.per_lang, a.seed, a.size)
+        select(cfg, Path(a.work), a.per_lang, a.seed, a.size, a.all)
         return 0
     if a.cmd == "run":
         return run(cfg, Path(a.work), a.model, a.effort, a.tier, a.workers, a.max_output, a.max_cost,
-                   a.estimate_only, a.yes, a.prompt)
+                   a.estimate_only, a.yes, a.prompt, a.second_from)
+    if a.cmd == "import":
+        return import_results(cfg, Path(a.work), a.folders, a.yes)
     return report(Path(a.work), a.sample, a.seed)
 
 
