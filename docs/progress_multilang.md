@@ -239,5 +239,5 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     3. `publish_to_app`.
     - Eksik 6 kelime (là-bas, celui-ci…) pilot içeriğiyle eklendi: 3 Claude düzeltmesi, FR 12.221 anlam.
     - FR inceleme kuyruğu kapandı (karar 89): 31 yanlış anlam silindi, 28 düzeltme; FR 12.324 anlam, bulmaca 3.786.
-    - Açık: ES'de 84 anlam inceleme kuyruğunda (content.db'de yok).
+    - ES kuyruğu da kapandı: 25 yanlış anlam silindi, 20 düzeltme; ES 13.178 anlam. Açık: 59 ES anlamında FR karşılığı yok (~$0,03, onay bekliyor).
 

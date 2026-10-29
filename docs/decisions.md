@@ -772,6 +772,15 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - FR 12.221 → 12.324 anlam. İçerik bitmemiş: 0.
       - FR bulmacaları yeniden üretildi: 3.786. Testler 167/167.
     - **Ders:** Export özetindeki "içerik bitmemiş" sayısı her dilden sonra sıfırlanmalı. ES'de de 84 anlam aynı durumda.
+    - **ES kuyruğu da kapandı** (aynı gün, kullanıcı: "Evet, ES kuyruğu"):
+      - Durum: 155 açık kayıt, 84 anlam.
+      - Claude kararları (`reports/claude_fixes_es_queue.jsonl`, 45 satır):
+        - **25 anlam silindi.** Yanlış lemmalar: aksansız `adonde`, `cual`, `cuanto`, `te` (tea), `sabana` (çarşaf), `ensenar`. İngilizceden geçmiş yanlış anlamlar: `relieve`, `realización`, `temple`, `web`, `introducir`. Ayrıca `plagar` (plagiar değil), `respectar`, `investir`, `confirmar` = rezervasyon yapmak.
+        - **14 tanım/örnek, 4 sözcük türü, 1 cinsiyet, 1 DE karşılığı** düzeltildi (adelante → herein).
+        - Doğru kelimelerin hepsi veritabanında var.
+      - 63 cinsiyet kaydının hepsi doğruydu (el agua, el hacha, la radio, el caza…).
+      - Sonuç: ES 13.119 → 13.178 anlam. İçerik bitmemiş: 0.
+      - **Yeni açık:** 59 ES anlamının FR karşılığı yok. FR koşusu ES kuyruğundaki anlamları atlamıştı. Tahmin ~$0,03 (`--target es run --natives fr`), kullanıcı onayı bekliyor.
 
 ## Uygulanan yorumlar
 

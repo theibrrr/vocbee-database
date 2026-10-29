@@ -1,0 +1,45 @@
+{"key": "adonde:where_to", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "The question word is « adónde », which has its own entry; the example uses it.", "source": "claude_review"}
+{"key": "bocadillo:small_snack", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Same meaning as « bocadillo » (sandwich_roll); the definition describes a sandwich.", "source": "claude_review"}
+{"key": "colmo:brim_full", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« colmo » is not used as an adjective; « colmado ».", "source": "claude_review"}
+{"key": "cual:which_one", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "The question word is « cuál », which has its own entry.", "source": "claude_review"}
+{"key": "cuanto:how_much", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "The question word is « cuánto », which has its own entry.", "source": "claude_review"}
+{"key": "descubierta:act_of_discovery", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Rare/military; the word is « descubrimiento ».", "source": "claude_review"}
+{"key": "ensenar:show_point_out", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Misspelled lemma; « enseñar » has both senses.", "source": "claude_review"}
+{"key": "ensenar:teach_instruct", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Misspelled lemma; « enseñar » has both senses.", "source": "claude_review"}
+{"key": "informe:uninformed", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« informe » means shapeless (or report); « desinformado ».", "source": "claude_review"}
+{"key": "introducir:present_person", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "False friend from English; the Spanish word for this meaning is « presentar ».", "source": "claude_review"}
+{"key": "invertido:invested_money", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Wrong lemma; « inversión » has its own entry.", "source": "claude_review"}
+{"key": "investir:invest_money", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« investir » means to invest with an office; « invertir ».", "source": "claude_review"}
+{"key": "muscular:build_muscle", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Not a Spanish verb in common use; « fortalecer los músculos ».", "source": "claude_review"}
+{"key": "parlante:speaking", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Rare adjective; the example only has « francoparlante ».", "source": "claude_review"}
+{"key": "plagar:plagiarize", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« plagar » means to infest; « plagiar ».", "source": "claude_review"}
+{"key": "realización:awareness", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "False friend from English; the Spanish word for this meaning is « darse cuenta ».", "source": "claude_review"}
+{"key": "rectángulo:rectangular", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "As an adjective « rectángulo » means right-angled; « rectangular ».", "source": "claude_review"}
+{"key": "relieve:relief_easing", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "False friend from English; the Spanish word for this meaning is « alivio ».", "source": "claude_review"}
+{"key": "respectar:respect_admire", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« respectar » means to concern; « respetar ».", "source": "claude_review"}
+{"key": "sabana:bed_sheet", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« sabana » is savanna; « sábana » has its own entry.", "source": "claude_review"}
+{"key": "seguida:in_a_row", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Lives only in « en seguida »; « enseguida » has its own entry.", "source": "claude_review"}
+{"key": "te:tea_drink", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "Tea is « té », which has its own entry.", "source": "claude_review"}
+{"key": "temple:temple_building", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "False friend from English; the Spanish word for this meaning is « templo »; « temple » means temper.", "source": "claude_review"}
+{"key": "web:spider_web", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "False friend from English; the Spanish word for this meaning is « telaraña ».", "source": "claude_review"}
+{"key": "confirmar:reserve_booking", "field": "drop_sense", "new_value": "1", "severity": "error", "reason": "« confirmar » does not mean to book; « reservar ».", "source": "claude_review"}
+{"key": "cien:number_hundred", "field": "pos", "new_value": "numeral", "severity": "improvement", "reason": "Not a noun.", "source": "claude_review"}
+{"key": "ello:it_pronoun", "field": "pos", "new_value": "pronoun", "severity": "improvement", "reason": "Not a noun.", "source": "claude_review"}
+{"key": "solemne:formal_ceremonial", "field": "pos", "new_value": "adjective", "severity": "improvement", "reason": "Not a noun.", "source": "claude_review"}
+{"key": "solemne:serious_grave", "field": "pos", "new_value": "adjective", "severity": "improvement", "reason": "Not a noun.", "source": "claude_review"}
+{"key": "suicida:person_who_kills_self", "field": "gender", "new_value": "m", "severity": "improvement", "reason": "Common-gender noun; m as citation form.", "source": "claude_review"}
+{"key": "descontar:leave_out", "field": "definition", "new_value": "dejar fuera a alguien o algo al calcular una suma o un conjunto", "severity": "improvement", "reason": "Must start with an infinitive.", "source": "claude_review"}
+{"key": "dolor de cabeza:headache_pain", "field": "definition", "new_value": "sufrimiento físico que se siente en la frente o las sienes", "severity": "improvement", "reason": "Used « cabeza ».", "source": "claude_review"}
+{"key": "dudar:be_unsure", "field": "definition", "new_value": "estar inseguro sobre algo, no tener certeza", "severity": "improvement", "reason": "Must start with an infinitive.", "source": "claude_review"}
+{"key": "envolver:involve_include", "field": "example", "new_value": "La investigación envolvió a varios funcionarios del ministerio.", "severity": "improvement", "reason": "Same as the other sense's example.", "source": "claude_review", "form_used": "envolvió"}
+{"key": "fallar:miss_target", "field": "definition", "new_value": "errar el blanco previsto", "severity": "improvement", "reason": "Must start with an infinitive.", "source": "claude_review"}
+{"key": "fluido:fluid_substance", "field": "definition", "new_value": "sustancia que no conserva una forma fija, como el agua o el aire", "severity": "improvement", "reason": "16 words.", "source": "claude_review"}
+{"key": "franco:currency_unit", "field": "definition", "new_value": "unidad monetaria usada en el país de París antes del euro", "severity": "improvement", "reason": "Used « Francia ».", "source": "claude_review"}
+{"key": "franco:currency_unit", "field": "example", "new_value": "Antes del euro, en París se pagaba en francos.", "severity": "improvement", "reason": "Used « Francia ».", "source": "claude_review", "form_used": "francos"}
+{"key": "legislatura:legislative_body", "field": "definition", "new_value": "asamblea que hace las leyes de un país o de un estado", "severity": "improvement", "reason": "Described the other sense (the period).", "source": "claude_review"}
+{"key": "legislatura:legislative_body", "field": "example", "new_value": "La legislatura del estado aprobó una nueva ley de educación.", "severity": "improvement", "reason": "Same as the other sense's example.", "source": "claude_review", "form_used": "legislatura"}
+{"key": "moto:motorcycle", "field": "definition", "new_value": "vehículo de dos ruedas que funciona con gasolina", "severity": "improvement", "reason": "Used « motor ».", "source": "claude_review"}
+{"key": "resonar:sound_echo", "field": "definition", "new_value": "producir un ruido fuerte que se repite como un eco", "severity": "improvement", "reason": "Must start with an infinitive.", "source": "claude_review"}
+{"key": "rodar:turn_wheel", "field": "definition", "new_value": "desplazarse girando sobre una superficie", "severity": "improvement", "reason": "Used « ruedas ».", "source": "claude_review"}
+{"key": "sueco:swede_person", "field": "definition", "new_value": "persona nacida en el país nórdico cuya capital es Estocolmo", "severity": "improvement", "reason": "Used « Suecia ».", "source": "claude_review"}
+{"key": "adelante:come_in", "field": "translation_de", "new_value": "herein", "severity": "improvement", "reason": "The sense is the invitation to come in.", "source": "claude_review"}
