@@ -171,6 +171,26 @@ Notlar:
   - Yeni hedef dil için her sağlayıcıda ~$10 kredi bulunsun (bölüm 10).
 - **Son durum (2026-10-14 doğrulandı):** üç düzeltme dosyası uygulandı, `export` yapıldı (who → "-en"). content.db 1.0.0-en-tr: 6.682 kelime, 11.132 anlam.
 
+### Uygulamaya yayın: `python tools/publish_to_app.py` (karar 99)
+
+Kullanıcı "publish to app" dediğinde yalnız bu komut çalışır. Ondan önce `export` güncel olmalı (`.venv` ile). Uygulama koduna dokunulmaz.
+
+- `dist/content.db` **tam** kalır: inceleme araçları `concepts` ve `senses.sense_key` kullanır.
+- Uygulamaya giden kopya (`../vocbee-app/assets/db/content.db`) **inceltilir**; bu kopyada yalnız uygulamanın okuduğu veri bulunur:
+
+  | Gider | Kalır |
+  |---|---|
+  | `hints`, `hint_types` (uygulama ipuçlarını kendisi üretir) | `meta`, `languages`, `attributions`, `words` |
+  | `concepts` | `senses`: sense_id, word_id, pos, cefr, **commonness** (bonus kelimeler, eşleştirme sırası), grammar, status |
+  | `senses`: concept_id, sense_key, game_eligible | `definitions` (+ `gives_away`), hedef ve ana dil |
+  | `puzzles.quality` | `examples` (+ `gives_away`, `highlights` = boşaltılan aralıklar "a-b;c-d"), hedef ve ana dil |
+  | boş `example_translations`, `curricula`, `curriculum_items` | `translations` (+ `gives_away`, rank 1 = çeviri ipucu), `puzzles`, `puzzle_words`, `puzzle_bonus_words` |
+
+- Sonra VACUUM çalışır, bütünlük ve yabancı anahtar kontrolü yapılır; sayılar tam kopyayla aynı olmalı. Kopya `meta.app_copy` sürümünü taşır; kural değişince (`SLIM_VERSION`) aynı export bile yeniden kopyalanır.
+- 2026-10-29: 197,8 MB → 104,8 MB.
+- **Uygulama tarafı:** ham dosya git dışında. Uygulama onu `dart run tool/pack_content_db.dart` ile `assets/db/content.db.gz` olarak paketler ve commit'ler. Bu, uygulama ajanının ya da kullanıcının işi.
+- Uygulama yeni bir alan okumaya başlarsa ya da birini bırakırsa: `tools/publish_to_app.py` (`SENSES_KEEP`, `DROP_TABLES`, `SLIM_VERSION`), bu tablo ve `tests/test_publish_to_app.py` birlikte güncellenir.
+
 ---
 
 ## 4. Pilot metodolojisi (her prompt/kural değişikliğinde döngü)

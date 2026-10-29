@@ -57,8 +57,8 @@ python -m wabeely export                     # → dist/content.db (data/puzzles
 python -m wabeely puzzles                    # bulmacalar: dondurulmuş dosyayı yaz (--force: yeniden üret, ID'ler değişir)
 python tools/sql.py dist/content.db "SELECT cefr, count(*) FROM senses GROUP BY 1"
 python puzzle_investigate/estimate_from_content_db.py
-python tools/publish_to_app.py              # dist/content.db → ../vocbee-app/assets/db/
+python tools/publish_to_app.py              # dist/content.db → ../vocbee-app/assets/db/ (inceltilmiş kopya, karar 99)
 python tools/make_dev_fixture.py && python tools/publish_to_app.py --dev   # çok dilli test DB'si (karar 57)
 ```
 
-content.db değişince uygulamaya: `python tools/publish_to_app.py` (varsayılan `../vocbee-app`; bütünlük kontrolü + sürüm yazar), sonra uygulama reposunda commit.
+content.db değişince uygulamaya: `python tools/publish_to_app.py` (varsayılan `../vocbee-app`). Kullanıcı "publish to app" derse yalnız bu çalışır; uygulama koduna dokunulmaz. Kopya inceltilir: yalnız uygulamanın okuduğu tablo ve sütunlar gider, `hints` / `hint_types` / `concepts` gitmez (karar 99; tam liste `docs/pipeline_guide.md` §3 "Uygulamaya yayın"). `.gz` paketleme (`dart run tool/pack_content_db.dart`) ve commit uygulama tarafında.
