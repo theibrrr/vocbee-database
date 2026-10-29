@@ -208,3 +208,15 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     1. `publish_to_app`;
     2. ES incelemesi (Sol): önce anlam incelemesi için küçük pilot, sonra karşılıklar ve anlamlar;
     3. FR (önce `RULES_fr.md`, `RULES_translation_fr.md`).
+
+- **2026-10-29 (devam 26) — ES incelemesi bitti (karar 86); FR tam çalıştırma başladı.**
+  - ES: Sol $17,28; Claude son kontrolü 77 veto/düzeltme; %5 denetimde kaba hata 0.
+  - Uygulanan: ES 1.419, EN 398, TR 325, DE 232. 181 ES anlamı çıktı; ES bulmacaları 3.842. Export temiz; testler 167/167.
+  - Azure toplam: $26,69.
+  - FR partileri güncel content.db'den yeniden üretildi (2.560); FR tam çalıştırma flex'te başladı (sınır $40).
+  - **Kalan:**
+    1. FR son kontrolü (Claude);
+    2. ana dilde tanım;
+    3. tam veritabanı incelemesi;
+    4. `publish_to_app`.
+

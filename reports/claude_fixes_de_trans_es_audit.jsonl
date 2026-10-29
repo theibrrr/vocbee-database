@@ -1,0 +1,1 @@
+{"key": "liegen:be_positioned_horizontally", "field": "translation_es", "new_value": "estar", "alternatives": ["estar tumbado", "yacer"], "form_used": "", "severity": "error", "reason": "Claude 5% audit: for objects ('das Buch liegt auf dem Tisch') Spanish uses 'estar'; 'estar tumbado' is for people and animals.", "source": "claude_audit"}

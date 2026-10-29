@@ -694,6 +694,25 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Tahminler (flex):** ES ~$20 (37.423 karşılık + 13.300 anlam, 2.064 parti), FR ~$22 (50.723 + 12.411, 2.569 parti). Partiler `review_work_azure_es/` ve `review_work_azure_fr/` altında kurulu.
     - **Kapsam dışı (sonraya):** ES kuyruğundaki 84 ve FR kuyruğundaki 158 anlam.
 
+86. **ES incelemesi tamamlandı; kadın biçimi ve örneğe uyan karşılık ilkeleri genelleştirildi** (2026-10-29, kullanıcı: "Sonra sen ES sonuçlarını review etsen (karar verdiğimiz gibi SOL işaretledikleri + 5% random)"; "Sen commit edebilirsin ama dikkatli olacaksın").
+    - **Sol tam çalıştırma** (v4, flex): 2.064 parti, $17,28.
+      - Öneri sayısı: ES anlamları 1.691 (kabul 1.453), X→ES karşılıkları 1.256 (kabul 963).
+    - **Claude son kontrolü:** kabul edilen 2.416 öneri tek tek okundu; 77 veto/düzeltme (%3,2).
+    - **Kadın biçimi ilkesi** (RULES_es'teki "ayrı listelenen kadın biçimi silinir" kuralının yorumu):
+      - En az bir ana dilde ayrı bir sözcük karşılığı olan kadın biçimi **kalır** (hija, niña, abuela, nieta, tía, novia, señora, viuda, actriz, duquesa, heroína). Zamirler de kalır (ella, ellos).
+      - Ana dillerin hepsinde aynı sözcük kullanılıyorsa silinir (candidata, enfermera, prima…).
+      - Biçim silinirken taban maddesi yoksa (vacaciones, varios, turnarse, embarazada) anlam kalır.
+    - **v4 ilkesi genelleştirildi:** sözcük türü farklı olsa da örneğe uyan karşılık silinmez, ikincil karşılık olarak kalır (bien, cerca, lejos, lo siento, acabar de, gustar, hay, tener razón, tener que…). Üç kelime sınırını aşmayan karşılık "fazla uzun" diye silinmez.
+    - **%5 rastgele denetim:** 2.536 kayıt; kaba anlam hatası 0; 2 küçük düzeltme (`dicho` örneği, `liegen` → `estar`).
+    - **Uygulama:**
+      - `apply-fixes`: ES 1.419, EN 398, TR 325, DE 232.
+      - 181 ES anlamı çıktı.
+      - ES bulmacaları yeniden üretildi: 3.842 (ID'ler değişti; henüz yayımlanmadı).
+      - Testler 167/167. Bulgu: `docs/findings/azure_es_full_2026-10-29.md`.
+    - **FR için:**
+      - Partiler ES düzeltmelerinden sonra güncel content.db'den yeniden üretildi (2.560).
+      - Son kontrolde aynı iki kalıba özellikle bakılacak: kadın biçimi (fille, tante, actrice…) ve örneğe uyan karşılık.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
