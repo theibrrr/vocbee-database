@@ -815,6 +815,16 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Sonuç:** content.db: +1 kelime/anlam (mu), 5 karşılık düzeldi, +2 karşılık (metres); bulmacalar aynı. Testler 177/177. API çağrısı yok.
     - **Açık:** ana dil metinlerinin üretimi (Azure Sol, flex) ve pilotu kullanıcıyla konuşulacak; uygulamada `HintType`'a `nativeDefinition`, `nativeExample` (enum'un sonuna) ve merdiven.
 
+91. **Ana dil pilotu: Sol ve Luna kıyası, 5 × 100 rastgele kelime** (2026-10-29, kullanıcı: "GPT 6.1 sol ve gpt 6 luna ile flex modunda 5 dilden 100'er rastgele kelime seçelim … claude bunları review etsin … Eğer çok fark yoksa luna ile de yapabiliriz"; "Her 2 API de cache ve flex'te çalışmalı").
+    - **Araç:** `tools/native_pilot.py` (`select` / `run` / `report`). Azure altyapısı `tools/review/azure_review.py`: flex, `prompt_cache_key`, ilk çağrı önbelleği yazar, `build/azure_review.db` önbelleği (aynı istek iki kez ödenmez), 429'da bekleyip tekrar.
+      - Her yanıt `wabeely/native.py` kontrollerinden geçer; geçemeyen kayıtlar sorunlarıyla birlikte bir kez geri gönderilir.
+      - Pilot çıktıları yalnız `native_work/pilot/` altında (git dışında); pipeline DB'lerine yazılmaz.
+      - `report` modelleri yan yana koyar; Claude inceleme dosyası her modelde işaretli/sorunlu olan her kayıt + geri kalanın aynı rastgele %10'u. Claude kararları `claude_verdicts.jsonl` (ok / minor / meaning_error / form_error) ile sayılır.
+    - **Luna:** `config.yaml → azure_review.models.luna` (`gpt_6_luna_endpoint`, `gpt_6_luna_key`; fiyat OpenAI listesinden $0,10 / $0,01 / $0,50, Azure faturasıyla doğrulanacak). Uç nokta taban adres (`…/openai/v1`) de olabilir: `/responses` eklenir.
+    - **Seçim** (seed 91): her hedef dilde 100 rastgele kelime, her birinden rastgele 1 anlam; içerik bitmiş, aktif kelime, 4 ana dilde karşılık var. Prompt örnekleri (ladder, doch, tomar el pelo) hariç. 500 anlam × 4 = model başına 2.000 kayıt, 25 çağrı (20 anlam/çağrı).
+    - **Prompt:** genel sözlük prompt'u `native_content.v1` (karar 90). Diğer dillerdeki desteği 4 ana dildeki karşılıklar veriyor; hedef dillerin anlamları birbirine bağlı olmadığından başka hedefin tanımı verilemez.
+    - **Tahmin** (`--estimate-only`, flex): Sol low ~$1,1–1,3, medium ~$1,3–1,5; Luna low/medium ~$0,06–0,08.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

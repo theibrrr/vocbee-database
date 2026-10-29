@@ -205,6 +205,10 @@ azure_review:
       env: gpt_6_astra
       model: gpt-6-astra
       pricing: {input: 10.00, cached_input: 1.00, output: 50.00}
+    luna:                             # karar 91: ana dil pilotunda Sol ile kıyas; fiyat OpenAI listesinden (providers.openai), Azure faturasıyla doğrulanacak
+      env: gpt_6_luna
+      model: gpt-6-luna
+      pricing: {input: 0.10, cached_input: 0.01, output: 0.50}
 
 pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
 merge_role: openai                    # belirsiz sense birleştirmede tek çağrı

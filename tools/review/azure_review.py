@@ -265,6 +265,8 @@ def send(m: dict, body: dict) -> tuple[dict, float]:
     key = os.environ.get(f"{m['env']}_key")
     if not url or not key:
         raise CallError(f"{m['env']}_endpoint / {m['env']}_key is not set (.env)", retryable=False)
+    if not url.rstrip("/").endswith("/responses"):   # a base URL (.../openai/v1) is fine too
+        url = url.rstrip("/") + "/responses"
     req = urllib.request.Request(url, data=json.dumps(body).encode("utf-8"), method="POST",
                                  headers={"Content-Type": "application/json", "api-key": key})
     t0 = time.time()

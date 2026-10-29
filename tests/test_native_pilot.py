@@ -1,0 +1,50 @@
+"""Decision 91: tools/native_pilot.py — entry text, answer parsing, checks of an answer, estimate (no API)."""
+
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import native_pilot as np_  # noqa: E402
+
+IT = dict(target="de", sense_id=1, lemma="Lampe", sense_key="light_device", pos="noun", cefr="A1",
+          gloss_en="a device that gives light", definition="ein Gerät, das in der Nacht Licht gibt",
+          example="Mach bitte die Lampe im Flur aus.", natives={"en": ["lamp"], "tr": ["lamba", "abajur"]})
+
+
+class NativePilot(unittest.TestCase):
+    def test_entry_text_matches_prompt_format(self):
+        t = np_.entry_text(IT)
+        self.assertTrue(t.startswith("[Lampe:light_device] Lampe (noun, A1)\n"))
+        self.assertIn("\nen: lamp\n", t)
+        self.assertTrue(t.endswith("tr: lamba | alternatives: abajur"))
+        system, user = np_.messages(t)
+        self.assertIn("learner's-dictionary entries", system)
+        self.assertEqual(user, t)
+        self.assertNotIn("{{", system)
+
+    def test_answer_parsing_and_checks(self):
+        result = {"entries": [{"key": "Lampe:light_device", "natives": [
+            {"lang": "en", "definition": "A device that gives light.", "example": "Please turn off the lamp in the hall.",
+             "form_used": "lamp", "flag": "", "reason": ""},
+            {"lang": "tr", "definition": "ışık veren lamba", "example": "Koridordaki ışığı kapat lütfen.",
+             "form_used": "ışığı", "flag": "", "reason": ""}]}]}
+        got = np_.by_key(result, "de")
+        self.assertEqual(set(got), {("de/Lampe:light_device", "en"), ("de/Lampe:light_device", "tr")})
+        self.assertEqual(np_.check_record(IT, "en", got[("de/Lampe:light_device", "en")]), [])
+        p = np_.check_record(IT, "tr", got[("de/Lampe:light_device", "tr")])
+        self.assertTrue(any("'lamba'" in x for x in p))            # the definition leaks the equivalent
+        self.assertTrue(any("primary equivalent" in x for x in p))  # the example has no equivalent
+        self.assertEqual(np_.check_record(IT, "tr", None), ["missing in the answer"])
+
+    def test_estimate_reads_cache_after_first_call(self):
+        m = {"pricing": {"input": 1.0, "cached_input": 0.1, "output": 10.0}}
+        jobs = [("b1", "s" * 3500, "[a] x"), ("b2", "s" * 3500, "[a] x\n[b] y")]
+        cost, tot = np_.estimate(m, jobs, "low")
+        self.assertEqual(tot["cached"], 1000)                         # the second call reads the system message
+        self.assertEqual(tot["output"], 3 * 4 * np_.EST_OUT_PER_NATIVE + 2 * np_.EST_REASONING["low"])
+        self.assertGreater(cost, 0)
+
+
+if __name__ == "__main__":
+    unittest.main()
