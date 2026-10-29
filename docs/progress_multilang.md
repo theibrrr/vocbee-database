@@ -257,4 +257,12 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     2. tam koşu kararı (Luna ~$7);
     3. uygulamada `nativeDefinition`, `nativeExample`;
     4. tam veritabanı incelemesi.
+- **2026-10-29 (devam 31) — Prompt v3 ve Luna v3 pilotu (karar 93–94).**
+  - v3 = koalisyonun içerik prompt'undan diğer anlamlar, örnek tanımı tekrarlamaz, dil üslup kuralları.
+  - Luna v3: $0,054; v1 sorunlarının 13/15'i düzeldi, 100 rastgele kayıtta anlam hatası 0. Azure toplam ~$50,2.
+  - **Kalan:**
+    1. tüm anlamlar kipi + içe aktarma (ücretsiz);
+    2. tam koşu onayı (Luna ~$7 + Sol ikinci görüş ~$1–2);
+    3. Claude son kontrolü;
+    4. uygulamada `nativeDefinition`, `nativeExample`.
 

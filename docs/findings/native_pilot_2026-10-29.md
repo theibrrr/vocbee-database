@@ -89,3 +89,11 @@ Luna, Sol'la neredeyse aynı kalitede (1 anlam hatası, 231'de 0'a karşı) ve ~
 2. **Tam koşu:** Luna medium flex (~$7). İşaretli ve tekrar sonrası geçemeyen kayıtlara Sol ikinci görüşü.
 3. **Claude son kontrolü:** işaretliler + %2 rastgele.
 4. **Ayrıca:** Sol ve Luna'nın işaretleri karşılık hatası da buluyor (detener, murmurer). Bu işaretler tam veritabanı incelemesine girdi olur.
+
+## Luna v3 (karar 94)
+
+- Aynı 500 anlam, prompt v3, Luna medium flex: $0,054. Tekrardan sonra kontrol sorunu 16; karar 94 kontrolleriyle 12, hepsi gerçek.
+- v1'de sorunlu bulunan 15 kaydın 13'ü düzeldi (anlam hatası ocupar dahil). 100 rastgele v3 kaydında anlam hatası 0.
+- Yeni yararlı işaret: tesettür → EN "hijab". Yeni hata türü: tanımda birincil karşılık (verschweigen); kontrol yakalıyor.
+- Sonuç: tam koşu için Luna + v3.
+

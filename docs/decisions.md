@@ -845,6 +845,20 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - v2 hiç çalışmadı. Config varsayılanı v3. Pilot seçimi aynı (seed 91, aynı 500 anlam); yalnızca parti metinleri diğer anlamlar satırını aldı (v1 partileri `native_work/pilot/batches_v1/`).
     - Luna v3 mini pilot tahmini ~$0,08 (sistem mesajı ~600 token uzadı).
 
+94. **Luna v3 pilotu: v1'in sorunları çözüldü; kontroller biraz daha gevşedi** (2026-10-29, kullanıcı: "Evet, Luna v3").
+    - **Çalıştırma:** aynı 500 anlam × 4, Luna medium flex, prompt v3: **$0,054**. İlk turda kontrol sorunu 160 (v1: 300; 80'i yine içerik filtresine takılan EN partisi), tekrardan sonra 16.
+    - **Claude incelemesi** (`native_work/pilot/review_v3.md`): v1'de sorunlu bulunan 15 kayıt, v3'te işaretli ya da kontrolden geçemeyen 21 kayıt ve 100 rastgele v3 kaydı.
+      - v1 sorunlarının 13'ü düzeldi: ocupar anlam hatası, primarily, pensar, 500, Juwel, oje, frapper, çiğ; dönüşlü fiillerde gereksiz işaret yok.
+      - Kalan küçük sorunlar: murmurer (nehir "mırıldanıyor"; işaret yok), felino (yalnız aslan ve kaplan).
+      - 100 rastgele kayıtta anlam hatası 0, küçük sorun ~2 ("tous les deux" ve "zorla" tanımları ağır).
+      - Yeni yararlı işaret: tesettür → EN birincil "hijab" yalnız başörtüsü.
+      - Yeni hata türü: iki kayıtta tanım birincil karşılığı kullandı (verschweigen → ocultar / cacher); kontrol yakaladı.
+    - **Kontroller:** ES zamir ekli mastar (darle, ponerlo); DE ünlü değişen ayrılabilen fiil (hielten … inne, hat … inne); bölünmüş `form_used` (… ile ya da kelime kelime). Kalan sorunlu kayıt: Luna v1 8, Sol 1, Luna v3 12; hepsi gerçek sorun.
+    - **Azure toplam:** ~$50,2 / $200.
+    - **Öneri:** tam koşu Luna medium + v3 (~$7). İşaretli ve kontrolden geçemeyen kayıtlara Sol ikinci görüşü (~%1, ~$1–2). Claude son kontrolü: işaretliler + %2 rastgele, çiftlere eşit (~1,5–2 pencere).
+      - Önce ücretsiz iki iş: `native_pilot.py`'ye tüm anlamlar kipi ve sonuçları pipeline DB'lerine `native.record` ile yazan içe aktarma.
+      - Tam koşu kullanıcının nihai onayıyla.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

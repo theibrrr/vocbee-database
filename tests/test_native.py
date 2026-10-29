@@ -75,6 +75,13 @@ class NativeChecks(unittest.TestCase):
                                                      native=self.fr, translations=["intégrer"], form_used="intègre"), [])
         self.assertEqual(native.check_native_example("I had a chocolate éclair with my coffee.", native=self.en,
                                                      translations=["éclair"]), [])
+        de, es = load_language("de"), load_language("es")
+        self.assertEqual(native.check_native_example("Seit Januar hat sie die Position der Direktorin inne.", native=de,
+                                                     translations=["innehaben"], form_used="hat ... inne"), [])
+        self.assertEqual(native.check_native_example("Die beiden Ärzte wechseln sich jede Woche ab.", native=de,
+                                                     translations=["sich abwechseln"], form_used="wechseln sich ab"), [])
+        self.assertEqual(native.check_native_definition("darle a algo una forma arqueada", native=es, pos="verb",
+                                                        translations=["curvar"], target_lemma="krümmen"), [])
         short = native.check_native_example("Masa büyük.", native=self.tr, translations=["masa"], length=(4, 10))
         self.assertTrue(any("2 words" in x for x in short))
 

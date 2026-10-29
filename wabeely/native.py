@@ -288,7 +288,13 @@ def check_native_definition(text: str, *, native: LanguageProfile, pos: str, tra
         problems.append(f"definition must not contain the target word '{target_lemma}'")
     if _same_text(t, target_definition):
         problems.append("definition is a copy of the target-language definition")
-    problems += checks.check_definition_form(t, pos=pos, profile=native)
+    form = checks.check_definition_form(t, pos=pos, profile=native)
+    if form and native.code == "es":   # an infinitive with an enclitic pronoun: darle, ponerlo, quitárselo
+        head = checks.tokens(t)[0] if checks.tokens(t) else ""
+        bare = _fold(re.sub(r"(?:me|te|se|nos|os)?(?:lo|la|le|los|las|les)?$", "", head))
+        if bare != _fold(head) and bare.endswith(("ar", "er", "ir")):
+            form = []
+    problems += form
     problems += checks.check_spelling(t, lang=native, lemma=translations[0] if translations else "")
     problems += check_language(t, native.code)
     return problems
@@ -303,15 +309,21 @@ def example_term(text: str, native: str, translations: list[str], form_used: str
         if "-" in term and re.search(r"(?<!\w)" + re.escape(term[:max(len(term) - 1, 3)]), text, re.IGNORECASE):
             return term
     fu = (form_used or "").strip()
-    if fu and re.search(r"(?<!\w)" + re.escape(fu) + r"(?!\w)", text, re.IGNORECASE):
+    # a split form_used ("hat … inne", "wechseln sich ... ab"): every piece is in the sentence
+    pieces = [x.strip() for x in re.split(r"\s*(?:\.\.\.|…)\s*", fu) if x.strip()]
+    if pieces and not all(re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", text, re.IGNORECASE) for x in pieces):
+        pieces = fu.split()   # "wechseln sich ab" for "wechseln sich jede Woche ab": each word on its own
+    if pieces and all(re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", text, re.IGNORECASE) for x in pieces):
         fu_toks = checks.tokens(fu)
         for term in search_terms(translations, native):
             def part_ok(p: str) -> bool:
                 if any(w.startswith(p[:max(3, len(p) - 3)]) or _stem_match(w, p) for w in fu_toks):
                     return True
-                # German separable verb: "wechseln sich … ab" for abwechseln
-                return native == "de" and any(p.startswith(y) and len(y) >= 2 and _stem_match(x, p[len(y):])
-                                              for y in fu_toks for x in fu_toks if x != y)
+                # German separable verb: "wechseln sich … ab" for abwechseln; with a vowel change, "hielten … inne"
+                # for innehalten, "hat … inne" for innehaben (the particle as a word, the verb's first letter)
+                return native == "de" and any(
+                    p.startswith(y) and len(y) >= 2 and (_stem_match(x, p[len(y):]) or x[:1] == p[len(y):len(y) + 1])
+                    for y in fu_toks for x in fu_toks if x != y)
             if all(part_ok(p) for p in checks.tokens(term)):
                 return term
     return None
