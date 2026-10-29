@@ -753,6 +753,25 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
         - `celui-ci` (ikincisi) örneği iki anlama da uyuyordu;
         - `là-bas` seviyesi B1'den A2'ye indi.
       - Fark edilen: FR'de 134 anlam hâlâ inceleme kuyruğunda bekliyor, bu yüzden content.db'de yok (café, belle-mère "kaynana", crêpe…). ES'de de 84 anlam bekliyor.
+89. **FR inceleme kuyruğu kapandı; kuyrukta kalan anlam yayımlanmıyordu** (2026-10-29, kullanıcı: "Evet, FR kuyruğu").
+    - **Durum:** Pilot ve üretim kuyruğunda 183 açık kayıt vardı. 134 FR anlamı content.db'ye hiç girmemişti; aralarında café (kafe), crêpe, autant, belle-mère (kaynana), défendre (yasaklamak) da vardı.
+    - **Kayıtlar:** 95 içerik, 57 çeviri, 31 cinsiyet.
+      - İçerik kayıtlarının çoğu yanlış alarmdı: kontrol çekimli biçimi tanımadı (croît, défend), tanım 16–18 kelimeydi ya da kök tanımda geçiyordu.
+      - Çeviri kayıtlarında hakemin seçimi doğruydu (crêpe, ne → -ma/-me, ni → weder … noch).
+      - Cinsiyetlerin hepsi doğruydu (la basket, le casse, la greffe, le poêle…).
+    - **Claude kararları** (`reports/claude_fixes_fr_queue.jsonl`, 58 satır):
+      - **31 anlam silindi.** Çoğu pilotun İngilizceden geçmiş yanlış anlamı: argument=kavga, balance=denge, lecture=konferans, sensible=mantıklı, rock=kaya, plate=tabak, tenant=kiracı, stand=tribün, skate, sentence, relief…
+        - Yanlış lemmalar da silindi: diner, prive, tenu, mat=direk, olive=ağaç, violet=çiçek, trompette=hortum.
+        - `il` kişisiz özne de silindi: TR/ES karşılığı "—" çıkıyordu.
+        - Doğru Fransızca kelimelerin hepsi zaten veritabanında var.
+      - **24 tanım/örnek düzeltildi.**
+      - **2 sözcük türü düzeltildi:** bref → zarf, soi → zamir.
+      - **2 TR karşılığı düzeltildi:** cinquième → yedinci sınıf, quatrième → sekizinci sınıf (Fransız sınıfları yaşa göre).
+    - **Uygulama:**
+      - Kalan kayıtlar `review --import` ile kabul edildi; açık kayıt kalmadı.
+      - FR 12.221 → 12.324 anlam. İçerik bitmemiş: 0.
+      - FR bulmacaları yeniden üretildi: 3.786. Testler 167/167.
+    - **Ders:** Export özetindeki "içerik bitmemiş" sayısı her dilden sonra sıfırlanmalı. ES'de de 84 anlam aynı durumda.
 
 ## Uygulanan yorumlar
 
