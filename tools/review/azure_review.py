@@ -297,18 +297,20 @@ def parse(data: dict) -> tuple[str, dict]:
     return text, usage
 
 
-def call(m: dict, body: dict, tries: int = 6) -> tuple[dict, float]:
-    wait = 15
-    for attempt in range(tries):
+def call(m: dict, body: dict, tries: int = 6, patient: bool = False) -> tuple[dict, float]:
+    """patient (decision 95, user: "Flex çalışmazsa çalışana kadar beklesin. Standarda geçmesin."): retryable errors
+    are retried without limit, at most every 5 minutes, and never on another tier."""
+    wait, attempt = 15, 0
+    while True:
         try:
             return send(m, body)
         except CallError as e:
-            if not e.retryable or attempt == tries - 1:
+            attempt += 1
+            if not e.retryable or (attempt >= tries and not patient):
                 raise
             print(f"  {m['name']}: {str(e)[:120]} — {wait} sn sonra tekrar", flush=True)
             time.sleep(wait)
             wait = min(wait * 2, 300)
-    raise AssertionError
 
 
 def ping(cfg, names: list[str], tier: str | None) -> None:
@@ -324,12 +326,29 @@ def ping(cfg, names: list[str], tier: str | None) -> None:
             print(f"{name}: HATA {e}")
 
 
-def review(cfg, work: Path, rules: Path, name: str, effort: str, workers: int, max_out: int, only: list[str],
-           tier: str | None, version: str, tag: str, verify: str | None = None) -> None:
+def prompt_messages(prompt: str, batch: str) -> tuple[str, str]:
+    """prompts/<name>.<version>.md (e.g. dictionary_review.v1, decision 98): the whole system message and the user
+    message come from the prompt file instead of INSTRUCTIONS + a rules file."""
+    from wabeely.llm.prompts import load_prompt  # noqa: PLC0415
+    name, version = prompt.rsplit(".", 1)
+    msgs = load_prompt(PROJECT_ROOT / "prompts", name, version).render({"batch": batch})
+    return (next(x["content"] for x in msgs if x["role"] == "system"),
+            next(x["content"] for x in msgs if x["role"] == "user"))
+
+
+def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers: int, max_out: int, only: list[str],
+           tier: str | None, version: str, tag: str, verify: str | None = None, prompt: str | None = None,
+           patient: bool = False, max_cost: float | None = None) -> None:
     """verify: a results folder of WORK (e.g. results_sol_medium); its proposals are judged and written next to them
-    as batch_NNN.verify.json (merge_agent_results.py format)."""
+    as batch_NNN.verify.json (merge_agent_results.py format). prompt: see prompt_messages (no verify). max_cost: no
+    new call once this run has spent that much."""
     m = model_cfg(cfg, name, tier)
-    if verify:
+    if prompt:
+        if verify:
+            raise SystemExit("--prompt has no verify mode")
+        system = None
+        out_dir = work / f"results_{name}_{effort}_{prompt.rsplit('.', 1)[1]}{tag}"
+    elif verify:
         system = VERIFY_BY_VERSION[version] + rules.read_text(encoding="utf-8")
         out_dir = work / verify
     else:
@@ -350,18 +369,24 @@ def review(cfg, work: Path, rules: Path, name: str, effort: str, workers: int, m
             user = (bf.read_text(encoding="utf-8") + "\n\nPROPOSED FIXES\n=============\n"
                     + json.dumps(fixes, ensure_ascii=False, indent=1))
             body = build_body(m, system, user, effort, max_out, VERIFY_SCHEMA, "verify")
+        elif prompt:
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out)
         else:
             body = build_body(m, system, bf.read_text(encoding="utf-8"), effort, max_out)
         h = hashlib.sha256(json.dumps(body, sort_keys=True).encode("utf-8")).hexdigest()
         row = db.execute("SELECT response FROM calls WHERE req_hash=? AND ok=1 ORDER BY id DESC LIMIT 1", (h,)).fetchone()
         jobs.append((bf, body, h, json.loads(row[0]) if row else None))
 
+    spent = [0.0]
+
     def run(job):
         bf, body, h, cached = job
         if cached is not None:
             return job, cached, 0.0, None
+        if max_cost is not None and spent[0] >= max_cost:
+            return job, None, 0.0, f"budget: ${spent[0]:.2f} >= --max-cost ${max_cost:.2f}, not sent"
         try:
-            data, secs = call(m, body)
+            data, secs = call(m, body, patient=patient)
             return job, data, secs, None
         except CallError as e:
             return job, None, 0.0, str(e)
@@ -397,6 +422,7 @@ def review(cfg, work: Path, rules: Path, name: str, effort: str, workers: int, m
                                 usage["output_tokens"], usage["reasoning_tokens"], cost))
                     db.commit()
                     total += cost
+                    spent[0] = total
                 if verify:
                     (out_dir / f"{bf.stem}.verify.json").write_text(json.dumps(result, ensure_ascii=False, indent=2),
                                                                      encoding="utf-8")
@@ -417,6 +443,28 @@ def review(cfg, work: Path, rules: Path, name: str, effort: str, workers: int, m
     print(f"{name} {effort}: bu çalıştırmanın maliyeti ${total:.4f}")
 
 
+def estimate(cfg, work: Path, name: str, tier: str | None, prompt: str | None, rules: str | None, version: str,
+             think: int = 4000, per_sense: int = 60) -> float:
+    """Rough cost: ~4 characters a token; the system message read from the cache after the first call; output = a
+    thinking allowance per call + per_sense tokens per sense (most senses get no fix)."""
+    m = model_cfg(cfg, name, tier)
+    batches = sorted((work / "batches").glob("batch_*.txt"))
+    senses = len(json.loads((work / "entries.json").read_text(encoding="utf-8")))
+    if prompt:
+        sys_len = len(prompt_messages(prompt, "")[0])
+    else:
+        sys_len = len(INSTRUCTIONS_BY_VERSION[version] + Path(rules).read_text(encoding="utf-8"))
+    sys_tok = sys_len // 4
+    user_tok = sum(len(b.read_text(encoding="utf-8")) for b in batches) // 4
+    n = len(batches)
+    usage = dict(input_tokens=sys_tok * n + user_tok, cached_tokens=sys_tok * max(n - 1, 0),
+                 output_tokens=think * n + per_sense * senses)
+    cost = cost_of(m, usage)
+    print(f"{name} ({m['model']}, {m['tier']}): {n} çağrı, {senses} anlam | girdi ~{usage['input_tokens']:,} token "
+          f"(önbellekten ~{usage['cached_tokens']:,}), çıktı ~{usage['output_tokens']:,} → ~${cost:.2f}")
+    return cost
+
+
 def costs() -> None:
     db = open_db()
     rows = db.execute("""SELECT model, effort, tier, work, count(*), sum(input_tokens), sum(cached_tokens),
@@ -432,7 +480,12 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("work", nargs="?")
     ap.add_argument("--rules")
-    ap.add_argument("--model", choices=["sol", "astra"])
+    ap.add_argument("--model", choices=["sol", "astra", "luna"])
+    ap.add_argument("--prompt", help="prompts/<name>.<version>.md as the whole prompt, e.g. dictionary_review.v1 "
+                    "(no --rules)")
+    ap.add_argument("--patient", action="store_true", help="flex: wait without limit, never switch tier (decision 95)")
+    ap.add_argument("--max-cost", type=float, help="no new call once this run has spent this many dollars")
+    ap.add_argument("--estimate-only", action="store_true", help="print the cost estimate and stop")
     ap.add_argument("--effort", default="medium", choices=["none", "low", "medium", "high", "xhigh"])
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--max-output", type=int, default=32000)
@@ -451,7 +504,11 @@ if __name__ == "__main__":
     elif a.costs:
         costs()
     else:
-        if not (a.work and a.rules and a.model):
-            ap.error("work, --rules and --model are required")
-        review(config, Path(a.work), Path(a.rules), a.model, a.effort, a.workers, a.max_output,
-               [b for b in a.batches.split(",") if b], a.tier, a.instructions, a.tag, a.verify)
+        if not (a.work and a.model and (a.rules or a.prompt)):
+            ap.error("work, --model and --rules or --prompt are required")
+        if a.estimate_only:
+            estimate(config, Path(a.work), a.model, a.tier, a.prompt, a.rules, a.instructions)
+        else:
+            review(config, Path(a.work), Path(a.rules) if a.rules else None, a.model, a.effort, a.workers, a.max_output,
+                   [b for b in a.batches.split(",") if b], a.tier, a.instructions, a.tag, a.verify, a.prompt,
+                   a.patient, a.max_cost)
