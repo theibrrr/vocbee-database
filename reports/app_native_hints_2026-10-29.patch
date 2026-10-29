@@ -1,0 +1,399 @@
+diff --git a/lib/data/content/game_content_repository.dart b/lib/data/content/game_content_repository.dart
+index 02ef049..a501dc4 100644
+--- a/lib/data/content/game_content_repository.dart
++++ b/lib/data/content/game_content_repository.dart
+@@ -111,9 +111,9 @@ class GameContentRepository {
+     );
+   }
+ 
+-  /// Hint ladder in `hint_types.default_order`: definition and cloze in the
+-  /// target language, translation in the native language. Hint types the app
+-  /// does not know yet (e.g. `native_definition`) are left out.
++  /// Hints in `hint_types.default_order`: definition and cloze in the target
++  /// language; native definition, native cloze and translation in the native
++  /// language. Hint types the app does not know yet are left out.
+   Future<List<HintText>> hints({required int senseId, required String target, required String native}) async {
+     final rows = await _db.rawQuery(
+       '''
+@@ -125,10 +125,9 @@ class GameContentRepository {
+       ''',
+       [senseId, target, native],
+     );
+-    final known = HintType.values.asNameMap();
+     return [
+       for (final r in rows)
+-        if (known[r['hint_type']] case final type?)
++        if (HintType.fromDb(r['hint_type'] as String) case final type?)
+           HintText(
+             type: type,
+             text: r['text'] as String,
+diff --git a/lib/data/content/game_models.dart b/lib/data/content/game_models.dart
+index cd16118..1df1292 100644
+--- a/lib/data/content/game_models.dart
++++ b/lib/data/content/game_models.dart
+@@ -56,7 +56,21 @@ class PuzzleData {
+   final Set<String> bonusWords;
+ }
+ 
+-enum HintType { definition, translation, cloze }
++/// New values go at the end: `hint_unlocks.step` stores [Enum.index].
++enum HintType {
++  definition,
++  translation,
++  cloze,
++  nativeDefinition,
++  nativeCloze;
++
++  /// `hint_types.hint_type` in content.db (snake_case) → the app's value.
++  static HintType? fromDb(String name) =>
++      values.asNameMap()[name.replaceAllMapped(RegExp(r'_([a-z])'), (m) => m[1]!.toUpperCase())];
++
++  /// Shown in the native language: a monolingual course has no such step.
++  bool get inNative => this == translation || this == nativeDefinition || this == nativeCloze;
++}
+ 
+ class HintText {
+   const HintText({required this.type, required this.text, required this.givesAway, required this.lang});
+diff --git a/lib/domain/economy/economy_config.dart b/lib/domain/economy/economy_config.dart
+index 07f6b19..60b5fe1 100644
+--- a/lib/domain/economy/economy_config.dart
++++ b/lib/domain/economy/economy_config.dart
+@@ -11,8 +11,14 @@ class EconomyConfig {
+     this.starsPerPuzzleWithHints = 1,
+     this.starsPerMatching = 1,
+     this.starsPerSkippedMatching = 0,
+-    this.hintLadder = const [HintType.definition, HintType.cloze, HintType.translation],
+-    this.hintCosts = const {HintType.definition: 2, HintType.cloze: 1, HintType.translation: 2},
++    this.hintLadder = const [HintType.definition, HintType.cloze, HintType.nativeDefinition, HintType.nativeCloze],
++    this.hintCosts = const {
++      HintType.definition: 2,
++      HintType.cloze: 1,
++      HintType.nativeDefinition: 1,
++      HintType.nativeCloze: 1,
++      HintType.translation: 2,
++    },
+     this.revealWordCost = 2,
+     this.freeLettersPerPuzzle = 1,
+     this.lettersCountAsHints = false,
+@@ -37,7 +43,8 @@ class EconomyConfig {
+ 
+   /// Hint steps in the order they open; each opens only after the one
+   /// before it. A step the sense has no hint for is left out (a monolingual
+-  /// course has no translation).
++  /// course has no native steps). The translation is no longer a step
++  /// (vocbee-database decision 96); its cost stays for an older ladder.
+   final List<HintType> hintLadder;
+   final Map<HintType, int> hintCosts;
+ 
+diff --git a/lib/features/puzzle/hint_sheet.dart b/lib/features/puzzle/hint_sheet.dart
+index 8e4d2c8..f6901f5 100644
+--- a/lib/features/puzzle/hint_sheet.dart
++++ b/lib/features/puzzle/hint_sheet.dart
+@@ -106,6 +106,8 @@ class HintSheet extends StatelessWidget {
+                     HintType.definition => l.hintDefinition,
+                     HintType.translation => l.hintTranslation,
+                     HintType.cloze => l.hintCloze,
++                    HintType.nativeDefinition => l.hintNativeDefinition,
++                    HintType.nativeCloze => l.hintNativeCloze,
+                   },
+                   tag: [
+                     upperFor(languageName(l, hints[i].lang), ui),
+diff --git a/lib/features/puzzle/puzzle_screen.dart b/lib/features/puzzle/puzzle_screen.dart
+index bd56c25..8b55715 100644
+--- a/lib/features/puzzle/puzzle_screen.dart
++++ b/lib/features/puzzle/puzzle_screen.dart
+@@ -411,7 +411,7 @@ class _PuzzleScreenState extends ConsumerState<PuzzleScreen> with SingleTickerPr
+     if (word == null || course == null) return null;
+     final opened = _opened[word.senseId] ?? const {};
+     for (final type in _economy.hintLadder) {
+-      if (type == HintType.translation && course.nativeLang == course.targetLang) continue;
++      if (type.inNative && course.nativeLang == course.targetLang) continue;
+       if (!opened.contains(hintStep(type))) return _prices.hintCost(type);
+     }
+     return _prices.revealWordCost;
+@@ -435,12 +435,14 @@ class _PuzzleScreenState extends ConsumerState<PuzzleScreen> with SingleTickerPr
+         extra: TourLadder(
+           rows: [
+             for (final type in _economy.hintLadder)
+-              // A monolingual course has no translation step.
+-              if (type != HintType.translation || course.nativeLang != course.targetLang)
++              // A monolingual course has no native steps.
++              if (!type.inNative || course.nativeLang != course.targetLang)
+                 (
+                   switch (type) {
+                     HintType.definition => l.hintDefinition,
+                     HintType.cloze => l.hintCloze,
++                    HintType.nativeDefinition => l.hintNativeDefinition,
++                    HintType.nativeCloze => l.hintNativeCloze,
+                     HintType.translation => l.hintTranslation,
+                   },
+                   price(_prices.hintCost(type)),
+diff --git a/lib/l10n/app_de.arb b/lib/l10n/app_de.arb
+index 751abc7..34760c6 100644
+--- a/lib/l10n/app_de.arb
++++ b/lib/l10n/app_de.arb
+@@ -90,6 +90,8 @@
+   "hintDefinition": "Definition",
+   "hintTranslation": "Übersetzung",
+   "hintCloze": "Lückensatz",
++  "hintNativeDefinition": "Definition in deiner Sprache",
++  "hintNativeCloze": "Lückensatz in deiner Sprache",
+   "free": "gratis",
+   "unlockWithStars": "Für ★{cost} öffnen",
+   "openPreviousFirst": "Öffne zuerst Tipp {n}",
+diff --git a/lib/l10n/app_en.arb b/lib/l10n/app_en.arb
+index 0849439..153a905 100644
+--- a/lib/l10n/app_en.arb
++++ b/lib/l10n/app_en.arb
+@@ -90,6 +90,8 @@
+   "hintDefinition": "Definition",
+   "hintTranslation": "Translation",
+   "hintCloze": "Fill-in sentence",
++  "hintNativeDefinition": "Definition in your language",
++  "hintNativeCloze": "Fill-in sentence in your language",
+   "free": "free",
+   "unlockWithStars": "Unlock for ★{cost}",
+   "openPreviousFirst": "Open hint {n} first",
+diff --git a/lib/l10n/app_es.arb b/lib/l10n/app_es.arb
+index d7dfae3..df7c00d 100644
+--- a/lib/l10n/app_es.arb
++++ b/lib/l10n/app_es.arb
+@@ -90,6 +90,8 @@
+   "hintDefinition": "Definición",
+   "hintTranslation": "Traducción",
+   "hintCloze": "Frase con hueco",
++  "hintNativeDefinition": "Definición en tu idioma",
++  "hintNativeCloze": "Frase con hueco en tu idioma",
+   "free": "gratis",
+   "unlockWithStars": "Abrir por ★{cost}",
+   "openPreviousFirst": "Primero abre la pista {n}",
+diff --git a/lib/l10n/app_fr.arb b/lib/l10n/app_fr.arb
+index a501d9f..367eb0b 100644
+--- a/lib/l10n/app_fr.arb
++++ b/lib/l10n/app_fr.arb
+@@ -90,6 +90,8 @@
+   "hintDefinition": "Définition",
+   "hintTranslation": "Traduction",
+   "hintCloze": "Phrase à trou",
++  "hintNativeDefinition": "Définition dans ta langue",
++  "hintNativeCloze": "Phrase à trou dans ta langue",
+   "free": "gratuit",
+   "unlockWithStars": "Ouvrir pour ★{cost}",
+   "openPreviousFirst": "Ouvre d'abord l'indice {n}",
+diff --git a/lib/l10n/app_localizations.dart b/lib/l10n/app_localizations.dart
+index 54e4138..98a9b1c 100644
+--- a/lib/l10n/app_localizations.dart
++++ b/lib/l10n/app_localizations.dart
+@@ -602,6 +602,18 @@ abstract class AppLocalizations {
+   /// **'Boşluklu cümle'**
+   String get hintCloze;
+ 
++  /// No description provided for @hintNativeDefinition.
++  ///
++  /// In tr, this message translates to:
++  /// **'Ana dilde tanım'**
++  String get hintNativeDefinition;
++
++  /// No description provided for @hintNativeCloze.
++  ///
++  /// In tr, this message translates to:
++  /// **'Ana dilde boşluklu cümle'**
++  String get hintNativeCloze;
++
+   /// No description provided for @free.
+   ///
+   /// In tr, this message translates to:
+diff --git a/lib/l10n/app_localizations_de.dart b/lib/l10n/app_localizations_de.dart
+index 474cac0..ec7a24d 100644
+--- a/lib/l10n/app_localizations_de.dart
++++ b/lib/l10n/app_localizations_de.dart
+@@ -311,6 +311,12 @@ class AppLocalizationsDe extends AppLocalizations {
+   @override
+   String get hintCloze => 'Lückensatz';
+ 
++  @override
++  String get hintNativeDefinition => 'Definition in deiner Sprache';
++
++  @override
++  String get hintNativeCloze => 'Lückensatz in deiner Sprache';
++
+   @override
+   String get free => 'gratis';
+ 
+diff --git a/lib/l10n/app_localizations_en.dart b/lib/l10n/app_localizations_en.dart
+index beca58a..dea5db0 100644
+--- a/lib/l10n/app_localizations_en.dart
++++ b/lib/l10n/app_localizations_en.dart
+@@ -311,6 +311,12 @@ class AppLocalizationsEn extends AppLocalizations {
+   @override
+   String get hintCloze => 'Fill-in sentence';
+ 
++  @override
++  String get hintNativeDefinition => 'Definition in your language';
++
++  @override
++  String get hintNativeCloze => 'Fill-in sentence in your language';
++
+   @override
+   String get free => 'free';
+ 
+diff --git a/lib/l10n/app_localizations_es.dart b/lib/l10n/app_localizations_es.dart
+index 4dc4afc..30176df 100644
+--- a/lib/l10n/app_localizations_es.dart
++++ b/lib/l10n/app_localizations_es.dart
+@@ -313,6 +313,12 @@ class AppLocalizationsEs extends AppLocalizations {
+   @override
+   String get hintCloze => 'Frase con hueco';
+ 
++  @override
++  String get hintNativeDefinition => 'Definición en tu idioma';
++
++  @override
++  String get hintNativeCloze => 'Frase con hueco en tu idioma';
++
+   @override
+   String get free => 'gratis';
+ 
+diff --git a/lib/l10n/app_localizations_fr.dart b/lib/l10n/app_localizations_fr.dart
+index e68319f..8a6295c 100644
+--- a/lib/l10n/app_localizations_fr.dart
++++ b/lib/l10n/app_localizations_fr.dart
+@@ -312,6 +312,12 @@ class AppLocalizationsFr extends AppLocalizations {
+   @override
+   String get hintCloze => 'Phrase à trou';
+ 
++  @override
++  String get hintNativeDefinition => 'Définition dans ta langue';
++
++  @override
++  String get hintNativeCloze => 'Phrase à trou dans ta langue';
++
+   @override
+   String get free => 'gratuit';
+ 
+diff --git a/lib/l10n/app_localizations_tr.dart b/lib/l10n/app_localizations_tr.dart
+index befb318..cf6b0c8 100644
+--- a/lib/l10n/app_localizations_tr.dart
++++ b/lib/l10n/app_localizations_tr.dart
+@@ -298,6 +298,12 @@ class AppLocalizationsTr extends AppLocalizations {
+   @override
+   String get hintCloze => 'Boşluklu cümle';
+ 
++  @override
++  String get hintNativeDefinition => 'Ana dilde tanım';
++
++  @override
++  String get hintNativeCloze => 'Ana dilde boşluklu cümle';
++
+   @override
+   String get free => 'ücretsiz';
+ 
+diff --git a/lib/l10n/app_tr.arb b/lib/l10n/app_tr.arb
+index fe1d0d6..6426e54 100644
+--- a/lib/l10n/app_tr.arb
++++ b/lib/l10n/app_tr.arb
+@@ -215,6 +215,8 @@
+   "hintDefinition": "Tanım",
+   "hintTranslation": "Karşılık",
+   "hintCloze": "Boşluklu cümle",
++  "hintNativeDefinition": "Ana dilde tanım",
++  "hintNativeCloze": "Ana dilde boşluklu cümle",
+   "free": "ücretsiz",
+   "unlockWithStars": "★{cost} ile aç",
+   "@unlockWithStars": {
+diff --git a/test/data/game_content_repository_test.dart b/test/data/game_content_repository_test.dart
+index 35e57f0..bfd8bd1 100644
+--- a/test/data/game_content_repository_test.dart
++++ b/test/data/game_content_repository_test.dart
+@@ -53,21 +53,31 @@ void main() {
+     }
+   });
+ 
+-  test('hint ladder: target definition, target cloze, native translation', () async {
++  test('hints: target definition and cloze, then native definition, cloze and translation', () async {
+     final hints = await repo.hints(senseId: 8936, target: 'en', native: 'tr');
+-    expect(hints.map((h) => h.type), [HintType.definition, HintType.cloze, HintType.translation]);
++    expect(hints.map((h) => h.type), [
++      HintType.definition,
++      HintType.cloze,
++      HintType.nativeDefinition,
++      HintType.nativeCloze,
++      HintType.translation,
++    ]);
+     expect(hints[1].text, contains('____'));
+-    expect(hints[2].text, 'sıra');
++    expect(hints[2].lang, 'tr');
++    expect(hints[3].text, contains('____'));
++    expect(hints[4].text, 'sıra');
+   });
+ 
+   test('hint types the app does not know are left out', () async {
+     final mem = await databaseFactoryFfi.openDatabase(inMemoryDatabasePath);
+     await mem.execute('CREATE TABLE hint_types (hint_type TEXT, text_lang TEXT, default_order INTEGER)');
+     await mem.execute('CREATE TABLE hints (sense_id INTEGER, hint_type TEXT, lang TEXT, text TEXT, gives_away INTEGER)');
+-    await mem.execute("INSERT INTO hint_types VALUES ('definition', 'target', 1), ('native_definition', 'native', 3)");
+-    await mem.execute("INSERT INTO hints VALUES (1, 'definition', 'en', 'a row', 0), (1, 'native_definition', 'tr', 'bir sıra', 0)");
++    await mem.execute("INSERT INTO hint_types VALUES ('definition', 'target', 1), ('native_definition', 'native', 3), ('native_audio', 'native', 6)");
++    await mem.execute(
++      "INSERT INTO hints VALUES (1, 'definition', 'en', 'a row', 0), (1, 'native_definition', 'tr', 'bir sıra', 0), (1, 'native_audio', 'tr', 'x', 0)",
++    );
+     final hints = await GameContentRepository(mem).hints(senseId: 1, target: 'en', native: 'tr');
+-    expect(hints.map((h) => h.type), [HintType.definition]);
++    expect(hints.map((h) => h.type), [HintType.definition, HintType.nativeDefinition]);
+     await mem.close();
+   });
+ 
+diff --git a/test/domain/economy_config_test.dart b/test/domain/economy_config_test.dart
+index 08aeb58..ce46762 100644
+--- a/test/domain/economy_config_test.dart
++++ b/test/domain/economy_config_test.dart
+@@ -7,22 +7,43 @@ HintText _hint(HintType type, [String lang = 'en']) => HintText(type: type, text
+ void main() {
+   const economy = EconomyConfig();
+ 
+-  test('the ladder is definition, example sentence, translation', () {
+-    final hints = [_hint(HintType.definition), _hint(HintType.translation, 'tr'), _hint(HintType.cloze)];
+-    expect(economy.ladder(hints).map((h) => h.type), [HintType.definition, HintType.cloze, HintType.translation]);
++  test('the ladder is definition, fill-in sentence, then both again in the native language; no translation', () {
++    final hints = [
++      _hint(HintType.nativeCloze, 'tr'),
++      _hint(HintType.definition),
++      _hint(HintType.translation, 'tr'),
++      _hint(HintType.nativeDefinition, 'tr'),
++      _hint(HintType.cloze),
++    ];
++    expect(economy.ladder(hints).map((h) => h.type), [
++      HintType.definition,
++      HintType.cloze,
++      HintType.nativeDefinition,
++      HintType.nativeCloze,
++    ]);
+   });
+ 
+-  test('a monolingual course has no translation step', () {
++  test('a monolingual course has no native steps', () {
+     final hints = [_hint(HintType.cloze, 'tr'), _hint(HintType.definition, 'tr')];
+     expect(economy.ladder(hints).map((h) => h.type), [HintType.definition, HintType.cloze]);
++    expect(HintType.values.where((t) => t.inNative), [HintType.translation, HintType.nativeDefinition, HintType.nativeCloze]);
+   });
+ 
+-  test('opening the word costs 7 stars in all, steps 2 + 1 + 2 + 2', () {
++  test('opening the word costs 7 stars in all, steps 2 + 1 + 1 + 1 + 2', () {
+     final costs = [for (final t in economy.hintLadder) economy.hintCost(t), economy.revealWordCost];
+-    expect(costs, [2, 1, 2, 2]);
++    expect(costs, [2, 1, 1, 1, 2]);
+     expect(costs.reduce((a, b) => a + b), 7);
+   });
+ 
++  test('content.db names map to the enum; new values come last (hint_unlocks stores the index)', () {
++    expect(HintType.fromDb('native_definition'), HintType.nativeDefinition);
++    expect(HintType.fromDb('native_cloze'), HintType.nativeCloze);
++    expect(HintType.fromDb('cloze'), HintType.cloze);
++    expect(HintType.fromDb('native_audio'), isNull);
++    expect(HintType.values.map((t) => t.index), [0, 1, 2, 3, 4]);
++    expect(HintType.translation.index, 1);
++  });
++
+   test('with Premium every hint step is free; rewards stay', () {
+     final premium = economy.premiumPrices();
+     for (final t in economy.hintLadder) {
