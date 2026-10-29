@@ -41,5 +41,36 @@ class AppHintTypes(unittest.TestCase):
         self.assertTrue(pub.app_skips_unknown_hints(app))
 
 
+class Slim(unittest.TestCase):
+    def test_app_copy_drops_what_the_app_does_not_read(self):
+        """Decision 99: concepts, unused senses columns, puzzles.quality, hint_types.strength, empty tables go;
+        the rest (and the references to senses) stays."""
+        import sqlite3
+        from wabeely.export_multi import multi_schema
+        p = Path(tempfile.mkdtemp()) / "c.db"
+        c = sqlite3.connect(p)
+        c.executescript(multi_schema())
+        c.execute("INSERT INTO languages(code, name, name_en, alphabet, is_target, is_native) VALUES ('en','English','English','abc',1,1)")
+        c.execute("INSERT INTO concepts VALUES (1, 'en.x', 'x', NULL)")
+        c.execute("INSERT INTO words(word_id, lang, lemma, play_form, freq_rank) VALUES (1,'en','x','X',1)")
+        c.execute("INSERT INTO senses VALUES (7, 1, 1, 'x', 'noun', 'A1', 1, 1.0, NULL, 'active')")
+        c.execute("INSERT INTO definitions(sense_id, lang, text) VALUES (7, 'en', 'a thing')")
+        c.commit()
+        c.close()
+        self.assertFalse(pub.is_slim(p))
+        pub.slim(p)
+        self.assertTrue(pub.is_slim(p))
+        c = sqlite3.connect(p)
+        self.assertEqual([r[1] for r in c.execute("PRAGMA table_info(senses)")],
+                         ["sense_id", "word_id", "pos", "cefr", "grammar", "status"])
+        tables = {r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+        self.assertFalse(tables & {"concepts", "curricula", "curriculum_items", "example_translations"})
+        self.assertNotIn("quality", [r[1] for r in c.execute("PRAGMA table_info(puzzles)")])
+        self.assertIn("REFERENCES senses(", c.execute("SELECT sql FROM sqlite_master WHERE name='definitions'").fetchone()[0])
+        self.assertEqual(c.execute("PRAGMA foreign_key_check").fetchall(), [])
+        self.assertEqual(c.execute("SELECT text FROM definitions WHERE sense_id=7").fetchone()[0], "a thing")
+        c.close()
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -910,3 +910,14 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
 
   Reasoning modelleri temperature parametresini desteklemeyebilir; bu yüzden OpenAI tarafında düşük temperature yerine düşük `reasoning_effort` kullanılıyor.
 - **Batch API** henüz uygulanmadı (`use_batch_api: false`). Pilot için gerekmiyor.
+
+98. **Tam sözlük incelemesi: önce Luna, sonra Luna'nın notlarıyla Sol** (2026-10-29, kullanıcı: "Önce full database'de Luna çalıştırsak … Daha sonra full SOL çalıştırsak ve o da hem her şeyi sıfırdan incelesin … lunanın tik atmadıklarına notları okuyup"; "Flex (~$47)").
+    - Kapsam: hedef tanım ve örnek (1. ve 2. ipucu), 4 dildeki karşılıklar, anlam, eksik anlam, tür, cinsiyet, seviye, başlık yazımı. Ana dil metinleri (3. ve 4. ipucu) dahil değil; inceleme bitince v4 ile temiz kaynaktan yeniden yazılır.
+    - `prompts/dictionary_review.v1.md` (Luna) ve `.v2.md` (Sol: Luna'nın düzeltmeleri "yardımcı editörün notları", her nota kabul / ret). Araç: `tools/review/azure_review.py --prompt … --notes-from results_luna_medium_v1 --patient --max-cost`; ilerleme `tools/review_progress.py`.
+    - Pilot (202 anlam): Sol, Luna'nın yanlış 7 notunun 7'sini reddetti; bilinen 7 hatanın 5'i bulundu. Bulgu: `docs/findings/dictionary_review_pilot_2026-10-29.md`.
+    - Tam koşu flex'te, sınırlar dil başına Luna $1,5, Sol $10.
+
+99. **Uygulamaya giden kopya inceltilir; ipuçları tablolardan üretilebilir** (2026-10-29, uygulama ajanının ölçümü ve önerisi, kullanıcı: "Database temizle ve publish_to_app.py yap").
+    - `tools/publish_to_app.py` kopyada şunları atar ve VACUUM çalıştırır: `concepts`, `senses` concept_id / sense_key / commonness / game_eligible, `puzzles.quality`, `hint_types.strength`, boş `example_translations`, `curricula`, `curriculum_items`. `dist/content.db` tam kalır (inceleme araçları sense_key ve concepts kullanır). 197,8 → 186,2 MB.
+    - Export'a eklendi: `definitions.gives_away`, `translations.gives_away` (rank 1 çeviri ipucu), `examples.gives_away` ve `examples.highlights` (rank 1 cümlenin boşaltılan aralıkları "a-b;c-d"). Gerçek veritabanında 877.623 ipucunun hepsi bu tablolardan birebir üretiliyor (test: `test_hints_can_be_built_from_the_tables`).
+    - `hints` tablosu, uygulama ipuçlarını kendisi üretene kadar kalır; sonra publish onu da atar (~80 MB).

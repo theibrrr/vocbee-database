@@ -10,7 +10,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 2. **Ücretli komutlar** (`python -m wabeely run ...`, `python -m wabeely smoke`) yalnızca kullanıcı onayıyla çalışır. Önce `run ... --estimate-only` ile tahmini göster. `--yes` sadece kullanıcı açıkça isterse.
 3. **`build/pipeline_v2.db` silinmez ve git'e girmez.** Tüm LLM yanıtları ve önbellek orada (~500 MB); kaybolursa aynı işler tekrar ödenir. `build/pipeline.db` eski pilot DB'si; dokunma.
 4. **Prompt dosyaları değiştirilmez.** Yeni sürüm aç (`prompts/<ad>.v<N+1>.md`), `config.yaml → prompts`'u güncelle, `docs/decisions.md`'ye karar ekle. Prompt örnekleri pilot listesinde olmayan kelimelerden seçilir.
-5. **Kararlar** `docs/decisions.md`'ye numaralı eklenir (şu an 97). Pilot/ölçek bulguları `docs/findings/` altına yazılır.
+5. **Kararlar** `docs/decisions.md`'ye numaralı eklenir (şu an 99). Pilot/ölçek bulguları `docs/findings/` altına yazılır.
 6. **Her kod değişikliğinden sonra testler:** `python -m unittest discover -s tests` (API çağırmaz). Komutlar `.venv` ile çalışır: sistem Python'unda zeyrek yok, Türkçe kontroller bozulur (karar 90).
 7. **`run --redo` sonrası Claude düzeltmeleri yeniden uygulanır:** `apply-fixes` ile `reports/claude_fixes.jsonl`, `claude_fixes_queue.jsonl`, `claude_fixes_final.jsonl` sırayla, sonra `export`.
 8. **Paralel ajan / büyük inceleme işleri** kullanım limitini hızla tüketir; kullanıcıya kalan işi yüzde olarak söyleyip onay al.

@@ -24,6 +24,59 @@ def info(p):
     c.close()
     return ok, ver, built, n
 
+# Karar 99: uygulamanın okumadığı şeyler yalnız uygulamaya giden kopyadan atılır (dist/content.db tam kalır; inceleme
+# araçları sense_key ve concepts kullanır). Uygulama ajanının ölçümü (2026-10-29): okunmayanlar concepts, senses
+# concept_id / sense_key / commonness / game_eligible, puzzles.quality, hint_types.strength ve boş üç tablo.
+# hints tablosu uygulama ipuçlarını kendisi üretene kadar kalır.
+SENSES_APP = """CREATE TABLE senses (
+    sense_id INTEGER PRIMARY KEY,
+    word_id  INTEGER NOT NULL REFERENCES words(word_id),
+    pos      TEXT NOT NULL,
+    cefr     TEXT NOT NULL CHECK (cefr IN ('A1','A2','B1','B2','C1')),
+    grammar  TEXT,
+    status   TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active','retired'))
+)"""
+DROP_TABLES = ("example_translations", "curriculum_items", "curricula")
+
+
+def is_slim(p):
+    c = sqlite3.connect(f"file:{p.as_posix()}?mode=ro", uri=True)
+    has = c.execute("SELECT count(*) FROM sqlite_master WHERE type='table' AND name='concepts'").fetchone()[0]
+    c.close()
+    return not has
+
+
+def slim(p):
+    c = sqlite3.connect(p)
+    c.execute("PRAGMA foreign_keys=OFF")
+    tables = {r[0] for r in c.execute("SELECT name FROM sqlite_master WHERE type='table'")}
+    cols = {t: {r[1] for r in c.execute(f"PRAGMA table_info({t})")} for t in tables}
+    if "concept_id" in cols.get("senses", set()):
+        keep = ["sense_id", "word_id", "pos", "cefr", "grammar", "status"]
+        # SQLite's recipe: new table, copy, drop the old one, rename (renaming the old one first would rewrite the
+        # REFERENCES senses(...) of the other tables to the old name)
+        c.execute(SENSES_APP.replace("CREATE TABLE senses", "CREATE TABLE senses_app"))
+        c.execute(f"INSERT INTO senses_app ({', '.join(keep)}) SELECT {', '.join(keep)} FROM senses")
+        c.execute("DROP TABLE senses")   # its indexes go with it
+        c.execute("ALTER TABLE senses_app RENAME TO senses")
+        c.execute("CREATE INDEX idx_senses_word ON senses(word_id)")
+        c.execute("CREATE INDEX idx_senses_level ON senses(cefr, status)")
+    for t in DROP_TABLES + ("concepts",):
+        if t in tables:
+            c.execute(f"DROP TABLE {t}")
+    if "quality" in cols.get("puzzles", set()):
+        c.execute("ALTER TABLE puzzles DROP COLUMN quality")
+    if "strength" in cols.get("hint_types", set()):
+        c.execute("ALTER TABLE hint_types DROP COLUMN strength")
+    c.commit()
+    bad = c.execute("PRAGMA foreign_key_check").fetchall()
+    if bad:
+        c.close()
+        raise SystemExit(f"İnceltme sonrası foreign_key_check: {bad[:5]}")
+    c.execute("VACUUM")
+    c.close()
+
+
 def app_hint_types(app):
     """HintType enum değerleri (lib/data/content/game_models.dart); bulunamazsa None. Gelişmiş enum'da
     değerler ilk ';' ya da '}' karakterine kadar; yorumlar atlanır."""
@@ -78,11 +131,21 @@ def main():
     if dst.exists():
         _, old_ver, old_built, old_n = info(dst)
         print(f"Uygulamadaki: {old_ver} ({old_built}) {old_n}")
-        if old_built == built and old_ver == ver:
+        if old_built == built and old_ver == ver and is_slim(dst):
             print("Aynı export zaten uygulamada; kopyalanmadı.")
             sys.exit(0)
     dst.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(src, dst)
+    tmp = dst.with_name(dst.name + ".tmp")
+    shutil.copyfile(src, tmp)
+    before = tmp.stat().st_size
+    slim(tmp)
+    ok, _, _, n_tmp = info(tmp)
+    if ok != "ok" or n_tmp != n:
+        tmp.unlink()
+        sys.exit(f"İnceltilmiş kopya bozuk ({ok}, {n_tmp} ≠ {n}); kopyalanmadı.")
+    tmp.replace(dst)
+    print(f"İnceltildi:   {before / 1048576:.1f} MB → {dst.stat().st_size / 1048576:.1f} MB "
+          f"(concepts, kullanılmayan sütunlar, boş tablolar; VACUUM)")
     print(f"Kopyalandı:   {ver} ({built}) {n}")
     print(f"→ {dst}")
     print(f'Sonra uygulama reposunda: git add assets/db/{name} && git commit -m "{name} {ver} ({built})"')

@@ -52,6 +52,31 @@ class ExportMulti(unittest.TestCase):
         conn.close()
         self.cfg = load_config(self.tmp / "config.yaml", root=self.tmp)
 
+    def test_hints_can_be_built_from_the_tables(self):
+        """Decision 99: every hint row is the text of definitions / translations rank 1 / examples rank 1 (blanked at
+        highlights), with the same gives_away, so the app can drop the hints table."""
+        self.assertEqual(run_export_multi(self.cfg), 0)
+        c = sqlite3.connect(self.tmp / "dist/content.db")
+        n = 0
+        for sid, kind, lang, text, ga in c.execute("SELECT sense_id, hint_type, lang, text, gives_away FROM hints").fetchall():
+            if kind in ("definition", "native_definition"):
+                row = c.execute("SELECT text, gives_away FROM definitions WHERE sense_id=? AND lang=?", (sid, lang)).fetchone()
+            elif kind == "translation":
+                row = c.execute("SELECT text, gives_away FROM translations WHERE sense_id=? AND native_lang=? AND rank=1",
+                                (sid, lang)).fetchone()
+            else:
+                ex, spans, g = c.execute("SELECT text, highlights, gives_away FROM examples WHERE sense_id=? AND lang=? "
+                                         "AND rank=1", (sid, lang)).fetchone()
+                out, last = [], 0
+                for part in spans.split(";"):
+                    a, b = map(int, part.split("-"))
+                    out += [ex[last:a], "____"]
+                    last = b
+                row = ("".join(out) + ex[last:], g)
+            self.assertEqual(row, (text, ga), (kind, lang, text))
+            n += 1
+        self.assertGreater(n, 0)
+
     def test_one_content_db(self):
         self.assertEqual(run_export_multi(self.cfg), 0)
         c = sqlite3.connect(self.tmp / "dist/content.db")

@@ -41,13 +41,39 @@ def _now() -> str:
 
 
 def multi_schema() -> str:
-    """Content schema v2 + the additive columns of decision 63."""
+    """Content schema v2 + the additive columns of decision 63 and decision 99 (the app builds the hints itself from
+    these tables, so the hints table can go later): gives_away next to the text a hint is made of, and the blanked
+    ranges of the rank-1 example ("5-11" or "5-11;30-38", code points)."""
     a = "    text       TEXT NOT NULL,\n    UNIQUE (sense_id, lang, rank)\n);"
     assert a in CONTENT_SCHEMA
     return CONTENT_SCHEMA.replace(a, "    text       TEXT NOT NULL,\n"
                                      "    highlight_start INTEGER,             -- the word in the sentence: text[start:end]\n"
                                      "    highlight_end   INTEGER,             -- (code points, 0-based, end excluded)\n"
-                                     "    UNIQUE (sense_id, lang, rank)\n);", 1)
+                                     "    UNIQUE (sense_id, lang, rank)\n);", 1) + """
+ALTER TABLE definitions  ADD COLUMN gives_away INTEGER NOT NULL DEFAULT 0;  -- as a hint, nearly gives the word away
+ALTER TABLE translations ADD COLUMN gives_away INTEGER NOT NULL DEFAULT 0;  -- rank 1 is the translation hint
+ALTER TABLE examples     ADD COLUMN gives_away INTEGER NOT NULL DEFAULT 0;  -- the blanked sentence (rank 1)
+ALTER TABLE examples     ADD COLUMN highlights TEXT;                        -- rank 1: the blanked ranges "a-b;c-d"
+"""
+
+
+def spans_text(spans: list[tuple[int, int]]) -> str | None:
+    """Decision 99: the blanked ranges of the cloze, "a-b" or "a-b;c-d" for a blank of more than one piece (Seine
+    Darstellung ____ nicht mit den Fakten ____.). Always written, so the app never has to guess from the highlight."""
+    return ";".join(f"{a}-{b}" for a, b in spans) or None
+
+
+def write_gives_away(out: sqlite3.Connection, hint_rows: list[tuple], spans: dict[tuple[int, str], list]) -> None:
+    """Decision 99: the hint's gives_away on the row it is made of, and the multi-piece blank of each rank-1 example."""
+    for sid, kind, lang, _text, ga in hint_rows:
+        if kind in ("definition", "native_definition"):
+            out.execute("UPDATE definitions SET gives_away=? WHERE sense_id=? AND lang=?", (ga, sid, lang))
+        elif kind == "translation":
+            out.execute("UPDATE translations SET gives_away=? WHERE sense_id=? AND native_lang=? AND rank=1",
+                        (ga, sid, lang))
+        elif kind in ("cloze", "native_cloze"):
+            out.execute("UPDATE examples SET gives_away=?, highlights=? WHERE sense_id=? AND lang=? AND rank=1",
+                        (ga, spans_text(spans.get((sid, lang)) or []), sid, lang))
 
 
 def target_config(cfg: Config, target: str) -> Config:
@@ -155,7 +181,7 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
             sid = r["sense_id"]
             d = checks.tidy_definition(conn.execute(
                 "SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, target)).fetchone()[0], known, nouns)
-            out.execute("INSERT INTO definitions VALUES (?,?,?)", (sid_out, target, d))
+            out.execute("INSERT INTO definitions(sense_id, lang, text) VALUES (?,?,?)", (sid_out, target, d))
             ex = conn.execute("SELECT * FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id",
                               (sid, target)).fetchall()
             for rank, e in enumerate(ex, start=1):
@@ -176,26 +202,30 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
                 trs = [t for (t,) in conn.execute(
                     "SELECT text FROM translations WHERE sense_id=? AND lang=? ORDER BY is_primary DESC, rowid", (sid, n))]
                 for rank, t in enumerate(trs, start=1):
-                    out.execute("INSERT INTO translations VALUES (?,?,?,?)", (sid_out, n, rank, t))
+                    out.execute("INSERT INTO translations(sense_id, native_lang, rank, text) VALUES (?,?,?,?)",
+                                (sid_out, n, rank, t))
                     st["translations"] += 1
                 if trs:
                     hint_rows.append((sid_out, "translation", n, trs[0], int(hints.translation_gives_away(trs[0], lemma))))
             cz = hints.cloze(ex[0]["text"], target, lemma, ex[0]["form_used"]) if ex else None
+            spans = {(sid_out, target): hints.word_spans(ex[0]["text"], target, lemma, ex[0]["form_used"]) if ex else []}
             if cz:
                 hint_rows.append((sid_out, "cloze", target, cz, int(hints.cloze_gives_away(cz, target, lemma))))
             else:
                 st["cloze_missing"].append(sense_nat)
             for n in natives:
-                hint_rows += write_native(conn, out, st["native"][n], r, sid_out, target, n, lemma, has_native)
+                hint_rows += write_native(conn, out, st["native"][n], r, sid_out, target, n, lemma, has_native, spans)
             out.executemany("INSERT INTO hints VALUES (?,?,?,?,?)", hint_rows)
+            write_gives_away(out, hint_rows, spans)
             st["hints"] += len(hint_rows)
             st["hints_gives_away"] += sum(x[4] for x in hint_rows)
     return st
 
 
 def write_native(conn: sqlite3.Connection, out: sqlite3.Connection, st: dict, r: sqlite3.Row, sid_out: int,
-                 target: str, n: str, lemma: str, has_native: bool) -> list[tuple]:
-    """Decision 90: the native definition and example of one sense, if current and not flagged; their hint rows."""
+                 target: str, n: str, lemma: str, has_native: bool, spans_out: dict | None = None) -> list[tuple]:
+    """Decision 90: the native definition and example of one sense, if current and not flagged; their hint rows.
+    spans_out: gets the blanked ranges of the native example (decision 99)."""
     sid = r["sense_id"]
     if not native_text.native_translations(conn, sid, n):
         return []
@@ -209,9 +239,11 @@ def write_native(conn: sqlite3.Connection, out: sqlite3.Connection, st: dict, r:
         return []
     trs = native_text.native_translations(conn, sid, n)
     d = native_text.tidy(nc["definition"], n)
-    out.execute("INSERT INTO definitions VALUES (?,?,?)", (sid_out, n, d))
+    out.execute("INSERT INTO definitions(sense_id, lang, text) VALUES (?,?,?)", (sid_out, n, d))
     # decision 96: the full sentence stays in examples (highlight on the equivalent); the hint is it blanked out
     spans = native_text.cloze_spans(nc["example"], n, trs, nc["form_used"])
+    if spans_out is not None:
+        spans_out[(sid_out, n)] = spans
     span = (spans[0][0], spans[-1][1]) if spans else None
     if span is None:
         st["highlight_missing"] += 1
