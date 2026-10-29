@@ -170,6 +170,14 @@ SCHEMA = {
     },
 }
 
+# decision 98: the second reviewer also judges every note of the first one (prompts/dictionary_review.v2.md)
+SCHEMA_NOTES = json.loads(json.dumps(SCHEMA))
+SCHEMA_NOTES["required"].append("note_decisions")
+SCHEMA_NOTES["properties"]["note_decisions"] = {"type": "array", "items": {
+    "type": "object", "additionalProperties": False, "required": ["key", "field", "verdict", "reason"],
+    "properties": {"key": {"type": "string"}, "field": {"type": "string"},
+                   "verdict": {"type": "string", "enum": ["accept", "reject"]}, "reason": {"type": "string"}}}}
+
 # Second, skeptical pass over the reviewer's proposals only (same idea as tools/review/AGENT_VERIFY.md).
 VERIFY_TASK = """Your task now: another reviewer read the
 batch and proposed the fixes listed after it. Decide on EACH proposed fix:
@@ -338,7 +346,7 @@ def prompt_messages(prompt: str, batch: str) -> tuple[str, str]:
 
 def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers: int, max_out: int, only: list[str],
            tier: str | None, version: str, tag: str, verify: str | None = None, prompt: str | None = None,
-           patient: bool = False, max_cost: float | None = None) -> None:
+           patient: bool = False, max_cost: float | None = None, notes_from: str | None = None) -> None:
     """verify: a results folder of WORK (e.g. results_sol_medium); its proposals are judged and written next to them
     as batch_NNN.verify.json (merge_agent_results.py format). prompt: see prompt_messages (no verify). max_cost: no
     new call once this run has spent that much."""
@@ -369,6 +377,13 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
             user = (bf.read_text(encoding="utf-8") + "\n\nPROPOSED FIXES\n=============\n"
                     + json.dumps(fixes, ensure_ascii=False, indent=1))
             body = build_body(m, system, user, effort, max_out, VERIFY_SCHEMA, "verify")
+        elif prompt and notes_from:   # decision 98: the first reviewer's fixes as the junior editor's notes
+            rp = work / notes_from / f"{bf.stem}.review.json"
+            notes = [{k: x[k] for k in ("key", "field", "new_value", "alternatives", "reason")}
+                     for x in (json.loads(rp.read_text(encoding="utf-8"))["fixes"] if rp.exists() else [])]
+            user = (bf.read_text(encoding="utf-8") + "\n\nJUNIOR EDITOR'S NOTES\n=====================\n"
+                    + (json.dumps(notes, ensure_ascii=False, indent=1) if notes else "(none)"))
+            body = build_body(m, *prompt_messages(prompt, user), effort, max_out, SCHEMA_NOTES, "review_notes")
         elif prompt:
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out)
         else:
@@ -432,9 +447,11 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
                           f"out {usage['output_tokens']} | ${cost:.4f}", flush=True)
                     continue
                 unknown = [f["key"] for f in result["fixes"] if f["key"] not in entries]
-                (out_dir / f"{bf.stem}.review.json").write_text(json.dumps(
-                    {"batch": bf.stem, "reviewed": result["reviewed"], "fixes": result["fixes"]},
-                    ensure_ascii=False, indent=2), encoding="utf-8")
+                saved = {"batch": bf.stem, "reviewed": result["reviewed"], "fixes": result["fixes"]}
+                if "note_decisions" in result:
+                    saved["note_decisions"] = result["note_decisions"]
+                (out_dir / f"{bf.stem}.review.json").write_text(json.dumps(saved, ensure_ascii=False, indent=2),
+                                                                 encoding="utf-8")
                 print(f"{bf.stem}: {result['reviewed']} kontrol, {len(result['fixes'])} öneri"
                       f"{f', bilinmeyen anahtar {unknown}' if unknown else ''} | {secs:.0f} sn | tier {data.get('service_tier')}"
                       f" | in {usage['input_tokens']} (önbellek {usage['cached_tokens']}) out {usage['output_tokens']}"
@@ -486,6 +503,8 @@ if __name__ == "__main__":
     ap.add_argument("--patient", action="store_true", help="flex: wait without limit, never switch tier (decision 95)")
     ap.add_argument("--max-cost", type=float, help="no new call once this run has spent this many dollars")
     ap.add_argument("--estimate-only", action="store_true", help="print the cost estimate and stop")
+    ap.add_argument("--notes-from", metavar="RESULTS_DIR", help="with --prompt: the fixes in WORK/RESULTS_DIR go to the "
+                    "model as the junior editor's notes, and it judges each (decision 98)")
     ap.add_argument("--effort", default="medium", choices=["none", "low", "medium", "high", "xhigh"])
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--max-output", type=int, default=32000)
@@ -511,4 +530,4 @@ if __name__ == "__main__":
         else:
             review(config, Path(a.work), Path(a.rules) if a.rules else None, a.model, a.effort, a.workers, a.max_output,
                    [b for b in a.batches.split(",") if b], a.tier, a.instructions, a.tag, a.verify, a.prompt,
-                   a.patient, a.max_cost)
+                   a.patient, a.max_cost, a.notes_from)

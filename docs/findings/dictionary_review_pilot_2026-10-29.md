@@ -18,3 +18,11 @@
 ## Tam inceleme tahmini (63 bin anlam)
 
 Pilot ölçeğiyle: Luna flex ~$3,5, Sol flex ~$35 (standart iki katı). Öneri sayısı ~29 bin; Claude'un hepsini okuması mümkün değil.
+
+## İki adım: Luna notları + Sol v2 (`prompts/dictionary_review.v2.md`, `--notes-from`)
+
+Luna v1 sonuçları "yardımcı editörün notları" olarak Sol'a verildi; Sol her şeyi sıfırdan inceledi ve her nota karar yazdı. Standart tier, $0,277.
+- Luna'nın 37 notu: 19 kabul, 18 ret. Benim yanlış dediğim 7 notun **7'si de reddedildi** (industrial/sanayi, anoche ×2, apanage/preserve, instantané/enstantane, game_eligible ×2). Reddedilen doğru notların çoğu tartışmalı (Rate, hebdomadairement, caballito "denizatı" bölgesel, escritorio "ofis" bölgesel).
+- Bilinen hatalar: 5/7 (uno, muhacir, protestation, artı notlardan radyum ve meta). escritorio'yu "ofis anlamı bölgesel olarak var" diye reddetti (savunulabilir); porte bu kez önerilmedi.
+- Sol v2'nin kendi 61 önerisi: kabaca ~%80 doğru, ~%13 zevk, ~%5 yanlış (v1'le aynı düzey). Yeni doğru bulgular: mask seviyesi B2 → A2, tür "canlı türü" eksik, mubah / zapt etmek başlık düzeltmesi (headword alanı), holländisch ve ungünstig boşluk testi.
+- Tam inceleme tahmini (63 bin anlam): Luna flex ~$3,5 + Sol v2 flex ~$43 (standart ~$86). Öneri sayısı ~19 bin, eksik anlam önerisi ~3 bin.
