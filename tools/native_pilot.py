@@ -37,6 +37,7 @@ import random
 import re
 import sqlite3
 import sys
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
@@ -209,13 +210,18 @@ def call_batches(m, name, effort, work, jobs, max_out, workers, label, budget: d
         bname, body, h, cached = job
         if cached is not None:
             return job, cached, 0.0, None
-        if budget and budget["spent"] >= budget["max"]:
-            return job, None, 0.0, f"maliyet sınırı ${budget['max']} aşıldı; gönderilmedi"
-        try:
-            data, secs = az.call(m, body)
-            return job, data, secs, None
-        except az.CallError as e:
-            return job, None, 0.0, str(e)
+        while True:
+            if budget and budget["spent"] >= budget["max"]:
+                return job, None, 0.0, f"maliyet sınırı ${budget['max']} aşıldı; gönderilmedi"
+            try:
+                data, secs = az.call(m, body)
+                return job, data, secs, None
+            except az.CallError as e:
+                # decision 95 (user): flex with no capacity waits and tries again; never switches to standard
+                if not e.retryable:
+                    return job, None, 0.0, str(e)
+                print(f"  {bname}: {str(e)[:80]} — 5 dk sonra yeniden (flex bekleniyor)", flush=True)
+                time.sleep(300)
 
     out = {}
     first = [j for j in prepared if j[3] is None][:1]      # writes the prompt cache before the parallel calls
