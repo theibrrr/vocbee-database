@@ -19,8 +19,8 @@ out = Path(a.out); (out / "batches").mkdir(parents=True, exist_ok=True)
 c = sqlite3.connect(a.db)
 rows = c.execute("""
   SELECT w.lemma, w.play_form, s.sense_id, s.sense_key, s.pos, s.cefr, s.game_eligible, co.gloss_en,
-         (SELECT text FROM definitions d WHERE d.sense_id=s.sense_id),
-         (SELECT text FROM examples e WHERE e.sense_id=s.sense_id AND e.rank=1)
+         (SELECT text FROM definitions d WHERE d.sense_id=s.sense_id AND d.lang=w.lang),
+         (SELECT text FROM examples e WHERE e.sense_id=s.sense_id AND e.rank=1 AND e.lang=w.lang)
   FROM senses s JOIN words w USING(word_id) JOIN concepts co USING(concept_id)
   WHERE s.status='active' AND (? IS NULL OR w.lang = ?) ORDER BY w.lemma, s.commonness""", (a.lang, a.lang)).fetchall()
 words, entries = {}, {}

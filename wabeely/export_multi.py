@@ -23,6 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from wabeely import checks, db, hints, morph
+from wabeely import native as native_text
 from wabeely.config import Config, apply_target
 from wabeely.export import CONTENT_SCHEMA, CONTENT_SCHEMA_VERSION, write_summary
 from wabeely.ids import IdRegistry
@@ -108,7 +109,11 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
         nouns |= wikidata.nouns(target) - function_words
     st = {"senses": 0, "words": 0, "concepts": 0, "examples": 0, "translations": 0, "hints": 0,
           "hints_gives_away": 0, "cloze_missing": [], "skipped": skipped, "highlight_missing": 0,
-          "not_on_wheel_other_reading": 0, "primary_promoted": []}
+          "not_on_wheel_other_reading": 0, "primary_promoted": [],
+          # decision 90: native definition + example per native; missing / stale (source changed) / flagged by the
+          # generator and not yet reviewed are left out and counted
+          "native": {n: {"written": 0, "missing": 0, "stale": 0, "flagged": 0, "highlight_missing": 0} for n in natives}}
+    has_native = bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='native_content'").fetchone())
 
     by_word: dict[int, list[sqlite3.Row]] = {}
     for r in senses:
@@ -179,10 +184,42 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
                 hint_rows.append((sid_out, "cloze", target, cz, int(hints.cloze_gives_away(cz, target, lemma))))
             else:
                 st["cloze_missing"].append(sense_nat)
+            for n in natives:
+                hint_rows += write_native(conn, out, st["native"][n], r, sid_out, target, n, lemma, has_native)
             out.executemany("INSERT INTO hints VALUES (?,?,?,?,?)", hint_rows)
             st["hints"] += len(hint_rows)
             st["hints_gives_away"] += sum(x[4] for x in hint_rows)
     return st
+
+
+def write_native(conn: sqlite3.Connection, out: sqlite3.Connection, st: dict, r: sqlite3.Row, sid_out: int,
+                 target: str, n: str, lemma: str, has_native: bool) -> list[tuple]:
+    """Decision 90: the native definition and example of one sense, if current and not flagged; their hint rows."""
+    sid = r["sense_id"]
+    if not native_text.native_translations(conn, sid, n):
+        return []
+    nc = native_text.current(conn, sid, target, n) if has_native else None
+    if nc is None:
+        old = has_native and conn.execute("SELECT 1 FROM native_content WHERE sense_id=? AND lang=?", (sid, n)).fetchone()
+        st["stale" if old else "missing"] += 1
+        return []
+    if nc["flag"]:
+        st["flagged"] += 1
+        return []
+    trs = native_text.native_translations(conn, sid, n)
+    d = native_text.tidy(nc["definition"], n)
+    out.execute("INSERT INTO definitions VALUES (?,?,?)", (sid_out, n, d))
+    term = native_text.example_term(nc["example"], n, trs, nc["form_used"])
+    span = hints.highlight_span(nc["example"], n, term, nc["form_used"]) if term else None
+    if span is None:
+        st["highlight_missing"] += 1
+    out.execute("INSERT INTO examples(example_id, sense_id, lang, rank, text, highlight_start, highlight_end) "
+                "VALUES (?,?,?,1,?,?,?)", (native_text.native_example_id(sid_out, n), sid_out, n, nc["example"],
+                                           *(span or (None, None))))
+    st["written"] += 1
+    d_gives = any(len(t) >= 4 and hints.translation_gives_away(t, lemma) for t in checks.tokens(d))
+    e_gives = hints.translation_gives_away(term or trs[0], lemma)
+    return [(sid_out, "native_definition", n, d, int(d_gives)), (sid_out, "native_example", n, nc["example"], int(e_gives))]
 
 
 ATTRIBUTION_FIELDS = ("source", "name", "url", "license", "citation")
@@ -191,6 +228,14 @@ ATTRIBUTION_FIELDS = ("source", "name", "url", "license", "citation")
 def run_export_multi(cfg: Config) -> int:
     ecfg = cfg.raw.get("export", {})
     targets: dict = ecfg["targets"]
+    # 2026-10-29: an export under a Python without zeyrek fell back to the rough Turkish rule ("uçak" a form of
+    # uçmak) and changed 17 cloze / gives_away hints; the analyser is required (.venv has it)
+    uses_tr = "tr" in targets or any("tr" in (tc.get("natives") or []) for tc in targets.values())
+    from wabeely.morph import tr as tr_morph   # noqa: PLC0415
+    if uses_tr and tr_morph._analyzer() is None and not os.environ.get("WABEELY_ALLOW_NO_ZEYREK"):  # noqa: SLF001
+        print("HATA: Türkçe çözümleyici (zeyrek) yüklenemedi; export kaba kurala düşer ve ipuçları bozulur. "
+              ".venv\\Scripts\\activate ile çalıştır (test için: WABEELY_ALLOW_NO_ZEYREK=1).")
+        return 1
     out_path = Path(cfg.path("content_db"))
     out_path.parent.mkdir(parents=True, exist_ok=True)
     reg_path = Path(cfg.raw["paths"].get("id_registry", "data/id_registry.tsv"))
@@ -316,6 +361,11 @@ def run_export_multi(cfg: Config) -> int:
         f.write("\nÇiftler (meta.pairs):\n")
         for p in pairs:
             f.write(f"  {p['native']} → {p['target']}: " + ", ".join(f"{k} {v}" for k, v in p["senses"].items()) + "\n")
+        f.write("\nAna dilde tanım + örnek (karar 90; yayın öncesi eksik, eskimiş ve işaretli 0 olmalı):\n")
+        for t, s in all_stats.items():
+            for n, v in s["native"].items():
+                f.write(f"  {n} → {t}: yazılan {v['written']}, eksik {v['missing']}, eskimiş {v['stale']}, "
+                        f"işaretli {v['flagged']}, vurgu yok {v['highlight_missing']}\n")
     rel = lambda p: p.relative_to(cfg.root) if p.is_relative_to(cfg.root) else p  # noqa: E731
     print(f"content.db yazıldı: {rel(out_path)} (sürüm {meta['content_version']})")
     for t, s in all_stats.items():
@@ -324,6 +374,11 @@ def run_export_multi(cfg: Config) -> int:
               f"ipucu {s['hints']} (ele veren {s['hints_gives_away']}); dışarıda: pasif kelime {sk['inactive_word']}, "
               f"içerik bitmemiş {sk['content_not_done']}, eksik metin {sk['missing_text']}, ana dil yok {sk['no_native']}, "
               f"seviye dışı {sk['level_excluded']}; vurgu yok {s['highlight_missing']}, boşluklu cümle yok {len(s['cloze_missing'])}")
+    for t, s in all_stats.items():
+        nat = s["native"]
+        print(f"  [{t}] ana dilde tanım+örnek: " + "; ".join(
+            f"{n} yazılan {v['written']}, eksik {v['missing']}, eskimiş {v['stale']}, işaretli {v['flagged']}"
+            + (f", vurgu yok {v['highlight_missing']}" if v["highlight_missing"] else "") for n, v in nat.items()))
     for p in pairs:
         print(f"  çift {p['native']}→{p['target']}: {p['senses']}")
     for lang, r in pz.items():

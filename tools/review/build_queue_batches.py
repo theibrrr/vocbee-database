@@ -60,8 +60,9 @@ for r in c.execute("SELECT * FROM review_queue WHERE status='open' ORDER BY revi
                       "WHERE s.sense_id=?", (r["entity_id"],)).fetchone()
         if s is None or not s["act"]:
             continue
-        d = c.execute("SELECT text FROM definitions WHERE sense_id=?", (s["sense_id"],)).fetchone()
-        e = c.execute("SELECT text, form_used FROM examples WHERE sense_id=?", (s["sense_id"],)).fetchone()
+        lang = c.execute("SELECT lang FROM words WHERE word_id=?", (s["word_id"],)).fetchone()[0]
+        d = c.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?", (s["sense_id"], lang)).fetchone()
+        e = c.execute("SELECT text, form_used FROM examples WHERE sense_id=? AND lang=?", (s["sense_id"], lang)).fetchone()
         trs = {n: [x[0] for x in c.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? "
                                            "ORDER BY is_primary DESC, rowid", (s["sense_id"], n))] for n in natives}
         tr = trs[natives[0]]

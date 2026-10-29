@@ -1,0 +1,1 @@
+{"key": "metres:kept_mistress", "field": "translation_en", "new_value": "mistress", "alternatives": ["kept woman"], "severity": "error", "reason": "The only TR sense without an English equivalent (TR→EN pair); mistress is the standard equivalent, kept woman covers the 'financially supported' nuance.", "source": "claude_review"}

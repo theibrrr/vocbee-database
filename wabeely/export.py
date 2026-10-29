@@ -9,7 +9,7 @@ Layers (content schema v2):
   concept    concepts                       language-independent meanings
   lexicon    words, senses, definitions, examples        (target-language content)
   bridge     translations, example_translations           (native-language content)
-  hints      hint_types, hints               ★ ladder: definition → translation → cloze
+  hints      hint_types, hints               ★ ladder: definition → cloze → native definition → native example
   curriculum curricula, curriculum_items     (empty until the curriculum stage exists)
   game       puzzles, puzzle_words, puzzle_bonus_words  (empty until the puzzles stage exists)
 
@@ -428,7 +428,7 @@ def write_summary(content_path: Path, summary_path: Path, stats: dict, sample: i
     lines.append(f"  dışarıda kalan anlam: içerik bitmemiş/incelemede {sk['content_not_done']}, eksik metin {sk['missing_text']}, "
                  f"content_skip {sk.get('content_skip', 0)}, seviye dışı (export.levels) {sk.get('level_excluded', 0)}")
     lines.append("")
-    lines.append(f"İlk {sample} anlam (★ ipucu sırası: tarif → karşılık → boşluklu cümle):")
+    lines.append(f"İlk {sample} anlam (★ ipucu sırası: tarif → boşluklu cümle → ana dilde tarif → ana dilde örnek; karşılık):")
     for s in c.execute("""SELECT s.sense_id, w.lemma, w.play_form, s.pos, s.cefr, s.sense_key FROM senses s
                           JOIN words w USING(word_id) ORDER BY w.lemma, s.commonness LIMIT ?""", (sample,)):
         lines.append("")
@@ -437,7 +437,8 @@ def write_summary(content_path: Path, summary_path: Path, stats: dict, sample: i
                               WHERE h.sense_id=? ORDER BY t.default_order, h.lang""", (s["sense_id"],)):
             flag = "  [ele veriyor]" if h["gives_away"] else ""
             lines.append(f"   ipucu {h['hint_type']:11} {h['lang']}: {h['text']}{flag}")
-        ex = c.execute("SELECT text FROM examples WHERE sense_id=? AND rank=1", (s["sense_id"],)).fetchone()
+        ex = c.execute("SELECT e.text FROM examples e JOIN senses x USING(sense_id) JOIN words w USING(word_id) "
+                       "WHERE e.sense_id=? AND e.rank=1 AND e.lang=w.lang", (s["sense_id"],)).fetchone()
         for n in natives:
             t = c.execute("SELECT group_concat(text, ' / ') FROM translations WHERE sense_id=? AND native_lang=?",
                           (s["sense_id"], n)).fetchone()[0]

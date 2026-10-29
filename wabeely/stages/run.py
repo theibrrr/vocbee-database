@@ -243,7 +243,7 @@ def reset_words(conn, ids: list[int]) -> None:
                 conn.execute(f"DELETE FROM comparisons WHERE entity=? AND entity_id IN ({qq})", (entity, *chunk))
                 conn.execute(f"DELETE FROM review_queue WHERE entity=? AND entity_id IN ({qq})", (entity, *chunk))
                 if entity == "sense":
-                    for t in ("definitions", "examples", "translations"):
+                    for t in ("definitions", "examples", "translations", "native_content"):
                         conn.execute(f"DELETE FROM {t} WHERE sense_id IN ({qq})", chunk)
                     conn.execute(f"DELETE FROM stage_status WHERE entity='sense' AND entity_id IN ({qq})", chunk)
         conn.execute(f"DELETE FROM senses WHERE word_id IN ({q})", ids)

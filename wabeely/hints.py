@@ -1,9 +1,11 @@
 """Hint texts for the star (★) button — built deterministically at export, no AI.
 
-Ladder (user decision 2026-10-11, order is data in content.db `hint_types`):
-  1. definition   — target-language definition (word-family-free, see checks.py)
-  2. translation  — primary native-language equivalent
-  3. cloze        — the example sentence with the word blanked out
+Ladder (decision 90, 2026-10-29; order is data in content.db `hint_types`, the app keeps its own ladder):
+  1. definition         — target-language definition (word-family-free, see checks.py)
+  2. cloze              — the target example sentence with the word blanked out
+  3. native_definition  — the definition in the native language (written by AI, see wabeely/native.py)
+  4. native_example     — an example sentence in the native language; it contains the native equivalent
+  5. translation        — primary native-language equivalent (the app's ladder goes to "reveal word" after 4)
 
 `gives_away` marks a hint that nearly spells the answer (raket → RACKET) so the
 app can price or hide it. Prices / ads / coins are decided in the app, never here.
@@ -22,8 +24,10 @@ BLANK = "____"
 HINT_TYPES = [
     # hint_type, text_lang (target|native), default_order, strength (1 = gives little away … 3 = a lot)
     ("definition", "target", 1, 1),
-    ("translation", "native", 2, 3),
-    ("cloze", "target", 3, 2),
+    ("cloze", "target", 2, 2),
+    ("native_definition", "native", 3, 2),
+    ("native_example", "native", 4, 3),
+    ("translation", "native", 5, 3),
 ]
 
 _LETTERS = re.compile(r"[^\W\d_]+", re.UNICODE)

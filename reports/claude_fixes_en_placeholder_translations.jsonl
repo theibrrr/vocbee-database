@@ -1,0 +1,1 @@
+{"key": "to:infinitive_marker", "field": "translation_fr", "new_value": "de", "alternatives": ["à"], "severity": "error", "reason": "A dash is not an equivalent; French marks the infinitive after a verb with de or à (essayer de, commencer à), like es a / de zu.", "source": "claude_review_queue"}

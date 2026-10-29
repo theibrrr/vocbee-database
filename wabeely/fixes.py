@@ -4,6 +4,9 @@ One JSON object per line (as written by the Claude review of the finished datase
   {"key": "<lemma>:<sense_key>", "field": "definition" | "example" | "translation" | "cefr" |
    "game_eligible" | "drop_sense" | "gender" | "pos", "new_value": "...", "form_used": "...", "alternatives": [...],
    "severity": "error" | "improvement", "reason": "...", "source": "claude_review"}
+Native texts (decision 90): "definition_<lang>" / "example_<lang>" write the native definition / example (form_used =
+the native equivalent as it appears in the sentence); "native_ok_<lang>" accepts both as they are and clears the
+flag. Each stamps the texts with the current source fingerprint, so they go after the translation fixes of the file.
 
 Every fix goes through the same deterministic checks as generated content (word family,
 the word once in the example, American spelling, verb definitions with "to", Turkish
@@ -21,6 +24,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from wabeely import checks, db, hints
+from wabeely import native as native_text
 from wabeely.config import Config
 from wabeely.lang import COMMON_POS, load_language
 from wabeely.stages.content import clean_alternatives, example_length_for
@@ -28,10 +32,22 @@ from wabeely.stages.content import clean_alternatives, example_length_for
 FIELDS = ("definition", "example", "translation", "cefr", "game_eligible", "drop_sense", "gender", "pos")
 
 
+NATIVE_FIELDS = ("definition_", "example_", "native_ok_")
+
+
+def _native_field(field: str) -> str | None:
+    """definition_tr / example_tr / native_ok_tr → "tr" (decision 90); None for any other field."""
+    for pre in NATIVE_FIELDS:
+        if field.startswith(pre) and len(field) == len(pre) + 2:
+            return field[len(pre):]
+    return None
+
+
 def _known_field(field: str) -> bool:
     """translation_<lang> (decision 69): a translation into one particular native language (translation_tr,
     translation_de); plain "translation" is the target's first native language."""
-    return field in FIELDS or (field.startswith("translation_") and len(field) == len("translation_xx"))
+    return (field in FIELDS or (field.startswith("translation_") and len(field) == len("translation_xx"))
+            or _native_field(field) is not None)
 
 
 def _field_lang(field: str, default: str) -> str:
@@ -43,7 +59,7 @@ def _now() -> str:
 
 
 def _drop_sense(conn, sense_id: int, candidate_id: int | None, source: str) -> None:
-    for t in ("definitions", "examples", "translations"):
+    for t in ("definitions", "examples", "translations", "native_content"):
         conn.execute(f"DELETE FROM {t} WHERE sense_id=?", (sense_id,))
     conn.execute("DELETE FROM comparisons WHERE entity='sense' AND entity_id=?", (sense_id,))
     conn.execute("DELETE FROM review_queue WHERE entity='sense' AND entity_id=?", (sense_id,))
@@ -73,6 +89,36 @@ def _form_used_ok(text: str, form_used: str, lemma: str, lang: str) -> bool:
         if not any(f.startswith(c) and len(f) - len(c) <= 8 for c in cands if len(c) >= 2):
             return False
     return True
+
+
+def check_native_fix(conn, fix: dict, sense, lemma: str, target, nat) -> list[str]:
+    f, v = fix["field"], (fix.get("new_value") or "").strip()
+    sid = sense["sense_id"]
+    if nat.code == target.code:
+        return [f"{f}: the native language cannot be the target language; use the plain field"]
+    trs = native_text.native_translations(conn, sid, nat.code)
+    if not trs:
+        return [f"no {nat.code} equivalent for this sense"]
+    tdef = (conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, target.code)).fetchone()
+            or [""])[0]
+    tex = (conn.execute("SELECT text FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id",
+                        (sid, target.code)).fetchone() or [""])[0]
+    if f.startswith("definition_"):
+        return native_text.check_native_definition(native_text.tidy(v, nat.code), native=nat, pos=sense["pos"],
+                                              translations=trs, target_lemma=lemma, target_definition=tdef)
+    if f.startswith("example_"):
+        return native_text.check_native_example(v, native=nat, translations=trs, target_example=tex,
+                                           form_used=fix.get("form_used"), length=example_length_for(nat))
+    d = conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, nat.code)).fetchone()
+    e = conn.execute("SELECT text, form_used FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id",
+                     (sid, nat.code)).fetchone()
+    if not (d and e):
+        return [f"no {nat.code} definition and example to accept"]
+    # native_ok_<lang>: the texts as they are must pass against the current source
+    return (native_text.check_native_definition(d[0], native=nat, pos=sense["pos"], translations=trs,
+                                                target_lemma=lemma, target_definition=tdef)
+            + native_text.check_native_example(e[0], native=nat, translations=trs, target_example=tex,
+                                               form_used=e[1], length=example_length_for(nat)))
 
 
 def check_fix(fix: dict, sense, lemma: str, target, native, levels: list[str],
@@ -124,9 +170,12 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
     stats = {"applied": 0, "skipped": 0, "rejected": 0, "not_found": 0}
     rejected: list[str] = []
     lines = [ln for ln in Path(path).read_text(encoding="utf-8").splitlines() if ln.strip()]
-    # pos first (a gender fix needs the noun), drops last (other fixes of the sense are not "not found")
+    # pos first (a gender fix needs the noun), native texts after the translations they contain (decision 90),
+    # drops last (other fixes of the sense are not "not found")
     fixes = sorted((json.loads(ln) for ln in lines),
-                   key=lambda x: (x.get("field") == "drop_sense", x.get("field") != "pos"))
+                   key=lambda x: (x.get("field") == "drop_sense", _native_field(x.get("field", "")) is not None,
+                                  x.get("field") != "pos"))
+    in_file = {(x.get("key"), x.get("field")) for x in fixes}
     for fix in fixes:
         key, field = fix.get("key", ""), fix.get("field", "")
         source = fix.get("source") or source_default
@@ -159,7 +208,16 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
         sid = sense["sense_id"]
         cur_def = conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?",
                                (sid, cfg.target_lang)).fetchone()
-        problems = check_fix(fix, sense, lemma, target, native, levels, cur_def and cur_def[0])
+        nlang = _native_field(field)
+        nat = load_language(nlang, cfg.path("languages_dir")) if nlang else None
+        problems = (check_native_fix(conn, fix, sense, lemma, target, nat) if nat
+                    else check_fix(fix, sense, lemma, target, native, levels, cur_def and cur_def[0]))
+        if nat and not problems and field[:len("native_ok_")] != "native_ok_":
+            # one text alone may not stamp a stale partner as current: the other comes in the same file, or is current
+            other = ("example_" if field.startswith("definition_") else "definition_") + nlang
+            if (key, other) not in in_file and native_text.current(conn, sid, cfg.target_lang, nlang) is None:
+                problems = [f"the {nlang} {other[:-3]} is stale or missing; fix both texts together "
+                            f"(or accept the other with native_ok_{nlang})"]
         if problems:
             with conn:
                 log("rejected", problems=problems)
@@ -168,7 +226,29 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
             continue
         v = (fix.get("new_value") or "").strip()
         with conn:
-            if field == "definition":
+            if nat is not None:
+                old = native_text.current(conn, sid, cfg.target_lang, nlang)
+                if field.startswith("definition_"):
+                    v = native_text.tidy(v, nlang)
+                    if old and old["definition"] == v:
+                        stats["skipped"] += 1
+                        continue
+                    native_text.record(conn, sid, cfg.target_lang, nlang, definition=v, example=None, form_used=None,
+                                  decided_by=source, keep_flag=False)
+                elif field.startswith("example_"):
+                    if old and old["example"] == v:
+                        stats["skipped"] += 1
+                        continue
+                    native_text.record(conn, sid, cfg.target_lang, nlang, definition=None, example=v,
+                                  form_used=(fix.get("form_used") or "").strip() or None, decided_by=source)
+                else:   # native_ok_<lang>
+                    if old and not old["flag"]:
+                        stats["skipped"] += 1
+                        continue
+                    native_text.record(conn, sid, cfg.target_lang, nlang, definition=None, example=None, form_used=None,
+                                  decided_by=source)
+                log("applied", old)
+            elif field == "definition":
                 old = conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?",
                                    (sid, cfg.target_lang)).fetchone()
                 if old and old[0] == v:

@@ -48,8 +48,8 @@ def load_entries(content_db: Path) -> list[dict]:
         trans[sid].setdefault(nat, []).append(text)
     out = []
     q = """SELECT s.sense_id, w.word_id, w.lang, w.lemma, s.pos, s.cefr, s.game_eligible, s.grammar, c.gloss_en,
-                  (SELECT text FROM definitions d WHERE d.sense_id = s.sense_id),
-                  (SELECT text FROM examples e WHERE e.sense_id = s.sense_id ORDER BY rank LIMIT 1)
+                  (SELECT text FROM definitions d WHERE d.sense_id = s.sense_id AND d.lang = w.lang),
+                  (SELECT text FROM examples e WHERE e.sense_id = s.sense_id AND e.lang = w.lang ORDER BY rank LIMIT 1)
            FROM senses s JOIN words w USING(word_id) LEFT JOIN concepts c USING(concept_id)
            ORDER BY w.lang, w.word_id, s.sense_id"""
     for sid, wid, lang, lemma, pos, cefr, game, grammar, gloss, definition, example in c.execute(q):

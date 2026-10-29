@@ -240,4 +240,13 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     - Eksik 6 kelime (là-bas, celui-ci…) pilot içeriğiyle eklendi: 3 Claude düzeltmesi, FR 12.221 anlam.
     - FR inceleme kuyruğu kapandı (karar 89): 31 yanlış anlam silindi, 28 düzeltme; FR 12.324 anlam, bulmaca 3.786.
     - ES kuyruğu da kapandı: 25 yanlış anlam silindi, 20 düzeltme; ES 13.178 anlam. 59 eksik ES→FR karşılığı üretildi ($0,0187), Claude 1 düzeltme.
+- **2026-10-29 (devam 29) — Ana dilde tanım + örnek altyapısı (karar 90), API yok.**
+  - Merdiven: tanım → boşluklu cümle → ana dilde tanım → ana dilde örnek → kelimeyi aç. `native_content` tablosu, parmak izi, ücretsiz kontroller, apply-fixes alanları, export ipuçları, `publish_to_app` koruması, `prompts/native_content.v1.md`.
+  - Boşluklar: metres EN, 5 yer tutucu karşılık, `mu` yayına girdi; 71 açık çeviri kuyruk kaydı kapandı. Tüm dillerde "içerik bitmemiş" 0. Testler 177/177.
+  - Export zeyrek olmadan artık durur (sistem Python'u ile çalıştırınca 17 TR ipucu bozuldu; o dosya kullanılmadı).
+  - **Kalan:**
+    1. ana dil metni üretimi: pilot ve API planı (kullanıcıyla);
+    2. uygulamada `nativeDefinition`, `nativeExample`;
+    3. tam veritabanı incelemesi;
+    4. `publish_to_app`.
 

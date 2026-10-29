@@ -149,16 +149,20 @@ def import_review(cfg: Config, path: str) -> int:
                         probs = checks.check_definition(dtext, lang=cfg.target_lang, lemma=lemma)
                         if probs:
                             warnings.append(f"review_id {rq['review_id']}: tanım uyarısı: {'; '.join(probs)}")
-                        conn.execute("UPDATE definitions SET text=?, decided_by='human' WHERE sense_id=?", (dtext, eid))
+                        conn.execute("UPDATE definitions SET text=?, decided_by='human' WHERE sense_id=? AND lang=?",
+                                     (dtext, eid, cfg.target_lang))
                     if etext:
                         probs = checks.check_example(etext, lang=cfg.target_lang, lemma=lemma)
                         if probs:
                             warnings.append(f"review_id {rq['review_id']}: örnek uyarısı: {'; '.join(probs)}")
-                        conn.execute("UPDATE examples SET text=?, form_used=NULL, decided_by='human' WHERE sense_id=?",
-                                     (etext, eid))
+                        conn.execute("UPDATE examples SET text=?, form_used=NULL, decided_by='human' WHERE sense_id=? AND lang=?",
+                                     (etext, eid, cfg.target_lang))
                 elif decision == "accept":
-                    conn.execute("UPDATE definitions SET decided_by='human' WHERE sense_id=?", (eid,))
-                    conn.execute("UPDATE examples SET decided_by='human' WHERE sense_id=?", (eid,))
+                    # target texts only: native ones (decision 90) are reviewed on their own
+                    conn.execute("UPDATE definitions SET decided_by='human' WHERE sense_id=? AND lang=?",
+                                 (eid, cfg.target_lang))
+                    conn.execute("UPDATE examples SET decided_by='human' WHERE sense_id=? AND lang=?",
+                                 (eid, cfg.target_lang))
                 else:
                     warnings.append(f"review_id {rq['review_id']}: içerik için accept/edit kullanın")
                     continue

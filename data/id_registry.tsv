@@ -44078,6 +44078,7 @@ word	es:suicida	44076
 word	es:suyo	44077
 word	es:tampoco	44078
 word	es:tío	44079
+word	tr:mu	44080
 sense	en:adjective:describing_word	1
 sense	en:annoy:make_slightly_angry	2
 sense	en:autumn:season	3
@@ -108379,6 +108380,7 @@ sense	es:suyo:possessive_of_his	64298
 sense	es:tampoco:also_not_either	64299
 sense	es:tío:uncle_relative	64300
 sense	es:tópico:cliche_hackneyed	64301
+sense	tr:mu:question_particle	64302
 concept	en.adjective.describing_word	1
 concept	en.annoy.make_slightly_angry	2
 concept	en.autumn.season	3
@@ -172680,6 +172682,7 @@ concept	es.suyo.possessive_of_his	64298
 concept	es.tampoco.also_not_either	64299
 concept	es.tío.uncle_relative	64300
 concept	es.tópico.cliche_hackneyed	64301
+concept	tr.mu.question_particle	64302
 example	en:adjective:describing_word#1	1
 example	en:annoy:make_slightly_angry#1	2
 example	en:autumn:season#1	3
@@ -236981,3 +236984,4 @@ example	es:suyo:possessive_of_his#1	64298
 example	es:tampoco:also_not_either#1	64299
 example	es:tío:uncle_relative#1	64300
 example	es:tópico:cliche_hackneyed#1	64301
+example	tr:mu:question_particle#1	64302

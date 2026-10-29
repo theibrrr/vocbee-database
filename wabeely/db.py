@@ -219,6 +219,19 @@ CREATE TABLE IF NOT EXISTS translations (
     PRIMARY KEY (sense_id, lang, text)
 );
 
+-- Decision 90: the native definition + example (definitions / examples rows with lang = <native>) and the
+-- fingerprint of the source they were written from (target definition, target example, pos, native equivalents).
+CREATE TABLE IF NOT EXISTS native_content (
+    sense_id    INTEGER NOT NULL REFERENCES senses(sense_id),
+    lang        TEXT NOT NULL,           -- the native language
+    src_hash    TEXT NOT NULL,           -- wabeely.native.fingerprint; another value = stale
+    flag        TEXT,                    -- grammar | idiom | ambiguous | unverifiable; NULL = none
+    flag_reason TEXT,
+    decided_by  TEXT,
+    updated_at  TEXT NOT NULL,
+    PRIMARY KEY (sense_id, lang)
+);
+
 -- Per-step comparison results for the report (agreement rates).
 CREATE TABLE IF NOT EXISTS comparisons (
     stage      TEXT NOT NULL,            -- senses_propose | senses_keep | senses_cefr | ...

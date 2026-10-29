@@ -785,6 +785,36 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
         - Claude 59 karşılığı okudu; 1 düzeltme yaptı: ala (şaşkınlık) "allez" → "ça alors".
         - Artık 20 çiftin hepsinde eksik ana dil yok (TR→EN'de 1 anlam hariç).
 
+90. **Ana dilde tanım ve örnek: ipucu merdiveni, veri modeli, ücretsiz kontroller; boşluk kapatma** (2026-10-29, kullanıcı: "app'in hint kısmında göreceklerim: 1. hedef dil definition 2. hedef dil örnek cümle 3. ana dil definition 4. ana dil örnek cümle 5. kelimeyi aç"; "eksik bulduğun şeyi ekleyebilirsin"; "Tamam farkı araştır ve sonra uygun gördüğün düzeltmeleri yap").
+    - **Merdiven:** `hint_types` sırası definition 1, cloze 2, `native_definition` 3, `native_example` 4, translation 5. Uygulama kendi merdivenini kullanır; çeviri onun merdiveninde yok, kelime kartında kalır.
+    - **Veri modeli (pipeline):**
+      - Ana dil metinleri `definitions` / `examples` tablolarında `lang = <ana dil>` satırları; örnekte `form_used` ana dildeki karşılığın cümledeki hali.
+      - Yeni tablo `native_content(sense_id, lang, src_hash, flag, flag_reason, decided_by, updated_at)`.
+      - Parmak izi: hedef tanım + hedef örnek + sözcük türü + o ana dildeki karşılıklar (birincil önce). Biri değişince metin eskimiş sayılır: export dışarıda bırakır, `native.stale_or_missing` yeniden üretim listesini verir.
+      - İçerik aşaması yeniden çalışınca yalnız hedef dil metinleri silinir; `--redo` ve `drop_sense` ana dil satırlarını da siler.
+    - **content.db:**
+      - Ana dil tanımı `definitions`, örneği `examples` (rank 1, vurgu karşılıkta) satırı olur. Örnek ID'si kayıt defterine girmez: `dil sırası × 10⁹ + sense_id` (252 bin satır kayıt defterini şişirmesin diye).
+      - Uygulamanın tanım/örnek sorguları `lang = w.lang` filtreli; yeni satırlar mevcut ekranları bozmaz.
+      - İpucu satırları `native_definition` ve `native_example` (gives_away: hedef kelimeye benzeyen kelime ya da karşılık).
+      - Export özetine "ana dilde tanım + örnek" satırları eklendi: yazılan, eksik, eskimiş, işaretli. Yayından önce eksik, eskimiş ve işaretli 0 olmalı. Sol'un işaretlediği kayıt Claude bakana kadar yayımlanmaz.
+    - **apply-fixes:** `definition_<dil>`, `example_<dil>`, `native_ok_<dil>` (metinleri olduğu gibi kabul eder, işareti kaldırır). Her biri güncel parmak izini basar. Tek metin düzeltmesi, eskimiş bir eşini güncel gösteremez: ikisi aynı dosyada gelir ya da öteki `native_ok` ile kabul edilir. Çeviri düzeltmeleri dosyada ana dil alanlarından önce uygulanır.
+    - **Ücretsiz kontroller** (`wabeely/native.py`):
+      - Tanım: en fazla 15 kelime, karşılığın (birincil ve alternatifler) ya da ailesinin geçmemesi, hedef kelimenin geçmemesi, hedef tanımın kopyası olmaması, fiil tanımı biçimi (ana dil profili), yazım, harfler, yanlış dil.
+      - Örnek: uzunluk (TR 4–10, diğerleri 5–12), birincil ya da alternatif karşılığın geçmesi (çekimli, tireli, `to`/`sich`/`se` ve someone/birini gibi yer tutucular olmadan), hedef örneğin kopyası olmaması, yanlış dil.
+      - Karşılığı aranamayan kayıtlar (ekler `-e`, `…mesin diye`; `du / de la / des`; yalnız edat/tanımlık) "doğrulanamaz" sayılır ve Claude'a gider.
+      - Mevcut 62.925 hedef metin üzerinde ölçüm: yanlış alarm %0,0–0,2 (örnekte karşılık bulunamadı TR %1, düzensiz fiiller); yanlış dil yakalama %71–99 (ES↔FR en zayıf).
+    - **Prompt:** `prompts/native_content.v1.md` (config `prompts.native_content: v1`). Karşılıklar değiştirilmez; örnekte birincil kullanılır, olmazsa alternatif, Sol kendi kelimesini getirmez; işaretler grammar / idiom / ambiguous. Örnek kelimeler (ladder, doch, tomar el pelo) pilot seçiminde dışarıda tutulur.
+    - **Uygulama koruması:** `tools/publish_to_app.py` DB'deki ipucu tiplerini uygulamanın `HintType` enum'unda arar (snake_case ya da camelCase); yoksa kopyalamaz.
+    - **Boşluklar kapandı:**
+      - TR `metres` (metres) EN karşılığı yoktu: `mistress`, alternatif `kept woman`. TR→EN artık eksiksiz.
+      - Öğreniciye görünen yer tutucu karşılıklar: EN `to` (mastar) FR "—" → `de` / `à`; DE `es` (Es gibt) TR "—" → `var`; TR `mı` EN "no direct equivalent" → `question particle`, ES "sin equivalente" → `partícula interrogativa`; TR `mu` ES "¿...?" → `partícula interrogativa` (mi/mü ile aynı).
+      - `mu` (A1 soru eki) açık ES kuyruk kaydı yüzünden hiç yayımlanmamıştı; artık var. TR "içerik bitmemiş" 1 → 0.
+      - EN, TR ve DE'de açık kalan 71 çeviri kuyruk kaydı (hepsi hakemin seçimiyle zaten yayındaydı) `review --import` ile kabul edildi (`reports/queue_close_*_2026-10-29.csv`). Açık kalan tek kayıt pasif `birgün` (kaynağı yok, yayımlanmaz).
+      - İnceleme araçları ve `review --import` tanım/örnek sorgularına dil filtresi eklendi (yoksa ana dil satırlarını da okur ya da üzerine yazardı).
+    - **Ders:** Export sistem Python'uyla (zeyrek yok) çalışınca Türkçe kaba kurala düştü ve 17 ipucunu bozdu ("uçak" uçmak'ın biçimi sayıldı). O dosya kullanılmadı. Export artık zeyrek yoksa durur (`WABEELY_ALLOW_NO_ZEYREK=1` yalnız test için). Komutlar `.venv` ile çalışır.
+    - **Sonuç:** content.db: +1 kelime/anlam (mu), 5 karşılık düzeldi, +2 karşılık (metres); bulmacalar aynı. Testler 177/177. API çağrısı yok.
+    - **Açık:** ana dil metinlerinin üretimi (Azure Sol, flex) ve pilotu kullanıcıyla konuşulacak; uygulamada `HintType`'a `nativeDefinition`, `nativeExample` (enum'un sonuna) ve merdiven.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

@@ -43,8 +43,8 @@ for lemma in sorted(words):
         continue
     lines = [f"## WORD: {lemma}" + ("   (too long/short for the puzzle wheel)" if not w["game_length_ok"] else "")]
     for s in rows:
-        d = c.execute("SELECT text FROM definitions WHERE sense_id=?", (s["sense_id"],)).fetchone()
-        e = c.execute("SELECT text FROM examples WHERE sense_id=?", (s["sense_id"],)).fetchone()
+        d = c.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?", (s["sense_id"], w["lang"])).fetchone()
+        e = c.execute("SELECT text FROM examples WHERE sense_id=? AND lang=?", (s["sense_id"], w["lang"])).fetchone()
         k = f"{lemma}:{s['sense_key']}"
         gram = json.loads(s["grammar"]) if "grammar" in s.keys() and s["grammar"] else {}
         entries[k] = dict(lemma=lemma, sense_key=s["sense_key"], pos=s["pos"], cefr=s["cefr"], gender=gram.get("gender", ""),

@@ -5,9 +5,11 @@
     python tools/publish_to_app.py --dev           # dist/content_dev.db → assets/db/content_dev.db (test verisi, karar 57)
 
 Önce bütünlük kontrolü yapar, sürümü (meta.content_version) ve sayıları yazar.
+Karar 90: DB'deki her ipucu tipi uygulamanın HintType enum'unda olmalı; yoksa kopyalamaz (eski uygulama
+bilinmeyen tipte `HintType.values.byName` ile çöker).
 Kopyaladıktan sonra uygulama reposunda commit etmeyi unutma.
 """
-import shutil, sqlite3, sys
+import re, shutil, sqlite3, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,9 +33,31 @@ def info(p):
     c.close()
     return ok, ver, built, n
 
+def app_hint_types(app):
+    """HintType enum değerleri (lib/data/content/game_models.dart); bulunamazsa None."""
+    f = app / "lib" / "data" / "content" / "game_models.dart"
+    m = re.search(r"enum\s+HintType\s*\{([^}]*)\}", f.read_text(encoding="utf-8")) if f.exists() else None
+    return {x.strip() for x in m.group(1).split(",") if x.strip()} if m else None
+
+
+def camel(name):
+    head, *rest = name.split("_")
+    return head + "".join(w.capitalize() for w in rest)
+
+
 ok, ver, built, n = info(src)
 if ok != "ok":
     sys.exit(f"Bütünlük kontrolü başarısız: {ok}")
+c = sqlite3.connect(f"file:{src.as_posix()}?mode=ro", uri=True)
+used = [r[0] for r in c.execute("SELECT DISTINCT hint_type FROM hints")]
+c.close()
+known = app_hint_types(app)
+if known is None:
+    sys.exit("Uygulamada HintType enum'u bulunamadı (lib/data/content/game_models.dart); ipucu tipleri kontrol edilemedi.")
+missing = [t for t in used if t not in known and camel(t) not in known]
+if missing:
+    sys.exit(f"Uygulama şu ipucu tiplerini tanımıyor: {missing} (HintType: {sorted(known)}). "
+             "Önce uygulamaya ekle (enum'un sonuna; hint_unlocks adımı type.index), sonra kopyala.")
 if dst.exists():
     _, old_ver, old_built, old_n = info(dst)
     print(f"Uygulamadaki: {old_ver} ({old_built}) {old_n}")

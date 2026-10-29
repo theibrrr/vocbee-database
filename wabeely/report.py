@@ -142,10 +142,10 @@ def build_report(cfg: Config, conn, sample_size: int = 50) -> tuple[str, Path | 
                         "definition", "example"] + [f"{n}_primary" for n in natives]
                        + [f"{n}_alternatives" for n in natives] + ["ok (e/h)", "note"])
             for sid in pick:
-                s = conn.execute("SELECT s.*, w.lemma FROM senses s JOIN words w USING(word_id) "
+                s = conn.execute("SELECT s.*, w.lemma, w.lang FROM senses s JOIN words w USING(word_id) "
                                  "WHERE s.sense_id=?", (sid,)).fetchone()
-                d = conn.execute("SELECT text FROM definitions WHERE sense_id=?", (sid,)).fetchone()
-                e = conn.execute("SELECT text FROM examples WHERE sense_id=?", (sid,)).fetchone()
+                d = conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?", (sid, s["lang"])).fetchone()
+                e = conn.execute("SELECT text FROM examples WHERE sense_id=? AND lang=?", (sid, s["lang"])).fetchone()
                 prim = [(conn.execute("SELECT text FROM translations WHERE sense_id=? AND lang=? AND is_primary=1",
                                       (sid, n)).fetchone() or [""])[0] for n in natives]
                 alts = ["; ".join(r[0] for r in conn.execute(

@@ -1,0 +1,1 @@
+{"key": "es:there_expletive", "field": "translation_tr", "new_value": "var", "alternatives": [], "severity": "error", "reason": "A dash is not an equivalent; the example (Es gibt heute Suppe) is Turkish var, like en there / es hay.", "source": "claude_review_queue"}

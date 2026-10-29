@@ -275,11 +275,11 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
         if st and st[0]["status"] in ("done", "review"):
             continue
         others_def = [r["text"] for r in ctx.q(
-            "SELECT d.text FROM definitions d JOIN senses x ON x.sense_id=d.sense_id WHERE x.word_id=? AND x.sense_id!=?",
-            (wid, s["sense_id"]))]
+            "SELECT d.text FROM definitions d JOIN senses x ON x.sense_id=d.sense_id WHERE x.word_id=? AND x.sense_id!=? "
+            "AND d.lang=?", (wid, s["sense_id"], ctx.target.code))]
         others_ex = [r["text"] for r in ctx.q(
-            "SELECT e.text FROM examples e JOIN senses x ON x.sense_id=e.sense_id WHERE x.word_id=? AND x.sense_id!=?",
-            (wid, s["sense_id"]))]
+            "SELECT e.text FROM examples e JOIN senses x ON x.sense_id=e.sense_id WHERE x.word_id=? AND x.sense_id!=? "
+            "AND e.lang=?", (wid, s["sense_id"], ctx.target.code))]
         base = {**prompt_vars.target_vars(ctx.target, fingerprint_langs(ctx)),
                 "target_lang_name": lang_name(ctx.target.code), "lemma": word["lemma"], "pos": s["pos"],
                 "sense_key": s["sense_key"], "gloss": s["gloss"], "cefr": s["cefr"],
@@ -292,8 +292,9 @@ def process_word_senses(ctx: StageContext, word) -> dict[str, int]:
         with ctx.lock, ctx.conn:
             conn = ctx.conn
             sid = s["sense_id"]
-            conn.execute("DELETE FROM definitions WHERE sense_id=?", (sid,))
-            conn.execute("DELETE FROM examples WHERE sense_id=?", (sid,))
+            # target texts only: the native ones (decision 90) stay and become stale through their fingerprint
+            conn.execute("DELETE FROM definitions WHERE sense_id=? AND lang=?", (sid, ctx.target.code))
+            conn.execute("DELETE FROM examples WHERE sense_id=? AND lang=?", (sid, ctx.target.code))
             conn.execute("DELETE FROM translations WHERE sense_id=?", (sid,))
             conn.execute("INSERT INTO definitions(sense_id, lang, text, decided_by) VALUES (?,?,?,?)",
                          (sid, ctx.target.code, ct["out"]["definition"], ct["decided_by"]))
