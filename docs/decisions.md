@@ -780,7 +780,10 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
         - Doğru kelimelerin hepsi veritabanında var.
       - 63 cinsiyet kaydının hepsi doğruydu (el agua, el hacha, la radio, el caza…).
       - Sonuç: ES 13.119 → 13.178 anlam. İçerik bitmemiş: 0.
-      - **Yeni açık:** 59 ES anlamının FR karşılığı yok. FR koşusu ES kuyruğundaki anlamları atlamıştı. Tahmin ~$0,03 (`--target es run --natives fr`), kullanıcı onayı bekliyor.
+      - **Eksik FR karşılıkları üretildi** (kullanıcı: "Evet, üret"):
+        - FR koşusu ES kuyruğundaki anlamları atlamıştı. `--target es run --natives fr` yalnız aşama 3b'yi çalıştırdı (aşama 2–3'te bekleyen yoktu): 148 çağrı, **$0,0187**.
+        - Claude 59 karşılığı okudu; 1 düzeltme yaptı: ala (şaşkınlık) "allez" → "ça alors".
+        - Artık 20 çiftin hepsinde eksik ana dil yok (TR→EN'de 1 anlam hariç).
 
 ## Uygulanan yorumlar
 

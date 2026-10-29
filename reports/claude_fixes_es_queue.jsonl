@@ -43,3 +43,4 @@
 {"key": "rodar:turn_wheel", "field": "definition", "new_value": "desplazarse girando sobre una superficie", "severity": "improvement", "reason": "Used « ruedas ».", "source": "claude_review"}
 {"key": "sueco:swede_person", "field": "definition", "new_value": "persona nacida en el país nórdico cuya capital es Estocolmo", "severity": "improvement", "reason": "Used « Suecia ».", "source": "claude_review"}
 {"key": "adelante:come_in", "field": "translation_de", "new_value": "herein", "severity": "improvement", "reason": "The sense is the invitation to come in.", "source": "claude_review"}
+{"key": "ala:surprise_exclamation", "field": "translation_fr", "new_value": "ça alors", "alternatives": ["eh bien"], "severity": "error", "reason": "« allez » urges someone on; the example is surprise (¡Ala, ya has terminado!).", "source": "claude_review"}
