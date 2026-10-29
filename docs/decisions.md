@@ -835,6 +835,16 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Tam koşu tahmini** (251.704 kayıt): Luna flex ~$7, Sol flex ~$94 (standart ~$187). Claude: işaretli + geçemeyen (~%1) + %2 rastgele, çiftlere eşit → ~7.500 kayıt, ~1,5–2 pencere.
     - **Öneri:** Luna v2 mini pilot (~$0,08), sonra Luna tam koşu; işaretli/geçemeyen kayıtlara Sol ikinci görüşü; Claude son kontrolü. Tam koşu kullanıcının nihai onayıyla.
 
+93. **Ana dil prompt'u v3: koalisyonun içerik prompt'undan alınanlar** (2026-10-29, kullanıcı: "deepseek ve openai api ile yaptığımız koalisyonda güzel definition ve örnek cümleler oluşturmuştuk istersen o promptu incele").
+    - `content_generate.v5` / `content_audit.v5` / `languages/<dil>.yaml → prompt` ile `native_content.v2` karşılaştırıldı. v3'e alınanlar:
+      - kelimenin diğer anlamları ("bunları tarif etme"); `native_pilot.py select` her anlama aynı kelimenin öteki anlamlarını ekler (pilotta 500'ün 194'ünde var);
+      - örnek tanımı tekrar etmez, gerçek bir durum gösterir (dil dosyalarındaki örnek çiftiyle);
+      - beş dilin üslup kuralları tek, sabit sistem mesajında (önbellekten okunur): küçük harf, Almanca isimlerin büyük harfi, fiil tanımı kalıbı, Amerikan / TDK yazımı, kelime ailesi örnekleri;
+      - örnek cümlenin sözcük ve dilbilgisi de CEFR seviyesine uygun.
+    - Alınmayan: iki model + denetim + hakem süreci. Burada üretici tek, ücretsiz kontroller + bir tekrar turu + Claude son kontrolü var (karar 92).
+    - v2 hiç çalışmadı. Config varsayılanı v3. Pilot seçimi aynı (seed 91, aynı 500 anlam); yalnızca parti metinleri diğer anlamlar satırını aldı (v1 partileri `native_work/pilot/batches_v1/`).
+    - Luna v3 mini pilot tahmini ~$0,08 (sistem mesajı ~600 token uzadı).
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

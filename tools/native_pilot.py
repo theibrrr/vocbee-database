@@ -76,6 +76,8 @@ def entry_text(it: dict) -> str:
              f"gloss_en: {it['gloss_en']}",
              f"definition ({it['target']}): {it['definition']}",
              f"example ({it['target']}): {it['example']}"]
+    if it.get("other_senses"):   # v3 (decision 93): like content_generate, the senses not to describe
+        lines.append("other senses (do not describe these): " + "; ".join(it["other_senses"]))
     for n, trs in it["natives"].items():
         lines.append(f"{n}: {trs[0]}" + (f" | alternatives: {', '.join(trs[1:])}" if len(trs) > 1 else ""))
     return "\n".join(lines)
@@ -101,7 +103,9 @@ def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
             JOIN stage_status st ON st.entity='sense' AND st.entity_id=s.sense_id AND st.stage='content' AND st.status='done'
             WHERE w.lang=? AND {ACTIVE} ORDER BY s.sense_id""", (target,)).fetchall()
         by_word: dict[int, list] = {}
+        siblings: dict[int, list] = {}
         for r in rows:
+            siblings.setdefault(r["word_id"], []).append(r)
             if r["cefr"] not in levels or not r["definition"] or not r["example"] or (target, r["lemma"]) in EXCLUDE:
                 continue
             trs = {n: native.native_translations(c, r["sense_id"], n) for n in natives}
@@ -112,9 +116,10 @@ def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
         for wid in rnd.sample(words, min(per_lang, len(words))):
             r, trs = rnd.choice(by_word[wid])
             key = f"{target}/{r['lemma']}:{r['sense_key']}"
+            others = [f"{o['sense_key']} — {o['gloss_en']}" for o in siblings.get(wid, []) if o["sense_id"] != r["sense_id"]]
             items[key] = dict(target=target, sense_id=r["sense_id"], lemma=r["lemma"], sense_key=r["sense_key"],
                               pos=r["pos"], cefr=r["cefr"], gloss_en=r["gloss_en"], definition=r["definition"],
-                              example=r["example"], natives=trs)
+                              example=r["example"], natives=trs, other_senses=others)
             picked.append(key)
         c.close()
         picked.sort()

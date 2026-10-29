@@ -22,6 +22,12 @@ class NativePilot(unittest.TestCase):
         self.assertIn("learner's-dictionary entries", system)
         self.assertEqual(user, t)
         self.assertNotIn("{{", system)
+        # v3 (decision 93): the other senses of the word, as in content_generate
+        t3 = np_.entry_text(dict(IT, other_senses=["lamp_bulb — a glass bulb that gives light"]))
+        self.assertIn("\nother senses (do not describe these): lamp_bulb — a glass bulb that gives light\n", t3)
+        system3, _ = np_.messages(t3, "v3")
+        self.assertIn("Language style", system3)
+        self.assertNotIn("{{", system3)
 
     def test_answer_parsing_and_checks(self):
         result = {"entries": [{"key": "Lampe:light_device", "natives": [

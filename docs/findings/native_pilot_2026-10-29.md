@@ -54,7 +54,11 @@ Okunan: her iki modelde işaretli ya da kontrolden geçemeyen her kayıt (35) + 
 
 Kalan gerçek sorunlar: Luftballon için "Luft", courbé için "courbes", aragonais için "Aragon", eighty için "eight", flung (düzensiz). Bunlar tekrar turunda ya da Claude'da çözülür.
 
-## Prompt v2
+## Prompt v2 ve v3
+
+v3 (karar 93) = v2 + koalisyonun içerik prompt'undan: diğer anlamlar, örnek tanımı tekrar etmez, dil başına üslup kuralları, örnekte CEFR seviyesi. Config varsayılanı v3; v2 hiç çalışmadı.
+
+v2:
 
 `prompts/native_content.v2.md` (config'de varsayılan) = v1 + üç değişiklik:
 - tanımda yalnızca birincil karşılık yasak, yapay tanım yerine doğal tanım;
@@ -81,7 +85,7 @@ Claude payı (karar: işaretliler + %2 rastgele, 20 dil çiftine eşit):
 ## Öneri
 
 Luna, Sol'la neredeyse aynı kalitede (1 anlam hatası, 231'de 0'a karşı) ve ~25 kat ucuz. Flex'te kapasite sorunu da yaşamadı. Önerim:
-1. **Luna v2 mini pilot:** aynı 500 anlam, ~$0,08. v2 değişikliklerini doğrular; Claude yalnız farklı çıkan ve işaretli kayıtlara bakar.
+1. **Luna v3 mini pilot:** aynı 500 anlam, ~$0,08. v2 değişikliklerini doğrular; Claude yalnız farklı çıkan ve işaretli kayıtlara bakar.
 2. **Tam koşu:** Luna medium flex (~$7). İşaretli ve tekrar sonrası geçemeyen kayıtlara Sol ikinci görüşü.
 3. **Claude son kontrolü:** işaretliler + %2 rastgele.
 4. **Ayrıca:** Sol ve Luna'nın işaretleri karşılık hatası da buluyor (detener, murmurer). Bu işaretler tam veritabanı incelemesine girdi olur.
