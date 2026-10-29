@@ -869,6 +869,14 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Tahmin** (`--estimate-only`, formül cömert): Luna medium flex ~$8,4 (tekrar dahil ~$9,6); pilottan ölçekle ~$7. Sol flex formülle ~$167, pilottan ölçekle ~$93. Luna ikinci görüş için Sol: işaretli/sorunlu ~%1 → ~$1–2. Süre: 6 paralel çağrıyla ~3,5–4 saat.
     - **Sıra:** Luna tam koşu → Sol ikinci görüş → DB yedekleri → `import` → `export` → Claude son kontrolü (işaretliler + %2 rastgele, çiftlere eşit) → `apply-fixes` → `export` (eksik/eskimiş/işaretli 0) → `publish_to_app` (uygulamada HintType hazır olunca).
 
+96. **4. ipucu ana dilde boşluklu cümle (`native_cloze`)** (2026-10-29, kullanıcı: "2 numara gibi olsun. Böylece format uyumlu olur: 1- tanım 2- boşluklu cümle 3- tanım (anadilde) 4- boşluklu cümle (anadilde)").
+    - Merdiven: tanım → boşluklu cümle → ana dilde tanım → ana dilde boşluklu cümle → kelimeyi aç. `hint_types`: definition 1, cloze 2, native_definition 3, **native_cloze** 4 (strength 2; karar 90'daki `native_example` yerine), translation 5.
+    - Üretim değişmedi; yeniden üretim gerekmedi. Ana dildeki tam cümle `examples`'ta kalır (vurgu karşılıkta, kelime kartı için). İpucu metni aynı cümlede karşılığın boşaltılmış hali.
+    - `wabeely/native.py`: `cloze_spans` / `cloze_text` önce çözümleyicinin bulduğu biçimi, sonra tireli kelimeyi, en son `form_used` parçalarını (… ile ya da kelime kelime) boşaltır.
+    - Kontrol: karşılık boşaltılamıyorsa örnek geçmez (doğrulanamaz dilbilgisi kelimelerinde `form_used` yoksa Claude'a kalır).
+    - Export özetine "boşluklu cümle yok" sayısı eklendi; yayın öncesi 0 olmalı.
+    - Uygulama: `HintType`'a enum'un sonuna `nativeDefinition`, `nativeCloze`; merdiven `[definition, cloze, nativeDefinition, nativeCloze]`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

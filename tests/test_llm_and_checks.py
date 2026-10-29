@@ -88,7 +88,7 @@ class HintSafety(unittest.TestCase):
         from wabeely import hints
         order = [h[0] for h in sorted(hints.HINT_TYPES, key=lambda h: h[2])]
         # decision 90: the app's ladder is definition → cloze → native definition → native example → reveal
-        self.assertEqual(order, ["definition", "cloze", "native_definition", "native_example", "translation"])
+        self.assertEqual(order, ["definition", "cloze", "native_definition", "native_cloze", "translation"])
 
 
 class FingerprintMerge(unittest.TestCase):

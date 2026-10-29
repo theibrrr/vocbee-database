@@ -112,7 +112,8 @@ def write_target(cfg_t: Config, conn: sqlite3.Connection, out: sqlite3.Connectio
           "not_on_wheel_other_reading": 0, "primary_promoted": [],
           # decision 90: native definition + example per native; missing / stale (source changed) / flagged by the
           # generator and not yet reviewed are left out and counted
-          "native": {n: {"written": 0, "missing": 0, "stale": 0, "flagged": 0, "highlight_missing": 0} for n in natives}}
+          "native": {n: {"written": 0, "missing": 0, "stale": 0, "flagged": 0, "highlight_missing": 0,
+                         "cloze_missing": 0} for n in natives}}
     has_native = bool(conn.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='native_content'").fetchone())
 
     by_word: dict[int, list[sqlite3.Row]] = {}
@@ -209,17 +210,24 @@ def write_native(conn: sqlite3.Connection, out: sqlite3.Connection, st: dict, r:
     trs = native_text.native_translations(conn, sid, n)
     d = native_text.tidy(nc["definition"], n)
     out.execute("INSERT INTO definitions VALUES (?,?,?)", (sid_out, n, d))
-    term = native_text.example_term(nc["example"], n, trs, nc["form_used"])
-    span = hints.highlight_span(nc["example"], n, term, nc["form_used"]) if term else None
+    # decision 96: the full sentence stays in examples (highlight on the equivalent); the hint is it blanked out
+    spans = native_text.cloze_spans(nc["example"], n, trs, nc["form_used"])
+    span = (spans[0][0], spans[-1][1]) if spans else None
     if span is None:
         st["highlight_missing"] += 1
     out.execute("INSERT INTO examples(example_id, sense_id, lang, rank, text, highlight_start, highlight_end) "
                 "VALUES (?,?,?,1,?,?,?)", (native_text.native_example_id(sid_out, n), sid_out, n, nc["example"],
                                            *(span or (None, None))))
     st["written"] += 1
-    d_gives = any(len(t) >= 4 and hints.translation_gives_away(t, lemma) for t in checks.tokens(d))
-    e_gives = hints.translation_gives_away(term or trs[0], lemma)
-    return [(sid_out, "native_definition", n, d, int(d_gives)), (sid_out, "native_example", n, nc["example"], int(e_gives))]
+    rows = [(sid_out, "native_definition", n, d,
+             int(any(len(t) >= 4 and hints.translation_gives_away(t, lemma) for t in checks.tokens(d))))]
+    cz = native_text.cloze_text(nc["example"], n, trs, nc["form_used"])
+    if cz:
+        term = native_text.example_term(nc["example"], n, trs, nc["form_used"])
+        rows.append((sid_out, "native_cloze", n, cz, int(bool(term) and hints.cloze_gives_away(cz, n, term))))
+    else:
+        st["cloze_missing"] += 1
+    return rows
 
 
 ATTRIBUTION_FIELDS = ("source", "name", "url", "license", "citation")
@@ -365,7 +373,8 @@ def run_export_multi(cfg: Config) -> int:
         for t, s in all_stats.items():
             for n, v in s["native"].items():
                 f.write(f"  {n} → {t}: yazılan {v['written']}, eksik {v['missing']}, eskimiş {v['stale']}, "
-                        f"işaretli {v['flagged']}, vurgu yok {v['highlight_missing']}\n")
+                        f"işaretli {v['flagged']}, vurgu yok {v['highlight_missing']}, "
+                        f"boşluklu cümle yok {v['cloze_missing']}\n")
     rel = lambda p: p.relative_to(cfg.root) if p.is_relative_to(cfg.root) else p  # noqa: E731
     print(f"content.db yazıldı: {rel(out_path)} (sürüm {meta['content_version']})")
     for t, s in all_stats.items():
@@ -378,7 +387,8 @@ def run_export_multi(cfg: Config) -> int:
         nat = s["native"]
         print(f"  [{t}] ana dilde tanım+örnek: " + "; ".join(
             f"{n} yazılan {v['written']}, eksik {v['missing']}, eskimiş {v['stale']}, işaretli {v['flagged']}"
-            + (f", vurgu yok {v['highlight_missing']}" if v["highlight_missing"] else "") for n, v in nat.items()))
+            + (f", vurgu yok {v['highlight_missing']}" if v["highlight_missing"] else "")
+            + (f", boşluklu cümle yok {v['cloze_missing']}" if v["cloze_missing"] else "") for n, v in nat.items()))
     for p in pairs:
         print(f"  çift {p['native']}→{p['target']}: {p['senses']}")
     for lang, r in pz.items():

@@ -246,7 +246,7 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - Export zeyrek olmadan artık durur (sistem Python'u ile çalıştırınca 17 TR ipucu bozuldu; o dosya kullanılmadı).
   - **Kalan:**
     1. ana dil metni üretimi: pilot ve API planı (kullanıcıyla);
-    2. uygulamada `nativeDefinition`, `nativeExample`;
+    2. uygulamada `nativeDefinition`, `nativeCloze`;
     3. tam veritabanı incelemesi;
     4. `publish_to_app`.
 - **2026-10-29 (devam 30) — Ana dil pilotu: Sol ve Luna (karar 91–92).**
@@ -255,7 +255,7 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
   - **Kalan:**
     1. Luna v2 mini pilot (~$0,08);
     2. tam koşu kararı (Luna ~$7);
-    3. uygulamada `nativeDefinition`, `nativeExample`;
+    3. uygulamada `nativeDefinition`, `nativeCloze`;
     4. tam veritabanı incelemesi.
 - **2026-10-29 (devam 31) — Prompt v3 ve Luna v3 pilotu (karar 93–94).**
   - v3 = koalisyonun içerik prompt'undan diğer anlamlar, örnek tanımı tekrarlamaz, dil üslup kuralları.
@@ -264,5 +264,5 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     1. tüm anlamlar kipi + içe aktarma (ücretsiz);
     2. tam koşu onayı (Luna ~$7 + Sol ikinci görüş ~$1–2);
     3. Claude son kontrolü;
-    4. uygulamada `nativeDefinition`, `nativeExample`.
+    4. uygulamada `nativeDefinition`, `nativeCloze`.
 

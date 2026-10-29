@@ -4,7 +4,7 @@ Ladder (decision 90, 2026-10-29; order is data in content.db `hint_types`, the a
   1. definition         — target-language definition (word-family-free, see checks.py)
   2. cloze              — the target example sentence with the word blanked out
   3. native_definition  — the definition in the native language (written by AI, see wabeely/native.py)
-  4. native_example     — an example sentence in the native language; it contains the native equivalent
+  4. native_cloze       — the native example sentence with the native equivalent blanked out (decision 96)
   5. translation        — primary native-language equivalent (the app's ladder goes to "reveal word" after 4)
 
 `gives_away` marks a hint that nearly spells the answer (raket → RACKET) so the
@@ -26,7 +26,7 @@ HINT_TYPES = [
     ("definition", "target", 1, 1),
     ("cloze", "target", 2, 2),
     ("native_definition", "native", 3, 2),
-    ("native_example", "native", 4, 3),
+    ("native_cloze", "native", 4, 2),
     ("translation", "native", 5, 3),
 ]
 

@@ -279,7 +279,7 @@ class PipelineE2E(unittest.TestCase):
         self.assertIn("____", hints[("cloze", "en")]["text"])
         self.assertNotIn("bank", hints[("cloze", "en")]["text"].lower())
         order = [r[0] for r in c.execute("SELECT hint_type FROM hint_types ORDER BY default_order")]
-        self.assertEqual(order, ["definition", "cloze", "native_definition", "native_example", "translation"])
+        self.assertEqual(order, ["definition", "cloze", "native_definition", "native_cloze", "translation"])
         # summary popup query: native translation + target example per puzzle word
         row = c.execute("""SELECT t.text, e.text FROM senses s JOIN translations t ON t.sense_id=s.sense_id
                            AND t.native_lang='tr' AND t.rank=1 JOIN examples e ON e.sense_id=s.sense_id AND e.rank=1

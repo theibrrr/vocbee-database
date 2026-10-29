@@ -133,7 +133,7 @@ class NativePipeline(tem.ExportMulti):
         h = dict(c.execute("SELECT h.hint_type, h.text FROM hints h JOIN senses s USING(sense_id) JOIN words w "
                            "USING(word_id) WHERE w.lemma='Lampe' AND h.lang='tr'"))
         self.assertEqual(h["native_definition"], "karanlıkta ışık veren elektrikli araç")
-        self.assertEqual(h["native_example"], "Yatmadan önce koridordaki lambayı söndür.")
+        self.assertEqual(h["native_cloze"], "Yatmadan önce koridordaki ____ söndür.")   # decision 96
         eid, text, a, b = c.execute("SELECT e.example_id, e.text, e.highlight_start, e.highlight_end FROM examples e "
                                     "JOIN senses s USING(sense_id) JOIN words w USING(word_id) "
                                     "WHERE e.lang='tr' AND w.lang='de'").fetchone()

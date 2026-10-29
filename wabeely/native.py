@@ -329,6 +329,46 @@ def example_term(text: str, native: str, translations: list[str], form_used: str
     return None
 
 
+def cloze_spans(text: str, native: str, translations: list[str], form_used: str | None = None) -> list[tuple[int, int]]:
+    """Where the equivalent is in the native example (decision 96: the 4th hint is this sentence with it blanked out).
+    The analyser's spans of the equivalent first; else the pieces of form_used found as written ("nehre kadar",
+    "hat … inne", "conquis")."""
+    from wabeely import hints   # noqa: PLC0415 (hints imports checks; no cycle at call time)
+    term = example_term(text, native, translations, form_used)
+    if term:
+        sp = hints.word_spans(text, native, term, form_used)
+        if sp:
+            return sp
+        if "-" in term:   # chauve-souris, sous-marine: the hyphenated word as written, with its ending
+            m = re.search(r"(?<!\w)" + re.escape(term[:max(len(term) - 1, 3)]) + r"[\w-]*", text, re.IGNORECASE)
+            if m:
+                return [(m.start(), m.end())]
+    fu = (form_used or "").strip()
+    pieces = [x.strip() for x in re.split(r"\s*(?:\.\.\.|…)\s*", fu) if x.strip()]
+    if not all(re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", text, re.IGNORECASE) for x in pieces):
+        pieces = fu.split()   # "wechseln sich ab" for "wechseln sich jede Woche ab"
+    spans = []
+    for x in pieces:
+        m = re.search(r"(?<!\w)" + re.escape(x) + r"(?!\w)", text, re.IGNORECASE)
+        if not m:
+            return []
+        spans.append((m.start(), m.end()))
+    return sorted(spans)
+
+
+def cloze_text(text: str, native: str, translations: list[str], form_used: str | None = None) -> str | None:
+    from wabeely import hints   # noqa: PLC0415
+    sp = cloze_spans(text, native, translations, form_used)
+    if not sp:
+        return None
+    out, last = [], 0
+    for a, b in sp:
+        out.append(text[last:a])
+        out.append(hints.BLANK)
+        last = b
+    return "".join(out + [text[last:]])
+
+
 def check_native_example(text: str, *, native: LanguageProfile, translations: list[str], target_example: str = "",
                          form_used: str | None = None, length: tuple[int, int] = (5, 12)) -> list[str]:
     t = (text or "").strip()
@@ -344,6 +384,10 @@ def check_native_example(text: str, *, native: LanguageProfile, translations: li
     if not unverifiable(translations, native.code) and example_term(t, native.code, translations, form_used) is None:
         problems.append("example must contain the primary equivalent '" + translations[0] + "' (or one of the "
                         "alternatives: " + ", ".join(translations[1:] or ["none"]) + "); an inflected form is fine")
+    elif (form_used or not unverifiable(translations, native.code)) and \
+            cloze_text(t, native.code, translations, form_used) is None:
+        problems.append("the equivalent cannot be blanked out in the example; form_used must be written exactly as "
+                        "in the sentence")
     if _same_text(t, target_example):
         problems.append("example is a copy of the target-language example")
     problems += checks.check_spelling(t, lang=native, lemma=translations[0] if translations else "")
