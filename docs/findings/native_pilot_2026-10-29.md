@@ -97,3 +97,16 @@ Luna, Sol'la neredeyse aynı kalitede (1 anlam hatası, 231'de 0'a karşı) ve ~
 - Yeni yararlı işaret: tesettür → EN "hijab". Yeni hata türü: tanımda birincil karşılık (verschweigen); kontrol yakalıyor.
 - Sonuç: tam koşu için Luna + v3.
 
+
+## Tam koşu (karar 95–96)
+
+- 62.926 anlam × 4 = 251.704 kayıt, 3.149 çağrı.
+- **Luna** medium, prompt v3, flex, 12 paralel: **$6,44**; flex beklemesi neredeyse yok. Tekrardan sonra kontrolden geçemeyen 1.206, işaretli 1.525.
+- **Sol** ikinci görüş (2.719 kayıt, 105 çağrı): flex'te saatlerce 429 (kapasite yok) aldı; kullanıcı onayıyla standart tier'a geçildi. Maliyet **$3,88** (tahmin $10,9; Sol beklenenden az yazdı). Sol'da geçemeyen 139, işaretli 1.204.
+- Toplam $10,33; Azure toplam ~$60,5 / $200.
+- İçe aktarma: 251.552 kayıt yazıldı (işaretli 1.518); iki modelde de geçemeyen **152** kayıt yazılmadı. Yedekler: `build/pipeline_*.backup_before_native_import_2026-10-29.db`, `build/content_before_native_import_2026-10-29.db`.
+- Export: 20 çiftte ana dil yazılan ~12.200–13.500; eksik toplam 152, eskimiş 0, işaretli toplam 1.518; bir kayıtta (en→tr) vurgu ve boşluklu cümle yok.
+- **Kalan:**
+  1. Claude son kontrolü: 1.518 işaretli + 152 eksik + %2 rastgele (çiftlere eşit) + vurgusuz 1 kayıt;
+  2. `apply-fixes`, `export`: eksik / işaretli / boşluklu cümle yok = 0;
+  3. uygulamada `nativeDefinition`, `nativeCloze` (o zamana kadar uygulama bu ipuçlarını atlar).

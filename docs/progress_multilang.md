@@ -266,3 +266,10 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     3. Claude son kontrolü;
     4. uygulamada `nativeDefinition`, `nativeCloze`.
 
+- **2026-10-29 (devam 32) — Ana dil tam koşusu ve içe aktarma (karar 95–96).**
+  - Luna flex $6,44 + Sol ikinci görüş standart $3,88 = $10,33. 251.552 / 251.704 kayıt veritabanında; 1.518 işaretli ve 152 eksik export dışında.
+  - 4. ipucu ana dilde boşluklu cümle (`native_cloze`). Bulgu: `docs/findings/native_pilot_2026-10-29.md`.
+  - **Kalan:**
+    1. Claude son kontrolü;
+    2. uygulamada `nativeDefinition`, `nativeCloze`;
+    3. tam veritabanı incelemesi.
