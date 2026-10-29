@@ -230,4 +230,12 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     2. ana dilde tanım;
     3. tam veritabanı incelemesi;
     4. `publish_to_app`.
+- **2026-10-29 (devam 28) — FR lemma düzeltmesi (karar 88).**
+  - `tools/rename_lemmas.py --target fr`: 39 kelime tire aldı (après-midi, peut-être, grand-mère…), abats/obsèques/représailles, vacances (bölündü), lors de, tandis que, clin d'œil.
+  - ID'ler korundu; pilotun 15 tireli ikizi emekliye ayrıldı. FR bulmacaları 3.780. Export temiz; testler 167/167.
+  - **Kalan:**
+    1. ana dilde tanım;
+    2. tam veritabanı incelemesi;
+    3. `publish_to_app`.
+    - Ayrıca content.db'de olmayan 6 kelime: là-bas, celui-ci, celui-là, centre-ville, demi-heure, eux-mêmes.
 

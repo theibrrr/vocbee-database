@@ -732,6 +732,21 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - 198 FR anlamı çıktı (çoğu İngilizceden geçmiş yanlış anlam: axe, date, temple, race, course…).
       - FR bulmacaları yeniden üretildi: 3.808.
       - Testler 167/167. Bulgu: `docs/findings/azure_fr_full_2026-10-29.md`.
+88. **FR lemma düzeltmesi: ad değişir, içerik ve ID'ler korunur** (2026-10-29, kullanıcı karar 87'deki açık işe "Evet, düzelt" dedi).
+    - **Araç:** `tools/rename_lemmas.py --target <dil>`, eşleme `data/lemma_renames/<dil>.tsv`. API'siz ve tekrar çalıştırılabilir.
+      - Kelimenin adı değişir (words, lexemes, kavram anahtarı, `manual_fixes`). ID kaydındaki anahtarlar ve `reports/claude_fixes_<dil>*.jsonl` anahtarları da yeni adla yazılır. Böylece ID'ler aynı kalır ve sonraki `run --redo` + `apply-fixes` eski düzeltmeleri bulur.
+      - Anlamın bir kısmı başka bir lemmaya aitse bölünür: `vacance` (boş kadro) kalır, tatil anlamı yeni `vacances` kelimesine geçer.
+      - Pilotun tireli ikizleri (après-midi, peut-être… 15 kelime; içerikleri `review`'de kalmıştı, hiç yayımlanmadı) silinmez. `lang = 'fr~retired'` ile emekliye ayrılır.
+      - `game_length_ok` yeniden hesaplanır. Örnek vurgusu, yeni ad eskisini kapsıyorsa genişler (clin → clin d'œil).
+    - **Ölçüt:** tireli biçim Wikidata FR lexeme'lerinde ya da iki sıklık derleminde geçmeli ve yazım kılavuzuna uymalı. Sıklık derlemlerindeki gürültü (`petit-ami`, `en-haut`, `nulle-part`, `plus-tard`) alınmadı.
+      - Boşluklu kalanlar doğru yazım: au revoir, bien sûr, petit ami, quelque chose, à propos…
+      - `petite fille` (küçük kız) boşluklu kalır; `petite-fille` torun demek.
+      - `petit déjeuner`, `appareil photo`: iki yazım da kabul görüyor, olduğu gibi kaldı.
+    - **Uygulanan:** 39 kelime tire aldı (42 anlam). 3 kelime çoğula geçti (abats, obsèques, représailles), 1 kelime bölündü (vacances). 3 kalıp ifade düzeldi (lors de, tandis que, clin d'œil).
+      - `lors`, `tandis`, `clin` artık çarkta değil: tek başına kelime değiller. FR bulmacaları 3.808 → 3.780.
+    - **Kök neden:** FR adayları (2026-10-17 17:39) köprüdeki tireyi geri getirme adımından (ada3f55, 20:42) önce üretildi. Aynı gün DE için eklenen adım FR'ye hiç uygulanmadı. `build_candidates.py fr` yeniden çalıştırılırsa tireler doğru gelir.
+      - Çoğul isimler (vacances) sıklık lemmatizer'ının tekilleştirmesinden geliyor. Köprüdeki `vacances` `inflected_form` diye elendi.
+    - **Açık kalan:** Pilotta tireli üretilip içeriği `review`'de kalan 6 kelime content.db'de yok: là-bas, celui-ci, celui-là, centre-ville, demi-heure, eux-mêmes. Boşluklu biçimleri de yok. Bunlar ücretli içerik üretimi ya da pilot içeriğinin incelenmesiyle eklenebilir.
 
 ## Uygulanan yorumlar
 

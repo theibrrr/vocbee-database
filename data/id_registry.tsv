@@ -35524,7 +35524,7 @@ word	fr:abandon	35522
 word	fr:abandonner	35523
 word	fr:abandonné	35524
 word	fr:abasourdi	35525
-word	fr:abat	35526
+word	fr:abats	35526
 word	fr:abattre	35527
 word	fr:abattu	35528
 word	fr:abbaye	35529
@@ -35995,7 +35995,7 @@ word	fr:appuyer	35993
 word	fr:appât	35994
 word	fr:appétit	35995
 word	fr:après	35996
-word	fr:après midi	35997
+word	fr:après-midi	35997
 word	fr:apte	35998
 word	fr:aptitude	35999
 word	fr:apéritif	36000
@@ -36013,7 +36013,7 @@ word	fr:arborer	36011
 word	fr:arbre	36012
 word	fr:arbuste	36013
 word	fr:arc	36014
-word	fr:arc en ciel	36015
+word	fr:arc-en-ciel	36015
 word	fr:arcade	36016
 word	fr:archaïque	36017
 word	fr:arche	36018
@@ -36061,7 +36061,7 @@ word	fr:arrestation	36059
 word	fr:arriver	36060
 word	fr:arrivée	36061
 word	fr:arrière	36062
-word	fr:arrière plan	36063
+word	fr:arrière-plan	36063
 word	fr:arrogance	36064
 word	fr:arrogant	36065
 word	fr:arrondissement	36066
@@ -36185,8 +36185,8 @@ word	fr:attribut	36183
 word	fr:attribution	36184
 word	fr:attribué	36185
 word	fr:atténuer	36186
-word	fr:au delà	36187
-word	fr:au dessus	36188
+word	fr:au-delà	36187
+word	fr:au-dessus	36188
 word	fr:au revoir	36189
 word	fr:aube	36190
 word	fr:auberge	36191
@@ -36385,13 +36385,13 @@ word	fr:bavarder	36383
 word	fr:baver	36384
 word	fr:bazar	36385
 word	fr:beau	36386
-word	fr:beau père	36387
+word	fr:beau-père	36387
 word	fr:beaucoup	36388
 word	fr:beauté	36389
 word	fr:bec	36390
 word	fr:beignet	36391
 word	fr:belge	36392
-word	fr:belle mère	36393
+word	fr:belle-mère	36393
 word	fr:ben	36394
 word	fr:berbère	36395
 word	fr:berceau	36396
@@ -36810,7 +36810,7 @@ word	fr:cependant	36808
 word	fr:cercle	36809
 word	fr:cercueil	36810
 word	fr:cerf	36811
-word	fr:cerf volant	36812
+word	fr:cerf-volant	36812
 word	fr:cerise	36813
 word	fr:cerisier	36814
 word	fr:certain	36815
@@ -36894,7 +36894,7 @@ word	fr:chaume	36892
 word	fr:chaussette	36893
 word	fr:chaussure	36894
 word	fr:chauve	36895
-word	fr:chauve souris	36896
+word	fr:chauve-souris	36896
 word	fr:chaux	36897
 word	fr:chavirer	36898
 word	fr:chaîne	36899
@@ -36914,7 +36914,7 @@ word	fr:chevelure	36912
 word	fr:chevet	36913
 word	fr:cheveu	36914
 word	fr:cheville	36915
-word	fr:chewing gum	36916
+word	fr:chewing-gum	36916
 word	fr:chez	36917
 word	fr:chez soi	36918
 word	fr:chic	36919
@@ -37029,7 +37029,7 @@ word	fr:clientèle	37027
 word	fr:climat	37028
 word	fr:climatique	37029
 word	fr:climatisation	37030
-word	fr:clin	37031
+word	fr:clin d'œil	37031
 word	fr:clinique	37032
 word	fr:clip	37033
 word	fr:cliquer	37034
@@ -37876,9 +37876,9 @@ word	fr:divorcer	37874
 word	fr:divorcé	37875
 word	fr:divulguer	37876
 word	fr:dix	37877
-word	fr:dix huit	37878
-word	fr:dix neuf	37879
-word	fr:dix sept	37880
+word	fr:dix-huit	37878
+word	fr:dix-neuf	37879
+word	fr:dix-sept	37880
 word	fr:dixième	37881
 word	fr:dizaine	37882
 word	fr:diète	37883
@@ -39076,8 +39076,8 @@ word	fr:grammaire	39074
 word	fr:grammatical	39075
 word	fr:gramme	39076
 word	fr:grand	39077
-word	fr:grand mère	39078
-word	fr:grand père	39079
+word	fr:grand-mère	39078
+word	fr:grand-père	39079
 word	fr:grandement	39080
 word	fr:grandeur	39081
 word	fr:grandiose	39082
@@ -39229,7 +39229,7 @@ word	fr:hasard	39227
 word	fr:hausse	39228
 word	fr:hausser	39229
 word	fr:haut	39230
-word	fr:haut parleur	39231
+word	fr:haut-parleur	39231
 word	fr:hautement	39232
 word	fr:hauteur	39233
 word	fr:haïr	39234
@@ -39901,7 +39901,7 @@ word	fr:lauréat	39899
 word	fr:lavage	39900
 word	fr:lavande	39901
 word	fr:lave	39902
-word	fr:lave vaisselle	39903
+word	fr:lave-vaisselle	39903
 word	fr:laver	39904
 word	fr:laïc	39905
 word	fr:laïcité	39906
@@ -40018,7 +40018,7 @@ word	fr:longtemps	40016
 word	fr:longuement	40017
 word	fr:longueur	40018
 word	fr:look	40019
-word	fr:lors	40020
+word	fr:lors de	40020
 word	fr:losange	40021
 word	fr:lot	40022
 word	fr:loterie	40023
@@ -40037,7 +40037,7 @@ word	fr:lucratif	40035
 word	fr:ludique	40036
 word	fr:lueur	40037
 word	fr:lugubre	40038
-word	fr:lui même	40039
+word	fr:lui-même	40039
 word	fr:luire	40040
 word	fr:luisant	40041
 word	fr:lumineux	40042
@@ -40303,7 +40303,7 @@ word	fr:meurtre	40301
 word	fr:meurtrier	40302
 word	fr:mexicain	40303
 word	fr:micro	40304
-word	fr:micro ondes	40305
+word	fr:micro-ondes	40305
 word	fr:microscope	40306
 word	fr:midi	40307
 word	fr:miel	40308
@@ -40388,7 +40388,7 @@ word	fr:modération	40386
 word	fr:modéré	40387
 word	fr:moelle	40388
 word	fr:moi	40389
-word	fr:moi même	40390
+word	fr:moi-même	40390
 word	fr:moindre	40391
 word	fr:moine	40392
 word	fr:moineau	40393
@@ -40747,7 +40747,7 @@ word	fr:observer	40745
 word	fr:obsession	40746
 word	fr:obsolète	40747
 word	fr:obstacle	40748
-word	fr:obsèque	40749
+word	fr:obsèques	40749
 word	fr:obsédé	40750
 word	fr:obtenir	40751
 word	fr:obtention	40752
@@ -40948,7 +40948,7 @@ word	fr:parcourir	40946
 word	fr:parcours	40947
 word	fr:pardon	40948
 word	fr:pardonner	40949
-word	fr:pare brise	40950
+word	fr:pare-brise	40950
 word	fr:pareil	40951
 word	fr:parent	40952
 word	fr:parenthèse	40953
@@ -41005,7 +41005,7 @@ word	fr:passage	41003
 word	fr:passager	41004
 word	fr:passant	41005
 word	fr:passe	41006
-word	fr:passe temps	41007
+word	fr:passe-temps	41007
 word	fr:passeport	41008
 word	fr:passer	41009
 word	fr:passerelle	41010
@@ -41132,7 +41132,7 @@ word	fr:petit	41130
 word	fr:petit ami	41131
 word	fr:petit déjeuner	41132
 word	fr:petit enfant	41133
-word	fr:petit fils	41134
+word	fr:petit-fils	41134
 word	fr:petit pain	41135
 word	fr:petite amie	41136
 word	fr:petite fille	41137
@@ -41141,7 +41141,7 @@ word	fr:peuple	41139
 word	fr:peupler	41140
 word	fr:peuplé	41141
 word	fr:peur	41142
-word	fr:peut être	41143
+word	fr:peut-être	41143
 word	fr:pharaon	41144
 word	fr:phare	41145
 word	fr:pharmaceutique	41146
@@ -41191,7 +41191,7 @@ word	fr:pion	41189
 word	fr:pionnier	41190
 word	fr:pipe	41191
 word	fr:pique	41192
-word	fr:pique nique	41193
+word	fr:pique-nique	41193
 word	fr:piquer	41194
 word	fr:piqûre	41195
 word	fr:pirate	41196
@@ -41318,7 +41318,7 @@ word	fr:pondre	41316
 word	fr:poney	41317
 word	fr:pont	41318
 word	fr:pop	41319
-word	fr:pop corn	41320
+word	fr:pop-corn	41320
 word	fr:populaire	41321
 word	fr:popularité	41322
 word	fr:population	41323
@@ -41329,7 +41329,7 @@ word	fr:port	41327
 word	fr:portable	41328
 word	fr:portail	41329
 word	fr:porte	41330
-word	fr:porte bonheur	41331
+word	fr:porte-bonheur	41331
 word	fr:portefeuille	41332
 word	fr:porter	41333
 word	fr:porteur	41334
@@ -41755,8 +41755,8 @@ word	fr:quasi	41753
 word	fr:quasiment	41754
 word	fr:quatorze	41755
 word	fr:quatre	41756
-word	fr:quatre vingt dix	41757
-word	fr:quatre vingts	41758
+word	fr:quatre-vingt-dix	41757
+word	fr:quatre-vingts	41758
 word	fr:quatrième	41759
 word	fr:que	41760
 word	fr:quel	41761
@@ -41997,7 +41997,7 @@ word	fr:renaître	41995
 word	fr:rencontre	41996
 word	fr:rencontrer	41997
 word	fr:rendement	41998
-word	fr:rendez vous	41999
+word	fr:rendez-vous	41999
 word	fr:rendre	42000
 word	fr:rendu	42001
 word	fr:renfermer	42002
@@ -42045,7 +42045,7 @@ word	fr:reproche	42043
 word	fr:reprocher	42044
 word	fr:reproduction	42045
 word	fr:reproduire	42046
-word	fr:représaille	42047
+word	fr:représailles	42047
 word	fr:représentant	42048
 word	fr:représentatif	42049
 word	fr:représentation	42050
@@ -42167,7 +42167,7 @@ word	fr:rompre	42165
 word	fr:rompu	42166
 word	fr:ronce	42167
 word	fr:rond	42168
-word	fr:rond point	42169
+word	fr:rond-point	42169
 word	fr:ronfler	42170
 word	fr:ronger	42171
 word	fr:rongeur	42172
@@ -42179,7 +42179,7 @@ word	fr:rosée	42177
 word	fr:rotation	42178
 word	fr:roue	42179
 word	fr:rouge	42180
-word	fr:rouge gorge	42181
+word	fr:rouge-gorge	42181
 word	fr:rougeâtre	42182
 word	fr:rougir	42183
 word	fr:rouille	42184
@@ -42652,7 +42652,7 @@ word	fr:soin	42650
 word	fr:soir	42651
 word	fr:soirée	42652
 word	fr:soixante	42653
-word	fr:soixante dix	42654
+word	fr:soixante-dix	42654
 word	fr:soja	42655
 word	fr:sol	42656
 word	fr:solaire	42657
@@ -42737,8 +42737,8 @@ word	fr:sourire	42735
 word	fr:souris	42736
 word	fr:sournois	42737
 word	fr:sous	42738
-word	fr:sous marin	42739
-word	fr:sous vêtement	42740
+word	fr:sous-marin	42739
+word	fr:sous-vêtement	42740
 word	fr:sous vêtements	42741
 word	fr:souscrire	42742
 word	fr:soustraire	42743
@@ -42746,7 +42746,7 @@ word	fr:soutenir	42744
 word	fr:soutenu	42745
 word	fr:souterrain	42746
 word	fr:soutien	42747
-word	fr:soutien gorge	42748
+word	fr:soutien-gorge	42748
 word	fr:souvenir	42749
 word	fr:souvent	42750
 word	fr:souverain	42751
@@ -42952,7 +42952,7 @@ word	fr:syrien	42950
 word	fr:système	42951
 word	fr:systématique	42952
 word	fr:systématiquement	42953
-word	fr:sèche cheveux	42954
+word	fr:sèche-cheveux	42954
 word	fr:sève	42955
 word	fr:séance	42956
 word	fr:sécher	42957
@@ -43011,7 +43011,7 @@ word	fr:talon	43009
 word	fr:tamazight	43010
 word	fr:tambour	43011
 word	fr:tampon	43012
-word	fr:tandis	43013
+word	fr:tandis que	43013
 word	fr:tango	43014
 word	fr:tant	43015
 word	fr:tante	43016
@@ -43149,7 +43149,7 @@ word	fr:titulaire	43147
 word	fr:tiède	43148
 word	fr:toast	43149
 word	fr:toboggan	43150
-word	fr:toi même	43151
+word	fr:toi-même	43151
 word	fr:toile	43152
 word	fr:toilette	43153
 word	fr:toit	43154
@@ -43680,7 +43680,7 @@ word	fr:vœu	43678
 word	fr:wagon	43679
 word	fr:wallon	43680
 word	fr:web	43681
-word	fr:week end	43682
+word	fr:week-end	43682
 word	fr:western	43683
 word	fr:whisky	43684
 word	fr:y	43685
@@ -44003,6 +44003,7 @@ word	fr:ôter	44001
 word	fr:œil	44002
 word	fr:œuf	44003
 word	fr:œuvre	44004
+word	fr:vacances	44005
 sense	en:adjective:describing_word	1
 sense	en:annoy:make_slightly_angry	2
 sense	en:autumn:season	3
@@ -95731,7 +95732,7 @@ sense	fr:abandonner:leave_behind	51725
 sense	fr:abandonné:abandoned_left	51726
 sense	fr:abandonné:neglected_given_up	51727
 sense	fr:abasourdi:stunned_astonished	51728
-sense	fr:abat:animal_offal	51729
+sense	fr:abats:animal_offal	51729
 sense	fr:abattre:knock_down	51730
 sense	fr:abattre:kill_or_slaughter	51731
 sense	fr:abattre:discourage	51732
@@ -96414,7 +96415,7 @@ sense	fr:appât:bait	52408
 sense	fr:appétit:desire_for_food	52409
 sense	fr:après:after_in_time	52410
 sense	fr:après:afterwards	52411
-sense	fr:après midi:afternoon	52412
+sense	fr:après-midi:afternoon	52412
 sense	fr:apte:capable_able	52413
 sense	fr:aptitude:ability_skill	52414
 sense	fr:apéritif:drink_before_meal	52415
@@ -96440,7 +96441,7 @@ sense	fr:arbuste:small_tree_shrub	52434
 sense	fr:arc:bow_weapon	52435
 sense	fr:arc:arch_curve	52436
 sense	fr:arc:curved_shape	52437
-sense	fr:arc en ciel:rainbow	52438
+sense	fr:arc-en-ciel:rainbow	52438
 sense	fr:arcade:arched_passage	52439
 sense	fr:archaïque:archaic	52440
 sense	fr:arche:arch_structure	52441
@@ -96505,7 +96506,7 @@ sense	fr:arriver:happen_occur	52499
 sense	fr:arrivée:act_of_arriving	52500
 sense	fr:arrière:rear_back_part	52501
 sense	fr:arrière:back_direction	52502
-sense	fr:arrière plan:background_scene	52503
+sense	fr:arrière-plan:background_scene	52503
 sense	fr:arrogance:arrogance	52504
 sense	fr:arrogant:haughty	52505
 sense	fr:arrondissement:city_district	52506
@@ -96712,9 +96713,9 @@ sense	fr:attribution:crediting_source	52706
 sense	fr:attribué:assigned	52707
 sense	fr:atténuer:reduce_lessen	52708
 sense	fr:atténuer:soften_light_sound	52709
-sense	fr:au delà:beyond_further	52710
-sense	fr:au dessus:above_position	52711
-sense	fr:au dessus:over_more_than	52712
+sense	fr:au-delà:beyond_further	52710
+sense	fr:au-dessus:above_position	52711
+sense	fr:au-dessus:over_more_than	52712
 sense	fr:au revoir:goodbye_farewell	52713
 sense	fr:aube:dawn_daybreak	52714
 sense	fr:auberge:inn_guesthouse	52715
@@ -97010,8 +97011,8 @@ sense	fr:bazar:clutter_jumble	53004
 sense	fr:bazar:marketplace	53005
 sense	fr:beau:beautiful	53006
 sense	fr:beau:nice_weather	53007
-sense	fr:beau père:father_in_law	53008
-sense	fr:beau père:stepfather	53009
+sense	fr:beau-père:father_in_law	53008
+sense	fr:beau-père:stepfather	53009
 sense	fr:beaucoup:a_lot_much	53010
 sense	fr:beauté:physical_beauty	53011
 sense	fr:bec:bird_beak	53012
@@ -97019,7 +97020,7 @@ sense	fr:bec:gas_burner	53013
 sense	fr:bec:spout_nozzle	53014
 sense	fr:beignet:fried_dough_pastry	53015
 sense	fr:belge:belgian_nationality	53016
-sense	fr:belle mère:stepmother	53017
+sense	fr:belle-mère:stepmother	53017
 sense	fr:ben:well_interjection	53018
 sense	fr:berbère:berber_people_language	53019
 sense	fr:berceau:baby_cradle	53020
@@ -97611,7 +97612,7 @@ sense	fr:cependant:however_nevertheless	53605
 sense	fr:cercle:circle_shape	53606
 sense	fr:cercueil:coffin_box	53607
 sense	fr:cerf:male_deer	53608
-sense	fr:cerf volant:kite_toy	53609
+sense	fr:cerf-volant:kite_toy	53609
 sense	fr:cerise:cherry_fruit	53610
 sense	fr:cerisier:cherry_tree	53611
 sense	fr:certain:sure_certain	53612
@@ -97731,7 +97732,7 @@ sense	fr:chaume:thatch_material	53725
 sense	fr:chaussette:sock	53726
 sense	fr:chaussure:shoe_footwear	53727
 sense	fr:chauve:bald_head	53728
-sense	fr:chauve souris:bat_animal	53729
+sense	fr:chauve-souris:bat_animal	53729
 sense	fr:chaux:lime	53730
 sense	fr:chavirer:capsize_boat	53731
 sense	fr:chavirer:overwhelm_emotion	53732
@@ -97762,7 +97763,7 @@ sense	fr:chevet:bedside	53756
 sense	fr:cheveu:hair_single_strand	53757
 sense	fr:cheville:body_part_ankle	53758
 sense	fr:cheville:wall_plug	53759
-sense	fr:chewing gum:chewing_gum	53760
+sense	fr:chewing-gum:chewing_gum	53760
 sense	fr:chez:at_someones_home	53761
 sense	fr:chez:in_an_authors_work	53762
 sense	fr:chez soi:at_home	53763
@@ -97924,7 +97925,7 @@ sense	fr:climat:weather_conditions	53918
 sense	fr:climat:atmosphere_mood	53919
 sense	fr:climatique:climate_related	53920
 sense	fr:climatisation:air_conditioning	53921
-sense	fr:clin:wink_eye	53922
+sense	fr:clin d'œil:wink_eye	53922
 sense	fr:clinique:medical_clinic	53923
 sense	fr:clip:short_video	53924
 sense	fr:clip:fastener	53925
@@ -99195,9 +99196,9 @@ sense	fr:divorcer:end_marriage	55189
 sense	fr:divorcé:divorced_person	55190
 sense	fr:divulguer:reveal_secret	55191
 sense	fr:dix:number_ten	55192
-sense	fr:dix huit:number_eighteen	55193
-sense	fr:dix neuf:number_nineteen	55194
-sense	fr:dix sept:seventeen	55195
+sense	fr:dix-huit:number_eighteen	55193
+sense	fr:dix-neuf:number_nineteen	55194
+sense	fr:dix-sept:seventeen	55195
 sense	fr:dixième:ordinal_tenth	55196
 sense	fr:dixième:fraction_tenth	55197
 sense	fr:dizaine:about_ten	55198
@@ -101026,8 +101027,8 @@ sense	fr:gramme:unit_of_weight	57020
 sense	fr:grand:large_or_tall	57021
 sense	fr:grand:important_or_impressive	57022
 sense	fr:grand:grown_up	57023
-sense	fr:grand mère:grandmother	57024
-sense	fr:grand père:grandfather	57025
+sense	fr:grand-mère:grandmother	57024
+sense	fr:grand-père:grandfather	57025
 sense	fr:grandement:to_a_large_extent	57026
 sense	fr:grandeur:size_extent	57027
 sense	fr:grandeur:greatness	57028
@@ -101250,7 +101251,7 @@ sense	fr:haut:tall_high	57244
 sense	fr:haut:loud_voice	57245
 sense	fr:haut:up_above	57246
 sense	fr:haut:top_upper_part	57247
-sense	fr:haut parleur:loudspeaker	57248
+sense	fr:haut-parleur:loudspeaker	57248
 sense	fr:hautement:highly_very	57249
 sense	fr:hauteur:height_dimension	57250
 sense	fr:haïr:hate_detest	57251
@@ -102165,7 +102166,7 @@ sense	fr:lauréat:prize_winner	58159
 sense	fr:lavage:washing_cleaning	58160
 sense	fr:lavande:lavender_plant	58161
 sense	fr:lave:lava_volcanic	58162
-sense	fr:lave vaisselle:dishwasher_machine	58163
+sense	fr:lave-vaisselle:dishwasher_machine	58163
 sense	fr:laver:wash_clean	58164
 sense	fr:laïc:secular_non_religious	58165
 sense	fr:laïcité:secularism	58166
@@ -102326,7 +102327,7 @@ sense	fr:longuement:at_length	58320
 sense	fr:longueur:length_dimension	58321
 sense	fr:longueur:duration_time	58322
 sense	fr:look:appearance_style	58323
-sense	fr:lors:during_time	58324
+sense	fr:lors de:during_time	58324
 sense	fr:losange:rhombus_shape	58325
 sense	fr:lot:batch_group	58326
 sense	fr:lot:share_portion	58327
@@ -102351,7 +102352,7 @@ sense	fr:ludique:playful_game_based	58345
 sense	fr:lueur:faint_light	58346
 sense	fr:lueur:hint_glimpse	58347
 sense	fr:lugubre:gloomy_dismal	58348
-sense	fr:lui même:himself_emphatic	58349
+sense	fr:lui-même:himself_emphatic	58349
 sense	fr:luire:shine_emit_light	58350
 sense	fr:luisant:shiny_gleaming	58351
 sense	fr:lumineux:bright_light	58352
@@ -102742,7 +102743,7 @@ sense	fr:meurtrier:deadly_lethal	58736
 sense	fr:mexicain:from_mexico	58737
 sense	fr:micro:microphone	58738
 sense	fr:micro:microwave_oven	58739
-sense	fr:micro ondes:microwave_oven	58740
+sense	fr:micro-ondes:microwave_oven	58740
 sense	fr:microscope:optical_instrument	58741
 sense	fr:midi:noon_midday	58742
 sense	fr:miel:honey_food	58743
@@ -102858,7 +102859,7 @@ sense	fr:modération:discussion_control	58852
 sense	fr:modéré:not_extreme	58853
 sense	fr:moelle:bone_marrow	58854
 sense	fr:moi:stressed_i_pronoun	58855
-sense	fr:moi même:myself_emphatic	58856
+sense	fr:moi-même:myself_emphatic	58856
 sense	fr:moindre:slight_any	58857
 sense	fr:moindre:smallest_least	58858
 sense	fr:moindre:lesser_smaller	58859
@@ -103362,7 +103363,7 @@ sense	fr:observer:obey_rule	59356
 sense	fr:obsession:fixation_preoccupation	59357
 sense	fr:obsolète:outdated_obsolete	59358
 sense	fr:obstacle:barrier_hindrance	59359
-sense	fr:obsèque:funeral_rites	59360
+sense	fr:obsèques:funeral_rites	59360
 sense	fr:obsédé:obsessed	59361
 sense	fr:obtenir:get_obtain	59362
 sense	fr:obtenir:achieve_result	59363
@@ -103640,7 +103641,7 @@ sense	fr:pardon:forgiveness	59634
 sense	fr:pardon:legal_pardon	59635
 sense	fr:pardonner:forgive	59636
 sense	fr:pardonner:official_pardon	59637
-sense	fr:pare brise:windshield	59638
+sense	fr:pare-brise:windshield	59638
 sense	fr:pareil:same_similar	59639
 sense	fr:parent:parent_mother_or_father	59640
 sense	fr:parenthèse:parentheses_punctuation	59641
@@ -103726,7 +103727,7 @@ sense	fr:passage:text_excerpt	59720
 sense	fr:passager:traveller_passenger	59721
 sense	fr:passant:passerby	59722
 sense	fr:passe:sports_pass	59723
-sense	fr:passe temps:hobby_pastime	59724
+sense	fr:passe-temps:hobby_pastime	59724
 sense	fr:passeport:travel_document	59725
 sense	fr:passer:go_past_move	59726
 sense	fr:passer:spend_time	59727
@@ -103912,7 +103913,7 @@ sense	fr:petit:young_child	59906
 sense	fr:petit ami:boyfriend	59907
 sense	fr:petit déjeuner:breakfast_meal	59908
 sense	fr:petit enfant:young_child	59909
-sense	fr:petit fils:grandson	59910
+sense	fr:petit-fils:grandson	59910
 sense	fr:petit pain:bread_roll	59911
 sense	fr:petite amie:girlfriend	59912
 sense	fr:petite fille:young_girl	59913
@@ -103922,7 +103923,7 @@ sense	fr:peuple:nation_people	59916
 sense	fr:peupler:inhabit_populate	59917
 sense	fr:peuplé:densely_populated	59918
 sense	fr:peur:fear_emotion	59919
-sense	fr:peut être:maybe_perhaps	59920
+sense	fr:peut-être:maybe_perhaps	59920
 sense	fr:pharaon:egyptian_king	59921
 sense	fr:phare:lighthouse	59922
 sense	fr:phare:headlight	59923
@@ -103987,7 +103988,7 @@ sense	fr:pionnier:pioneer_innovator	59981
 sense	fr:pipe:smoking_pipe	59982
 sense	fr:pique:spade_suit	59983
 sense	fr:pique:barbed_remark	59984
-sense	fr:pique nique:outdoor_meal	59985
+sense	fr:pique-nique:outdoor_meal	59985
 sense	fr:piquer:sting_or_bite	59986
 sense	fr:piquer:steal_take	59987
 sense	fr:piquer:prick_inject	59988
@@ -104186,7 +104187,7 @@ sense	fr:poney:pony_horse	60180
 sense	fr:pont:bridge_structure	60181
 sense	fr:pont:ship_deck	60182
 sense	fr:pop:pop_music	60183
-sense	fr:pop corn:popcorn_snack	60184
+sense	fr:pop-corn:popcorn_snack	60184
 sense	fr:populaire:well_liked	60185
 sense	fr:populaire:of_the_people	60186
 sense	fr:popularité:being_popular	60187
@@ -104202,7 +104203,7 @@ sense	fr:portail:entrance_gate	60196
 sense	fr:portail:web_portal	60197
 sense	fr:porte:door	60198
 sense	fr:porte:gate_entrance	60199
-sense	fr:porte bonheur:lucky_charm	60200
+sense	fr:porte-bonheur:lucky_charm	60200
 sense	fr:portefeuille:wallet	60201
 sense	fr:portefeuille:investment_portfolio	60202
 sense	fr:porter:carry_transport	60203
@@ -104830,8 +104831,8 @@ sense	fr:quasi:almost_nearly	60824
 sense	fr:quasiment:almost_nearly	60825
 sense	fr:quatorze:number_fourteen	60826
 sense	fr:quatre:number_four	60827
-sense	fr:quatre vingt dix:number_ninety	60828
-sense	fr:quatre vingts:eighty	60829
+sense	fr:quatre-vingt-dix:number_ninety	60828
+sense	fr:quatre-vingts:eighty	60829
 sense	fr:quatrième:ordinal_fourth	60830
 sense	fr:que:conjunction_that	60831
 sense	fr:quel:which_what	60832
@@ -105221,8 +105222,8 @@ sense	fr:rencontrer:meet_person	61215
 sense	fr:rencontrer:encounter_something	61216
 sense	fr:rendement:production_yield	61217
 sense	fr:rendement:financial_return	61218
-sense	fr:rendez vous:appointment_meeting	61219
-sense	fr:rendez vous:romantic_date	61220
+sense	fr:rendez-vous:appointment_meeting	61219
+sense	fr:rendez-vous:romantic_date	61220
 sense	fr:rendre:give_back	61221
 sense	fr:rendre:make_become	61222
 sense	fr:rendu:visual_result	61223
@@ -105308,7 +105309,7 @@ sense	fr:reproduction:copy_replica	61302
 sense	fr:reproduction:biological_breeding	61303
 sense	fr:reproduire:copy_replicate	61304
 sense	fr:reproduire:breed_animals	61305
-sense	fr:représaille:retaliation	61306
+sense	fr:représailles:retaliation	61306
 sense	fr:représentant:sales_representative	61307
 sense	fr:représentatif:typical_example	61308
 sense	fr:représentatif:political_delegate	61309
@@ -105486,7 +105487,7 @@ sense	fr:ronce:bramble_plant	61480
 sense	fr:rond:circular_shape	61481
 sense	fr:rond:drunk	61482
 sense	fr:rond:plump	61483
-sense	fr:rond point:traffic_roundabout	61484
+sense	fr:rond-point:traffic_roundabout	61484
 sense	fr:ronfler:snore_sleep	61485
 sense	fr:ronger:gnaw_chew	61486
 sense	fr:ronger:corrode_eat_away	61487
@@ -105502,7 +105503,7 @@ sense	fr:rotation:taking_turns	61496
 sense	fr:roue:wheel_round_object	61497
 sense	fr:rouge:red_color	61498
 sense	fr:rouge:red_wine	61499
-sense	fr:rouge gorge:robin_bird	61500
+sense	fr:rouge-gorge:robin_bird	61500
 sense	fr:rougeâtre:reddish	61501
 sense	fr:rougir:blush_embarrassment	61502
 sense	fr:rougir:turn_red	61503
@@ -106201,7 +106202,7 @@ sense	fr:soir:evening_time	62195
 sense	fr:soirée:evening_time	62196
 sense	fr:soirée:party_gathering	62197
 sense	fr:soixante:number_sixty	62198
-sense	fr:soixante dix:number_seventy	62199
+sense	fr:soixante-dix:number_seventy	62199
 sense	fr:soja:soybean_plant	62200
 sense	fr:sol:ground_surface	62201
 sense	fr:sol:soil_earth	62202
@@ -106333,8 +106334,8 @@ sense	fr:sourire:to_smile	62327
 sense	fr:souris:animal_mouse	62328
 sense	fr:sournois:sly_deceitful	62329
 sense	fr:sous:under_beneath	62330
-sense	fr:sous marin:submarine_boat	62331
-sense	fr:sous vêtement:underwear	62332
+sense	fr:sous-marin:submarine_boat	62331
+sense	fr:sous-vêtement:underwear	62332
 sense	fr:sous vêtements:underwear	62333
 sense	fr:souscrire:subscribe_contract	62334
 sense	fr:souscrire:agree_approve	62335
@@ -106347,7 +106348,7 @@ sense	fr:souterrain:underground	62341
 sense	fr:souterrain:underground_passage	62342
 sense	fr:soutien:moral_support	62343
 sense	fr:soutien:physical_prop	62344
-sense	fr:soutien gorge:bra_underwear	62345
+sense	fr:soutien-gorge:bra_underwear	62345
 sense	fr:souvenir:memory_recollection	62346
 sense	fr:souvenir:to_remember	62347
 sense	fr:souvenir:keepsake_souvenir	62348
@@ -106629,7 +106630,7 @@ sense	fr:syrien:from_syria	62623
 sense	fr:système:organized_system	62624
 sense	fr:systématique:systematic_methodical	62625
 sense	fr:systématiquement:systematically_consistently	62626
-sense	fr:sèche cheveux:hair_dryer	62627
+sense	fr:sèche-cheveux:hair_dryer	62627
 sense	fr:sève:plant_sap	62628
 sense	fr:séance:session_meeting	62629
 sense	fr:séance:film_show	62630
@@ -106720,7 +106721,7 @@ sense	fr:tamazight:amazigh_language	62714
 sense	fr:tambour:drum_instrument	62715
 sense	fr:tampon:menstrual_tampon	62716
 sense	fr:tampon:ink_stamp	62717
-sense	fr:tandis:while_contrast	62718
+sense	fr:tandis que:while_contrast	62718
 sense	fr:tango:dance_tango	62719
 sense	fr:tant:so_much	62720
 sense	fr:tante:aunt_relative	62721
@@ -106916,7 +106917,7 @@ sense	fr:toast:grilled_bread	62910
 sense	fr:toast:toast_speech	62911
 sense	fr:toboggan:playground_slide	62912
 sense	fr:toboggan:snow_sledge	62913
-sense	fr:toi même:yourself_emphatic	62914
+sense	fr:toi-même:yourself_emphatic	62914
 sense	fr:toile:canvas_fabric	62915
 sense	fr:toile:painting_artwork	62916
 sense	fr:toilette:washing_grooming	62917
@@ -107285,7 +107286,7 @@ sense	fr:utiliser:use_employ	63279
 sense	fr:utilité:usefulness	63280
 sense	fr:utopie:ideal_society	63281
 sense	fr:utopie:unrealistic_plan	63282
-sense	fr:vacance:holiday_time_off	63283
+sense	fr:vacances:holiday_time_off	63283
 sense	fr:vacance:vacant_position	63284
 sense	fr:vacant:unoccupied_available	63285
 sense	fr:vacant:blank_expression	63286
@@ -107659,7 +107660,7 @@ sense	fr:wagon:railway_carriage	63653
 sense	fr:wallon:walloon_language	63654
 sense	fr:web:internet_web	63655
 sense	fr:web:spider_web	63656
-sense	fr:week end:weekend	63657
+sense	fr:week-end:weekend	63657
 sense	fr:western:film_genre	63658
 sense	fr:western:western_related	63659
 sense	fr:whisky:whisky_spirit	63660
@@ -159862,7 +159863,7 @@ concept	fr.abandonner.leave_behind	51725
 concept	fr.abandonné.abandoned_left	51726
 concept	fr.abandonné.neglected_given_up	51727
 concept	fr.abasourdi.stunned_astonished	51728
-concept	fr.abat.animal_offal	51729
+concept	fr.abats.animal_offal	51729
 concept	fr.abattre.knock_down	51730
 concept	fr.abattre.kill_or_slaughter	51731
 concept	fr.abattre.discourage	51732
@@ -160545,7 +160546,7 @@ concept	fr.appât.bait	52408
 concept	fr.appétit.desire_for_food	52409
 concept	fr.après.after_in_time	52410
 concept	fr.après.afterwards	52411
-concept	fr.après midi.afternoon	52412
+concept	fr.après-midi.afternoon	52412
 concept	fr.apte.capable_able	52413
 concept	fr.aptitude.ability_skill	52414
 concept	fr.apéritif.drink_before_meal	52415
@@ -160571,7 +160572,7 @@ concept	fr.arbuste.small_tree_shrub	52434
 concept	fr.arc.bow_weapon	52435
 concept	fr.arc.arch_curve	52436
 concept	fr.arc.curved_shape	52437
-concept	fr.arc en ciel.rainbow	52438
+concept	fr.arc-en-ciel.rainbow	52438
 concept	fr.arcade.arched_passage	52439
 concept	fr.archaïque.archaic	52440
 concept	fr.arche.arch_structure	52441
@@ -160636,7 +160637,7 @@ concept	fr.arriver.happen_occur	52499
 concept	fr.arrivée.act_of_arriving	52500
 concept	fr.arrière.rear_back_part	52501
 concept	fr.arrière.back_direction	52502
-concept	fr.arrière plan.background_scene	52503
+concept	fr.arrière-plan.background_scene	52503
 concept	fr.arrogance.arrogance	52504
 concept	fr.arrogant.haughty	52505
 concept	fr.arrondissement.city_district	52506
@@ -160843,9 +160844,9 @@ concept	fr.attribution.crediting_source	52706
 concept	fr.attribué.assigned	52707
 concept	fr.atténuer.reduce_lessen	52708
 concept	fr.atténuer.soften_light_sound	52709
-concept	fr.au delà.beyond_further	52710
-concept	fr.au dessus.above_position	52711
-concept	fr.au dessus.over_more_than	52712
+concept	fr.au-delà.beyond_further	52710
+concept	fr.au-dessus.above_position	52711
+concept	fr.au-dessus.over_more_than	52712
 concept	fr.au revoir.goodbye_farewell	52713
 concept	fr.aube.dawn_daybreak	52714
 concept	fr.auberge.inn_guesthouse	52715
@@ -161141,8 +161142,8 @@ concept	fr.bazar.clutter_jumble	53004
 concept	fr.bazar.marketplace	53005
 concept	fr.beau.beautiful	53006
 concept	fr.beau.nice_weather	53007
-concept	fr.beau père.father_in_law	53008
-concept	fr.beau père.stepfather	53009
+concept	fr.beau-père.father_in_law	53008
+concept	fr.beau-père.stepfather	53009
 concept	fr.beaucoup.a_lot_much	53010
 concept	fr.beauté.physical_beauty	53011
 concept	fr.bec.bird_beak	53012
@@ -161150,7 +161151,7 @@ concept	fr.bec.gas_burner	53013
 concept	fr.bec.spout_nozzle	53014
 concept	fr.beignet.fried_dough_pastry	53015
 concept	fr.belge.belgian_nationality	53016
-concept	fr.belle mère.stepmother	53017
+concept	fr.belle-mère.stepmother	53017
 concept	fr.ben.well_interjection	53018
 concept	fr.berbère.berber_people_language	53019
 concept	fr.berceau.baby_cradle	53020
@@ -161742,7 +161743,7 @@ concept	fr.cependant.however_nevertheless	53605
 concept	fr.cercle.circle_shape	53606
 concept	fr.cercueil.coffin_box	53607
 concept	fr.cerf.male_deer	53608
-concept	fr.cerf volant.kite_toy	53609
+concept	fr.cerf-volant.kite_toy	53609
 concept	fr.cerise.cherry_fruit	53610
 concept	fr.cerisier.cherry_tree	53611
 concept	fr.certain.sure_certain	53612
@@ -161862,7 +161863,7 @@ concept	fr.chaume.thatch_material	53725
 concept	fr.chaussette.sock	53726
 concept	fr.chaussure.shoe_footwear	53727
 concept	fr.chauve.bald_head	53728
-concept	fr.chauve souris.bat_animal	53729
+concept	fr.chauve-souris.bat_animal	53729
 concept	fr.chaux.lime	53730
 concept	fr.chavirer.capsize_boat	53731
 concept	fr.chavirer.overwhelm_emotion	53732
@@ -161893,7 +161894,7 @@ concept	fr.chevet.bedside	53756
 concept	fr.cheveu.hair_single_strand	53757
 concept	fr.cheville.body_part_ankle	53758
 concept	fr.cheville.wall_plug	53759
-concept	fr.chewing gum.chewing_gum	53760
+concept	fr.chewing-gum.chewing_gum	53760
 concept	fr.chez.at_someones_home	53761
 concept	fr.chez.in_an_authors_work	53762
 concept	fr.chez soi.at_home	53763
@@ -162055,7 +162056,7 @@ concept	fr.climat.weather_conditions	53918
 concept	fr.climat.atmosphere_mood	53919
 concept	fr.climatique.climate_related	53920
 concept	fr.climatisation.air_conditioning	53921
-concept	fr.clin.wink_eye	53922
+concept	fr.clin d'œil.wink_eye	53922
 concept	fr.clinique.medical_clinic	53923
 concept	fr.clip.short_video	53924
 concept	fr.clip.fastener	53925
@@ -163326,9 +163327,9 @@ concept	fr.divorcer.end_marriage	55189
 concept	fr.divorcé.divorced_person	55190
 concept	fr.divulguer.reveal_secret	55191
 concept	fr.dix.number_ten	55192
-concept	fr.dix huit.number_eighteen	55193
-concept	fr.dix neuf.number_nineteen	55194
-concept	fr.dix sept.seventeen	55195
+concept	fr.dix-huit.number_eighteen	55193
+concept	fr.dix-neuf.number_nineteen	55194
+concept	fr.dix-sept.seventeen	55195
 concept	fr.dixième.ordinal_tenth	55196
 concept	fr.dixième.fraction_tenth	55197
 concept	fr.dizaine.about_ten	55198
@@ -165157,8 +165158,8 @@ concept	fr.gramme.unit_of_weight	57020
 concept	fr.grand.large_or_tall	57021
 concept	fr.grand.important_or_impressive	57022
 concept	fr.grand.grown_up	57023
-concept	fr.grand mère.grandmother	57024
-concept	fr.grand père.grandfather	57025
+concept	fr.grand-mère.grandmother	57024
+concept	fr.grand-père.grandfather	57025
 concept	fr.grandement.to_a_large_extent	57026
 concept	fr.grandeur.size_extent	57027
 concept	fr.grandeur.greatness	57028
@@ -165381,7 +165382,7 @@ concept	fr.haut.tall_high	57244
 concept	fr.haut.loud_voice	57245
 concept	fr.haut.up_above	57246
 concept	fr.haut.top_upper_part	57247
-concept	fr.haut parleur.loudspeaker	57248
+concept	fr.haut-parleur.loudspeaker	57248
 concept	fr.hautement.highly_very	57249
 concept	fr.hauteur.height_dimension	57250
 concept	fr.haïr.hate_detest	57251
@@ -166296,7 +166297,7 @@ concept	fr.lauréat.prize_winner	58159
 concept	fr.lavage.washing_cleaning	58160
 concept	fr.lavande.lavender_plant	58161
 concept	fr.lave.lava_volcanic	58162
-concept	fr.lave vaisselle.dishwasher_machine	58163
+concept	fr.lave-vaisselle.dishwasher_machine	58163
 concept	fr.laver.wash_clean	58164
 concept	fr.laïc.secular_non_religious	58165
 concept	fr.laïcité.secularism	58166
@@ -166457,7 +166458,7 @@ concept	fr.longuement.at_length	58320
 concept	fr.longueur.length_dimension	58321
 concept	fr.longueur.duration_time	58322
 concept	fr.look.appearance_style	58323
-concept	fr.lors.during_time	58324
+concept	fr.lors de.during_time	58324
 concept	fr.losange.rhombus_shape	58325
 concept	fr.lot.batch_group	58326
 concept	fr.lot.share_portion	58327
@@ -166482,7 +166483,7 @@ concept	fr.ludique.playful_game_based	58345
 concept	fr.lueur.faint_light	58346
 concept	fr.lueur.hint_glimpse	58347
 concept	fr.lugubre.gloomy_dismal	58348
-concept	fr.lui même.himself_emphatic	58349
+concept	fr.lui-même.himself_emphatic	58349
 concept	fr.luire.shine_emit_light	58350
 concept	fr.luisant.shiny_gleaming	58351
 concept	fr.lumineux.bright_light	58352
@@ -166873,7 +166874,7 @@ concept	fr.meurtrier.deadly_lethal	58736
 concept	fr.mexicain.from_mexico	58737
 concept	fr.micro.microphone	58738
 concept	fr.micro.microwave_oven	58739
-concept	fr.micro ondes.microwave_oven	58740
+concept	fr.micro-ondes.microwave_oven	58740
 concept	fr.microscope.optical_instrument	58741
 concept	fr.midi.noon_midday	58742
 concept	fr.miel.honey_food	58743
@@ -166989,7 +166990,7 @@ concept	fr.modération.discussion_control	58852
 concept	fr.modéré.not_extreme	58853
 concept	fr.moelle.bone_marrow	58854
 concept	fr.moi.stressed_i_pronoun	58855
-concept	fr.moi même.myself_emphatic	58856
+concept	fr.moi-même.myself_emphatic	58856
 concept	fr.moindre.slight_any	58857
 concept	fr.moindre.smallest_least	58858
 concept	fr.moindre.lesser_smaller	58859
@@ -167493,7 +167494,7 @@ concept	fr.observer.obey_rule	59356
 concept	fr.obsession.fixation_preoccupation	59357
 concept	fr.obsolète.outdated_obsolete	59358
 concept	fr.obstacle.barrier_hindrance	59359
-concept	fr.obsèque.funeral_rites	59360
+concept	fr.obsèques.funeral_rites	59360
 concept	fr.obsédé.obsessed	59361
 concept	fr.obtenir.get_obtain	59362
 concept	fr.obtenir.achieve_result	59363
@@ -167771,7 +167772,7 @@ concept	fr.pardon.forgiveness	59634
 concept	fr.pardon.legal_pardon	59635
 concept	fr.pardonner.forgive	59636
 concept	fr.pardonner.official_pardon	59637
-concept	fr.pare brise.windshield	59638
+concept	fr.pare-brise.windshield	59638
 concept	fr.pareil.same_similar	59639
 concept	fr.parent.parent_mother_or_father	59640
 concept	fr.parenthèse.parentheses_punctuation	59641
@@ -167857,7 +167858,7 @@ concept	fr.passage.text_excerpt	59720
 concept	fr.passager.traveller_passenger	59721
 concept	fr.passant.passerby	59722
 concept	fr.passe.sports_pass	59723
-concept	fr.passe temps.hobby_pastime	59724
+concept	fr.passe-temps.hobby_pastime	59724
 concept	fr.passeport.travel_document	59725
 concept	fr.passer.go_past_move	59726
 concept	fr.passer.spend_time	59727
@@ -168043,7 +168044,7 @@ concept	fr.petit.young_child	59906
 concept	fr.petit ami.boyfriend	59907
 concept	fr.petit déjeuner.breakfast_meal	59908
 concept	fr.petit enfant.young_child	59909
-concept	fr.petit fils.grandson	59910
+concept	fr.petit-fils.grandson	59910
 concept	fr.petit pain.bread_roll	59911
 concept	fr.petite amie.girlfriend	59912
 concept	fr.petite fille.young_girl	59913
@@ -168053,7 +168054,7 @@ concept	fr.peuple.nation_people	59916
 concept	fr.peupler.inhabit_populate	59917
 concept	fr.peuplé.densely_populated	59918
 concept	fr.peur.fear_emotion	59919
-concept	fr.peut être.maybe_perhaps	59920
+concept	fr.peut-être.maybe_perhaps	59920
 concept	fr.pharaon.egyptian_king	59921
 concept	fr.phare.lighthouse	59922
 concept	fr.phare.headlight	59923
@@ -168118,7 +168119,7 @@ concept	fr.pionnier.pioneer_innovator	59981
 concept	fr.pipe.smoking_pipe	59982
 concept	fr.pique.spade_suit	59983
 concept	fr.pique.barbed_remark	59984
-concept	fr.pique nique.outdoor_meal	59985
+concept	fr.pique-nique.outdoor_meal	59985
 concept	fr.piquer.sting_or_bite	59986
 concept	fr.piquer.steal_take	59987
 concept	fr.piquer.prick_inject	59988
@@ -168317,7 +168318,7 @@ concept	fr.poney.pony_horse	60180
 concept	fr.pont.bridge_structure	60181
 concept	fr.pont.ship_deck	60182
 concept	fr.pop.pop_music	60183
-concept	fr.pop corn.popcorn_snack	60184
+concept	fr.pop-corn.popcorn_snack	60184
 concept	fr.populaire.well_liked	60185
 concept	fr.populaire.of_the_people	60186
 concept	fr.popularité.being_popular	60187
@@ -168333,7 +168334,7 @@ concept	fr.portail.entrance_gate	60196
 concept	fr.portail.web_portal	60197
 concept	fr.porte.door	60198
 concept	fr.porte.gate_entrance	60199
-concept	fr.porte bonheur.lucky_charm	60200
+concept	fr.porte-bonheur.lucky_charm	60200
 concept	fr.portefeuille.wallet	60201
 concept	fr.portefeuille.investment_portfolio	60202
 concept	fr.porter.carry_transport	60203
@@ -168961,8 +168962,8 @@ concept	fr.quasi.almost_nearly	60824
 concept	fr.quasiment.almost_nearly	60825
 concept	fr.quatorze.number_fourteen	60826
 concept	fr.quatre.number_four	60827
-concept	fr.quatre vingt dix.number_ninety	60828
-concept	fr.quatre vingts.eighty	60829
+concept	fr.quatre-vingt-dix.number_ninety	60828
+concept	fr.quatre-vingts.eighty	60829
 concept	fr.quatrième.ordinal_fourth	60830
 concept	fr.que.conjunction_that	60831
 concept	fr.quel.which_what	60832
@@ -169352,8 +169353,8 @@ concept	fr.rencontrer.meet_person	61215
 concept	fr.rencontrer.encounter_something	61216
 concept	fr.rendement.production_yield	61217
 concept	fr.rendement.financial_return	61218
-concept	fr.rendez vous.appointment_meeting	61219
-concept	fr.rendez vous.romantic_date	61220
+concept	fr.rendez-vous.appointment_meeting	61219
+concept	fr.rendez-vous.romantic_date	61220
 concept	fr.rendre.give_back	61221
 concept	fr.rendre.make_become	61222
 concept	fr.rendu.visual_result	61223
@@ -169439,7 +169440,7 @@ concept	fr.reproduction.copy_replica	61302
 concept	fr.reproduction.biological_breeding	61303
 concept	fr.reproduire.copy_replicate	61304
 concept	fr.reproduire.breed_animals	61305
-concept	fr.représaille.retaliation	61306
+concept	fr.représailles.retaliation	61306
 concept	fr.représentant.sales_representative	61307
 concept	fr.représentatif.typical_example	61308
 concept	fr.représentatif.political_delegate	61309
@@ -169617,7 +169618,7 @@ concept	fr.ronce.bramble_plant	61480
 concept	fr.rond.circular_shape	61481
 concept	fr.rond.drunk	61482
 concept	fr.rond.plump	61483
-concept	fr.rond point.traffic_roundabout	61484
+concept	fr.rond-point.traffic_roundabout	61484
 concept	fr.ronfler.snore_sleep	61485
 concept	fr.ronger.gnaw_chew	61486
 concept	fr.ronger.corrode_eat_away	61487
@@ -169633,7 +169634,7 @@ concept	fr.rotation.taking_turns	61496
 concept	fr.roue.wheel_round_object	61497
 concept	fr.rouge.red_color	61498
 concept	fr.rouge.red_wine	61499
-concept	fr.rouge gorge.robin_bird	61500
+concept	fr.rouge-gorge.robin_bird	61500
 concept	fr.rougeâtre.reddish	61501
 concept	fr.rougir.blush_embarrassment	61502
 concept	fr.rougir.turn_red	61503
@@ -170332,7 +170333,7 @@ concept	fr.soir.evening_time	62195
 concept	fr.soirée.evening_time	62196
 concept	fr.soirée.party_gathering	62197
 concept	fr.soixante.number_sixty	62198
-concept	fr.soixante dix.number_seventy	62199
+concept	fr.soixante-dix.number_seventy	62199
 concept	fr.soja.soybean_plant	62200
 concept	fr.sol.ground_surface	62201
 concept	fr.sol.soil_earth	62202
@@ -170464,8 +170465,8 @@ concept	fr.sourire.to_smile	62327
 concept	fr.souris.animal_mouse	62328
 concept	fr.sournois.sly_deceitful	62329
 concept	fr.sous.under_beneath	62330
-concept	fr.sous marin.submarine_boat	62331
-concept	fr.sous vêtement.underwear	62332
+concept	fr.sous-marin.submarine_boat	62331
+concept	fr.sous-vêtement.underwear	62332
 concept	fr.sous vêtements.underwear	62333
 concept	fr.souscrire.subscribe_contract	62334
 concept	fr.souscrire.agree_approve	62335
@@ -170478,7 +170479,7 @@ concept	fr.souterrain.underground	62341
 concept	fr.souterrain.underground_passage	62342
 concept	fr.soutien.moral_support	62343
 concept	fr.soutien.physical_prop	62344
-concept	fr.soutien gorge.bra_underwear	62345
+concept	fr.soutien-gorge.bra_underwear	62345
 concept	fr.souvenir.memory_recollection	62346
 concept	fr.souvenir.to_remember	62347
 concept	fr.souvenir.keepsake_souvenir	62348
@@ -170760,7 +170761,7 @@ concept	fr.syrien.from_syria	62623
 concept	fr.système.organized_system	62624
 concept	fr.systématique.systematic_methodical	62625
 concept	fr.systématiquement.systematically_consistently	62626
-concept	fr.sèche cheveux.hair_dryer	62627
+concept	fr.sèche-cheveux.hair_dryer	62627
 concept	fr.sève.plant_sap	62628
 concept	fr.séance.session_meeting	62629
 concept	fr.séance.film_show	62630
@@ -170851,7 +170852,7 @@ concept	fr.tamazight.amazigh_language	62714
 concept	fr.tambour.drum_instrument	62715
 concept	fr.tampon.menstrual_tampon	62716
 concept	fr.tampon.ink_stamp	62717
-concept	fr.tandis.while_contrast	62718
+concept	fr.tandis que.while_contrast	62718
 concept	fr.tango.dance_tango	62719
 concept	fr.tant.so_much	62720
 concept	fr.tante.aunt_relative	62721
@@ -171047,7 +171048,7 @@ concept	fr.toast.grilled_bread	62910
 concept	fr.toast.toast_speech	62911
 concept	fr.toboggan.playground_slide	62912
 concept	fr.toboggan.snow_sledge	62913
-concept	fr.toi même.yourself_emphatic	62914
+concept	fr.toi-même.yourself_emphatic	62914
 concept	fr.toile.canvas_fabric	62915
 concept	fr.toile.painting_artwork	62916
 concept	fr.toilette.washing_grooming	62917
@@ -171416,7 +171417,7 @@ concept	fr.utiliser.use_employ	63279
 concept	fr.utilité.usefulness	63280
 concept	fr.utopie.ideal_society	63281
 concept	fr.utopie.unrealistic_plan	63282
-concept	fr.vacance.holiday_time_off	63283
+concept	fr.vacances.holiday_time_off	63283
 concept	fr.vacance.vacant_position	63284
 concept	fr.vacant.unoccupied_available	63285
 concept	fr.vacant.blank_expression	63286
@@ -171790,7 +171791,7 @@ concept	fr.wagon.railway_carriage	63653
 concept	fr.wallon.walloon_language	63654
 concept	fr.web.internet_web	63655
 concept	fr.web.spider_web	63656
-concept	fr.week end.weekend	63657
+concept	fr.week-end.weekend	63657
 concept	fr.western.film_genre	63658
 concept	fr.western.western_related	63659
 concept	fr.whisky.whisky_spirit	63660
@@ -223993,7 +223994,7 @@ example	fr:abandonner:leave_behind#1	51725
 example	fr:abandonné:abandoned_left#1	51726
 example	fr:abandonné:neglected_given_up#1	51727
 example	fr:abasourdi:stunned_astonished#1	51728
-example	fr:abat:animal_offal#1	51729
+example	fr:abats:animal_offal#1	51729
 example	fr:abattre:knock_down#1	51730
 example	fr:abattre:kill_or_slaughter#1	51731
 example	fr:abattre:discourage#1	51732
@@ -224676,7 +224677,7 @@ example	fr:appât:bait#1	52408
 example	fr:appétit:desire_for_food#1	52409
 example	fr:après:after_in_time#1	52410
 example	fr:après:afterwards#1	52411
-example	fr:après midi:afternoon#1	52412
+example	fr:après-midi:afternoon#1	52412
 example	fr:apte:capable_able#1	52413
 example	fr:aptitude:ability_skill#1	52414
 example	fr:apéritif:drink_before_meal#1	52415
@@ -224702,7 +224703,7 @@ example	fr:arbuste:small_tree_shrub#1	52434
 example	fr:arc:bow_weapon#1	52435
 example	fr:arc:arch_curve#1	52436
 example	fr:arc:curved_shape#1	52437
-example	fr:arc en ciel:rainbow#1	52438
+example	fr:arc-en-ciel:rainbow#1	52438
 example	fr:arcade:arched_passage#1	52439
 example	fr:archaïque:archaic#1	52440
 example	fr:arche:arch_structure#1	52441
@@ -224767,7 +224768,7 @@ example	fr:arriver:happen_occur#1	52499
 example	fr:arrivée:act_of_arriving#1	52500
 example	fr:arrière:rear_back_part#1	52501
 example	fr:arrière:back_direction#1	52502
-example	fr:arrière plan:background_scene#1	52503
+example	fr:arrière-plan:background_scene#1	52503
 example	fr:arrogance:arrogance#1	52504
 example	fr:arrogant:haughty#1	52505
 example	fr:arrondissement:city_district#1	52506
@@ -224974,9 +224975,9 @@ example	fr:attribution:crediting_source#1	52706
 example	fr:attribué:assigned#1	52707
 example	fr:atténuer:reduce_lessen#1	52708
 example	fr:atténuer:soften_light_sound#1	52709
-example	fr:au delà:beyond_further#1	52710
-example	fr:au dessus:above_position#1	52711
-example	fr:au dessus:over_more_than#1	52712
+example	fr:au-delà:beyond_further#1	52710
+example	fr:au-dessus:above_position#1	52711
+example	fr:au-dessus:over_more_than#1	52712
 example	fr:au revoir:goodbye_farewell#1	52713
 example	fr:aube:dawn_daybreak#1	52714
 example	fr:auberge:inn_guesthouse#1	52715
@@ -225272,8 +225273,8 @@ example	fr:bazar:clutter_jumble#1	53004
 example	fr:bazar:marketplace#1	53005
 example	fr:beau:beautiful#1	53006
 example	fr:beau:nice_weather#1	53007
-example	fr:beau père:father_in_law#1	53008
-example	fr:beau père:stepfather#1	53009
+example	fr:beau-père:father_in_law#1	53008
+example	fr:beau-père:stepfather#1	53009
 example	fr:beaucoup:a_lot_much#1	53010
 example	fr:beauté:physical_beauty#1	53011
 example	fr:bec:bird_beak#1	53012
@@ -225281,7 +225282,7 @@ example	fr:bec:gas_burner#1	53013
 example	fr:bec:spout_nozzle#1	53014
 example	fr:beignet:fried_dough_pastry#1	53015
 example	fr:belge:belgian_nationality#1	53016
-example	fr:belle mère:stepmother#1	53017
+example	fr:belle-mère:stepmother#1	53017
 example	fr:ben:well_interjection#1	53018
 example	fr:berbère:berber_people_language#1	53019
 example	fr:berceau:baby_cradle#1	53020
@@ -225873,7 +225874,7 @@ example	fr:cependant:however_nevertheless#1	53605
 example	fr:cercle:circle_shape#1	53606
 example	fr:cercueil:coffin_box#1	53607
 example	fr:cerf:male_deer#1	53608
-example	fr:cerf volant:kite_toy#1	53609
+example	fr:cerf-volant:kite_toy#1	53609
 example	fr:cerise:cherry_fruit#1	53610
 example	fr:cerisier:cherry_tree#1	53611
 example	fr:certain:sure_certain#1	53612
@@ -225993,7 +225994,7 @@ example	fr:chaume:thatch_material#1	53725
 example	fr:chaussette:sock#1	53726
 example	fr:chaussure:shoe_footwear#1	53727
 example	fr:chauve:bald_head#1	53728
-example	fr:chauve souris:bat_animal#1	53729
+example	fr:chauve-souris:bat_animal#1	53729
 example	fr:chaux:lime#1	53730
 example	fr:chavirer:capsize_boat#1	53731
 example	fr:chavirer:overwhelm_emotion#1	53732
@@ -226024,7 +226025,7 @@ example	fr:chevet:bedside#1	53756
 example	fr:cheveu:hair_single_strand#1	53757
 example	fr:cheville:body_part_ankle#1	53758
 example	fr:cheville:wall_plug#1	53759
-example	fr:chewing gum:chewing_gum#1	53760
+example	fr:chewing-gum:chewing_gum#1	53760
 example	fr:chez:at_someones_home#1	53761
 example	fr:chez:in_an_authors_work#1	53762
 example	fr:chez soi:at_home#1	53763
@@ -226186,7 +226187,7 @@ example	fr:climat:weather_conditions#1	53918
 example	fr:climat:atmosphere_mood#1	53919
 example	fr:climatique:climate_related#1	53920
 example	fr:climatisation:air_conditioning#1	53921
-example	fr:clin:wink_eye#1	53922
+example	fr:clin d'œil:wink_eye#1	53922
 example	fr:clinique:medical_clinic#1	53923
 example	fr:clip:short_video#1	53924
 example	fr:clip:fastener#1	53925
@@ -227457,9 +227458,9 @@ example	fr:divorcer:end_marriage#1	55189
 example	fr:divorcé:divorced_person#1	55190
 example	fr:divulguer:reveal_secret#1	55191
 example	fr:dix:number_ten#1	55192
-example	fr:dix huit:number_eighteen#1	55193
-example	fr:dix neuf:number_nineteen#1	55194
-example	fr:dix sept:seventeen#1	55195
+example	fr:dix-huit:number_eighteen#1	55193
+example	fr:dix-neuf:number_nineteen#1	55194
+example	fr:dix-sept:seventeen#1	55195
 example	fr:dixième:ordinal_tenth#1	55196
 example	fr:dixième:fraction_tenth#1	55197
 example	fr:dizaine:about_ten#1	55198
@@ -229288,8 +229289,8 @@ example	fr:gramme:unit_of_weight#1	57020
 example	fr:grand:large_or_tall#1	57021
 example	fr:grand:important_or_impressive#1	57022
 example	fr:grand:grown_up#1	57023
-example	fr:grand mère:grandmother#1	57024
-example	fr:grand père:grandfather#1	57025
+example	fr:grand-mère:grandmother#1	57024
+example	fr:grand-père:grandfather#1	57025
 example	fr:grandement:to_a_large_extent#1	57026
 example	fr:grandeur:size_extent#1	57027
 example	fr:grandeur:greatness#1	57028
@@ -229512,7 +229513,7 @@ example	fr:haut:tall_high#1	57244
 example	fr:haut:loud_voice#1	57245
 example	fr:haut:up_above#1	57246
 example	fr:haut:top_upper_part#1	57247
-example	fr:haut parleur:loudspeaker#1	57248
+example	fr:haut-parleur:loudspeaker#1	57248
 example	fr:hautement:highly_very#1	57249
 example	fr:hauteur:height_dimension#1	57250
 example	fr:haïr:hate_detest#1	57251
@@ -230427,7 +230428,7 @@ example	fr:lauréat:prize_winner#1	58159
 example	fr:lavage:washing_cleaning#1	58160
 example	fr:lavande:lavender_plant#1	58161
 example	fr:lave:lava_volcanic#1	58162
-example	fr:lave vaisselle:dishwasher_machine#1	58163
+example	fr:lave-vaisselle:dishwasher_machine#1	58163
 example	fr:laver:wash_clean#1	58164
 example	fr:laïc:secular_non_religious#1	58165
 example	fr:laïcité:secularism#1	58166
@@ -230588,7 +230589,7 @@ example	fr:longuement:at_length#1	58320
 example	fr:longueur:length_dimension#1	58321
 example	fr:longueur:duration_time#1	58322
 example	fr:look:appearance_style#1	58323
-example	fr:lors:during_time#1	58324
+example	fr:lors de:during_time#1	58324
 example	fr:losange:rhombus_shape#1	58325
 example	fr:lot:batch_group#1	58326
 example	fr:lot:share_portion#1	58327
@@ -230613,7 +230614,7 @@ example	fr:ludique:playful_game_based#1	58345
 example	fr:lueur:faint_light#1	58346
 example	fr:lueur:hint_glimpse#1	58347
 example	fr:lugubre:gloomy_dismal#1	58348
-example	fr:lui même:himself_emphatic#1	58349
+example	fr:lui-même:himself_emphatic#1	58349
 example	fr:luire:shine_emit_light#1	58350
 example	fr:luisant:shiny_gleaming#1	58351
 example	fr:lumineux:bright_light#1	58352
@@ -231004,7 +231005,7 @@ example	fr:meurtrier:deadly_lethal#1	58736
 example	fr:mexicain:from_mexico#1	58737
 example	fr:micro:microphone#1	58738
 example	fr:micro:microwave_oven#1	58739
-example	fr:micro ondes:microwave_oven#1	58740
+example	fr:micro-ondes:microwave_oven#1	58740
 example	fr:microscope:optical_instrument#1	58741
 example	fr:midi:noon_midday#1	58742
 example	fr:miel:honey_food#1	58743
@@ -231120,7 +231121,7 @@ example	fr:modération:discussion_control#1	58852
 example	fr:modéré:not_extreme#1	58853
 example	fr:moelle:bone_marrow#1	58854
 example	fr:moi:stressed_i_pronoun#1	58855
-example	fr:moi même:myself_emphatic#1	58856
+example	fr:moi-même:myself_emphatic#1	58856
 example	fr:moindre:slight_any#1	58857
 example	fr:moindre:smallest_least#1	58858
 example	fr:moindre:lesser_smaller#1	58859
@@ -231624,7 +231625,7 @@ example	fr:observer:obey_rule#1	59356
 example	fr:obsession:fixation_preoccupation#1	59357
 example	fr:obsolète:outdated_obsolete#1	59358
 example	fr:obstacle:barrier_hindrance#1	59359
-example	fr:obsèque:funeral_rites#1	59360
+example	fr:obsèques:funeral_rites#1	59360
 example	fr:obsédé:obsessed#1	59361
 example	fr:obtenir:get_obtain#1	59362
 example	fr:obtenir:achieve_result#1	59363
@@ -231902,7 +231903,7 @@ example	fr:pardon:forgiveness#1	59634
 example	fr:pardon:legal_pardon#1	59635
 example	fr:pardonner:forgive#1	59636
 example	fr:pardonner:official_pardon#1	59637
-example	fr:pare brise:windshield#1	59638
+example	fr:pare-brise:windshield#1	59638
 example	fr:pareil:same_similar#1	59639
 example	fr:parent:parent_mother_or_father#1	59640
 example	fr:parenthèse:parentheses_punctuation#1	59641
@@ -231988,7 +231989,7 @@ example	fr:passage:text_excerpt#1	59720
 example	fr:passager:traveller_passenger#1	59721
 example	fr:passant:passerby#1	59722
 example	fr:passe:sports_pass#1	59723
-example	fr:passe temps:hobby_pastime#1	59724
+example	fr:passe-temps:hobby_pastime#1	59724
 example	fr:passeport:travel_document#1	59725
 example	fr:passer:go_past_move#1	59726
 example	fr:passer:spend_time#1	59727
@@ -232174,7 +232175,7 @@ example	fr:petit:young_child#1	59906
 example	fr:petit ami:boyfriend#1	59907
 example	fr:petit déjeuner:breakfast_meal#1	59908
 example	fr:petit enfant:young_child#1	59909
-example	fr:petit fils:grandson#1	59910
+example	fr:petit-fils:grandson#1	59910
 example	fr:petit pain:bread_roll#1	59911
 example	fr:petite amie:girlfriend#1	59912
 example	fr:petite fille:young_girl#1	59913
@@ -232184,7 +232185,7 @@ example	fr:peuple:nation_people#1	59916
 example	fr:peupler:inhabit_populate#1	59917
 example	fr:peuplé:densely_populated#1	59918
 example	fr:peur:fear_emotion#1	59919
-example	fr:peut être:maybe_perhaps#1	59920
+example	fr:peut-être:maybe_perhaps#1	59920
 example	fr:pharaon:egyptian_king#1	59921
 example	fr:phare:lighthouse#1	59922
 example	fr:phare:headlight#1	59923
@@ -232249,7 +232250,7 @@ example	fr:pionnier:pioneer_innovator#1	59981
 example	fr:pipe:smoking_pipe#1	59982
 example	fr:pique:spade_suit#1	59983
 example	fr:pique:barbed_remark#1	59984
-example	fr:pique nique:outdoor_meal#1	59985
+example	fr:pique-nique:outdoor_meal#1	59985
 example	fr:piquer:sting_or_bite#1	59986
 example	fr:piquer:steal_take#1	59987
 example	fr:piquer:prick_inject#1	59988
@@ -232448,7 +232449,7 @@ example	fr:poney:pony_horse#1	60180
 example	fr:pont:bridge_structure#1	60181
 example	fr:pont:ship_deck#1	60182
 example	fr:pop:pop_music#1	60183
-example	fr:pop corn:popcorn_snack#1	60184
+example	fr:pop-corn:popcorn_snack#1	60184
 example	fr:populaire:well_liked#1	60185
 example	fr:populaire:of_the_people#1	60186
 example	fr:popularité:being_popular#1	60187
@@ -232464,7 +232465,7 @@ example	fr:portail:entrance_gate#1	60196
 example	fr:portail:web_portal#1	60197
 example	fr:porte:door#1	60198
 example	fr:porte:gate_entrance#1	60199
-example	fr:porte bonheur:lucky_charm#1	60200
+example	fr:porte-bonheur:lucky_charm#1	60200
 example	fr:portefeuille:wallet#1	60201
 example	fr:portefeuille:investment_portfolio#1	60202
 example	fr:porter:carry_transport#1	60203
@@ -233092,8 +233093,8 @@ example	fr:quasi:almost_nearly#1	60824
 example	fr:quasiment:almost_nearly#1	60825
 example	fr:quatorze:number_fourteen#1	60826
 example	fr:quatre:number_four#1	60827
-example	fr:quatre vingt dix:number_ninety#1	60828
-example	fr:quatre vingts:eighty#1	60829
+example	fr:quatre-vingt-dix:number_ninety#1	60828
+example	fr:quatre-vingts:eighty#1	60829
 example	fr:quatrième:ordinal_fourth#1	60830
 example	fr:que:conjunction_that#1	60831
 example	fr:quel:which_what#1	60832
@@ -233483,8 +233484,8 @@ example	fr:rencontrer:meet_person#1	61215
 example	fr:rencontrer:encounter_something#1	61216
 example	fr:rendement:production_yield#1	61217
 example	fr:rendement:financial_return#1	61218
-example	fr:rendez vous:appointment_meeting#1	61219
-example	fr:rendez vous:romantic_date#1	61220
+example	fr:rendez-vous:appointment_meeting#1	61219
+example	fr:rendez-vous:romantic_date#1	61220
 example	fr:rendre:give_back#1	61221
 example	fr:rendre:make_become#1	61222
 example	fr:rendu:visual_result#1	61223
@@ -233570,7 +233571,7 @@ example	fr:reproduction:copy_replica#1	61302
 example	fr:reproduction:biological_breeding#1	61303
 example	fr:reproduire:copy_replicate#1	61304
 example	fr:reproduire:breed_animals#1	61305
-example	fr:représaille:retaliation#1	61306
+example	fr:représailles:retaliation#1	61306
 example	fr:représentant:sales_representative#1	61307
 example	fr:représentatif:typical_example#1	61308
 example	fr:représentatif:political_delegate#1	61309
@@ -233748,7 +233749,7 @@ example	fr:ronce:bramble_plant#1	61480
 example	fr:rond:circular_shape#1	61481
 example	fr:rond:drunk#1	61482
 example	fr:rond:plump#1	61483
-example	fr:rond point:traffic_roundabout#1	61484
+example	fr:rond-point:traffic_roundabout#1	61484
 example	fr:ronfler:snore_sleep#1	61485
 example	fr:ronger:gnaw_chew#1	61486
 example	fr:ronger:corrode_eat_away#1	61487
@@ -233764,7 +233765,7 @@ example	fr:rotation:taking_turns#1	61496
 example	fr:roue:wheel_round_object#1	61497
 example	fr:rouge:red_color#1	61498
 example	fr:rouge:red_wine#1	61499
-example	fr:rouge gorge:robin_bird#1	61500
+example	fr:rouge-gorge:robin_bird#1	61500
 example	fr:rougeâtre:reddish#1	61501
 example	fr:rougir:blush_embarrassment#1	61502
 example	fr:rougir:turn_red#1	61503
@@ -234463,7 +234464,7 @@ example	fr:soir:evening_time#1	62195
 example	fr:soirée:evening_time#1	62196
 example	fr:soirée:party_gathering#1	62197
 example	fr:soixante:number_sixty#1	62198
-example	fr:soixante dix:number_seventy#1	62199
+example	fr:soixante-dix:number_seventy#1	62199
 example	fr:soja:soybean_plant#1	62200
 example	fr:sol:ground_surface#1	62201
 example	fr:sol:soil_earth#1	62202
@@ -234595,8 +234596,8 @@ example	fr:sourire:to_smile#1	62327
 example	fr:souris:animal_mouse#1	62328
 example	fr:sournois:sly_deceitful#1	62329
 example	fr:sous:under_beneath#1	62330
-example	fr:sous marin:submarine_boat#1	62331
-example	fr:sous vêtement:underwear#1	62332
+example	fr:sous-marin:submarine_boat#1	62331
+example	fr:sous-vêtement:underwear#1	62332
 example	fr:sous vêtements:underwear#1	62333
 example	fr:souscrire:subscribe_contract#1	62334
 example	fr:souscrire:agree_approve#1	62335
@@ -234609,7 +234610,7 @@ example	fr:souterrain:underground#1	62341
 example	fr:souterrain:underground_passage#1	62342
 example	fr:soutien:moral_support#1	62343
 example	fr:soutien:physical_prop#1	62344
-example	fr:soutien gorge:bra_underwear#1	62345
+example	fr:soutien-gorge:bra_underwear#1	62345
 example	fr:souvenir:memory_recollection#1	62346
 example	fr:souvenir:to_remember#1	62347
 example	fr:souvenir:keepsake_souvenir#1	62348
@@ -234891,7 +234892,7 @@ example	fr:syrien:from_syria#1	62623
 example	fr:système:organized_system#1	62624
 example	fr:systématique:systematic_methodical#1	62625
 example	fr:systématiquement:systematically_consistently#1	62626
-example	fr:sèche cheveux:hair_dryer#1	62627
+example	fr:sèche-cheveux:hair_dryer#1	62627
 example	fr:sève:plant_sap#1	62628
 example	fr:séance:session_meeting#1	62629
 example	fr:séance:film_show#1	62630
@@ -234982,7 +234983,7 @@ example	fr:tamazight:amazigh_language#1	62714
 example	fr:tambour:drum_instrument#1	62715
 example	fr:tampon:menstrual_tampon#1	62716
 example	fr:tampon:ink_stamp#1	62717
-example	fr:tandis:while_contrast#1	62718
+example	fr:tandis que:while_contrast#1	62718
 example	fr:tango:dance_tango#1	62719
 example	fr:tant:so_much#1	62720
 example	fr:tante:aunt_relative#1	62721
@@ -235178,7 +235179,7 @@ example	fr:toast:grilled_bread#1	62910
 example	fr:toast:toast_speech#1	62911
 example	fr:toboggan:playground_slide#1	62912
 example	fr:toboggan:snow_sledge#1	62913
-example	fr:toi même:yourself_emphatic#1	62914
+example	fr:toi-même:yourself_emphatic#1	62914
 example	fr:toile:canvas_fabric#1	62915
 example	fr:toile:painting_artwork#1	62916
 example	fr:toilette:washing_grooming#1	62917
@@ -235547,7 +235548,7 @@ example	fr:utiliser:use_employ#1	63279
 example	fr:utilité:usefulness#1	63280
 example	fr:utopie:ideal_society#1	63281
 example	fr:utopie:unrealistic_plan#1	63282
-example	fr:vacance:holiday_time_off#1	63283
+example	fr:vacances:holiday_time_off#1	63283
 example	fr:vacance:vacant_position#1	63284
 example	fr:vacant:unoccupied_available#1	63285
 example	fr:vacant:blank_expression#1	63286
@@ -235921,7 +235922,7 @@ example	fr:wagon:railway_carriage#1	63653
 example	fr:wallon:walloon_language#1	63654
 example	fr:web:internet_web#1	63655
 example	fr:web:spider_web#1	63656
-example	fr:week end:weekend#1	63657
+example	fr:week-end:weekend#1	63657
 example	fr:western:film_genre#1	63658
 example	fr:western:western_related#1	63659
 example	fr:whisky:whisky_spirit#1	63660

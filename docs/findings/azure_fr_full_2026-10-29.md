@@ -89,7 +89,16 @@ Gece planı A, 4. ve 5. adım (karar 85, 86). Kullanıcı: "Sonra sen FR sonuçl
 - Testler 167/167.
 - Azure toplamı: $48,60 / $200.
 
-## Açık iş: FR lemma düzeltmesi (ücretsiz, ayrı adım)
+## FR lemma düzeltmesi (yapıldı, karar 88)
+
+- `tools/rename_lemmas.py --target fr` + `data/lemma_renames/fr.tsv`:
+  - 39 kelime tire aldı (42 anlam).
+  - Çoğula geçenler: abats, obsèques, représailles. Bölünen: vacances. Kalıp ifade olanlar: lors de, tandis que, clin d'œil.
+- ID'ler korundu; 192 kayıt anahtarı yeniden adlandırıldı. Pilotun 15 tireli ikizi emekliye ayrıldı (`fr~retired`).
+- FR bulmacaları 3.780 oldu: lors, tandis ve clin artık çarkta değil. Export temiz, testler 167/167.
+- Yedekler: `build/pipeline_fr.backup_before_lemma_fix_2026-10-29.db`, `build/content_before_fr_lemma_fix_2026-10-29.db`.
+
+## (Eski not) Açık iş: FR lemma düzeltmesi (ücretsiz, ayrı adım)
 
 - **Tire geri gelir:**
   - Örnekler: `après midi` → `après-midi`, `peut être` → `peut-être`, `grand mère` → `grand-mère`.

@@ -1,0 +1,50 @@
+# FR lemma düzeltmeleri (karar 88, tools/rename_lemmas.py). old → new; sense_keys boşsa tüm kelime, doluysa yalnız o anlamlar yeni kelimeye taşınır.
+# Tire: köprü adayları (build_candidates, karar 64) tireyi düşürmüş; ölçüt Wikidata FR lexeme'i ya da iki sıklık derleminde tireli biçim + yazım kılavuzu.
+# Boşluklu kalanlar doğru yazım: au revoir, bien sûr, petit ami, petite fille (küçük kız; petite-fille torun), quelque chose, à propos …
+old	new	sense_keys	note
+après midi	après-midi		tire
+arc en ciel	arc-en-ciel		tire
+arrière plan	arrière-plan		tire
+au delà	au-delà		tire
+au dessus	au-dessus		tire
+beau père	beau-père		tire
+belle mère	belle-mère		tire
+cerf volant	cerf-volant		tire
+chauve souris	chauve-souris		tire
+chewing gum	chewing-gum		tire
+dix huit	dix-huit		tire
+dix neuf	dix-neuf		tire
+dix sept	dix-sept		tire
+grand mère	grand-mère		tire
+grand père	grand-père		tire
+haut parleur	haut-parleur		tire
+lave vaisselle	lave-vaisselle		tire
+lui même	lui-même		tire
+micro ondes	micro-ondes		tire
+moi même	moi-même		tire
+pare brise	pare-brise		tire
+passe temps	passe-temps		tire
+petit fils	petit-fils		tire
+peut être	peut-être		tire
+pique nique	pique-nique		tire
+pop corn	pop-corn		tire
+porte bonheur	porte-bonheur		tire
+quatre vingt dix	quatre-vingt-dix		tire
+quatre vingts	quatre-vingts		tire
+rendez vous	rendez-vous		tire
+rond point	rond-point		tire
+rouge gorge	rouge-gorge		tire
+soixante dix	soixante-dix		tire
+sous marin	sous-marin		tire
+sous vêtement	sous-vêtement		tire
+soutien gorge	soutien-gorge		tire
+sèche cheveux	sèche-cheveux		tire
+toi même	toi-même		tire
+week end	week-end		tire
+abat	abats		yalnız çoğul (sakatat)
+obsèque	obsèques		yalnız çoğul
+représaille	représailles		yalnız çoğul
+vacance	vacances	holiday_time_off	tatil anlamı çoğul; vacance (boş kadro) kalır
+lors	lors de		kalıp ifade
+tandis	tandis que		kalıp ifade
+clin	clin d'œil		kalıp ifade
