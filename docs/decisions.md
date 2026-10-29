@@ -747,6 +747,12 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Kök neden:** FR adayları (2026-10-17 17:39) köprüdeki tireyi geri getirme adımından (ada3f55, 20:42) önce üretildi. Aynı gün DE için eklenen adım FR'ye hiç uygulanmadı. `build_candidates.py fr` yeniden çalıştırılırsa tireler doğru gelir.
       - Çoğul isimler (vacances) sıklık lemmatizer'ının tekilleştirmesinden geliyor. Köprüdeki `vacances` `inflected_form` diye elendi.
     - **Açık kalan:** Pilotta tireli üretilip içeriği `review`'de kalan 6 kelime content.db'de yok: là-bas, celui-ci, celui-là, centre-ville, demi-heure, eux-mêmes. Boşluklu biçimleri de yok. Bunlar ücretli içerik üretimi ya da pilot içeriğinin incelenmesiyle eklenebilir.
+    - **Eklendi (aynı gün, kullanıcı: "Evet, ücretsiz yol"):** 6 kelime ve 8 anlam pilot içeriğiyle geldi. İçerik kuyruğu `review --import` ile kapandı.
+      - Claude 3 düzeltme yaptı (`reports/claude_fixes_fr_pilot_hyphen.jsonl`):
+        - `celui-ci` (bu) tanımı yanlış anlamı anlatıyordu;
+        - `celui-ci` (ikincisi) örneği iki anlama da uyuyordu;
+        - `là-bas` seviyesi B1'den A2'ye indi.
+      - Fark edilen: FR'de 134 anlam hâlâ inceleme kuyruğunda bekliyor, bu yüzden content.db'de yok (café, belle-mère "kaynana", crêpe…). ES'de de 84 anlam bekliyor.
 
 ## Uygulanan yorumlar
 

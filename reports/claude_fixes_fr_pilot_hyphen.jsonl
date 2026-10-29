@@ -1,0 +1,3 @@
+{"key": "celui-ci:this_one_masc", "field": "definition", "new_value": "sert à montrer une personne ou une chose proche de soi, parmi plusieurs", "severity": "error", "reason": "The definition described 'the latter' (the other sense of the word).", "source": "claude_review"}
+{"key": "celui-ci:the_latter", "field": "example", "new_value": "Paul a appelé Marc, mais celui-ci n'a pas répondu.", "form_used": "celui-ci", "severity": "warning", "reason": "The old example also fits 'this one'; this one can only mean 'the latter'.", "source": "claude_review"}
+{"key": "là-bas:over_there", "field": "cefr", "new_value": "A2", "severity": "warning", "reason": "Basic adverb taught at A1–A2, not B1.", "source": "claude_review"}

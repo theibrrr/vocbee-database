@@ -237,5 +237,6 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     1. ana dilde tanım;
     2. tam veritabanı incelemesi;
     3. `publish_to_app`.
-    - Ayrıca content.db'de olmayan 6 kelime: là-bas, celui-ci, celui-là, centre-ville, demi-heure, eux-mêmes.
+    - Eksik 6 kelime (là-bas, celui-ci…) pilot içeriğiyle eklendi: 3 Claude düzeltmesi, FR 12.221 anlam.
+    - Açık: FR'de 134, ES'de 84 anlam inceleme kuyruğunda bekliyor (içerik/çeviri), content.db'de yoklar.
 
