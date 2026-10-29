@@ -55,8 +55,8 @@ from wabeely.llm.prompts import load_prompt  # noqa: E402
 from wabeely.stages.content import example_length_for  # noqa: E402
 
 PROMPT_NAME = "native_content"   # version: config.yaml → prompts.native_content, or run --prompt
-EXCLUDE = {("en", "ladder"), ("de", "doch"), ("es", "tomar el pelo")}   # the prompt's worked examples
-FLAGS = ["", "grammar", "idiom", "ambiguous"]
+EXCLUDE = {("en", "ladder"), ("de", "doch"), ("es", "tomar el pelo"), ("de", "sieben")}   # the prompts' worked examples (v4: sieben)
+FLAGS = ["", "source", "grammar", "idiom", "ambiguous"]   # v4: "source" = the target text is wrong
 # output tokens per native text pair and reasoning tokens per call, for --estimate-only (rough; the pilot measures)
 EST_OUT_PER_NATIVE = 95
 EST_REASONING = {"none": 0, "low": 800, "medium": 2500, "high": 6000, "xhigh": 10000}

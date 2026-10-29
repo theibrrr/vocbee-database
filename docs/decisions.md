@@ -877,6 +877,12 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - Export özetine "boşluklu cümle yok" sayısı eklendi; yayın öncesi 0 olmalı.
     - Uygulama: `HintType`'a enum'un sonuna `nativeDefinition`, `nativeCloze`; merdiven `[definition, cloze, nativeDefinition, nativeCloze]`.
 
+97. **Prompt v4: ana dil örneği yeni sahne, gerçekçi ve boşlukla tahmin edilebilir; "source" işareti** (2026-10-29, kullanıcı: "Acaba sıfırdan mı yaptırsak? Daha düzgün prompt ile?"; "Evet, pilot").
+    - Sebep: v3 hedef örneğin çevrilmesine izin veriyordu. Anlamsız bir hedef örnek ("Mi hija ya sabe contar hasta el uno.") 4 dile yayıldı ("Kızım artık ____ kadar sayabiliyor."). 4. ipucu da çoğunlukla 2. ipucunun çevirisi oluyordu.
+    - `prompts/native_content.v4.md`: model ipucu sırasını bilir; örnek hedef örneğin çevirisi olmaz (yeni sahne); gerçek hayatta doğru ve doğal ("ana dili konuşan biri tuhaf bulur mu?"); boşluk doldurulunca kelimeyi göstermeli (sayı, gün, renk için kesinleştiren bilgi). Yeni işaret `source`: hedef tanım ya da örnek yanlış, mantıksız ya da doğal değil; girdinin bütün ana dillerinde verilir.
+    - Pilot (aynı 500 anlam, Luna medium flex, $0,058): 100 anlam × 4 okundu. Yeni sahne ~%95; açık hata 3 kayıt (~%1: "zor durumda soktu", "kritisch kritisieren", binanın isolement'i); tahmini zor boşluk ~%3 (çoğu sıra sayısı / miktar). `source` 8 anlamda (%1,6), 6–7'si haklı (pos etiketi, escritorio, "marcó un gol en la meta", radyum tanımı). 
+    - Kod: `source` işareti `FLAGS`'a eklendi (işaretli → export dışında). `cloze_spans`: `form_used` cümlede tek parça olarak geçiyorsa ve çözümleyiciyle çakışıyorsa o boşaltılır ("Kaleci, şutu ____ çizgisinde", "en quelque sorte" bütün).
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

@@ -23,7 +23,7 @@ from datetime import datetime, timezone
 from wabeely import checks
 from wabeely.lang import LanguageProfile
 
-FLAGS = ("grammar", "idiom", "ambiguous", "unverifiable")
+FLAGS = ("source", "grammar", "idiom", "ambiguous", "unverifiable")   # source: v4, the target text is wrong
 
 # Frequent function words per language, for the wrong-language check (short texts: a handful of hits decides).
 STOPWORDS = {
@@ -337,6 +337,12 @@ def cloze_spans(text: str, native: str, translations: list[str], form_used: str 
     term = example_term(text, native, translations, form_used)
     if term:
         sp = hints.word_spans(text, native, term, form_used)
+        # form_used as one phrase in the sentence wins where it overlaps the analyser: "en quelque sorte" whole, not
+        # "en" + "sorte"; "kale çizgisinde" without "Kaleci" (v4 pilot)
+        fu = (form_used or "").strip()
+        m = re.search(r"(?<!\w)" + re.escape(fu) + r"(?!\w)", text, re.IGNORECASE) if fu and "…" not in fu and "..." not in fu else None
+        if m and sp and any(a < m.end() and m.start() < b for a, b in sp):
+            return [(m.start(), m.end())]
         if sp:
             return sp
         if "-" in term:   # chauve-souris, sous-marine: the hyphenated word as written, with its ending

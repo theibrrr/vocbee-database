@@ -17,6 +17,16 @@ class NativeChecks(unittest.TestCase):
     en = load_language("en")
     fr = load_language("fr")
 
+    def test_cloze_prefers_form_used_phrase(self):
+        # v4 pilot: the analyser also blanked "Kaleci" (a derived word) and split "en quelque sorte"
+        self.assertEqual(native.cloze_text("Kaleci, şutu kale çizgisinde durdurdu.", "tr", ["kale"], "kale"),
+                         "Kaleci, şutu ____ çizgisinde durdurdu.")
+        self.assertEqual(native.cloze_text("En quelque sorte, cette décision a tout changé.", "fr",
+                                           ["en quelque sorte"], "En quelque sorte"),
+                         "____, cette décision a tout changé.")
+        self.assertEqual(native.cloze_text("Kızım artık ona kadar sayabiliyor.", "tr", ["on"], "ona"),
+                         "Kızım artık ____ kadar sayabiliyor.")
+
     def test_definition_leak_and_copy(self):
         ok = native.check_native_definition("yemek yemek ya da çalışmak için kullanılan düz yüzeyli eşya", native=self.tr,
                                             pos="noun", translations=["masa"], target_lemma="Tisch")
