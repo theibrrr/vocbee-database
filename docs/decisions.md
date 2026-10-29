@@ -825,6 +825,16 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - **Prompt:** genel sözlük prompt'u `native_content.v1` (karar 90). Diğer dillerdeki desteği 4 ana dildeki karşılıklar veriyor; hedef dillerin anlamları birbirine bağlı olmadığından başka hedefin tanımı verilemez.
     - **Tahmin** (`--estimate-only`, flex): Sol low ~$1,1–1,3, medium ~$1,3–1,5; Luna low/medium ~$0,06–0,08.
 
+92. **Ana dil pilotu sonucu: Luna Sol'a yakın, 25 kat ucuz; kontroller gevşedi, prompt v2** (2026-10-29, kullanıcı: "Sonra claude bunları review etsin. 6.1 sol ile 6 luna performanslarını karşılaştırsın. Eğer çok fark yoksa luna ile de yapabiliriz"; "standart çalıştırabiliriz bu pilotu").
+    - **Pilot** (`docs/findings/native_pilot_2026-10-29.md`): 500 anlam × 4 ana dil, model başına 2.000 kayıt.
+      - Luna medium flex: $0,057. Sol medium standart: $1,486; flex ~8 dk kapasite vermedi.
+      - Claude 231 kayıt × 2 modeli okudu. Anlam hatası Luna 1, Sol 0; küçük sorun 6 / 7; yararlı işaret 1 / 1 (detener → TR "tutuklamak", murmurer → TR "mırıldanmak": veritabanındaki karşılık sorunları).
+    - **Kontroller** (`wabeely/native.py`): tanımda yalnızca birincil karşılık ve ailesi yasak (alternatifler serbest); çok kelimeli karşılıkta ifadenin tamamı ya da bütün içerik kelimeleri gerekir; aksan değişimi ve DE ayrılabilen fiil `form_used` ile tanınır; karşılığın kendi harfleri serbest (éclair). Pilot çıktılarında kontrol sorunu Luna 23 → 9, Sol 3 → 1.
+    - **Prompt `native_content.v2`** (config varsayılanı): yalnızca birincil karşılık tanımdan uzak tutulur, doğal tanım yapay tanıma tercih edilir; dönüşlü fiil işaretlenmez; birincil başka anlama aitse örnekte alternatif + "ambiguous".
+    - **`native_pilot.py`:** `--prompt` sürümü (varsayılan config); v1 dışı sonuçlar `results_<model>_<effort>_<sürüm>/`.
+    - **Tam koşu tahmini** (251.704 kayıt): Luna flex ~$7, Sol flex ~$94 (standart ~$187). Claude: işaretli + geçemeyen (~%1) + %2 rastgele, çiftlere eşit → ~7.500 kayıt, ~1,5–2 pencere.
+    - **Öneri:** Luna v2 mini pilot (~$0,08), sonra Luna tam koşu; işaretli/geçemeyen kayıtlara Sol ikinci görüşü; Claude son kontrolü. Tam koşu kullanıcının nihai onayıyla.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**

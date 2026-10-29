@@ -27,9 +27,14 @@ class NativeChecks(unittest.TestCase):
         alt = native.check_native_definition("someone who works on a ship", native=self.en, pos="noun",
                                              translations=["sailor", "seaman"], target_lemma="denizci")
         self.assertEqual(alt, [])
+        # decision 92: an alternative may appear (frapper: "vurmak"); a single word of a multiword primary too
         alt = native.check_native_definition("a seaman who works on a ship", native=self.en, pos="noun",
                                              translations=["sailor", "seaman"], target_lemma="denizci")
-        self.assertTrue(alt)                                                   # an alternative leaks too
+        self.assertEqual(alt, [])
+        self.assertEqual(native.check_native_definition("líquido de color que se pone en las uñas", native=load_language("es"),
+                                                        pos="noun", translations=["esmalte de uñas"], target_lemma="oje"), [])
+        self.assertTrue(native.check_native_definition("un esmalte para las uñas", native=load_language("es"), pos="noun",
+                                                       translations=["esmalte de uñas"], target_lemma="oje"))
         copy = native.check_native_definition("a piece of furniture with a flat top", native=self.en, pos="noun",
                                               translations=["table"], target_lemma="table",
                                               target_definition="A piece of furniture with a flat top.")
@@ -63,6 +68,13 @@ class NativeChecks(unittest.TestCase):
         copy = native.check_native_example("Wir essen jeden Abend am großen Tisch.", native=load_language("de"),
                                            translations=["Tisch"], target_example="Wir essen jeden Abend am großen Tisch.")
         self.assertIn("example is a copy of the target-language example", copy)
+        # accent change and German separable verbs through form_used (decision 92)
+        self.assertEqual(native.check_native_example("L'armée a conquis l'île après des mois de combats.", native=self.fr,
+                                                     translations=["conquérir"], form_used="conquis"), [])
+        self.assertEqual(native.check_native_example("Le logiciel intègre des données de plusieurs systèmes.",
+                                                     native=self.fr, translations=["intégrer"], form_used="intègre"), [])
+        self.assertEqual(native.check_native_example("I had a chocolate éclair with my coffee.", native=self.en,
+                                                     translations=["éclair"]), [])
         short = native.check_native_example("Masa büyük.", native=self.tr, translations=["masa"], length=(4, 10))
         self.assertTrue(any("2 words" in x for x in short))
 

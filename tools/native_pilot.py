@@ -41,7 +41,7 @@ from wabeely.lang import load_language  # noqa: E402
 from wabeely.llm.prompts import load_prompt  # noqa: E402
 from wabeely.stages.content import example_length_for  # noqa: E402
 
-PROMPT = ("native_content", "v1")
+PROMPT_NAME = "native_content"   # version: config.yaml → prompts.native_content, or run --prompt
 EXCLUDE = {("en", "ladder"), ("de", "doch"), ("es", "tomar el pelo")}   # the prompt's worked examples
 FLAGS = ["", "grammar", "idiom", "ambiguous"]
 # output tokens per native text pair and reasoning tokens per call, for --estimate-only (rough; the pilot measures)
@@ -129,8 +129,8 @@ def select(cfg, work: Path, per_lang: int, seed: int, size: int) -> None:
 
 # ── run ───────────────────────────────────────────────────────────────────────────────────────────────────
 
-def messages(user: str) -> tuple[str, str]:
-    msgs = load_prompt(ROOT / "prompts", *PROMPT).render({"batch": user})
+def messages(user: str, version: str = "v1") -> tuple[str, str]:
+    msgs = load_prompt(ROOT / "prompts", PROMPT_NAME, version).render({"batch": user})
     return next(m["content"] for m in msgs if m["role"] == "system"), next(m["content"] for m in msgs if m["role"] == "user")
 
 
@@ -227,16 +227,17 @@ def call_batches(m, name, effort, work, jobs, max_out, workers, label):
 
 
 def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int, max_out: int, max_cost: float,
-        estimate_only: bool, yes: bool) -> int:
+        estimate_only: bool, yes: bool, prompt: str | None = None) -> int:
     m = az.model_cfg(cfg, name, tier)
+    version = prompt or cfg.raw["prompts"][PROMPT_NAME]
     items = json.loads((work / "items.json").read_text(encoding="utf-8"))
     jobs = []
     for bf in sorted((work / "batches").glob("batch_*.txt")):
-        system, user = messages(bf.read_text(encoding="utf-8"))
+        system, user = messages(bf.read_text(encoding="utf-8"), version)
         jobs.append((bf.stem, system, user))
     cost, tot = estimate(m, jobs, effort)
     n_rec = sum(len(it["natives"]) for it in items.values())
-    print(f"{name} ({m['model']}, {effort}, {m['tier']}): {len(jobs)} çağrı, {len(items)} anlam, {n_rec} kayıt")
+    print(f"{name} ({m['model']}, {effort}, {m['tier']}, prompt {version}): {len(jobs)} çağrı, {len(items)} anlam, {n_rec} kayıt")
     print(f"  tahmin: girdi ~{tot['input']:,} token (önbellekten ~{tot['cached']:,}), çıktı ~{tot['output']:,} "
           f"(düşünme payı {EST_REASONING[effort]}/çağrı) → ~${cost:.2f}; tekrar turu dahil ~${cost * 1.15:.2f}")
     if estimate_only:
@@ -244,7 +245,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
     if not yes:
         print("Ücretli çalıştırma: --yes ile onayla.")
         return 2
-    out_dir = work / f"results_{name}_{effort}"
+    out_dir = work / (f"results_{name}_{effort}" if version == "v1" else f"results_{name}_{effort}_{version}")
     out_dir.mkdir(exist_ok=True)
     res = call_batches(m, name, effort, work, jobs, max_out, workers, "1. tur")
     spent = sum(r[2] for r in res.values())
@@ -276,7 +277,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
                     notes = "\n".join(f"previous {r['lang']} answer: {json.dumps(r['out'], ensure_ascii=False)}\n"
                                       f"problems: {'; '.join(r['problems'])}" for r in ks[k])
                     parts.append(entry_text(it) + "\n" + notes + "\nWrite these native languages again, fixing the problems.")
-                system, user = messages("\n\n".join(parts))
+                system, user = messages("\n\n".join(parts), version)
                 retry_jobs.append((f"retry_{target}_{i // 20 + 1:03d}", system, user))
         rres = call_batches(m, name, effort, work, retry_jobs, max_out, workers, "tekrar")
         spent += sum(r[2] for r in rres.values())
@@ -315,7 +316,7 @@ def report(work: Path, sample: float, seed: int) -> int:
                 v = json.loads(ln)
                 verdicts[(v["run"], v["record"])] = v
     for run_name, recs in runs.items():
-        model, _, effort = run_name.rpartition("_")
+        model, effort = run_name.split("_")[0], run_name.split("_")[1]
         cost, n_calls = db.execute("SELECT coalesce(sum(cost_usd),0), count(*) FROM calls WHERE ok=1 AND work=? AND model=? "
                                    "AND effort=?", (str(work), model, effort)).fetchone()
         flags: dict[str, int] = {}
@@ -383,6 +384,7 @@ def main() -> int:
     p.add_argument("--max-cost", type=float, default=5.0, help="tekrar turuna bu tutardan sonra geçilmez")
     p.add_argument("--estimate-only", action="store_true")
     p.add_argument("--yes", action="store_true")
+    p.add_argument("--prompt", help="native_content sürümü (varsayılan: config.yaml)")
     p = sub.add_parser("report")
     p.add_argument("work")
     p.add_argument("--sample", type=float, default=0.10)
@@ -394,7 +396,7 @@ def main() -> int:
         return 0
     if a.cmd == "run":
         return run(cfg, Path(a.work), a.model, a.effort, a.tier, a.workers, a.max_output, a.max_cost,
-                   a.estimate_only, a.yes)
+                   a.estimate_only, a.yes, a.prompt)
     return report(Path(a.work), a.sample, a.seed)
 
 

@@ -17,6 +17,7 @@ import hashlib
 import json
 import re
 import sqlite3
+import unicodedata
 from datetime import datetime, timezone
 
 from wabeely import checks
@@ -224,10 +225,40 @@ def check_language(text: str, native: str) -> list[str]:
     return []
 
 
-def letters_ok(text: str, profile: LanguageProfile) -> bool:
-    """Every letter of a sentence is one of the language's letters (punctuation and digits are fine)."""
-    allowed = set(profile.alphabet) | set(profile.extra_letters)
+def letters_ok(text: str, profile: LanguageProfile, extra: str = "") -> bool:
+    """Every letter of a sentence is one of the language's letters (punctuation and digits are fine); `extra`: the
+    equivalents, whose own letters are always fine (en éclair, café)."""
+    allowed = set(profile.alphabet) | set(profile.extra_letters) | set(profile.lower(extra))
     return all(ch in allowed for ch in profile.lower(text) if ch.isalpha())
+
+
+def _fold(s: str) -> str:
+    s = unicodedata.normalize("NFKD", s.replace("İ", "i").replace("ı", "i").lower())
+    return "".join(ch for ch in s if not unicodedata.combining(ch))
+
+
+def _stem_match(word: str, part: str) -> bool:
+    """Inflected form with a changed accent or a short stem: conquis ~ conquérir, intègre ~ intégrer."""
+    w, p = _fold(word), _fold(part)
+    n = 0
+    for a, b in zip(w, p):
+        if a != b:
+            break
+        n += 1
+    return n >= max(3, min(len(p) - 2, 5))
+
+
+def leaks(text: str, lang: str, term: str) -> list[str]:
+    """Words of `text` that give the equivalent away (decision 92): a single word, any form or family member of it;
+    a multiword equivalent, the phrase itself or every one of its content words (not one word of it: avec, pas,
+    uñas, Luft)."""
+    if " " not in term.strip():
+        return sorted(set(checks.family_words(text, lang, term)))
+    if checks.contains_lemma(text, lang, term):
+        return [term]
+    parts = [x for x in checks.content_parts(term, lang) if x not in FUNCTION_WORDS.get(lang, set())]
+    hits = [checks.family_words(text, lang, x) for x in parts]
+    return sorted({w for h in hits for w in h}) if parts and all(hits) else []
 
 
 def _same_text(a: str, b: str) -> bool:
@@ -245,13 +276,13 @@ def check_native_definition(text: str, *, native: LanguageProfile, pos: str, tra
     n = checks.word_count(t)
     if n > max_words:
         problems.append(f"definition has {n} words; it must be at most {max_words} words")
-    if not letters_ok(t, native):
+    if not letters_ok(t, native, " ".join(translations)):
         problems.append(f"definition contains letters outside the {native.name_en} alphabet")
-    for term in search_terms(translations, native.code):
-        fam = checks.family_words(t, native.code, term)
-        if checks.contains_lemma(t, native.code, term) or fam:
-            problems.append(f"definition must not contain the equivalent '{term}' or a word of its family"
-                            + (f" (found: {', '.join(sorted(set(fam)))})" if fam else ""))
+    for term in search_terms(translations[:1], native.code):   # the primary: the alternatives are fine (decision 92)
+        found = leaks(t, native.code, term)
+        if found:
+            problems.append(f"definition must not contain the primary equivalent '{term}' or a word of its family "
+                            f"(found: {', '.join(found)})")
     if checks.contains_lemma(t, native.code, target_lemma) and target_lemma.lower() not in \
             {x.lower() for x in translations}:
         problems.append(f"definition must not contain the target word '{target_lemma}'")
@@ -273,8 +304,15 @@ def example_term(text: str, native: str, translations: list[str], form_used: str
             return term
     fu = (form_used or "").strip()
     if fu and re.search(r"(?<!\w)" + re.escape(fu) + r"(?!\w)", text, re.IGNORECASE):
+        fu_toks = checks.tokens(fu)
         for term in search_terms(translations, native):
-            if all(any(w.startswith(p[:max(3, len(p) - 3)]) for w in checks.tokens(fu)) for p in checks.tokens(term)):
+            def part_ok(p: str) -> bool:
+                if any(w.startswith(p[:max(3, len(p) - 3)]) or _stem_match(w, p) for w in fu_toks):
+                    return True
+                # German separable verb: "wechseln sich … ab" for abwechseln
+                return native == "de" and any(p.startswith(y) and len(y) >= 2 and _stem_match(x, p[len(y):])
+                                              for y in fu_toks for x in fu_toks if x != y)
+            if all(part_ok(p) for p in checks.tokens(term)):
                 return term
     return None
 
@@ -289,7 +327,7 @@ def check_native_example(text: str, *, native: LanguageProfile, translations: li
     n = checks.word_count(t)
     if not (lo <= n <= hi):
         problems.append(f"example has {n} words; it must have {lo}-{hi} words")
-    if not letters_ok(t, native):
+    if not letters_ok(t, native, " ".join(translations)):
         problems.append(f"example contains letters outside the {native.name_en} alphabet")
     if not unverifiable(translations, native.code) and example_term(t, native.code, translations, form_used) is None:
         problems.append("example must contain the primary equivalent '" + translations[0] + "' (or one of the "

@@ -249,4 +249,12 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     2. uygulamada `nativeDefinition`, `nativeExample`;
     3. tam veritabanı incelemesi;
     4. `publish_to_app`.
+- **2026-10-29 (devam 30) — Ana dil pilotu: Sol ve Luna (karar 91–92).**
+  - 500 anlam × 4. Luna flex $0,057, Sol standart $1,486. Claude 462 çıktıyı okudu: anlam hatası Luna 1, Sol 0.
+  - Kontroller gevşedi (yalnız birincil karşılık yasak, çekim tanıma); prompt v2. Bulgu: `docs/findings/native_pilot_2026-10-29.md`.
+  - **Kalan:**
+    1. Luna v2 mini pilot (~$0,08);
+    2. tam koşu kararı (Luna ~$7);
+    3. uygulamada `nativeDefinition`, `nativeExample`;
+    4. tam veritabanı incelemesi.
 
