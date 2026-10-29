@@ -220,3 +220,14 @@ Bundan sonra: `smoke` → hedef başına `run --target X --pilot --estimate-only
     3. tam veritabanı incelemesi;
     4. `publish_to_app`.
 
+- **2026-10-29 (devam 27) — FR incelemesi bitti (karar 87).**
+  - FR: Sol $21,91; Claude son kontrolü 105 veto/düzeltme (%3,7); %5 denetimde (3.148 kayıt) kaba hata 0.
+  - Uygulanan: FR 1.645, EN 348, TR 322, DE 210, ES 209. 198 FR anlamı çıktı; FR bulmacaları 3.808. Export temiz; testler 167/167.
+  - Bulunan pipeline hatası: FR bileşik kelimeleri tiresiz (`après midi`, `peut être`…). Silinmedi; düzeltme ayrı adım.
+  - Azure toplam: $48,60.
+  - **Kalan:**
+    1. FR lemma düzeltmesi (tire, vacances, lors de…; ücretsiz);
+    2. ana dilde tanım;
+    3. tam veritabanı incelemesi;
+    4. `publish_to_app`.
+

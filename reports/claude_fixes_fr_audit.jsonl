@@ -1,0 +1,1 @@
+{"key": "mobilier:furniture", "field": "gender", "new_value": "m", "alternatives": [], "form_used": "", "severity": "error", "reason": "Mobilier in the furniture sense is a masculine noun; applied after the pos fix (adjective -> noun).", "verdict": "accept", "verify_reason": "second pass after pos change", "source": "claude_review"}

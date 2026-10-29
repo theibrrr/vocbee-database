@@ -713,6 +713,26 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
       - Partiler ES düzeltmelerinden sonra güncel content.db'den yeniden üretildi (2.560).
       - Son kontrolde aynı iki kalıba özellikle bakılacak: kadın biçimi (fille, tante, actrice…) ve örneğe uyan karşılık.
 
+87. **FR incelemesi tamamlandı; tiresi düşmüş FR kelimeleri silinmez, lemma düzeltmesi ayrı adım** (2026-10-29, kullanıcı: "Sonra sen FR sonuçlarını review etsen (karar verdiğimiz gibi SOL işaretledikleri + 5% random)").
+    - **Sol tam çalıştırma** (v4, flex): 2.560 parti, $21,91.
+      - Öneri sayısı: FR anlamları 1.992 (kabul 1.714), X→FR karşılıkları 1.610 (kabul 1.123).
+    - **Claude son kontrolü:** kabul edilen 2.837 öneri okundu; 105 veto/düzeltme (%3,7).
+    - **Tire hatası (pipeline):**
+      - FR bileşik kelimeleri tiresiz kaydedilmiş (`après midi`, `grand mère`, `peut être`, `dix huit`, `week end`… 40 anlam). Sol bunları "yanlış yazım" diye silmek istedi; hepsi kaldı.
+      - Kök neden: A1 kaynak listesi tiresiz geldi, tireyi geri getirme yalnızca köprü adaylarında var.
+      - Düzeltme ücretsiz ve ayrı bir adım: tireyi geri getirmek ve lemma düzeltmek (vacance→vacances, lors→lors de, tandis→tandis que, clin→clin d'œil…). FR yayımlanmadığı için ID değişimi sorun değil.
+    - **Lemması yanlış ama anlamı başka maddede olmayan kayıt silinmez** (karar 86'daki "taban maddesi yoksa kalır" ilkesinin genişletilmesi). Kalıp ifadede yaşayan anlamlar da kalır (avoir raison, valoir la peine, à l'aise, en principe, langue maternelle).
+    - **Karar 86'daki iki ilke uygulandı:**
+      - Kadın biçimi: actrice, serveuse, sorcière, veuve, petite amie ve ils kaldı; amie, candidate, chanteuse, infirmière… silindi.
+      - Örneğe uyan karşılık geri kondu: DE yön zarfları (herein→entrer, zurück→revenir…), gern→aimer bien, afraid→avoir peur, zorunda→devoir, debajo→sous…
+    - **`game_eligible`:** `queue` gibi temel A1–A2 kelimeleri yalnızca argo kullanımı yüzünden çarktan çıkarılmaz.
+    - **%5 rastgele denetim:** 3.148 kayıt; kaba anlam hatası 0.
+    - **Uygulama:**
+      - `apply-fixes`: FR 1.645, EN 348, TR 322, DE 210, ES 209.
+      - 198 FR anlamı çıktı (çoğu İngilizceden geçmiş yanlış anlam: axe, date, temple, race, course…).
+      - FR bulmacaları yeniden üretildi: 3.808.
+      - Testler 167/167. Bulgu: `docs/findings/azure_fr_full_2026-10-29.md`.
+
 ## Uygulanan yorumlar
 
 - **Ingest:**
