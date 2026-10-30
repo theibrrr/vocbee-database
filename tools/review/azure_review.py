@@ -178,6 +178,17 @@ SCHEMA_NOTES["properties"]["note_decisions"] = {"type": "array", "items": {
     "properties": {"key": {"type": "string"}, "field": {"type": "string"},
                    "verdict": {"type": "string", "enum": ["accept", "reject"]}, "reason": {"type": "string"}}}}
 
+# decision 100: a decision on each listed item (prompts/dictionary_followup.v1.md)
+FOLLOWUP_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["decisions"], "properties": {
+    "decisions": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False,
+        "required": ["item", "key", "field", "verdict", "new_value", "alternatives", "form_used", "confidence", "reason"],
+        "properties": {"item": {"type": "integer"}, "key": {"type": "string"}, "field": {"type": "string"},
+                       "verdict": {"type": "string", "enum": ["accept", "reject", "amend"]},
+                       "new_value": {"type": "string"}, "alternatives": {"type": "array", "items": {"type": "string"}},
+                       "form_used": {"type": "string"}, "confidence": {"type": "string", "enum": ["high", "low"]},
+                       "reason": {"type": "string"}}}}}}
+
 # Second, skeptical pass over the reviewer's proposals only (same idea as tools/review/AGENT_VERIFY.md).
 VERIFY_TASK = """Your task now: another reviewer read the
 batch and proposed the fixes listed after it. Decide on EACH proposed fix:
@@ -346,7 +357,8 @@ def prompt_messages(prompt: str, batch: str) -> tuple[str, str]:
 
 def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers: int, max_out: int, only: list[str],
            tier: str | None, version: str, tag: str, verify: str | None = None, prompt: str | None = None,
-           patient: bool = False, max_cost: float | None = None, notes_from: str | None = None) -> None:
+           patient: bool = False, max_cost: float | None = None, notes_from: str | None = None,
+           schema: str = "review") -> None:
     """verify: a results folder of WORK (e.g. results_sol_medium); its proposals are judged and written next to them
     as batch_NNN.verify.json (merge_agent_results.py format). prompt: see prompt_messages (no verify). max_cost: no
     new call once this run has spent that much."""
@@ -384,6 +396,9 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
             user = (bf.read_text(encoding="utf-8") + "\n\nJUNIOR EDITOR'S NOTES\n=====================\n"
                     + (json.dumps(notes, ensure_ascii=False, indent=1) if notes else "(none)"))
             body = build_body(m, *prompt_messages(prompt, user), effort, max_out, SCHEMA_NOTES, "review_notes")
+        elif prompt and schema == "followup":
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              FOLLOWUP_SCHEMA, "followup")
         elif prompt:
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out)
         else:
@@ -446,6 +461,15 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
                           f"red {v.count('reject')} | in {usage['input_tokens']} (önbellek {usage['cached_tokens']}) "
                           f"out {usage['output_tokens']} | ${cost:.4f}", flush=True)
                     continue
+                if schema == "followup":
+                    (out_dir / f"{bf.stem}.decisions.json").write_text(json.dumps(
+                        {"batch": bf.stem, "decisions": result["decisions"]}, ensure_ascii=False, indent=2), encoding="utf-8")
+                    v = [d["verdict"] for d in result["decisions"]]
+                    low = sum(d["confidence"] == "low" for d in result["decisions"])
+                    print(f"{bf.stem}: kabul {v.count('accept')}, düzeltme {v.count('amend')}, red {v.count('reject')}, "
+                          f"emin değil {low} | {secs:.0f} sn | tier {data.get('service_tier')} | in {usage['input_tokens']} "
+                          f"(önbellek {usage['cached_tokens']}) out {usage['output_tokens']} | ${cost:.4f}", flush=True)
+                    continue
                 unknown = [f["key"] for f in result["fixes"] if f["key"] not in entries]
                 saved = {"batch": bf.stem, "reviewed": result["reviewed"], "fixes": result["fixes"]}
                 if "note_decisions" in result:
@@ -503,6 +527,8 @@ if __name__ == "__main__":
     ap.add_argument("--patient", action="store_true", help="flex: wait without limit, never switch tier (decision 95)")
     ap.add_argument("--max-cost", type=float, help="no new call once this run has spent this many dollars")
     ap.add_argument("--estimate-only", action="store_true", help="print the cost estimate and stop")
+    ap.add_argument("--schema", default="review", choices=["review", "followup"],
+                    help="followup: decisions on listed items (prompts/dictionary_followup, decision 100)")
     ap.add_argument("--notes-from", metavar="RESULTS_DIR", help="with --prompt: the fixes in WORK/RESULTS_DIR go to the "
                     "model as the junior editor's notes, and it judges each (decision 98)")
     ap.add_argument("--effort", default="medium", choices=["none", "low", "medium", "high", "xhigh"])
@@ -530,4 +556,4 @@ if __name__ == "__main__":
         else:
             review(config, Path(a.work), Path(a.rules) if a.rules else None, a.model, a.effort, a.workers, a.max_output,
                    [b for b in a.batches.split(",") if b], a.tier, a.instructions, a.tag, a.verify, a.prompt,
-                   a.patient, a.max_cost, a.notes_from)
+                   a.patient, a.max_cost, a.notes_from, a.schema)
