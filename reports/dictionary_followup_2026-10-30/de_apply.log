@@ -1,0 +1,3 @@
+Uygulandı: 86, zaten aynıydı: 0, kontrolden geçemedi: 1, anlam bulunamadı: 0
+  - zweitausend:number_2000 [example]: example has 4 words; it must have 5-12 words
+Sonraki adım: python -m wabeely export
