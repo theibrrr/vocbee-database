@@ -1,0 +1,53 @@
+Uygulandı: 3537, zaten aynıydı: 11, kontrolden geçemedi: 103, anlam bulunamadı: 0
+  - altyazı:subtitles_text [example]: example must contain the word 'altyazı' (an inflected form is fine)
+  - altın rengi:gold_color [definition]: definition must not use words from the same word family as 'altın rengi' (found: rengi); it is shown as a hint before the word is found
+  - altın rengi:gold_colored [definition]: definition must not use words from the same word family as 'altın rengi' (found: renginde); it is shown as a hint before the word is found
+  - alçakgönüllü:humble_modest [example]: example must contain the word 'alçakgönüllü' (an inflected form is fine)
+  - arayüz:user_interface [example]: example must contain the word 'arayüz' (an inflected form is fine)
+  - balkabağı:pumpkin [example]: example must contain the word 'balkabağı' (an inflected form is fine)
+  - balıkçıl:heron_bird [example]: example must not contain other words built from 'balıkçıl' (found: balık); the sentence is shown with 'balıkçıl' blanked out
+  - banjo:stringed_instrument [example]: example must contain the word 'banjo' (an inflected form is fine)
+  - bay bay:goodbye [example]: example must contain the word 'bay bay' (an inflected form is fine)
+  - beyazımsı:whitish [example]: example must not contain other words built from 'beyazımsı' (found: beyaz); the sentence is shown with 'beyazımsı' blanked out
+  - birahane:beer_hall [example]: example must not contain other words built from 'birahane' (found: bira); the sentence is shown with 'birahane' blanked out
+  - birebir:one_to_one [example]: example must contain the word 'birebir' (an inflected form is fine)
+  - birebir:identical_exact [example]: example must contain the word 'birebir' (an inflected form is fine)
+  - börek:filled_pastry [translation_es]: translation contains characters outside the Spanish alphabet
+  - cep telefonu:mobile_phone [example]: example must not contain other words built from 'cep telefonu' (found: cebimden); the sentence is shown with 'cep telefonu' blanked out
+  - devekuşu:ostrich_bird [example]: example must contain the word 'devekuşu' (an inflected form is fine)
+  - dilbilgisel:grammatical [example]: example must contain the word 'dilbilgisel' (an inflected form is fine)
+  - dilbilim:study_of_language [example]: example must contain the word 'dilbilim' (an inflected form is fine)
+  - doğalgaz:natural_gas [example]: example must contain the word 'doğalgaz' (an inflected form is fine)
+  - dörtgen:quadrilateral [example]: example must not contain other words built from 'dörtgen' (found: dört); the sentence is shown with 'dörtgen' blanked out
+  - dükkan:shop_store [example]: example must contain the word 'dükkan' (an inflected form is fine)
+  - el çantası:handbag [example]: example must contain the word 'el çantası' (an inflected form is fine)
+  - erkek torun:grandson [example]: example must not contain other words built from 'erkek torun' (found: torunumla); the sentence is shown with 'erkek torun' blanked out
+  - euro:currency_euro [example]: example must contain the word 'euro' (an inflected form is fine)
+  - eşanlamlı:synonymous [example]: example must contain the word 'eşanlamlı' (an inflected form is fine)
+  - eşdeğer:equivalent_equal [example]: example has 11 words; it must have 4-10 words; example must contain the word 'eşdeğer' (an inflected form is fine)
+  - eşzamanlı:simultaneous [example]: example must contain the word 'eşzamanlı' (an inflected form is fine)
+  - gökada:galaxy [example]: example must contain the word 'gökada' (an inflected form is fine)
+  - gökbilim:astronomy [example]: example must contain the word 'gökbilim' (an inflected form is fine)
+  - gündoğumu:sunrise [example]: example must contain the word 'gündoğumu' (an inflected form is fine)
+  - ha:either_or [translation_en]: translation contains characters outside the English alphabet
+  - haline gelmek:become [example]: example must contain the word 'haline gelmek' (an inflected form is fine)
+  - hammadde:raw_material [example]: example must contain the word 'hammadde' (an inflected form is fine)
+  - hazzetmek:enjoy [example]: example must contain the word 'hazzetmek' (an inflected form is fine)
+  - hem:both_and [translation_de]: translation contains characters outside the German alphabet
+  - herhalde:probably [example]: example must contain the word 'herhalde' (an inflected form is fine)
+  - ikiyüzlü:hypocritical [example]: example must contain the word 'ikiyüzlü' (an inflected form is fine)
+  - imkansız:not_possible [example]: example must contain the word 'imkansız' (an inflected form is fine)
+  - işbirlikçi:collaborator_helper [example]: example must contain the word 'işbirlikçi' (an inflected form is fine)
+  - işbirlikçi:traitor_enemy_helper [example]: example must contain the word 'işbirlikçi' (an inflected form is fine)
+  - işbirliği:cooperation [example]: example must contain the word 'işbirliği' (an inflected form is fine)
+  - işgücü:workforce [example]: example must contain the word 'işgücü' (an inflected form is fine)
+  - işkadını:businesswoman [example]: example must contain the word 'işkadını' (an inflected form is fine)
+  - işyeri:workplace [example]: example must contain the word 'işyeri' (an inflected form is fine)
+  - kadar:amount_quantity [translation_fr]: translation contains characters outside the French alphabet
+  - karlı:profitable [example]: example must contain the word 'karlı' (an inflected form is fine)
+  - kase:bowl_dish [example]: example must contain the word 'kase' (an inflected form is fine)
+  - kendileri:polite_you [translation_de]: translation contains characters outside the German alphabet
+  - kendileri:polite_you [translation_es]: translation contains characters outside the Spanish alphabet
+  - kendileri:polite_you [translation_fr]: translation contains characters outside the French alphabet
+  … 53 tane daha (manual_fixes tablosunda)
+Sonraki adım: python -m wabeely export

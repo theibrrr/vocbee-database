@@ -1,0 +1,623 @@
+Abfahrt:departure	noun, B1: a downhill ski run or descent	The common skiing sense is not covered by the departure or motorway-exit entries.
+Abfall:garbage_waste	noun, B2: a decrease in a level, amount, or strength	The common sense describing a fall in temperature, pressure, or performance is missing.
+Abstieg:physical_descent	noun, B2: relegation of a sports team to a lower league	The common sporting sense is distinct from physical descent and general decline.
+Abzug:deduction_amount	noun, B2: a photographic print	The common meaning of a printed photograph is missing.
+Adresse:postal_address	noun, A2: an electronic address identifying a website or email destination	The common electronic-address meaning is not covered by the postal-address entry.
+Akademie:learned_society	noun, B1: a school or institution for specialized or advanced study	The common meaning of an institution for specialized education is missing.
+Akt:act_deed	noun, B1: one of the main divisions of a play or opera	The common theatrical meaning of Akt is missing.
+Aktion:action_operation	noun, B1: a special offer or promotion, often in a shop	The common retail meaning of Aktion is missing.
+Album:music_record	noun, A1: a book for storing or displaying photographs	The common photograph-book meaning of Album is missing.
+Alter:old_age	noun, A1: the number of years someone or something has existed	The main everyday meaning 'age' is missing.
+Angriff:military_attack	noun, A2: an act of trying to hurt or damage someone or something	The common general sense of an attack is missing from the military-only entry.
+Anlass:reason_cause	noun, B1: an occasion or event, especially a celebration	The common occasion sense, as in a birthday or festive event, is distinct from a prompting reason.
+Annahme:acceptance_approval	noun, B1: the act of receiving or taking something offered or delivered	The common sense of receiving goods or deliveries is not covered by approval of a proposal.
+Ansatz:approach_method	noun, B2: the beginning or first sign of something	The common meaning of an initial beginning or emerging sign is missing.
+Antenne:radio_tv_aerial	noun, B1: a thin sensory organ on the head of an insect	The common biological sense referring to an insect's feeler is missing.
+Aroma:pleasant_smell	noun, B1: a distinctive, pleasant flavor of food or drink	The common taste sense of 'Aroma' is missing from the smell-only entry.
+Art:kind_type	noun, B1: a species of animal or plant	The common species sense, used when discussing wildlife and conservation, is missing.
+Artikel:written_text	noun, A1: a word such as der, die or das used before a noun	The basic grammatical sense of 'Artikel' is missing.
+Aufklärung:clarification_explanation	noun, B2: education about sex and human reproduction	Sex education is a common meaning of Aufklärung not covered by the existing entries.
+Ausdruck:expression	noun, B1: a look on someone's face that shows a feeling	The common facial-expression sense is missing from the linguistic and printout senses.
+Ausgleich:compensation_balance	noun, B1: a goal or point that makes the scores equal in a game	The common sporting sense of an equalizer is missing.
+Auslöser:trigger_cause	noun, B2: a button used to release a camera's shutter	The common camera-button sense is missing.
+Aussprache:pronunciation	noun, B2: an open discussion intended to clarify problems or resolve disagreements	The common sense of a frank discussion to resolve difficulties is missing.
+Austausch:exchange_of_things	noun, B1: sharing ideas, information, or experiences with others	The common sense of exchanging information or ideas is not covered by the exchange of objects.
+Bad:bathroom	noun, A2: an act of washing or soaking oneself in a bathtub	The common bath-taking sense is missing and is distinct from the room and swimming facility.
+Ballon:toy_balloon	noun, B1: a large gas-filled aircraft that carries people in a basket	The common aircraft sense, including a hot-air balloon, is missing.
+Bau:construction_process	noun, B1: an animal's underground home or burrow	The common meaning of an animal's burrow is missing.
+Bauer:farmer	noun, B2: a pawn in chess	The ordinary chess meaning is missing.
+Baustein:building_block	noun, A2: a toy block used by children to build things	The common toy-block meaning is not covered by the construction-material or figurative entries.
+Beachtung:attention_consideration	noun, B2: observance of rules, instructions or requirements	The common sense of following rules or instructions is distinct from giving attention and is missing.
+Becken:basin_container	noun, B1: a metal percussion instrument struck with a stick or against another such instrument	The common musical sense meaning cymbal is missing.
+Bedienung:waiter_staff	noun, B1: the service given to customers in a restaurant or shop	Customer service is a common meaning distinct from the person providing it and from operating equipment.
+Begegnung:meeting_encounter	noun, B2: a match between opposing players or teams in a sport	The common sporting sense of a match is missing.
+Begleitung:accompaniment_company	noun, B2: music played to support a singer or another instrument	The common musical sense of accompaniment is missing.
+Beitrag:contribution_payment	noun, B1: something given or done to help achieve a shared result	The common sense of a contribution to a shared effort or result is missing.
+Beobachtung:act_of_observing	noun, B2: a fact or detail noticed through watching	The common meaning referring to the result of observing is not accurately covered.
+Bequemlichkeit:comfort_ease	noun, B2: laziness or unwillingness to make an effort	The common reluctance-to-make-an-effort sense, illustrated by the original example, is missing.
+Bereich:physical_area	noun, B1: a field of activity or knowledge	The common abstract sense meaning a field or domain is missing.
+Besatzung:crew	noun, B2: military control of a foreign territory	The common sense of military occupation itself is missing and differs from the occupying troops.
+Beschwerde:complaint_grievance	noun, B1: physical discomfort or symptoms of illness, usually plural	The common health-related sense, usually expressed as 'Beschwerden', is missing.
+Besetzung:occupation_job	noun, B2: taking control of a territory or building by force	The common sense of occupying a territory or building is missing.
+Betonung:stress_emphasis	noun, B1: stress placed on a syllable when pronouncing a word	The common pronunciation sense of Betonung is missing.
+Betrieb:company_business	noun, B2: busy activity or bustle in a place	The common sense of busy activity, as in shops or streets, is missing.
+Bewegung:physical_motion	noun, B2: a group of people working toward shared political or social goals	The common political and social movement sense is missing.
+Bildung:education_learning	noun, B2: the formation or creation of something	The common sense used for the formation of groups, governments, or substances is missing.
+Block:block_of_material	noun, B1: a group of buildings bordered by streets	The common urban sense, used in expressions such as 'um den Block gehen', is missing.
+Boden:floor_ground	noun, A2: the bottom surface of a container or other object	The common sense referring to the bottom of a glass, pot, or similar object is missing.
+Bogen:curved_shape_arc	noun, B2: a bow drawn across the strings of a violin or similar instrument	The common musical-instrument sense is missing.
+Bremse:vehicle_brake	noun, B2: a large fly that bites people and animals to suck blood	The common everyday meaning 'horsefly' is missing.
+Bronze:metal_alloy	noun, B1: a medal awarded for third place in a competition	The common sporting meaning of a third-place medal is missing.
+Bude:small_shop_stall	noun, B1: a room or home, informally	The common informal meaning of a room or home is missing.
+Bulle:male_cattle	noun, B2: a police officer, in derogatory slang	The common slang meaning referring to a police officer is missing.
+Bund:federation_union	noun, B1: the waistband of trousers or a skirt	The common clothing sense of Bund is missing.
+Börse:stock_exchange	noun, B1: a purse or wallet for keeping money	The standard everyday purse or wallet sense is missing.
+Chance:opportunity	noun, B1: the likelihood that something will happen or succeed	The common probability sense, as in 'Die Chancen stehen gut', is missing.
+Charakter:personality_character	noun, B2: the distinctive nature or qualities of a thing or place	The common sense describing the nature of something other than a person is missing.
+Code:secret_code	noun, A2: a sequence of characters used to unlock something or gain access; noun, B1: instructions written in a computer programming language	The common access-code and computer-code meanings are missing.
+Creme:cream_lotion	noun, B1: a thick, smooth sweet mixture used in desserts or cakes	The common culinary meaning of Creme is missing.
+Dichtung:literature_poetry	noun, B2: a seal or gasket that prevents liquids or gases from escaping	The common everyday sense referring to a seal or gasket is missing.
+Differenz:difference_discrepancy	noun, B2: a disagreement or difference of opinion	The common sense of disagreement, often used in the plural, is missing.
+Disziplin:self_control	noun, B2: a particular field of study or category of sport	The common sense referring to an academic field or sporting category is missing.
+Drama:theatre_play	noun, B2: a tragic or distressing event or situation	The common figurative sense describing a tragic or distressing situation is missing.
+Dusche:shower_fixture	noun, A2: the act of washing the body under a spray of water	The common everyday sense of taking a shower is missing.
+Eigentum:property	noun, B2: the legal right to own something	The common ownership sense is missing alongside the sense referring to things owned.
+Einführung:introduction_into_use	noun, B1: an introductory explanation or course giving basic knowledge of a subject	The common sense of an introduction to a subject is missing.
+Eingang:entrance_way_in	noun, B2: the arrival or receipt of letters, payments, or goods	The common sense used for receiving correspondence, payments, and goods is missing.
+Einkauf:buying_shopping	noun, A2: the goods bought during a shopping trip	The common concrete sense referring to the purchased goods is missing.
+Einsatz:deployment_commitment	noun, B2: an amount of money risked in a bet or game	The common gambling sense meaning a stake is missing.
+Einstellung:attitude	noun, B2: the stopping or discontinuation of an activity, service, or proceedings	The common sense used for discontinuing services, activities, or proceedings is missing.
+Einstieg:introduction_start	noun, B1: the act of getting into a vehicle	The common literal sense of boarding a vehicle is missing.
+Element:component_part	noun, B1: a basic substance that cannot be broken down into simpler substances by chemical means	The common school-level chemical sense is missing.
+Elite:social_elite	noun, B2: a group of the most skilled or accomplished people in a particular field	The common sense referring to outstanding performers, rather than socially powerful people, is missing.
+Empfang:reception_desk	noun, B1: reception of radio, television or mobile phone signals	The common signal-reception sense, used especially when discussing phones, is missing.
+Engel:kind_person	noun, A2: a spiritual being believed to serve God, often depicted with wings	The primary religious sense of Engel is missing.
+Entdecker:explorer_person	noun, B2: a person who finds something previously unknown	The common meaning 'discoverer' is missing from the entry restricted to geographical exploration.
+Entwicklung:process_of_growing	noun, B1: the process of designing and creating a new product or system	The common product-development meaning is distinct from the existing growth-and-change sense.
+Erfahrung:knowledge_from_practice	noun, B1: something that happens to someone and is personally experienced	The common countable sense of a personally experienced event is missing.
+Erfüllung:fulfillment_of_wish	noun, B2: the carrying out of a duty or meeting of a requirement	The common sense used for fulfilling duties, obligations, and requirements is missing.
+Erhebung:survey_data_collection	noun, B2: a raised area of land	The common geographical sense of a raised area of land is missing.
+Erleichterung:relief_comfort	noun, B2: something that makes a task or situation easier	The common sense of making something easier is distinct from emotional relief and is missing.
+Ermittlung:investigation_inquiry	noun, B2: the determination of a value, amount, or fact	The common sense of determining information or quantities is missing.
+Ersatz:replacement_substitute	noun, B2: compensation for a loss or damage	The common sense of compensation for loss or damage is missing.
+Evolution:gradual_development	noun, B2: the gradual development and change of living species over generations	The main biological sense is missing from the entry for general gradual development.
+Faktor:contributing_circumstance	noun, B1: a number multiplied by another number to produce a product	The common elementary mathematical meaning of 'Faktor' is missing.
+Fall:case_instance	noun, B1: a grammatical case, such as nominative or accusative	The common grammatical meaning of 'Fall' is missing.
+Fassung:composure	noun, B2: a frame or holder securing something such as a lens or light bulb	The common physical sense referring to a frame or holder is missing.
+Favorit:preferred_person	noun, B1: a competitor considered most likely to win	The common sporting and electoral sense of an expected winner is missing.
+Feld:field_land	noun, B1: a space on a form or screen for entering information	The common sense referring to an input space on a form or screen is missing.
+Figur:body_shape_figure	noun, B1: a geometric shape, such as a triangle or circle	The common geometric sense is not covered by the body, character, or statuette entries.
+Film:movie_film	noun, B1: light-sensitive material used in a camera to take photographs	The standard photographic sense is missing.
+Fisch:fish_animal	noun, A1: fish eaten as food	The common food sense is missing and requires Spanish 'pescado' rather than 'pez'.
+Fleisch:meat_food	noun, B1: the soft tissue of a human or animal body	The common bodily sense is missing and differs from food in English and French.
+Fläche:surface_area	noun, A2: the flat surface of an object	The common physical-surface sense is distinct from measured area and a stretch of land.
+Form:shape_form	noun, B1: a mold or baking pan used to give something a shape	The common everyday sense of a mold or baking pan is missing.
+Format:layout_structure	noun, B1: the size and dimensions of a book, sheet, or picture	The central everyday meaning referring to size and dimensions is missing.
+Führer:leader_head	noun, B1: a person who guides visitors; noun, B1: a guidebook about a place or subject	The common guide and guidebook meanings are missing.
+Gang:hallway_corridor	noun, B1: a gear in a vehicle's transmission	The common everyday vehicle-gear sense is missing.
+Garantie:product_warranty	noun, B2: an assurance that something will happen or succeed	The common general sense of an assurance, beyond product warranties, is missing.
+Garderobe:clothes_rack	noun, B2: the clothes a person owns or wears as a collection	The common wardrobe-as-clothing sense is not covered by either existing entry.
+Gas:fuel_gas	noun, B1: a substance in an airlike state, neither solid nor liquid	The basic general sense includes substances such as oxygen, not just fuel.
+Generation:age_cohort	noun, B2: a stage in the development of products or technology	The common sense used for successive generations of computers and other products is missing.
+Genie:brilliant_person	noun, B2: exceptional intellectual or creative ability	The common abstract sense of exceptional ability is distinct from the person possessing it.
+Gerede:idle_gossip	noun, B2: empty or pointless talk	The common sense of empty talk, without necessarily discussing other people, is missing.
+Geschlecht:biological_sex	noun, B1: the grammatical category of a noun, such as masculine, feminine, or neuter	The common learner-relevant meaning of grammatical gender is missing.
+Geschoss:building_storey	noun, B2: a bullet or other object fired from a weapon	The common meaning of a projectile fired from a weapon is missing.
+Gesellschaft:society_community	noun, B1: the presence of other people as companions	The common companionship meaning, as in wanting company, is missing.
+Gestalt:form_shape	noun, B1: a person seen indistinctly or whose identity is unknown	The common sense referring to an unidentified person is distinct from someone's shape or figure.
+Gewicht:weight	noun, B1: a heavy object used for weighing things or exercising	The common concrete sense used for weighing objects and strength training is missing.
+Gipfel:mountain_summit	noun, B2: a meeting between heads of government or other senior leaders	The common political sense meaning a summit meeting is missing.
+Golf:golf_sport	noun, B1: a large area of sea partly surrounded by land	The common geographical sense meaning a gulf is missing.
+Grad:degree_extent	noun, A2: a unit used to measure temperature or angles	The common measurement-unit sense is distinct from an abstract level or extent and is missing.
+Grenze:border_between_countries	noun, B1: the greatest amount or extent that is possible or allowed	The common everyday sense meaning a limit is missing.
+Größe:size_dimension	noun, A1: a standard size of clothing or shoes	The common clothing-size sense is missing and requires distinct equivalents such as Turkish 'beden' and Spanish 'talla'.
+Haft:detention_custody	noun, B2: imprisonment as punishment following a conviction	The common use for imprisonment after conviction is missing from this exclusively pretrial entry.
+Haken:hook_object	noun, B1: a check mark indicating that something is correct or completed	The common meaning of a written check mark is missing.
+Haltung:attitude_stance	noun, B2: the keeping and care of animals	The common sense used for keeping domestic animals is missing.
+Hang:slope_hillside	noun, B2: a tendency or strong liking for something	The common meaning of an inclination or tendency is missing.
+Hauptfach:main_subject	noun, B1: a core school subject, such as mathematics or German	The common school sense is missing and is distinct from a university major.
+Heim:home_place	noun, B1: a residential institution for people who need care or support	The common institutional sense, including homes for older people and children, is missing.
+Herr:polite_title_for_man	noun, A2: a man referred to politely as a gentleman	The common standalone use for a gentleman, as in 'ein älterer Herr', is missing.
+Herz:body_organ_heart	noun, A2: the part of a person thought to be the source of feelings and love	The common figurative sense referring to feelings and love is missing.
+Hölle:hell_place	noun, B2: an extremely unpleasant or distressing situation or place	The common figurative meaning of an unbearable situation or place is missing.
+Impuls:stimulus_impetus	noun, B2: a sudden inner urge to do something	The common sense of a sudden inner urge to act is missing.
+Initiative:independent_action	noun, B2: an organized effort or proposal to achieve a particular goal	The common sense of a concrete initiative or organized campaign is missing.
+Instrument:tool_device	noun, A1: a device used to make music	The common musical sense needs separate coverage from the tool or measuring-device sense.
+Interesse:curiosity_interest	noun, B1: a benefit or advantage that someone wants to protect	The common sense referring to someone's interests or advantage is missing.
+Jugend:youth_period	noun, A2: young people considered collectively	The common collective meaning referring to young people is missing.
+Junge:male_child	noun, B1: a young animal or an animal's offspring	The common neuter noun meaning a young animal is missing.
+Jungfrau:virgin_person	noun, B2: Virgo, a sign of the zodiac	The common zodiac meaning is missing.
+Jury:court_jury	noun, B1: a panel that judges a competition or awards prizes	The judging panel is the main everyday German meaning and is missing.
+Kaffee:coffee_beverage	noun, A2: roasted beans or ground beans used to make coffee	The common sense referring to the product bought and used to prepare the drink is missing.
+Kalb:young_cow	noun, B1: meat from a young cow, used as food	The common food sense meaning veal is missing.
+Kamin:fireplace_hearth	noun, B1: a chimney that carries smoke out of a building	The established everyday meaning of chimney is missing.
+Kapitän:ship_captain	noun, B1: the leader of a sports team	The common sports-team captain sense is missing.
+Karte:ticket	noun, A1: a playing card; noun, A2: a restaurant menu	The common playing-card and restaurant-menu meanings are both missing.
+Kasse:checkout_till	noun, B1: a fund of money available to a person or organization	The common meaning of available funds, as in an empty organizational fund, is missing.
+Kiefer:pine_tree	noun, B1: the bone in the face that holds the teeth	The common masculine noun meaning 'jaw' is missing.
+Kirche:church_building	noun, B1: a Christian religious organization or institution	The common institutional meaning is missing.
+Klasse:school_class	noun, B1: a category of people or things sharing characteristics or a rank	The common category or rank sense, used for example in travel classes, is missing.
+Kluft:gap_chasm	noun, B2: distinctive clothing or an outfit, especially for a particular activity	The common colloquial clothing sense is missing.
+Knopf:clothing_button	noun, A2: a small control that you press to operate a machine or device	The common everyday sense of a pressable control is missing.
+Kohle:coal_fuel	noun, B1: money, especially in informal speech	The common informal sense meaning money is missing.
+Konstruktion:construction_process	noun, B2: a structure made by assembling parts	The common sense referring to the resulting structure, rather than the building process, is missing.
+Kontakt:social_contact	noun, A2: physical touching or connection between people or things	The common physical-contact sense is missing.
+Konzentration:mental_focus	noun, B2: the amount of a substance present in a mixture or solution	The common sense describing the amount of a substance in a mixture is missing.
+Kopf:body_part_head	noun, B1: the mind or ability to think	The common sense referring to someone's mind or thinking ability is missing.
+Korn:grain_cereal	noun, B1: a small hard particle, such as a grain of salt or sand	The common particle sense is distinct from cereal seeds and is missing.
+Krater:volcanic_crater	noun, B2: a bowl-shaped depression caused by a meteorite impact or an explosion	The common sense used for lunar craters and explosion craters is missing.
+Kreis:geometric_circle	noun, B1: a group of people connected by a shared interest or relationship	The common meaning of a circle or group of people is missing.
+Kritiker:person_who_criticizes	noun, B1: a person who professionally reviews books, films, music, or other arts	The common sense of a professional arts critic is missing.
+Krone:head_crown	noun, B1: an artificial covering fitted over a damaged tooth	The common dental sense of Krone is missing.
+Kult:religious_group	noun, B2: religious worship and rituals honoring a deity	The word's established religious sense is missing and should replace the English-derived group sense.
+Kurs:course_class	noun, B2: the current market price of a share or other security	The common financial sense referring to securities is not covered by the currency-only entry.
+König:male_monarch	noun, B1: the chess piece whose checkmate ends the game	The common chess sense is missing.
+Königin:female_monarch	noun, A2: the wife of a king; noun, B1: the most powerful chess piece	Neither a king's wife nor the common chess sense is covered by the reigning-monarch entry.
+Ladung:cargo_load	noun, B1: electric charge	The common meaning of electric charge is missing.
+Lage:situation_circumstances	noun, B1: a layer of material lying over or under another	The common physical sense meaning a layer, as in layers of clothing, is missing.
+Lamm:young_sheep	noun, B1: meat from a young sheep, eaten as food	The common food sense of Lamm is missing.
+Last:burden_load	noun, B1: a physical load that is carried or transported	The definition covers figurative burdens but omits the common physical-load sense.
+Legende:myth_story	noun, B2: a person famous and admired for exceptional achievements	The common sense referring to a celebrated person, especially in sports or entertainment, is missing.
+Leiden:suffering_pain	noun, B2: an illness or medical condition	The common countable sense referring to an illness or medical condition is missing.
+Leine:dog_leash	noun, B1: a rope or cord used for tying things or hanging laundry	The common general sense of a rope or line, including a clothesline, is missing.
+Lektüre:reading_material	noun, B1: the activity of reading a text or book	The common meaning referring to the activity of reading is missing.
+Liebe:romantic_love	noun, A1: deep affection for family, friends, or something valued	The everyday nonromantic meaning of love is missing.
+Limousine:luxury_car	noun, B1: a closed passenger car with a separate trunk; a sedan	The common German car-body sense does not require the vehicle to be luxurious.
+Linie:line_stroke	noun, A2: a regular public transportation route	The everyday sense used for numbered bus, tram, and train routes is missing.
+Logik:reasoning_science	noun, B1: coherent reasoning or the internal consistency of an argument or situation	The common everyday meaning of logical reasoning is missing; the existing entry covers the academic discipline.
+Londoner:from_london	noun, B2: a person who lives in or comes from London	The standard noun meaning denoting a London resident is missing.
+Mahlzeit:meal	interjection, A2: an informal greeting used around lunchtime	The common lunchtime greeting is missing.
+Markt:marketplace	noun, B1: trade in particular goods or services considered in terms of supply and demand	The common economic sense, as in the housing or automobile market, is missing.
+Marsch:march	noun, B1: a piece of music with a strong regular rhythm for marching	The common musical sense is not covered by the definition or example.
+Masse:large_quantity	noun, B1: the physical quantity measured in grams or kilograms	The common physical sense of mass is missing.
+Maus:small_rodent	noun, A2: a device used to control a pointer on a computer screen	The common computer-device sense is missing.
+Maß:unit_of_measure	noun, B1: a measurement or dimension of an object	The common sense of an object's measured size or dimensions is missing.
+Mechanismus:machine_working_parts	noun, B2: a process or system through which something happens	The common abstract sense describing how a process operates is missing.
+Melone:melon_fruit	noun, B2: a stiff, rounded felt hat; a bowler hat	The established everyday hat sense is missing.
+Menü:food_menu	noun, A2: a set meal consisting of several courses; noun, A2: a list of options in a computer program	Both common standard meanings of Menü are missing.
+Mine:mining_site	noun, B1: an explosive device placed underground or underwater; noun, A2: the graphite or colored core of a pencil	The common explosive-device and pencil-core meanings are absent.
+Missbrauch:abuse_misuse	noun, B2: sexual abuse of a person	The common meaning involving abuse of a person is not covered by misuse of things.
+Mittel:means_method	noun, B2: money or financial resources available for a purpose	The common financial sense, normally used in the plural, is missing.
+Moral:morality_principles	noun, B1: the lesson or practical message of a story	The common sense meaning the lesson conveyed by a story is missing.
+Motiv:reason_motive	noun, B1: a subject depicted in a picture or photograph	The common visual subject sense does not require recurrence and is not covered by the artistic-theme entry.
+Mythos:traditional_story	noun, B2: a widely held belief that is not true	The common everyday sense of a widely believed false idea is missing.
+Märchen:fairy_tale	noun, B2: an invented, untrue story told to deceive someone	The common figurative meaning of a fabricated story or lie is missing.
+Nadel:sewing_needle	noun, B1: a hollow metal tube used for injections; noun, B1: a thin, pointed leaf of a conifer	The common medical and conifer-leaf senses are missing.
+Netz:net_mesh	noun, B1: a connected system of transport routes or supply lines	The common infrastructure sense used for railways, electricity, and other services is missing.
+Netzwerk:computer_network	noun, B2: a group of interconnected people or organizations that exchange information or support	The common sense of a network of personal or professional contacts is missing.
+Nische:recess_alcove	noun, B2: a specialized area of activity or business serving particular needs	The common figurative sense of a specialized market or area of activity is missing.
+Note:school_grade	noun, B2: a distinctive quality, character, or touch	The common sense describing a personal touch or distinctive quality is missing.
+Objekt:thing_object	noun, B1: a grammatical object, such as a direct or indirect object	The common grammatical meaning used in language learning is missing.
+Oper:opera_art_form	noun, B1: a theater where operas are performed	The common meaning of 'Oper' as an opera house is missing.
+Opfer:victim_person	noun, B1: something valuable given up to help someone or achieve a goal	The common nonreligious meaning of sacrifice is not covered by either existing sense.
+Orange:fruit_orange	noun, A1: the color between red and yellow	The common German color noun Orange is missing.
+Organisation:organized_group	noun, B1: the activity of planning and arranging something	The common activity sense, as in arranging an event, is missing.
+Panzer:armored_vehicle	noun, B1: a hard protective covering on an animal's body	The common sense referring to an animal's protective shell, especially a turtle's, is missing.
+Parade:public_procession	noun, B2: a goalkeeper's save	The common sporting sense referring to a goalkeeper's save is missing.
+Paradies:heaven_afterlife	noun, B1: a place or situation offering ideal conditions and great happiness	The common everyday sense of an exceptionally pleasant or ideal place is missing.
+Partner:romantic_partner	noun, A2: a person who participates in an activity with someone, such as dancing or sport	The common nonromantic, nonbusiness sense of an activity partner is missing.
+Pass:mountain_pass	noun, A2: an official document used to identify yourself when travelling abroad	The common everyday meaning 'passport' is missing.
+Perspektive:viewpoint_standpoint	noun, B2: the representation of spatial depth in a picture	The common visual and artistic sense of perspective is missing.
+Persönlichkeit:character_personality	noun, B2: a well-known or important person	The common sense referring to a prominent individual is missing.
+Pfand:returnable_deposit	noun, B2: an object given as security for a debt or loan	The common pledged-object sense is distinct from a refundable monetary deposit.
+Pfeil:arrow_weapon	noun, A2: an arrow-shaped sign indicating a direction	The everyday directional-symbol sense is missing.
+Pfund:unit_of_weight	noun, A2: the main unit of currency in the United Kingdom	The common currency sense of Pfund is missing.
+Phrase:set_expression	noun, B2: an empty or clichéd statement that says little	The main everyday German meaning, an empty platitude, is missing.
+Pille:medicine_tablet	noun, B1: an oral contraceptive taken regularly to prevent pregnancy	The very common contraceptive sense of 'die Pille' is missing.
+Plan:intention_scheme	noun, A2: a map or drawing showing the layout of a place or building	The common sense used for street maps and building layouts is missing.
+Plattform:raised_structure	noun, B1: an online service where people share content or interact	The common everyday sense of an online platform is missing.
+Portal:entrance_gateway	noun, B2: a website that provides access to information or online services	The common modern sense of an online portal is missing.
+Position:location_place	noun, B1: the way someone's body is placed or held	The common bodily-position sense is distinct from location and is missing.
+Post:postal_service	noun, A1: letters and parcels delivered by the postal service	The everyday sense of mail received or delivered is missing.
+Posten:job_position	noun, B2: a guard stationed at a place to keep watch	The standard sense of a stationed guard is not covered by the job or accounting senses.
+Presse:news_media	noun, B2: a machine used to compress or shape material by applying pressure	The common meaning of a machine that applies pressure is missing.
+Produktion:manufacturing_process	noun, B1: a film, play, or broadcast made for an audience	The common sense referring to an artistic or media production is missing.
+Produzent:producer_maker	noun, B1: a person or company responsible for producing a film or other entertainment	The common film and entertainment producer sense is missing.
+Profil:side_view_or_outline	noun, B1: information describing a person, especially on a website or social network	The common personal or online profile sense is missing.
+Programm:broadcast_show	noun, A2: a set of instructions that makes a computer perform tasks	The basic computer software sense is missing.
+Publikation:published_work	noun, B2: the act of publishing a text or work	The common meaning of making a work publicly available is missing.
+Punkt:dot_mark	noun, A2: a particular place or position	The common spatial sense is not covered by the existing entries.
+Puppe:doll_toy	noun, B2: the stage of an insect between larva and adult	The common sense used when describing insect development is missing.
+Pyramide:monument_structure	noun, B1: a solid shape with a base and triangular sides meeting at a point	The common geometric sense is distinct from the monumental structure.
+Quadrat:square_shape	noun, B1: the result of multiplying a number by itself	The common arithmetic sense is not covered by the geometric shape.
+Radio:radio_device	noun, A2: broadcasting or broadcast programs listened to as a medium	The common medium sense used in 'Radio hören' is missing.
+Realismus:artistic_realism	noun, B2: a practical attitude that accepts facts and what is realistically possible	The common everyday sense of a realistic, practical attitude is missing.
+Register:official_list_record	noun, B1: an alphabetical index of names or subjects in a book	The common meaning of an index in a book is missing.
+Reifen:car_tyre	noun, B1: a hoop used for play or gymnastics	The common meaning of a hoop used in play or gymnastics is missing.
+Reiter:horse_rider	noun, B2: a tab in a computer program or web browser	The common computing sense referring to an interface tab is missing.
+Rind:cattle_animal	noun, A2: beef, the meat of cattle eaten as food	'Rind' is also commonly used for beef, especially when discussing meals.
+Ring:jewelry_ring	noun, B1: the enclosed area where a boxing match takes place	The common sporting sense, especially the boxing ring, is missing.
+Ritual:ceremony_practice	noun, B2: a personal habit or routine performed regularly in the same way	The common everyday sense of a personal routine is missing.
+Rock:skirt_garment	noun, A2: a type of popular music featuring electric guitars and a strong beat	The common music sense of Rock is missing.
+Rolle:actor_role	noun, B1: the function or part someone or something has in a situation	The common non-theatrical sense of someone's or something's function is missing.
+Routine:regular_routine	noun, B2: skill and confidence gained through repeated practice	The common meaning of practical experience and practiced competence is missing.
+Runde:competition_round	noun, B1: a group of people gathered together	The common social-group sense, as in a gathering of friends, is missing.
+Rätsel:puzzle_game	noun, B1: something mysterious or difficult to explain	The common meaning of an unexplained mystery is distinct from a puzzle or guessing game.
+Rückstand:lagging_behind	noun, B2: an overdue amount of money that is still owed	The common financial sense of arrears is not covered by the competition or residue senses.
+Rüstung:armor_protection	noun, B2: the production and acquisition of weapons in preparation for war	The common process sense of military armament is missing; the existing senses describe armor and equipment.
+Sache:thing_matter	noun, A2: a physical object or item	Neither an abstract matter nor collective personal belongings covers the common sense of an individual object.
+Schachspiel:chess_game	noun, B1: a chess set consisting of a board and pieces	The common concrete meaning of a chess set is missing.
+Schein:banknote	noun, B2: light or glow emitted by a light source	The common light sense, as in the glow of a candle, is missing.
+Schlüssel:door_key	noun, B1: something essential for solving a problem or achieving success	The common figurative sense, as in the key to success, is missing.
+Schnitt:cut_wound	noun, B1: the shape or style in which clothing or hair is cut	The common sense describing the cut of clothing or a hairstyle is missing.
+Schrift:writing_system	noun, B1: a typeface or style of printed letters	The common meaning referring to the appearance of printed letters is missing.
+Schuss:gunshot	noun, B1: an attempt to score by kicking or hitting a ball toward a goal	The common sporting sense of a shot at goal is missing.
+Schwelle:doorstep_threshold	noun, B2: a level or point at which something begins or changes	The common figurative sense of a threshold or boundary level is missing.
+Schwerpunkt:main_focus	noun, B2: the center of gravity of an object	The common physical meaning, center of gravity, is missing.
+Schärfe:spiciness_pungency	noun, B1: the quality of having a sharp cutting edge	The common cutting-edge sense is not covered by image clarity.
+Schöpfung:act_of_creating	noun, B2: something created, especially an artistic work or the world regarded as God's work	The common result sense, including artistic works and divine creation, is missing.
+Sender:broadcasting_station	noun, B2: a device that transmits radio or other signals	The common transmitter-device sense is not covered by the broadcasting-organization entry.
+Serie:tv_series	noun, B1: a sequence or group of similar things or events	The common general meaning of a series of related things or events is missing.
+Spannung:excitement_suspense	noun, B2: physical tension in a stretched object, such as a rope or spring	The common physical sense is distinct from suspense, interpersonal tension, and voltage.
+Spaß:fun_enjoyment	noun, B1: a joke or playful remark or action not intended seriously	The common sense meaning a joke, as in saying something was only a joke, is missing.
+Spekulation:guess_conjecture	noun, B2: buying and selling assets in the hope of profiting from price changes	The common financial sense of speculation is missing.
+Spezialität:specialty_dish	noun, B2: an activity or subject someone is particularly good at	The common sense referring to someone's particular strength is missing.
+Spion:secret_agent	noun, B2: a peephole in a door for seeing who is outside	The common everyday door-viewing-device sense is missing.
+Spitze:point_tip	noun, B2: lace, a delicate decorative fabric with patterned holes	The common textile sense is missing.
+Staffel:team_relay	noun, B1: a race in which team members run or swim one after another	The common sporting sense denoting the relay race itself, rather than its team, is missing.
+Star:celebrity_person	noun, B1: a small bird with dark, often iridescent feathers; a starling	The common German meaning referring to the bird is missing.
+Station:transport_stop	noun, B1: a section of a hospital where patients receive care	The common hospital-ward meaning is missing.
+Statistik:data_analysis	noun, B2: numerical data collected and presented about a subject	The common meaning of a collection or presentation of statistical figures is missing.
+Stein:stone	noun, B1: the hard pit inside a cherry, plum, or similar fruit	The everyday fruit-pit meaning is missing.
+Stelle:place_position	noun, B2: an office or authority responsible for a particular matter	The common institutional sense, as in 'zuständige Stelle', is missing.
+Stellung:position_location	noun, B2: a person's social or professional rank or status	Social or professional standing is a common meaning distinct from location, opinion, and employment.
+Stern:celestial_star	noun, A2: a star-shaped symbol, especially one used to indicate a quality rating	The everyday symbol and rating sense is missing.
+Stich:bite_sting	noun, B2: a sudden sharp pain in part of the body	The common sense of a sharp bodily pain without an insect or pointed object is missing.
+Strecke:distance_extent	noun, B1: a route or section of a journey, road, or railway	The common route or section sense is distinct from distance and is missing.
+Strom:electricity_power	noun, B1: a large river	The common geographical meaning of a large river is missing and differs from the water-current sense.
+Stärke:physical_strength	noun, B2: the thickness of a material or object	The common thickness sense, used for boards and other materials, is missing.
+Stück:piece_part	noun, B1: a piece of music	The common musical sense is distinct from both a physical piece and a theatrical play.
+Synchronisation:simultaneous_coordination	noun, B2: replacing a film's original dialogue with speech in another language	The common film-dubbing sense is missing.
+Szene:part_of_play_film	noun, B2: a community sharing interests, especially in music, art, or nightlife	The common sense referring to a cultural or social community is missing.
+Tafel:blackboard	noun, B1: a board or sign displaying information	The common sense of an information board or sign is missing.
+Talent:natural_ability	noun, B2: a person with a special natural ability	The common sense referring to a talented person, especially a promising performer, is missing.
+Theater:building_venue	noun, A2: the art or activity of performing plays on stage	The common sense referring to theatrical activity rather than its venue is missing.
+Titel:name_of_work	noun, B1: an official designation of rank, academic qualification, or sporting achievement	The common sense covering academic titles, ranks, and championship titles is missing.
+Ton:sound_tone	noun, B1: a manner of speaking that expresses an attitude	The common sense referring to someone's manner of speaking is distinct from an audible sound.
+Tourismus:tourism_industry	noun, B1: traveling to visit places for pleasure	The entry covers the tourism industry but omits tourism as the activity of leisure travel.
+Tragödie:disaster_event	noun, B2: a serious play with a sad ending	The standard theatrical sense of tragedy is missing.
+Traum:dream_while_sleeping	noun, A2: a strong wish or hope for something desirable	The common sense of an aspiration or cherished wish is missing.
+Tritt:kick	noun, B1: a step or the action of placing a foot on a surface	The common sense of a footstep or placing one's foot is missing.
+Troll:mythical_creature	noun, B2: a person who deliberately provokes others online	The common everyday sense referring to an online provocateur is missing.
+Trommel:drum_instrument	noun, B1: the rotating container inside a washing machine	The common household sense referring to a washing machine's drum is missing.
+Typ:kind_or_category	noun, B1: a man or guy, informally	The common informal sense referring to a man is missing.
+Unruhe:restlessness_agitation	noun, B1: noise or disturbance that prevents peace and quiet	The common external sense of disturbance, as in a classroom, is distinct from inner nervousness and is missing.
+Untergang:downfall_ruin	noun, B1: the sinking of a ship; noun, B1: the setting of the sun	The common physical senses of a ship sinking and the sun setting are missing.
+Untergrund:below_surface	noun, B1: the ground or supporting surface on which something rests	The common sense of a supporting surface, rather than a subsurface layer, is missing.
+Untertitel:subtitle_text	noun, B2: a secondary title that explains or supplements the main title	The common sense of a secondary title for a book or other work is missing.
+Verarbeitung:processing_treatment	noun, B2: the quality of the work used to make or assemble a product	The common workmanship sense, used for clothing and manufactured goods, is missing.
+Verhältnis:romantic_relationship	noun, B1: a relationship between people or things	The common general relationship sense is missing; it is not restricted to romantic involvement.
+Verlust:loss_of_something	noun, B1: a financial loss when expenses exceed income	The common financial sense, contrasted with profit, is missing.
+Verlängerung:extension_lengthening	noun, B1: extra playing time added when a match ends in a tie	The common sports sense of extra time is missing.
+Versicherung:insurance_coverage	noun, B1: a company that provides insurance	The common meaning of an insurance company is missing.
+Version:variant_form	noun, B2: someone's account of how an event happened	The common meaning of a person's account of events is missing.
+Verteidigung:defense_protection	noun, B1: legal defense of an accused person; a team's defensive players or play	The common legal and team-sport meanings are missing.
+Vertreter:sales_representative	noun, B1: a person who represents a group or organization	The common general sense of a representative, beyond sales or temporary substitution, is missing.
+Virus:disease_agent	noun, B1: a harmful computer program that spreads by infecting files or systems	The common computing sense is missing.
+Voraussetzung:precondition_requirement	noun, B2: an assumption taken as the basis for reasoning	The common sense of an assumed starting point, rather than a necessary condition, is missing.
+Vorbehalt:reservation_condition	noun, B2: a doubt or objection that prevents complete acceptance	The common sense of reservations or misgivings about something is missing.
+Vorgang:process_procedure	noun, B2: an event or occurrence	The common meaning of something that happens, without necessarily being a sequence of steps, is missing.
+Vorzeichen:number_sign	noun, B2: a sign that suggests what will happen in the future	The common meaning of an indication of a future development is missing.
+Waffel:wafer_biscuit	noun, A2: a waffle, a cake cooked in an iron with a grid pattern	The common waffle sense is distinct from the thin wafer and ice cream cone senses.
+Wagen:car_vehicle	noun, A2: a cart or wagon used to transport goods	The common cart or wagon sense is not covered by the car and railway carriage entries.
+Weg:path_route	noun, B1: a method or means of achieving something	The common abstract sense of a way or method of achieving something is missing.
+Weizen:wheat_grain	noun, B1: wheat beer	The common everyday use of Weizen for wheat beer is missing.
+Wille:will_determination	noun, B1: what someone wants or intends to happen	The common sense of someone's wish or intention is distinct from determination and is missing.
+Wrack:wrecked_ship	noun, B2: a badly damaged car or other vehicle	The common use for wrecked cars and other vehicles is not covered by the ship-only entry.
+Wurzel:plant_root	noun, B2: the origin or source of something; noun, B2: a mathematical root of a number	The common origin sense and the elementary mathematical sense are both missing.
+Zeit:time_duration	noun, A1: time available for doing something	The everyday availability sense used in 'Zeit haben' is missing.
+Zelle:biological_cell	noun, B1: a small room in a prison where a prisoner is kept	The common prison-cell sense is missing.
+Zensur:official_suppression	noun, B1: a grade given for schoolwork or academic performance	The standard school-grade sense is missing.
+Ziel:aim_goal	noun, B1: a person or object aimed at when shooting or throwing	The common physical-target sense is missing.
+Zug:train_railway	noun, B2: a procession of people moving together	The common meaning of a procession, as of demonstrators, is missing.
+Zweig:tree_branch	noun, B2: a branch or subdivision of a business, field of study, or activity	The common figurative sense of a branch of an industry or discipline is missing.
+Zylinder:geometric_cylinder	noun, B2: the chamber in an engine in which a piston moves	The common engine-cylinder sense is missing.
+abgeben:hand_over_give	verb, B2: to emit or release heat, light, or a substance	The common meaning used in expressions such as 'Wärme abgeben' is missing.
+abgefahren:crazy_wild	adjective, B2: worn down through use, especially describing tires	The established everyday adjective meaning used for worn tires is missing.
+abgehen:depart_leave	verb, B2: to happen or be going on, informally	The common informal meaning referring to what is happening is missing.
+abheben:withdraw_money	verb, B2: to stand out or differ noticeably from others	The common reflexive meaning 'sich von anderen abheben' is missing.
+abhängen:depend_on	verb, B1: to hang out or spend time relaxing without doing anything special	The common informal meaning 'to hang out' is missing.
+abkühlen:make_cooler	verb, A2: to become cooler in temperature	The common intransitive meaning, used when food or another substance becomes cooler, is missing.
+ablegen:put_down_place	verb, B1: for a boat or ship to leave the shore or dock	The common meaning of a boat or ship departing is missing.
+absehen:foresee_anticipate	verb, B2: to refrain from or decide against doing something	The common sense used with 'von', meaning to refrain from something, is missing.
+absetzen:put_down	verb, B2: to sell goods	The common commercial sense of selling goods is missing.
+abspielen:play_media	verb, B1: to happen or take place, used reflexively	The common reflexive sense 'sich abspielen', meaning to take place, is missing.
+absteigen:get_off_vehicle	verb, B1: to descend on foot from a mountain or other height	Descending on foot is a common meaning distinct from dismounting.
+abwaschen:wash_dishes	verb, A2: to wash dirt or another substance off a surface	The common meaning of washing a substance off something is missing.
+an:switched_on	preposition, A1: indicating the day or time when something happens	The common temporal use in expressions such as 'am Montag' and 'am Abend' is missing.
+anfallen:arise_accrue	verb, B2: to attack someone suddenly	The common meaning of suddenly attacking someone is missing.
+anfeuern:cheer_on	verb, B2: to light a fire in a stove or furnace	The common literal sense used for lighting a stove or furnace is missing.
+angreifen:attack_assault	verb, B2: to criticize someone or challenge their views	The common nonphysical sense of attacking someone verbally or criticizing their position is missing.
+ankommen:arrive	verb, B1: to depend on something or be important	The common lexical sense expressed by 'auf etwas ankommen' is missing.
+anliegend:adjacent_nearby	adjective, B2: close-fitting against the body	The common clothing sense of fitting closely against the body is missing.
+anmachen:turn_on_switch	verb, B2: to flirt with or make a pass at someone	The common colloquial sense of making an amorous approach to someone is missing.
+anmelden:register_sign_up	verb, B1: to log in to a computer system or online account	Logging in is a common everyday sense distinct from registering or signing up.
+anregen:stimulate_encourage	verb, B2: to suggest an idea or propose that something be done	The common meaning of suggesting an idea or measure is distinct from encouraging someone and is missing.
+ansehnlich:considerable_size	adjective, B2: attractive or pleasing in appearance	The common meaning describing an attractive appearance is missing.
+ansetzen:begin_start	verb, B2: to place something against something else	The common physical sense used for positioning a glass or tool against something is missing.
+anstecken:infect	verb, B1: to catch an infectious disease from someone, used reflexively	The common reflexive sense 'sich anstecken', meaning to become infected, is missing.
+anstellen:employ_hire	verb, B1: to do or cause something, especially mischief; verb, B1: to behave awkwardly or make a fuss	The common uses for causing mischief and, reflexively, behaving awkwardly or making a fuss are missing.
+arm:poor	adjective, A2: deserving sympathy because of suffering or misfortune	The common sympathetic sense, as in 'das arme Kind', is missing.
+astronomisch:astronomy_related	adjective, B2: extremely large, especially of prices or costs	The common figurative sense describing extremely high amounts or costs is missing.
+aufbauen:build_construct	verb, B2: to build on or base something on existing knowledge or earlier work	The common meaning illustrated by 'auf früheren Erfahrungen aufbauen' is missing.
+aufbringen:raise_money	verb, B2: to make someone angry	The common everyday meaning of angering someone is missing.
+aufführen:perform_present	verb, B1: to behave in a particular way, especially badly	The common reflexive sense 'sich aufführen', meaning to behave, is missing.
+aufgeben:give_up_quit	verb, B1: to place an order or submit an advertisement for publication	The common sense used with orders and advertisements is not covered by the existing entries.
+aufgehen:open	verb, B1: to rise and expand, especially of dough	The common baking sense referring to dough rising is missing.
+aufhalten:stop_or_delay	verb, B1: to hold a door or similar object open	Holding a door open is a common everyday sense not covered by stopping or delaying someone.
+auflegen:hang_up_phone	verb, B1: to place something on a surface or on something else	The common literal sense of placing something on something else is missing.
+auflösen:dissolve_in_liquid	verb, B2: to dissolve an organization or terminate an agreement	The common sense used for dissolving groups and terminating agreements is missing.
+aufnehmen:record_capture	verb, B2: to absorb or take in a substance or information	The common absorption sense, used for liquids and information, is missing.
+aufschlagen:open_book	verb, B1: to serve the ball in tennis or a similar sport	The common sporting sense of serving the ball is missing.
+aufsteigen:rise_go_up	verb, B1: to get onto a bicycle or horse	The common sense of mounting a bicycle or horse is not covered by upward movement or promotion.
+auftreten:occur_happen	verb, B2: to place a foot on the ground or put weight on it	The common physical sense, especially when describing an injured foot, is missing.
+aufziehen:raise_children	verb, B2: to tease someone playfully	The common everyday sense of teasing someone is missing.
+aus:out_of	adverb, A1: off; not operating or burning	The basic everyday meaning used for lights and devices that are off is missing.
+ausdrücken:express_convey	verb, B1: to extinguish a cigarette by pressing its burning end against something	The common everyday meaning of stubbing out a cigarette is missing.
+ausführen:carry_out_perform	verb, B1: to take a person or animal out, especially a dog for a walk	The common meaning of taking someone or a dog out is missing.
+ausgeben:spend_money	verb, B2: to pretend to be someone else or something one is not	The common reflexive meaning of passing oneself off as someone else is missing.
+ausgehen:go_out_socially	verb, B1: to run out or be used up, especially money or supplies	The common meaning used when money, fuel, or other supplies run out is missing.
+auskommen:manage_financially	verb, B1: to manage without something	The common construction 'ohne etwas auskommen' is not covered by either existing sense.
+auslaufen:leak_spill	verb, B2: for a ship to leave port	The standard, common meaning describing a ship's departure is missing.
+ausmachen:turn_off	verb, B1: to matter or make a difference to someone	The common everyday meaning expressing whether something matters or bothers someone is missing.
+ausnehmen:exclude_except	verb, B2: to remove the internal organs from a fish or other animal before cooking	The standard cooking sense of gutting fish or poultry is missing.
+ausreden:talk_out_of	verb, B1: to finish speaking without being interrupted	The common sense used when asking to finish speaking is missing.
+ausscheiden:be_eliminated	verb, B2: to excrete substances from the body	The common bodily sense of releasing waste or other substances is missing.
+ausspielen:play_card	verb, B2: to turn people against one another for one's own advantage	The common sense of manipulating people by setting them against one another is missing.
+ausstellen:exhibit_display	verb, B1: to switch off a device or light	The common colloquial sense of switching off a device or light is missing.
+ausweichen:dodge_avoid	verb, B2: to switch to an alternative place, time, or option	The common meaning of resorting to an alternative, as in switching venues or transport, is missing.
+ausüben:practice_profession	verb, B2: to exert pressure, influence, or power	The common sense used with pressure, influence, and power is missing.
+außerordentlich:extraordinary_exceptional	adverb, B1: extremely or very	The common intensifying sense, as in 'außerordentlich wichtig', is missing.
+bedauern:regret_feel_sorry	verb, B1: to feel sympathy or pity for someone	The common meaning of feeling pity for someone is distinct from regretting an event and is missing.
+bedienen:serve_customer	verb, B1: to help oneself to food or drink	The common reflexive sense used when taking food or drink for oneself is missing.
+bedrohen:threaten_endanger	verb, B1: to endanger someone or something	The common sense of putting someone or something in danger without an intentional threat is missing.
+begleiten:accompany_person	verb, B1: to accompany a singer or musician on an instrument	The common musical sense of providing instrumental accompaniment is missing.
+begrenzen:limit_restrict	verb, B2: to form the boundary of an area	The common spatial sense of forming an area's boundary is missing.
+begünstigen:promote_or_facilitate	verb, B2: to favor someone by giving them special advantages	The common sense of giving someone preferential treatment is missing.
+behaupten:claim_assert	verb, B2: to hold one's own or maintain one's position against opposition, used reflexively	The common reflexive sense 'sich behaupten' is missing.
+beibringen:teach_someone	verb, B2: to tell someone news or explain an unwelcome fact	The common sense of communicating difficult or unwelcome news is missing.
+bekommen:receive_get	verb, A2: to develop or begin to experience a physical condition	The common meaning used for developing a fever, headache, or illness is missing.
+belegen:occupy_place	verb, B1: to enroll in or take a course	The common educational sense, as in taking a language course, is missing.
+bequem:comfortable	adjective, B2: unwilling to make an effort; lazy	The common sense describing someone who avoids effort is missing.
+bereichern:enrich_improve	verb, B2: to make oneself richer, often unfairly	The common monetary sense of the reflexive use is missing.
+beschweren:complain	verb, B2: to weigh something down by putting something heavy on it	The common nonreflexive meaning of weighing something down is missing.
+besteigen:climb_onto	verb, B1: to board a vehicle	The common vehicle-boarding sense is not covered by the mountain definition or translations.
+bestimmen:determine_decide	verb, B1: to identify what something is, such as a plant or animal	The common identification sense is distinct from deciding something or influencing its development.
+betreten:enter_room	adjective, B2: embarrassed or disconcerted	The common adjective meaning embarrassed or disconcerted is missing.
+betrügen:deceive_cheat	verb, B1: to be unfaithful to a romantic partner	Cheating on a romantic partner is a common everyday sense not covered by financial deception.
+beugen:bend_flex	verb, B2: to submit to authority or reluctantly accept a decision	The common reflexive sense of submitting to authority or accepting a decision is missing.
+bewegen:move_physically	verb, B2: to persuade or prompt someone to do something	The common sense used in 'jemanden zu etwas bewegen', with past forms 'bewog' and 'bewogen', is missing.
+beziehen:receive_obtain	verb, B1: to put a cover on something, especially fresh linen on a bed	The common everyday sense used for putting fresh linen on a bed is missing.
+beziehungsweise:or_rather	conjunction, B2: respectively, linking items to their corresponding alternatives	The common meaning linking corresponding items, equivalent to 'respectively', is missing.
+bitter:taste_bitter	adjective, B2: painful or deeply disappointing	The common figurative sense used for disappointments, defeats, and experiences is missing.
+blau:color_blue	adjective, B1: drunk (informal)	The common informal meaning 'drunk' is missing.
+brennen:be_on_fire	verb, B1: to cause or feel a stinging pain	The common everyday sense describing stinging eyes, wounds, or skin is missing.
+dabei:present_involved	adverb, A1: with one; carried or brought along	The common sense used when someone has money, documents, or other belongings with them is missing.
+dafür:in_favour_of	adverb, B1: in return or exchange for something	The common exchange or compensation sense is not covered by support or purpose.
+dagegen:against_it	adverb, B1: against a previously mentioned object, with contact or impact	The everyday physical sense used for leaning against or colliding with something is missing.
+daneben:next_to_it	adverb, B1: additionally; besides what has already been mentioned	The common meaning 'in addition' is missing.
+dann:then_next	adverb, A2: in that case; as a consequence of a condition	The common conditional meaning 'in that case' is not covered by the temporal sense.
+decken:cover_with_layer	verb, B2: to cover costs or meet a need	The common meaning used in expressions such as 'Kosten decken' and 'den Bedarf decken' is missing.
+denken:think_believe	verb, A1: to use your mind to consider or understand something	The basic meaning of engaging in thought is missing from the opinion-only entry.
+deuten:interpret_explain	verb, B1: to point toward something with a finger or gesture	The common physical pointing sense is missing and is distinct from interpreting evidence.
+diplomatisch:tactful	adjective, B2: relating to official relations between countries	The common sense relating to diplomacy and international relations is missing.
+durchlaufen:undergo_process	verb, B1: to keep running or operating without interruption	The common separable sense used for continuously operating machines is missing.
+durchschnittlich:average_typical	adverb, A2: on average	The common numerical use meaning on average is not covered by the typical-family sense.
+eben:just_now	particle, B1: used to suggest accepting a situation as unavoidable or obvious	The common modal-particle use expressing acceptance of a situation is missing.
+einbinden:integrate_include	verb, B1: to cover a book with protective paper or film	The common everyday sense of putting a protective cover on a book is missing.
+einfach:simple_easy	adverb, A2: simply or just, without anything more	The very common adverbial meaning 'simply' or 'just' is missing.
+einfrieren:freeze_preserve	verb, A2: to become frozen or make a liquid turn to ice	Ordinary physical freezing is a common meaning distinct from preserving food.
+eingehen:arrive_be_received	verb, B2: to address or discuss a topic, question, or point; verb, B1: to die, especially of a plant or small animal	The common senses of addressing a subject and of plants or animals dying are missing.
+einladen:invite	verb, A2: to pay for someone's meal, drinks, or entertainment	The common sense of treating someone at one's own expense is distinct from merely inviting them.
+einlassen:let_in_admit	verb, B2: to get involved with someone or agree to undertake something	The common reflexive sense 'sich auf jemanden oder etwas einlassen' is missing.
+einlegen:insert_place_in	verb, B1: to interrupt an activity with a break or stop	The common sense used with pauses, rest days, and stops is missing.
+einnehmen:take_medication	verb, B2: to capture or occupy a place by military force	The common meaning of capturing a city or other defended place is missing.
+einschlagen:hit_strike	verb, B1: to strike a place, as lightning or a projectile	The common intransitive sense used for lightning and projectile impacts is missing.
+einseitig:one_sided_biased	adjective, B1: affecting or using only one side	The common literal sense, as in printing on only one side, is missing.
+einsetzen:put_in_use	verb, B1: to make an active effort to support someone or something	The common reflexive sense sich für jemanden oder etwas einsetzen is missing.
+einstellen:hire_employ	verb, B1: to prepare oneself for or adapt to a situation	The common reflexive sense 'sich auf etwas einstellen' is missing.
+einteilen:divide_into_groups	verb, B1: to manage time, money, or supplies so they last	The common resource-management sense used with time, money, and supplies is missing.
+eintreffen:arrive_reach	verb, B2: to come true or happen as expected	The common sense used when predictions or expectations come true is missing.
+eisern:firm_unyielding	adjective, B1: made of iron	The common literal meaning, made of iron, is missing.
+emotional:emotionally_moved	adjective, B1: relating to feelings rather than reason	The common relational meaning used in expressions such as emotionale Unterstützung is missing.
+eng:narrow	adjective, A2: tight-fitting, especially of clothing	The common clothing sense requires equivalents such as English 'tight' and is not covered by narrowness or close relationships.
+entgegen:against_contrary	preposition, B1: toward someone or something	The common directional meaning, as in 'dem Wind entgegen', is missing.
+entgehen:escape_avoid	verb, B1: to go unnoticed or escape someone's attention	The common meaning of escaping someone's notice is distinct from avoiding harm and is missing.
+erarbeiten:acquire_through_work	verb, B1: to work out or develop something through careful work	The common sense of working out a plan, solution, or concept is missing.
+erfahren:find_out_learn	adjective, B1: experienced; having knowledge or skill gained through practice	The common adjective meaning experienced is missing.
+ergeben:result_in	verb, B2: to surrender or give oneself up (reflexive)	The common reflexive sense meaning to surrender is missing.
+erheben:raise_lift	verb, B1: to rise or stand up (reflexive)	The common reflexive sense of rising from a seated or lying position is missing.
+erkennen:recognize_identify	verb, B1: to see or make out something, especially when visibility is poor	The common perceptual sense of making something out is distinct from recognition and realization.
+erneuern:make_new_again	verb, B1: to renew a contract, subscription, or permit for another period	The common sense of renewing an agreement or extending its validity is missing.
+ernst:serious	adjective, B1: grave or severe, especially of a problem, danger, or illness	The common meaning describing serious problems, dangers, or illnesses is missing.
+ernsthaft:serious_sincere	adjective, B1: serious or substantial, especially of problems or difficulties	The common meaning found in expressions such as 'ernsthafte Schwierigkeiten' is missing.
+ernähren:feed_nourish	verb, B1: to support a person or family financially	The common sense of providing someone's livelihood, especially a family's, is missing.
+erregen:arouse_emotion	verb, B2: to arouse someone sexually	The common sexual-arousal sense is distinct from causing emotions or reactions and is missing.
+erreichbar:reachable_contactable	adjective, B1: possible to get to, especially of a place	The common meaning describing a physically accessible place is not covered by contactability or attainability.
+erst:not_until	adverb, A2: only, indicating a small amount or a stage not yet advanced	The common limiting sense used in expressions such as 'erst fünf Jahre alt' is missing.
+erstmal:first_of_all	adverb, B1: for the time being; for now	The common provisional meaning, as in saying something is enough for now, is missing.
+erwidern:reply_answer	verb, B2: to return a feeling, greeting or gesture	The common sense of reciprocating affection, greetings or gestures is missing.
+etwa:approximately	adverb, B1: for example; used to introduce an illustrative instance	The common use meaning 'for example', as in 'wie etwa', is missing.
+extra:specifically	adverb, A2: separately or in addition to the usual amount	The common additional-charge or separate-payment sense, as in 'Das kostet extra', is missing.
+fehlen:be_missing	verb, A2: to be missed by someone who wishes you were present	The common emotional sense used in 'Du fehlst mir' is missing.
+fest:solid_firm	adjective, A2: definite or established, especially of dates, plans, or arrangements	The common meaning used in expressions such as 'ein fester Termin' is missing.
+festhalten:hold_on_to	verb, B2: to maintain or adhere to a plan, opinion, or principle	The common figurative meaning of adhering to something is not covered by the existing senses.
+fett:fatty_greasy	adjective, A2: having too much body fat	The common meaning describing an overweight person or animal is missing.
+finden:think_opinion	verb, A1: to discover or locate something you are looking for	The main everyday sense of discovering or locating something is missing.
+flexibel:adaptable	adjective, B2: able to bend easily without breaking	The common physical sense of being bendable or pliable is missing.
+folgen:follow_come_after	verb, B1: to understand an explanation or train of thought	The common meaning of understanding someone's explanation or reasoning is missing.
+fortgeschritten:advanced_level	adjective, B2: at a late stage of development or progression	The common sense used for advanced disease, pregnancy, or other processes is missing.
+frei:available_unoccupied	adjective, A2: not imprisoned, controlled, or restricted	The common meaning relating to liberty or freedom from restrictions is missing.
+fremd:unfamiliar_unknown	adjective, B1: belonging to someone else	The common ownership sense, as in another person's property, is missing.
+freuen:be_glad	verb, A2: to make someone feel happy or pleased	The common transitive use, as in 'Das freut mich', is missing.
+frisch:fresh_new	adjective, A2: pleasantly cool, especially of air or weather	The common meaning describing cool air, wind, or weather is missing.
+fördern:support_promote	verb, B2: to extract raw materials such as coal or oil	The common extraction sense used for coal and oil is missing.
+führen:lead_guide	verb, B1: to lead to a place or result	The common inanimate use for a road's destination or an action's result is missing.
+ganz:whole_complete	adverb, A2: completely or entirely	The common adverbial meaning 'completely', as in 'ganz leer', is distinct from 'quite' and is missing.
+gegen:opposition_against	preposition, A2: into physical contact with something, especially in a collision	The common physical-contact sense, as in hitting a wall, is not covered by the existing entries.
+gehen:go_travel	verb, A1: to be doing or feeling well or badly	The basic everyday sense used to describe someone's well-being is missing.
+gehören:belong_to_owner	verb, A2: to be a member or part of a group or whole	Belonging to a group or forming part of something is a common sense distinct from ownership.
+gelegentlich:occasional	adverb, B1: sometimes; from time to time	The common adverb meaning needs coverage alongside the listed adjective sense.
+gesellschaftlich:societal_social	adjective, B2: relating to social gatherings and interaction with other people	The common sense used for social occasions and obligations is missing.
+gewöhnlich:usual_ordinary	adverb, B1: usually; under normal circumstances	The common adverbial meaning 'usually' is missing.
+gleichgültig:indifferent	adjective, B1: unimportant or making no difference to someone	The common sense 'immaterial or irrelevant to someone' is not covered by the personal-indifference entry.
+grundsätzlich:fundamental_general	adjective, B2: relating to basic principles or essential questions	The common adjectival meaning, as in a fundamental question, is not covered by the adverbial entry.
+grün:color_green	adjective, B2: concerned with environmental protection or supporting environmentalist politics	The common environmental and political meaning is missing.
+gut:good_quality	adverb, A1: well; in a satisfactory or skillful way	The everyday adverbial meaning used for doing something well is missing.
+haltbar:durable_long_lasting	adjective, B1: durable and resistant to wear or damage	The common sense describing durable materials and objects is missing.
+halten:hold_in_hand	verb, B1: to consider someone or something to be a particular kind	The common construction 'jemanden oder etwas für etwas halten' is missing.
+handeln:take_action	verb, B1: to bargain or negotiate over a price	Bargaining over a price is a common distinct meaning not covered by trading goods.
+harmonisch:pleasing_balanced	adjective, B1: peaceful and free from conflict in relationships	The common meaning describing harmonious relationships or coexistence is missing.
+hart:hard_solid	adjective, A2: difficult or requiring great effort	The everyday meaning found in 'harte Arbeit' is distinct from physical hardness and unsympathetic severity.
+heilen:cure_heal	verb, B1: to become healthy again or close up, especially a wound	The common intransitive sense, as when a wound heals, is missing.
+herausbringen:publish_release	verb, A2: to take or carry something from inside to outside	The common literal meaning of taking something outside is missing.
+herausfordern:challenge_compete	verb, B2: to test someone's abilities by presenting a demanding task	The common meaning of challenging someone's abilities is distinct from inviting competition or provoking a reaction.
+herb:bitter_taste	adjective, B2: severe or painful, especially of a loss or disappointment	The common sense used for serious losses, setbacks, and disappointments is missing.
+herkommen:come_here	verb, A2: to come from a particular place or have a particular origin	The common meaning expressing geographical origin or provenance is missing.
+hervorgehen:become_apparent	verb, B2: to arise or result from something	The common meaning of originating or resulting from something is distinct from becoming evident.
+hinausgehen:go_outside	verb, B2: to exceed or go beyond a limit or scope	The common figurative meaning of going beyond a limit or scope is missing.
+hinstellen:put_down_place	verb, B2: to portray someone or something in a particular, often negative way	The common figurative sense used in constructions such as 'als unfähig hinstellen' is missing.
+hoch:tall_high	adjective, A2: large in amount, degree, or intensity	The common meaning used for high prices, temperatures, and amounts is missing.
+hängen:be_suspended	verb, A2: to attach or put something somewhere so that it hangs	The common transitive sense of hanging something up is missing.
+hören:perceive_sound	verb, A1: to listen to music, speech, or other sounds	The common intentional-listening sense, as in 'Musik hören', is missing.
+ihr:you_plural_informal	pronoun, A1: her, as the indirect object of a verb	The common dative pronoun sense, as in 'Ich gebe ihr das Buch', is missing.
+in:inside_location	preposition, A1: after a specified amount of time	The common future-time use, as in 'in zwei Stunden', is not covered by either existing sense.
+interessieren:to_interest	verb, A2: to be interested in something	The common reflexive sense 'sich für etwas interessieren' is missing.
+kalt:low_temperature	adjective, B1: unfriendly or showing no warmth or sympathy	The common figurative meaning describing an unfeeling person or manner is missing.
+kippen:topple_over	verb, B1: to tilt something into a sloping position, especially a window	The common meaning of tilting something without making it fall over is missing.
+klassisch:traditional_standard	adjective, B1: relating to classical music rather than popular music	The common sense used for classical music is not covered by either existing entry.
+klatschen:applaud	verb, B2: to gossip about other people's private lives	The common conversational meaning of gossiping is missing.
+knacken:break_with_a_crack	verb, B1: to make a short, dry cracking noise	The common intransitive sound sense, used of joints, wood and similar things, is missing.
+knapp:scarce_insufficient	adverb, B1: slightly less than a stated amount or number	The common numerical meaning 'just under', as in 'knapp zehn Euro', is missing.
+kommentieren:comment_on	verb, B2: to provide spoken commentary on an event as it happens	The common sense of providing live commentary, especially on sports, is missing.
+kratzen:scratch_skin	verb, A2: to scrape or damage a surface with nails or a sharp object	The common meaning of scratching a surface, rather than relieving itching, is missing.
+kritisch:expressing_disapproval	adjective, B1: serious or dangerous, requiring urgent attention	The common meaning used for dangerous situations or a patient's serious condition is missing.
+können:be_able_to	modal, A2: to express that something is possible	The common sense expressing possibility, rather than ability or permission, is missing.
+legen:put_place_down	verb, B1: to produce and lay eggs	The common meaning used when birds and other animals lay eggs is missing.
+letzt:final_last	adjective, A2: most recent or immediately preceding the present	The common temporal meaning used in 'letzte Woche' is missing.
+liberal:open_minded_tolerant	adjective, B2: supporting individual freedom and limited government intervention	The common political and economic sense is missing.
+lieblich:pleasant_charming	adjective, B2: noticeably sweet in taste, especially describing wine	The common wine-label sense describing sweetness is missing.
+link:left_side	adjective, B2: belonging to or supporting the political left	The common political sense used in expressions such as 'linke Parteien' is missing.
+links:on_the_left	adverb, B2: on or toward the political left	The common political use of the adverb is missing.
+lustig:funny_amusing	adjective, A2: cheerful and merry	The common meaning describing cheerful people or a merry atmosphere is missing.
+mal:sometime_once	particle, A2: used to soften a request or make it sound informal	The common softening use in requests such as 'Komm mal her' is missing.
+maximal:at_most	adjective, B1: as large or great as possible	The common adjectival sense meaning the greatest possible degree or amount is missing.
+missbrauchen:abuse_misuse	verb, B2: to sexually abuse someone	Sexual abuse of a person is a common, distinct meaning missing from the entry.
+mitbringen:bring_along	verb, B2: to possess qualities or skills needed for something	The common figurative meaning used with experience, patience, and qualifications is missing.
+mitmachen:participate_join_in	verb, B2: to experience or endure something unpleasant	The common meaning of undergoing difficult experiences is distinct from participating.
+mitnehmen:take_along	verb, B2: to affect someone badly or leave them exhausted	The common sense describing the harmful effects of illness or distress is missing.
+mobil:mobile_portable	adjective, B1: able to move around or travel independently	The everyday sense referring to a person's ability to get around is missing.
+müssen:obligation_must	modal, B1: to express a confident conclusion based on evidence	The common inferential sense, equivalent to English must in a logical conclusion, is missing.
+nachweisen:prove_demonstrate	verb, B2: to detect or establish the presence of something	The common sense of detecting a substance, pathogen, or other presence is missing.
+nah:nearby	adjective, B1: emotionally close to someone	The common emotional sense of 'nah' is missing from this headword.
+nahelegen:suggest_imply	verb, B2: to recommend or urge someone to do something	Recommending a course of action is a common distinct sense not covered by indirect implication.
+negativ:bad_unfavorable	adjective, B1: less than zero	The common numerical sense used for numbers and temperatures below zero is missing.
+nett:kind_nice	adjective, A2: pleasant or appealing, describing a thing, place, or experience	The common sense describing pleasant things or experiences is not covered by kindness toward people.
+niederlassen:settle_live	verb, B2: to sit down in a particular place	The common reflexive sense meaning to sit down is missing.
+nämlich:namely_that_is	adverb, A2: used to give a reason for a preceding statement	The common causal use, as in explaining why someone cannot come, is missing.
+nördlich:northern_direction	adjective, B1: located in the north or belonging to the northern part	The common attributive adjective meaning northern is not covered by the adverb and preposition entries.
+oberflächlich:superficial_shallow	adjective, B2: affecting only the surface and not extending deeply	The common physical sense used for wounds and damage is missing.
+okay:acceptable_fine	interjection, A1: used to express agreement or acceptance	The common standalone response expressing agreement is missing.
+orthodox:conventional_traditional	adjective, B2: relating to the Orthodox Christian churches and their beliefs	The common religious meaning of 'orthodox' is missing.
+positiv:favorable_affirmative	adjective, B1: greater than zero; adjective, B1: indicating that a test detected the condition tested for	The common numerical and test-result meanings are missing.
+praktisch:useful_practical	adjective, B1: involving actual activities or experience rather than theory	The common adjective sense used in practical training or practical experience is missing.
+professionell:professional_skilled	adjective, B1: done as a paid occupation rather than as an amateur	The common occupational sense contrasting professional and amateur activity is missing.
+qualmen:emit_smoke	verb, B2: to smoke tobacco, especially heavily	The common informal sense of smoking tobacco is missing.
+rechts:right_side	adjective, B1: supporting conservative or right-wing political views	The common political meaning of 'rechts' is missing.
+reifen:become_ripe	verb, B2: to mature or develop gradually, especially a person or an idea	The common figurative sense of people or ideas developing toward maturity is missing.
+religiös:religious_faith	adjective, B1: relating to religion or its practices	The existing example and Turkish translation cover personal devotion, not the common relational sense.
+repräsentieren:represent_stand_for	verb, B1: to act or speak on behalf of a person, group, or country	The common sense of representing people or organizations is missing.
+richtig:correct_accurate	adjective, A1: suitable or appropriate for a particular purpose or situation	The common sense of being suitable for a situation is not covered by accuracy or genuineness.
+riechen:perceive_smell	verb, A2: to have or give off a particular smell	The common sense of giving off a smell is missing.
+romanisch:romance_languages	adjective, B2: Romanesque, relating to medieval European architecture characterized by round arches	The common architectural meaning of 'romanisch' is missing.
+ruhig:calm_quiet	adverb, B1: used to encourage someone to do something without hesitation	The common permissive use in expressions such as 'Du kannst ruhig fragen' is missing.
+rühren:stir_mix	verb, B1: to move one's body or a body part	The common bodily-movement sense, especially in 'sich rühren', is missing.
+saufen:drink_alcohol	verb, B1: to drink liquid, especially of animals	The ordinary dictionary sense describing animals drinking is missing.
+schalten:change_gear	verb, B1: to switch a device or circuit to a different operating state	The common electrical and device-switching sense is missing.
+schmecken:taste_flavor	verb, A2: to taste good or be enjoyable to eat	The common meaning of food tasting good, without a stated flavor, is missing.
+sehen:perceive_with_eyes	verb, A1: to meet or spend time with someone	The common interpersonal sense, as in seeing someone tomorrow, is missing.
+sein:to_be	determiner, A1: belonging to him or it; his or its	The basic possessive use of 'sein' is missing.
+seit:since_point_in_time	conjunction, A2: from the time when something happened or began	The common conjunction use introducing a temporal clause is missing.
+selten:rare_infrequent	adverb, A2: seldom; not often	The common frequency-adverb meaning is missing and requires equivalents such as 'seldom' rather than 'rare'.
+sitzen:be_seated	verb, B2: to be in prison serving a sentence	The common informal meaning of serving time in prison is missing.
+so:in_that_way	adverb, B1: approximately, especially before a number or time	The common approximate-quantity meaning, as in 'so zwanzig Leute', is missing.
+sorgen:take_care_of	verb, B1: to ensure that something happens or is provided	The common ensuring or bringing-about sense of sorgen für is missing.
+spekulieren:guess_speculate	verb, B2: to buy and sell investments hoping to profit from price changes	The common financial sense of speculation is missing.
+spielen:play_game	verb, A1: to engage in enjoyable activities, especially as children do	Children's unstructured play is not covered by the existing competitive, rule-based sense.
+spinnen:be_crazy	verb, B2: to make thread by twisting wool or other fibers	The ordinary literal meaning of producing thread is missing.
+sportlich:athletic_sporty	adjective, B1: relating to sports or sporting activities	The common relational meaning used for sporting activities and events is missing.
+spät:late_in_time	adjective, A1: occurring near the end of the day or another period	The common meaning exemplified by late evening is distinct from being later than expected.
+stehen:stand_upright	verb, B1: to be stopped or not running	The common sense used for stopped clocks, machinery, or vehicles is missing.
+stiften:donate_give	verb, B2: to cause or bring about something, such as unrest, confusion, or peace	The common causative sense used with unrest, confusion, and peace is missing.
+still:quiet_silent	adjective, A2: noncarbonated, especially of drinking water	The everyday meaning used when ordering noncarbonated water is missing.
+stopfen:fill_stuff	verb, B1: to repair a hole in fabric by sewing thread across it	The common meaning of darning socks or other clothing is missing.
+stoppen:halt_stop	verb, B2: to measure how long something takes using a stopwatch	The common stopwatch sense, used for timing races and other activities, is missing.
+tatsächlich:actual_real	adverb, A2: actually or really, emphasizing that something is true	The common emphatic use meaning 'actually' or 'really' needs coverage alongside the attributive adjective.
+tragen:carry_hold	verb, B1: to support or bear the weight of something	The common sense used for pillars supporting a roof or structures bearing weight is missing.
+trainieren:practice_exercise	verb, B1: to coach a person or team to improve their sporting performance	The common transitive sense of coaching another person or a team is missing.
+trocken:not_wet	adjective, B2: not sweet, especially of wine	The common meaning describing wine with little residual sugar is missing.
+träumen:dream_while_asleep	verb, B1: to imagine or strongly wish for something desirable	The common sense of dreaming of a desired future or achievement is missing.
+umfassen:include_comprise	verb, B2: to put one's hands or arms around something or someone	The common physical sense of enclosing or gripping with the hands or arms is missing.
+umwerfen:knock_over	verb, B1: to put on a coat or similar garment quickly or loosely	The common clothing sense, as in putting a coat over one's shoulders, is missing.
+unglaublich:incredible_unbelievable	adverb, B1: very or extremely, used to intensify an adjective or adverb	The common intensifier meaning is distinct from the adjective meaning and is missing.
+unterhalten:converse_chat	verb, B2: to maintain something or support someone financially	The common meaning involving maintaining facilities or financially supporting people is missing.
+unterrichten:teach_instruct	verb, B1: to inform someone about something	The common sense of informing someone, as in jemanden über etwas unterrichten, is missing.
+unterstellen:assume_presume	verb, B1: to put something in a sheltered place for storage	The common concrete sense of storing something under cover is missing.
+unterziehen:undergo_experience	verb, B1: to put on a garment underneath another garment	The common separable clothing sense of 'unterziehen' is missing.
+verbrennen:burn_with_fire	verb, B1: to destroy something by fire or use it as fuel	The common transitive sense of burning material or objects is missing.
+verfolgen:pursue_person	verb, B2: to pursue a goal, plan, or interest	The common sense used with goals, plans, and interests is missing.
+verheiraten:marry_someone	verb, B1: to get married, used reflexively	The common reflexive sense of entering a marriage is missing.
+verhängen:impose_penalty	verb, B2: to cover or conceal something with curtains or cloth	The ordinary sense of covering something with hanging fabric is missing.
+verkleiden:dress_up_costume	verb, B2: to cover a surface or structure with another material	The common sense used for covering walls and other surfaces is missing.
+verlassen:leave_depart	verb, B1: to rely on someone or something; adjective, B1: deserted or abandoned	The common reflexive sense 'sich auf jemanden verlassen' and the adjective meaning deserted are missing.
+verlegen:misplace_lose	adjective, B1: embarrassed or self-conscious; verb, B1: to move an appointment or event to another time	The everyday adjective and the common scheduling sense are both missing.
+verlieren:lose_object	verb, A2: to lose a game, competition, or contest	The basic everyday sense opposite to winning is missing.
+vermissen:miss_long_for	verb, B1: to notice that someone or something is missing	The common sense of noticing an absence, without necessarily feeling longing, is missing.
+verpflichten:obligate_commit	verb, B2: to engage or sign someone to work, especially a player or performer	The common sense of engaging someone under contract, especially in sports, is missing.
+versagen:fail_fall_short	verb, B2: to stop working properly, especially a machine or body part	The common malfunction sense, used of brakes, equipment, or organs, is missing.
+versetzen:move_shift	verb, B1: to promote a pupil to the next school grade	The common school sense of advancing to the next grade is not covered by physical relocation.
+verständlich:comprehensible	adjective, B1: understandable or reasonable given the circumstances	The common sense describing understandable feelings, wishes, or reactions is missing.
+versäumen:miss_scheduled_activity	verb, B2: to neglect to do something or miss an opportunity	The common sense of failing to act or make use of an opportunity is not covered by absence from an activity.
+voll:full_not_empty	adjective, B2: drunk from alcohol, in informal usage	The common informal sense meaning drunk is missing.
+vorbeigehen:pass_by	verb, B1: to pass or come to an end, of time or a temporary situation	The common temporal sense, used for time passing or a temporary situation ending, is missing.
+vorübergehen:pass_by	verb, B1: to pass or come to an end, especially a period or unpleasant state	The common sense used for passing time, pain, or difficulties is missing.
+was:what_question	pronoun, A2: something (informal)	The common informal use meaning 'something', as in 'Ich muss dir was sagen', is missing.
+wehen:blow_wind	verb, B1: to flutter or wave in the wind	The common sense used of flags and other things moving in the wind is missing.
+wenigstens:at_least_minimum	adverb, B1: at least; introducing a consolation or positive aspect despite a disappointment	The common consolatory sense, as in 'Wenigstens regnet es nicht', is missing.
+westlich:west_of	adjective, B1: in or belonging to the west	The common adjectival meaning 'western' is missing.
+weswegen:why_reason	adverb, B2: for which reason; introducing a consequence	The common relative use introducing a consequence is missing.
+widersprechen:contradict_disagree	verb, B1: to be inconsistent with a fact, statement, or rule	The common meaning of facts or actions contradicting something is missing.
+wiedergeben:repeat_or_recount	verb, B1: to play back recorded sound or video	The common media-playback sense is not covered by recounting events or portraying something.
+wiegen:weigh	verb, A2: to have a particular weight	Despite the broad internal gloss, the current definition and example cover measuring weight, not having it.
+willkommen:welcome_greeting	adjective, A2: gladly received or accepted	The common adjective describing an appreciated visitor, offer, or contribution is missing.
+wohl:probably_presumably	adjective, A2: feeling comfortable or well	The common predicative meaning expressing comfort or well-being is missing.
+worauf:on_what_question	adverb, A2: asking what someone is waiting for or looking forward to	The common nonspatial use with verbs such as warten and sich freuen is missing.
+wovor:what_of_which	adverb, B1: asking what someone fears or is protected from	The common nonspatial use concerning fear or protection is missing.
+während:during_while	conjunction, A2: while another action or event is happening	The common temporal conjunction sense is missing; the existing conjunction entry expresses contrast.
+wörtlich:literal_exact_words	adjective, B2: understood in its direct meaning rather than figuratively	The common literal-versus-figurative sense is distinct from reproducing someone's exact words.
+zentral:central_location	adjective, B2: main or especially important	The common figurative meaning found in expressions such as 'eine zentrale Rolle' is missing.
+ziehen:pull_drag	verb, A2: to draw a line or mark on a surface	The common sense used in expressions such as 'eine Linie ziehen' is missing.
+zu:too_excessively	particle, A1: marker used before an infinitive	The basic grammatical use of 'zu' before an infinitive is missing.
+zugehen:approach_someone	verb, B2: to reach someone or be received, especially a letter or document	The common meaning used for receiving letters, notices, and documents is missing.
+zukünftig:future_upcoming	adverb, A2: in the future; from now on	The common adverbial meaning, as in statements about what will happen from now on, is missing.
+zunehmend:increasing	adverb, B1: increasingly; to an ever greater degree	The common adverbial meaning 'increasingly' is missing.
+zurückblicken:look_back_retrospect	verb, B1: to turn one's gaze backward	The common literal meaning of looking behind oneself is missing.
+zusammenbrechen:collapse_fall_down	verb, B2: to break down emotionally and become unable to cope	The common emotional-breakdown sense is not covered by physically falling down.
+zuschlagen:hit_strike	verb, B2: to seize an opportunity or buy something eagerly	The common sense of taking an opportunity, especially snapping up a bargain, is missing.
+zwischenzeitlich:interim_temporary	adverb, B2: in the meantime; during the intervening period	The common temporal meaning is missing and is distinct from the temporary adjective sense.
+Ästhetik:philosophy_of_beauty	noun, B2: the beauty or visual appeal of something	The common sense describing something's visual appeal is missing.
+Überfall:robbery_attack	noun, B2: a sudden violent attack without necessarily intending theft	The common meaning of a sudden attack is missing because the existing sense explicitly requires theft.
+Überraschung:surprise_event	noun, A2: the feeling caused by something unexpected	The common emotional sense, distinct from an unexpected event, is missing.
+Übersetzung:translation_text	noun, A2: the act of translating from one language into another	The common process sense is missing from the entry restricted to a translated text.
+Überwindung:self_overcoming	noun, B2: the act of overcoming an obstacle, difficulty, or fear	The common sense of overcoming difficulties is distinct from forcing oneself to act despite reluctance.
+Übung:practice_exercise	noun, A2: repeated practice to develop a skill	The common uncountable practice sense is missing from the entry for an individual task.
+ökonomisch:economic_efficient	adjective, B2: relating to the economy	The common economic sense needs a separate entry with its own example and equivalents.
+östlich:eastern_direction	adjective, A2: situated in the east or facing east	The common adjective sense, as in an eastern border, is missing from the adverb-only entry.
+über:above_over	preposition, A2: during or throughout a period of time	The common temporal sense, as in 'über den Winter', is missing.
+überarbeiten:revise_edit	verb, B2: to exhaust oneself by working too much	The common reflexive sense 'sich überarbeiten' is missing.
+übergeben:hand_over_give	verb, B1: to vomit, used reflexively as sich übergeben	The common everyday reflexive sense meaning to vomit is missing.
+überlegen:think_consider	adjective, B2: superior to someone or something	The common adjective meaning superior is missing.
+übersehen:fail_to_notice	verb, B2: to deliberately ignore a fault or mistake	Deliberately overlooking a fault is a common meaning distinct from failing to notice it.
+übertragen:broadcast	verb, B1: to pass a disease or germ to another person	Transmission of infections is a common everyday meaning not covered by the existing senses.
+übertreiben:exaggerate	verb, B1: to do something too much or take it too far	Doing something excessively is a common meaning distinct from exaggerating a description.
+überwinden:overcome_obstacle	verb, B2: to bring oneself to do something despite reluctance or fear	The common reflexive meaning 'sich überwinden' is distinct from overcoming an external difficulty.

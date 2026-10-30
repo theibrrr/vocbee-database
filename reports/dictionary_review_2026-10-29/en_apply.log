@@ -1,0 +1,40 @@
+Uygulandı: 3247, zaten aynıydı: 11, kontrolden geçemedi: 38, anlam bulunamadı: 0
+  - slate:scheduled [pos]: a verb definition must start with 'to' (e.g. 'to direct the work of a group', not 'direct the work of a group')
+  - afternoon:time_of_day [example]: example must not contain other words built from 'afternoon' (found: after); the sentence is shown with 'afternoon' blanked out
+  - bat:sports_bat [example]: example must contain the word 'bat' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - bomber:aircraft [example]: example must not contain other words built from 'bomber' (found: bombs); the sentence is shown with 'bomber' blanked out
+  - colon:large_intestine [example]: example must not contain other words built from 'colon' (found: colonoscopy); the sentence is shown with 'colon' blanked out
+  - county:administrative_region [definition]: definition must not use words from the same word family as 'county' (found: country); it is shown as a hint before the word is found
+  - eighty:number_80 [example]: example must not contain other words built from 'eighty' (found: eight); the sentence is shown with 'eighty' blanked out
+  - essayist:essay_writer [example]: example must not contain other words built from 'essayist' (found: essays); the sentence is shown with 'essayist' blanked out
+  - euro:currency_unit [definition]: definition must not use words from the same word family as 'euro' (found: european); it is shown as a hint before the word is found
+  - fourth:one_of_four_parts [example]: example must not contain other words built from 'fourth' (found: four); the sentence is shown with 'fourth' blanked out
+  - hairdryer:hair_drying_device [example]: example must not contain other words built from 'hairdryer' (found: hair); the sentence is shown with 'hairdryer' blanked out
+  - handball:handball_violation [definition]: definition must not use words from the same word family as 'handball' (found: hand); it is shown as a hint before the word is found
+  - heath:open_heathland [example]: example must contain the word 'heath' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - hiphop:subculture [example]: example must contain the word 'hiphop' (an inflected form is fine)
+  - juicy:full_of_juice [example]: example must not contain other words built from 'juicy' (found: juice); the sentence is shown with 'juicy' blanked out
+  - juvenile:young_person [example]: example has 13 words; it must have 5-12 words
+  - lest:in_order_to_avoid [translation_tr]: translation contains characters outside the Turkish alphabet
+  - locker:storage_locker [definition]: definition must not use words from the same word family as 'locker' (found: locked); it is shown as a hint before the word is found
+  - male:male_sex [example]: example must not contain other words built from 'male' (found: female); the sentence is shown with 'male' blanked out
+  - necklace:jewellery_worn_on_neck [example]: example must not contain other words built from 'necklace' (found: neck); the sentence is shown with 'necklace' blanked out
+  - needy:lacking_money [definition]: definition must not use words from the same word family as 'needy' (found: needing); it is shown as a hint before the word is found
+  - northwest:coming_from_direction [example]: example must not contain other words built from 'northwest' (found: north); the sentence is shown with 'northwest' blanked out
+  - pianist:piano_player [example]: example must not contain other words built from 'pianist' (found: piano); the sentence is shown with 'pianist' blanked out
+  - port:wine [definition]: definition must not use words from the same word family as 'port' (found: portugal); it is shown as a hint before the word is found
+  - rainbow:arc_in_sky [example]: example must not contain other words built from 'rainbow' (found: rain); the sentence is shown with 'rainbow' blanked out
+  - raincoat:waterproof_coat [example]: example must not contain other words built from 'raincoat' (found: rain); the sentence is shown with 'raincoat' blanked out
+  - schoolmate:fellow_schoolmate [example]: example must not contain other words built from 'schoolmate' (found: school); the sentence is shown with 'schoolmate' blanked out
+  - seafood:seafood_as_food [translation_fr]: translation is longer than 4 words; give a short dictionary-style equivalent
+  - seventeen:number_17 [example]: example must not contain other words built from 'seventeen' (found: seven); the sentence is shown with 'seventeen' blanked out
+  - seventy:number_70 [example]: example must not contain other words built from 'seventy' (found: seven); the sentence is shown with 'seventy' blanked out
+  - shark:large_fish [definition]: definition must not use words from the same word family as 'shark' (found: sharp); it is shown as a hint before the word is found
+  - tablecloth:cloth_for_table [example]: example must not contain other words built from 'tablecloth' (found: table); the sentence is shown with 'tablecloth' blanked out
+  - to:infinitive_marker [translation_es]: translation contains characters outside the Spanish alphabet
+  - to:infinitive_marker [translation_fr]: translation contains characters outside the French alphabet
+  - trans:gender_identity [example]: example must not contain other words built from 'trans' (found: transition); the sentence is shown with 'trans' blanked out
+  - twice:double_amount [example]: example has 13 words; it must have 5-12 words
+  - villager:person_in_village [example]: example must not contain other words built from 'villager' (found: village); the sentence is shown with 'villager' blanked out
+  - wornout:extremely_tired [example]: example must contain the word 'wornout' (an inflected form is fine)
+Sonraki adım: python -m wabeely export

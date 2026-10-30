@@ -1,0 +1,53 @@
+Uygulandı: 2955, zaten aynıydı: 7, kontrolden geçemedi: 72, anlam bulunamadı: 0
+  - Abteilungsleiter:department_head [example]: example must not contain other words built from 'Abteilungsleiter' (found: abteilung); the sentence is shown with 'Abteilungsleiter' blanked out
+  - Alpha:first_letter [example]: example must not contain other words built from 'Alpha' (found: alphabet); the sentence is shown with 'Alpha' blanked out
+  - Brite:british_person [example]: example must not contain other words built from 'Brite' (found: britisches); the sentence is shown with 'Brite' blanked out
+  - Bushaltestelle:bus_stop [definition]: definition must not use words from the same word family as 'Bushaltestelle' (found: stelle); it is shown as a hint before the word is found
+  - Dreieck:triangle_shape [example]: example must not contain other words built from 'Dreieck' (found: drei); the sentence is shown with 'Dreieck' blanked out
+  - Drittel:one_third [example]: example must not contain other words built from 'Drittel' (found: dritt); the sentence is shown with 'Drittel' blanked out
+  - Eiche:oak_tree [example]: example must not contain other words built from 'Eiche' (found: eicheln); the sentence is shown with 'Eiche' blanked out
+  - Europäer:european_person [example]: example must not contain other words built from 'Europäer' (found: euro); the sentence is shown with 'Europäer' blanked out
+  - Farbton:shade_of_color [example]: example must not contain other words built from 'Farbton' (found: farbe); the sentence is shown with 'Farbton' blanked out
+  - Fleischer:butcher_tradesman [example]: example must not contain other words built from 'Fleischer' (found: fleisch); the sentence is shown with 'Fleischer' blanked out
+  - Fragezeichen:question_mark [example]: example must not contain other words built from 'Fragezeichen' (found: frage); the sentence is shown with 'Fragezeichen' blanked out
+  - Fünftel:one_fifth_fraction [example]: example must not contain other words built from 'Fünftel' (found: fünf); the sentence is shown with 'Fünftel' blanked out
+  - Grabstein:tombstone [definition]: definition must not use words from the same word family as 'Grabstein' (found: stein); it is shown as a hint before the word is found
+  - Großvater:grandfather [definition]: definition must not use words from the same word family as 'Großvater' (found: vater); it is shown as a hint before the word is found
+  - Hinterkopf:back_of_head [translation_es]: translation is longer than 4 words; give a short dictionary-style equivalent
+  - Kartenspiel:card_game [example]: example must not contain other words built from 'Kartenspiel' (found: karten); the sentence is shown with 'Kartenspiel' blanked out
+  - Kopfsalat:lettuce_vegetable [example]: example must not contain other words built from 'Kopfsalat' (found: salat); the sentence is shown with 'Kopfsalat' blanked out
+  - Mitgefühl:compassion_sympathy [definition]: definition must not use words from the same word family as 'Mitgefühl' (found: gefühl); it is shown as a hint before the word is found
+  - Nachfolger:successor_person [example]: example must not contain other words built from 'Nachfolger' (found: nach); the sentence is shown with 'Nachfolger' blanked out
+  - Nachtigall:nightingale_bird [example]: example must not contain other words built from 'Nachtigall' (found: nachts); the sentence is shown with 'Nachtigall' blanked out
+  - Niere:body_organ_kidney [example]: example must not contain other words built from 'Niere' (found: funktionieren); the sentence is shown with 'Niere' blanked out
+  - Postkarte:postcard_card [definition]: definition must not use words from the same word family as 'Postkarte' (found: karte); it is shown as a hint before the word is found
+  - Sitzplatz:seat_place_to_sit [definition]: definition must not use words from the same word family as 'Sitzplatz' (found: platz); it is shown as a hint before the word is found
+  - Unterwäsche:underwear [definition]: definition must not use words from the same word family as 'Unterwäsche' (found: unter); it is shown as a hint before the word is found
+  - Viertel:quarter_fraction [example]: example must not contain other words built from 'Viertel' (found: viert); the sentence is shown with 'Viertel' blanked out
+  - Visitenkarte:business_card [definition]: definition must not use words from the same word family as 'Visitenkarte' (found: karte); it is shown as a hint before the word is found
+  - Wasserkocher:electric_kettle [example]: example must not contain other words built from 'Wasserkocher' (found: wasser); the sentence is shown with 'Wasserkocher' blanked out
+  - Windmühle:windmill_structure [example]: example must not contain other words built from 'Windmühle' (found: wind); the sentence is shown with 'Windmühle' blanked out
+  - Zehntel:one_tenth_fraction [example]: example must not contain other words built from 'Zehntel' (found: zehn); the sentence is shown with 'Zehntel' blanked out
+  - alleinstehend:standing_alone [example]: example must not contain other words built from 'alleinstehend' (found: allen); the sentence is shown with 'alleinstehend' blanked out
+  - allesamt:all_of_them [definition]: definition must not use words from the same word family as 'allesamt' (found: alle); it is shown as a hint before the word is found
+  - ausrichten:align_position [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - beneiden:envy_someone [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - dadurch:through_that_thing [definition]: definition must not use words from the same word family as 'dadurch' (found: durch); it is shown as a hint before the word is found
+  - dastehen:stand_in_place [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - dreihundert:number_three_hundred [example]: example must not contain other words built from 'dreihundert' (found: hundert); the sentence is shown with 'dreihundert' blanked out
+  - dreimal:three_times [example]: example must not contain other words built from 'dreimal' (found: drei); the sentence is shown with 'dreimal' blanked out
+  - dreitausend:number_three_thousand [example]: example must not contain other words built from 'dreitausend' (found: tausend); the sentence is shown with 'dreitausend' blanked out
+  - dunkelbraun:dark_brown_color [example]: example must not contain other words built from 'dunkelbraun' (found: dunkel); the sentence is shown with 'dunkelbraun' blanked out
+  - eins:number_one [example]: example must not contain other words built from 'eins' (found: kleinste); the sentence is shown with 'eins' blanked out
+  - einschlagen:hit_strike [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - erfahren:experience_undergo [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - festnehmen:arrest_detain [definition]: definition must not contain the word 'festnehmen' or any form of it
+  - fünfmal:five_times [example]: example must not contain other words built from 'fünfmal' (found: fünf); the sentence is shown with 'fünfmal' blanked out
+  - fünfundzwanzig:number_twenty_five [example]: example must not contain other words built from 'fünfundzwanzig' (found: fünf); the sentence is shown with 'fünfundzwanzig' blanked out
+  - fünfzehn:number_fifteen [example]: example must not contain other words built from 'fünfzehn' (found: fünf); the sentence is shown with 'fünfzehn' blanked out
+  - impfen:vaccinate [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - knacken:break_with_a_crack [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - mitbekommen:receive_get [definition]: a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)
+  - nachträglich:subsequent_later [definition]: definition must not use words from the same word family as 'nachträglich' (found: nach); it is shown as a hint before the word is found
+  … 22 tane daha (manual_fixes tablosunda)
+Sonraki adım: python -m wabeely export

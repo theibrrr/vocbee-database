@@ -1,0 +1,33 @@
+Uygulandı: 2777, zaten aynıydı: 5, kontrolden geçemedi: 31, anlam bulunamadı: 0
+  - abandonar:leave_person_or_place [example]: example has 1 words; it must have 5-12 words; example must contain the word 'abandonar' (an inflected form is fine)
+  - argelino:algerian_nationality [example]: example must not contain other words built from 'argelino' (found: argel); the sentence is shown with 'argelino' blanked out
+  - boliviano:currency_bolivia [example]: example must not contain other words built from 'boliviano' (found: bolivia); the sentence is shown with 'boliviano' blanked out
+  - café:cafe_place [translation_en]: translation contains characters outside the English alphabet
+  - campanario:bell_tower [example]: example must not contain other words built from 'campanario' (found: campanas); the sentence is shown with 'campanario' blanked out
+  - canadiense:from_canada [example]: example must not contain other words built from 'canadiense' (found: canadá); the sentence is shown with 'canadiense' blanked out
+  - carne de vaca:beef_meat [example]: example must not contain other words built from 'carne de vaca' (found: carnicería); the sentence is shown with 'carne de vaca' blanked out
+  - carnívoro:meat_eating [example]: example must not contain other words built from 'carnívoro' (found: carne); the sentence is shown with 'carnívoro' blanked out
+  - cerezo:cherry_tree [example]: example must contain the word 'cerezo' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - conde:noble_title [example]: example must contain the word 'conde' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - consejero:council_member [example]: example must not contain other words built from 'consejero' (found: consejo); the sentence is shown with 'consejero' blanked out
+  - dolor de cabeza:headache_pain [definition]: definition must not use words from the same word family as 'dolor de cabeza' (found: cabeza); it is shown as a hint before the word is found
+  - duque:noble_title [example]: example must not contain other words built from 'duque' (found: duquesa); the sentence is shown with 'duque' blanked out
+  - electo:elected_designate [example]: example must not contain other words built from 'electo' (found: electoral); the sentence is shown with 'electo' blanked out
+  - español:spanish_language [example]: example must not contain other words built from 'español' (found: españa); the sentence is shown with 'español' blanked out
+  - guatemalteco:from_guatemala [example]: example must not contain other words built from 'guatemalteco' (found: guatemala); the sentence is shown with 'guatemalteco' blanked out
+  - manzano:apple_tree [example]: example must contain the word 'manzano' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - naranjo:orange_tree [example]: example must contain the word 'naranjo' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - ochocientos:number_eight_hundred [example]: example must not contain other words built from 'ochocientos' (found: ocho); the sentence is shown with 'ochocientos' blanked out
+  - parar:stand_up [example]: example must contain the word 'parar' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - pianista:piano_player [example]: example must not contain other words built from 'pianista' (found: piano); the sentence is shown with 'pianista' blanked out
+  - pluma:feather_bird [example]: example must not contain other words built from 'pluma' (found: plumaje); the sentence is shown with 'pluma' blanked out
+  - rosal:rose_plant [example]: example must not contain other words built from 'rosal' (found: rosas); the sentence is shown with 'rosal' blanked out
+  - se:indirect_object_pronoun [translation_de]: translation contains characters outside the German alphabet
+  - serrar:cut_with_saw [example]: example must contain the word 'serrar' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - sevillano:from_seville [example]: example must not contain other words built from 'sevillano' (found: sevilla); the sentence is shown with 'sevillano' blanked out
+  - sobrevivir:stay_alive [definition]: a verb definition must start with an infinitive (first word ending in -ar / -er / -ir / -ír / -arse / -erse / -irse)
+  - suspender:fail_exam [definition]: a verb definition must start with an infinitive (first word ending in -ar / -er / -ir / -ír / -arse / -erse / -irse)
+  - trescientos:number_three_hundred [example]: example must not contain other words built from 'trescientos' (found: tres); the sentence is shown with 'trescientos' blanked out
+  - uno:number_one [example]: example must contain the word 'uno' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - viola:viola_instrument [example]: example must not contain other words built from 'viola' (found: violines); the sentence is shown with 'viola' blanked out
+Sonraki adım: python -m wabeely export

@@ -26,3 +26,13 @@ Luna v1 sonuçları "yardımcı editörün notları" olarak Sol'a verildi; Sol h
 - Bilinen hatalar: 5/7 (uno, muhacir, protestation, artı notlardan radyum ve meta). escritorio'yu "ofis anlamı bölgesel olarak var" diye reddetti (savunulabilir); porte bu kez önerilmedi.
 - Sol v2'nin kendi 61 önerisi: kabaca ~%80 doğru, ~%13 zevk, ~%5 yanlış (v1'le aynı düzey). Yeni doğru bulgular: mask seviyesi B2 → A2, tür "canlı türü" eksik, mubah / zapt etmek başlık düzeltmesi (headword alanı), holländisch ve ungünstig boşluk testi.
 - Tam inceleme tahmini (63 bin anlam): Luna flex ~$3,5 + Sol v2 flex ~$43 (standart ~$86). Öneri sayısı ~19 bin, eksik anlam önerisi ~3 bin.
+
+## Tam koşu (2026-10-29/30)
+
+- Luna v1 flex $2,44 + Sol v2 flex $43,21 = $45,65 (2.559 parti, hata yok). Azure toplam ~$108 / $200.
+- Sol: Luna notlarının 6.076'sını kabul, 5.528'ini ret.
+- `apply-fixes` (`reports/dictionary_review_2026-10-29/<t>_apply.jsonl`, source `sol_dictionary_review`): **14.944 uygulandı** — örnek 6.135, çeviri 5.356, tanım 3.000, tür 290, seviye 119, oyun dışı 29, cinsiyet 15. Kontrolden geçemeyen 296 (çoğu örnek), uygulanmadı.
+- Bekleyen (`<t>_hold.jsonl`, Claude kararı): anlam silme 560 (TR 282, aralarında bilinçli dilbilgisi girdileri: -den beri, -e kadar), başlık 128 (TR 120).
+- Eksik anlam önerisi 4.006 (A1 200, A2 645, B1 1.611, B2 1.550).
+- Export: bulmaca atlanan 0, ama 243 bulmacada (%1,3) bir kelime artık oyun dışı (102) ya da seviyesi değişti (144). Ana dil v3 metinlerinin ~39 bini eskimiş sayıldı (kaynak değişti); v4 hepsini yeniden yazacak.
+- Yedekler: `build/pipeline_*.backup_before_dict_review_2026-10-29.db`, `build/content_before_dict_review_2026-10-29.db`.

@@ -1,0 +1,53 @@
+Uygulandı: 2428, zaten aynıydı: 7, kontrolden geçemedi: 52, anlam bulunamadı: 0
+  - aide:person_assistant [example]: example has 13 words; it must have 5-12 words
+  - appendice:body_part_appendix [example]: example must not contain other words built from 'appendice' (found: appendicite); the sentence is shown with 'appendice' blanked out
+  - asymétrique:lacking_symmetry [example]: example has 13 words; it must have 5-12 words
+  - audition:hearing_ability [example]: example must not contain other words built from 'audition' (found: auditif); the sentence is shown with 'audition' blanked out
+  - badminton:sport_racket_game [definition]: definition has 16 words; it must be at most 15 words
+  - baseball:sport_baseball [example]: example must not contain other words built from 'baseball' (found: base); the sentence is shown with 'baseball' blanked out
+  - cartographie:map_making [example]: example must not contain other words built from 'cartographie' (found: carte); the sentence is shown with 'cartographie' blanked out
+  - cent:number_hundred [example]: example must not contain other words built from 'cent' (found: centimes); the sentence is shown with 'cent' blanked out
+  - centenaire:centenarian_person [example]: example must not contain other words built from 'centenaire' (found: cent); the sentence is shown with 'centenaire' blanked out
+  - cinquantaine:about_fifty [example]: example must not contain other words built from 'cinquantaine' (found: cinquante); the sentence is shown with 'cinquantaine' blanked out
+  - cinquantaine:age_fifties [example]: example must not contain other words built from 'cinquantaine' (found: cinquante); the sentence is shown with 'cinquantaine' blanked out
+  - curieusement:strangely [example]: example has 13 words; it must have 5-12 words
+  - dentifrice:toothpaste [example]: example must not contain other words built from 'dentifrice' (found: dents); the sentence is shown with 'dentifrice' blanked out
+  - désespérer:lose_hope [definition]: a verb definition must start with an infinitive (first word ending in -er / -ir / -re / -oir / -ïr)
+  - est:east_direction [example]: example has 13 words; it must have 5-12 words
+  - exaspérer:worsen_intensify [example]: example must contain the word 'exaspérer' (an inflected form is fine)
+  - fiancé:engaged_man [translation_en]: translation contains characters outside the English alphabet
+  - galicien:galician_language [example]: example must not contain other words built from 'galicien' (found: galice); the sentence is shown with 'galicien' blanked out
+  - huitième:eighth_fraction [example]: example must not contain other words built from 'huitième' (found: huit); the sentence is shown with 'huitième' blanked out
+  - interdire:forbid_prohibit [definition]: a verb definition must start with an infinitive (first word ending in -er / -ir / -re / -oir / -ïr)
+  - jour ouvrable:working_day [definition]: definition must not use words from the same word family as 'jour ouvrable' (found: jour); it is shown as a hint before the word is found
+  - lisse:smooth_surface [example]: example must not contain other words built from 'lisse' (found: glisse); the sentence is shown with 'lisse' blanked out
+  - luxembourgeois:from_luxembourg [example]: example must not contain other words built from 'luxembourgeois' (found: luxembourg); the sentence is shown with 'luxembourgeois' blanked out
+  - magie:conjuring_tricks [example]: example must not contain other words built from 'magie' (found: magicien); the sentence is shown with 'magie' blanked out
+  - majuscule:capital_letter [definition]: definition has 16 words; it must be at most 15 words
+  - mal de dents:toothache [example]: example must not contain other words built from 'mal de dents' (found: dentiste); the sentence is shown with 'mal de dents' blanked out
+  - milliard:number_billion [example]: example must not contain other words built from 'milliard' (found: mille); the sentence is shown with 'milliard' blanked out
+  - milliardaire:rich_person_billionaire [example]: example must not contain other words built from 'milliardaire' (found: milliards); the sentence is shown with 'milliardaire' blanked out
+  - million:number_million [example]: example must not contain other words built from 'million' (found: mille); the sentence is shown with 'million' blanked out
+  - millionnaire:rich_person [example]: example must not contain other words built from 'millionnaire' (found: millions); the sentence is shown with 'millionnaire' blanked out
+  - mine:pencil_lead [example]: example must contain the word 'mine' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - mon:possessive_my [example]: example must contain the word 'mon' only once (found 2 times); the sentence is shown with every form of it blanked out
+  - mongol:mongolian_people [definition]: definition has 16 words; it must be at most 15 words
+  - mœurs:moral_standards [definition]: definition has 16 words; it must be at most 15 words
+  - pianiste:piano_player [example]: example must not contain other words built from 'pianiste' (found: piano); the sentence is shown with 'pianiste' blanked out
+  - poire:fruit_pear [example]: example must not contain other words built from 'poire' (found: poirier); the sentence is shown with 'poire' blanked out
+  - pomme:apple_fruit [example]: example must not contain other words built from 'pomme' (found: pommier); the sentence is shown with 'pomme' blanked out
+  - posséder:master_skill [definition]: a verb definition must start with an infinitive (first word ending in -er / -ir / -re / -oir / -ïr)
+  - préservatif:condom [definition]: definition has 16 words; it must be at most 15 words
+  - pétrolier:oil_tanker_ship [example]: example must not contain other words built from 'pétrolier' (found: pétrole); the sentence is shown with 'pétrolier' blanked out
+  - quarantaine:about_forty [example]: example has 13 words; it must have 5-12 words; example must not contain other words built from 'quarantaine' (found: quarante); the sentence is shown with 'quarantaine' blanked out
+  - sous-vêtement:underwear [definition]: definition must not use words from the same word family as 'sous-vêtement' (found: sous); it is shown as a hint before the word is found
+  - supermarché:supermarket_store [definition]: definition has 17 words; it must be at most 15 words
+  - tunisien:tunisian_origin [example]: example must not contain other words built from 'tunisien' (found: tunis); the sentence is shown with 'tunisien' blanked out
+  - ukrainien:ukrainian_language [example]: example must not contain other words built from 'ukrainien' (found: ukraine); the sentence is shown with 'ukrainien' blanked out
+  - vinaigre:vinegar_condiment [example]: example must not contain other words built from 'vinaigre' (found: vinaigrette); the sentence is shown with 'vinaigre' blanked out
+  - vingtième:ordinal_twentieth [example]: example must not contain other words built from 'vingtième' (found: vingt); the sentence is shown with 'vingtième' blanked out
+  - violoniste:violin_player [example]: example must not contain other words built from 'violoniste' (found: violon); the sentence is shown with 'violoniste' blanked out
+  - vivre:be_alive [definition]: a verb definition must start with an infinitive (first word ending in -er / -ir / -re / -oir / -ïr)
+  - écarter:exclude_eliminate [definition]: a verb definition must start with an infinitive (first word ending in -er / -ir / -re / -oir / -ïr)
+  … 2 tane daha (manual_fixes tablosunda)
+Sonraki adım: python -m wabeely export

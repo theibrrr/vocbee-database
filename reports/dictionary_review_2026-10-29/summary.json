@@ -1,0 +1,131 @@
+{
+ "de": {
+  "senses": 11592,
+  "batches_done": 469,
+  "batches": 469,
+  "apply": 3034,
+  "hold": 74,
+  "missing_sense": 623,
+  "notes_accepted": 1203,
+  "notes_rejected": 1032,
+  "fields": {
+   "example": 1128,
+   "translation_tr": 430,
+   "missing_sense": 623,
+   "translation_es": 172,
+   "definition": 770,
+   "translation_fr": 188,
+   "drop_sense": 72,
+   "translation_en": 217,
+   "cefr": 32,
+   "gender": 2,
+   "pos": 87,
+   "game_eligible": 8,
+   "headword": 2
+  },
+  "skipped": {}
+ },
+ "en": {
+  "senses": 13567,
+  "batches_done": 555,
+  "batches": 555,
+  "apply": 3296,
+  "hold": 71,
+  "missing_sense": 1078,
+  "notes_accepted": 1484,
+  "notes_rejected": 1474,
+  "fields": {
+   "translation_tr": 573,
+   "example": 1107,
+   "translation_de": 343,
+   "translation_es": 280,
+   "drop_sense": 66,
+   "pos": 32,
+   "translation_fr": 338,
+   "missing_sense": 1078,
+   "definition": 579,
+   "cefr": 38,
+   "headword": 5,
+   "game_eligible": 6
+  },
+  "skipped": {}
+ },
+ "es": {
+  "senses": 13178,
+  "batches_done": 536,
+  "batches": 536,
+  "apply": 2813,
+  "hold": 68,
+  "missing_sense": 821,
+  "notes_accepted": 1123,
+  "notes_rejected": 1031,
+  "fields": {
+   "missing_sense": 821,
+   "example": 1365,
+   "definition": 470,
+   "translation_tr": 254,
+   "translation_en": 209,
+   "translation_de": 262,
+   "translation_fr": 185,
+   "drop_sense": 68,
+   "pos": 51,
+   "cefr": 9,
+   "gender": 5,
+   "game_eligible": 3
+  },
+  "skipped": {}
+ },
+ "fr": {
+  "senses": 12324,
+  "batches_done": 501,
+  "batches": 501,
+  "apply": 2487,
+  "hold": 73,
+  "missing_sense": 893,
+  "notes_accepted": 1042,
+  "notes_rejected": 926,
+  "fields": {
+   "missing_sense": 894,
+   "drop_sense": 72,
+   "definition": 486,
+   "example": 1159,
+   "translation_tr": 261,
+   "translation_es": 145,
+   "translation_de": 209,
+   "translation_en": 176,
+   "pos": 19,
+   "gender": 8,
+   "cefr": 20,
+   "headword": 1,
+   "game_eligible": 4
+  },
+  "skipped": {
+   "unknown key": 1
+  }
+ },
+ "tr": {
+  "senses": 12265,
+  "batches_done": 498,
+  "batches": 498,
+  "apply": 3651,
+  "hold": 402,
+  "missing_sense": 591,
+  "notes_accepted": 1224,
+  "notes_rejected": 1067,
+  "fields": {
+   "drop_sense": 282,
+   "example": 1596,
+   "definition": 752,
+   "missing_sense": 591,
+   "translation_fr": 273,
+   "pos": 102,
+   "translation_es": 251,
+   "headword": 120,
+   "translation_en": 315,
+   "translation_de": 334,
+   "cefr": 20,
+   "game_eligible": 8
+  },
+  "skipped": {}
+ }
+}
