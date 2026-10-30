@@ -80,8 +80,10 @@ bas:low_height_or_position	adjective, A2: low in amount, degree, or intensity	Th
 berceau:baby_cradle	noun, B2: the place where something originated or first developed	The common figurative sense referring to the birthplace of a civilization or movement is missing.
 bidon:liquid_container	adjective, B1: fake, bogus, or not genuine	The common informal adjective used for false excuses, stories, or claims is missing.
 bilan:assessment_summary	noun, B2: the total number of people killed or injured in an accident or disaster	The common news sense meaning a casualty toll is distinct from an assessment or financial statement.
-bio:organic_food	adjective, B1: organic; noun, A2: biology, especially as a school subject	The common adjective meaning organic and the informal noun meaning biology are missing.
-blanchir:make_white	verb, B2: to blanch food briefly in boiling water; verb, B2: to conceal the illegal origin of money	The common cooking and money-laundering senses are both missing.
+bio:organic_food	adjective, B1: organic	The common adjective meaning organic and the informal noun meaning biology are missing.
+bio:organic_food	noun, A2: biology, especially as a school subject	The common adjective meaning organic and the informal noun meaning biology are missing.
+blanchir:make_white	verb, B2: to blanch food briefly in boiling water	The common cooking and money-laundering senses are both missing.
+blanchir:make_white	verb, B2: to conceal the illegal origin of money	The common cooking and money-laundering senses are both missing.
 blé:wheat_grain	noun, B2: money (informal)	The common informal meaning 'money' is missing.
 bonjour:greeting_hello	interjection, A1: a greeting used when meeting someone during the day	The main everyday use as a greeting interjection is missing.
 bonus:extra_advantage	noun, B1: an extra payment added to regular pay	The common monetary sense of an additional payment is missing.
@@ -164,7 +166,8 @@ commerçant:shopkeeper	adjective, B1: having many shops or much retail activity	
 commission:committee_body	noun, B2: money paid to someone for making a sale or providing a service	The common financial sense of a commission payment is missing.
 communiquer:share_information	verb, B2: to be connected by a passage or opening	The common sense describing connected rooms or spaces is missing.
 communiste:communist_person	adjective, B1: relating to communism or supporting it	The common adjective sense used for parties, ideas, and governments is missing.
-complexe:complicated	noun, B2: a group of related buildings; noun, B2: a feeling of inferiority or insecurity	Both the building-group sense and the everyday psychological noun sense are missing.
+complexe:complicated	noun, B2: a group of related buildings	Both the building-group sense and the everyday psychological noun sense are missing.
+complexe:complicated	noun, B2: a feeling of inferiority or insecurity	Both the building-group sense and the everyday psychological noun sense are missing.
 compter:count_numbers	verb, B1: to have a specified number of people or things	The common sense used when stating a city's population or an organization's membership is missing.
 comté:cheese_comte	noun, B2: an administrative division, especially in Britain or the United States	The common geographical meaning equivalent to 'county' is missing.
 con:stupid_person	adjective, B1: stupid or foolish	The very common adjectival use is missing.
@@ -272,8 +275,10 @@ effondrer:collapse_fall	verb, B2: to break down emotionally or lose all one's co
 emballer:wrap_package	verb, B2: to get carried away with excitement or enthusiasm	The common reflexive sense s'emballer is distinct from making someone enthusiastic and is missing.
 embellir:make_beautiful	verb, B2: to make a story or facts seem better than they really are	The common figurative sense of embellishing an account or reality is missing.
 embrouiller:confuse_muddle	verb, B1: to tangle threads or similar things together	The common concrete sense of tangling things is not covered by the mental-confusion entry.
-en:preposition_in	preposition, A1: indicating a means of transport; preposition, A1: indicating a time or season	The common uses illustrated by en train and en été are missing.
-encadrement:supervisory_staff	noun, B2: supervision and guidance of people or activities; noun, B2: a frame surrounding a picture, door, or window	The common meanings of supervision and a surrounding frame are missing.
+en:preposition_in	preposition, A1: indicating a means of transport	The common uses illustrated by en train and en été are missing.
+en:preposition_in	preposition, A1: indicating a time or season	The common uses illustrated by en train and en été are missing.
+encadrement:supervisory_staff	noun, B2: supervision and guidance of people or activities	The common meanings of supervision and a surrounding frame are missing.
+encadrement:supervisory_staff	noun, B2: a frame surrounding a picture, door, or window	The common meanings of supervision and a surrounding frame are missing.
 enceinte:enclosure_wall	adjective, B1: pregnant	The common adjective sense meaning pregnant is missing.
 enfant:child_person	noun, A1: someone's son or daughter, regardless of age	The common family-relationship sense includes adult sons and daughters and is missing.
 enfantin:childish_immature	adjective, B1: very easy to do or understand	The common sense meaning very easy, as in describing a simple task, is missing.
@@ -300,7 +305,8 @@ expertise:expertise	noun, B2: an examination or assessment carried out by a spec
 explosif:explosive_substance	adjective, B2: capable of exploding or causing an explosion	The common adjective meaning is missing from an entry set containing only the noun.
 express:fast_train	adjective, B1: fast, especially describing transport, delivery, or a service	The common adjective sense used in phrases such as 'livraison express' is missing.
 expression:facial_expression	noun, B1: the act of communicating thoughts or feelings through words, gestures, or art	The common sense illustrated by 'l'expression des sentiments' is not covered by facial appearance or phrases.
-expérience:practical_experience	noun, B1: a scientific test; noun, A2: an event or situation that someone personally lives through	The common experiment and personally lived event senses are both missing.
+expérience:practical_experience	noun, B1: a scientific test	The common experiment and personally lived event senses are both missing.
+expérience:practical_experience	noun, A2: an event or situation that someone personally lives through	The common experiment and personally lived event senses are both missing.
 extinction:species_dying_out	noun, B2: the act of putting out a fire or turning off a light	The common sense referring to extinguishing a fire or switching off a light is missing.
 extrémiste:extremist_person	adjective, B2: supporting very radical political or religious views	The common adjectival sense, used for views, movements, and people, is missing.
 exécuter:carry_out_task	verb, B2: to kill someone as a legal punishment	The common sense of carrying out a death sentence is missing.
@@ -355,7 +361,8 @@ gonfler:inflate_swell	verb, B2: to annoy or irritate someone, in informal speech
 gourmand:food_lover	adjective, B1: fond of eating and enjoying good food	The main everyday adjective sense is missing.
 goûter:taste_food_or_drink	noun, A2: an afternoon snack, especially for children	The common noun sense meaning an afternoon snack is missing.
 gracieux:graceful_elegant	adjective, B2: provided free of charge	The common sense meaning provided without payment is missing.
-gras:fatty_food	noun, B1: fat in meat or food; adjective, B1: bold, printed with thick strokes	The common noun meaning fat and the everyday typographic adjective meaning bold are missing.
+gras:fatty_food	noun, B1: fat in meat or food	The common noun meaning fat and the everyday typographic adjective meaning bold are missing.
+gras:fatty_food	adjective, B1: bold, printed with thick strokes	The common noun meaning fat and the everyday typographic adjective meaning bold are missing.
 gratter:scratch_itch	verb, B1: to scrape a surface, especially to remove something from it	Scraping a surface is a common meaning distinct from scratching an itch.
 grec:greek_origin	noun, A2: the Greek language	The common noun meaning the Greek language is missing.
 greffe:transplant_surgery	noun, B2: grafting a shoot or bud onto another plant	The common horticultural meaning is not covered by the medical senses.
@@ -401,9 +408,11 @@ impression:feeling_opinion	noun, B1: the process of printing text or images on p
 impératif:obligatory_essential	noun, B1: the verb mood used to give orders or instructions	The common grammatical noun sense is missing.
 incapable:unable_to_do	adjective, B1: lacking the skills or competence needed to do a job properly	The common meaning 'incompetent' is distinct from being unable to perform a particular action.
 inconnu:unknown_person	adjective, A2: not known or familiar	The common adjective sense meaning 'unknown' is missing.
-indicatif:indicative_suggestive	noun, B1: a telephone dialing code; noun, B1: the verb mood used to state facts	The common noun senses for telephone codes and the indicative mood are missing.
+indicatif:indicative_suggestive	noun, B1: a telephone dialing code	The common noun senses for telephone codes and the indicative mood are missing.
+indicatif:indicative_suggestive	noun, B1: the verb mood used to state facts	The common noun senses for telephone codes and the indicative mood are missing.
 indien:indian_origin	noun, A2: a person from India	The common nationality noun, written Indien in French, is missing.
-indiquer:point_out_show	verb, A2: to state or specify information; verb, B1: to be a sign of something	The common meanings of supplying information and signaling a condition are not covered by pointing something out.
+indiquer:point_out_show	verb, A2: to state or specify information	The common meanings of supplying information and signaling a condition are not covered by pointing something out.
+indiquer:point_out_show	verb, B1: to be a sign of something	The common meanings of supplying information and signaling a condition are not covered by pointing something out.
 indirect:not_direct_route	adjective, B1: involving an intermediary or occurring as a secondary effect	The common sense used for indirect contact, causes, and effects is missing.
 industriel:industrial_related	noun, B2: a person who owns or manages an industrial business	The common noun sense referring to an industrial business owner or manager is missing.
 indésirable:unwanted_person	adjective, B2: unwanted or undesirable, especially harmful effects or consequences	The common application to unwanted things, particularly adverse effects, is missing.
@@ -450,7 +459,8 @@ libre:free_not_busy	adjective, A2: not imprisoned or controlled; able to act as 
 libéral:politics_free_market	adjective, B2: working independently rather than as a salaried employee	The common professional sense used for independent doctors and other practitioners is missing.
 ligne:line_mark	noun, B1: a telephone connection	The common telephone-connection sense is missing.
 limite:boundary_limit	noun, A2: the greatest amount or level allowed or possible	The common quantitative sense, as in a speed limit, is not covered by the spatial entry.
-liquide:liquid_fluid	noun, A2: a substance that flows and takes the shape of its container; adjective, B1: available as cash rather than as a check or other payment	The common noun meaning and the everyday cash meaning are both missing.
+liquide:liquid_fluid	noun, A2: a substance that flows and takes the shape of its container	The common noun meaning and the everyday cash meaning are both missing.
+liquide:liquid_fluid	adjective, B1: available as cash rather than as a check or other payment	The common noun meaning and the everyday cash meaning are both missing.
 lituanien:lithuanian_language	adjective, B1: relating to Lithuania or its people	The common adjective meaning relating to Lithuania or its people is missing.
 local:premises_place	noun, B1: a room or premises used for a particular activity	The common noun meaning a room or business premises is missing.
 logique:logical	noun, B1: logic; reasoning or the principles behind an idea	The common feminine noun meaning logic or reasoning is missing.
@@ -482,7 +492,8 @@ menace:threat_danger	noun, B1: a statement expressing an intention to harm or pu
 mener:take_someone_somewhere	verb, B1: to lead to or result in something	The common meaning of leading to a result is missing.
 mensuel:monthly_occurring	noun, B1: a magazine or publication that appears once a month	The established, everyday noun sense for a monthly publication is missing.
 menteur:person_who_lies	adjective, B1: describing someone who tells lies	The common adjective use is missing from the noun-only coverage.
-menu:menu_restaurant	noun, A2: a fixed-price meal consisting of several courses; noun, A2: a list of options or commands on a screen	The common fixed-price meal and computer-interface meanings are missing.
+menu:menu_restaurant	noun, A2: a fixed-price meal consisting of several courses	The common fixed-price meal and computer-interface meanings are missing.
+menu:menu_restaurant	noun, A2: a list of options or commands on a screen	The common fixed-price meal and computer-interface meanings are missing.
 mesurer:measure_dimensions	verb, A2: to have a particular height, length or size	The common sense used to state someone's height or an object's dimensions is missing.
 meurtrier:deadly_lethal	noun, B1: a person who deliberately kills another person	The common noun sense meaning 'murderer' is missing.
 migration:people_moving	noun, B2: seasonal movement of animals from one region to another	The common animal-movement sense is missing.
@@ -532,14 +543,16 @@ novice:inexperienced	noun, B2: a beginner with little experience in an activity	
 nul:worthless_bad	adjective, B1: tied, with neither side winning	The common sporting sense describing a draw is missing.
 néerlandais:dutch_language	adjective, A2: relating to the Netherlands, its people, or their language	The common adjective sense meaning Dutch is missing.
 négatif:negative_unfavorable	adjective, B1: less than zero	The common sense used for numbers and temperatures below zero is missing.
-objectif:goal_aim	adjective, B1: based on facts rather than personal feelings; noun, B1: a camera lens	The common adjective meaning impartial and the everyday camera-lens noun sense are missing.
+objectif:goal_aim	adjective, B1: based on facts rather than personal feelings	The common adjective meaning impartial and the everyday camera-lens noun sense are missing.
+objectif:goal_aim	noun, B1: a camera lens	The common adjective meaning impartial and the everyday camera-lens noun sense are missing.
 observateur:person_watching	adjective, B2: good at noticing details	The common adjective meaning 'observant' is missing.
 occupation:job_employment	noun, B1: an activity that someone does to keep busy	The common sense of an activity or pastime, not necessarily paid work, is missing.
 occuper:occupy_space_or_position	verb, A2: to take care of someone or deal with something (s’occuper de)	The very common pronominal sense of taking care of someone or something is missing.
 opposition:resistance_against	noun, B1: the political parties or politicians who oppose the government	The common collective political meaning is distinct from resistance and contrast and is missing.
 opposé:opposite_contrary	adjective, B1: against or unwilling to support something	The common meaning used in 'être opposé à un projet' is not covered by difference or physical location.
 optimiste:hopeful_person	adjective, B1: expecting good things to happen	The common adjective sense is missing; the existing entry covers only a person.
-optique:optical_vision	noun, B2: the science of light and vision; noun, B2: a particular way of viewing or considering something	The common noun senses referring to the science and to a viewpoint are missing.
+optique:optical_vision	noun, B2: the science of light and vision	The common noun senses referring to the science and to a viewpoint are missing.
+optique:optical_vision	noun, B2: a particular way of viewing or considering something	The common noun senses referring to the science and to a viewpoint are missing.
 or:gold_metal	conjunction, B2: introduces a contrasting fact or a further premise in an argument	The common conjunction used to introduce a contrast or advance an argument is missing.
 oral:spoken_verbal	noun, B1: an examination in which answers are spoken rather than written	The common noun meaning an oral examination is missing.
 orange:orange_fruit	adjective, A1: the color of ripe oranges	The everyday color adjective is missing.
@@ -608,7 +621,8 @@ plantation:crop_estate	noun, B1: the act of putting plants or trees in the groun
 plateforme:digital_platform	noun, B1: a flat raised surface on which people can stand or work	The common physical meaning of plateforme is missing.
 pluriel:grammatical_plural	adjective, A2: describing a word or form that refers to more than one person or thing	The common grammatical adjective sense is missing.
 plus:more_additional	preposition, A1: used between numbers to indicate addition	The basic mathematical use is missing and is conventionally classified as a preposition.
-point:score_point	noun, A2: a punctuation mark ending a sentence; noun, B1: a particular matter or aspect being discussed	The common sentence-ending punctuation and topic-or-aspect senses are missing.
+point:score_point	noun, A2: a punctuation mark ending a sentence	The common sentence-ending punctuation and topic-or-aspect senses are missing.
+point:score_point	noun, B1: a particular matter or aspect being discussed	The common sentence-ending punctuation and topic-or-aspect senses are missing.
 poisson:fish_animal	noun, A1: the flesh of fish eaten as food	The everyday food sense is missing and has different equivalents in some languages.
 policier:police_officer	adjective, B1: relating to fictional crime investigations, especially in novels and films	The common adjective sense in 'roman policier' and 'film policier' is not covered by the police-related adjective.
 polonais:from_poland	noun, A1: the Polish language	The common sense naming the Polish language is missing.
@@ -622,7 +636,8 @@ positif:positive_favorable	adjective, A2: greater than zero	The common numerical
 poster:mail_send	verb, B2: to station someone in a particular place	The common sense used for positioning guards or other people is missing.
 postérieur:buttocks	adjective, B2: occurring later in time	The common adjective meaning 'later in time' is missing.
 potentiel:possible_future	noun, B1: capacity to develop, improve, or achieve something	The common noun sense describing someone's or something's capacity for development is missing.
-poudre:powder_substance	noun, B1: cosmetic powder applied to the face; noun, B2: gunpowder	The common cosmetic and explosive senses require separate treatment and are missing.
+poudre:powder_substance	noun, B1: cosmetic powder applied to the face	The common cosmetic and explosive senses require separate treatment and are missing.
+poudre:powder_substance	noun, B2: gunpowder	The common cosmetic and explosive senses require separate treatment and are missing.
 pour:destination_for	preposition, A2: in favor of or supporting someone or something	The common sense expressing support, as in voting for someone, is missing.
 pouvoir:be_able_can	verb, A1: to be allowed to do something	The common permission sense is distinct from ability and is missing.
 pratiquant:active_practitioner	adjective, B1: actively observing the practices of a religion	The common adjective sense describing religious observance is missing.
@@ -643,7 +658,8 @@ producteur:manufacturer_producer	noun, B1: a person or company responsible for p
 produire:make_create	verb, B1: to happen or occur, used reflexively	The common reflexive sense 'se produire', meaning to happen, is missing.
 professionnel:work_related	adjective, B1: showing the skill and seriousness expected of a trained worker	The common sense describing competent, professional behavior or work is missing.
 profil:side_view	noun, B1: a description of someone's characteristics, experience, or personal information	The common personal-profile sense, including online profiles, is missing.
-programme:tv_radio_show	noun, A2: a plan or schedule of activities; noun, B1: a set of instructions for a computer	The common activity-plan and computer-program senses are both missing.
+programme:tv_radio_show	noun, A2: a plan or schedule of activities	The common activity-plan and computer-program senses are both missing.
+programme:tv_radio_show	noun, B1: a set of instructions for a computer	The common activity-plan and computer-program senses are both missing.
 prolonger:extend_in_time	verb, B1: to extend something in space or length	The common spatial sense, used for extending roads or lines, is missing.
 prononcer:say_aloud	verb, B2: to express an opinion or take a position on an issue	The common reflexive sense 'se prononcer' is missing.
 propre:clean_tidy	adjective, B2: characteristic of or specific to a particular person or thing	The common sense meaning characteristic of or specific to something is missing.
@@ -663,10 +679,12 @@ péage:toll_fee	noun, B1: a place where drivers pay a road toll	The common sense
 pépin:fruit_seed	noun, B1: a small problem or unexpected difficulty	The common informal sense meaning a problem or setback is missing.
 périmètre:perimeter_boundary	noun, B1: the total length around a geometric shape	The common geometric measurement sense is distinct from the boundary itself and is missing.
 périodique:regular_recurring	noun, B2: a magazine or other publication issued regularly	The common noun sense meaning a regularly issued publication is missing.
-périphérique:outlying_peripheral	noun, B2: a ring road around a city; noun, B2: an external device connected to a computer	Both common noun senses are missing and are not covered by the adjective entries.
+périphérique:outlying_peripheral	noun, B2: a ring road around a city	Both common noun senses are missing and are not covered by the adjective entries.
+périphérique:outlying_peripheral	noun, B2: an external device connected to a computer	Both common noun senses are missing and are not covered by the adjective entries.
 quand:when_time	adverb, A1: used to ask at what time something happens	The basic interrogative meaning of 'quand' is missing.
 que:conjunction_that	pronoun, A2: relative pronoun meaning whom or which as the object of a clause	The very common direct-object relative-pronoun use of 'que' is missing.
-quotidien:daily_everyday	noun, B1: a daily newspaper; noun, B2: everyday life	Both common noun meanings are missing from the adjective-only coverage.
+quotidien:daily_everyday	noun, B1: a daily newspaper	Both common noun meanings are missing from the adjective-only coverage.
+quotidien:daily_everyday	noun, B2: everyday life	Both common noun meanings are missing from the adjective-only coverage.
 raccourci:shortcut_route	noun, B1: a computer shortcut providing quick access to a program, file, or command	The common computing sense is missing.
 race:ethnic_group	noun, A2: a breed of domestic animals	The common animal-breed sense is missing.
 racheter:buy_again	verb, B2: to buy something from its current owner, especially a business	Buying an existing possession or business from another owner need not mean buying it again or back.
@@ -681,7 +699,8 @@ raison:cause_reason	noun, B2: the ability to think logically and make sound judg
 rappel:reminder	noun, B2: an additional vaccine dose that renews protection	The common vaccination sense, meaning a booster dose, is missing.
 rapporteur:protractor_geometry	noun, B1: a person, especially a child, who tells an authority about others' misbehavior	The common everyday sense of a tattletale is missing.
 raviver:revive_rekindle	verb, B2: to make a fire burn more strongly again	The common literal meaning of rekindling a fire is not covered by either existing sense.
-rayon:light_beam	noun, B1: a spoke connecting a wheel's center to its rim; noun, B1: a shelf in a bookcase or shop	The common meanings referring to a wheel spoke and a shelf are missing.
+rayon:light_beam	noun, B1: a spoke connecting a wheel's center to its rim	The common meanings referring to a wheel spoke and a shelf are missing.
+rayon:light_beam	noun, B1: a shelf in a bookcase or shop	The common meanings referring to a wheel spoke and a shelf are missing.
 reconnaissance:gratitude_recognition	noun, B2: identification of someone or something previously seen or known	The common identification sense, used for recognizing faces or voices, is missing.
 recruter:recruit_people	verb, B2: to enlist new members in an organization, team, or army	Recruiting members or soldiers is a common meaning distinct from hiring employees.
 recueillir:collect_gather	verb, B2: to take in and care for a person or animal who needs a home	Taking in a vulnerable person or animal is a common meaning missing from the entry.
@@ -690,7 +709,8 @@ relever:lift_raise	verb, A2: to get back up after falling, used as se relever	Th
 relief:elevation_landscape	noun, B2: a raised shape or design projecting from a surface	The common sense of a projecting surface shape, especially in sculpture, is missing.
 religieux:relating_to_religion	noun, B2: a member of a religious order	The standard noun sense referring to a member of a religious order is missing.
 remettre:give_back	verb, B1: to hand or deliver something to someone	The common sense of handing something over does not require returning it to its owner.
-remonter:go_back_up	verb, B1: to wind a watch or clock; verb, B2: to reassemble something taken apart	The common winding and reassembly senses are absent from the listed entries.
+remonter:go_back_up	verb, B1: to wind a watch or clock	The common winding and reassembly senses are absent from the listed entries.
+remonter:go_back_up	verb, B2: to reassemble something taken apart	The common winding and reassembly senses are absent from the listed entries.
 rendre:give_back	verb, B1: to go to a particular place (se rendre)	The common pronominal sense used for going to a place is missing.
 renouvelable:renewable_energy	adjective, B2: able to be extended for another period, such as a contract or subscription	The common sense describing contracts and subscriptions that can be renewed is missing.
 renouveler:renew_validity	verb, B1: to replace old or used things with new ones	The common sense of replacing things such as equipment or clothing is missing.
@@ -773,11 +793,13 @@ souple:flexible_bendable	adjective, B2: adaptable rather than strict or rigid	Th
 sourd:deaf_person	adjective, A2: unable to hear or able to hear only very poorly	The main everyday adjectival sense is missing.
 souris:animal_mouse	noun, A1: a small device used to move the pointer on a computer screen	The common computer-device sense is missing.
 spatial:relating_to_space	adjective, B1: relating to outer space or space travel	The common meaning used in expressions such as 'voyage spatial' and 'station spatiale' is missing.
-sportif:sporty_athletic	adjective, A2: relating to sport; noun, B1: a person who practices a sport	The common adjective meaning relating to sport and the noun meaning sportsperson are missing.
+sportif:sporty_athletic	adjective, A2: relating to sport	The common adjective meaning relating to sport and the noun meaning sportsperson are missing.
+sportif:sporty_athletic	noun, B1: a person who practices a sport	The common adjective meaning relating to sport and the noun meaning sportsperson are missing.
 spécialement:especially_particularly	adverb, B1: specifically for a particular purpose or person	The common purpose-specific meaning, equivalent to expressly or specially, is missing.
 spéculation:financial_speculation	noun, B2: a conjecture or hypothesis made without certain evidence	The common nonfinancial meaning of conjecture or hypothesis is missing.
 standard:quality_standard	adjective, B1: usual or normal, rather than special or customized	The common adjective sense, used for ordinary models, sizes, and equipment, is missing.
-statistique:statistics_data	noun, B2: the collection and analysis of numerical data; adjective, B2: relating to numerical data and their analysis	The common discipline sense and the everyday adjective sense are both missing.
+statistique:statistics_data	noun, B2: the collection and analysis of numerical data	The common discipline sense and the everyday adjective sense are both missing.
+statistique:statistics_data	adjective, B2: relating to numerical data and their analysis	The common discipline sense and the everyday adjective sense are both missing.
 stupéfiant:drug_narcotic	adjective, B2: extremely surprising or astonishing	The common adjective meaning astonishing is missing.
 suffrage:right_to_vote	noun, B2: a vote cast in an election	The common countable meaning of an individual vote, especially in the plural, is missing.
 suite:continuation_rest	noun, B2: a connected set of rooms in a hotel	The common hotel-room sense is missing.
@@ -828,7 +850,8 @@ travailleur:worker_person	adjective, A2: hardworking; willing to work diligently
 traître:betrayer	adjective, B2: treacherous or disloyal	The common adjectival sense is missing.
 tremper:soak_dip	verb, B1: to dip something briefly into a liquid	The common brief-dipping sense is not covered by the definition of prolonged soaking.
 triple:threefold_amount	adjective, B1: three times as much or as many	The common adjective sense meaning threefold is missing.
-trouble:disorder_disturbance	noun, B2: a physical or mental health disorder; adjective, B2: cloudy or unclear, especially of a liquid	The common health-disorder noun sense and cloudy-liquid adjective sense are missing.
+trouble:disorder_disturbance	noun, B2: a physical or mental health disorder	The common health-disorder noun sense and cloudy-liquid adjective sense are missing.
+trouble:disorder_disturbance	adjective, B2: cloudy or unclear, especially of a liquid	The common health-disorder noun sense and cloudy-liquid adjective sense are missing.
 tuile:roof_tile	noun, B2: an unexpected problem or setback	The common informal sense meaning an unexpected problem is missing.
 turc:turkish_language	adjective, A2: relating to Turkey, its people, or its language	The common adjective sense is missing from the two noun entries.
 type:kind_sort	noun, B1: a man or guy, informally	The very common informal sense referring to a man is missing.

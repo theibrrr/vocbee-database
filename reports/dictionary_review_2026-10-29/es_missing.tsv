@@ -154,7 +154,8 @@ cocido:stew_dish	adjective, A2: cooked, especially in boiling water	The common a
 cocina:room_for_cooking	noun, B1: cuisine or a style of cooking characteristic of a place or culture	The common cuisine sense, as in 'cocina italiana', is distinct from the room, activity and appliance.
 coger:take_grab	verb, A2: to catch or take a means of transport	The common everyday use in expressions such as 'coger el autobús' is missing.
 colar:strain_filter	verb, B1: to jump a queue or enter without permission, used pronominally	The common use of 'colarse' for queue-jumping or unauthorized entry is missing.
-colectivo:group_of_people	adjective, B1: involving or shared by a group; noun, A2: a public transport bus	The everyday adjective and the bus sense common across several Latin American countries are missing.
+colectivo:group_of_people	adjective, B1: involving or shared by a group	The everyday adjective and the bus sense common across several Latin American countries are missing.
+colectivo:group_of_people	noun, A2: a public transport bus	The everyday adjective and the bus sense common across several Latin American countries are missing.
 colega:workmate_colleague	noun, B1: a friend or buddy, informally	The common informal Spanish sense meaning a friend is missing.
 colmillo:pointed_tooth	noun, B2: a long protruding tooth of an elephant or similar animal; a tusk	The common tusk sense is not adequately covered by the fang and canine-tooth entry.
 columna:architectural_pillar	noun, B1: a vertical arrangement of words or numbers in a text or table	The common meaning of a column in a text or table is missing.
@@ -163,7 +164,8 @@ comida:food	noun, A1: lunch, the main meal eaten around midday	The common meanin
 comisión:committee	noun, B1: a payment based on a percentage of a sale or transaction	The common financial sense of commission is missing.
 como:like_similar	conjunction, A2: in the way that; expressing how something is done	The common manner use needs a separate entry rather than being bundled into the role preposition.
 comodidad:comfort_ease	noun, B1: convenience; the ease of doing something with little effort	The common convenience sense is not covered by the entry restricted to physical comfort.
-complejo:complicated	noun, B1: a group of connected buildings or facilities; noun, B2: a persistent feeling of inferiority or insecurity	Both common noun meanings are missing from the word's entries.
+complejo:complicated	noun, B1: a group of connected buildings or facilities	Both common noun meanings are missing from the word's entries.
+complejo:complicated	noun, B2: a persistent feeling of inferiority or insecurity	Both common noun meanings are missing from the word's entries.
 comprensible:understandable	adjective, B1: understandable or reasonable given the circumstances	The common sense describing a reaction or action as understandable is distinct from being easy to comprehend.
 compromiso:obligation_commitment	noun, B1: an agreement or promise to marry someone	The common marriage-engagement sense requires equivalents distinct from ordinary obligations and appointments.
 compuesto:compound_mixture	noun, B2: a substance formed by chemically combining two or more elements	The common noun sense meaning a chemical compound is missing.
@@ -199,7 +201,8 @@ correo:mail_service	noun, A2: letters and parcels sent or received through the p
 correo electrónico:email_system	noun, A2: an electronic message sent over the internet	The common meaning of an individual email message is missing.
 cortado:coffee_cortado	adjective, B1: embarrassed or shy and unable to act naturally	The common adjective meaning embarrassed or inhibited is missing.
 cortar:cut_with_tool	verb, B1: to end a romantic relationship	The common everyday meaning of breaking up with a partner is missing.
-corte:cut_wound	noun, A2: the act or result of cutting something; noun, B1: an interruption of a supply or connection	The common general cutting sense and the interruption sense are not covered by the existing entries.
+corte:cut_wound	noun, A2: the act or result of cutting something	The common general cutting sense and the interruption sense are not covered by the existing entries.
+corte:cut_wound	noun, B1: an interruption of a supply or connection	The common general cutting sense and the interruption sense are not covered by the existing entries.
 cosa:thing_object	noun, A1: a matter, action, event or situation not named specifically	The very common abstract sense of 'cosa' is missing from the physical-object entry.
 creación:act_of_creating	noun, B1: something newly made, especially an artistic work	The common concrete sense referring to a created work is missing.
 creador:creative_original	noun, A2: a person who makes or invents something	The common noun sense meaning 'creator' is missing.
@@ -224,7 +227,8 @@ cítrico:citrus_fruit	adjective, B1: relating to fruits such as oranges and lemo
 cóctel:mixed_drink	noun, B2: a social gathering where drinks and light food are served	The common sense of a drinks reception is missing.
 código:set_of_rules	noun, A2: a sequence of letters or numbers used to identify something or gain access	Everyday identification and access codes are distinct from systems of secret symbols.
 danés:from_denmark	noun, A2: the language spoken in Denmark	The common noun sense naming the Danish language is missing.
-deber:must_obligation	noun, A1: homework or a school assignment; verb, B1: to indicate that something is probable	The common homework sense, usually plural, and the everyday probability sense are missing.
+deber:must_obligation	noun, A1: homework or a school assignment	The common homework sense, usually plural, and the everyday probability sense are missing.
+deber:must_obligation	verb, B1: to indicate that something is probable	The common homework sense, usually plural, and the everyday probability sense are missing.
 deficiencia:lack_shortage	noun, B2: a fault or weakness in something	The common meaning of a shortcoming or imperfection, such as in a report or system, is missing.
 dejar:leave_behind	verb, A1: to leave a place or a person	Leaving a place or person is a common meaning distinct from leaving something behind.
 delantero:front_position	noun, B1: a player whose main role is to score goals in a team sport	The common sports noun meaning forward or striker is missing.
@@ -303,7 +307,8 @@ enterrar:bury_in_ground	verb, A2: to put something in the ground and cover it wi
 entrar:go_inside	verb, B1: to fit inside a space or container	The common sense of fitting into a space, as in 'no entra en la maleta', is missing.
 equilibrio:physical_balance	noun, B1: a stable state in which different forces or parts are balanced	The common sense of balance between competing forces or aspects is distinct from staying upright.
 escala:scale_range	noun, B1: the ratio between distances on a map or model and real distances; a sequence of musical notes ordered by pitch	The common map-proportion and musical senses are not covered by the measurement-range or stopover entries.
-escape:act_of_escaping	noun, B1: a leak of gas or liquid; noun, B1: a vehicle's exhaust system	The common meanings of a gas or liquid leak and a vehicle's exhaust are missing.
+escape:act_of_escaping	noun, B1: a leak of gas or liquid	The common meanings of a gas or liquid leak and a vehicle's exhaust are missing.
+escape:act_of_escaping	noun, B1: a vehicle's exhaust system	The common meanings of a gas or liquid leak and a vehicle's exhaust are missing.
 escena:part_of_play	noun, B1: the place where an event happens	The common location sense, as in a crime scene, is missing.
 escrito:written_text	adjective, A2: expressed in writing rather than speech	The common adjective sense used for written exams and instructions is missing.
 escultura:art_form	noun, B1: a three-dimensional artwork made by shaping stone, wood, clay, or other materials	The common countable meaning referring to an individual sculpture is missing.
@@ -374,7 +379,8 @@ gallego:galician_person	noun, B1: the language traditionally spoken in Galicia	T
 galán:handsome_man	noun, B2: an actor who plays the male romantic lead	The common theatrical and cinematic meaning of a romantic leading actor is missing.
 ganador:winning_victorious	noun, A2: a person or team that wins a competition or contest	The common noun sense meaning 'winner' is missing.
 gas:fuel_gas	noun, B1: a substance that is neither solid nor liquid, such as air	The common general meaning of gas as a state of matter is missing.
-gemelo:twin_sibling	adjective, A2: born from the same pregnancy as another child; noun, B2: a cufflink	The common adjective use and the distinct clothing sense are missing.
+gemelo:twin_sibling	adjective, A2: born from the same pregnancy as another child	The common adjective use and the distinct clothing sense are missing.
+gemelo:twin_sibling	noun, B2: a cufflink	The common adjective use and the distinct clothing sense are missing.
 generalizar:draw_general_conclusion	verb, B2: to make something widespread or common	The common sense of spreading a practice or making its use widespread is missing.
 geografía:study_of_earth	noun, B1: the physical features of a place or region	The common meaning referring to a region's physical features is missing.
 gerencia:management_activity	noun, B2: the people responsible for managing a company or organization	The common collective meaning referring to a company's managers is missing.
@@ -408,7 +414,8 @@ hongo:fungus_mushroom	noun, B1: a fungus such as mold, yeast, or an organism cau
 honor:integrity_respect	noun, B1: a privilege or distinction that makes someone feel proud	The common sense used in expressions such as 'Es un honor recibir este premio' is missing.
 hora:time_of_day	noun, A1: a unit of time lasting sixty minutes	The basic duration sense meaning 'hour' is missing.
 hostia:communion_wafer	noun, B2: a slap or blow (vulgar, especially in Spain)	The common colloquial sense meaning a slap or blow is missing.
-hueco:empty_space	adjective, B1: hollow, empty inside; noun, B1: an available time slot in a schedule	The common hollow adjective and available-time noun senses are missing.
+hueco:empty_space	adjective, B1: hollow, empty inside	The common hollow adjective and available-time noun senses are missing.
+hueco:empty_space	noun, B1: an available time slot in a schedule	The common hollow adjective and available-time noun senses are missing.
 húngaro:hungarian_related	noun, B1: a person from Hungary	The common noun sense referring to a person from Hungary is missing.
 ideal:perfect_standard	adjective, B1: perfect or best suited for a particular purpose	The common adjective sense meaning perfect or best suited is missing.
 iglesia:church_building	noun, B1: the Christian religious organization or community	The common institutional sense of church is missing.
@@ -453,7 +460,8 @@ islandés:from_iceland	noun, B2: the Icelandic language	The ordinary noun sense 
 israelí:israeli_nationality	noun, B1: a person from Israel	The common noun sense naming a person from Israel is missing.
 italiano:italian_adj	noun, A1: the Italian language; a person from Italy	Both common noun uses, for the language and for a person, are missing.
 izquierda:left_side	noun, B2: the political left	The common political meaning is missing.
-japonés:japanese_language	noun, A1: a person from Japan; adjective, A1: relating to Japan or its people	The common nationality noun and adjective senses are both missing.
+japonés:japanese_language	noun, A1: a person from Japan	The common nationality noun and adjective senses are both missing.
+japonés:japanese_language	adjective, A1: relating to Japan or its people	The common nationality noun and adjective senses are both missing.
 jarabe:medicinal_syrup	noun, B1: a sweet, thick liquid made with sugar and used in food or drinks	The common nonmedicinal sense of syrup is missing.
 joven:young_person	noun, A1: a young person	The common noun meaning referring to a young person is missing.
 judío:jewish_person	noun, A2: a Jewish person	The common noun meaning referring to a Jewish person is missing.
@@ -505,7 +513,8 @@ medir:measure_dimensions	verb, A2: to have a particular size, length, or height	
 mejor:better_comparative	adverb, A1: in a better way	The everyday adverbial comparative of 'bien', as in 'dormir mejor', is missing.
 mejorar:make_better	verb, A2: to become better or recover in health	The common intransitive sense of becoming better is not covered by the transitive entry.
 mentiroso:person_who_lies	adjective, A2: telling lies or habitually not telling the truth	The common adjectival use is missing from the noun-only entry.
-menú:restaurant_menu	noun, A2: a list of options on a computer or phone screen; noun, A2: a set meal offered by a restaurant	Both the everyday screen-options sense and the common restaurant set-meal sense are missing.
+menú:restaurant_menu	noun, A2: a list of options on a computer or phone screen	Both the everyday screen-options sense and the common restaurant set-meal sense are missing.
+menú:restaurant_menu	noun, A2: a set meal offered by a restaurant	Both the everyday screen-options sense and the common restaurant set-meal sense are missing.
 mercado:marketplace	noun, B1: the buying and selling of goods or services, or the demand for them	The common economic sense is distinct from a physical marketplace and is missing.
 mestizo:mixed_race	noun, B2: a person of mixed European and Indigenous American ancestry	The common noun use for a person of this ancestry is missing.
 mi:musical_note	determiner, A1: my; belonging or relating to the speaker	The word's basic everyday use as the possessive determiner meaning 'my' is missing.
@@ -521,7 +530,8 @@ mito:legend_story	noun, B1: a widely held but false belief	The common sense of a
 modelo:fashion_model	noun, A2: a particular type or version of a product	The common product-model sense, used for cars and appliances, is missing.
 modernidad:modern_era	noun, B2: the quality of being modern or up to date	The ordinary sense of modernity as a quality is missing.
 modesto:humble_unassuming	adjective, B1: small or limited in size, amount, or importance	The common sense describing limited amounts, means, or achievements is missing.
-mono:monkey_animal	adjective, A2: cute or pretty; noun, B1: a one-piece work suit or jumpsuit	The common adjective and the everyday clothing sense are both missing.
+mono:monkey_animal	adjective, A2: cute or pretty	The common adjective and the everyday clothing sense are both missing.
+mono:monkey_animal	noun, B1: a one-piece work suit or jumpsuit	The common adjective and the everyday clothing sense are both missing.
 montaje:assembly_putting_together	noun, B2: a fabricated or staged situation intended to deceive	The common sense of a deceptive fabrication or setup is missing.
 monumento:commemorative_monument	noun, B1: a building or structure of historical or artistic importance	The common sense used for historic buildings and tourist landmarks is missing.
 morado:purple_color	adjective, A1: purple in color	The basic adjective sense is missing; the existing color entry explicitly covers the noun.
@@ -558,7 +568,8 @@ ojo:body_part_eye	interjection, B1: used to warn someone or tell them to pay att
 oler:perceive_smell	verb, A2: to have or give off a particular smell	The everyday sense used when something smells good or bad is missing.
 oposición:opposition_against	noun, B1: political parties or groups opposed to the government	The common political sense referring to parties or groups outside government is missing.
 organización:organization_as_group	noun, B1: the planning and arrangement of activities or things	The common sense referring to organizing activities or things is missing.
-original:not_a_copy	adjective, B1: new and imaginative; noun, B1: the original document or work, as opposed to a copy	Both the creative adjective sense and the common noun sense are missing.
+original:not_a_copy	adjective, B1: new and imaginative	Both the creative adjective sense and the common noun sense are missing.
+original:not_a_copy	noun, B1: the original document or work, as opposed to a copy	Both the creative adjective sense and the common noun sense are missing.
 ortodoxo:conventional_traditional	adjective, B2: relating to the Orthodox Church or its beliefs	The common religious meaning referring to the Orthodox Church is missing.
 pagano:non_believer	adjective, B2: relating to pagan religions, beliefs, or practices	The common adjectival use, as in religious beliefs and rituals, is missing.
 palmera:palm_tree	noun, B1: a palm-shaped puff pastry	The common Spanish bakery sense is missing.
@@ -589,7 +600,8 @@ perder:lose_possession	verb, A1: to fail to win a game or competition	The basic 
 perfil:side_view_outline	noun, B1: a description of a person, including information shown on a social networking site	The common sense of a personal or online profile is missing.
 perfume:fragrance_scent	noun, B1: a pleasant smell, especially from flowers or other natural sources	The common meaning of a pleasant smell, distinct from the cosmetic liquid, is missing.
 persa:persian_related	noun, B1: the Persian language	The common noun sense naming the Persian language is missing.
-perseguir:chase_pursue	verb, B2: to try to achieve a goal; verb, B2: to persecute or repeatedly harass someone	The common goal-seeking and persecution senses are distinct from chasing and are missing.
+perseguir:chase_pursue	verb, B2: to try to achieve a goal	The common goal-seeking and persecution senses are distinct from chasing and are missing.
+perseguir:chase_pursue	verb, B2: to persecute or repeatedly harass someone	The common goal-seeking and persecution senses are distinct from chasing and are missing.
 personal:of_a_person	noun, A2: the people employed by an organization; staff	The common noun sense meaning staff is missing.
 personalmente:in_my_opinion	adverb, B1: in person or oneself, rather than through someone else	The common sense of doing something oneself or in person is missing.
 perspectiva:viewpoint	noun, B2: the representation of depth and distance in a picture	The common visual-art sense of perspective is missing.
@@ -738,7 +750,8 @@ subtítulo:subtitle_text	noun, B1: a secondary title placed below the main title
 sucesión:series_sequence	noun, B2: the replacement of someone in a position, especially as ruler	The common meaning of succession to a position or throne is missing.
 sucesor:person_who_follows	noun, B1: a person who takes over another person's position or role	The main everyday noun use is missing; the existing entry explicitly teaches adjectival use.
 sueco:swedish_nationality	noun, A2: the language spoken in Sweden	The common noun sense naming the Swedish language is missing.
-sueño:sleep_state	noun, A1: the need or desire to sleep; noun, B1: something strongly hoped for	The common sleepiness and aspiration senses are not covered by sleep or nighttime dreams.
+sueño:sleep_state	noun, A1: the need or desire to sleep	The common sleepiness and aspiration senses are not covered by sleep or nighttime dreams.
+sueño:sleep_state	noun, B1: something strongly hoped for	The common sleepiness and aspiration senses are not covered by sleep or nighttime dreams.
 suicida:person_who_kills_self	adjective, B2: suicidal; involving the intention or risk of causing one's own death	The common adjective meaning, used for suicidal people, thoughts, and actions, is missing.
 sujeto:grammar_subject	adjective, B1: held firmly or fastened in place	The common adjective meaning describing something firmly held or secured is missing.
 superior:higher_position_or_level	noun, B1: a person with a higher rank or authority in an organization	The common noun sense referring to someone above you in an organizational hierarchy is missing.

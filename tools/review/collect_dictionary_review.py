@@ -16,12 +16,15 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from collections import Counter
 from pathlib import Path
 
 APPLY = {"definition", "example", "pos", "gender", "cefr", "game_eligible"}
 HOLD = {"drop_sense", "headword"}
 SOURCE = "sol_dictionary_review"
+SENSE_SPLIT = re.compile(r"\n|;\s*(?=(?:noun|verb|adjective|adverb|pronoun|preposition|conjunction|determiner|numeral|"
+                         r"interjection|modal|particle),\s*(?:A1|A2|B1|B2|C1|C2)\b)")
 
 
 def collect(work: Path, out: Path, sol_dir: str = "results_sol_medium_v2",
@@ -45,7 +48,11 @@ def collect(work: Path, out: Path, sol_dir: str = "results_sol_medium_v2",
                 fix = {k: x[k] for k in ("key", "field", "new_value", "alternatives", "form_used", "severity", "reason")}
                 fix["source"] = SOURCE
                 if field == "missing_sense":
-                    missing.append(f"{x['key']}\t{x['new_value']}\t{x['reason']}")
+                    # one line per sense: Sol sometimes joins two with a newline or "; noun, B1: …"
+                    reason = " ".join(x["reason"].split())
+                    for part in SENSE_SPLIT.split(x["new_value"]):
+                        if part.strip():
+                            missing.append(f"{x['key']}\t{' '.join(part.split())}\t{reason}")
                 elif field in HOLD:
                     hold.append(fix)
                 elif field == "game_eligible" and x["new_value"].lower() not in ("false", "0"):

@@ -54,7 +54,8 @@ Bund:federation_union	noun, B1: the waistband of trousers or a skirt	The common 
 Börse:stock_exchange	noun, B1: a purse or wallet for keeping money	The standard everyday purse or wallet sense is missing.
 Chance:opportunity	noun, B1: the likelihood that something will happen or succeed	The common probability sense, as in 'Die Chancen stehen gut', is missing.
 Charakter:personality_character	noun, B2: the distinctive nature or qualities of a thing or place	The common sense describing the nature of something other than a person is missing.
-Code:secret_code	noun, A2: a sequence of characters used to unlock something or gain access; noun, B1: instructions written in a computer programming language	The common access-code and computer-code meanings are missing.
+Code:secret_code	noun, A2: a sequence of characters used to unlock something or gain access	The common access-code and computer-code meanings are missing.
+Code:secret_code	noun, B1: instructions written in a computer programming language	The common access-code and computer-code meanings are missing.
 Creme:cream_lotion	noun, B1: a thick, smooth sweet mixture used in desserts or cakes	The common culinary meaning of Creme is missing.
 Dichtung:literature_poetry	noun, B2: a seal or gasket that prevents liquids or gases from escaping	The common everyday sense referring to a seal or gasket is missing.
 Differenz:difference_discrepancy	noun, B2: a disagreement or difference of opinion	The common sense of disagreement, often used in the plural, is missing.
@@ -93,7 +94,8 @@ Fleisch:meat_food	noun, B1: the soft tissue of a human or animal body	The common
 Fläche:surface_area	noun, A2: the flat surface of an object	The common physical-surface sense is distinct from measured area and a stretch of land.
 Form:shape_form	noun, B1: a mold or baking pan used to give something a shape	The common everyday sense of a mold or baking pan is missing.
 Format:layout_structure	noun, B1: the size and dimensions of a book, sheet, or picture	The central everyday meaning referring to size and dimensions is missing.
-Führer:leader_head	noun, B1: a person who guides visitors; noun, B1: a guidebook about a place or subject	The common guide and guidebook meanings are missing.
+Führer:leader_head	noun, B1: a person who guides visitors	The common guide and guidebook meanings are missing.
+Führer:leader_head	noun, B1: a guidebook about a place or subject	The common guide and guidebook meanings are missing.
 Gang:hallway_corridor	noun, B1: a gear in a vehicle's transmission	The common everyday vehicle-gear sense is missing.
 Garantie:product_warranty	noun, B2: an assurance that something will happen or succeed	The common general sense of an assurance, beyond product warranties, is missing.
 Garderobe:clothes_rack	noun, B2: the clothes a person owns or wears as a collection	The common wardrobe-as-clothing sense is not covered by either existing entry.
@@ -132,7 +134,8 @@ Kaffee:coffee_beverage	noun, A2: roasted beans or ground beans used to make coff
 Kalb:young_cow	noun, B1: meat from a young cow, used as food	The common food sense meaning veal is missing.
 Kamin:fireplace_hearth	noun, B1: a chimney that carries smoke out of a building	The established everyday meaning of chimney is missing.
 Kapitän:ship_captain	noun, B1: the leader of a sports team	The common sports-team captain sense is missing.
-Karte:ticket	noun, A1: a playing card; noun, A2: a restaurant menu	The common playing-card and restaurant-menu meanings are both missing.
+Karte:ticket	noun, A1: a playing card	The common playing-card and restaurant-menu meanings are both missing.
+Karte:ticket	noun, A2: a restaurant menu	The common playing-card and restaurant-menu meanings are both missing.
 Kasse:checkout_till	noun, B1: a fund of money available to a person or organization	The common meaning of available funds, as in an empty organizational fund, is missing.
 Kiefer:pine_tree	noun, B1: the bone in the face that holds the teeth	The common masculine noun meaning 'jaw' is missing.
 Kirche:church_building	noun, B1: a Christian religious organization or institution	The common institutional meaning is missing.
@@ -152,7 +155,8 @@ Krone:head_crown	noun, B1: an artificial covering fitted over a damaged tooth	Th
 Kult:religious_group	noun, B2: religious worship and rituals honoring a deity	The word's established religious sense is missing and should replace the English-derived group sense.
 Kurs:course_class	noun, B2: the current market price of a share or other security	The common financial sense referring to securities is not covered by the currency-only entry.
 König:male_monarch	noun, B1: the chess piece whose checkmate ends the game	The common chess sense is missing.
-Königin:female_monarch	noun, A2: the wife of a king; noun, B1: the most powerful chess piece	Neither a king's wife nor the common chess sense is covered by the reigning-monarch entry.
+Königin:female_monarch	noun, A2: the wife of a king	Neither a king's wife nor the common chess sense is covered by the reigning-monarch entry.
+Königin:female_monarch	noun, B1: the most powerful chess piece	Neither a king's wife nor the common chess sense is covered by the reigning-monarch entry.
 Ladung:cargo_load	noun, B1: electric charge	The common meaning of electric charge is missing.
 Lage:situation_circumstances	noun, B1: a layer of material lying over or under another	The common physical sense meaning a layer, as in layers of clothing, is missing.
 Lamm:young_sheep	noun, B1: meat from a young sheep, eaten as food	The common food sense of Lamm is missing.
@@ -174,15 +178,18 @@ Maus:small_rodent	noun, A2: a device used to control a pointer on a computer scr
 Maß:unit_of_measure	noun, B1: a measurement or dimension of an object	The common sense of an object's measured size or dimensions is missing.
 Mechanismus:machine_working_parts	noun, B2: a process or system through which something happens	The common abstract sense describing how a process operates is missing.
 Melone:melon_fruit	noun, B2: a stiff, rounded felt hat; a bowler hat	The established everyday hat sense is missing.
-Menü:food_menu	noun, A2: a set meal consisting of several courses; noun, A2: a list of options in a computer program	Both common standard meanings of Menü are missing.
-Mine:mining_site	noun, B1: an explosive device placed underground or underwater; noun, A2: the graphite or colored core of a pencil	The common explosive-device and pencil-core meanings are absent.
+Menü:food_menu	noun, A2: a set meal consisting of several courses	Both common standard meanings of Menü are missing.
+Menü:food_menu	noun, A2: a list of options in a computer program	Both common standard meanings of Menü are missing.
+Mine:mining_site	noun, B1: an explosive device placed underground or underwater	The common explosive-device and pencil-core meanings are absent.
+Mine:mining_site	noun, A2: the graphite or colored core of a pencil	The common explosive-device and pencil-core meanings are absent.
 Missbrauch:abuse_misuse	noun, B2: sexual abuse of a person	The common meaning involving abuse of a person is not covered by misuse of things.
 Mittel:means_method	noun, B2: money or financial resources available for a purpose	The common financial sense, normally used in the plural, is missing.
 Moral:morality_principles	noun, B1: the lesson or practical message of a story	The common sense meaning the lesson conveyed by a story is missing.
 Motiv:reason_motive	noun, B1: a subject depicted in a picture or photograph	The common visual subject sense does not require recurrence and is not covered by the artistic-theme entry.
 Mythos:traditional_story	noun, B2: a widely held belief that is not true	The common everyday sense of a widely believed false idea is missing.
 Märchen:fairy_tale	noun, B2: an invented, untrue story told to deceive someone	The common figurative meaning of a fabricated story or lie is missing.
-Nadel:sewing_needle	noun, B1: a hollow metal tube used for injections; noun, B1: a thin, pointed leaf of a conifer	The common medical and conifer-leaf senses are missing.
+Nadel:sewing_needle	noun, B1: a hollow metal tube used for injections	The common medical and conifer-leaf senses are missing.
+Nadel:sewing_needle	noun, B1: a thin, pointed leaf of a conifer	The common medical and conifer-leaf senses are missing.
 Netz:net_mesh	noun, B1: a connected system of transport routes or supply lines	The common infrastructure sense used for railways, electricity, and other services is missing.
 Netzwerk:computer_network	noun, B2: a group of interconnected people or organizations that exchange information or support	The common sense of a network of personal or professional contacts is missing.
 Nische:recess_alcove	noun, B2: a specialized area of activity or business serving particular needs	The common figurative sense of a specialized market or area of activity is missing.
@@ -282,7 +289,8 @@ Troll:mythical_creature	noun, B2: a person who deliberately provokes others onli
 Trommel:drum_instrument	noun, B1: the rotating container inside a washing machine	The common household sense referring to a washing machine's drum is missing.
 Typ:kind_or_category	noun, B1: a man or guy, informally	The common informal sense referring to a man is missing.
 Unruhe:restlessness_agitation	noun, B1: noise or disturbance that prevents peace and quiet	The common external sense of disturbance, as in a classroom, is distinct from inner nervousness and is missing.
-Untergang:downfall_ruin	noun, B1: the sinking of a ship; noun, B1: the setting of the sun	The common physical senses of a ship sinking and the sun setting are missing.
+Untergang:downfall_ruin	noun, B1: the sinking of a ship	The common physical senses of a ship sinking and the sun setting are missing.
+Untergang:downfall_ruin	noun, B1: the setting of the sun	The common physical senses of a ship sinking and the sun setting are missing.
 Untergrund:below_surface	noun, B1: the ground or supporting surface on which something rests	The common sense of a supporting surface, rather than a subsurface layer, is missing.
 Untertitel:subtitle_text	noun, B2: a secondary title that explains or supplements the main title	The common sense of a secondary title for a book or other work is missing.
 Verarbeitung:processing_treatment	noun, B2: the quality of the work used to make or assemble a product	The common workmanship sense, used for clothing and manufactured goods, is missing.
@@ -304,7 +312,8 @@ Weg:path_route	noun, B1: a method or means of achieving something	The common abs
 Weizen:wheat_grain	noun, B1: wheat beer	The common everyday use of Weizen for wheat beer is missing.
 Wille:will_determination	noun, B1: what someone wants or intends to happen	The common sense of someone's wish or intention is distinct from determination and is missing.
 Wrack:wrecked_ship	noun, B2: a badly damaged car or other vehicle	The common use for wrecked cars and other vehicles is not covered by the ship-only entry.
-Wurzel:plant_root	noun, B2: the origin or source of something; noun, B2: a mathematical root of a number	The common origin sense and the elementary mathematical sense are both missing.
+Wurzel:plant_root	noun, B2: the origin or source of something	The common origin sense and the elementary mathematical sense are both missing.
+Wurzel:plant_root	noun, B2: a mathematical root of a number	The common origin sense and the elementary mathematical sense are both missing.
 Zeit:time_duration	noun, A1: time available for doing something	The everyday availability sense used in 'Zeit haben' is missing.
 Zelle:biological_cell	noun, B1: a small room in a prison where a prisoner is kept	The common prison-cell sense is missing.
 Zensur:official_suppression	noun, B1: a grade given for schoolwork or academic performance	The standard school-grade sense is missing.
@@ -336,7 +345,8 @@ anregen:stimulate_encourage	verb, B2: to suggest an idea or propose that somethi
 ansehnlich:considerable_size	adjective, B2: attractive or pleasing in appearance	The common meaning describing an attractive appearance is missing.
 ansetzen:begin_start	verb, B2: to place something against something else	The common physical sense used for positioning a glass or tool against something is missing.
 anstecken:infect	verb, B1: to catch an infectious disease from someone, used reflexively	The common reflexive sense 'sich anstecken', meaning to become infected, is missing.
-anstellen:employ_hire	verb, B1: to do or cause something, especially mischief; verb, B1: to behave awkwardly or make a fuss	The common uses for causing mischief and, reflexively, behaving awkwardly or making a fuss are missing.
+anstellen:employ_hire	verb, B1: to do or cause something, especially mischief	The common uses for causing mischief and, reflexively, behaving awkwardly or making a fuss are missing.
+anstellen:employ_hire	verb, B1: to behave awkwardly or make a fuss	The common uses for causing mischief and, reflexively, behaving awkwardly or making a fuss are missing.
 arm:poor	adjective, A2: deserving sympathy because of suffering or misfortune	The common sympathetic sense, as in 'das arme Kind', is missing.
 astronomisch:astronomy_related	adjective, B2: extremely large, especially of prices or costs	The common figurative sense describing extremely high amounts or costs is missing.
 aufbauen:build_construct	verb, B2: to build on or base something on existing knowledge or earlier work	The common meaning illustrated by 'auf früheren Erfahrungen aufbauen' is missing.
@@ -407,7 +417,8 @@ eben:just_now	particle, B1: used to suggest accepting a situation as unavoidable
 einbinden:integrate_include	verb, B1: to cover a book with protective paper or film	The common everyday sense of putting a protective cover on a book is missing.
 einfach:simple_easy	adverb, A2: simply or just, without anything more	The very common adverbial meaning 'simply' or 'just' is missing.
 einfrieren:freeze_preserve	verb, A2: to become frozen or make a liquid turn to ice	Ordinary physical freezing is a common meaning distinct from preserving food.
-eingehen:arrive_be_received	verb, B2: to address or discuss a topic, question, or point; verb, B1: to die, especially of a plant or small animal	The common senses of addressing a subject and of plants or animals dying are missing.
+eingehen:arrive_be_received	verb, B2: to address or discuss a topic, question, or point	The common senses of addressing a subject and of plants or animals dying are missing.
+eingehen:arrive_be_received	verb, B1: to die, especially of a plant or small animal	The common senses of addressing a subject and of plants or animals dying are missing.
 einladen:invite	verb, A2: to pay for someone's meal, drinks, or entertainment	The common sense of treating someone at one's own expense is distinct from merely inviting them.
 einlassen:let_in_admit	verb, B2: to get involved with someone or agree to undertake something	The common reflexive sense 'sich auf jemanden oder etwas einlassen' is missing.
 einlegen:insert_place_in	verb, B1: to interrupt an activity with a break or stop	The common sense used with pauses, rest days, and stops is missing.
@@ -519,7 +530,8 @@ nördlich:northern_direction	adjective, B1: located in the north or belonging to
 oberflächlich:superficial_shallow	adjective, B2: affecting only the surface and not extending deeply	The common physical sense used for wounds and damage is missing.
 okay:acceptable_fine	interjection, A1: used to express agreement or acceptance	The common standalone response expressing agreement is missing.
 orthodox:conventional_traditional	adjective, B2: relating to the Orthodox Christian churches and their beliefs	The common religious meaning of 'orthodox' is missing.
-positiv:favorable_affirmative	adjective, B1: greater than zero; adjective, B1: indicating that a test detected the condition tested for	The common numerical and test-result meanings are missing.
+positiv:favorable_affirmative	adjective, B1: greater than zero	The common numerical and test-result meanings are missing.
+positiv:favorable_affirmative	adjective, B1: indicating that a test detected the condition tested for	The common numerical and test-result meanings are missing.
 praktisch:useful_practical	adjective, B1: involving actual activities or experience rather than theory	The common adjective sense used in practical training or practical experience is missing.
 professionell:professional_skilled	adjective, B1: done as a paid occupation rather than as an amateur	The common occupational sense contrasting professional and amateur activity is missing.
 qualmen:emit_smoke	verb, B2: to smoke tobacco, especially heavily	The common informal sense of smoking tobacco is missing.
@@ -569,8 +581,10 @@ verfolgen:pursue_person	verb, B2: to pursue a goal, plan, or interest	The common
 verheiraten:marry_someone	verb, B1: to get married, used reflexively	The common reflexive sense of entering a marriage is missing.
 verhängen:impose_penalty	verb, B2: to cover or conceal something with curtains or cloth	The ordinary sense of covering something with hanging fabric is missing.
 verkleiden:dress_up_costume	verb, B2: to cover a surface or structure with another material	The common sense used for covering walls and other surfaces is missing.
-verlassen:leave_depart	verb, B1: to rely on someone or something; adjective, B1: deserted or abandoned	The common reflexive sense 'sich auf jemanden verlassen' and the adjective meaning deserted are missing.
-verlegen:misplace_lose	adjective, B1: embarrassed or self-conscious; verb, B1: to move an appointment or event to another time	The everyday adjective and the common scheduling sense are both missing.
+verlassen:leave_depart	verb, B1: to rely on someone or something	The common reflexive sense 'sich auf jemanden verlassen' and the adjective meaning deserted are missing.
+verlassen:leave_depart	adjective, B1: deserted or abandoned	The common reflexive sense 'sich auf jemanden verlassen' and the adjective meaning deserted are missing.
+verlegen:misplace_lose	adjective, B1: embarrassed or self-conscious	The everyday adjective and the common scheduling sense are both missing.
+verlegen:misplace_lose	verb, B1: to move an appointment or event to another time	The everyday adjective and the common scheduling sense are both missing.
 verlieren:lose_object	verb, A2: to lose a game, competition, or contest	The basic everyday sense opposite to winning is missing.
 vermissen:miss_long_for	verb, B1: to notice that someone or something is missing	The common sense of noticing an absence, without necessarily feeling longing, is missing.
 verpflichten:obligate_commit	verb, B2: to engage or sign someone to work, especially a player or performer	The common sense of engaging someone under contract, especially in sports, is missing.

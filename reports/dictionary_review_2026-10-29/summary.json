@@ -5,7 +5,7 @@
   "batches": 469,
   "apply": 3034,
   "hold": 74,
-  "missing_sense": 623,
+  "missing_sense": 637,
   "notes_accepted": 1203,
   "notes_rejected": 1032,
   "fields": {
@@ -31,7 +31,7 @@
   "batches": 555,
   "apply": 3296,
   "hold": 71,
-  "missing_sense": 1078,
+  "missing_sense": 1120,
   "notes_accepted": 1484,
   "notes_rejected": 1474,
   "fields": {
@@ -56,7 +56,7 @@
   "batches": 536,
   "apply": 2813,
   "hold": 68,
-  "missing_sense": 821,
+  "missing_sense": 834,
   "notes_accepted": 1123,
   "notes_rejected": 1031,
   "fields": {
@@ -81,7 +81,7 @@
   "batches": 501,
   "apply": 2487,
   "hold": 73,
-  "missing_sense": 893,
+  "missing_sense": 916,
   "notes_accepted": 1042,
   "notes_rejected": 926,
   "fields": {
@@ -109,7 +109,7 @@
   "batches": 498,
   "apply": 3651,
   "hold": 402,
-  "missing_sense": 591,
+  "missing_sense": 595,
   "notes_accepted": 1224,
   "notes_rejected": 1067,
   "fields": {

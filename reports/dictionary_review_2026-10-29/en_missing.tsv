@@ -2,12 +2,13 @@ abstract:not_concrete	adjective, B2: describing art that uses shapes and colors 
 abuse:cruel_treatment	verb, B2: to treat a person or animal cruelly or harmfully	The common verb meaning of cruel treatment is missing.
 access:right_to_use	noun, B1: a way of reaching or entering a place	The common physical-entry sense, as in access to a building or road, is missing.
 accessory:additional_item	noun, B1: an item such as a bag, belt, or jewelry that complements clothing	The common clothing and fashion sense is not covered by the functional extra-item sense.
-accompany:go_with_someone	verb, B2: to happen or exist together with something
-verb, B1: to play music while someone sings or plays another instrument	The common co-occurrence and musical-support senses are missing.
+accompany:go_with_someone	verb, B2: to happen or exist together with something	The common co-occurrence and musical-support senses are missing.
+accompany:go_with_someone	verb, B1: to play music while someone sings or plays another instrument	The common co-occurrence and musical-support senses are missing.
 account:bank_arrangement	noun, A2: an arrangement allowing someone to use an online service with a username and password	The everyday online-user sense is missing and is not covered by a bank account.
 acoustic:sound_related	adjective, B2: producing music without electrical amplification	The common musical sense used in 'acoustic guitar' is missing.
 across:from_one_side_to_other	preposition, A2: from one side of something to the other	The common prepositional use in phrases such as 'across the bridge' is missing.
-act:do_something	noun, B1: a main section of a play; noun, B2: a law passed by a legislature	The common theatrical and legislative noun senses are both missing.
+act:do_something	noun, B1: a main section of a play	The common theatrical and legislative noun senses are both missing.
+act:do_something	noun, B2: a law passed by a legislature	The common theatrical and legislative noun senses are both missing.
 action:deed	noun, A2: the process of doing something to achieve a result	The common uncountable sense used in 'take action' is not covered by the single-deed sense.
 addicted:dependent_on_substance	adjective, B2: unable to stop doing an activity because of a strong habit	The common everyday use for activities such as gambling or gaming is missing.
 address:location_details	verb, B1: to write the recipient's name and destination on a letter or package	The common postal verb sense is missing.
@@ -24,7 +25,8 @@ agreement:arrangement	noun, A2: the state of having the same opinion	The common 
 aid:help_support	verb, B2: to help or support someone or something	The common verb meaning of helping or supporting is missing.
 album:music_release	noun, A1: a book for keeping photographs	The common meaning of a book for photographs is missing.
 alcoholic:containing_alcohol	noun, B2: a person who is dependent on alcohol	The common noun meaning referring to a person with alcohol dependence is missing.
-alert:warn	adjective, B2: watchful and ready to notice or respond; noun, B2: a warning of danger or a problem	The common adjective and noun meanings are both missing.
+alert:warn	adjective, B2: watchful and ready to notice or respond	The common adjective and noun meanings are both missing.
+alert:warn	noun, B2: a warning of danger or a problem	The common adjective and noun meanings are both missing.
 ally:supporting_country	noun, B2: a person who supports and helps someone in a shared aim	The common everyday sense of a supportive person is missing.
 along:forward_along_path	preposition, A2: from one part of a road or path to another	The common prepositional use for movement on a road or path is not covered by the beside sense.
 amateur:non_professional	adjective, B1: doing an activity for pleasure rather than as a paid job	The common nonprofessional adjective sense is missing; the existing adjective entry covers lack of skill.
@@ -63,7 +65,8 @@ attractive:physically_pleasing	adjective, B1: appealing because of its advantage
 audio:sound_related	noun, B1: sound that is recorded, transmitted, or played	The common noun sense referring to recorded or transmitted sound is missing.
 automatic:self_operating	adjective, B2: done without conscious thought, as a habit or reflex	The common sense describing an unthinking or habitual response is missing.
 auxiliary:additional_helping	noun, B2: a verb used with another verb to form tenses, questions, or negatives	The common grammatical noun sense, meaning an auxiliary verb, is missing.
-average:typical_normal	adjective, A2: calculated by adding amounts and dividing by their number; verb, B2: to have a particular average amount or number	The mathematical adjective sense and the common verb sense are missing.
+average:typical_normal	adjective, A2: calculated by adding amounts and dividing by their number	The mathematical adjective sense and the common verb sense are missing.
+average:typical_normal	verb, B2: to have a particular average amount or number	The mathematical adjective sense and the common verb sense are missing.
 away:to_another_place	adverb, A1: at a particular distance from a place	The common distance sense, as in 'two miles away', is missing.
 back:back_of_body_or_object	verb, B1: to move backward or make a vehicle move backward	The common verb sense used when reversing a vehicle is missing.
 backpack:backpack	verb, B1: to travel while carrying your belongings in a backpack	The common travel verb sense is missing.
@@ -83,7 +86,8 @@ be:exist	verb, A1: used to state someone's or something's identity, qualities, o
 bear:animal	verb, B2: to have or display a name, mark, or feature	The common sense used for bearing a name, signature, or resemblance is missing.
 beat:defeat	verb, B1: for a heart to make regular movements or sounds	The common verb sense describing the action of the heart is missing.
 bed:furniture_for_sleeping	noun, B2: the bottom of a river, lake, or sea	The common sense referring to the bottom of a body of water is missing.
-before:earlier_than	conjunction, A2: earlier than the time when something happens; adverb, A2: at an earlier time	The common conjunction use and the adverb use meaning previously are both missing.
+before:earlier_than	conjunction, A2: earlier than the time when something happens	The common conjunction use and the adverb use meaning previously are both missing.
+before:earlier_than	adverb, A2: at an earlier time	The common conjunction use and the adverb use meaning previously are both missing.
 behind:at_the_back	adverb, A2: in a place after other people have left	The common adverb sense used when someone stays after others leave is missing.
 belong:be_owned_by	verb, A2: to be in the right place or situation	The common sense expressing where something should properly be is missing.
 bend:make_curved	verb, A2: to lean your body forward or downward	The common sense of bending down or forward is missing.
@@ -109,7 +113,8 @@ border:line_between_countries	verb, B2: to share a boundary with another country
 bore:make_uninterested	noun, B2: a person who is dull and uninteresting	The common noun sense describing an uninteresting person is missing.
 bother:trouble_someone	verb, A2: to make an effort or take the trouble to do something	The common effort sense, as in 'Don't bother to call,' is missing.
 bottom:lowest_part	adjective, A2: lowest in position or rank	The common adjective sense used in 'the bottom shelf' and 'bottom place' is missing.
-bow:bend_forward	noun, B2: a stick with stretched hair used to play string instruments; noun, B2: a forward bend of the head or body to show respect	The common musical-instrument sense and the noun meaning a respectful gesture are missing.
+bow:bend_forward	noun, B2: a stick with stretched hair used to play string instruments	The common musical-instrument sense and the noun meaning a respectful gesture are missing.
+bow:bend_forward	noun, B2: a forward bend of the head or body to show respect	The common musical-instrument sense and the noun meaning a respectful gesture are missing.
 box:container	verb, B2: to fight with the fists as a sport	The common verb meaning to participate in the sport of boxing is missing.
 brag:boastful_talk	verb, B1: to talk too proudly about your achievements or abilities	The verb is the word's main everyday use and is missing.
 brainstorm:idea_session	verb, B2: to suggest and discuss ideas to solve a problem or plan something	The common verb sense of generating ideas is missing.
@@ -160,10 +165,14 @@ character:personality_traits	noun, B1: a letter, number, or other written or pri
 charge:fee	noun, B1: an official accusation that someone has committed a crime	The common noun sense meaning a formal criminal accusation is missing.
 charm:attractive_quality	verb, B2: to attract and delight someone through pleasant or appealing qualities	The common verb sense meaning to win someone over is missing.
 cheap:low_price	adjective, B1: unwilling to spend money; not generous	The common sense describing a person who is unwilling to spend money is missing.
-check:examine_verify	verb, A2: to mark an item to show it is done or correct; noun, A2: an examination to make sure something is correct or safe; noun, B1: a written order directing a bank to pay money	The common marking verb, examination noun, and bank-payment noun are missing.
+check:examine_verify	verb, A2: to mark an item to show it is done or correct	The common marking verb, examination noun, and bank-payment noun are missing.
+check:examine_verify	noun, A2: an examination to make sure something is correct or safe	The common marking verb, examination noun, and bank-payment noun are missing.
+check:examine_verify	noun, B1: a written order directing a bank to pay money	The common marking verb, examination noun, and bank-payment noun are missing.
 checker:person_who_checks	noun, B2: a small round playing piece used in the board game checkers	The common American English sense referring to a board-game piece is missing.
-chicken:bird	noun, A1: meat from this bird eaten as food; noun, B2: an informal word for a person who is easily frightened	Both the basic food sense and the common informal coward sense are missing.
-chill:cold_feeling	verb, B1: to make or become cold; verb, B2: to relax or spend time calmly	The common cooling verb and informal relaxing verb are both missing.
+chicken:bird	noun, A1: meat from this bird eaten as food	Both the basic food sense and the common informal coward sense are missing.
+chicken:bird	noun, B2: an informal word for a person who is easily frightened	Both the basic food sense and the common informal coward sense are missing.
+chill:cold_feeling	verb, B1: to make or become cold	The common cooling verb and informal relaxing verb are both missing.
+chill:cold_feeling	verb, B2: to relax or spend time calmly	The common cooling verb and informal relaxing verb are both missing.
 chip:small_piece	noun, A2: a thin, crisp slice of potato fried in oil, especially in American English	The common American potato-chip sense is distinct from the existing British fried-potato sense.
 chirp:bird_sound	verb, B1: to make a short, high sound like a small bird or insect	The common verb sense describing the sound birds and insects make is missing.
 choke:block_airway	verb, B1: to stop someone from breathing by blocking or squeezing their throat	The common transitive sense of preventing someone from breathing is missing.
@@ -179,8 +188,10 @@ clash:fight_conflict	verb, B2: to happen at the same time as another event, prev
 class:lesson	noun, B1: a social group of people with a similar economic or social position	The common social-group sense of class is missing.
 classic:typical_example	noun, B1: a work of lasting value that is widely admired	The common noun sense referring to an admired book, film, or other work is missing.
 classical:traditional_style	adjective, B1: relating to traditional Western orchestral and chamber music rather than popular music	The main everyday meaning used in classical music is not covered by the architectural sense.
-climb:go_up	noun, B1: an act of going up a hill, mountain, or other high place; verb, B1: to increase in amount, level, or value	The common noun for an ascent and the common verb meaning increase are missing.
-clip:fastener	verb, B1: to fasten something with a clip; verb, B2: to cut small pieces from something or trim it	The common verb senses of fastening and trimming are missing.
+climb:go_up	noun, B1: an act of going up a hill, mountain, or other high place	The common noun for an ascent and the common verb meaning increase are missing.
+climb:go_up	verb, B1: to increase in amount, level, or value	The common noun for an ascent and the common verb meaning increase are missing.
+clip:fastener	verb, B1: to fasten something with a clip	The common verb senses of fastening and trimming are missing.
+clip:fastener	verb, B2: to cut small pieces from something or trim it	The common verb senses of fastening and trimming are missing.
 clone:make_genetic_copy	noun, B2: an exact genetic copy of a living thing	The common biological noun sense is missing.
 close:nearby	adverb, A2: near in distance or time	The common adverb sense, as in coming close, is missing.
 club:organization	noun, B1: a stick used to hit a ball in golf	The common golf-equipment sense is missing.
@@ -209,7 +220,8 @@ compress:medical_pad	verb, B1: to press something into a smaller space or make i
 compression:squeezing_pressure	noun, B2: the process of reducing the size of computer files or data	The common computing sense of reducing file or data size is missing.
 concern:worry	verb, B2: to make someone feel worried	The common verb sense meaning to worry someone is missing.
 conclusion:end_result	noun, B1: the final part or ending of a text, speech, or event	The common ending sense is not covered by the existing final-result definition and example.
-condition:state_of_health	noun, B1: circumstances affecting how people live or work; noun, B2: an illness or medical problem	The common circumstances and medical-problem senses are distinct from physical state and requirements.
+condition:state_of_health	noun, B1: circumstances affecting how people live or work	The common circumstances and medical-problem senses are distinct from physical state and requirements.
+condition:state_of_health	noun, B2: an illness or medical problem	The common circumstances and medical-problem senses are distinct from physical state and requirements.
 conduct:behavior	verb, B2: to allow heat or electricity to pass through	The common heat-and-electricity sense of the verb is missing.
 cone:geometric_shape	noun, B1: a pointed object placed on roads to mark hazards or control traffic	The common traffic-control sense is missing.
 conflict:disagreement_fight	verb, B2: to be opposed or incompatible, so two things cannot both be true or happen	The common verb sense describing incompatible accounts, requirements, or plans is missing.
@@ -239,7 +251,8 @@ crow:black_bird	verb, B2: to make the loud call of a rooster	The common verb sen
 crowd:many_people	verb, B1: to gather closely together in a large group	The common verb sense used for people gathering closely together is missing.
 crown:royal_headpiece	verb, B2: to officially make someone king or queen in a ceremony	The common verb sense of formally installing a king or queen is missing.
 curl:hair_curl	verb, B1: to form a curved or spiral shape, or make something take this shape	The common verb sense used for curling hair and bending objects is missing.
-current:happening_now	noun, B1: a flow of water or air; noun, B1: a flow of electricity	Both common noun meanings, flowing water or air and electric current, are missing.
+current:happening_now	noun, B1: a flow of water or air	Both common noun meanings, flowing water or air and electric current, are missing.
+current:happening_now	noun, B1: a flow of electricity	Both common noun meanings, flowing water or air and electric current, are missing.
 curve:bent_line	verb, B2: to bend or form a smoothly bending line	The common verb sense used for bending roads, paths, and shapes is missing.
 cushion:soft_pad	verb, B2: to reduce the force or harmful effect of an impact or difficulty	The common verb sense used in expressions such as cushioning a fall or blow is missing.
 custom:tradition_practice	adjective, B2: made to meet a particular person's needs or wishes	The common adjective sense meaning made to order is missing.
@@ -256,7 +269,8 @@ decay:rot_away	noun, B2: the gradual destruction of something by natural process
 decrease:become_less	verb, B1: to make something smaller in amount, number, or size	The common transitive meaning is missing; the existing verb entry covers only becoming smaller.
 deep:extending_far_down	adjective, B1: very strong or intense, especially feelings	The common figurative meaning used in expressions such as deep concern and deep love is missing.
 defend:protect_from_attack	verb, B2: to argue in support of someone or something, including in court	The common sense of supporting a position or representing an accused person is missing.
-defense:protection_against_attack	noun, B1: a team's players who prevent opponents from scoring; noun, B2: lawyers and arguments supporting an accused person in court	The common sports and courtroom senses are missing.
+defense:protection_against_attack	noun, B1: a team's players who prevent opponents from scoring	The common sports and courtroom senses are missing.
+defense:protection_against_attack	noun, B2: lawyers and arguments supporting an accused person in court	The common sports and courtroom senses are missing.
 defensive:protecting_against_attack	adjective, B2: quick to react to criticism by protecting or justifying yourself	The common everyday sense describing a reaction to criticism is missing.
 degree:academic_qualification	noun, B1: the amount or level of something	The common sense meaning an amount or level is missing.
 delegate:representative	verb, B2: to give a task or responsibility to someone else	The common verb sense of assigning work or responsibility is missing.
@@ -310,8 +324,10 @@ droop:hang_down	verb, B2: to bend or hang downward through weakness or tiredness
 drop:fall	noun, B1: a decrease in an amount, number, or level	The common noun sense used for decreases in prices or temperature is missing.
 drown:die_underwater	verb, B1: to kill someone by keeping them under water	The common transitive meaning of causing death under water is missing.
 drum:musical_instrument	verb, B2: to hit a surface repeatedly, making a steady sound	The common verb sense used for repeatedly tapping a surface is missing.
-dump:discard	verb, B2: to end a romantic relationship with someone; noun, B2: a dirty, unpleasant place	Two common everyday meanings are missing: ending a relationship and describing an unpleasant place.
-duplicate:exact_copy	verb, B2: to make an exact copy of something; adjective, B2: exactly the same as another	The common verb and adjective uses are missing.
+dump:discard	verb, B2: to end a romantic relationship with someone	Two common everyday meanings are missing: ending a relationship and describing an unpleasant place.
+dump:discard	noun, B2: a dirty, unpleasant place	Two common everyday meanings are missing: ending a relationship and describing an unpleasant place.
+duplicate:exact_copy	verb, B2: to make an exact copy of something	The common verb and adjective uses are missing.
+duplicate:exact_copy	adjective, B2: exactly the same as another	The common verb and adjective uses are missing.
 dust:fine_particles	verb, B1: to remove fine dirt from furniture or other surfaces	The common household-cleaning verb is missing.
 dwarf:small_mythical_being	noun, B2: a person whose unusually short stature results from a medical condition	The common sense referring to a person with dwarfism is missing.
 dye:coloring_substance	verb, B1: to change the color of cloth, hair, or another material using a coloring substance	The common verb meaning is missing.
@@ -373,7 +389,8 @@ ferry:boat_service	verb, B2: to carry people or goods across water by boat	The c
 fiber:dietary_fiber	noun, B1: a thin strand of material, especially one used to make cloth	The common material-strand sense is missing.
 fight:physical_conflict	verb, A1: to use physical force against someone	The common physical-combat verb sense is missing.
 figure:number_amount	noun, B2: an important or well-known person	The common sense used in expressions such as 'a leading political figure' is missing.
-file:document_collection	noun, B1: a tool with a rough surface for smoothing or shaping materials; verb, B1: to put documents in order for storage	Both the everyday tool sense and the common document-storage verb sense are missing.
+file:document_collection	noun, B1: a tool with a rough surface for smoothing or shaping materials	Both the everyday tool sense and the common document-storage verb sense are missing.
+file:document_collection	verb, B1: to put documents in order for storage	Both the everyday tool sense and the common document-storage verb sense are missing.
 filling:food_filling	adjective, B2: making you feel full after eating	The common adjective sense describing food that satisfies hunger is missing.
 film:movie	noun, B1: photographic material used in a camera to record pictures	The standard learner-level sense of photographic film is missing.
 filter:device_for_removing	verb, B1: to remove unwanted substances from a liquid or gas	The common verb sense of removing impurities is missing.
@@ -449,7 +466,8 @@ grin:wide_smile	verb, B2: to smile broadly, showing your teeth	The common verb m
 groom:bridegroom	verb, B2: to clean and brush an animal's coat	The common verb sense of caring for an animal's coat is missing.
 ground:surface_of_earth	verb, B2: to punish a child by forbidding them to go out	The common verb sense describing a punishment for children is missing.
 gulp:gulp	verb, B2: to swallow food or drink quickly in large amounts	The common verb sense of swallowing quickly is missing.
-hack:computer_intrusion	verb, B2: to gain unauthorized access to a computer system; verb, B2: to cut roughly with heavy blows	Both common verb senses, computer intrusion and rough cutting, are missing.
+hack:computer_intrusion	verb, B2: to gain unauthorized access to a computer system	Both common verb senses, computer intrusion and rough cutting, are missing.
+hack:computer_intrusion	verb, B2: to cut roughly with heavy blows	Both common verb senses, computer intrusion and rough cutting, are missing.
 hail:frozen_rain	noun, B1: small balls of ice that fall from the sky	The common noun sense referring to frozen precipitation is missing.
 hamburger:hamburger_sandwich	noun, A2: ground beef used as food, especially in American English	The common American meaning of ground beef, distinct from a formed patty, is missing.
 hang:suspend_attach	verb, B2: to kill someone by suspending them with a rope around the neck	The common execution sense of 'hang' is missing.
@@ -526,7 +544,9 @@ laugh:make_sound_happiness	noun, A2: an act or sound of laughing	The common coun
 launch:start_activity	noun, B2: the introduction of a new product or service	The common noun sense used for a product's introduction is missing.
 laundry:clothes_to_wash	noun, A2: the activity of washing clothes and household fabrics	The common activity sense used in 'do the laundry' is missing.
 law:legal_rules	noun, B1: the study or profession concerned with legal rules	The common academic and professional sense used in 'study law' is missing.
-lead:guide_show_way	verb, B1: to cause something to happen; verb, B1: to be ahead in a race; noun, B1: an advantage over competitors	The common meanings involving outcomes and being ahead of competitors are missing.
+lead:guide_show_way	verb, B1: to cause something to happen	The common meanings involving outcomes and being ahead of competitors are missing.
+lead:guide_show_way	verb, B1: to be ahead in a race	The common meanings involving outcomes and being ahead of competitors are missing.
+lead:guide_show_way	noun, B1: an advantage over competitors	The common meanings involving outcomes and being ahead of competitors are missing.
 leak:escape_fluid	noun, B2: an unauthorized disclosure of secret information	The common noun meaning involving the disclosure of secret information is missing.
 leap:jump	noun, B1: a high or long jump	The common noun sense meaning a jump is missing.
 least:smallest_amount	adverb, A2: to the smallest degree	The common adverb sense used in expressions such as 'least likely' is missing.
@@ -624,7 +644,8 @@ newborn:recently_born	noun, B2: a baby in its first weeks of life	The common nou
 north:north_direction	adjective, A2: located in or facing the north	The common adjective sense, as in 'the north coast', is missing.
 northeast:direction	adverb, B1: toward the northeast	The common adverbial use for movement toward this direction is missing.
 northwest:direction_region	adverb, B1: toward the northwest	The common adverbial direction sense is missing from the noun and adjective entries.
-note:written_message	verb, B1: to notice or pay attention to something; noun, A2: a piece of paper money	The common noticing sense and the everyday British paper-money sense are missing.
+note:written_message	verb, B1: to notice or pay attention to something	The common noticing sense and the everyday British paper-money sense are missing.
+note:written_message	noun, A2: a piece of paper money	The common noticing sense and the everyday British paper-money sense are missing.
 notice:see_become_aware	noun, B2: advance warning that something will happen, especially that employment or a rental agreement will end	The common advance-warning sense, as in giving two weeks' notice, is missing.
 novel:novel	adjective, B2: new, unusual, or different from what was known before	The common adjective sense used in expressions such as 'a novel approach' is missing.
 nucleus:cell_center	noun, B2: the central part of an atom, containing protons and neutrons	The common atomic sense of 'nucleus' is missing.
@@ -668,7 +689,8 @@ partner:spouse_or_lover	noun, A1: a person you do an activity with	The common se
 party:social_gathering	noun, B1: a group of people traveling or doing an activity together	The common group sense used for travelers, diners, and similar groups is missing.
 pass:go_past	noun, B1: a permit or ticket that allows someone to enter or use a place	The common noun sense granting entry or access is missing.
 passion:strong_enthusiasm	noun, B2: a very strong feeling or emotion, especially love	The common sense of intense emotion, especially love, is missing.
-past:earlier_than_now	noun, A1: the time before now; adjective, A1: happening or existing before now	The common noun and adjective senses referring to earlier time are missing.
+past:earlier_than_now	noun, A1: the time before now	The common noun and adjective senses referring to earlier time are missing.
+past:earlier_than_now	adjective, A1: happening or existing before now	The common noun and adjective senses referring to earlier time are missing.
 paste:adhesive_mixture	verb, B1: to insert copied text or data into a document or file	The everyday computer sense of inserting copied material is missing.
 patch:small_area	verb, B1: to repair a hole or damaged area by covering it with a piece of material	The common verb sense of repairing something with a covering piece is missing.
 path:walkway	noun, B1: a way of achieving something or developing toward a goal	The common figurative sense found in expressions such as 'a path to success' is missing.
@@ -700,7 +722,8 @@ plastic:synthetic_material	adjective, A2: made of plastic	The common adjective s
 play:play_for_fun	verb, A2: to reproduce recorded sound or video	The everyday sense used for playing songs, recordings, and videos is missing.
 plot:storyline	verb, B2: to secretly plan something harmful or illegal	The common verb sense of secretly planning wrongdoing is missing.
 plural:grammatical_form	adjective, A2: referring to more than one or having a grammatical form for more than one	The basic adjective sense used in expressions such as 'plural nouns' is missing.
-point:indicate	noun, A2: a purpose or reason for doing something; noun, B1: an idea or argument expressed in a discussion	The common purpose sense and the sense of an idea or argument are both missing.
+point:indicate	noun, A2: a purpose or reason for doing something	The common purpose sense and the sense of an idea or argument are both missing.
+point:indicate	noun, B1: an idea or argument expressed in a discussion	The common purpose sense and the sense of an idea or argument are both missing.
 polish:polishing_substance	verb, B1: to rub a surface to make it smooth and shiny	The common verb meaning of making something smooth and shiny is missing.
 pool:swimming_pool	verb, B2: to combine money, skills, or resources for a shared purpose	The common verb sense of combining resources is missing.
 poorly:badly	adjective, B1: unwell or ill	The common British adjective meaning unwell is missing.
@@ -718,7 +741,8 @@ premium:high_quality	noun, B2: an amount paid for insurance coverage	The common 
 preschool:before_school_age	noun, B1: a school for young children before they start regular school	The common noun meaning an educational establishment for young children is missing.
 present:gift	verb, B1: to give or show something formally	The common verb sense of formally giving or showing something is missing.
 president:head_of_state	noun, B1: the person who leads an organization, company, or club	The common meaning of president as the head of an organization is missing.
-press:push_physically	noun, B2: a machine used for printing or squeezing things; verb, B1: to make clothes smooth using an iron	The common machine and clothes-ironing senses are missing.
+press:push_physically	noun, B2: a machine used for printing or squeezing things	The common machine and clothes-ironing senses are missing.
+press:push_physically	verb, B1: to make clothes smooth using an iron	The common machine and clothes-ironing senses are missing.
 prey:hunted_animal	verb, B2: to hunt and kill other animals for food	The common hunting verb is missing; its usual complement with 'on' does not make it an idiom.
 price:cost_of_goods	noun, B2: an unpleasant consequence of obtaining or doing something desirable	The common figurative sense describing an unwelcome consequence is missing.
 pride:feeling_of_satisfaction	noun, B2: excessive belief in your own importance or superiority	The common negative sense of excessive self-importance is missing.
@@ -727,8 +751,10 @@ pro:advantage	adjective, B2: professional, especially in sports	The common adjec
 probe:investigation	verb, B2: to investigate something closely by examining it or asking questions	The common verb sense meaning to investigate closely is missing.
 process:series_of_actions	noun, B2: a series of natural changes leading to a result	The common sense describing natural changes, such as digestion or aging, is missing.
 produce:make_create	noun, A2: fresh fruit and vegetables grown for sale	The common noun sense referring to fresh fruit and vegetables is missing.
-professional:work_related	adjective, B1: doing an activity as a paid job rather than a hobby; noun, B1: a person trained and paid to do a particular job	The common paid-versus-amateur adjective sense and the noun referring to a qualified worker are missing.
-profile:public_page	noun, B2: the outline of a person's face seen from the side; noun, B2: a short description of someone's life, work, or character	The common side-view and short biographical description senses are missing.
+professional:work_related	adjective, B1: doing an activity as a paid job rather than a hobby	The common paid-versus-amateur adjective sense and the noun referring to a qualified worker are missing.
+professional:work_related	noun, B1: a person trained and paid to do a particular job	The common paid-versus-amateur adjective sense and the noun referring to a qualified worker are missing.
+profile:public_page	noun, B2: the outline of a person's face seen from the side	The common side-view and short biographical description senses are missing.
+profile:public_page	noun, B2: a short description of someone's life, work, or character	The common side-view and short biographical description senses are missing.
 profit:financial_gain	verb, B2: to gain money or another advantage from something	The common verb sense of gaining money or benefiting from something is missing.
 program:computer_software	noun, B1: a planned series of activities intended to achieve a particular aim	The common sense used in training programs and educational programs is missing.
 proportion:part_of_whole	noun, B2: the relationship between two things in size or amount	The common sense describing relative sizes or amounts is missing.
@@ -747,7 +773,8 @@ question:asking_something	verb, B2: to express doubts about whether something is
 queue:line_of_people	verb, B1: to wait in a line of people	The common verb sense meaning to wait in a line is missing.
 racist:racist_person	adjective, B2: showing prejudice or discrimination based on race	The common adjective sense, as in racist remarks or policies, is missing.
 radical:far_reaching_change	adjective, B2: involving great or complete change	The main everyday adjective sense is missing.
-raise:lift_up	verb, B2: to mention a subject or question for discussion; noun, B1: an increase in pay	Both introducing an issue and the everyday American noun for a pay increase are missing.
+raise:lift_up	verb, B2: to mention a subject or question for discussion	Both introducing an issue and the everyday American noun for a pay increase are missing.
+raise:lift_up	noun, B1: an increase in pay	Both introducing an issue and the everyday American noun for a pay increase are missing.
 rally:public_meeting	verb, B2: to come together to support a person, group, or cause	The common verb sense of gathering to give support is missing.
 range:variety	noun, B1: a group or line of mountains	The common geographical sense meaning a group of mountains is missing.
 rank:position_in_hierarchy	verb, B1: to have or give a particular position in a list or order	The common verb sense of occupying or assigning an ordered position is missing.
@@ -759,17 +786,21 @@ rattle:shaking_sound	verb, B1: to make short knocking sounds, or cause something
 ravage:destroy_severely	verb, B2: to damage or destroy something severely	The word's main verb sense is missing from the noun-only entry.
 reach:arrive_at	verb, B1: to contact someone, especially by telephone	The common sense of successfully contacting someone is missing.
 really:very	adverb, A1: in fact; actually, rather than apparently	The common use asserting what is actually true, rather than intensifying or expressing surprise, is missing.
-rear:rear_position	noun, B1: the back part of something; verb, B2: to raise children or young animals	Both the common noun meaning back part and the everyday verb meaning raise are missing.
+rear:rear_position	noun, B1: the back part of something	Both the common noun meaning back part and the everyday verb meaning raise are missing.
+rear:rear_position	verb, B2: to raise children or young animals	Both the common noun meaning back part and the everyday verb meaning raise are missing.
 reason:cause_or_explanation	verb, B2: to think logically and form judgments or conclusions	The common verb meaning to think logically is missing.
 receiver:signal_receiver	noun, B1: the part of a telephone held to the ear and mouth	The common telephone-handset sense is missing.
-reception:front_desk	noun, B1: a formal party after a wedding or other event; noun, B2: the way people welcome someone or react to something	The common party and welcome-or-reaction senses are missing.
+reception:front_desk	noun, B1: a formal party after a wedding or other event	The common party and welcome-or-reaction senses are missing.
+reception:front_desk	noun, B2: the way people welcome someone or react to something	The common party and welcome-or-reaction senses are missing.
 recruit:recruit_people	noun, B2: a person who has recently joined an organization, especially the armed forces	The common noun sense referring to a new member or soldier is missing.
 red:color	noun, A1: the color of blood	The common noun sense naming the color is missing.
 reference:mention_citation	noun, B2: a mention of someone or something	The common general-mention sense is missing; the existing entry specifically covers citing information sources.
-reflect:show_an_image	verb, B1: to send back light, heat, or sound; verb, B2: to show or express a quality, feeling, or situation	The common physical-return and figurative indication senses are missing.
+reflect:show_an_image	verb, B1: to send back light, heat, or sound	The common physical-return and figurative indication senses are missing.
+reflect:show_an_image	verb, B2: to show or express a quality, feeling, or situation	The common physical-return and figurative indication senses are missing.
 reform:improvement_change	verb, B2: to improve a system, law, or organization by changing it	The common verb meaning of improving a system through changes is missing.
 refrain:repeated_lines	verb, B2: to deliberately avoid doing something	The common verb sense used in requests and instructions is missing.
-refresh:page_reload	verb, B1: to make someone feel less hot or tired; verb, B1: to reload a webpage or update displayed information	The everyday restorative and webpage-reloading verb senses are missing.
+refresh:page_reload	verb, B1: to make someone feel less hot or tired	The everyday restorative and webpage-reloading verb senses are missing.
+refresh:page_reload	verb, B1: to reload a webpage or update displayed information	The everyday restorative and webpage-reloading verb senses are missing.
 refund:money_refunded	verb, B1: to give back money that someone has paid	The common verb sense of returning a payment is missing.
 regular:at_fixed_intervals	noun, B2: a person who frequently visits a particular place	The common noun sense referring to a frequent customer or visitor is missing.
 relation:connection_between	noun, B1: a member of someone's family	The common meaning of a relative or family member is missing.
@@ -823,7 +854,8 @@ sag:downward_droop	verb, B2: to hang or bend down in the middle, especially unde
 sail:travel_by_boat	noun, A2: a large piece of cloth that catches the wind and moves a boat	The common noun sense of the cloth used to propel a boat is missing.
 salsa:dance_music	noun, A2: a spicy sauce made from tomatoes, onions, and peppers	The common food sense of 'salsa' is missing.
 sample:small_amount	verb, B2: to try a small amount of something to find out what it is like	The common verb sense used for trying food, drinks, and other experiences is missing.
-scale:measuring_range	noun, B2: the size or extent of something; noun, B2: the ratio between distances on a map and real distances	The common size and map-ratio meanings are not covered by the existing senses.
+scale:measuring_range	noun, B2: the size or extent of something	The common size and map-ratio meanings are not covered by the existing senses.
+scale:measuring_range	noun, B2: the ratio between distances on a map and real distances	The common size and map-ratio meanings are not covered by the existing senses.
 scarlet:bright_red_colour	adjective, B2: bright red in color	The common adjectival use is missing.
 scene:place_where_event_happens	noun, B2: a particular area of activity and the people involved in it, especially music or art	The common sense used in expressions such as 'the local music scene' is missing.
 scenery:natural_landscape	noun, B2: painted backgrounds and other objects used to represent a place on a theater stage	The common theatrical sense of scenery is missing.
@@ -837,8 +869,8 @@ secure:safe_protected	verb, B2: to obtain or achieve something, especially after
 security:protection_safety	noun, B2: freedom from worry about losing your income, job, or stable living conditions	The common sense found in 'financial security' and 'job security' is missing.
 see:perceive_with_eyes	verb, A2: to meet or visit someone	The everyday meeting or visiting sense, as in seeing a doctor, is missing.
 send:dispatch_message	verb, A2: to tell or arrange for someone to go somewhere	The common use of sending a person somewhere is missing.
-senior:higher_rank	noun, B1: an older adult
-noun, B2: a student in the final year of high school or college	The common older-adult and American final-year-student senses are missing.
+senior:higher_rank	noun, B1: an older adult	The common older-adult and American final-year-student senses are missing.
+senior:higher_rank	noun, B2: a student in the final year of high school or college	The common older-adult and American final-year-student senses are missing.
 sense:perception_faculty	verb, B2: to become aware of something without being told directly	The common verb meaning, used in expressions such as sensing danger, is missing.
 sensitive:easily_upset	adjective, B2: aware of others' feelings; requiring careful handling to avoid offense or disclosure	The common meanings concerning consideration for others and delicate or confidential matters are missing.
 sensitivity:understanding_feelings	noun, B2: the tendency to be easily upset or hurt by criticism	The common meaning of emotional susceptibility to hurt or criticism is missing.
@@ -900,7 +932,8 @@ square:geometric_shape	adjective, A1: having four equal sides and four right ang
 squash:crush_flat	noun, B1: a concentrated fruit drink diluted with water	The everyday British English drink sense is missing.
 stable:steady_not_changing	noun, B1: a building where horses are kept	The common noun sense referring to a building for horses is missing.
 stack:pile	verb, B2: to arrange things in a pile, one on top of another	The common verb sense of arranging things one above another is missing.
-stall:market_booth	verb, B1: to delay or avoid taking action; verb, B2: for an engine to stop running unexpectedly	Both common verb meanings are missing.
+stall:market_booth	verb, B1: to delay or avoid taking action	Both common verb meanings are missing.
+stall:market_booth	verb, B2: for an engine to stop running unexpectedly	Both common verb meanings are missing.
 stand:be_upright	noun, A2: a support or holder for an object	The common noun meaning found in expressions such as 'TV stand' is missing.
 standard:quality_norm	adjective, B1: usual or accepted as normal	The everyday adjective meaning is missing.
 star:celestial_body	noun, A2: a shape with usually five points	The common meaning of a star-shaped symbol or decoration is missing.
@@ -959,11 +992,14 @@ tablespoon:large_spoon	noun, A2: the amount held by a large spoon, used as a coo
 tack:fasten_temporarily	noun, B2: a short nail with a broad, flat head	The common noun sense referring to a small nail is missing.
 tag:label_attached	verb, B1: to attach an identifying label or keyword to something	The common verb sense used for labeling objects and online content is missing.
 take:pick_up_hold	verb, A2: to swallow medicine or another drug	The common everyday sense used in taking pills or medicine is missing.
-tan:brown_colour	noun, A2: darker skin caused by exposure to the sun; adjective, B1: light brown in color; verb, B1: to become or make skin darker in the sun	The common suntan noun, color adjective, and sun-darkening verb senses are missing.
+tan:brown_colour	noun, A2: darker skin caused by exposure to the sun	The common suntan noun, color adjective, and sun-darkening verb senses are missing.
+tan:brown_colour	adjective, B1: light brown in color	The common suntan noun, color adjective, and sun-darkening verb senses are missing.
+tan:brown_colour	verb, B1: to become or make skin darker in the sun	The common suntan noun, color adjective, and sun-darkening verb senses are missing.
 tap:water_fixture	noun, B1: a light, quick touch or hit	The common noun sense corresponding to the light-touch verb is missing.
 tape:sticky_strip	verb, B1: to attach, fasten, or repair something with adhesive tape	The common verb sense used in fastening boxes or attaching objects is missing.
 target:goal_aim	verb, B2: to direct an action or attack at a particular person or thing	The common verb sense of directing an action or attack is missing.
-taste:flavor	noun, A2: the ability to notice flavors; verb, A2: to have a particular flavor	The sensory ability and common linking-verb use, such as food tasting sweet, are missing.
+taste:flavor	noun, A2: the ability to notice flavors	The sensory ability and common linking-verb use, such as food tasting sweet, are missing.
+taste:flavor	verb, A2: to have a particular flavor	The sensory ability and common linking-verb use, such as food tasting sweet, are missing.
 taunt:mocking_remark	verb, B2: to mock or provoke someone with unkind remarks	The common verb sense is missing.
 tax:money_charged_by_government	verb, B1: to require someone to pay tax on income, goods, or property	The common verb sense of imposing a government charge is missing.
 teaspoon:small_spoon	noun, A2: the amount held by a small spoon, used as a cooking measure	The common recipe-measure sense is missing.
@@ -990,12 +1026,14 @@ tile:floor_covering	verb, B2: to cover a floor, wall, or roof with tiles	The com
 till:up_to_time	noun, B1: a cash register or drawer where money is kept	The common noun sense referring to a cash register or its drawer is missing.
 tip:extra_money	verb, B1: to give someone extra money for their service	The common verb meaning of giving a gratuity is missing.
 tire:become_or_make_tired	noun, A2: the rubber covering around a wheel	The main everyday American English noun sense is missing.
-toast:browned_bread	verb, A2: to make bread brown and crisp using heat; verb, B1: to raise a glass and drink in someone's honor	Both common verb meanings are missing.
+toast:browned_bread	verb, A2: to make bread brown and crisp using heat	Both common verb meanings are missing.
+toast:browned_bread	verb, B1: to raise a glass and drink in someone's honor	Both common verb meanings are missing.
 tone:sound_or_expression_quality	noun, B1: a musical sound of a particular pitch	The common sense of a pitched musical sound is not covered by the existing entries.
 total:complete_whole	noun, A2: the final amount after numbers or costs have been added together	The common noun meaning of a sum or final amount is missing.
 touch:make_contact	noun, B1: the sense that lets you feel things through your skin	The common meaning naming one of the five senses is missing.
 tough:difficult	adjective, B2: describing food, especially meat, that is difficult to cut or chew	The common food-related meaning is distinct from difficulty and durability and is missing.
-track:path_route	verb, B2: to follow or monitor someone's or something's movement or progress; noun, B1: marks left on the ground by a person, animal, or vehicle	The common verb meaning and the noun meaning of footprints or vehicle marks are missing.
+track:path_route	verb, B2: to follow or monitor someone's or something's movement or progress	The common verb meaning and the noun meaning of footprints or vehicle marks are missing.
+track:path_route	noun, B1: marks left on the ground by a person, animal, or vehicle	The common verb meaning and the noun meaning of footprints or vehicle marks are missing.
 trade:buying_and_selling	verb, B1: to exchange something for something else	The common verb sense of swapping items is not covered by buying and selling commercially.
 tragedy:sad_event	noun, B2: a serious play that ends unhappily, often with a main character's death	The common literary sense of a tragic play is missing.
 trail:path	verb, B2: to hang down or drag along a surface behind someone or something	The common sense used of long clothing or other objects dragging behind something is missing.
@@ -1038,7 +1076,8 @@ variety:assortment	noun, B2: a particular type of something, especially a plant 
 vary:differ	verb, B2: to deliberately change something or introduce different kinds	The common transitive sense, as in varying your diet or routine, is missing.
 vegan:no_animal_products	noun, B1: a person who eats no animal products	The common noun referring to a person is missing.
 vegetarian:person_who_eats_no_meat	adjective, B1: containing no meat or fish, or describing someone who eats neither	The everyday adjective used for meals, diets, and people is missing.
-vice:deputy	noun, B2: immoral behavior or a bad habit; noun, B2: a tool that holds an object firmly while work is done on it	The common bad-habit sense and the British English clamping-tool sense are missing.
+vice:deputy	noun, B2: immoral behavior or a bad habit	The common bad-habit sense and the British English clamping-tool sense are missing.
+vice:deputy	noun, B2: a tool that holds an object firmly while work is done on it	The common bad-habit sense and the British English clamping-tool sense are missing.
 vine:climbing_plant	noun, B1: a climbing plant that produces grapes	The common grape-producing plant sense is not explicitly covered by the generic climbing-plant entry.
 vintage:wine_year	adjective, B2: old and characteristic of an earlier period, especially clothing or accessories	The common adjective sense used for older clothing and accessories is missing.
 violent:using_force	adjective, B1: very strong or intense, especially storms, movements, or reactions	The common nonhuman sense used in expressions such as 'violent storm' is missing.
@@ -1059,7 +1098,8 @@ what:question_word	determiner, A1: used before a noun to ask which thing or kind
 where:in_what_place	conjunction, A2: in or at the place that	The common non-question use, as in staying where one is, is missing.
 which:question_choice	pronoun, A1: used to ask which person or thing from a known set	The common independent pronoun use, as in 'Which is yours?', is missing.
 whip:beat_with_whip	noun, B2: a long, flexible strip with a handle used to strike animals or people	The common noun meaning for the striking implement is missing.
-white:white_colour	noun, A1: the color of milk or fresh snow; adjective, B1: belonging to a light-skinned ethnic group, especially of European origin	The common color noun and ethnic adjective senses are missing.
+white:white_colour	noun, A1: the color of milk or fresh snow	The common color noun and ethnic adjective senses are missing.
+white:white_colour	adjective, B1: belonging to a light-skinned ethnic group, especially of European origin	The common color noun and ethnic adjective senses are missing.
 wind:moving_air	verb, B2: to wrap thread, wire, or similar material around something	The common transitive wrapping sense is distinct from a road following a curved route.
 window:glass_opening	noun, B1: an area on a computer screen displaying a program or document	The common computer-screen sense is missing.
 wink:close_one_eye	verb, B1: to close one eye briefly as a signal	The everyday verb sense is missing.
