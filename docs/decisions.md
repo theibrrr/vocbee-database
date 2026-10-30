@@ -933,3 +933,4 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
 101. **Eksik anlamlar pipeline ile eklenir** (2026-10-30, kullanıcı: "eksik içeriği de tamamlayalım. pilotunu yap kontrolünü sağla full halini … başlat").
     - `tools/add_missing_senses.py`: Sol'un "emin" kabul ettiği eksik anlamları mevcut kelimelere yeni anlam olarak ekler (sense_key gloss'tan, manual_fixes field add_sense); içerik `python -m wabeely --target <t> run` ile (DeepSeek + Luna, iki model + kontroller).
     - Pilot: 5 × 20 anlam, $0,11, içerik iyi. Tam koşu: 3.883 anlam, tahmin ~$4,4.
+    - Tam koşu bitti (2026-10-30): 3.883 anlam, $3,98 (pilot dahil); 3.845 done, 38 review. Export temiz; toplam anlam 66.563. Devir belgesi: `claude_to_codex.md`.
