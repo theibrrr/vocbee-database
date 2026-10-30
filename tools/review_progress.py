@@ -23,8 +23,9 @@ DB = ROOT / "build" / "azure_review.db"
 def lines(work: Path) -> list[str]:
     targets = sorted(d for d in work.iterdir() if (d / "batches").is_dir())
     total = sum(len(list((d / "batches").glob("batch_*.txt"))) for d in targets)
-    models = sorted({p.name.split("_")[1] for d in targets for p in d.glob("results_*")}
-                    | {p.stem[len("run_"):] for d in targets for p in d.glob("run_*.log")})
+    # one bar per results folder kind (results_sol_medium_v2 → sol v2): a pilot and the full run are told apart
+    kinds = sorted({p.name[len("results_"):] for d in targets for p in d.glob("results_*") if p.is_dir()})
+    models = [k for k in kinds if not any(k != o and o.startswith(k) for o in kinds)] or kinds
     try:
         c = sqlite3.connect(f"file:{DB.as_posix()}?mode=ro", uri=True, timeout=5)
         cost = dict(c.execute("SELECT model, coalesce(sum(cost_usd), 0) FROM calls WHERE ok=1 AND work LIKE ? "
@@ -33,8 +34,10 @@ def lines(work: Path) -> list[str]:
     except sqlite3.OperationalError:
         cost = {}
     out = [f"[{datetime.now():%H:%M:%S}] {work.name}: {len(targets)} dil, {total} parti"]
-    for m in models:
-        done = sum(len(list(d.glob(f"results_{m}_*/batch_*.review.json"))) for d in targets)
+    for kind in models:
+        m = kind.split("_")[0]
+        # .review.json (review) or .decisions.json (dictionary_followup, decision 100)
+        done = sum(len(list((d / f"results_{kind}").glob("batch_*.*.json"))) for d in targets)
         state = "bitti" if done >= total else "çalışıyor"
         for d in targets:
             log = d / f"run_{m}.log"
@@ -45,8 +48,8 @@ def lines(work: Path) -> list[str]:
                 state = f"{d.name}: flex kapasitesi bekleniyor"
         pct = 100 * done / max(total, 1)
         full = int(round(pct / 100 * 30))
-        out.append(f"  {m:5} [{'█' * full}{'░' * (30 - full)}] %{pct:5.1f} | {done}/{total} parti | "
-                   f"${cost.get(m, 0):.3f} | {state}")
+        out.append(f"  {kind:16} [{'█' * full}{'░' * (30 - full)}] %{pct:5.1f} | {done}/{total} parti | "
+                   f"{m} toplam ${cost.get(m, 0):.3f} | {state}")
     return out
 
 
