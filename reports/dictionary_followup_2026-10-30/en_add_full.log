@@ -1,0 +1,17 @@
+en: eklenecek 956, atlanan {'already added': 20, 'same as an existing sense': 1}
+  against:contact_supported_surface (preposition, A2) in contact with or supported by a surface
+  age:grow_older_make (verb, B2) to grow older or make someone or something older
+  agreement:state_having_same (noun, B1) the state of having the same opinion
+  aid:help_support_2 (verb, B2) to help or support someone or something
+  alcoholic:person_dependent_alcohol (noun, B2) a person who is dependent on alcohol
+  alert:watchful_ready_notice (adjective, B2) watchful and ready to notice or respond
+  alert:warning_danger_problem (noun, B2) a warning of danger or a problem
+  ally:person_supports_helps (noun, B2) a person who supports and helps someone in a shared aim
+  along:one_part_road (preposition, A2) from one part of a road or path to another
+  amateur:doing_activity_pleasure (adjective, B1) doing an activity for pleasure rather than as a paid job
+  anchor:secure_boat_place (verb, B2) to secure a boat in place by lowering an anchor
+  angel:very_kind_helpful (noun, B1) a very kind or helpful person
+  anger:make_feel_angry (verb, B2) to make someone feel angry
+  another:different_person_thing (determiner, A1) a different person or thing, rather than this one
+  antenna:one_two_feelers (noun, B2) one of the two feelers on an insect's head
+Yazıldı: 956 anlam. Sonra: python -m wabeely --target en run

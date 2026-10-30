@@ -1,0 +1,17 @@
+es: eklenecek 794, atlanan {'already added': 20, 'same as an existing sense': 2}
+  aficionado:person_practices_activity (noun, B1) a person who practices an activity without being a professional
+  agotar:make_extremely_tired (verb, B1) to make someone extremely tired
+  aguja:hollow_needle_give (noun, B1) a hollow needle used to give injections or draw blood
+  aislante:material_prevents_heat (noun, B2) a material that prevents heat, sound, or electricity from passing through
+  ala:side_part_aircraft (noun, B1) a side part of an aircraft that helps it fly
+  albanés:language_spoken_albania (noun, B1) the language spoken in Albania
+  alcohol:liquid_disinfection_found (noun, B1) the liquid used for disinfection and found in intoxicating drinks
+  alejar:move_away_reflexively (verb, A2) to move away from someone or something, used reflexively
+  alemán:german_language (noun, A1) the German language
+  alerta:warning_danger (noun, B1) a warning of danger
+  alimenticio:nourishing_providing_nourishment (adjective, B1) nourishing; providing nourishment
+  alojar:stay_temporarily_somewhere (verb, A2) to stay temporarily somewhere, especially in a hotel, used reflexively
+  alto:large_amount_degree (adjective, A2) large in amount, degree, or level, such as a price or temperature
+  amado:loved_held_deep (adjective, B1) loved or held in deep affection
+  amar:feel_deep_nonromantic (verb, A1) to feel deep, nonromantic love for someone or something
+Yazıldı: 794 anlam. Sonra: python -m wabeely --target es run

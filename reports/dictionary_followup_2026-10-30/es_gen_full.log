@@ -1,0 +1,61 @@
+Seçim: 8993 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 8993 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter        594     615     710    0.2472
+  arbiter   gpt-6-luna       senses_arbiter        2338     351     690    0.8887
+  arbiter   gpt-6-luna       translate_arbiter    10288     512     660    3.9218
+  deepseek  deepseek-flash   content_audit        10486     944     110    4.3537
+  deepseek  deepseek-flash   content_generate     10980     779      70    3.4885
+  deepseek  deepseek-flash   senses_propose        8993    1019     120    4.0442
+  deepseek  deepseek-flash   senses_vote           8993     946     260    5.3580
+  deepseek  deepseek-flash   translate            79138     739      30   20.3940
+  deepseek  deepseek-flash   translate_check      27698     573      40    6.0909
+  openai    gpt-6-luna       content_audit        10486     711     170    1.6368
+  openai    gpt-6-luna       content_generate     10980     666     130    1.4450
+  openai    gpt-6-luna       senses_merge          3597     367     220    0.5277
+  openai    gpt-6-luna       senses_propose        8993     803     180    1.5315
+  openai    gpt-6-luna       senses_vote           8993     781     320    2.1412
+  openai    gpt-6-luna       translate            79138     649      90    8.6973
+  openai    gpt-6-luna       translate_check      27698     481     100    2.7172
+  TOPLAM: ~309395 çağrı, ~$67.48   (10.000 kelime için ~$75.04)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 0 kelime, 24 paralel
+
+Aşama 3 (content): 781 kelimenin anlamları
+  content: 10/781
+  content: 20/781
+  content: 30/781
+  content: 40/781
+  content: 50/781
+  content: 60/781
+  content: 70/781
+  content: 80/781
+  content: 90/781
+  content: 100/781
+  content: 110/781
+  content: 120/781
+  content: 130/781
+  content: 140/781
+  content: 150/781
+  content: 160/781
+  content: 170/781
+  content: 180/781
+  content: 190/781
+  content: 200/781
+  content: 210/781
+  content: 220/781
+  content: 230/781
+  content: 240/781
+  content: 250/781
+  content: 260/781
+  content: 270/781
+  content: 280/781
+  content: 290/781
+  content: 300/781
+  content: 310/781
+  content: 320/781
+  content: 330/781
+  content: 340/781
+  content: 350/781

@@ -1,0 +1,63 @@
+Seçim: 8695 kelime (1 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 1 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0000
+  arbiter   gpt-6-luna       senses_arbiter           0     351     690    0.0001
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0004
+  deepseek  deepseek-flash   content_audit            1     944     110    0.0005
+  deepseek  deepseek-flash   content_generate         1     779      70    0.0004
+  deepseek  deepseek-flash   senses_propose           1    1019     120    0.0004
+  deepseek  deepseek-flash   senses_vote              1     946     260    0.0006
+  deepseek  deepseek-flash   translate                9     739      30    0.0023
+  deepseek  deepseek-flash   translate_check          3     573      40    0.0007
+  openai    gpt-6-luna       content_audit            1     711     170    0.0002
+  openai    gpt-6-luna       content_generate         1     666     130    0.0002
+  openai    gpt-6-luna       senses_merge             0     367     220    0.0001
+  openai    gpt-6-luna       senses_propose           1     803     180    0.0002
+  openai    gpt-6-luna       senses_vote              1     781     320    0.0002
+  openai    gpt-6-luna       translate                9     649      90    0.0010
+  openai    gpt-6-luna       translate_check          3     481     100    0.0003
+  TOPLAM: ~34 çağrı, ~$0.01   (10.000 kelime için ~$75.04)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 1 kelime, 24 paralel
+  senses: 1/1
+
+Aşama 3 (content): 855 kelimenin anlamları
+  content: 10/855
+  content: 20/855
+  content: 30/855
+  content: 40/855
+  content: 50/855
+  content: 60/855
+  content: 70/855
+  content: 80/855
+  content: 90/855
+  content: 100/855
+  content: 110/855
+  content: 120/855
+  content: 130/855
+  content: 140/855
+  content: 150/855
+  content: 160/855
+  content: 170/855
+  content: 180/855
+  content: 190/855
+  content: 200/855
+  content: 210/855
+  content: 220/855
+  content: 230/855
+  content: 240/855
+  content: 250/855
+  content: 260/855
+  content: 270/855
+  content: 280/855
+  content: 290/855
+  content: 300/855
+  content: 310/855
+  content: 320/855
+  content: 330/855
+  content: 340/855
+  content: 350/855
+  content: 360/855

@@ -1,0 +1,34 @@
+Seçim: 9134 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 9134 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter        603     615     710    0.2511
+  arbiter   gpt-6-luna       senses_arbiter        2375     351     690    0.9027
+  arbiter   gpt-6-luna       translate_arbiter    10449     512     660    3.9833
+  deepseek  deepseek-flash   content_audit        10650     944     110    4.4220
+  deepseek  deepseek-flash   content_generate     11153     779      70    3.5432
+  deepseek  deepseek-flash   senses_propose        9134    1019     120    4.1076
+  deepseek  deepseek-flash   senses_vote           9134     946     260    5.4420
+  deepseek  deepseek-flash   translate            80379     739      30   20.7137
+  deepseek  deepseek-flash   translate_check      28133     573      40    6.1864
+  openai    gpt-6-luna       content_audit        10650     711     170    1.6625
+  openai    gpt-6-luna       content_generate     11153     666     130    1.4677
+  openai    gpt-6-luna       senses_merge          3654     367     220    0.5360
+  openai    gpt-6-luna       senses_propose        9134     803     180    1.5555
+  openai    gpt-6-luna       senses_vote           9134     781     320    2.1748
+  openai    gpt-6-luna       translate            80379     649      90    8.8337
+  openai    gpt-6-luna       translate_check      28133     481     100    2.7598
+  TOPLAM: ~314246 çağrı, ~$68.54   (10.000 kelime için ~$75.04)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 0 kelime, 24 paralel
+
+Aşama 3 (content): 20 kelimenin anlamları
+  content: 10/20
+  content: 20/20
+
+Bitti. Çağrı: 251 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0229
+  arbiter: $0.0027
+  deepseek: $0.0107
+  openai: $0.0095
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)

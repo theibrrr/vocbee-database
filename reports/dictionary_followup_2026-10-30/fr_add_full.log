@@ -1,0 +1,17 @@
+fr: eklenecek 878, atlanan {'already added': 20, 'same as an existing sense': 2}
+  adverse:belonging_opposing_side (adjective, B1) belonging to the opposing side in a contest or conflict
+  affaire:case_investigated_police (noun, B1) a case investigated by the police or dealt with in court
+  agiter:move_about_restlessly (verb, B1) to move about restlessly or excitedly
+  aiguille:thin_hollow_instrument (noun, A2) a thin hollow instrument used to inject medicine or draw blood
+  aile:section_building_extending (noun, B1) a section of a building extending from its main part
+  aimant:loving_affectionate (adjective, B2) loving and affectionate
+  air:tune_melody (noun, B1) a tune or melody
+  albanais:language_spoken_albania (noun, B1) the language spoken in Albania
+  album:book_collecting_photographs (noun, A2) a book for collecting photographs or pictures
+  alcool:chemical_substance_disinfectants (noun, B1) a chemical substance used in disinfectants, solvents, and alcoholic drinks
+  alerte:physically_lively_agile (adjective, B2) physically lively, agile, and quick to react
+  alibi:evidence_was_elsewhere (noun, B2) evidence that someone was elsewhere when a crime occurred
+  alimentation:supply_electricity_fuel (noun, B1) the supply of electricity or fuel to a device
+  allemand:relating_germany_people (adjective, A1) relating to Germany or its people
+  aller:going_do_expressing (verb, A1) to be going to do something, expressing a future action
+Yazıldı: 878 anlam. Sonra: python -m wabeely --target fr run

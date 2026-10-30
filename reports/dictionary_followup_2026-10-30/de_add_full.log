@@ -1,0 +1,17 @@
+de: eklenecek 601, atlanan {'already added': 20, 'same as an existing sense': 4}
+  Auslöser:button_release_camera (noun, B2) a button used to release a camera's shutter
+  Aussprache:open_discussion_intended (noun, B2) an open discussion intended to clarify problems or resolve disagreements
+  Austausch:sharing_ideas_information (noun, B1) sharing ideas, information, or experiences with others
+  Bad:act_washing_soaking (noun, A2) an act of washing or soaking oneself in a bathtub
+  Ballon:large_gas_filled (noun, B1) a large gas-filled aircraft that carries people in a basket
+  Bau:animal_s_underground (noun, B1) an animal's underground home or burrow
+  Bauer:pawn_chess (noun, B2) a pawn in chess
+  Baustein:toy_block_children (noun, A2) a toy block used by children to build things
+  Beachtung:observance_rules_instructions (noun, B2) observance of rules, instructions or requirements
+  Becken:metal_percussion_instrument (noun, B1) a metal percussion instrument struck with a stick or against another such instrument
+  Bedienung:service_given_customers (noun, B1) the service given to customers in a restaurant or shop
+  Begegnung:match_between_opposing (noun, B2) a match between opposing players or teams in a sport
+  Begleitung:music_played_support (noun, B2) music played to support a singer or another instrument
+  Beitrag:given_done_help (noun, B1) something given or done to help achieve a shared result
+  Bequemlichkeit:laziness_unwillingness_make (noun, B2) laziness or unwillingness to make an effort
+Yazıldı: 601 anlam. Sonra: python -m wabeely --target de run

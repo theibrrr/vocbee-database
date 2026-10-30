@@ -1,0 +1,62 @@
+Seçim: 9848 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 9848 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter        650     615     710    0.2707
+  arbiter   gpt-6-luna       senses_arbiter        2560     351     690    0.9732
+  arbiter   gpt-6-luna       translate_arbiter    11266     512     660    4.2946
+  deepseek  deepseek-flash   content_audit        11483     910     110    4.6505
+  deepseek  deepseek-flash   content_generate     12024     744      70    3.6939
+  deepseek  deepseek-flash   senses_propose        9848     984     120    4.3252
+  deepseek  deepseek-flash   senses_vote           9848     912     260    5.7670
+  deepseek  deepseek-flash   translate            86662     704      30   21.4229
+  deepseek  deepseek-flash   translate_check      30332     573      40    6.6700
+  openai    gpt-6-luna       content_audit        11483     676     170    1.7523
+  openai    gpt-6-luna       content_generate     12024     631     130    1.5403
+  openai    gpt-6-luna       senses_merge          3939     367     220    0.5779
+  openai    gpt-6-luna       senses_propose        9848     768     180    1.6426
+  openai    gpt-6-luna       senses_vote           9848     747     320    2.3113
+  openai    gpt-6-luna       translate            86662     614      90    9.2209
+  openai    gpt-6-luna       translate_check      30332     481     100    2.9756
+  TOPLAM: ~338811 çağrı, ~$72.09   (10.000 kelime için ~$73.20)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 0 kelime, 24 paralel
+
+Aşama 3 (content): 550 kelimenin anlamları
+  content: 10/550
+  content: 20/550
+  content: 30/550
+  content: 40/550
+  content: 50/550
+  content: 60/550
+  content: 70/550
+  content: 80/550
+  content: 90/550
+  content: 100/550
+  content: 110/550
+  content: 120/550
+  content: 130/550
+  content: 140/550
+  content: 150/550
+  content: 160/550
+  content: 170/550
+  content: 180/550
+  content: 190/550
+  content: 200/550
+  content: 210/550
+  content: 220/550
+  content: 230/550
+  content: 240/550
+  content: 250/550
+  content: 260/550
+  content: 270/550
+  content: 280/550
+  content: 290/550
+  content: 300/550
+  content: 310/550
+  content: 320/550
+  content: 330/550
+  content: 340/550
+  content: 350/550
+  content: 360/550

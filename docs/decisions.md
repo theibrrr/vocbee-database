@@ -922,3 +922,14 @@ Ayrıntılar `docs/findings/scale_500_findings.md` dosyasında.
     - Export'a eklendi: `definitions.gives_away`, `translations.gives_away` (rank 1 çeviri ipucu), `examples.gives_away` ve `examples.highlights` (rank 1 cümlenin boşaltılan aralıkları "a-b;c-d"). Gerçek veritabanında 877.623 ipucunun hepsi bu tablolardan birebir üretiliyor (test: `test_hints_can_be_built_from_the_tables`).
     - `hints` tablosu, uygulama ipuçlarını kendisi üretene kadar kalır; sonra publish onu da atar (~80 MB).
     - Güncelleme (aynı gün, uygulama ajanı): `senses.commonness` uygulamada kullanılıyor (bonus kelimeler, eşleştirme sırası), kopyada kalır. Uygulama ipuçlarını artık kendisi üretiyor: kopyadan `hints` ve `hint_types` da atılır; `publish_to_app.py`'deki HintType kontrolü kaldırıldı (uygulamada `fromDb` yok). Kopya `meta.app_copy` = 2 taşır; eski kurallarla yapılmış kopya yeniden yapılır.
+
+100. **Takip kararlarını Sol verir, Claude yalnız "emin değil"lere bakar** (2026-10-30, kullanıcı: "iyi net bir promptla … SOL"; "tüm önerilerini kabul ediyorum").
+    - `prompts/dictionary_followup.v2.md` (görevler: decide = anlam silme / başlık, repair = kontrolden geçemeyen düzeltme, missing = eksik anlam; her kararda güven high/low). Araçlar: `tools/review/build_followup_batches.py`, `azure_review.py --schema followup`, `tools/review/collect_followup.py`.
+    - Politikalar: kendi başlığı olan kadın biçimleri kalır (Kellnerin, actriz); Türkçede yaygın bitişik yazım kalır; ortaç sıfatlar ve bilinçli edat/çekimli girdiler kalır; başka türde eksik anlam geçerli.
+    - Kullanıcı (aynı gün): şapka/yazım ayrıntısına takılma; önemli olan anlam, bulmaca, tanım ve örnek. **Başlık değişikliklerinin hiçbiri uygulanmadı.** 27 Türkçe çekimli biçim (senin, onun, buraya, dışarıda, başarıyla…) **kalır**.
+    - Uygulanan: 431 "emin" karar (~200 silme, ~230 onarım). Export'ta 317 bulmaca (%1,7) atlandı; onarım bekliyor. "Emin değil" 331 madde `reports/dictionary_followup_2026-10-30/<t>_low.jsonl`.
+    - Maliyet ~$5,2 (flex, son 3 parti standart; önbellek anahtarı tier'ı içerdiği için standarda geçişte biten partiler yeniden gönderildi, ~$1).
+
+101. **Eksik anlamlar pipeline ile eklenir** (2026-10-30, kullanıcı: "eksik içeriği de tamamlayalım. pilotunu yap kontrolünü sağla full halini … başlat").
+    - `tools/add_missing_senses.py`: Sol'un "emin" kabul ettiği eksik anlamları mevcut kelimelere yeni anlam olarak ekler (sense_key gloss'tan, manual_fixes field add_sense); içerik `python -m wabeely --target <t> run` ile (DeepSeek + Luna, iki model + kontroller).
+    - Pilot: 5 × 20 anlam, $0,11, içerik iyi. Tam koşu: 3.883 anlam, tahmin ~$4,4.

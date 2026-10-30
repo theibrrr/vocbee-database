@@ -1,0 +1,17 @@
+tr: eklenecek 554, atlanan {'already added': 20}
+  antika:old_valuable_collectible (adjective, B1) old and valuable as a collectible
+  aptal:stupid_foolish_person (noun, A2) a stupid or foolish person
+  aptalca:stupid_foolish_way (adverb, A2) in a stupid or foolish way
+  aranjman:decorative_arrangement_flowers (noun, B2) a decorative arrangement of flowers
+  aristokrat:person_belonging_aristocracy (noun, B2) a person belonging to the aristocracy
+  arka plan:part_picture_view (noun, B1) the part of a picture or view behind the main subject
+  asil:noble_dignified_character (adjective, B2) noble or dignified in character or conduct
+  astar:preparatory_coat_applied (noun, B2) a preparatory coat applied to a surface before painting
+  ateşlemek:excite_spur_action (verb, B2) to excite or spur someone into action
+  atmak:throw_away_discard (verb, A2) to throw away or discard something unwanted
+  atölye:practical_session_participants (noun, B1) a practical session in which participants learn or develop a skill
+  aydın:intellectual_educated_cultured (noun, B2) an intellectual or educated, cultured person
+  aylık:having_age_duration (adjective, A2) having an age or duration measured in months
+  ayrılmak:end_romantic_relationship (verb, A2) to end a romantic relationship or separate from a partner
+  ayılmak:become_sober_after (verb, B1) to become sober after being drunk
+Yazıldı: 554 anlam. Sonra: python -m wabeely --target tr run
