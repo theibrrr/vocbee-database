@@ -1,5 +1,8 @@
 # Görev: 5 dilli son veritabanı (TR, EN, DE, ES, FR × A1–C1) — 2026-10-17
 
+> **Güncel devir (2026-10-31):** Üretim, 5.899 zorunlu native incelemesi ve DB'ye uygulama tamamlandı. Sonraki kalite/yayın planı için önce `docs/handoff_2026-10-31.md` ve `docs/plan_native_final_review_2026-10-31.md` okunur. Aşağıdaki eski hazırlık ve okuma listeleri tarihsel bağlamdır; bütün geçmişi yeniden inceleme.
+
+
 > Bu dosya Claude Code için ana görev tanımıdır. Her oturumun başında oku. İlerlemeyi `docs/progress_multilang.md`'ye yaz (yoksa oluştur): yapılan adımlar, açık sorular, sıradaki komut. Oturum limiti ya da yeni sohbet olursa oradan devam edilir.
 
 ## Hedef
