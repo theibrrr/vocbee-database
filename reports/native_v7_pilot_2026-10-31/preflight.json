@@ -1,0 +1,14 @@
+{
+  "tests_passed": 203,
+  "batches_rendered": 50,
+  "old_schema_unchanged": true,
+  "quality_flags": [
+    "quality_meaning",
+    "quality_grammar",
+    "quality_naturalness",
+    "quality_equivalent",
+    "quality_cloze",
+    "quality_language",
+    "quality_fact"
+  ]
+}

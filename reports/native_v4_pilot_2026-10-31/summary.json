@@ -1,0 +1,73 @@
+{
+  "cost_usd": 0.038868230000000004,
+  "successful_calls": 29,
+  "returned_service_tiers": {
+    "flex": 29
+  },
+  "coverage": 1000,
+  "reviewed": 1000,
+  "verdicts": {
+    "ok": 912,
+    "minor": 26,
+    "needs_revision": 62
+  },
+  "issue_categories": {
+    "minor": 26,
+    "scene": 45,
+    "error": 7,
+    "cloze": 10
+  },
+  "material_language_or_meaning_notes": [
+    "de/begehren:desire_want#tr",
+    "de/mäßig:moderate#fr",
+    "de/solange:as_long_as#en",
+    "en/blood:red_fluid#de",
+    "es/butaca:theater_seat#fr",
+    "fr/étroitement:closely_connection#tr",
+    "tr/yamanmak:cling_to#en"
+  ],
+  "automatic_retry_count": 78,
+  "automatic_final_failures": 1,
+  "flags": {
+    "ambiguous": 1
+  },
+  "full_run_started": false,
+  "pipeline_import": false,
+  "by_target": {
+    "en": {
+      "ok": 179,
+      "needs_revision": 13,
+      "minor": 8
+    },
+    "tr": {
+      "ok": 176,
+      "minor": 8,
+      "needs_revision": 16
+    },
+    "de": {
+      "ok": 187,
+      "minor": 4,
+      "needs_revision": 9
+    },
+    "es": {
+      "ok": 181,
+      "needs_revision": 17,
+      "minor": 2
+    },
+    "fr": {
+      "needs_revision": 7,
+      "ok": 189,
+      "minor": 4
+    }
+  },
+  "interpretation": "Scene notes are prompt compliance concerns, not semantic errors. Minor word-family/grammar-template notes do not imply wrong meaning. Sample is word-uniform, one sense per word, 50 per language, not a population error estimate.",
+  "sent_first_pass_batches": 25,
+  "sent_retry_batches": 5,
+  "total_sent_calls": 30,
+  "content_filtered_unlogged_calls": 1,
+  "cost_scope": "Successfully parsed/logged responses only; content-filter response usage not retained by existing tool, invoice total not verified.",
+  "recorded_successful_cost_usd": 0.038868230000000004,
+  "source_issue_notes": [
+    "Generic source dog definition propagated to four native definitions; only minor specificity notes."
+  ]
+}

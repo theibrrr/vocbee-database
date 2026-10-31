@@ -1,0 +1,10 @@
+{
+ "1:en":[{"severity":"scene","type":"target_scene_reuse","note":"Packing the rod before setting off for a river closely adapts taking the rod to the lake; the trip-preparation frame remains."}],
+ "18:tr":[{"severity":"minor","type":"definition_naturalness","note":"Geri ödemesi gereken parası bulunan kimse remains awkward; borcu bulunan kimse is clearer, although repayment still conveys the meaning."}],
+ "22:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Moving basil to a larger pot retains the source cactus-needs-a-larger-pot repotting context."}],
+ "27:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Committee rejects a budget request without giving a reason closely adapts boss rejects my application without explanation."}],
+ "39:tr":[{"severity":"minor","type":"example_naturalness","note":"İyi huylu davranıyor remains a strained collocation; an iyi huylu animal sakin kalıyor would be more idiomatic."}],
+ "39:fr":[{"severity":"minor","type":"target_scene_similarity","note":"The neighbour remains kind even when criticized is close to the target neighbour never becoming angry; correct meaning, only a freshness note."}],
+ "41:tr":[{"severity":"minor","type":"example_naturalness","note":"Deniz dalgaları orta düzeyde kaldı is understandable but dalga yüksekliği orta düzeyde kaldı would be a more natural measurable property."}],
+ "47:en":[{"severity":"minor","type":"example_plausibility","note":"A playground being great for rainy afternoons is under-explained unless it is indoor or covered. Such context would make it an ordinary, clear example."}]
+}

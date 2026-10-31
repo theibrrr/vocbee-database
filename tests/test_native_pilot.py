@@ -13,6 +13,25 @@ IT = dict(target="de", sense_id=1, lemma="Lampe", sense_key="light_device", pos=
 
 
 class NativePilot(unittest.TestCase):
+    def test_quality_flags_are_versioned_and_schema_is_not_mutated(self):
+        def flags(schema):
+            return schema["properties"]["entries"]["items"]["properties"]["natives"]["items"]["properties"]["flag"]["enum"]
+        original = np_.schema_for_version("v6")
+        v7 = np_.schema_for_version("v7")
+        self.assertEqual(flags(original), np_.FLAGS)
+        self.assertIn("quality_grammar", flags(v7))
+        self.assertEqual(flags(np_.SCHEMA), np_.FLAGS)
+        flags(v7).append("local_change")
+        self.assertNotIn("local_change", flags(np_.schema_for_version("v7")))
+
+    def test_quality_doubt_stays_in_review_queue_after_second_opinion(self):
+        r = dict(key="k",lang="tr",out=dict(definition="text",reason="The collocation may be unnatural."),
+                 problems=[],flag="quality_naturalness")
+        second = dict(r,out=dict(definition="another text",reason=""),flag="")
+        got=np_.choose_records({"k#tr":r},[{"k#tr":second}])
+        self.assertEqual(got["k#tr"]["flag"],"quality_naturalness")
+        self.assertIn("collocation",got["k#tr"]["reason"])
+
     def test_entry_text_matches_prompt_format(self):
         t = np_.entry_text(IT)
         self.assertTrue(t.startswith("[Lampe:light_device] Lampe (noun, A1)\n"))

@@ -1,0 +1,143 @@
+{
+  "status": "complete",
+  "created_at": "2026-10-31T07:13:57.950789+00:00",
+  "work": "native_work\\pilot_v6_holdout_2026-10-31",
+  "model": "luna",
+  "effort": "medium",
+  "tier": "flex",
+  "prompt": "v6",
+  "seed": 20261101,
+  "meaning_count": 500,
+  "native_pairs": 2000,
+  "reviewed": 2000,
+  "prompt_sha256": "c28bd13a8b6dc57cae8fbd2b4f8114e94f800a3d628cc3f70cb8c1a6e4b882ab",
+  "input_sha256": "d8bf14b5ab5fe5d4ec17636b52fbf3d91709ae8c9ecf5cf9cd9ffa5adf996d2a",
+  "source_db_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58",
+  "excluded_prior_files": [
+    "native_work\\pilot\\items.json",
+    "native_work\\pilot_v4_2026-10-31\\items.json",
+    "native_work\\pilot_v5_2026-10-31\\items.json",
+    "native_work\\pilot_v6_2026-10-31\\items.json"
+  ],
+  "excluded_headwords": 750,
+  "prior_headword_overlap": 0,
+  "targets": {
+    "en": 100,
+    "tr": 100,
+    "de": 100,
+    "es": 100,
+    "fr": 100
+  },
+  "levels": {
+    "B2": 164,
+    "B1": 142,
+    "C1": 61,
+    "A2": 97,
+    "A1": 36
+  },
+  "full_run_started": false,
+  "pipeline_import": false,
+  "rubric": "Intended meaning, natural grammar/collocation, coherent example, informative definition without direct primary leak; familiar scenes and ordinary nonunique blanks accepted.",
+  "session_id": null,
+  "estimated_usd_including_retry": 0.09,
+  "budget_guard_usd": 0.2,
+  "coverage_pairs": 2000,
+  "automatic_rejections": 19,
+  "automatic_problems": {
+    "de/hingehen:go_there#fr": [
+      "the text looks like es, not fr"
+    ],
+    "de/jederzeit:at_any_time#fr": [
+      "the text looks like es, not fr"
+    ],
+    "en/achievable:possible_to_do#fr": [
+      "example must contain the primary equivalent 'atteignable' (or one of the alternatives: réalisable); an inflected form is fine"
+    ],
+    "en/as:while_time#es": [
+      "the text looks like en, not es"
+    ],
+    "en/bankruptcy:legal_insolvency#fr": [
+      "example has 13 words; it must have 5-12 words"
+    ],
+    "en/can:be_allowed_to#fr": [
+      "the text looks like es, not fr"
+    ],
+    "en/haunt:trouble_mind#tr": [
+      "example must contain the primary equivalent 'aklından çıkmamak' (or one of the alternatives: rahatsız etmek); an inflected form is fine"
+    ],
+    "en/ointment:medicated_ointment#fr": [
+      "example has 13 words; it must have 5-12 words"
+    ],
+    "en/outgrow:become_too_big#tr": [
+      "example must contain the primary equivalent 'büyüyerek sığmamak' (or one of the alternatives: none); an inflected form is fine"
+    ],
+    "en/outgrow:become_too_big#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "en/outgrow:become_too_big#es": [
+      "example must contain the primary equivalent 'quedarle pequeño' (or one of the alternatives: quedarle chico); an inflected form is fine"
+    ],
+    "en/seal:close_tightly_so#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "es/apoderarse:take_control#fr": [
+      "definition has 16 words; it must be at most 15 words"
+    ],
+    "es/atropellar:treat_disrespectfully#de": [
+      "example must contain the primary equivalent 'mit Füßen treten' (or one of the alternatives: missachten); an inflected form is fine"
+    ],
+    "es/colgar:hang_suspend#de": [
+      "definition must not contain the primary equivalent 'aufhängen' or a word of its family (found: hängen)"
+    ],
+    "es/hombrera:shoulder_pad#fr": [
+      "definition must not contain the primary equivalent 'épaulière' or a word of its family (found: épaule)"
+    ],
+    "fr/déplaire:displease_offend#es": [
+      "a verb definition must start with an infinitive (first word ending in -ar / -er / -ir / -ír / -arse / -erse / -irse)"
+    ],
+    "fr/dépêcher:hurry_send#de": [
+      "example must contain the primary equivalent 'entsenden' (or one of the alternatives: schicken); an inflected form is fine"
+    ],
+    "tr/göndermek:send_dispatch#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ]
+  },
+  "unmasked_examples": [
+    "en/achievable:possible_to_do#fr"
+  ],
+  "model_flags": {
+    "de/entlassen:release_from_care_or_custody#es": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "de/entlassen:release_from_care_or_custody#fr": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "en/as:while_time#tr": "This equivalent is a bound temporal suffix rather than a stand-alone word.",
+    "en/can:be_allowed_to#tr": "The equivalent is a bound permission marker attached to a verb.",
+    "es/haber:perfect_auxiliary#tr": "The listed equivalent is a bound grammatical marker rather than a standalone word.",
+    "fr/duquel:of_which_relative#tr": "The equivalent is a clause-linking frame rather than a standalone lexical item.",
+    "fr/toast:toast_speech#tr": "The primary names raising glasses, while the alternative specifically names the speech.",
+    "tr/spor:sports_related#de": "The German equivalent is a bound compound element rather than a stand-alone word."
+  },
+  "retry_pairs": 163,
+  "successful_calls": 58,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 58
+  },
+  "cost_usd": 0.07651153000000001,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_unchanged": true,
+  "last_source_index": 500,
+  "completed_at": "2026-10-31T07:26:11.592627+00:00",
+  "manual_verdicts": {
+    "ok": 1961,
+    "minor": 31,
+    "needs_revision": 8
+  },
+  "report": "docs/findings/native_v6_holdout_2026-10-31.md",
+  "errors_caught_by_checks": 2,
+  "errors_passed_checks": 6,
+  "proposals_applied": false,
+  "checked_proposed_fixes": 7,
+  "source_equivalent_review_needed": [
+    "en/outgrow:become_too_big#tr"
+  ]
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "record": "de/entlassen:release_from_care_or_custody#es",
+    "flag": "ambiguous",
+    "reason": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "masked": "El médico le ____ ayer por la mañana.",
+    "disposition": "Valid listed alternative; editorial approval needed before import",
+    "content_error": false
+  },
+  {
+    "record": "de/entlassen:release_from_care_or_custody#fr",
+    "flag": "ambiguous",
+    "reason": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "masked": "Le médecin l'a ____ hier matin.",
+    "disposition": "Valid listed alternative; editorial approval needed before import",
+    "content_error": false
+  },
+  {
+    "record": "en/as:while_time#tr",
+    "flag": "grammar",
+    "reason": "This equivalent is a bound temporal suffix rather than a stand-alone word.",
+    "masked": "Eve ____ yağmur yağmaya başladı.",
+    "disposition": "Valid grammatical marker/frame; retain explicit review gate for cloze handling",
+    "content_error": false
+  },
+  {
+    "record": "en/can:be_allowed_to#tr",
+    "flag": "grammar",
+    "reason": "The equivalent is a bound permission marker attached to a verb.",
+    "masked": "Yemeğini bitirince masadan ____.",
+    "disposition": "Valid grammatical marker/frame; retain explicit review gate for cloze handling",
+    "content_error": false
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#tr",
+    "flag": "grammar",
+    "reason": "The listed equivalent is a bound grammatical marker rather than a standalone word.",
+    "masked": "Bugünkü ödevleri ____ beni rahatlattı.",
+    "disposition": "Valid grammatical marker/frame; retain explicit review gate for cloze handling",
+    "content_error": false
+  },
+  {
+    "record": "fr/duquel:of_which_relative#tr",
+    "flag": "grammar",
+    "reason": "The equivalent is a clause-linking frame rather than a standalone lexical item.",
+    "masked": "Burası öyle bir bina ____ önünde sık sık bekleriz.",
+    "disposition": "Valid grammatical marker/frame; retain explicit review gate for cloze handling",
+    "content_error": false
+  },
+  {
+    "record": "fr/toast:toast_speech#tr",
+    "flag": "ambiguous",
+    "reason": "The primary names raising glasses, while the alternative specifically names the speech.",
+    "masked": "Damadın ____ herkesi duygulandırdı.",
+    "disposition": "Valid listed alternative; editorial approval needed before import",
+    "content_error": false
+  },
+  {
+    "record": "tr/spor:sports_related#de",
+    "flag": "grammar",
+    "reason": "The German equivalent is a bound compound element rather than a stand-alone word.",
+    "masked": "Im Laden probierte sie ____ und Wanderschuhe an.",
+    "disposition": "Valid grammatical marker/frame; retain explicit review gate for cloze handling",
+    "content_error": false
+  }
+]

@@ -1,0 +1,7 @@
+{
+ "54:fr":[{"severity":"minor","type":"definition_naturalness","note":"À un niveau ou à une limite supérieur... is an awkward mixed-gender coordination; a simple qui dépasse une valeur donnée would avoid the agreement problem and read more naturally. Meaning is understandable."}],
+ "64:tr":[{"severity":"minor","type":"definition_specificity","note":"A four-legged animal kept at home also fits cats; adding havlayan distinguishes the intended dog. This is a helpfulness improvement, not a false statement."}],
+ "64:de":[{"severity":"minor","type":"definition_specificity","note":"Common four-legged pet does not distinguish dog from cat; a barking feature would improve the definition. Not a wrong-meaning verdict."}],
+ "64:es":[{"severity":"minor","type":"definition_specificity","note":"Common four-legged pet remains broad; ladrar would distinguish dogs. Correct but improvable."}],
+ "64:fr":[{"severity":"minor","type":"definition_specificity","note":"Four-legged companion animal remains broad; aboie would help identify chien. Correct but improvable."}]
+}

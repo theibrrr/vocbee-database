@@ -1,0 +1,95 @@
+{
+  "coverage_pairs": 2000,
+  "automatic_rejections": 19,
+  "automatic_problems": {
+    "de/hingehen:go_there#fr": [
+      "the text looks like es, not fr"
+    ],
+    "de/jederzeit:at_any_time#fr": [
+      "the text looks like es, not fr"
+    ],
+    "en/achievable:possible_to_do#fr": [
+      "example must contain the primary equivalent 'atteignable' (or one of the alternatives: réalisable); an inflected form is fine"
+    ],
+    "en/as:while_time#es": [
+      "the text looks like en, not es"
+    ],
+    "en/bankruptcy:legal_insolvency#fr": [
+      "example has 13 words; it must have 5-12 words"
+    ],
+    "en/can:be_allowed_to#fr": [
+      "the text looks like es, not fr"
+    ],
+    "en/haunt:trouble_mind#tr": [
+      "example must contain the primary equivalent 'aklından çıkmamak' (or one of the alternatives: rahatsız etmek); an inflected form is fine"
+    ],
+    "en/ointment:medicated_ointment#fr": [
+      "example has 13 words; it must have 5-12 words"
+    ],
+    "en/outgrow:become_too_big#tr": [
+      "example must contain the primary equivalent 'büyüyerek sığmamak' (or one of the alternatives: none); an inflected form is fine"
+    ],
+    "en/outgrow:become_too_big#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "en/outgrow:become_too_big#es": [
+      "example must contain the primary equivalent 'quedarle pequeño' (or one of the alternatives: quedarle chico); an inflected form is fine"
+    ],
+    "en/seal:close_tightly_so#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "es/apoderarse:take_control#fr": [
+      "definition has 16 words; it must be at most 15 words"
+    ],
+    "es/atropellar:treat_disrespectfully#de": [
+      "example must contain the primary equivalent 'mit Füßen treten' (or one of the alternatives: missachten); an inflected form is fine"
+    ],
+    "es/colgar:hang_suspend#de": [
+      "definition must not contain the primary equivalent 'aufhängen' or a word of its family (found: hängen)"
+    ],
+    "es/hombrera:shoulder_pad#fr": [
+      "definition must not contain the primary equivalent 'épaulière' or a word of its family (found: épaule)"
+    ],
+    "fr/déplaire:displease_offend#es": [
+      "a verb definition must start with an infinitive (first word ending in -ar / -er / -ir / -ír / -arse / -erse / -irse)"
+    ],
+    "fr/dépêcher:hurry_send#de": [
+      "example must contain the primary equivalent 'entsenden' (or one of the alternatives: schicken); an inflected form is fine"
+    ],
+    "tr/göndermek:send_dispatch#de": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ]
+  },
+  "unmasked_examples": [
+    "en/achievable:possible_to_do#fr"
+  ],
+  "model_flags": {
+    "de/entlassen:release_from_care_or_custody#es": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "de/entlassen:release_from_care_or_custody#fr": "The primary is unnatural for discharging a patient, so the listed alternative is used.",
+    "en/as:while_time#tr": "This equivalent is a bound temporal suffix rather than a stand-alone word.",
+    "en/can:be_allowed_to#tr": "The equivalent is a bound permission marker attached to a verb.",
+    "es/haber:perfect_auxiliary#tr": "The listed equivalent is a bound grammatical marker rather than a standalone word.",
+    "fr/duquel:of_which_relative#tr": "The equivalent is a clause-linking frame rather than a standalone lexical item.",
+    "fr/toast:toast_speech#tr": "The primary names raising glasses, while the alternative specifically names the speech.",
+    "tr/spor:sports_related#de": "The German equivalent is a bound compound element rather than a stand-alone word."
+  },
+  "retry_pairs": 163,
+  "successful_calls": 58,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 58
+  },
+  "cost_usd": 0.07651153000000001,
+  "prior_headword_overlap": 0,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_unchanged": true,
+  "full_run_started": false,
+  "pipeline_import": false,
+  "reviewed": 2000,
+  "manual_verdicts": {
+    "ok": 1961,
+    "minor": 31,
+    "needs_revision": 8
+  }
+}

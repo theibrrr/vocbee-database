@@ -1,0 +1,13 @@
+{
+ "es/tocino:layer_pork_fat#de": {
+  "model_flag":"ambiguous",
+  "verdict":"false_positive",
+  "reason":"Speck also denotes the fat tissue between a pig's skin and muscle, so restricting it to cured meat is incorrect. The selected equivalent, native definition and rendering example are acceptable.",
+  "source":"https://www.duden.de/rechtschreibung/Speck"
+ },
+ "fr/attacher:fasten_attach#de": {
+  "automatic_problem":"a verb definition must end in an infinitive",
+  "verdict":"formatting_template_only",
+  "reason":"Etwas ... anbringen, dass es hält is grammatically valid and preserves the sense. The tool rejects the subordinate clause's final finite verb. A shorter infinitive-final rewrite could satisfy the existing template; this is not a content error."
+ }
+}

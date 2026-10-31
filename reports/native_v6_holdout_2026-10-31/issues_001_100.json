@@ -1,0 +1,6 @@
+{
+ "51:tr":[{"severity":"minor","type":"example_naturalness","note":"Dönemin çağdaşları is redundant and leaves the person whose contemporaries they are unclear. Onun çağdaşları is clearer. Intended meaning remains understandable."}],
+ "72:fr":[{"severity":"minor","type":"automatic_language_false_positive","note":"The full definition and example are grammatical French. The checker incorrectly labels the text Spanish; not a content error."}],
+ "74:fr":[{"severity":"minor","type":"automatic_language_false_positive","note":"The full definition and example are French. Spanish language warning is a false positive; no meaning correction needed."}],
+ "90:tr":[{"severity":"error","type":"example_calque","note":"Pahalı teklif onu hiç etkilenmemiş bıraktı is an unnatural translation of left someone unimpressed. Rewrite naturally, e.g. Teklif karşısında etkilenmemiş görünüyordu. Definition also merely repeats etkilen-; explain through admiration/interest instead."}]
+}

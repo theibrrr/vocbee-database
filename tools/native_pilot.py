@@ -57,6 +57,8 @@ from wabeely.stages.content import example_length_for  # noqa: E402
 PROMPT_NAME = "native_content"   # version: config.yaml → prompts.native_content, or run --prompt
 EXCLUDE = {("en", "ladder"), ("de", "doch"), ("es", "tomar el pelo"), ("de", "sieben")}   # the prompts' worked examples (v4: sieben)
 FLAGS = ["", "source", "grammar", "idiom", "ambiguous"]   # v4: "source" = the target text is wrong
+QUALITY_FLAGS = ["quality_meaning", "quality_grammar", "quality_naturalness", "quality_equivalent",
+                 "quality_cloze", "quality_language", "quality_fact"]
 # output tokens per native text pair and reasoning tokens per call, for --estimate-only (rough; the pilot measures)
 EST_OUT_PER_NATIVE = 95
 EST_REASONING = {"none": 0, "low": 800, "medium": 2500, "high": 6000, "xhigh": 10000}
@@ -76,6 +78,14 @@ SCHEMA = {
                     "form_used": {"type": "string"}, "flag": {"type": "string", "enum": FLAGS},
                     "reason": {"type": "string"}}}}}}}},
 }
+
+
+def schema_for_version(version: str) -> dict:
+    """V7 adds explicit quality doubts; earlier versions keep their exact schema/cache keys."""
+    schema = json.loads(json.dumps(SCHEMA))
+    if version == "v7":
+        schema["properties"]["entries"]["items"]["properties"]["natives"]["items"]["properties"]["flag"]["enum"] += QUALITY_FLAGS
+    return schema
 
 
 def _now() -> str:
@@ -195,13 +205,14 @@ def estimate(m: dict, jobs: list[tuple[str, str, str]], effort: str, n_natives: 
     return cost, tot
 
 
-def call_batches(m, name, effort, work, jobs, max_out, workers, label, budget: dict | None = None):
+def call_batches(m, name, effort, work, jobs, max_out, workers, label, budget: dict | None = None,
+                 schema: dict | None = None):
     """jobs: (batch name, system, user). Returns {batch: (result dict, usage, cost, from_cache)}.
     budget {"spent": $, "max": $}: no new call is sent once spent reaches max (the batch stays unanswered)."""
     db = az.open_db()
     prepared = []
     for bname, system, user in jobs:
-        body = az.build_body(m, system, user, effort, max_out, SCHEMA, "native")
+        body = az.build_body(m, system, user, effort, max_out, SCHEMA if schema is None else schema, "native")
         h = hashlib.sha256(json.dumps(body, sort_keys=True).encode("utf-8")).hexdigest()
         row = db.execute("SELECT response FROM calls WHERE req_hash=? AND ok=1 ORDER BY id DESC LIMIT 1", (h,)).fetchone()
         prepared.append((bname, body, h, json.loads(row[0]) if row else None))
@@ -281,6 +292,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
         estimate_only: bool, yes: bool, prompt: str | None = None, second_from: str | None = None) -> int:
     m = az.model_cfg(cfg, name, tier)
     version = prompt or cfg.raw["prompts"][PROMPT_NAME]
+    schema = schema_for_version(version)
     items = json.loads((work / "items.json").read_text(encoding="utf-8"))
     jobs, job_keys = [], {}
     if second_from:
@@ -309,7 +321,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
                       + ("_second" if second_from else ""))
     out_dir.mkdir(exist_ok=True)
     budget = {"spent": 0.0, "max": max_cost}
-    res = call_batches(m, name, effort, work, jobs, max_out, workers, "1. tur", budget)
+    res = call_batches(m, name, effort, work, jobs, max_out, workers, "1. tur", budget, schema=schema)
     spent = sum(r[2] for r in res.values())
     records = {}
     for bname, _, user in jobs:     # every record of every batch: a failed call leaves them "missing" for the retry
@@ -340,7 +352,7 @@ def run(cfg, work: Path, name: str, effort: str, tier: str | None, workers: int,
                     parts.append(entry_text(it) + "\n" + notes + "\nWrite these native languages again, fixing the problems.")
                 system, user = messages("\n\n".join(parts), version)
                 retry_jobs.append((f"retry_{target}_{i // 20 + 1:03d}", system, user))
-        rres = call_batches(m, name, effort, work, retry_jobs, max_out, workers, "tekrar", budget)
+        rres = call_batches(m, name, effort, work, retry_jobs, max_out, workers, "tekrar", budget, schema=schema)
         spent += sum(r[2] for r in rres.values())
         for bname, (result, usage, c, cached) in rres.items():
             got = by_key(result, bname.split("_")[1])

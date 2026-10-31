@@ -1,0 +1,79 @@
+{
+  "151:de": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "After work she devotes herself to language course repeats target after work she devotes herself to gardening; activity name alone changes."
+    }
+  ],
+  "152:de": [
+    {
+      "severity": "minor",
+      "type": "automatic_formatting_rejection",
+      "note": "German definition contains a valid infinitive phrase followed by a subordinate clause. Meaning and grammar are correct, but the final hält violates the tool's required last-word infinitive template. This is not a semantic error."
+    }
+  ],
+  "155:de": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Cabinet presented its new budget plan adapts target cabinet presented its new plan; only budget specificity is added."
+    }
+  ],
+  "159:es": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "In sol the first letter is a consonant directly adapts target in table the first letter is a consonant; example word alone changes."
+    }
+  ],
+  "166:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Practices Esperanto with friends retains the target learning Esperanto with friends scene."
+    }
+  ],
+  "188:tr": [
+    {
+      "severity": "minor",
+      "type": "example_naturalness",
+      "note": "Bir türlü hatırlayamadım, anahtarları nereye koyduğumu is unnecessarily inverted; Anahtarları nereye koyduğumu bir türlü hatırlayamadım is natural."
+    }
+  ],
+  "188:de": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Cannot remember hotel name instead of restaurant name directly adapts the target memory lapse."
+    }
+  ],
+  "189:de": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Winds a pocket watch before the journey repeats the target winding a watch before leaving."
+    }
+  ],
+  "199:en": [
+    {
+      "severity": "minor",
+      "type": "target_scene_similarity",
+      "note": "Stopping at the grocery store to buy batteries and soap repeats the source shopping frame with different goods; lower-confidence scene complaint because shopping is a canonical use."
+    }
+  ],
+  "199:es": [
+    {
+      "severity": "minor",
+      "type": "target_scene_similarity",
+      "note": "Buys rice at the grocery instead of bread and milk; new detail but little independent context. Lower-confidence scene issue only."
+    }
+  ],
+  "200:tr": [
+    {
+      "severity": "error",
+      "type": "example_collocation",
+      "note": "İki ekip ... yakından çalışıyor is a calque. Use a natural sentence expressing connection, e.g. Yeni tasarım kullanıcı ihtiyaçlarıyla yakından bağlantılı. Do not substitute attentive following, which is another sense."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+ "137:en":[{"severity":"minor","type":"definition_equivalent_scope","note":"The English primary bus stop specifically concerns buses while the definition also includes trains, reflecting the broader source paradero/alternative stop. Same minor scope note as V5, not a material target-sense error."}],
+ "137:fr":[{"severity":"minor","type":"automatic_length_rejection","note":"Natural, coherent example is13 words under the tool's counting, one above the12-word limit. Shorten it without changing the meaning; not a semantic error."}]
+}

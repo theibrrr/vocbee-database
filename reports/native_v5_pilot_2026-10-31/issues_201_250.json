@@ -1,0 +1,23 @@
+{
+ "208:es":[{"severity":"scene","type":"target_scene_reuse","note":"Hangs jacket behind the door on arriving, repeating target removing and hanging a jacket behind a chair with object/location detail changes."}],
+ "211:en":[{"severity":"scene","type":"target_scene_reuse","note":"Buzzing lamp is annoying during quiet study retains target annoying noise preventing work, substituting noise source and study activity."}],
+ "211:de":[{"severity":"scene","type":"target_scene_reuse","note":"Keyboard clatter is annoying while reading retains target annoying noise preventing work with source/activity substitutions."}],
+ "211:es":[{"severity":"minor","type":"target_scene_similarity","note":"Annoying refrigerator buzz at night stays close to the target annoying-noise situation but gives another household context; not a meaning error."}],
+ "211:fr":[{"severity":"minor","type":"target_scene_similarity","note":"Annoying alarm interrupts a meeting, still close to noise interfering with work but with a concrete new interruption; lower-confidence freshness note."}],
+ "212:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Package still has not arrived after three days repeats target bus still has not arrived, with waited-for item and duration changed."}],
+ "217:en":[{"severity":"scene","type":"target_scene_reuse","note":"Password requires a special character retains the target character requirements for a password; only the character constraint changes."}],
+ "217:es":[{"severity":"scene","type":"target_scene_reuse","note":"Add a special character to secure the password retains the source password character-rule situation."}],
+ "218:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Queue at the cash register moves slowly directly adapts source long queue and long wait at checkout."}],
+ "219:en":[{"severity":"scene","type":"target_scene_reuse","note":"Church funds food programs for families repeats target church organizing aid activities; the beneficiary/service is specified rather than a new institutional action."}],
+ "219:de":[{"severity":"scene","type":"target_scene_reuse","note":"Church organizes a donation drive for refugees retains source church organizing charity activities."}],
+ "219:es":[{"severity":"scene","type":"target_scene_reuse","note":"Church funds support classes for neighbourhood children is still source church providing aid, with a specific aid type."}],
+ "219:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Church launches a collection for families retains source church organizing aid activities."}],
+ "220:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Inspector verifies product-lot quality before shipment closely adapts source inspector examines factory products."}],
+ "230:fr":[{"severity":"error","type":"definition_direct_answer_leak","note":"Definition literally begins interdire, the primary equivalent. This is the one genuine final automatic rejection; do not import unchanged."}],
+ "243:en":[{"severity":"minor","type":"prompt_word_family_compliance","note":"Alive is related to life; the strict prompt-family issue persists, but the meaning is correct and the primary itself is not literally repeated."}],
+ "243:es":[{"severity":"minor","type":"prompt_word_family_compliance","note":"Vivo is related to vida; stricter family-rule concern only, not a semantic error or literal primary repetition."}],
+ "243:fr":[{"severity":"minor","type":"prompt_word_family_compliance","note":"Vivant is related to vie; strict prompt-family concern only, not a semantic error."},{"severity":"minor","type":"example_naturalness","note":"Rescuers discovering de la vie in a cellar after a fire is less idiomatic than finding signs of life. Meaning is recoverable; clearer everyday wording is preferable."}],
+ "247:de":[{"severity":"scene","type":"target_translation","note":"Delivery van must turn around in a dead end is the target car-turning event with vehicle substitution."}],
+ "247:es":[{"severity":"scene","type":"target_translation","note":"Delivery person must turn around in a dead end repeats the target vehicle forced to turn around."}],
+ "247:fr":[{"severity":"scene","type":"target_translation","note":"Taxi must turn around at the end of the impasse repeats the target car's forced turn with vehicle substitution."}]
+}

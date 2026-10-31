@@ -1,0 +1,21 @@
+{
+ "110:en":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Sending the package before it arrives today does not establish yesterday rather than another earlier day."}],
+ "110:tr":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Today is Friday but no Thursday event/date is supplied to identify yesterday; many earlier times fit the gap."}],
+ "110:de":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Today Friday plus an undated shopping event does not fix gestern; Donnerstag as the shopping day would anchor it."}],
+ "110:fr":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Today Friday does not date the museum closure; the hidden relative day is arbitrary without another temporal anchor."}],
+ "111:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Market seller weighs apples instead of target seller weighing oranges; same transaction with a fruit substitution."}],
+ "112:fr":[{"severity":"error","type":"definition_grammar","note":"Place individuel has a gender agreement error; place individuelle is required."}],
+ "113:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Having coffee with friends on campus at lunch closely adapts source students eating together on campus."}],
+ "117:en":[{"severity":"scene","type":"target_scene_reuse","note":"Online bill payment reuses source online appointment booking as the convenience situation; an offline context would test scene independence more clearly."}],
+ "117:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Online ticket purchase reuses source online appointment booking convenience; transaction object alone changes."}],
+ "117:de":[{"severity":"scene","type":"target_scene_reuse","note":"Ordering groceries online retains the target online service convenience setup."}],
+ "117:fr":[{"severity":"scene","type":"target_scene_reuse","note":"I appreciate the convenience of booking tickets online directly adapts source appreciating booking an appointment online."}],
+ "118:en":[{"severity":"scene","type":"target_scene_reuse","note":"Add a teaspoon of curry powder to lentils directly adapts source add a spoonful of curry to sauce; amount and food are swapped."}],
+ "122:tr":[{"severity":"scene","type":"target_scene_reuse","note":"MP presents a new bill to parliament directly adapts source deputy presents a proposal during the session."}],
+ "125:en":[{"severity":"scene","type":"target_scene_reuse","note":"Water scarce on island in summer closely translates source water scarce in region during summer."}],
+ "125:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Water scarce in region in dry summers directly adapts target water scarce in this region during summer."}],
+ "126:en":[{"severity":"scene","type":"target_scene_reuse","note":"Made an outline before drafting essay directly adapts source prepared outline before writing."}],
+ "137:en":[{"severity":"minor","type":"definition_equivalent_scope","note":"Definition includes train stops although primary bus stop specifically refers to buses; broader source paradero and alternative stop explain the overbreadth."}],
+ "141:tr":[{"severity":"minor","type":"example_informativeness","note":"Kurallara isyankârlıkla karşı çıktı is tautological and lacks a concrete situation; a specific refusal would teach the use better."}],
+ "143:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Bond return exceeded expectations adapts source investment return was greater than expected."}]
+}

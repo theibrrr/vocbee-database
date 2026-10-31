@@ -1,0 +1,149 @@
+{
+  "53:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Again stores numeric/sensor values as an array in memory, closely adapting source data stored in an array."
+    }
+  ],
+  "53:es": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Program stores values in an ordered array; only surface details differ from target data stored in an array."
+    }
+  ],
+  "53:fr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Program stores values in a numeric array, essentially the target storage scene rewritten."
+    }
+  ],
+  "54:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Masraf, ayrılan bütçenin ötesine geçti directly translates the target cost went beyond our budget."
+    }
+  ],
+  "54:fr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "The final amount beyond the planned budget directly adapts the target cost beyond budget."
+    }
+  ],
+  "55:de": [
+    {
+      "severity": "error",
+      "type": "equivalent_replaced_by_compound",
+      "note": "Example uses Blutgruppe (blood type), not an inflected form of Blut (blood). Entire Blutgruppe is blanked, so the expected answer is a different lexical item."
+    }
+  ],
+  "56:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Again a literature course choosing canon novels, closely adapting the target course introducing the literary canon."
+    }
+  ],
+  "56:de": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Again reading literary canon works in a seminar/course, the source instructional scene."
+    }
+  ],
+  "56:es": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "The course includes literary canon novels, reusing the source course/canon scene."
+    }
+  ],
+  "56:fr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "The course studies literary canon novels, reusing the source course/canon scene."
+    }
+  ],
+  "59:tr": [
+    {
+      "severity": "minor",
+      "type": "example_naturalness",
+      "note": "Yazıdaki tarihi belgelerle yalanladı is syntactically ambiguous; tarih bilgisini belgelerle yalanladı would express the intended denial clearly."
+    }
+  ],
+  "64:tr": [
+    {
+      "severity": "minor",
+      "type": "definition_specificity_source_weakness",
+      "note": "An animal frequently kept at home does not distinguish dogs from cats or other pets; target definition is equally generic. Add a distinguishing feature, such as barking."
+    }
+  ],
+  "64:de": [
+    {
+      "severity": "minor",
+      "type": "definition_specificity_source_weakness",
+      "note": "Häufig als Haustier gehaltenes Tier does not distinguish dog from other pets; source definition has the same weakness."
+    }
+  ],
+  "64:es": [
+    {
+      "severity": "minor",
+      "type": "definition_specificity_source_weakness",
+      "note": "Animal many people keep as a pet is too generic for dog; this mirrors the source's weak definition."
+    }
+  ],
+  "64:fr": [
+    {
+      "severity": "minor",
+      "type": "definition_specificity_source_weakness",
+      "note": "Animal kept as a companion does not distinguish dog from other pets; source definition is equally generic."
+    }
+  ],
+  "71:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Phone features include an offline map, reusing the source app functionality includes maps scene and its map detail."
+    }
+  ],
+  "74:de": [
+    {
+      "severity": "minor",
+      "type": "example_collocation",
+      "note": "Reglos applied to a screen is understandable as an unchanging display, but the sentence provides an odd, weak cue. Prefer a motionless animal/person. This is a naturalness recommendation, not a confirmed sense error."
+    }
+  ],
+  "75:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Stayed home with flu this winter directly adapts the source students stayed home with influenza this winter."
+    }
+  ],
+  "80:tr": [
+    {
+      "severity": "minor",
+      "type": "target_scene_similarity",
+      "note": "Again locates a building near the school, retaining the target school anchor; changing the location would provide a fresher scene."
+    }
+  ],
+  "85:tr": [
+    {
+      "severity": "scene",
+      "type": "target_scene_reuse",
+      "note": "Consulting a psychologist when anxiety increases directly adapts source speaking with a psychologist when worried."
+    }
+  ],
+  "87:tr": [
+    {
+      "severity": "minor",
+      "type": "definition_specificity",
+      "note": "Definition describes conveying a story in different words without explicitly preserving the again component. The example uses the correct equivalent, so no example sense error."
+    }
+  ]
+}

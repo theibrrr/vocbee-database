@@ -1,0 +1,20 @@
+{
+ "152:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Tying a dog's lead to a pole reuses target tying a bicycle to a pole; the secured object alone changes."}],
+ "154:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Dentist asks patient to open mouth, repeating target doctor asks open mouth and say ah."}],
+ "154:de":[{"severity":"scene","type":"target_scene_reuse","note":"Opening mouth at the dentist closely adapts target mouth opening for medical examination."}],
+ "154:es":[{"severity":"scene","type":"target_scene_reuse","note":"Dentist requests mouth opening, the target doctor's examination with provider substitution."}],
+ "157:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Court gave severe punishment is a near paraphrase of target judge pronounces exemplary punishment, without a fresh situation."}],
+ "157:es":[{"severity":"minor","type":"target_scene_similarity","note":"Court imposes severe punishment for fraud resembles target judge's exemplary punishment, but the specific fraud gives some new context; lower-confidence freshness note."}],
+ "159:es":[{"severity":"scene","type":"target_scene_reuse","note":"Tren begins with a consonant directly adapts target table first letter is a consonant; the illustrative word alone changes."}],
+ "169:en":[{"severity":"minor","type":"example_plausibility","note":"A referee protesting an unfair call is possible in another role but atypical without explanation; a player would be the ordinary participant protesting the referee's decision."}],
+ "177:en":[{"severity":"scene","type":"target_scene_reuse","note":"Laid-off workers looking for new jobs after budget cuts repeats source laid-off workers seeking new work after factory closure."}],
+ "177:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Budget-cut laid-off workers seek new jobs, the same source job-search event with layoff cause substitution."}],
+ "177:de":[{"severity":"scene","type":"target_scene_reuse","note":"Seeking a new job after a saving round repeats target seeking new work after factory closure."}],
+ "177:es":[{"severity":"minor","type":"target_scene_similarity","note":"Receives assistance finding work after cuts; still close to source job search but new assistance action gives some independent context."}],
+ "198:en":[{"severity":"scene","type":"target_scene_reuse","note":"Lighthouse remains visible through evening fog retains source castle visible despite fog; landmark alone changes."}],
+ "199:en":[{"severity":"minor","type":"target_scene_similarity","note":"Stopping at grocery for eggs before work retains source grocery purchase frame with goods/time changes; a canonical shopping use, not a meaning error."}],
+ "199:tr":[{"severity":"minor","type":"target_scene_similarity","note":"Buys breakfast olives and cheese instead of source bread and milk; limited fresh situation beyond goods substitution."}],
+ "199:de":[{"severity":"minor","type":"target_scene_similarity","note":"Goes to grocery for flour and detergent rather than bread and milk; canonical shopping situation, a low-confidence freshness note only."}],
+ "199:es":[{"severity":"minor","type":"target_scene_similarity","note":"Buys rice and soap instead of bread and milk; canonical shopping situation with different goods, a freshness note only."}],
+ "200:tr":[{"severity":"error","type":"example_collocation","note":"İki ekip yakından çalıştı retains the v4 calque of work closely. A native Turkish close-cooperation expression or a natural verb with yakından is preferable; do not change the underlying sense."}]
+}

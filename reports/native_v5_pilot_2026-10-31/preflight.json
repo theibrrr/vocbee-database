@@ -1,0 +1,13 @@
+{
+  "work": "native_work\\pilot_v5_2026-10-31",
+  "items": 250,
+  "native_pairs": 1000,
+  "worked_example_records_checked": 7,
+  "example_schema": "passed",
+  "example_language_checks": "passed",
+  "worked_headwords_disjoint_from_pilot": true,
+  "input_byte_identical_to_v4": true,
+  "prompt_sha256": "3b93adff8f19819861b25660e3641ae76112ecf4ea326364ba7cbd96370642aa",
+  "prompt_v4_sha256": "e957129f6f079ba77b532803fb73e6c7867130056cc6d6277a1090f4e2d60e1e",
+  "status": "prepared_not_started"
+}

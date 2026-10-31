@@ -1,0 +1,52 @@
+{
+  "status": "complete",
+  "created_at": "2026-10-31T06:50:09.301485+00:00",
+  "work": "native_work\\pilot_v6_2026-10-31",
+  "model": "luna",
+  "effort": "medium",
+  "tier": "flex",
+  "prompt": "v6",
+  "meaning_count": 250,
+  "native_pairs": 1000,
+  "reviewed": 1000,
+  "prompt_sha256": "c28bd13a8b6dc57cae8fbd2b4f8114e94f800a3d628cc3f70cb8c1a6e4b882ab",
+  "input_sha256": "a2c89d8a4622a076c31249e0cd9b447df110e5f09f5a4d5222a6e5e9e8ccc5fa",
+  "source_db_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58",
+  "input_identical_to_v5": true,
+  "rubric": "Same for V5/V6: intended meaning, natural grammar/collocation, plausible coherent example, informative non-circular definition without direct primary leak. Valid familiar scenes, ordinary synonyms and nonunique blanks are not major failures.",
+  "comparison": "Paired development sample, not independent test or population error estimate",
+  "full_run_started": false,
+  "pipeline_import": false,
+  "session_id": null,
+  "estimated_usd_including_retry": 0.05,
+  "budget_guard_usd": 0.2,
+  "last_source_index": 250,
+  "completed_at": "2026-10-31T07:04:02.409048+00:00",
+  "report": "docs/findings/native_v6_pilot_2026-10-31.md",
+  "raw_verdicts": {
+    "ok": 983,
+    "minor": 16,
+    "needs_revision": 1
+  },
+  "v5_same_rubric": {
+    "ok": 987,
+    "minor": 12,
+    "needs_revision": 1
+  },
+  "raw_automatic_rejections": 3,
+  "raw_flags": 0,
+  "retry_pairs": 85,
+  "successful_calls": 31,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 31
+  },
+  "cost_usd": 0.03793705,
+  "manual_overrides": 4,
+  "reviewed_automatic_rejections": 0,
+  "coverage_pairs": 1000,
+  "cloze_rendered_pairs": 1000,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_and_batches_identical_to_v5": true
+}

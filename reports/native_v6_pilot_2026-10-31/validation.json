@@ -1,0 +1,30 @@
+{
+  "raw_verdicts": {
+    "ok": 983,
+    "minor": 16,
+    "needs_revision": 1
+  },
+  "v5_same_rubric": {
+    "ok": 987,
+    "minor": 12,
+    "needs_revision": 1
+  },
+  "raw_automatic_rejections": 3,
+  "raw_flags": 0,
+  "retry_pairs": 85,
+  "successful_calls": 31,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 31
+  },
+  "cost_usd": 0.03793705,
+  "manual_overrides": 4,
+  "reviewed_automatic_rejections": 0,
+  "coverage_pairs": 1000,
+  "cloze_rendered_pairs": 1000,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_and_batches_identical_to_v5": true,
+  "pipeline_import": false,
+  "full_run_started": false
+}

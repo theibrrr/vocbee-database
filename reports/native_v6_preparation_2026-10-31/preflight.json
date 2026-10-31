@@ -1,0 +1,15 @@
+{
+  "status": "prepared_validated_not_api_tested",
+  "worked_examples": 7,
+  "example_schema": "passed",
+  "example_language_checks": "passed",
+  "all25_existing_batches_render": true,
+  "prompt_sha256": "c28bd13a8b6dc57cae8fbd2b4f8114e94f800a3d628cc3f70cb8c1a6e4b882ab",
+  "user_priority": "accurate meaning, natural coherent definitions/examples; ordinary cloze ambiguity and familiar scenes secondary",
+  "paid_calls_started": false,
+  "pipeline_import": false,
+  "concrete_example_repairs_validated": 2,
+  "comparison_policy": "Rescore both V5 and V6 using the same user-aligned rubric; do not count relaxed scene/unique-cloze criteria as model improvement.",
+  "report": "docs/findings/native_v6_preparation_2026-10-31.md",
+  "tests": "201/201 passed"
+}

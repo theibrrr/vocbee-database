@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-10-31T06:02:36.951471+00:00",
+  "status": "complete_manual_review",
+  "session_id": null,
+  "work": "native_work\\pilot_v4_2026-10-31",
+  "model": "luna",
+  "effort": "medium",
+  "tier": "flex",
+  "prompt": "native_content.v4",
+  "prompt_sha256": "e957129f6f079ba77b532803fb73e6c7867130056cc6d6277a1090f4e2d60e1e",
+  "items_sha256": "a2c89d8a4622a076c31249e0cd9b447df110e5f09f5a4d5222a6e5e9e8ccc5fa",
+  "source_db_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58",
+  "selection": {
+    "seed": 20261031,
+    "method": "50 random words per target, one random eligible sense each; prompt example words excluded",
+    "meaning_count": 250,
+    "native_pairs": 1000,
+    "previous_native_pilot_key_overlap": 3,
+    "levels": {
+      "en": {
+        "B2": 19,
+        "A2": 11,
+        "B1": 11,
+        "A1": 4,
+        "C1": 5
+      },
+      "tr": {
+        "B2": 17,
+        "A2": 11,
+        "B1": 12,
+        "C1": 3,
+        "A1": 7
+      },
+      "de": {
+        "A2": 7,
+        "B1": 24,
+        "A1": 5,
+        "B2": 12,
+        "C1": 2
+      },
+      "es": {
+        "B1": 20,
+        "C1": 8,
+        "A2": 9,
+        "B2": 10,
+        "A1": 3
+      },
+      "fr": {
+        "B2": 13,
+        "B1": 16,
+        "A2": 10,
+        "A1": 3,
+        "C1": 8
+      }
+    }
+  },
+  "estimated_usd_including_retry": 0.05,
+  "run_budget_guard_usd": 0.2,
+  "review": {
+    "status": "complete",
+    "reviewed": 1000,
+    "expected": 1000,
+    "method": "All pairs manually read by current Codex model; no paid review API",
+    "rubric": [
+      "same intended sense as source, no sibling drift",
+      "native definition natural and informative; primary/target answer not directly revealed",
+      "native example grammatical, factually plausible, natural collocation",
+      "different scene from target; not merely target translation",
+      "actual masked example is useful; ordinary ambiguity accepted, no forced technical distinctions",
+      "flags checked against source independently; cosmetic spelling ignored"
+    ],
+    "report_source_issues_separately": true,
+    "last_source_index": 250
+  },
+  "pipeline_import": false,
+  "full_run_authorized": false,
+  "finished_at": "2026-10-31T06:15:34.892763+00:00",
+  "actual_cost_usd": null,
+  "successful_calls": 29,
+  "recorded_successful_cost_usd": 0.03886823,
+  "cost_caveat": "One content-filter response was not retained/costed by existing tool; exact invoice total not verified.",
+  "recommendation": "Draft v5 and compare on same sample before full generation; no further paid run started.",
+  "report": "docs/findings/native_v4_pilot_2026-10-31.md",
+  "verification": {
+    "tests": "201/201 passed",
+    "source_db_unchanged": true,
+    "prompt_unchanged": true,
+    "input_unchanged": true,
+    "review_coverage": "1000/1000",
+    "running_sessions": []
+  }
+}

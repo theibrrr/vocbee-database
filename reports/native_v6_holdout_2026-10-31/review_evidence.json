@@ -1,0 +1,35 @@
+{
+  "raw_error_provenance": {
+    "de/unbeeindruckt:not_impressed#tr": [
+      "batch_de_0009"
+    ],
+    "en/achievable:possible_to_do#fr": [
+      "retry_en_001"
+    ],
+    "en/armor:protective_covering#fr": [
+      "batch_en_0001"
+    ],
+    "en/outgrow:become_too_big#tr": [
+      "retry_en_002"
+    ],
+    "fr/allergique:allergic_reaction#tr": [
+      "batch_fr_0001"
+    ],
+    "fr/coucher:set_sun#tr": [
+      "batch_fr_0002"
+    ],
+    "tr/amortisör:vehicle_shock_absorber#es": [
+      "batch_tr_0001"
+    ],
+    "tr/önde:in_front#de": [
+      "retry_tr_001"
+    ]
+  },
+  "errors_caught_by_checks": 2,
+  "errors_passed_checks": 6,
+  "checked_proposed_fixes": 7,
+  "source_equivalent_review_needed": [
+    "en/outgrow:become_too_big#tr"
+  ],
+  "proposals_applied": false
+}

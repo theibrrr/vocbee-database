@@ -1,0 +1,9 @@
+{
+ "18:tr":[{"severity":"minor","type":"definition_naturalness","note":"Geri ödemesi gereken parası olan kişi is understandable but awkward; borcu olan kişi would be clearer. Same criterion as V5."}],
+ "24:en":[{"severity":"minor","type":"example_informativeness","note":"This vitamin helps the body stay healthy mostly repeats the definition rather than adding a concrete use situation. It is correct, not a meaning error."}],
+ "24:es":[{"severity":"minor","type":"example_informativeness","note":"Esta vitamina ayuda al cuerpo a mantenerse sano mostly restates the definition. Correct but less informative than a concrete example."}],
+ "24:fr":[{"severity":"minor","type":"example_informativeness","note":"Cette vitamine contribue au bon fonctionnement du corps mostly restates the definition; correct but limited extra context."}],
+ "27:es":[{"severity":"minor","type":"automatic_formatting_rejection","note":"No admitir is a grammatical negative infinitive and accurately defines rejection. The checker rejects initial no; this is a template mismatch, not wrong meaning. Remains held out by the unchanged tool."}],
+ "27:fr":[{"severity":"minor","type":"automatic_formatting_rejection","note":"Ne pas accepter is a grammatical negative infinitive and preserves the sense. The checker rejects initial ne; template mismatch only. Remains held out by the unchanged tool."}],
+ "31:tr":[{"severity":"minor","type":"example_naturalness","note":"Yaşam sürmeye büyük arzu duyuyor is understandable but a strained complement; yaşam sürme arzusu duyuyor is more idiomatic. Treat as naturalness improvement, not wrong meaning."}]
+}

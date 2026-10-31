@@ -1,0 +1,10 @@
+{
+ "110:en":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Package mailed before arriving today does not identify yesterday rather than another prior day; the previous v4 issue persists."}],
+ "110:tr":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Order placed before package arrives today does not fix the order as yesterday; an explicit one-day interval or second date is missing."}],
+ "110:de":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Today being the second lesson does not establish a daily course; the course could have begun last week. Yesterday is still not fixed by the context."}],
+ "110:fr":[{"severity":"cloze","type":"unconstrained_relative_day","note":"Museum closed before opening today does not identify yesterday rather than another past day."}],
+ "111:en":[{"severity":"minor","type":"example_naturalness","note":"The parcel needs a scale is awkward; we need a scale to weigh the parcel expresses the ordinary situation more clearly."}],
+ "117:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Online booking brings convenience to patients, reusing target convenience of booking an appointment online."}],
+ "136:en":[{"severity":"minor","type":"definition_equivalent_scope","note":"A public desk is more narrowly a counter than an office; use public place/agency where staff help with paperwork. The English source gloss's counter wording may encourage this narrowing."}],
+ "137:en":[{"severity":"minor","type":"definition_equivalent_scope","note":"Definition again includes train boarding although primary bus stop specifically refers to buses; source paradero and alternative stop are broader."}]
+}

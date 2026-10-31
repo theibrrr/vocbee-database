@@ -1,0 +1,7411 @@
+{
+ "en/functionality:available_features": {
+  "target": "en",
+  "sense_id": 4319,
+  "lemma": "functionality",
+  "sense_key": "available_features",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the set of features a device or program offers",
+  "definition": "the set of things a device or program can do",
+  "example": "This app's functionality includes maps, alarms, and a camera.",
+  "natives": {
+   "tr": [
+    "özellikler",
+    "işlevler",
+    "işlevsellik"
+   ],
+   "de": [
+    "Funktionsumfang",
+    "Funktionalität"
+   ],
+   "es": [
+    "funcionalidad"
+   ],
+   "fr": [
+    "fonctionnalité",
+    "fonction"
+   ]
+  },
+  "other_senses": [
+   "useful_ability — the quality of being useful or able to work well"
+  ]
+ },
+ "en/eloquence:fluent_persuasive_speech": {
+  "target": "en",
+  "sense_id": 3381,
+  "lemma": "eloquence",
+  "sense_key": "fluent_persuasive_speech",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the ability to speak or write in a fluent, persuasive way",
+  "definition": "the ability to express ideas clearly and in a way that convinces people",
+  "example": "Her eloquence convinced everyone in the room to support the plan.",
+  "natives": {
+   "tr": [
+    "belagat",
+    "etkili konuşma"
+   ],
+   "de": [
+    "Beredsamkeit"
+   ],
+   "es": [
+    "elocuencia"
+   ],
+   "fr": [
+    "éloquence"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/truth:fact_reality": {
+  "target": "en",
+  "sense_id": 10833,
+  "lemma": "truth",
+  "sense_key": "fact_reality",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "the real facts about something, not what is imagined",
+  "definition": "the real facts about something, not what is imagined",
+  "example": "Please tell me the truth about what happened last night.",
+  "natives": {
+   "tr": [
+    "gerçek",
+    "doğru"
+   ],
+   "de": [
+    "Wahrheit"
+   ],
+   "es": [
+    "verdad"
+   ],
+   "fr": [
+    "vérité"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/terrify:frighten_greatly": {
+  "target": "en",
+  "sense_id": 10380,
+  "lemma": "terrify",
+  "sense_key": "frighten_greatly",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to make someone feel extremely frightened",
+  "definition": "to make someone feel very afraid",
+  "example": "The loud thunder can terrify my little brother.",
+  "natives": {
+   "tr": [
+    "korkutmak",
+    "dehşete düşürmek"
+   ],
+   "de": [
+    "erschrecken",
+    "verängstigen"
+   ],
+   "es": [
+    "aterrorizar"
+   ],
+   "fr": [
+    "terrifier",
+    "épouvanter"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/inert:inactive": {
+  "target": "en",
+  "sense_id": 5265,
+  "lemma": "inert",
+  "sense_key": "inactive",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "inactive, lacking energy or the ability to move or act",
+  "definition": "not moving or active, and unable to move or act",
+  "example": "The injured bird lay inert on the grass for hours.",
+  "natives": {
+   "tr": [
+    "hareketsiz"
+   ],
+   "de": [
+    "reglos",
+    "bewegungslos",
+    "inaktiv"
+   ],
+   "es": [
+    "inerte",
+    "inactivo",
+    "inmóvil"
+   ],
+   "fr": [
+    "inerte"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/beyond:more_than": {
+  "target": "en",
+  "sense_id": 1014,
+  "lemma": "beyond",
+  "sense_key": "more_than",
+  "pos": "preposition",
+  "cefr": "B1",
+  "gloss_en": "more than a particular amount, level, or limit",
+  "definition": "greater than a particular amount, level, or limit",
+  "example": "The cost went beyond our budget.",
+  "natives": {
+   "tr": [
+    "ötesinde",
+    "üzerinde"
+   ],
+   "de": [
+    "über"
+   ],
+   "es": [
+    "más de",
+    "por encima de"
+   ],
+   "fr": [
+    "au-delà de"
+   ]
+  },
+  "other_senses": [
+   "further_than — at or to a place farther away than a point or boundary",
+   "later_than — after a particular time or age"
+  ]
+ },
+ "en/packed:full_of_people": {
+  "target": "en",
+  "sense_id": 7140,
+  "lemma": "packed",
+  "sense_key": "full_of_people",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "completely full of people or things",
+  "definition": "so full of people or things that there is no space left",
+  "example": "The train was packed, so we waited for another one.",
+  "natives": {
+   "tr": [
+    "tıklım tıklım",
+    "tıklım tıklım dolu"
+   ],
+   "de": [
+    "voll",
+    "überfüllt"
+   ],
+   "es": [
+    "lleno",
+    "abarrotado"
+   ],
+   "fr": [
+    "bondé",
+    "comble",
+    "plein"
+   ]
+  },
+  "other_senses": [
+   "put_in_container — put into a container or bag for carrying"
+  ]
+ },
+ "en/arm:side_support_chair": {
+  "target": "en",
+  "sense_id": 13894,
+  "lemma": "arm",
+  "sense_key": "side_support_chair",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a side support on a chair where you rest your arm",
+  "definition": "a raised part on each side of some chairs for support",
+  "example": "She rested her hand on the arm of the chair.",
+  "natives": {
+   "tr": [
+    "kolçak",
+    "kol"
+   ],
+   "de": [
+    "Armlehne"
+   ],
+   "es": [
+    "reposabrazos",
+    "brazo"
+   ],
+   "fr": [
+    "accoudoir"
+   ]
+  },
+  "other_senses": [
+   "body_part — the upper limb of the body, from shoulder to hand",
+   "weapon — a weapon such as a gun or bomb",
+   "supply_weapons — to supply someone or something with weapons",
+   "organizational_branch — a division or department of a larger organization"
+  ]
+ },
+ "en/diplomatic:relating_to_embassies": {
+  "target": "en",
+  "sense_id": 2909,
+  "lemma": "diplomatic",
+  "sense_key": "relating_to_embassies",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "relating to the work of embassies and relations between countries",
+  "definition": "connected with official work between governments and their representatives abroad",
+  "example": "She began a diplomatic career at the embassy.",
+  "natives": {
+   "tr": [
+    "diplomatik"
+   ],
+   "de": [
+    "diplomatisch"
+   ],
+   "es": [
+    "diplomático"
+   ],
+   "fr": [
+    "diplomatique"
+   ]
+  },
+  "other_senses": [
+   "tactful — careful not to offend people; tactful in dealing with others"
+  ]
+ },
+ "en/endure:bear_difficulty": {
+  "target": "en",
+  "sense_id": 3457,
+  "lemma": "endure",
+  "sense_key": "bear_difficulty",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to suffer something difficult or painful patiently",
+  "definition": "to stay patient while going through something painful or difficult",
+  "example": "The hikers endured the cold rain until they reached shelter.",
+  "natives": {
+   "tr": [
+    "katlanmak",
+    "dayanmak"
+   ],
+   "de": [
+    "ertragen",
+    "aushalten"
+   ],
+   "es": [
+    "soportar",
+    "aguantar",
+    "resistir"
+   ],
+   "fr": [
+    "supporter",
+    "endurer",
+    "subir"
+   ]
+  },
+  "other_senses": [
+   "last_over_time — to continue to exist for a long time"
+  ]
+ },
+ "en/near:close_in_space": {
+  "target": "en",
+  "sense_id": 6619,
+  "lemma": "near",
+  "sense_key": "close_in_space",
+  "pos": "preposition",
+  "cefr": "A1",
+  "gloss_en": "a short distance away from something",
+  "definition": "at a short distance from something",
+  "example": "My house is near the school, so I walk there.",
+  "natives": {
+   "tr": [
+    "yakınında",
+    "yakın"
+   ],
+   "de": [
+    "in der Nähe von",
+    "nahe"
+   ],
+   "es": [
+    "cerca de",
+    "junto a"
+   ],
+   "fr": [
+    "près de"
+   ]
+  },
+  "other_senses": [
+   "close_in_time — happening a short time from now",
+   "almost — almost; very nearly"
+  ]
+ },
+ "en/dog:animal": {
+  "target": "en",
+  "sense_id": 3096,
+  "lemma": "dog",
+  "sense_key": "animal",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a common animal kept as a pet or for work",
+  "definition": "a common animal that many people keep as a pet",
+  "example": "Our dog runs to the door when we come home.",
+  "natives": {
+   "tr": [
+    "köpek"
+   ],
+   "de": [
+    "Hund"
+   ],
+   "es": [
+    "perro"
+   ],
+   "fr": [
+    "chien"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/salty:tasting_of_salt": {
+  "target": "en",
+  "sense_id": 8815,
+  "lemma": "salty",
+  "sense_key": "tasting_of_salt",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "containing salt or tasting like salt",
+  "definition": "tasting like ocean water",
+  "example": "The soup was too salty, so I added some water.",
+  "natives": {
+   "tr": [
+    "tuzlu"
+   ],
+   "de": [
+    "salzig"
+   ],
+   "es": [
+    "salado"
+   ],
+   "fr": [
+    "salé"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/continual:repeated_over_time": {
+  "target": "en",
+  "sense_id": 2218,
+  "lemma": "continual",
+  "sense_key": "repeated_over_time",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "happening again and again over a long period",
+  "definition": "happening again and again over a long period of time",
+  "example": "The continual noise from the building work made it hard to sleep.",
+  "natives": {
+   "tr": [
+    "sürekli"
+   ],
+   "de": [
+    "ständig",
+    "fortwährend"
+   ],
+   "es": [
+    "continuo",
+    "constante"
+   ],
+   "fr": [
+    "constant",
+    "continuel"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/card:playing_card": {
+  "target": "en",
+  "sense_id": 1510,
+  "lemma": "card",
+  "sense_key": "playing_card",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "one of a set of pieces used to play card games",
+  "definition": "a small piece of stiff paper used in games",
+  "example": "He dealt each player five cards from the deck.",
+  "natives": {
+   "tr": [
+    "iskambil kâğıdı",
+    "oyun kâğıdı"
+   ],
+   "de": [
+    "Spielkarte",
+    "Karte"
+   ],
+   "es": [
+    "carta",
+    "naipe"
+   ],
+   "fr": [
+    "carte",
+    "carte à jouer"
+   ]
+  },
+  "other_senses": [
+   "payment_or_identification_card — a small plastic card used to pay or prove who you are",
+   "card_sent_message — a card sent with a message for a birthday or another special occasion"
+  ]
+ },
+ "en/insert:put_inside": {
+  "target": "en",
+  "sense_id": 12774,
+  "lemma": "insert",
+  "sense_key": "put_inside",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to put something inside something else",
+  "definition": "to put something inside something else",
+  "example": "Insert your card into the machine to pay.",
+  "natives": {
+   "tr": [
+    "yerleştirmek",
+    "sokmak",
+    "koymak"
+   ],
+   "de": [
+    "stecken",
+    "einführen",
+    "hineinstecken"
+   ],
+   "es": [
+    "introducir",
+    "meter",
+    "insertar"
+   ],
+   "fr": [
+    "insérer"
+   ]
+  },
+  "other_senses": [
+   "extra_page — an extra page or sheet added inside something"
+  ]
+ },
+ "en/unify:make_one": {
+  "target": "en",
+  "sense_id": 11010,
+  "lemma": "unify",
+  "sense_key": "make_one",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to join separate things or people into one whole",
+  "definition": "to join separate things or people together into one whole",
+  "example": "The new leader promised to unify the two rival groups.",
+  "natives": {
+   "tr": [
+    "birleştirmek",
+    "bir araya getirmek"
+   ],
+   "de": [
+    "vereinen",
+    "vereinigen",
+    "zusammenführen"
+   ],
+   "es": [
+    "unificar",
+    "unir"
+   ],
+   "fr": [
+    "unifier",
+    "rassembler"
+   ]
+  },
+  "other_senses": [
+   "become_one — to come together and form a single group or whole"
+  ]
+ },
+ "en/psychologist:mental_health_professional": {
+  "target": "en",
+  "sense_id": 7960,
+  "lemma": "psychologist",
+  "sense_key": "mental_health_professional",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a person trained to study the mind and treat mental problems",
+  "definition": "a person trained to study the mind and help with emotional or mental problems",
+  "example": "I spoke with a psychologist when I felt very worried.",
+  "natives": {
+   "tr": [
+    "psikolog"
+   ],
+   "de": [
+    "Psychologe",
+    "Psychologin"
+   ],
+   "es": [
+    "psicólogo"
+   ],
+   "fr": [
+    "psychologue"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/developer:software_creator": {
+  "target": "en",
+  "sense_id": 12241,
+  "lemma": "developer",
+  "sense_key": "software_creator",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a person or company that creates computer programs",
+  "definition": "a person or company that writes computer programs",
+  "example": "The developer fixed the bug in our app overnight.",
+  "natives": {
+   "tr": [
+    "geliştirici",
+    "yazılım geliştiricisi",
+    "yazılımcı"
+   ],
+   "de": [
+    "Entwickler",
+    "Softwareentwickler",
+    "Programmierer"
+   ],
+   "es": [
+    "desarrollador",
+    "programador"
+   ],
+   "fr": [
+    "développeur"
+   ]
+  },
+  "other_senses": [
+   "property_builder — a person or company that builds houses and buildings"
+  ]
+ },
+ "en/trauma:emotional_shock": {
+  "target": "en",
+  "sense_id": 10720,
+  "lemma": "trauma",
+  "sense_key": "emotional_shock",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "severe emotional shock with lasting effects",
+  "definition": "severe emotional shock that leaves lasting effects",
+  "example": "She needed years of therapy to recover from the trauma.",
+  "natives": {
+   "tr": [
+    "travma"
+   ],
+   "de": [
+    "Trauma"
+   ],
+   "es": [
+    "trauma"
+   ],
+   "fr": [
+    "traumatisme"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/truthful:honest": {
+  "target": "en",
+  "sense_id": 10827,
+  "lemma": "truthful",
+  "sense_key": "honest",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "saying what is true; not lying",
+  "definition": "saying only what is accurate and not lying",
+  "example": "She was truthful about her mistake and apologized.",
+  "natives": {
+   "tr": [
+    "dürüst",
+    "doğru sözlü"
+   ],
+   "de": [
+    "ehrlich"
+   ],
+   "es": [
+    "sincero",
+    "honesto",
+    "veraz"
+   ],
+   "fr": [
+    "honnête",
+    "franc",
+    "sincère"
+   ]
+  },
+  "other_senses": [
+   "accurate — giving a correct account of facts; accurate"
+  ]
+ },
+ "en/vampire:undead_creature": {
+  "target": "en",
+  "sense_id": 13721,
+  "lemma": "vampire",
+  "sense_key": "undead_creature",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a dead creature in stories that drinks people's blood",
+  "definition": "a dead creature in stories that leaves its grave to drink blood",
+  "example": "In the film, the vampire drinks blood and fears sunlight.",
+  "natives": {
+   "tr": [
+    "vampir"
+   ],
+   "de": [
+    "Vampir"
+   ],
+   "es": [
+    "vampiro"
+   ],
+   "fr": [
+    "vampire"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/rate:price_charge": {
+  "target": "en",
+  "sense_id": 8192,
+  "lemma": "rate",
+  "sense_key": "price_charge",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a fixed price or charge for a service",
+  "definition": "a set amount of money charged for a service",
+  "example": "The hotel rate includes breakfast and free parking.",
+  "natives": {
+   "tr": [
+    "ücret",
+    "fiyat",
+    "tarife"
+   ],
+   "de": [
+    "Preis",
+    "Tarif"
+   ],
+   "es": [
+    "tarifa",
+    "precio"
+   ],
+   "fr": [
+    "tarif",
+    "prix"
+   ]
+  },
+  "other_senses": [
+   "speed_frequency — the speed or frequency at which something happens",
+   "evaluate — to judge or consider the quality or value of something",
+   "proportion_expressed_percentage — a proportion expressed as a percentage, especially for interest or tax"
+  ]
+ },
+ "en/answer:solution": {
+  "target": "en",
+  "sense_id": 401,
+  "lemma": "answer",
+  "sense_key": "solution",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a solution to a problem, puzzle, or test question",
+  "definition": "a result that solves a problem or gives the right information",
+  "example": "I checked my answer before handing in the test.",
+  "natives": {
+   "tr": [
+    "cevap",
+    "yanıt"
+   ],
+   "de": [
+    "Lösung",
+    "Antwort"
+   ],
+   "es": [
+    "respuesta",
+    "solución"
+   ],
+   "fr": [
+    "réponse",
+    "solution"
+   ]
+  },
+  "other_senses": [
+   "reply — something spoken or written in response to a question or message",
+   "reply_to — to say or write something in response to someone"
+  ]
+ },
+ "en/extremely:to_a_high_degree": {
+  "target": "en",
+  "sense_id": 3780,
+  "lemma": "extremely",
+  "sense_key": "to_a_high_degree",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "to a very great degree; very",
+  "definition": "to a very great degree",
+  "example": "The soup is extremely hot, so eat it slowly.",
+  "natives": {
+   "tr": [
+    "son derece",
+    "çok"
+   ],
+   "de": [
+    "extrem",
+    "äußerst",
+    "sehr"
+   ],
+   "es": [
+    "extremadamente",
+    "sumamente",
+    "muy"
+   ],
+   "fr": [
+    "extrêmement",
+    "très"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/drunk:intoxicated": {
+  "target": "en",
+  "sense_id": 3192,
+  "lemma": "drunk",
+  "sense_key": "intoxicated",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "having drunk too much alcohol",
+  "definition": "having had too much alcohol and not able to think clearly",
+  "example": "He was too drunk to drive home after the party.",
+  "natives": {
+   "tr": [
+    "sarhoş"
+   ],
+   "de": [
+    "betrunken",
+    "besoffen"
+   ],
+   "es": [
+    "borracho",
+    "ebrio"
+   ],
+   "fr": [
+    "ivre"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/blood:red_fluid": {
+  "target": "en",
+  "sense_id": 1083,
+  "lemma": "blood",
+  "sense_key": "red_fluid",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "the red liquid that flows through the body",
+  "definition": "the red liquid that moves around inside your body",
+  "example": "The nurse put pressure on the cut until the blood stopped flowing.",
+  "natives": {
+   "tr": [
+    "kan"
+   ],
+   "de": [
+    "Blut"
+   ],
+   "es": [
+    "sangre"
+   ],
+   "fr": [
+    "sang"
+   ]
+  },
+  "other_senses": [
+   "family_lineage — family origin or descent"
+  ]
+ },
+ "en/duck:water_bird": {
+  "target": "en",
+  "sense_id": 3240,
+  "lemma": "duck",
+  "sense_key": "water_bird",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a water bird with a broad, flat bill and webbed feet",
+  "definition": "a bird that swims and has a wide, flat bill and feet joined by skin",
+  "example": "We watched the duck swim across the pond.",
+  "natives": {
+   "tr": [
+    "ördek"
+   ],
+   "de": [
+    "Ente"
+   ],
+   "es": [
+    "pato"
+   ],
+   "fr": [
+    "canard"
+   ]
+  },
+  "other_senses": [
+   "duck_down_to_avoid — to bend or lower yourself quickly to avoid being hit or seen",
+   "avoid_duty — to avoid a question, responsibility, or difficult task"
+  ]
+ },
+ "en/privately:in_secret": {
+  "target": "en",
+  "sense_id": 7844,
+  "lemma": "privately",
+  "sense_key": "in_secret",
+  "pos": "adverb",
+  "cefr": "B2",
+  "gloss_en": "in secret, without other people knowing",
+  "definition": "in a way that keeps others from knowing",
+  "example": "They met privately to discuss the surprise party.",
+  "natives": {
+   "tr": [
+    "gizlice"
+   ],
+   "de": [
+    "heimlich",
+    "im Geheimen"
+   ],
+   "es": [
+    "en secreto",
+    "en privado",
+    "a escondidas"
+   ],
+   "fr": [
+    "en secret",
+    "en privé"
+   ]
+  },
+  "other_senses": [
+   "not_publicly — in a way not open to or seen by the public"
+  ]
+ },
+ "en/naturally:without_human_intervention": {
+  "target": "en",
+  "sense_id": 14405,
+  "lemma": "naturally",
+  "sense_key": "without_human_intervention",
+  "pos": "adverb",
+  "cefr": "B1",
+  "gloss_en": "without human intervention or artificial processes",
+  "definition": "without people changing or making something using machines or chemicals",
+  "example": "These apples grew naturally in the farmer’s orchard.",
+  "natives": {
+   "tr": [
+    "doğal olarak",
+    "kendiliğinden",
+    "doğal biçimde"
+   ],
+   "de": [
+    "natürlich",
+    "auf natürliche Weise"
+   ],
+   "es": [
+    "naturalmente",
+    "de forma natural"
+   ],
+   "fr": [
+    "naturellement",
+    "à l'état naturel"
+   ]
+  },
+  "other_senses": [
+   "of_course — used to say something is obvious or expected",
+   "in_natural_way — in a way that is normal or not forced",
+   "inherently — because of someone's or something's inborn or basic nature"
+  ]
+ },
+ "en/dam:water_barrier": {
+  "target": "en",
+  "sense_id": 2574,
+  "lemma": "dam",
+  "sense_key": "water_barrier",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a wall built across a river to hold back water",
+  "definition": "a wall built across a river to stop the water flowing",
+  "example": "The dam across the river makes a large lake.",
+  "natives": {
+   "tr": [
+    "baraj"
+   ],
+   "de": [
+    "Staudamm",
+    "Damm"
+   ],
+   "es": [
+    "presa",
+    "dique"
+   ],
+   "fr": [
+    "barrage"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/underpants:underwear_garment": {
+  "target": "en",
+  "sense_id": 10922,
+  "lemma": "underpants",
+  "sense_key": "underwear_garment",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a piece of underwear worn below the waist",
+  "definition": "a garment worn next to the skin around the lower body",
+  "example": "He packed clean socks and a pair of underpants for the trip.",
+  "natives": {
+   "tr": [
+    "külot",
+    "don"
+   ],
+   "de": [
+    "Unterhose"
+   ],
+   "es": [
+    "calzoncillos"
+   ],
+   "fr": [
+    "culotte",
+    "slip"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/sarcastic:mocking": {
+  "target": "en",
+  "sense_id": 13341,
+  "lemma": "sarcastic",
+  "sense_key": "mocking",
+  "pos": "adjective",
+  "cefr": "C1",
+  "gloss_en": "saying the opposite of what you mean to mock someone",
+  "definition": "using words that mean the opposite to make fun of someone",
+  "example": "His sarcastic comment about my cooking made everyone laugh.",
+  "natives": {
+   "tr": [
+    "alaycı",
+    "iğneleyici"
+   ],
+   "de": [
+    "sarkastisch",
+    "spöttisch"
+   ],
+   "es": [
+    "sarcástico",
+    "irónico"
+   ],
+   "fr": [
+    "sarcastique",
+    "ironique",
+    "moqueur"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/influenza:influenza_illness": {
+  "target": "en",
+  "sense_id": 5279,
+  "lemma": "influenza",
+  "sense_key": "influenza_illness",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a contagious viral illness causing fever, aches, and tiredness",
+  "definition": "a contagious illness that causes fever, body pain, and tiredness",
+  "example": "Several students stayed home with influenza this winter.",
+  "natives": {
+   "tr": [
+    "grip"
+   ],
+   "de": [
+    "Grippe",
+    "Influenza"
+   ],
+   "es": [
+    "gripe",
+    "influenza"
+   ],
+   "fr": [
+    "grippe"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/dialect:regional_variety": {
+  "target": "en",
+  "sense_id": 12235,
+  "lemma": "dialect",
+  "sense_key": "regional_variety",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a form of a language spoken in one region",
+  "definition": "a form of a language spoken by people in one particular area",
+  "example": "The villagers speak a dialect that outsiders find hard to understand.",
+  "natives": {
+   "tr": [
+    "ağız",
+    "lehçe"
+   ],
+   "de": [
+    "Dialekt",
+    "Mundart"
+   ],
+   "es": [
+    "dialecto"
+   ],
+   "fr": [
+    "dialecte"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/snap:close_with_click": {
+  "target": "en",
+  "sense_id": 9480,
+  "lemma": "snap",
+  "sense_key": "close_with_click",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to close or fasten suddenly with a sharp sound",
+  "definition": "to fasten something shut with a sudden sharp click",
+  "example": "She snapped the lid shut before leaving.",
+  "natives": {
+   "tr": [
+    "çıt diye kapatmak",
+    "kapatmak"
+   ],
+   "de": [
+    "zuschnappen",
+    "zuklappen"
+   ],
+   "es": [
+    "cerrar de golpe"
+   ],
+   "fr": [
+    "claquer",
+    "refermer"
+   ]
+  },
+  "other_senses": [
+   "break_suddenly — to break suddenly with a sharp sound",
+   "speak_angrily — to react suddenly by speaking angrily or sharply",
+   "take_photo — to take a quick photograph of something",
+   "short_sharp_cracking — a short, sharp cracking sound"
+  ]
+ },
+ "en/hygiene:cleanliness_practices": {
+  "target": "en",
+  "sense_id": 5051,
+  "lemma": "hygiene",
+  "sense_key": "cleanliness_practices",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "keeping yourself and your surroundings clean to stay healthy",
+  "definition": "the practice of keeping yourself and your surroundings clean to stay healthy",
+  "example": "Good hygiene in the kitchen prevents food from making people sick.",
+  "natives": {
+   "tr": [
+    "hijyen",
+    "temizlik"
+   ],
+   "de": [
+    "Hygiene",
+    "Sauberkeit"
+   ],
+   "es": [
+    "higiene"
+   ],
+   "fr": [
+    "hygiène"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/warm:make_warmer": {
+  "target": "en",
+  "sense_id": 11311,
+  "lemma": "warm",
+  "sense_key": "make_warmer",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to make something warmer",
+  "definition": "to make something less cold",
+  "example": "She warmed the soup on the stove for lunch.",
+  "natives": {
+   "tr": [
+    "ısıtmak"
+   ],
+   "de": [
+    "erwärmen",
+    "wärmen"
+   ],
+   "es": [
+    "calentar"
+   ],
+   "fr": [
+    "réchauffer",
+    "chauffer"
+   ]
+  },
+  "other_senses": [
+   "moderately_warm_temperature — having a fairly high, comfortable temperature; not cold",
+   "friendly — kind and showing friendliness toward others"
+  ]
+ },
+ "en/retell:tell_again": {
+  "target": "en",
+  "sense_id": 8576,
+  "lemma": "retell",
+  "sense_key": "tell_again",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to tell a story or describe events again, often in a different way",
+  "definition": "to describe a story or events again, perhaps in new words",
+  "example": "The children retold the story in their own words.",
+  "natives": {
+   "tr": [
+    "yeniden anlatmak",
+    "tekrar anlatmak"
+   ],
+   "de": [
+    "nacherzählen",
+    "wiedergeben"
+   ],
+   "es": [
+    "contar de nuevo",
+    "volver a contar"
+   ],
+   "fr": [
+    "raconter à nouveau",
+    "redire"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/electrician:electrical_worker": {
+  "target": "en",
+  "sense_id": 3362,
+  "lemma": "electrician",
+  "sense_key": "electrical_worker",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a person whose job is to install and repair electrical equipment",
+  "definition": "a person who puts in and fixes wires and machines that use power",
+  "example": "We called an electrician when the lights stopped working.",
+  "natives": {
+   "tr": [
+    "elektrikçi"
+   ],
+   "de": [
+    "Elektriker",
+    "Elektroinstallateur"
+   ],
+   "es": [
+    "electricista"
+   ],
+   "fr": [
+    "électricien"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/canon:authoritative_works": {
+  "target": "en",
+  "sense_id": 1496,
+  "lemma": "canon",
+  "sense_key": "authoritative_works",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "an accepted body of works or principles regarded as authoritative",
+  "definition": "a set of works or ideas widely accepted as the most important",
+  "example": "The course introduces students to the literary canon.",
+  "natives": {
+   "tr": [
+    "kanon"
+   ],
+   "de": [
+    "Kanon"
+   ],
+   "es": [
+    "canon"
+   ],
+   "fr": [
+    "canon"
+   ]
+  },
+  "other_senses": [
+   "religious_law — a body of religious laws or accepted sacred texts"
+  ]
+ },
+ "en/array:ordered_collection": {
+  "target": "en",
+  "sense_id": 541,
+  "lemma": "array",
+  "sense_key": "ordered_collection",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a group or collection of things arranged in order",
+  "definition": "a group of things put together in a fixed order",
+  "example": "The data was stored in a large array of numbers.",
+  "natives": {
+   "tr": [
+    "dizi"
+   ],
+   "de": [
+    "Reihe",
+    "Anordnung"
+   ],
+   "es": [
+    "arreglo",
+    "conjunto"
+   ],
+   "fr": [
+    "tableau"
+   ]
+  },
+  "other_senses": [
+   "large_varied_group — a large or varied group of things"
+  ]
+ },
+ "en/likewise:also_same_way": {
+  "target": "en",
+  "sense_id": 5885,
+  "lemma": "likewise",
+  "sense_key": "also_same_way",
+  "pos": "adverb",
+  "cefr": "B2",
+  "gloss_en": "in the same way; also",
+  "definition": "in the same way, or also",
+  "example": "She works hard, and her brother does likewise.",
+  "natives": {
+   "tr": [
+    "aynı şekilde"
+   ],
+   "de": [
+    "ebenso"
+   ],
+   "es": [
+    "igualmente",
+    "también"
+   ],
+   "fr": [
+    "de même",
+    "pareillement",
+    "également"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/contradict:deny_statement": {
+  "target": "en",
+  "sense_id": 2231,
+  "lemma": "contradict",
+  "sense_key": "deny_statement",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to say that something someone said is not true",
+  "definition": "to say that someone’s statement is not true",
+  "example": "She contradicted his statement during the meeting.",
+  "natives": {
+   "tr": [
+    "yalanlamak",
+    "aksini söylemek"
+   ],
+   "de": [
+    "widersprechen",
+    "bestreiten"
+   ],
+   "es": [
+    "contradecir",
+    "desmentir"
+   ],
+   "fr": [
+    "contredire",
+    "démentir"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/satisfactory:good_enough": {
+  "target": "en",
+  "sense_id": 8843,
+  "lemma": "satisfactory",
+  "sense_key": "good_enough",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "good enough for a particular purpose or need",
+  "definition": "good enough to meet what someone needs or expects",
+  "example": "The hotel room was satisfactory for one night.",
+  "natives": {
+   "tr": [
+    "yeterli",
+    "tatmin edici"
+   ],
+   "de": [
+    "zufriedenstellend",
+    "ausreichend"
+   ],
+   "es": [
+    "satisfactorio",
+    "aceptable"
+   ],
+   "fr": [
+    "satisfaisant",
+    "convenable",
+    "correct"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/learn:gain_knowledge": {
+  "target": "en",
+  "sense_id": 5775,
+  "lemma": "learn",
+  "sense_key": "gain_knowledge",
+  "pos": "verb",
+  "cefr": "A1",
+  "gloss_en": "to get knowledge or a skill by study or experience",
+  "definition": "to get knowledge or a skill by study or experience",
+  "example": "I want to learn how to swim this summer.",
+  "natives": {
+   "tr": [
+    "öğrenmek"
+   ],
+   "de": [
+    "lernen"
+   ],
+   "es": [
+    "aprender"
+   ],
+   "fr": [
+    "apprendre"
+   ]
+  },
+  "other_senses": [
+   "become_informed — to find out about something; to become aware of a fact"
+  ]
+ },
+ "en/number:label_things_numbers": {
+  "target": "en",
+  "sense_id": 14418,
+  "lemma": "number",
+  "sense_key": "label_things_numbers",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to label things with numbers in order",
+  "definition": "to give things digits in a sequence so they can be identified by order",
+  "example": "Please number the pages before you hand in your report.",
+  "natives": {
+   "tr": [
+    "numaralamak",
+    "numaralandırmak"
+   ],
+   "de": [
+    "nummerieren"
+   ],
+   "es": [
+    "numerar"
+   ],
+   "fr": [
+    "numéroter"
+   ]
+  },
+  "other_senses": [
+   "count_or_quantity — a word or symbol expressing how many things there are",
+   "identifier — a sequence of digits used to identify or contact someone or something"
+  ]
+ },
+ "en/stabilize:make_steady": {
+  "target": "en",
+  "sense_id": 13545,
+  "lemma": "stabilize",
+  "sense_key": "make_steady",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to become or make something firm and steady",
+  "definition": "to become or make something firm and unlikely to change or move",
+  "example": "The doctors worked quickly to stabilize the patient's condition.",
+  "natives": {
+   "tr": [
+    "stabilize etmek",
+    "dengelemek",
+    "sağlamlaştırmak"
+   ],
+   "de": [
+    "stabilisieren",
+    "festigen"
+   ],
+   "es": [
+    "estabilizar"
+   ],
+   "fr": [
+    "stabiliser"
+   ]
+  },
+  "other_senses": []
+ },
+ "en/picture:visual_image": {
+  "target": "en",
+  "sense_id": 7500,
+  "lemma": "picture",
+  "sense_key": "visual_image",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a photograph, drawing, or painting showing someone or something",
+  "definition": "a drawing, painting, or photo of someone or something",
+  "example": "She showed me a picture of her new baby.",
+  "natives": {
+   "tr": [
+    "resim",
+    "fotoğraf"
+   ],
+   "de": [
+    "Bild",
+    "Foto",
+    "Abbildung"
+   ],
+   "es": [
+    "foto",
+    "fotografía",
+    "imagen"
+   ],
+   "fr": [
+    "image",
+    "photo"
+   ]
+  },
+  "other_senses": [
+   "imagine — to form a mental image of someone or something",
+   "mental_image — an idea or impression of what someone or something is like"
+  ]
+ },
+ "en/gun:weapon": {
+  "target": "en",
+  "sense_id": 4638,
+  "lemma": "gun",
+  "sense_key": "weapon",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a weapon that fires bullets or shells",
+  "definition": "a weapon that fires bullets or shells",
+  "example": "The officer loaded his gun before going on patrol.",
+  "natives": {
+   "tr": [
+    "silah",
+    "tabanca"
+   ],
+   "de": [
+    "Schusswaffe",
+    "Gewehr",
+    "Pistole"
+   ],
+   "es": [
+    "arma de fuego",
+    "pistola"
+   ],
+   "fr": [
+    "arme à feu",
+    "pistolet"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/kıvrım:bend_curve": {
+  "target": "tr",
+  "sense_id": 6625,
+  "lemma": "kıvrım",
+  "sense_key": "bend_curve",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a curve or bend in something such as a road or line",
+  "definition": "yol veya çizgi gibi şeylerin düz gitmeyip döndüğü yer",
+  "example": "Yolun keskin kıvrımında hızını azaltmalısın.",
+  "natives": {
+   "en": [
+    "bend",
+    "curve"
+   ],
+   "de": [
+    "Kurve",
+    "Biegung"
+   ],
+   "es": [
+    "curva",
+    "recodo"
+   ],
+   "fr": [
+    "virage",
+    "courbe"
+   ]
+  },
+  "other_senses": [
+   "fold_crease — a fold or crease in fabric, paper or skin"
+  ]
+ },
+ "tr/hâlâ:still_yet": {
+  "target": "tr",
+  "sense_id": 4640,
+  "lemma": "hâlâ",
+  "sense_key": "still_yet",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "continuing up to now; up to this moment",
+  "definition": "şimdiye kadar devam eden bir durumu anlatan söz",
+  "example": "Otobüs hâlâ gelmedi, biraz daha bekleyelim.",
+  "natives": {
+   "en": [
+    "still",
+    "yet"
+   ],
+   "de": [
+    "noch",
+    "immer noch"
+   ],
+   "es": [
+    "todavía",
+    "aún"
+   ],
+   "fr": [
+    "toujours",
+    "encore"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/ragbi:sport_rugby": {
+  "target": "tr",
+  "sense_id": 8437,
+  "lemma": "ragbi",
+  "sense_key": "sport_rugby",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a team sport played with an oval ball",
+  "definition": "oval bir topla oynanan, iki takımın karşılaştığı bir spor",
+  "example": "Ragbi maçında oyuncular oval topu taşıyarak koşuyordu.",
+  "natives": {
+   "en": [
+    "rugby"
+   ],
+   "de": [
+    "Rugby"
+   ],
+   "es": [
+    "rugby"
+   ],
+   "fr": [
+    "rugby"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/kasa:cash_register": {
+  "target": "tr",
+  "sense_id": 5615,
+  "lemma": "kasa",
+  "sense_key": "cash_register",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a machine or counter where payments are handled",
+  "definition": "alışverişte parayı ödediğimiz yer veya makine",
+  "example": "Kasada uzun bir kuyruk vardı, çok bekledik.",
+  "natives": {
+   "en": [
+    "cash register",
+    "checkout"
+   ],
+   "de": [
+    "Kasse"
+   ],
+   "es": [
+    "caja",
+    "caja registradora"
+   ],
+   "fr": [
+    "caisse",
+    "caisse enregistreuse"
+   ]
+  },
+  "other_senses": [
+   "safe — a strong locked container for storing money or valuables",
+   "crate — a box used to store or transport goods",
+   "outer_body_casing — the outer body or casing of a vehicle or device"
+  ]
+ },
+ "tr/çıkmaz:dead_end": {
+  "target": "tr",
+  "sense_id": 12075,
+  "lemma": "çıkmaz",
+  "sense_key": "dead_end",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a street closed at one end; a situation with no way out",
+  "definition": "sonunda geçiş olmayan, kapalı sokak",
+  "example": "Araba bu çıkmazda geri dönmek zorunda kaldı.",
+  "natives": {
+   "en": [
+    "dead end"
+   ],
+   "de": [
+    "Sackgasse"
+   ],
+   "es": [
+    "callejón sin salida"
+   ],
+   "fr": [
+    "impasse"
+   ]
+  },
+  "other_senses": [
+   "inescapable — having no solution or way out; hopeless"
+  ]
+ },
+ "tr/perçinlemek:strengthen_confirm": {
+  "target": "tr",
+  "sense_id": 8217,
+  "lemma": "perçinlemek",
+  "sense_key": "strengthen_confirm",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to make something stronger or more firmly established",
+  "definition": "bir düşünceyi veya bağı daha sağlam duruma getirmek",
+  "example": "Bu başarı, ekibin birlikte çalışma kararını perçinledi.",
+  "natives": {
+   "en": [
+    "to cement",
+    "to reinforce",
+    "to strengthen"
+   ],
+   "de": [
+    "festigen",
+    "stärken"
+   ],
+   "es": [
+    "afianzar",
+    "consolidar",
+    "reforzar"
+   ],
+   "fr": [
+    "renforcer",
+    "consolider"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/lider:leader_person": {
+  "target": "tr",
+  "sense_id": 6751,
+  "lemma": "lider",
+  "sense_key": "leader_person",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a person who leads or is in charge of a group or country",
+  "definition": "bir grubu ya da ülkeyi yöneten kişi",
+  "example": "Lider, ekibini ortak bir hedef çevresinde topladı.",
+  "natives": {
+   "en": [
+    "leader"
+   ],
+   "de": [
+    "Anführer",
+    "Leiter"
+   ],
+   "es": [
+    "líder",
+    "dirigente"
+   ],
+   "fr": [
+    "dirigeant",
+    "chef",
+    "leader"
+   ]
+  },
+  "other_senses": [
+   "leading_top — being the best or most successful in a field"
+  ]
+ },
+ "tr/hızlı:fast_quick": {
+  "target": "tr",
+  "sense_id": 4689,
+  "lemma": "hızlı",
+  "sense_key": "fast_quick",
+  "pos": "adjective",
+  "cefr": "A1",
+  "gloss_en": "moving or happening at high speed",
+  "definition": "çok kısa sürede çok yol alan veya çabuk olan",
+  "example": "Bu araba çok hızlı, hemen uzaklaştı.",
+  "natives": {
+   "en": [
+    "fast",
+    "quick"
+   ],
+   "de": [
+    "schnell"
+   ],
+   "es": [
+    "rápido"
+   ],
+   "fr": [
+    "rapide"
+   ]
+  },
+  "other_senses": [
+   "quickly — at high speed; in a fast way"
+  ]
+ },
+ "tr/manken:display_dummy": {
+  "target": "tr",
+  "sense_id": 6920,
+  "lemma": "manken",
+  "sense_key": "display_dummy",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a life-sized figure used to display clothing in a shop",
+  "definition": "mağazada giysileri göstermek için kullanılan insan biçimli figür",
+  "example": "Vitrindeki manken kırmızı bir elbise giyiyor.",
+  "natives": {
+   "en": [
+    "mannequin"
+   ],
+   "de": [
+    "Schaufensterpuppe"
+   ],
+   "es": [
+    "maniquí"
+   ],
+   "fr": [
+    "mannequin"
+   ]
+  },
+  "other_senses": [
+   "fashion_model — a person who poses or walks to show clothes"
+  ]
+ },
+ "tr/kanyon:deep_valley": {
+  "target": "tr",
+  "sense_id": 5404,
+  "lemma": "kanyon",
+  "sense_key": "deep_valley",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a deep narrow valley with steep sides, often with a river",
+  "definition": "iki yanı dik yamaçlarla çevrili, derin ve dar vadi",
+  "example": "Nehir boyunca uzanan kanyon, yürüyüşçüleri etkiledi.",
+  "natives": {
+   "en": [
+    "canyon",
+    "gorge"
+   ],
+   "de": [
+    "Schlucht",
+    "Canyon"
+   ],
+   "es": [
+    "cañón",
+    "desfiladero"
+   ],
+   "fr": [
+    "canyon"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/on iki:number_twelve": {
+  "target": "tr",
+  "sense_id": 7809,
+  "lemma": "on iki",
+  "sense_key": "number_twelve",
+  "pos": "numeral",
+  "cefr": "A1",
+  "gloss_en": "the number 12",
+  "definition": "bir düzineyi gösteren sayı",
+  "example": "Bir yılda on iki ay vardır.",
+  "natives": {
+   "en": [
+    "twelve"
+   ],
+   "de": [
+    "zwölf"
+   ],
+   "es": [
+    "doce"
+   ],
+   "fr": [
+    "douze"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/müzikal:musical_stage_show": {
+  "target": "tr",
+  "sense_id": 7499,
+  "lemma": "müzikal",
+  "sense_key": "musical_stage_show",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a play or film with songs and dancing",
+  "definition": "şarkı ve dansların yer aldığı sahne gösterisi veya film",
+  "example": "Müzikaldeki şarkıları seyirciler de oyuncularla birlikte söyledi.",
+  "natives": {
+   "en": [
+    "musical"
+   ],
+   "de": [
+    "Musical"
+   ],
+   "es": [
+    "musical"
+   ],
+   "fr": [
+    "comédie musicale"
+   ]
+  },
+  "other_senses": [
+   "musical_related_to_music — relating to music; having a pleasant sound like music"
+  ]
+ },
+ "tr/gıcık:annoying": {
+  "target": "tr",
+  "sense_id": 4175,
+  "lemma": "gıcık",
+  "sense_key": "annoying",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "irritating or causing annoyance",
+  "definition": "rahatsızlık veren, insanı kızdıran veya sabrını zorlayan",
+  "example": "Bu gıcık ses yüzünden çalışamıyorum.",
+  "natives": {
+   "en": [
+    "annoying",
+    "irritating"
+   ],
+   "de": [
+    "nervig",
+    "lästig",
+    "ärgerlich"
+   ],
+   "es": [
+    "molesto",
+    "irritante",
+    "fastidioso"
+   ],
+   "fr": [
+    "agaçant",
+    "énervant",
+    "irritant"
+   ]
+  },
+  "other_senses": [
+   "annoying_person — a person who is irritating and hard to tolerate",
+   "tickle_in_throat — an irritating tickling sensation in the throat, sometimes causing coughing"
+  ]
+ },
+ "tr/yamanmak:cling_to": {
+  "target": "tr",
+  "sense_id": 11061,
+  "lemma": "yamanmak",
+  "sense_key": "cling_to",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to attach oneself persistently to someone, often becoming a burden",
+  "definition": "birinin peşini bırakmayıp ona yük olmak",
+  "example": "Çocuk bütün gün annesine yamanmış, hiç peşini bırakmadı.",
+  "natives": {
+   "en": [
+    "to cling",
+    "to cling to",
+    "to stick to"
+   ],
+   "de": [
+    "sich anhängen"
+   ],
+   "es": [
+    "pegarse a"
+   ],
+   "fr": [
+    "s'accrocher à",
+    "coller à"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/turuncu:orange_color": {
+  "target": "tr",
+  "sense_id": 10462,
+  "lemma": "turuncu",
+  "sense_key": "orange_color",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "orange in colour; the colour between red and yellow",
+  "definition": "kırmızı ile sarı arasındaki renkte olan",
+  "example": "Kırmızıyla sarıyı karıştırınca turuncu bir renk elde ettik.",
+  "natives": {
+   "en": [
+    "orange"
+   ],
+   "de": [
+    "orange"
+   ],
+   "es": [
+    "naranja"
+   ],
+   "fr": [
+    "orange"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/çizim:drawing_picture": {
+  "target": "tr",
+  "sense_id": 11978,
+  "lemma": "çizim",
+  "sense_key": "drawing_picture",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a picture made with a pencil or pen",
+  "definition": "kalemle kâğıda yapılan resim",
+  "example": "Defterimin kenarına küçük bir çizim yaptım.",
+  "natives": {
+   "en": [
+    "drawing"
+   ],
+   "de": [
+    "Zeichnung"
+   ],
+   "es": [
+    "dibujo"
+   ],
+   "fr": [
+    "dessin"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/bel:spade": {
+  "target": "tr",
+  "sense_id": 1387,
+  "lemma": "bel",
+  "sense_key": "spade",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a long-handled tool used for digging and turning soil",
+  "definition": "toprağı kazıp çevirmek için kullanılan uzun saplı araç",
+  "example": "Bahçedeki toprağı bel ile biraz gevşettim.",
+  "natives": {
+   "en": [
+    "spade",
+    "shovel"
+   ],
+   "de": [
+    "Spaten"
+   ],
+   "es": [
+    "pala"
+   ],
+   "fr": [
+    "bêche",
+    "pelle"
+   ]
+  },
+  "other_senses": [
+   "waist_body_part — the middle part of the body, between the chest and the hips",
+   "back_of_body — the back or lower spine area of a person or animal"
+  ]
+ },
+ "tr/başka yerde:elsewhere": {
+  "target": "tr",
+  "sense_id": 1286,
+  "lemma": "başka yerde",
+  "sense_key": "elsewhere",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "in or to another place",
+  "definition": "bulunulan noktadan farklı bir konumda ya da o konuma doğru",
+  "example": "Anahtarımı burada bulamadım, başka yerde arayacağım.",
+  "natives": {
+   "en": [
+    "elsewhere",
+    "somewhere else"
+   ],
+   "de": [
+    "anderswo",
+    "woanders"
+   ],
+   "es": [
+    "en otro lugar",
+    "en otra parte"
+   ],
+   "fr": [
+    "ailleurs"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/ambar:storehouse": {
+  "target": "tr",
+  "sense_id": 483,
+  "lemma": "ambar",
+  "sense_key": "storehouse",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a building or room used for storing goods or supplies",
+  "definition": "eşyaların veya ürünlerin saklandığı depo olarak kullanılan yer",
+  "example": "Köydeki ambar buğdayla doluydu.",
+  "natives": {
+   "en": [
+    "storehouse",
+    "warehouse"
+   ],
+   "de": [
+    "Lager",
+    "Lagerhaus",
+    "Speicher"
+   ],
+   "es": [
+    "almacén",
+    "depósito"
+   ],
+   "fr": [
+    "entrepôt"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/lezzetli:tasty": {
+  "target": "tr",
+  "sense_id": 6719,
+  "lemma": "lezzetli",
+  "sense_key": "tasty",
+  "pos": "adjective",
+  "cefr": "A1",
+  "gloss_en": "having a good taste; delicious",
+  "definition": "tadı güzel olan",
+  "example": "Bu çorba gerçekten çok lezzetli olmuş.",
+  "natives": {
+   "en": [
+    "tasty",
+    "delicious"
+   ],
+   "de": [
+    "lecker",
+    "schmackhaft"
+   ],
+   "es": [
+    "sabroso",
+    "delicioso",
+    "rico"
+   ],
+   "fr": [
+    "délicieux",
+    "savoureux",
+    "bon"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/şantiye:construction_site": {
+  "target": "tr",
+  "sense_id": 12464,
+  "lemma": "şantiye",
+  "sense_key": "construction_site",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "place where a building or road is being built",
+  "definition": "bina veya yol yapılan açık alan",
+  "example": "Yeni binanın şantiyesinde işçiler beton döküyor.",
+  "natives": {
+   "en": [
+    "construction site"
+   ],
+   "de": [
+    "Baustelle"
+   ],
+   "es": [
+    "obra",
+    "zona de obras"
+   ],
+   "fr": [
+    "chantier"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/yaşam:life_state": {
+  "target": "tr",
+  "sense_id": 11231,
+  "lemma": "yaşam",
+  "sense_key": "life_state",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "the state of being alive; existence",
+  "definition": "canlı olma durumu",
+  "example": "Bilim insanları başka gezegenlerde yaşam arıyor.",
+  "natives": {
+   "en": [
+    "life",
+    "existence"
+   ],
+   "de": [
+    "Leben"
+   ],
+   "es": [
+    "vida"
+   ],
+   "fr": [
+    "vie"
+   ]
+  },
+  "other_senses": [
+   "person_s_daily — a person's daily life, activities and way of living"
+  ]
+ },
+ "tr/şube:branch_office": {
+  "target": "tr",
+  "sense_id": 12629,
+  "lemma": "şube",
+  "sense_key": "branch_office",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a local office or division of a company or organization",
+  "definition": "bir kuruluşun başka bir yerdeki çalışma birimi",
+  "example": "Bankanın şehir merkezindeki şubesine gittim.",
+  "natives": {
+   "en": [
+    "branch"
+   ],
+   "de": [
+    "Filiale",
+    "Niederlassung"
+   ],
+   "es": [
+    "sucursal"
+   ],
+   "fr": [
+    "agence",
+    "succursale"
+   ]
+  },
+  "other_senses": [
+   "school_class — a group of students in the same grade or class section"
+  ]
+ },
+ "tr/kuyu:well_water": {
+  "target": "tr",
+  "sense_id": 6405,
+  "lemma": "kuyu",
+  "sense_key": "well_water",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a deep hole dug in the ground to get water",
+  "definition": "yer altındaki suya ulaşmak için açılan derin çukur",
+  "example": "Köydeki kuyu yazın bile kurumuyor.",
+  "natives": {
+   "en": [
+    "well"
+   ],
+   "de": [
+    "Brunnen"
+   ],
+   "es": [
+    "pozo"
+   ],
+   "fr": [
+    "puits"
+   ]
+  },
+  "other_senses": [
+   "shaft_pit — a deep narrow hole or shaft, e.g. for a mine or lift"
+  ]
+ },
+ "tr/bizzat:personally_oneself": {
+  "target": "tr",
+  "sense_id": 1628,
+  "lemma": "bizzat",
+  "sense_key": "personally_oneself",
+  "pos": "adverb",
+  "cefr": "B1",
+  "gloss_en": "done by the person himself or herself, in person",
+  "definition": "bir işi başkasına bırakmadan kendisi yaparak",
+  "example": "Müdür, sorunu çözmek için bizzat geldi.",
+  "natives": {
+   "en": [
+    "personally",
+    "in person"
+   ],
+   "de": [
+    "persönlich",
+    "selbst",
+    "höchstpersönlich"
+   ],
+   "es": [
+    "personalmente",
+    "en persona"
+   ],
+   "fr": [
+    "en personne",
+    "personnellement"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/fide:young_plant_seedling": {
+  "target": "tr",
+  "sense_id": 3503,
+  "lemma": "fide",
+  "sense_key": "young_plant_seedling",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a young plant grown from seed, ready to be planted",
+  "definition": "toprağa dikilmeye hazır, tohumdan yetişmiş küçük bitki",
+  "example": "Bahçeye domates fideleri diktik.",
+  "natives": {
+   "en": [
+    "seedling"
+   ],
+   "de": [
+    "Setzling",
+    "Jungpflanze"
+   ],
+   "es": [
+    "plantón",
+    "plántula"
+   ],
+   "fr": [
+    "plant",
+    "jeune plant"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/karakter:letter_number_other": {
+  "target": "tr",
+  "sense_id": 12984,
+  "lemma": "karakter",
+  "sense_key": "letter_number_other",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a letter, number, or other written symbol",
+  "definition": "yazıda kullanılan harf, sayı ya da işaret",
+  "example": "Şifreyi oluşturan her karakter farklı olmalı.",
+  "natives": {
+   "en": [
+    "character"
+   ],
+   "de": [
+    "Zeichen"
+   ],
+   "es": [
+    "carácter"
+   ],
+   "fr": [
+    "caractère"
+   ]
+  },
+  "other_senses": [
+   "personality — the qualities and nature of a person's character",
+   "fictional_person — a person represented in a story, play, or film"
+  ]
+ },
+ "tr/şikayet etmek:complain": {
+  "target": "tr",
+  "sense_id": 12575,
+  "lemma": "şikayet etmek",
+  "sense_key": "complain",
+  "pos": "verb",
+  "cefr": "A2",
+  "gloss_en": "to express dissatisfaction about someone or something",
+  "definition": "bir durumdan memnun olmadığını sözlerle belirtmek",
+  "example": "Yemek çok soğuktu, garsona şikâyet ettim.",
+  "natives": {
+   "en": [
+    "to complain"
+   ],
+   "de": [
+    "sich beschweren"
+   ],
+   "es": [
+    "quejarse"
+   ],
+   "fr": [
+    "se plaindre",
+    "protester"
+   ]
+  },
+  "other_senses": [
+   "file_complaint — to formally report a problem or wrongdoing to an authority"
+  ]
+ },
+ "tr/malî:financial": {
+  "target": "tr",
+  "sense_id": 6881,
+  "lemma": "malî",
+  "sense_key": "financial",
+  "pos": "adjective",
+  "cefr": "C1",
+  "gloss_en": "relating to money, finance or financial matters",
+  "definition": "parayla ve ekonomik işlerle ilgili olan",
+  "example": "Şirketin mali durumu bu yıl oldukça iyiydi.",
+  "natives": {
+   "en": [
+    "financial",
+    "fiscal"
+   ],
+   "de": [
+    "finanziell"
+   ],
+   "es": [
+    "financiero",
+    "económico"
+   ],
+   "fr": [
+    "financier"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/cehalet:lack_of_knowledge": {
+  "target": "tr",
+  "sense_id": 1973,
+  "lemma": "cehalet",
+  "sense_key": "lack_of_knowledge",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the state of not knowing or not being educated",
+  "definition": "bir konuda yeterli bilgiye sahip olmama durumu",
+  "example": "Cehaleti yüzünden birçok yanlış karar verdi.",
+  "natives": {
+   "en": [
+    "ignorance"
+   ],
+   "de": [
+    "Unwissenheit"
+   ],
+   "es": [
+    "ignorancia"
+   ],
+   "fr": [
+    "ignorance"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/men etmek:forbid": {
+  "target": "tr",
+  "sense_id": 12699,
+  "lemma": "men etmek",
+  "sense_key": "forbid",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to officially forbid or prohibit something",
+  "definition": "resmî bir kararla bir şeyin yapılmasına izin vermemek",
+  "example": "Yönetim, binada bu tür etkinlikleri men etti.",
+  "natives": {
+   "en": [
+    "to ban",
+    "to prohibit",
+    "to forbid"
+   ],
+   "de": [
+    "verbieten",
+    "untersagen"
+   ],
+   "es": [
+    "prohibir"
+   ],
+   "fr": [
+    "interdire",
+    "prohiber"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/kontrolör:inspector_checker": {
+  "target": "tr",
+  "sense_id": 6093,
+  "lemma": "kontrolör",
+  "sense_key": "inspector_checker",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "person who checks that rules or quality standards are met",
+  "definition": "kurallara ve kalite ölçülerine uyulup uyulmadığını inceleyen kişi",
+  "example": "Kontrolör bugün fabrikadaki ürünleri tek tek inceledi.",
+  "natives": {
+   "en": [
+    "inspector",
+    "checker"
+   ],
+   "de": [
+    "Prüfer",
+    "Kontrolleur",
+    "Inspektor"
+   ],
+   "es": [
+    "inspector"
+   ],
+   "fr": [
+    "contrôleur",
+    "inspecteur"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/siper:protective_barrier": {
+  "target": "tr",
+  "sense_id": 9238,
+  "lemma": "siper",
+  "sense_key": "protective_barrier",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a shelter or barrier protecting from enemy fire",
+  "definition": "düşman ateşinden korunmak için yapılan koruyucu engel veya çukur",
+  "example": "Askerler siperin arkasında güvenle bekliyordu.",
+  "natives": {
+   "en": [
+    "cover",
+    "trench"
+   ],
+   "de": [
+    "Deckung"
+   ],
+   "es": [
+    "trinchera",
+    "parapeto",
+    "refugio"
+   ],
+   "fr": [
+    "abri",
+    "tranchée",
+    "parapet"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/kıpırdamak:move_slightly": {
+  "target": "tr",
+  "sense_id": 6539,
+  "lemma": "kıpırdamak",
+  "sense_key": "move_slightly",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to move a little; to stir or budge slightly",
+  "definition": "yerini çok az değiştirmek veya hafifçe hareket etmek",
+  "example": "Yorgun köpek bütün gün kıpırdamadan yattı.",
+  "natives": {
+   "en": [
+    "to stir",
+    "to budge"
+   ],
+   "de": [
+    "sich rühren",
+    "sich bewegen",
+    "sich regen"
+   ],
+   "es": [
+    "moverse"
+   ],
+   "fr": [
+    "bouger",
+    "remuer"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/trans:trance_state": {
+  "target": "tr",
+  "sense_id": 10433,
+  "lemma": "trans",
+  "sense_key": "trance_state",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a dazed or hypnotic state, as if asleep but awake",
+  "definition": "uyanıkken kendinden geçmiş, dalgın ve hipnoz altında gibi olan durum",
+  "example": "Sahnedeki müzik onu transa soktu.",
+  "natives": {
+   "en": [
+    "trance"
+   ],
+   "de": [
+    "Trance"
+   ],
+   "es": [
+    "trance"
+   ],
+   "fr": [
+    "transe"
+   ]
+  },
+  "other_senses": [
+   "transgender_person — a transgender person"
+  ]
+ },
+ "tr/ironik:ironic": {
+  "target": "tr",
+  "sense_id": 4987,
+  "lemma": "ironik",
+  "sense_key": "ironic",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "expressing the opposite of what is meant, or happening in a way that seems opposite to what is expected",
+  "definition": "beklenenin tam tersi olan ya da söylenenin zıddını ima eden",
+  "example": "Durum gerçekten ironik: en çok çalışan en az kazandı.",
+  "natives": {
+   "en": [
+    "ironic"
+   ],
+   "de": [
+    "ironisch"
+   ],
+   "es": [
+    "irónico"
+   ],
+   "fr": [
+    "ironique"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/bolca:generously": {
+  "target": "tr",
+  "sense_id": 1667,
+  "lemma": "bolca",
+  "sense_key": "generously",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "in large amounts; generously",
+  "definition": "çok miktarda, cömertçe",
+  "example": "Misafirlere bolca yemek ikram ettik.",
+  "natives": {
+   "en": [
+    "generously"
+   ],
+   "de": [
+    "reichlich",
+    "großzügig"
+   ],
+   "es": [
+    "en abundancia",
+    "abundantemente",
+    "generosamente"
+   ],
+   "fr": [
+    "généreusement",
+    "abondamment"
+   ]
+  },
+  "other_senses": [
+   "plentiful — existing in large amounts; abundant"
+  ]
+ },
+ "tr/kilise:christian_religious_institution": {
+  "target": "tr",
+  "sense_id": 13002,
+  "lemma": "kilise",
+  "sense_key": "christian_religious_institution",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a Christian religious institution or organization",
+  "definition": "bir Hristiyan topluluğunun inanç ve ibadet işlerini yürüten kurum",
+  "example": "Bu bölgedeki kilise yardım faaliyetlerini düzenliyor.",
+  "natives": {
+   "en": [
+    "church"
+   ],
+   "de": [
+    "Kirche"
+   ],
+   "es": [
+    "iglesia"
+   ],
+   "fr": [
+    "Église"
+   ]
+  },
+  "other_senses": [
+   "church_building — a building where Christians worship"
+  ]
+ },
+ "tr/iyot:iodine": {
+  "target": "tr",
+  "sense_id": 5082,
+  "lemma": "iyot",
+  "sense_key": "iodine",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a chemical element needed in small amounts by the body",
+  "definition": "vücudun az miktarda ihtiyaç duyduğu kimyasal bir element",
+  "example": "Doktor, tuzda bulunan iyot miktarının önemli olduğunu söyledi.",
+  "natives": {
+   "en": [
+    "iodine"
+   ],
+   "de": [
+    "Jod"
+   ],
+   "es": [
+    "yodo"
+   ],
+   "fr": [
+    "iode"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/serin:cool_temperature": {
+  "target": "tr",
+  "sense_id": 9050,
+  "lemma": "serin",
+  "sense_key": "cool_temperature",
+  "pos": "adjective",
+  "cefr": "A1",
+  "gloss_en": "slightly cold in a pleasant way; refreshingly cold",
+  "definition": "hafif ve hoş bir biçimde soğuk olan",
+  "example": "Akşamları hava biraz serin oluyor.",
+  "natives": {
+   "en": [
+    "cool"
+   ],
+   "de": [
+    "kühl",
+    "frisch"
+   ],
+   "es": [
+    "fresco"
+   ],
+   "fr": [
+    "frais"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/girdi:input_data": {
+  "target": "tr",
+  "sense_id": 3850,
+  "lemma": "girdi",
+  "sense_key": "input_data",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "data or information entered into a system or computer",
+  "definition": "bir sisteme veya bilgisayara aktarılan veri ya da bilgi",
+  "example": "Programa yanlış girdi verince sonuçlar da hatalı çıktı.",
+  "natives": {
+   "en": [
+    "input"
+   ],
+   "de": [
+    "Eingabe"
+   ],
+   "es": [
+    "entrada"
+   ],
+   "fr": [
+    "entrée",
+    "donnée d’entrée"
+   ]
+  },
+  "other_senses": [
+   "resources_such_materials — resources such as materials, money, and labor used in production"
+  ]
+ },
+ "tr/bulaşıcı:spreading_emotion": {
+  "target": "tr",
+  "sense_id": 1774,
+  "lemma": "bulaşıcı",
+  "sense_key": "spreading_emotion",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "spreading quickly to other people, as laughter or a mood",
+  "definition": "duygu veya davranış olarak çabucak başkalarına da geçen",
+  "example": "Onun neşesi o kadar bulaşıcıydı ki herkes gülmeye başladı.",
+  "natives": {
+   "en": [
+    "contagious",
+    "infectious"
+   ],
+   "de": [
+    "ansteckend"
+   ],
+   "es": [
+    "contagioso"
+   ],
+   "fr": [
+    "communicatif",
+    "contagieux"
+   ]
+  },
+  "other_senses": [
+   "infectious_disease — spreading from person to person, as a disease"
+  ]
+ },
+ "tr/mühim:important": {
+  "target": "tr",
+  "sense_id": 7435,
+  "lemma": "mühim",
+  "sense_key": "important",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "having great significance or value; not trivial",
+  "definition": "değeri büyük olan, önemsiz sayılmayan",
+  "example": "Bu konu hakkında mühim bir karar vermeliyiz.",
+  "natives": {
+   "en": [
+    "important",
+    "significant",
+    "major"
+   ],
+   "de": [
+    "wichtig",
+    "bedeutend",
+    "wesentlich"
+   ],
+   "es": [
+    "importante",
+    "relevante"
+   ],
+   "fr": [
+    "important",
+    "essentiel"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/yine de:nevertheless": {
+  "target": "tr",
+  "sense_id": 11348,
+  "lemma": "yine de",
+  "sense_key": "nevertheless",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "in spite of that; however",
+  "definition": "bir duruma karşın, beklenenin tersine",
+  "example": "Hava çok soğuktu, yine de dışarı çıktık.",
+  "natives": {
+   "en": [
+    "still",
+    "nevertheless",
+    "even so"
+   ],
+   "de": [
+    "trotzdem",
+    "dennoch"
+   ],
+   "es": [
+    "aun así",
+    "sin embargo"
+   ],
+   "fr": [
+    "quand même",
+    "pourtant"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/yüksek sesli:loud": {
+  "target": "tr",
+  "sense_id": 11499,
+  "lemma": "yüksek sesli",
+  "sense_key": "loud",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "producing a lot of noise; not quiet",
+  "definition": "çok gürültü çıkaran",
+  "example": "Yan odadan yüksek sesli müzik geliyor.",
+  "natives": {
+   "en": [
+    "loud"
+   ],
+   "de": [
+    "laut"
+   ],
+   "es": [
+    "ruidoso",
+    "alto",
+    "fuerte"
+   ],
+   "fr": [
+    "bruyant",
+    "fort"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/kozmopolit:multicultural": {
+  "target": "tr",
+  "sense_id": 6214,
+  "lemma": "kozmopolit",
+  "sense_key": "multicultural",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "made up of people or influences from many countries and cultures",
+  "definition": "çok farklı ülke ve kültürlerden insanları bir arada barındıran",
+  "example": "Bu kozmopolit şehirde çok farklı mutfaklar bulabilirsin.",
+  "natives": {
+   "en": [
+    "cosmopolitan",
+    "multicultural"
+   ],
+   "de": [
+    "multikulturell",
+    "kosmopolitisch"
+   ],
+   "es": [
+    "cosmopolita"
+   ],
+   "fr": [
+    "cosmopolite"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/ceket:jacket_clothing": {
+  "target": "tr",
+  "sense_id": 1971,
+  "lemma": "ceket",
+  "sense_key": "jacket_clothing",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a short coat worn on the upper body, often part of a suit",
+  "definition": "bedenin üst kısmına giyilen kollu, kısa üst giysi",
+  "example": "Takım elbisemin ceketini çıkarıp sandalyenin arkasına astım.",
+  "natives": {
+   "en": [
+    "jacket"
+   ],
+   "de": [
+    "Jacke"
+   ],
+   "es": [
+    "chaqueta"
+   ],
+   "fr": [
+    "veste"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/makarna:pasta": {
+  "target": "tr",
+  "sense_id": 6855,
+  "lemma": "makarna",
+  "sense_key": "pasta",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "Italian-style food made from flour and water, such as spaghetti",
+  "definition": "un ve sudan yapılan, genelde haşlanarak yenen bir yemek",
+  "example": "Kaynar suya makarna attım, süzünce üzerine sos döktüm.",
+  "natives": {
+   "en": [
+    "pasta"
+   ],
+   "de": [
+    "Nudeln",
+    "Pasta"
+   ],
+   "es": [
+    "pasta"
+   ],
+   "fr": [
+    "pâtes"
+   ]
+  },
+  "other_senses": []
+ },
+ "tr/söyleşi:conversation_chat": {
+  "target": "tr",
+  "sense_id": 9523,
+  "lemma": "söyleşi",
+  "sense_key": "conversation_chat",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "an informal talk or conversation between people",
+  "definition": "iki veya daha fazla kişinin karşılıklı olarak yaptığı samimi konuşma",
+  "example": "Akşam yemeğinden sonra uzun bir söyleşi yaptık.",
+  "natives": {
+   "en": [
+    "chat",
+    "conversation"
+   ],
+   "de": [
+    "Gespräch",
+    "Unterhaltung"
+   ],
+   "es": [
+    "charla",
+    "conversación"
+   ],
+   "fr": [
+    "conversation",
+    "discussion"
+   ]
+  },
+  "other_senses": [
+   "interview_media — a published or broadcast interview with someone"
+  ]
+ },
+ "tr/misket:marble_toy": {
+  "target": "tr",
+  "sense_id": 7262,
+  "lemma": "misket",
+  "sense_key": "marble_toy",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a small glass ball children play with",
+  "definition": "çocukların oyun oynarken kullandığı küçük cam top",
+  "example": "Çocuklar teneffüste misketlerini yere dizdi.",
+  "natives": {
+   "en": [
+    "marble"
+   ],
+   "de": [
+    "Murmel"
+   ],
+   "es": [
+    "canica"
+   ],
+   "fr": [
+    "bille"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/solange:as_long_as": {
+  "target": "de",
+  "sense_id": 10222,
+  "lemma": "solange",
+  "sense_key": "as_long_as",
+  "pos": "conjunction",
+  "cefr": "A2",
+  "gloss_en": "during the time that; while",
+  "definition": "während der Zeit, in der etwas anderes gilt oder dauert",
+  "example": "Solange es regnet, bleiben wir lieber im Haus.",
+  "natives": {
+   "en": [
+    "as long as",
+    "while"
+   ],
+   "tr": [
+    "olduğu sürece"
+   ],
+   "es": [
+    "mientras"
+   ],
+   "fr": [
+    "tant que",
+    "aussi longtemps que"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Raumschiff:spacecraft": {
+  "target": "de",
+  "sense_id": 4137,
+  "lemma": "Raumschiff",
+  "sense_key": "spacecraft",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a vehicle designed to travel in space",
+  "definition": "ein Fahrzeug, das Menschen oder Geräte weit außerhalb der Erde transportiert",
+  "example": "Im Film fliegt das Raumschiff zum Mond.",
+  "natives": {
+   "en": [
+    "spaceship",
+    "spacecraft"
+   ],
+   "tr": [
+    "uzay gemisi"
+   ],
+   "es": [
+    "nave espacial",
+    "astronave"
+   ],
+   "fr": [
+    "vaisseau spatial"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Symptom:sign_of_illness": {
+  "target": "de",
+  "sense_id": 5048,
+  "lemma": "Symptom",
+  "sense_key": "sign_of_illness",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a sign that shows an illness or a problem",
+  "definition": "ein Zeichen, das auf eine Krankheit oder ein Problem hinweist",
+  "example": "Husten und Fieber sind typische Symptome einer Erkältung.",
+  "natives": {
+   "en": [
+    "symptom"
+   ],
+   "tr": [
+    "belirti",
+    "semptom"
+   ],
+   "es": [
+    "síntoma"
+   ],
+   "fr": [
+    "symptôme"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/derartig:of_this_kind": {
+  "target": "de",
+  "sense_id": 7377,
+  "lemma": "derartig",
+  "sense_key": "of_this_kind",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "of the kind or type just mentioned or indicated; such",
+  "definition": "so, wie etwas zuvor beschrieben oder gezeigt wurde",
+  "example": "Derartige Fragen beantworten wir am Ende der Stunde.",
+  "natives": {
+   "en": [
+    "such",
+    "of this kind"
+   ],
+   "tr": [
+    "bu tür",
+    "böyle"
+   ],
+   "es": [
+    "semejante",
+    "de ese tipo",
+    "así"
+   ],
+   "fr": [
+    "tel",
+    "de ce genre"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/alleine:without_company": {
+  "target": "de",
+  "sense_id": 6300,
+  "lemma": "alleine",
+  "sense_key": "without_company",
+  "pos": "adverb",
+  "cefr": "A1",
+  "gloss_en": "without other people; on one’s own",
+  "definition": "ohne andere Personen, ganz für sich",
+  "example": "Meine Schwester wohnt jetzt alleine in einer kleinen Wohnung.",
+  "natives": {
+   "en": [
+    "alone",
+    "on one's own",
+    "by oneself"
+   ],
+   "tr": [
+    "yalnız",
+    "tek başına"
+   ],
+   "es": [
+    "solo"
+   ],
+   "fr": [
+    "seul"
+   ]
+  },
+  "other_senses": [
+   "only — only; and nothing or nobody else"
+  ]
+ },
+ "de/schlecht:bad_quality": {
+  "target": "de",
+  "sense_id": 10009,
+  "lemma": "schlecht",
+  "sense_key": "bad_quality",
+  "pos": "adjective",
+  "cefr": "A1",
+  "gloss_en": "not good in quality, behavior, or effect",
+  "definition": "nicht gut oder so, dass es Probleme macht",
+  "example": "Der Film war schlecht, deshalb sind wir gegangen.",
+  "natives": {
+   "en": [
+    "bad",
+    "poor"
+   ],
+   "tr": [
+    "kötü"
+   ],
+   "es": [
+    "malo"
+   ],
+   "fr": [
+    "mauvais"
+   ]
+  },
+  "other_senses": [
+   "nauseous — feeling ill, especially with an unsettled stomach"
+  ]
+ },
+ "de/Vitamin:vitamin_nutrient": {
+  "target": "de",
+  "sense_id": 5643,
+  "lemma": "Vitamin",
+  "sense_key": "vitamin_nutrient",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "an organic substance in food needed for health and normal body function",
+  "definition": "ein Stoff im Essen, den der Körper für die Gesundheit braucht",
+  "example": "Orangen enthalten viel Vitamin C und sind deshalb gesund.",
+  "natives": {
+   "en": [
+    "vitamin"
+   ],
+   "tr": [
+    "vitamin"
+   ],
+   "es": [
+    "vitamina"
+   ],
+   "fr": [
+    "vitamine"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Hexe:witch": {
+  "target": "de",
+  "sense_id": 2473,
+  "lemma": "Hexe",
+  "sense_key": "witch",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a woman in stories believed to use magic",
+  "definition": "eine Frau aus Geschichten, die angeblich magische Kräfte hat",
+  "example": "Im Märchen fliegt die Hexe auf ihrem Besen davon.",
+  "natives": {
+   "en": [
+    "witch"
+   ],
+   "tr": [
+    "cadı"
+   ],
+   "es": [
+    "bruja"
+   ],
+   "fr": [
+    "sorcière"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/orientieren:find_direction": {
+  "target": "de",
+  "sense_id": 9615,
+  "lemma": "orientieren",
+  "sense_key": "find_direction",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to determine one's position or direction",
+  "definition": "die eigene Position und die richtige Richtung herausfinden",
+  "example": "Mit der Karte kann ich mich in der Stadt gut orientieren.",
+  "natives": {
+   "en": [
+    "to orient oneself"
+   ],
+   "tr": [
+    "yön bulmak",
+    "yönünü bulmak"
+   ],
+   "es": [
+    "orientarse",
+    "ubicarse"
+   ],
+   "fr": [
+    "s'orienter",
+    "se repérer"
+   ]
+  },
+  "other_senses": [
+   "base_on_follow — to use something as a guide or model"
+  ]
+ },
+ "de/absolvieren:complete_course": {
+  "target": "de",
+  "sense_id": 6147,
+  "lemma": "absolvieren",
+  "sense_key": "complete_course",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to finish a course of study or training successfully",
+  "definition": "eine Ausbildung oder einen Kurs bis zum Ende machen",
+  "example": "Sie hat ihre Ausbildung zur Krankenschwester erfolgreich absolviert.",
+  "natives": {
+   "en": [
+    "to complete",
+    "to finish"
+   ],
+   "tr": [
+    "tamamlamak",
+    "bitirmek"
+   ],
+   "es": [
+    "completar",
+    "terminar",
+    "finalizar"
+   ],
+   "fr": [
+    "terminer",
+    "achever"
+   ]
+  },
+  "other_senses": [
+   "take_exam — to take or sit an examination"
+  ]
+ },
+ "de/Stützpunkt:military_base": {
+  "target": "de",
+  "sense_id": 5063,
+  "lemma": "Stützpunkt",
+  "sense_key": "military_base",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a place used as a military or operational base",
+  "definition": "ein Ort, an dem Soldaten und ihre Ausrüstung stationiert sind",
+  "example": "Der Konvoi kehrte nach der langen Fahrt zum Stützpunkt zurück.",
+  "natives": {
+   "en": [
+    "base"
+   ],
+   "tr": [
+    "üs"
+   ],
+   "es": [
+    "base",
+    "base militar"
+   ],
+   "fr": [
+    "base",
+    "base militaire"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/nebenbei:alongside_main_activity": {
+  "target": "de",
+  "sense_id": 9493,
+  "lemma": "nebenbei",
+  "sense_key": "alongside_main_activity",
+  "pos": "adverb",
+  "cefr": "B1",
+  "gloss_en": "as an additional activity alongside one's main work or task",
+  "definition": "zusätzlich zu einer anderen, wichtigeren Tätigkeit",
+  "example": "Sie studiert und arbeitet nebenbei in einem Café.",
+  "natives": {
+   "en": [
+    "on the side"
+   ],
+   "tr": [
+    "bir yandan",
+    "ek olarak",
+    "yanı sıra"
+   ],
+   "es": [
+    "además",
+    "paralelamente"
+   ],
+   "fr": [
+    "à côté",
+    "en parallèle"
+   ]
+  },
+  "other_senses": [
+   "in_addition — as an extra thing, besides the main matter",
+   "casually_in_passing — without much effort or attention, in passing"
+  ]
+ },
+ "de/Angel:fishing_rod": {
+  "target": "de",
+  "sense_id": 440,
+  "lemma": "Angel",
+  "sense_key": "fishing_rod",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a long pole with a hook and line used to catch fish",
+  "definition": "ein langer Stab mit Schnur und Haken, mit dem man Fische fängt",
+  "example": "Am Wochenende nehme ich meine Angel mit zum See.",
+  "natives": {
+   "en": [
+    "fishing rod"
+   ],
+   "tr": [
+    "olta"
+   ],
+   "es": [
+    "caña de pescar",
+    "caña"
+   ],
+   "fr": [
+    "canne à pêche"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Auskunft:information_answer": {
+  "target": "de",
+  "sense_id": 686,
+  "lemma": "Auskunft",
+  "sense_key": "information_answer",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "information or an answer given in response to a question",
+  "definition": "eine Antwort oder Information, die man auf eine Frage bekommt",
+  "example": "Können Sie mir bitte eine Auskunft über den nächsten Zug geben?",
+  "natives": {
+   "en": [
+    "information",
+    "answer"
+   ],
+   "tr": [
+    "bilgi"
+   ],
+   "es": [
+    "información"
+   ],
+   "fr": [
+    "renseignement",
+    "information"
+   ]
+  },
+  "other_senses": [
+   "information_desk — an office or counter where people can ask for information"
+  ]
+ },
+ "de/Mindestlohn:minimum_wage": {
+  "target": "de",
+  "sense_id": 3453,
+  "lemma": "Mindestlohn",
+  "sense_key": "minimum_wage",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the lowest amount of money an employer may legally pay per hour",
+  "definition": "der gesetzlich erlaubte niedrigste Betrag, den ein Arbeitgeber pro Arbeitsstunde zahlen darf",
+  "example": "Viele Beschäftigte hoffen auf eine Erhöhung des Mindestlohns.",
+  "natives": {
+   "en": [
+    "minimum wage"
+   ],
+   "tr": [
+    "asgari ücret"
+   ],
+   "es": [
+    "salario mínimo"
+   ],
+   "fr": [
+    "salaire minimum",
+    "SMIC"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Maurer:bricklayer": {
+  "target": "de",
+  "sense_id": 3376,
+  "lemma": "Maurer",
+  "sense_key": "bricklayer",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a person who builds walls and buildings with bricks and mortar",
+  "definition": "ein Handwerker, der beim Bau von Häusern Steine mit Mörtel verbindet",
+  "example": "Der Maurer baut die Wand aus Ziegeln und Mörtel.",
+  "natives": {
+   "en": [
+    "bricklayer",
+    "mason"
+   ],
+   "tr": [
+    "duvarcı",
+    "duvar ustası"
+   ],
+   "es": [
+    "albañil"
+   ],
+   "fr": [
+    "maçon"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/du:you_informal_singular": {
+  "target": "de",
+  "sense_id": 7461,
+  "lemma": "du",
+  "sense_key": "you_informal_singular",
+  "pos": "pronoun",
+  "cefr": "A1",
+  "gloss_en": "the informal singular pronoun used to address one person",
+  "definition": "das informelle Fürwort, mit dem man eine einzelne Person anspricht",
+  "example": "Kannst du mir bitte helfen?",
+  "natives": {
+   "en": [
+    "you"
+   ],
+   "tr": [
+    "sen"
+   ],
+   "es": [
+    "tú"
+   ],
+   "fr": [
+    "tu"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Selbstvertrauen:self_confidence": {
+  "target": "de",
+  "sense_id": 4653,
+  "lemma": "Selbstvertrauen",
+  "sense_key": "self_confidence",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "belief in your own abilities and worth",
+  "definition": "die Überzeugung, dass man etwas kann und als Person wertvoll ist",
+  "example": "Mit mehr Selbstvertrauen meldete sie sich freiwillig für den Vortrag.",
+  "natives": {
+   "en": [
+    "self-confidence",
+    "confidence"
+   ],
+   "tr": [
+    "öz güven",
+    "kendine güven"
+   ],
+   "es": [
+    "autoconfianza"
+   ],
+   "fr": [
+    "confiance en soi"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/verschaffen:obtain_provide": {
+  "target": "de",
+  "sense_id": 10954,
+  "lemma": "verschaffen",
+  "sense_key": "obtain_provide",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to get or provide something for oneself or someone",
+  "definition": "jemandem oder sich selbst etwas besorgen oder ermöglichen",
+  "example": "Der neue Job kann ihm mehr Freizeit verschaffen.",
+  "natives": {
+   "en": [
+    "to get",
+    "to provide"
+   ],
+   "tr": [
+    "sağlamak",
+    "elde etmek"
+   ],
+   "es": [
+    "proporcionar",
+    "conseguir"
+   ],
+   "fr": [
+    "procurer"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Chaos:disorder_confusion": {
+  "target": "de",
+  "sense_id": 1216,
+  "lemma": "Chaos",
+  "sense_key": "disorder_confusion",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a state of complete disorder and confusion",
+  "definition": "ein Zustand, in dem alles durcheinander ist und niemand mehr durchblickt",
+  "example": "Nach der Party herrschte in der Küche ein großes Chaos.",
+  "natives": {
+   "en": [
+    "chaos",
+    "disorder"
+   ],
+   "tr": [
+    "kaos",
+    "kargaşa"
+   ],
+   "es": [
+    "caos",
+    "desorden"
+   ],
+   "fr": [
+    "chaos",
+    "désordre"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Lehrling:apprentice": {
+  "target": "de",
+  "sense_id": 3174,
+  "lemma": "Lehrling",
+  "sense_key": "apprentice",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a person learning a trade from a skilled employer",
+  "definition": "eine Person, die in einem Betrieb einen Beruf erlernt",
+  "example": "Der neue Lehrling arbeitet seit Montag in unserer Werkstatt.",
+  "natives": {
+   "en": [
+    "apprentice"
+   ],
+   "tr": [
+    "çırak"
+   ],
+   "es": [
+    "aprendiz"
+   ],
+   "fr": [
+    "apprenti"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/rau:harsh_or_rough": {
+  "target": "de",
+  "sense_id": 9794,
+  "lemma": "rau",
+  "sense_key": "harsh_or_rough",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "harsh or unpleasant, especially describing weather, seas, or a voice",
+  "definition": "unangenehm und hart, besonders bei Wetter, Wind oder einer Stimme",
+  "example": "Bei dem rauen Wind bleiben wir heute lieber drinnen.",
+  "natives": {
+   "en": [
+    "harsh",
+    "rough"
+   ],
+   "tr": [
+    "sert"
+   ],
+   "es": [
+    "duro",
+    "crudo",
+    "áspero"
+   ],
+   "fr": [
+    "rude",
+    "âpre"
+   ]
+  },
+  "other_senses": [
+   "rough_surface — having an uneven, coarse surface or texture"
+  ]
+ },
+ "de/herbeiführen:cause_bring_about": {
+  "target": "de",
+  "sense_id": 8574,
+  "lemma": "herbeiführen",
+  "sense_key": "cause_bring_about",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to make something happen; to bring about a result or event",
+  "definition": "ein bestimmtes Ergebnis entstehen lassen",
+  "example": "Die Verhandlungen sollen endlich eine Lösung herbeiführen.",
+  "natives": {
+   "en": [
+    "to bring about",
+    "to cause",
+    "to produce"
+   ],
+   "tr": [
+    "yol açmak",
+    "neden olmak"
+   ],
+   "es": [
+    "provocar",
+    "propiciar"
+   ],
+   "fr": [
+    "provoquer",
+    "entraîner",
+    "amener"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/allzu:excessively_too": {
+  "target": "de",
+  "sense_id": 6243,
+  "lemma": "allzu",
+  "sense_key": "excessively_too",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "used before adjectives to mean too much or excessively",
+  "definition": "mehr als gut oder normal",
+  "example": "Der Kaffee ist heute allzu süß für mich.",
+  "natives": {
+   "en": [
+    "too",
+    "excessively",
+    "overly"
+   ],
+   "tr": [
+    "fazla",
+    "aşırı"
+   ],
+   "es": [
+    "demasiado",
+    "excesivamente"
+   ],
+   "fr": [
+    "trop",
+    "excessivement"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/besorgt:worried_concerned": {
+  "target": "de",
+  "sense_id": 7056,
+  "lemma": "besorgt",
+  "sense_key": "worried_concerned",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "feeling anxious or concerned about something",
+  "definition": "so, dass man Angst hat, dass etwas nicht gut ausgeht",
+  "example": "Meine Mutter ist besorgt, weil ich noch nicht zu Hause bin.",
+  "natives": {
+   "en": [
+    "worried",
+    "concerned",
+    "anxious"
+   ],
+   "tr": [
+    "endişeli",
+    "kaygılı"
+   ],
+   "es": [
+    "preocupado",
+    "inquieto"
+   ],
+   "fr": [
+    "inquiet",
+    "soucieux",
+    "préoccupé"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/befragen:consult_ask_advice": {
+  "target": "de",
+  "sense_id": 6855,
+  "lemma": "befragen",
+  "sense_key": "consult_ask_advice",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to ask someone for advice or an opinion",
+  "definition": "jemanden um Rat oder Meinung bitten",
+  "example": "Vor der Entscheidung möchte ich noch einen Experten befragen.",
+  "natives": {
+   "en": [
+    "to consult"
+   ],
+   "tr": [
+    "danışmak"
+   ],
+   "es": [
+    "consultar"
+   ],
+   "fr": [
+    "consulter"
+   ]
+  },
+  "other_senses": [
+   "ask_question — to ask someone questions to get information"
+  ]
+ },
+ "de/einteilen:divide_into_groups": {
+  "target": "de",
+  "sense_id": 7644,
+  "lemma": "einteilen",
+  "sense_key": "divide_into_groups",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to divide people or things into groups or categories",
+  "definition": "Personen oder Dinge in verschiedene Gruppen ordnen",
+  "example": "Der Trainer teilt die Spieler vor dem Training in zwei Gruppen ein.",
+  "natives": {
+   "en": [
+    "to group",
+    "to divide"
+   ],
+   "tr": [
+    "gruplara ayırmak",
+    "ayırmak"
+   ],
+   "es": [
+    "dividir",
+    "clasificar"
+   ],
+   "fr": [
+    "répartir",
+    "diviser",
+    "classer"
+   ]
+  },
+  "other_senses": [
+   "assign_allocate — to give someone a task, role or share",
+   "manage_time_money — to manage time, money, or supplies so they last"
+  ]
+ },
+ "de/begehren:desire_want": {
+  "target": "de",
+  "sense_id": 6847,
+  "lemma": "begehren",
+  "sense_key": "desire_want",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to want or long for something strongly",
+  "definition": "etwas sehr stark haben oder erreichen wollen",
+  "example": "Sie begehrt ein Leben in Freiheit und ohne Sorgen.",
+  "natives": {
+   "en": [
+    "to desire"
+   ],
+   "tr": [
+    "arzu duymak",
+    "arzulamak",
+    "istemek"
+   ],
+   "es": [
+    "desear",
+    "anhelar",
+    "ansiar"
+   ],
+   "fr": [
+    "désirer",
+    "aspirer à"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/fehlend:missing_absent": {
+  "target": "de",
+  "sense_id": 8066,
+  "lemma": "fehlend",
+  "sense_key": "missing_absent",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "not present or not there where expected",
+  "definition": "nicht da, obwohl man es an diesem Ort erwartet",
+  "example": "Die fehlenden Teile schicken wir Ihnen morgen nach.",
+  "natives": {
+   "en": [
+    "missing",
+    "absent"
+   ],
+   "tr": [
+    "eksik"
+   ],
+   "es": [
+    "faltante"
+   ],
+   "fr": [
+    "manquant",
+    "absent"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/explodieren:explode": {
+  "target": "de",
+  "sense_id": 8078,
+  "lemma": "explodieren",
+  "sense_key": "explode",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to burst violently and break apart, often with a loud noise",
+  "definition": "mit einem lauten Knall plötzlich in viele Teile zerspringen",
+  "example": "In der Fabrik ist gestern ein alter Kessel explodiert.",
+  "natives": {
+   "en": [
+    "to explode",
+    "to blow up"
+   ],
+   "tr": [
+    "patlamak"
+   ],
+   "es": [
+    "explotar",
+    "estallar"
+   ],
+   "fr": [
+    "exploser"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Gewalt:power_authority": {
+  "target": "de",
+  "sense_id": 2260,
+  "lemma": "Gewalt",
+  "sense_key": "power_authority",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the ability or authority to control people or make decisions",
+  "definition": "die rechtliche Macht, verbindliche Entscheidungen zu treffen oder anderen Anweisungen zu geben",
+  "example": "Die gesetzgebende Gewalt liegt in diesem Staat beim Parlament.",
+  "natives": {
+   "en": [
+    "power",
+    "authority"
+   ],
+   "tr": [
+    "yetki",
+    "güç",
+    "erk",
+    "iktidar"
+   ],
+   "es": [
+    "poder",
+    "autoridad"
+   ],
+   "fr": [
+    "pouvoir",
+    "autorité"
+   ]
+  },
+  "other_senses": [
+   "violence — physical force or behavior used to harm or control"
+  ]
+ },
+ "de/eineinhalb:one_and_a_half": {
+  "target": "de",
+  "sense_id": 7547,
+  "lemma": "eineinhalb",
+  "sense_key": "one_and_a_half",
+  "pos": "numeral",
+  "cefr": "A2",
+  "gloss_en": "the number 1.5, one whole plus a half",
+  "definition": "die Zahl 1,5",
+  "example": "Eineinhalb Stunden sind genau neunzig Minuten.",
+  "natives": {
+   "en": [
+    "one and a half"
+   ],
+   "tr": [
+    "bir buçuk"
+   ],
+   "es": [
+    "uno y medio"
+   ],
+   "fr": [
+    "un et demi"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Neuigkeit:piece_of_news": {
+  "target": "de",
+  "sense_id": 3661,
+  "lemma": "Neuigkeit",
+  "sense_key": "piece_of_news",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a piece of information about a recent event",
+  "definition": "eine Information über ein Ereignis, das vor Kurzem passiert ist",
+  "example": "Im Radio gab es heute eine wichtige Neuigkeit.",
+  "natives": {
+   "en": [
+    "news",
+    "piece of news"
+   ],
+   "tr": [
+    "haber"
+   ],
+   "es": [
+    "noticia"
+   ],
+   "fr": [
+    "nouvelle",
+    "information"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/mäßig:moderate": {
+  "target": "de",
+  "sense_id": 9405,
+  "lemma": "mäßig",
+  "sense_key": "moderate",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "not excessive in amount, degree, or intensity",
+  "definition": "nicht zu viel und nicht zu stark, sondern im mittleren Bereich",
+  "example": "Der Erfolg des neuen Projekts war nur mäßig.",
+  "natives": {
+   "en": [
+    "moderate",
+    "modest"
+   ],
+   "tr": [
+    "orta düzeyde",
+    "orta",
+    "ölçülü",
+    "ılımlı"
+   ],
+   "es": [
+    "moderado"
+   ],
+   "fr": [
+    "modéré",
+    "mitigé"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Anstalt:institution_facility": {
+  "target": "de",
+  "sense_id": 496,
+  "lemma": "Anstalt",
+  "sense_key": "institution_facility",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "an institution or establishment, often for care or treatment",
+  "definition": "eine Einrichtung, in der Menschen betreut oder behandelt werden",
+  "example": "Früher wuchsen viele Waisenkinder in einer staatlichen Anstalt auf.",
+  "natives": {
+   "en": [
+    "facility",
+    "institution",
+    "establishment"
+   ],
+   "tr": [
+    "kurum",
+    "tesis",
+    "müessese"
+   ],
+   "es": [
+    "institución",
+    "establecimiento",
+    "centro"
+   ],
+   "fr": [
+    "institution",
+    "établissement"
+   ]
+  },
+  "other_senses": [
+   "mental_hospital — a psychiatric hospital for people with mental illness"
+  ]
+ },
+ "de/abweisen:reject_refuse": {
+  "target": "de",
+  "sense_id": 6205,
+  "lemma": "abweisen",
+  "sense_key": "reject_refuse",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to refuse to accept a request, offer or person",
+  "definition": "eine Bitte, ein Angebot oder eine Person nicht annehmen",
+  "example": "Der Chef wies meinen Antrag ohne Erklärung ab.",
+  "natives": {
+   "en": [
+    "to reject",
+    "to refuse"
+   ],
+   "tr": [
+    "reddetmek",
+    "geri çevirmek"
+   ],
+   "es": [
+    "rechazar",
+    "denegar"
+   ],
+   "fr": [
+    "refuser",
+    "rejeter"
+   ]
+  },
+  "other_senses": [
+   "turn_away — to send someone away because they are not allowed in"
+  ]
+ },
+ "de/super:great_wonderful": {
+  "target": "de",
+  "sense_id": 10422,
+  "lemma": "super",
+  "sense_key": "great_wonderful",
+  "pos": "adjective",
+  "cefr": "A1",
+  "gloss_en": "very good or pleasant; excellent",
+  "definition": "sehr gut oder angenehm",
+  "example": "Deine Idee ist super, so sparen wir viel Zeit!",
+  "natives": {
+   "en": [
+    "great",
+    "excellent"
+   ],
+   "tr": [
+    "harika"
+   ],
+   "es": [
+    "genial",
+    "estupendo"
+   ],
+   "fr": [
+    "super",
+    "génial"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Anlass:reason_cause": {
+  "target": "de",
+  "sense_id": 453,
+  "lemma": "Anlass",
+  "sense_key": "reason_cause",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a reason or event that prompts something to happen",
+  "definition": "ein Grund oder Ereignis, durch das etwas geschieht",
+  "example": "Der Streit gab Anlass zu vielen Gesprächen.",
+  "natives": {
+   "en": [
+    "reason",
+    "cause",
+    "occasion"
+   ],
+   "tr": [
+    "neden",
+    "sebep"
+   ],
+   "es": [
+    "motivo",
+    "razón"
+   ],
+   "fr": [
+    "occasion",
+    "raison",
+    "motif"
+   ]
+  },
+  "other_senses": [
+   "occasion_event_celebration — an occasion or event, especially a celebration"
+  ]
+ },
+ "de/Echo:sound_reflection": {
+  "target": "de",
+  "sense_id": 1438,
+  "lemma": "Echo",
+  "sense_key": "sound_reflection",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a sound heard again after reflecting off a surface",
+  "definition": "ein zurückkommender Ton, der entsteht, wenn Schall auf eine Fläche trifft",
+  "example": "Im Tunnel hörten wir unser Echo noch lange.",
+  "natives": {
+   "en": [
+    "echo"
+   ],
+   "tr": [
+    "yankı"
+   ],
+   "es": [
+    "eco"
+   ],
+   "fr": [
+    "écho"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/verkünden:announce_proclaim": {
+  "target": "de",
+  "sense_id": 10894,
+  "lemma": "verkünden",
+  "sense_key": "announce_proclaim",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to make something known publicly or officially",
+  "definition": "etwas vielen Menschen offiziell mitteilen",
+  "example": "Die Bürgermeisterin verkündet heute die neuen Regeln.",
+  "natives": {
+   "en": [
+    "to announce",
+    "to proclaim"
+   ],
+   "tr": [
+    "duyurmak",
+    "ilan etmek"
+   ],
+   "es": [
+    "anunciar",
+    "proclamar"
+   ],
+   "fr": [
+    "annoncer",
+    "proclamer"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Benzin:fuel_gasoline": {
+  "target": "de",
+  "sense_id": 905,
+  "lemma": "Benzin",
+  "sense_key": "fuel_gasoline",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a liquid fuel used for cars and other engines",
+  "definition": "eine Flüssigkeit, die man tankt, damit das Auto fahren kann",
+  "example": "Der Preis für Benzin ist diese Woche wieder gestiegen.",
+  "natives": {
+   "en": [
+    "gasoline",
+    "petrol"
+   ],
+   "tr": [
+    "benzin"
+   ],
+   "es": [
+    "gasolina"
+   ],
+   "fr": [
+    "essence"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Auster:oyster": {
+  "target": "de",
+  "sense_id": 712,
+  "lemma": "Auster",
+  "sense_key": "oyster",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "an edible shellfish with a rough, irregular shell",
+  "definition": "ein essbares Meerestier mit rauer, unregelmäßiger Schale",
+  "example": "Im Restaurant bestellte er sechs Austern mit Zitrone.",
+  "natives": {
+   "en": [
+    "oyster"
+   ],
+   "tr": [
+    "istiridye"
+   ],
+   "es": [
+    "ostra"
+   ],
+   "fr": [
+    "huître"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Topf:flowerpot": {
+  "target": "de",
+  "sense_id": 5223,
+  "lemma": "Topf",
+  "sense_key": "flowerpot",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a container in which plants are grown",
+  "definition": "ein rundes Gefäß, in dem eine Pflanze wächst",
+  "example": "Der Kaktus braucht einen größeren Topf, weil seine Wurzeln herauswachsen.",
+  "natives": {
+   "en": [
+    "pot",
+    "flowerpot"
+   ],
+   "tr": [
+    "saksı"
+   ],
+   "es": [
+    "maceta"
+   ],
+   "fr": [
+    "pot",
+    "pot de fleurs"
+   ]
+  },
+  "other_senses": [
+   "cooking_pot — a deep round container used for cooking food"
+  ]
+ },
+ "de/Klavier:piano_instrument": {
+  "target": "de",
+  "sense_id": 2838,
+  "lemma": "Klavier",
+  "sense_key": "piano_instrument",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a large musical instrument with black and white keys",
+  "definition": "ein großes Musikinstrument mit schwarzen und weißen Tasten",
+  "example": "Am Klavier spiele ich mit beiden Händen auf den Tasten.",
+  "natives": {
+   "en": [
+    "piano"
+   ],
+   "tr": [
+    "piyano"
+   ],
+   "es": [
+    "piano"
+   ],
+   "fr": [
+    "piano"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/gutmütig:good_natured": {
+  "target": "de",
+  "sense_id": 8495,
+  "lemma": "gutmütig",
+  "sense_key": "good_natured",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "kind and gentle in character, not easily angered",
+  "definition": "freundlich und ruhig im Wesen, kaum zu ärgern",
+  "example": "Unser Nachbar ist so gutmütig, dass er nie böse wird.",
+  "natives": {
+   "en": [
+    "good-natured"
+   ],
+   "tr": [
+    "iyi huylu",
+    "iyi kalpli"
+   ],
+   "es": [
+    "bonachón",
+    "bondadoso"
+   ],
+   "fr": [
+    "gentil",
+    "débonnaire",
+    "bon enfant",
+    "bienveillant"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Dummkopf:foolish_person": {
+  "target": "de",
+  "sense_id": 1422,
+  "lemma": "Dummkopf",
+  "sense_key": "foolish_person",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a stupid or foolish person",
+  "definition": "eine Person, die wenig versteht und oft unklug handelt",
+  "example": "Ich Dummkopf habe meinen Schlüssel schon wieder vergessen.",
+  "natives": {
+   "en": [
+    "fool",
+    "idiot"
+   ],
+   "tr": [
+    "aptal",
+    "ahmak",
+    "budala"
+   ],
+   "es": [
+    "tonto",
+    "idiota"
+   ],
+   "fr": [
+    "idiot",
+    "imbécile"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Übergewicht:excess_weight": {
+  "target": "de",
+  "sense_id": 11737,
+  "lemma": "Übergewicht",
+  "sense_key": "excess_weight",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the condition of weighing too much; being overweight",
+  "definition": "ein Zustand, bei dem ein Mensch deutlich mehr wiegt, als für ihn gesund ist",
+  "example": "Wegen seines Übergewichts bewegt er sich jetzt mehr.",
+  "natives": {
+   "en": [
+    "excess weight",
+    "overweight"
+   ],
+   "tr": [
+    "fazla kilo",
+    "aşırı kilo"
+   ],
+   "es": [
+    "sobrepeso",
+    "exceso de peso"
+   ],
+   "fr": [
+    "surpoids"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Verteidigung:defense_protection": {
+  "target": "de",
+  "sense_id": 5612,
+  "lemma": "Verteidigung",
+  "sense_key": "defense_protection",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "the act of protecting someone or something from attack",
+  "definition": "die Handlung, mit der man jemanden vor einem Angriff schützt",
+  "example": "Die Soldaten bereiteten sich auf die Verteidigung der Stadt vor.",
+  "natives": {
+   "en": [
+    "defense",
+    "protection"
+   ],
+   "tr": [
+    "savunma"
+   ],
+   "es": [
+    "defensa"
+   ],
+   "fr": [
+    "défense",
+    "protection"
+   ]
+  },
+  "other_senses": [
+   "legal_defense_accused — legal defense of an accused person"
+  ]
+ },
+ "de/Schuldner:debtor_person": {
+  "target": "de",
+  "sense_id": 4553,
+  "lemma": "Schuldner",
+  "sense_key": "debtor_person",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a person who owes money to someone else",
+  "definition": "eine Person, die einer anderen noch Geld zurückzahlen muss",
+  "example": "Der Schuldner bat um mehr Zeit für die Rückzahlung.",
+  "natives": {
+   "en": [
+    "debtor"
+   ],
+   "tr": [
+    "borçlu"
+   ],
+   "es": [
+    "deudor"
+   ],
+   "fr": [
+    "débiteur"
+   ]
+  },
+  "other_senses": []
+ },
+ "de/Wendung:expression_phrase": {
+  "target": "de",
+  "sense_id": 5829,
+  "lemma": "Wendung",
+  "sense_key": "expression_phrase",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a particular way of expressing something in words",
+  "definition": "eine bestimmte Art, etwas mit Worten auszudrücken",
+  "example": "Diese höfliche Wendung benutze ich oft in E-Mails.",
+  "natives": {
+   "en": [
+    "expression",
+    "phrase"
+   ],
+   "tr": [
+    "ifade"
+   ],
+   "es": [
+    "expresión",
+    "giro",
+    "frase"
+   ],
+   "fr": [
+    "expression",
+    "formule"
+   ]
+  },
+  "other_senses": [
+   "turn_of_events — a change in how a situation or events develop"
+  ]
+ },
+ "es/colocar:put_place": {
+  "target": "es",
+  "sense_id": 11,
+  "lemma": "colocar",
+  "sense_key": "put_place",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to put or place something somewhere",
+  "definition": "poner algo en un sitio determinado",
+  "example": "Coloca los vasos junto a los platos, por favor.",
+  "natives": {
+   "en": [
+    "to put",
+    "to place"
+   ],
+   "tr": [
+    "koymak",
+    "yerleştirmek"
+   ],
+   "de": [
+    "stellen",
+    "platzieren"
+   ],
+   "fr": [
+    "placer",
+    "mettre",
+    "poser"
+   ]
+  },
+  "other_senses": [
+   "find_job — to get someone a job or position"
+  ]
+ },
+ "es/psicoanálisis:psychoanalysis_therapy": {
+  "target": "es",
+  "sense_id": 10461,
+  "lemma": "psicoanálisis",
+  "sense_key": "psychoanalysis_therapy",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a method of treating mental problems by exploring the unconscious mind",
+  "definition": "método para tratar problemas mentales explorando lo inconsciente",
+  "example": "El especialista le recomendó seguir una terapia de psicoanálisis.",
+  "natives": {
+   "en": [
+    "psychoanalysis"
+   ],
+   "tr": [
+    "psikanaliz"
+   ],
+   "de": [
+    "Psychoanalyse"
+   ],
+   "fr": [
+    "psychanalyse"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/paradero:bus_stop": {
+  "target": "es",
+  "sense_id": 9391,
+  "lemma": "paradero",
+  "sense_key": "bus_stop",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a place where a bus or train stops",
+  "definition": "sitio señalizado donde se detienen autobuses o trenes",
+  "example": "Esperamos el autobús en el paradero de la esquina.",
+  "natives": {
+   "en": [
+    "bus stop",
+    "stop"
+   ],
+   "tr": [
+    "durak",
+    "otobüs durağı"
+   ],
+   "de": [
+    "Haltestelle"
+   ],
+   "fr": [
+    "arrêt",
+    "arrêt de bus"
+   ]
+  },
+  "other_senses": [
+   "whereabouts — the place where someone or something is"
+  ]
+ },
+ "es/acertar:get_right_guess": {
+  "target": "es",
+  "sense_id": 304,
+  "lemma": "acertar",
+  "sense_key": "get_right_guess",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to guess or answer something correctly",
+  "definition": "dar la respuesta correcta o elegir la opción adecuada",
+  "example": "No estudié mucho, pero acerté todas las preguntas del examen.",
+  "natives": {
+   "en": [
+    "to get right",
+    "to answer correctly",
+    "to guess correctly"
+   ],
+   "tr": [
+    "doğru bilmek",
+    "doğru cevap vermek"
+   ],
+   "de": [
+    "richtig liegen",
+    "richtig raten",
+    "richtig beantworten"
+   ],
+   "fr": [
+    "répondre juste",
+    "deviner juste"
+   ]
+  },
+  "other_senses": [
+   "hit_target — to hit or reach a target successfully"
+  ]
+ },
+ "es/alzar:lift_raise": {
+  "target": "es",
+  "sense_id": 858,
+  "lemma": "alzar",
+  "sense_key": "lift_raise",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to move something to a higher position",
+  "definition": "mover algo hacia una posición más alta",
+  "example": "El niño alzó la mano para pedir la palabra.",
+  "natives": {
+   "en": [
+    "to raise",
+    "to lift"
+   ],
+   "tr": [
+    "kaldırmak",
+    "yükseltmek"
+   ],
+   "de": [
+    "heben",
+    "hochheben",
+    "erheben"
+   ],
+   "fr": [
+    "lever",
+    "soulever"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/taller:art_studio": {
+  "target": "es",
+  "sense_id": 12298,
+  "lemma": "taller",
+  "sense_key": "art_studio",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a place where an artist works",
+  "definition": "lugar donde un artista crea sus obras",
+  "example": "La pintora pasa las mañanas en su taller.",
+  "natives": {
+   "en": [
+    "studio"
+   ],
+   "tr": [
+    "atölye",
+    "stüdyo"
+   ],
+   "de": [
+    "Atelier"
+   ],
+   "fr": [
+    "atelier"
+   ]
+  },
+  "other_senses": [
+   "workshop — a place where things are made or repaired",
+   "practical_class_where — a practical class where people learn or practice an activity"
+  ]
+ },
+ "es/hipócrita:hypocritical_person": {
+  "target": "es",
+  "sense_id": 6760,
+  "lemma": "hipócrita",
+  "sense_key": "hypocritical_person",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "pretending to have feelings or beliefs one does not really have",
+  "definition": "que finge sentimientos o ideas que en realidad no tiene",
+  "example": "No seas hipócrita y di lo que piensas de verdad.",
+  "natives": {
+   "en": [
+    "hypocritical"
+   ],
+   "tr": [
+    "ikiyüzlü",
+    "riyakâr"
+   ],
+   "de": [
+    "heuchlerisch"
+   ],
+   "fr": [
+    "hypocrite"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/campus:university_grounds": {
+  "target": "es",
+  "sense_id": 2191,
+  "lemma": "campus",
+  "sense_key": "university_grounds",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "the grounds and buildings of a university or school",
+  "definition": "terreno y edificios donde se encuentran una universidad o una escuela",
+  "example": "Los estudiantes suelen comer juntos en el campus.",
+  "natives": {
+   "en": [
+    "campus"
+   ],
+   "tr": [
+    "kampüs"
+   ],
+   "de": [
+    "Campus"
+   ],
+   "fr": [
+    "campus"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/obrero:worker_laborer": {
+  "target": "es",
+  "sense_id": 9064,
+  "lemma": "obrero",
+  "sense_key": "worker_laborer",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a person who does manual or industrial work",
+  "definition": "persona que hace trabajo físico, sobre todo en una fábrica o taller",
+  "example": "Los obreros de la fábrica empezaron a trabajar a las seis.",
+  "natives": {
+   "en": [
+    "worker",
+    "laborer"
+   ],
+   "tr": [
+    "işçi"
+   ],
+   "de": [
+    "Arbeiter"
+   ],
+   "fr": [
+    "ouvrier"
+   ]
+  },
+  "other_senses": [
+   "working_class — relating to workers or the working class"
+  ]
+ },
+ "es/mudo:unable_to_speak": {
+  "target": "es",
+  "sense_id": 8707,
+  "lemma": "mudo",
+  "sense_key": "unable_to_speak",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "not able to speak, often permanently",
+  "definition": "que no puede hablar, normalmente desde hace mucho tiempo",
+  "example": "El niño es mudo y usa una tableta para comunicarse.",
+  "natives": {
+   "en": [
+    "mute"
+   ],
+   "tr": [
+    "konuşamayan",
+    "dilsiz"
+   ],
+   "de": [
+    "stumm"
+   ],
+   "fr": [
+    "muet"
+   ]
+  },
+  "other_senses": [
+   "silent_speechless — silent, not speaking for a moment or by choice"
+  ]
+ },
+ "es/balanza:weighing_scale": {
+  "target": "es",
+  "sense_id": 1654,
+  "lemma": "balanza",
+  "sense_key": "weighing_scale",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "an instrument for weighing things",
+  "definition": "instrumento que sirve para saber cuánto pesa algo",
+  "example": "El vendedor puso las naranjas en la balanza.",
+  "natives": {
+   "en": [
+    "scale"
+   ],
+   "tr": [
+    "terazi"
+   ],
+   "de": [
+    "Waage"
+   ],
+   "fr": [
+    "balance"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/franquista:francoist": {
+  "target": "es",
+  "sense_id": 6234,
+  "lemma": "franquista",
+  "sense_key": "francoist",
+  "pos": "adjective",
+  "cefr": "C1",
+  "gloss_en": "supporting Franco or relating to his political movement or regime",
+  "definition": "relativo a la dictadura española de 1939 a 1975 o a sus partidarios",
+  "example": "Su abuelo era franquista y nunca hablaba de la guerra.",
+  "natives": {
+   "en": [
+    "Francoist"
+   ],
+   "tr": [
+    "Franco yanlısı",
+    "Frankocu"
+   ],
+   "de": [
+    "franquistisch"
+   ],
+   "fr": [
+    "franquiste"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/alegremente:happily_joyfully": {
+  "target": "es",
+  "sense_id": 716,
+  "lemma": "alegremente",
+  "sense_key": "happily_joyfully",
+  "pos": "adverb",
+  "cefr": "B2",
+  "gloss_en": "in a happy, cheerful way",
+  "definition": "de manera contenta y con buen ánimo",
+  "example": "Los niños cantaban alegremente mientras volvían a casa.",
+  "natives": {
+   "en": [
+    "happily",
+    "cheerfully",
+    "joyfully"
+   ],
+   "tr": [
+    "neşeyle",
+    "sevinçle"
+   ],
+   "de": [
+    "fröhlich",
+    "heiter"
+   ],
+   "fr": [
+    "joyeusement",
+    "gaiement"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/etiqueta:label_tag": {
+  "target": "es",
+  "sense_id": 41,
+  "lemma": "etiqueta",
+  "sense_key": "label_tag",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a piece of material attached to something to identify or describe it",
+  "definition": "trozo pequeño de papel o tela con información sobre algo",
+  "example": "Mira la etiqueta para saber cuánto cuesta la camisa.",
+  "natives": {
+   "en": [
+    "label",
+    "tag"
+   ],
+   "tr": [
+    "etiket"
+   ],
+   "de": [
+    "Etikett"
+   ],
+   "fr": [
+    "étiquette"
+   ]
+  },
+  "other_senses": [
+   "social_etiquette — rules of polite behaviour in social situations"
+  ]
+ },
+ "es/acercar:bring_near": {
+  "target": "es",
+  "sense_id": 313,
+  "lemma": "acercar",
+  "sense_key": "bring_near",
+  "pos": "verb",
+  "cefr": "A2",
+  "gloss_en": "to move something or someone closer to a place or person",
+  "definition": "reducir la distancia entre algo o alguien y un lugar o persona",
+  "example": "Acerca la silla a la mesa para comer mejor.",
+  "natives": {
+   "en": [
+    "to bring closer",
+    "to move closer"
+   ],
+   "tr": [
+    "yaklaştırmak"
+   ],
+   "de": [
+    "näher bringen",
+    "heranrücken",
+    "heranbringen"
+   ],
+   "fr": [
+    "approcher",
+    "rapprocher"
+   ]
+  },
+  "other_senses": [
+   "move_closer_acercarse — to move closer to someone or something, used as acercarse"
+  ]
+ },
+ "es/alegrar:make_happy": {
+  "target": "es",
+  "sense_id": 725,
+  "lemma": "alegrar",
+  "sense_key": "make_happy",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to make someone feel happy or cheerful",
+  "definition": "hacer que alguien se sienta contento",
+  "example": "La visita de mis primos siempre me alegra.",
+  "natives": {
+   "en": [
+    "to cheer up",
+    "to make happy"
+   ],
+   "tr": [
+    "sevindirmek",
+    "sevinç vermek",
+    "neşelendirmek"
+   ],
+   "de": [
+    "erfreuen",
+    "freuen"
+   ],
+   "fr": [
+    "réjouir",
+    "rendre heureux"
+   ]
+  },
+  "other_senses": [
+   "feel_glad — to be glad about or take pleasure in something"
+  ]
+ },
+ "es/empleado:worker_employee": {
+  "target": "es",
+  "sense_id": 5016,
+  "lemma": "empleado",
+  "sense_key": "worker_employee",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a person who works for a company or organization",
+  "definition": "persona que trabaja para una empresa u organización",
+  "example": "Los empleados salen a las cinco de la oficina.",
+  "natives": {
+   "en": [
+    "employee",
+    "worker"
+   ],
+   "tr": [
+    "çalışan",
+    "işçi"
+   ],
+   "de": [
+    "Mitarbeiter",
+    "Angestellter"
+   ],
+   "fr": [
+    "employé",
+    "salarié"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/divisar:see_in_distance": {
+  "target": "es",
+  "sense_id": 4668,
+  "lemma": "divisar",
+  "sense_key": "see_in_distance",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to see or make out something far away or faintly",
+  "definition": "ver algo que está lejos o se distingue con dificultad",
+  "example": "Desde la cima, divisamos las luces del pueblo.",
+  "natives": {
+   "en": [
+    "to make out",
+    "to spot"
+   ],
+   "tr": [
+    "uzaktan görmek",
+    "seçmek",
+    "fark etmek"
+   ],
+   "de": [
+    "erblicken",
+    "erkennen",
+    "ausmachen"
+   ],
+   "fr": [
+    "apercevoir",
+    "distinguer"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/de abajo:lower_bottom": {
+  "target": "es",
+  "sense_id": 3911,
+  "lemma": "de abajo",
+  "sense_key": "lower_bottom",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "located below or at the bottom of something",
+  "definition": "que está en la parte inferior de algo",
+  "example": "Los vecinos de abajo hacen mucho ruido por la noche.",
+  "natives": {
+   "en": [
+    "lower",
+    "downstairs"
+   ],
+   "tr": [
+    "alttaki",
+    "aşağıdaki",
+    "alt"
+   ],
+   "de": [
+    "unten",
+    "untere"
+   ],
+   "fr": [
+    "du dessous",
+    "d'en bas"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/conveniencia:convenience": {
+  "target": "es",
+  "sense_id": 3475,
+  "lemma": "conveniencia",
+  "sense_key": "convenience",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the quality of being easy or practical to use or do",
+  "definition": "cualidad de algo que resulta fácil y práctico de usar o hacer",
+  "example": "Valoro la conveniencia de poder reservar una cita en línea.",
+  "natives": {
+   "en": [
+    "convenience"
+   ],
+   "tr": [
+    "kolaylık"
+   ],
+   "de": [
+    "Bequemlichkeit",
+    "Praktikabilität"
+   ],
+   "fr": [
+    "commodité",
+    "facilité"
+   ]
+  },
+  "other_senses": [
+   "advantage_benefit — a benefit or advantage that serves someone’s interests",
+   "suitability_fitness — the quality of being suitable or appropriate for a purpose"
+  ]
+ },
+ "es/rebeldía:defiance_rebellion": {
+  "target": "es",
+  "sense_id": 10709,
+  "lemma": "rebeldía",
+  "sense_key": "defiance_rebellion",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "attitude or behaviour of refusing to obey authority",
+  "definition": "actitud de no obedecer a quien tiene autoridad",
+  "example": "Por rebeldía, desafió las normas del instituto y aceptó el castigo.",
+  "natives": {
+   "en": [
+    "defiance",
+    "rebelliousness",
+    "rebellion"
+   ],
+   "tr": [
+    "isyankârlık",
+    "başkaldırı"
+   ],
+   "de": [
+    "Aufsässigkeit"
+   ],
+   "fr": [
+    "rébellion"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/chatarra:scrap_metal": {
+  "target": "es",
+  "sense_id": 2624,
+  "lemma": "chatarra",
+  "sense_key": "scrap_metal",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "old metal or discarded objects sold as scrap",
+  "definition": "objetos viejos de metal que se venden para reciclarlos",
+  "example": "Llevamos la chatarra de hierro oxidado a una planta de reciclaje.",
+  "natives": {
+   "en": [
+    "scrap",
+    "scrap metal"
+   ],
+   "tr": [
+    "hurda"
+   ],
+   "de": [
+    "Schrott",
+    "Altmetall"
+   ],
+   "fr": [
+    "ferraille"
+   ]
+  },
+  "other_senses": [
+   "junk_food — unhealthy food with little nutritional value"
+  ]
+ },
+ "es/cóctel:social_gathering_where": {
+  "target": "es",
+  "sense_id": 13605,
+  "lemma": "cóctel",
+  "sense_key": "social_gathering_where",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a social gathering where drinks and light food are served",
+  "definition": "reunión social con bebidas y comida ligera",
+  "example": "Después de la conferencia, asistimos a un cóctel en el museo.",
+  "natives": {
+   "en": [
+    "reception",
+    "cocktail party"
+   ],
+   "tr": [
+    "kokteyl"
+   ],
+   "de": [
+    "Empfang",
+    "Cocktailempfang"
+   ],
+   "fr": [
+    "cocktail",
+    "réception"
+   ]
+  },
+  "other_senses": [
+   "mixed_drink — an alcoholic drink made by mixing several ingredients",
+   "mixture_combination — a mixture of different things such as foods or ideas"
+  ]
+ },
+ "es/rendimiento:yield_return": {
+  "target": "es",
+  "sense_id": 11017,
+  "lemma": "rendimiento",
+  "sense_key": "yield_return",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the amount of income, crops, or output produced by an investment or process",
+  "definition": "cantidad de beneficio o producto que da una inversión o un proceso",
+  "example": "El rendimiento de la inversión fue mayor de lo esperado.",
+  "natives": {
+   "en": [
+    "return",
+    "yield"
+   ],
+   "tr": [
+    "getiri",
+    "verim"
+   ],
+   "de": [
+    "Ertrag",
+    "Rendite",
+    "Ausbeute"
+   ],
+   "fr": [
+    "rendement"
+   ]
+  },
+  "other_senses": [
+   "performance — the level or amount of work, results, or effectiveness achieved"
+  ]
+ },
+ "es/sucesivamente:one_after_another": {
+  "target": "es",
+  "sense_id": 12023,
+  "lemma": "sucesivamente",
+  "sense_key": "one_after_another",
+  "pos": "adverb",
+  "cefr": "C1",
+  "gloss_en": "happening one after another in order",
+  "definition": "de manera que una cosa va justo después de otra",
+  "example": "El profesor fue llamando a los alumnos sucesivamente por orden de lista.",
+  "natives": {
+   "en": [
+    "one after another",
+    "successively",
+    "in succession"
+   ],
+   "tr": [
+    "sırayla"
+   ],
+   "de": [
+    "nacheinander",
+    "der Reihe nach",
+    "hintereinander"
+   ],
+   "fr": [
+    "successivement",
+    "l'un après l'autre"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/hervir:boil_liquid": {
+  "target": "es",
+  "sense_id": 6752,
+  "lemma": "hervir",
+  "sense_key": "boil_liquid",
+  "pos": "verb",
+  "cefr": "A2",
+  "gloss_en": "to heat a liquid until it bubbles, or to be at that temperature",
+  "definition": "alcanzar un líquido la temperatura a la que burbujea, o llevarlo a esa temperatura",
+  "example": "Pon el agua a hervir para hacer la pasta.",
+  "natives": {
+   "en": [
+    "to boil"
+   ],
+   "tr": [
+    "kaynamak"
+   ],
+   "de": [
+    "kochen"
+   ],
+   "fr": [
+    "bouillir"
+   ]
+  },
+  "other_senses": [
+   "cook_by_boiling — to cook food in boiling water or another liquid"
+  ]
+ },
+ "es/asno:donkey_animal": {
+  "target": "es",
+  "sense_id": 1394,
+  "lemma": "asno",
+  "sense_key": "donkey_animal",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a four-legged animal like a small horse with long ears",
+  "definition": "animal de cuatro patas parecido a un caballo pequeño, con orejas largas",
+  "example": "El agricultor cargó la leña en el asno y subió al monte.",
+  "natives": {
+   "en": [
+    "donkey",
+    "ass"
+   ],
+   "tr": [
+    "eşek"
+   ],
+   "de": [
+    "Esel"
+   ],
+   "fr": [
+    "âne"
+   ]
+  },
+  "other_senses": [
+   "foolish_person — a stupid or foolish person"
+  ]
+ },
+ "es/cilindro:geometric_shape": {
+  "target": "es",
+  "sense_id": 2686,
+  "lemma": "cilindro",
+  "sense_key": "geometric_shape",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a solid shape with straight sides and circular ends",
+  "definition": "cuerpo con dos bases circulares iguales y una superficie curva",
+  "example": "La lata de refresco tiene forma de cilindro.",
+  "natives": {
+   "en": [
+    "cylinder"
+   ],
+   "tr": [
+    "silindir"
+   ],
+   "de": [
+    "Zylinder"
+   ],
+   "fr": [
+    "cylindre"
+   ]
+  },
+  "other_senses": [
+   "gas_container — a metal container for gas under pressure"
+  ]
+ },
+ "es/ayer:the_day_before": {
+  "target": "es",
+  "sense_id": 1612,
+  "lemma": "ayer",
+  "sense_key": "the_day_before",
+  "pos": "adverb",
+  "cefr": "A1",
+  "gloss_en": "on the day before today",
+  "definition": "en el día anterior al de hoy",
+  "example": "Hoy es martes y ayer, lunes, fui al médico.",
+  "natives": {
+   "en": [
+    "yesterday"
+   ],
+   "tr": [
+    "dün"
+   ],
+   "de": [
+    "gestern"
+   ],
+   "fr": [
+    "hier"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/zapato:footwear_shoe": {
+  "target": "es",
+  "sense_id": 13276,
+  "lemma": "zapato",
+  "sense_key": "footwear_shoe",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "a piece of footwear covering the foot",
+  "definition": "prenda que se lleva en el pie para caminar",
+  "example": "Me quito los zapatos antes de entrar en casa.",
+  "natives": {
+   "en": [
+    "shoe"
+   ],
+   "tr": [
+    "ayakkabı"
+   ],
+   "de": [
+    "Schuh"
+   ],
+   "fr": [
+    "chaussure"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/diputado:elected_representative": {
+  "target": "es",
+  "sense_id": 4529,
+  "lemma": "diputado",
+  "sense_key": "elected_representative",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a person elected to a parliament to represent voters",
+  "definition": "persona elegida para ocupar un puesto en el parlamento y representar a la población",
+  "example": "El diputado presentó una propuesta durante la sesión.",
+  "natives": {
+   "en": [
+    "member of parliament",
+    "legislator"
+   ],
+   "tr": [
+    "milletvekili"
+   ],
+   "de": [
+    "Abgeordneter"
+   ],
+   "fr": [
+    "député"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/avería:mechanical_breakdown": {
+  "target": "es",
+  "sense_id": 1595,
+  "lemma": "avería",
+  "sense_key": "mechanical_breakdown",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a fault that stops a machine or vehicle working",
+  "definition": "fallo que impide que una máquina o un vehículo funcione",
+  "example": "El coche se quedó parado en la carretera por una avería.",
+  "natives": {
+   "en": [
+    "breakdown",
+    "fault"
+   ],
+   "tr": [
+    "arıza"
+   ],
+   "de": [
+    "Panne",
+    "Defekt",
+    "Störung"
+   ],
+   "fr": [
+    "panne"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/virtud:good_quality": {
+  "target": "es",
+  "sense_id": 13146,
+  "lemma": "virtud",
+  "sense_key": "good_quality",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a good moral quality or strength of character",
+  "definition": "cualidad buena de una persona, como la honestidad o la paciencia",
+  "example": "Su mayor virtud es que siempre escucha a los demás.",
+  "natives": {
+   "en": [
+    "virtue"
+   ],
+   "tr": [
+    "erdem",
+    "fazilet"
+   ],
+   "de": [
+    "Tugend"
+   ],
+   "fr": [
+    "vertu",
+    "qualité"
+   ]
+  },
+  "other_senses": [
+   "advantage_benefit — an advantage or good point of something"
+  ]
+ },
+ "es/ahí:there_location": {
+  "target": "es",
+  "sense_id": 636,
+  "lemma": "ahí",
+  "sense_key": "there_location",
+  "pos": "adverb",
+  "cefr": "A1",
+  "gloss_en": "in or to that place near the listener",
+  "definition": "en ese lugar, cerca de la persona que escucha",
+  "example": "Deja las bolsas ahí, junto a la puerta.",
+  "natives": {
+   "en": [
+    "there"
+   ],
+   "tr": [
+    "şurada",
+    "oraya"
+   ],
+   "de": [
+    "da",
+    "dort"
+   ],
+   "fr": [
+    "là"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/inminente:about_to_happen": {
+  "target": "es",
+  "sense_id": 7276,
+  "lemma": "inminente",
+  "sense_key": "about_to_happen",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "likely to happen very soon, especially something bad",
+  "definition": "que probablemente ocurrirá muy pronto, a menudo algo negativo",
+  "example": "Todos salieron del edificio ante el peligro inminente.",
+  "natives": {
+   "en": [
+    "imminent",
+    "impending"
+   ],
+   "tr": [
+    "yakın"
+   ],
+   "de": [
+    "unmittelbar bevorstehend",
+    "bevorstehend",
+    "drohend"
+   ],
+   "fr": [
+    "imminent"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/prolongación:continuation_part": {
+  "target": "es",
+  "sense_id": 10356,
+  "lemma": "prolongación",
+  "sense_key": "continuation_part",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a part added that continues something, such as a street or line",
+  "definition": "parte añadida que permite que algo, como una calle o una línea, siga más allá",
+  "example": "La nueva prolongación de la avenida llega hasta el río.",
+  "natives": {
+   "en": [
+    "extension",
+    "continuation"
+   ],
+   "tr": [
+    "uzantı"
+   ],
+   "de": [
+    "Verlängerung",
+    "Fortsetzung"
+   ],
+   "fr": [
+    "prolongement",
+    "extension"
+   ]
+  },
+  "other_senses": [
+   "extension_lengthening — the act or result of making something longer or last longer"
+  ]
+ },
+ "es/oficina:service_counter": {
+  "target": "es",
+  "sense_id": 9104,
+  "lemma": "oficina",
+  "sense_key": "service_counter",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a public counter or desk where a service is provided",
+  "definition": "lugar público donde se atiende a las personas y se hacen trámites",
+  "example": "En la oficina de turismo nos dieron un mapa gratis.",
+  "natives": {
+   "en": [
+    "office"
+   ],
+   "tr": [
+    "büro",
+    "ofis"
+   ],
+   "de": [
+    "Büro",
+    "Geschäftsstelle"
+   ],
+   "fr": [
+    "bureau",
+    "guichet"
+   ]
+  },
+  "other_senses": [
+   "workplace_office — a room or building where people work at desks"
+  ]
+ },
+ "es/gobernador:political_leader": {
+  "target": "es",
+  "sense_id": 6485,
+  "lemma": "gobernador",
+  "sense_key": "political_leader",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "the head of a region, state, or provincial government",
+  "definition": "persona que dirige las autoridades de una región o provincia",
+  "example": "El gobernador anunció nuevas medidas para mejorar el transporte público.",
+  "natives": {
+   "en": [
+    "governor"
+   ],
+   "tr": [
+    "vali"
+   ],
+   "de": [
+    "Gouverneur"
+   ],
+   "fr": [
+    "gouverneur"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/relacionar:connect_link": {
+  "target": "es",
+  "sense_id": 10943,
+  "lemma": "relacionar",
+  "sense_key": "connect_link",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to see or show a connection between people, things, or ideas",
+  "definition": "establecer o mostrar un vínculo entre personas, cosas o ideas",
+  "example": "En el informe, relacionamos los datos con los resultados.",
+  "natives": {
+   "en": [
+    "to link",
+    "to connect",
+    "to relate"
+   ],
+   "tr": [
+    "ilişkilendirmek",
+    "bağlamak"
+   ],
+   "de": [
+    "in Beziehung setzen",
+    "verbinden",
+    "verknüpfen"
+   ],
+   "fr": [
+    "relier",
+    "mettre en relation"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/presentación:appearance_look": {
+  "target": "es",
+  "sense_id": 10194,
+  "lemma": "presentación",
+  "sense_key": "appearance_look",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the way someone or something looks on the outside",
+  "definition": "aspecto exterior de una persona o cosa",
+  "example": "El plato tenía una presentación cuidada, con verduras de colores.",
+  "natives": {
+   "en": [
+    "appearance",
+    "look"
+   ],
+   "tr": [
+    "görünüm"
+   ],
+   "de": [
+    "Erscheinungsbild",
+    "Aussehen"
+   ],
+   "fr": [
+    "apparence",
+    "aspect"
+   ]
+  },
+  "other_senses": [
+   "act_of_introducing — the act of introducing a person to someone else",
+   "formal_talk — a talk or display that explains a subject to an audience"
+  ]
+ },
+ "es/abstracción:mental_abstraction": {
+  "target": "es",
+  "sense_id": 231,
+  "lemma": "abstracción",
+  "sense_key": "mental_abstraction",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "the act or result of thinking about ideas rather than concrete things",
+  "definition": "acción de pensar en ideas generales y no en cosas concretas",
+  "example": "Su mente tiende a la abstracción más que a los detalles.",
+  "natives": {
+   "en": [
+    "abstraction"
+   ],
+   "tr": [
+    "soyutlama"
+   ],
+   "de": [
+    "Abstraktion"
+   ],
+   "fr": [
+    "abstraction"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/butaca:theater_seat": {
+  "target": "es",
+  "sense_id": 2029,
+  "lemma": "butaca",
+  "sense_key": "theater_seat",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a seat in a cinema or theater",
+  "definition": "asiento individual en una sala de cine o de teatro",
+  "example": "Desde mi butaca, veía perfectamente el escenario.",
+  "natives": {
+   "en": [
+    "seat",
+    "theater seat",
+    "cinema seat"
+   ],
+   "tr": [
+    "koltuk"
+   ],
+   "de": [
+    "Sitz",
+    "Sitzplatz",
+    "Theatersitz"
+   ],
+   "fr": [
+    "fauteuil"
+   ]
+  },
+  "other_senses": [
+   "armchair — a comfortable chair with armrests"
+  ]
+ },
+ "es/escaso:insufficient_lacking": {
+  "target": "es",
+  "sense_id": 5337,
+  "lemma": "escaso",
+  "sense_key": "insufficient_lacking",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "not enough in quantity; existing only in small amounts",
+  "definition": "que hay en poca cantidad o no es suficiente",
+  "example": "El agua es escasa en esta región durante el verano.",
+  "natives": {
+   "en": [
+    "scarce",
+    "limited",
+    "in short supply"
+   ],
+   "tr": [
+    "kıt",
+    "az",
+    "yetersiz"
+   ],
+   "de": [
+    "knapp",
+    "spärlich"
+   ],
+   "fr": [
+    "rare",
+    "insuffisant"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/curry:curry_powder": {
+  "target": "es",
+  "sense_id": 3812,
+  "lemma": "curry",
+  "sense_key": "curry_powder",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a mixture of spices used to flavour food",
+  "definition": "mezcla de especias que se usa para dar sabor a la comida",
+  "example": "Añade una cucharada de curry a la salsa y remueve bien.",
+  "natives": {
+   "en": [
+    "curry powder"
+   ],
+   "tr": [
+    "köri"
+   ],
+   "de": [
+    "Currypulver"
+   ],
+   "fr": [
+    "curry",
+    "poudre de curry"
+   ]
+  },
+  "other_senses": [
+   "curry_dish — a spicy dish cooked with a sauce of spices"
+  ]
+ },
+ "es/esquema:summary_outline": {
+  "target": "es",
+  "sense_id": 5500,
+  "lemma": "esquema",
+  "sense_key": "summary_outline",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a brief structured summary of a text’s main points",
+  "definition": "resumen breve y ordenado con las ideas principales de un texto",
+  "example": "Antes de escribir, preparé un esquema para organizar mis ideas.",
+  "natives": {
+   "en": [
+    "outline",
+    "summary"
+   ],
+   "tr": [
+    "taslak"
+   ],
+   "de": [
+    "Gliederung",
+    "Übersicht"
+   ],
+   "fr": [
+    "plan",
+    "schéma"
+   ]
+  },
+  "other_senses": [
+   "schematic_diagram — a simplified drawing showing how something works or is structured"
+  ]
+ },
+ "es/maquinar:plot_scheme": {
+  "target": "es",
+  "sense_id": 8219,
+  "lemma": "maquinar",
+  "sense_key": "plot_scheme",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to secretly plan something harmful or dishonest",
+  "definition": "preparar en secreto un plan para causar daño o actuar de manera deshonesta",
+  "example": "Los socios maquinaban para quedarse con todo el dinero.",
+  "natives": {
+   "en": [
+    "to plot",
+    "to scheme"
+   ],
+   "tr": [
+    "komplo kurmak",
+    "entrika çevirmek"
+   ],
+   "de": [
+    "intrigieren",
+    "Ränke schmieden",
+    "aushecken"
+   ],
+   "fr": [
+    "comploter",
+    "manigancer",
+    "machiner"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/saga:epic_narrative": {
+  "target": "es",
+  "sense_id": 11465,
+  "lemma": "saga",
+  "sense_key": "epic_narrative",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a long story or series of novels about a family or group",
+  "definition": "serie larga de relatos o novelas centrados en una familia o grupo",
+  "example": "Leí toda la saga de novelas sobre esa familia.",
+  "natives": {
+   "en": [
+    "saga",
+    "series"
+   ],
+   "tr": [
+    "roman serisi",
+    "roman dizisi"
+   ],
+   "de": [
+    "Saga",
+    "Romanreihe"
+   ],
+   "fr": [
+    "saga"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/dedicación:devotion_commitment": {
+  "target": "es",
+  "sense_id": 3959,
+  "lemma": "dedicación",
+  "sense_key": "devotion_commitment",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "the time and effort given to a person or activity",
+  "definition": "tiempo y esfuerzo que alguien pone en una persona o actividad",
+  "example": "Su dedicación al equipo se nota en cada partido.",
+  "natives": {
+   "en": [
+    "dedication",
+    "commitment"
+   ],
+   "tr": [
+    "özveri",
+    "bağlılık",
+    "adanmışlık"
+   ],
+   "de": [
+    "Hingabe",
+    "Engagement",
+    "Einsatz"
+   ],
+   "fr": [
+    "dévouement",
+    "engagement"
+   ]
+  },
+  "other_senses": []
+ },
+ "es/tocino:layer_pork_fat": {
+  "target": "es",
+  "sense_id": 14150,
+  "lemma": "tocino",
+  "sense_key": "layer_pork_fat",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "the layer of pork fat beneath the skin, used in cooking",
+  "definition": "grasa de cerdo que está bajo la piel y se usa para guisar",
+  "example": "Mi abuela fríe el tocino antes de añadir las verduras.",
+  "natives": {
+   "en": [
+    "pork fat",
+    "fat"
+   ],
+   "tr": [
+    "domuz yağı",
+    "iç yağı"
+   ],
+   "de": [
+    "Speck"
+   ],
+   "fr": [
+    "lard"
+   ]
+  },
+  "other_senses": [
+   "bacon_pork_fat — fatty cured meat from a pig, eaten fried or in strips"
+  ]
+ },
+ "es/súbito:sudden_abrupt": {
+  "target": "es",
+  "sense_id": 12240,
+  "lemma": "súbito",
+  "sense_key": "sudden_abrupt",
+  "pos": "adjective",
+  "cefr": "C1",
+  "gloss_en": "happening quickly and without warning",
+  "definition": "que ocurre de repente y sin aviso",
+  "example": "El cambio súbito de temperatura sorprendió a todos.",
+  "natives": {
+   "en": [
+    "sudden",
+    "abrupt"
+   ],
+   "tr": [
+    "ani"
+   ],
+   "de": [
+    "plötzlich"
+   ],
+   "fr": [
+    "soudain",
+    "brusque"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/débarquer:arrive_unexpectedly": {
+  "target": "fr",
+  "sense_id": 3777,
+  "lemma": "débarquer",
+  "sense_key": "arrive_unexpectedly",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to arrive or turn up somewhere, often unexpectedly",
+  "definition": "arriver quelque part sans prévenir, souvent au moment où personne ne vous attend",
+  "example": "Il a débarqué chez nous sans prévenir hier soir.",
+  "natives": {
+   "en": [
+    "to turn up",
+    "to show up",
+    "to arrive"
+   ],
+   "tr": [
+    "çıkagelmek"
+   ],
+   "de": [
+    "auftauchen",
+    "aufkreuzen"
+   ],
+   "es": [
+    "aparecer",
+    "presentarse"
+   ]
+  },
+  "other_senses": [
+   "leave_vehicle_ship — to get off a ship, plane or other vehicle"
+  ]
+ },
+ "fr/gravement:seriously_severely": {
+  "target": "fr",
+  "sense_id": 5451,
+  "lemma": "gravement",
+  "sense_key": "seriously_severely",
+  "pos": "adverb",
+  "cefr": "B1",
+  "gloss_en": "in a serious or severe way; badly",
+  "definition": "avec des effets très importants et dangereux",
+  "example": "Il a été gravement blessé dans un accident de vélo.",
+  "natives": {
+   "en": [
+    "seriously",
+    "severely",
+    "badly"
+   ],
+   "tr": [
+    "ağır",
+    "ciddi şekilde"
+   ],
+   "de": [
+    "schwer",
+    "ernsthaft"
+   ],
+   "es": [
+    "gravemente"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/semelle:shoe_sole": {
+  "target": "fr",
+  "sense_id": 10426,
+  "lemma": "semelle",
+  "sense_key": "shoe_sole",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "the bottom part of a shoe or boot",
+  "definition": "partie plate sous une chaussure, en contact avec le sol",
+  "example": "La semelle de ma chaussure est complètement usée.",
+  "natives": {
+   "en": [
+    "sole"
+   ],
+   "tr": [
+    "taban"
+   ],
+   "de": [
+    "Sohle",
+    "Schuhsohle"
+   ],
+   "es": [
+    "suela"
+   ]
+  },
+  "other_senses": [
+   "insole_footwear — a removable soft layer placed inside a shoe"
+  ]
+ },
+ "fr/treize:number_thirteen": {
+  "target": "fr",
+  "sense_id": 11516,
+  "lemma": "treize",
+  "sense_key": "number_thirteen",
+  "pos": "numeral",
+  "cefr": "A1",
+  "gloss_en": "the number 13",
+  "definition": "nombre qui vient après douze et avant quatorze",
+  "example": "Certains évitent le vendredi treize par peur du malheur.",
+  "natives": {
+   "en": [
+    "thirteen"
+   ],
+   "tr": [
+    "on üç"
+   ],
+   "de": [
+    "dreizehn"
+   ],
+   "es": [
+    "trece"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/gué:river_ford": {
+  "target": "fr",
+  "sense_id": 5549,
+  "lemma": "gué",
+  "sense_key": "river_ford",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a shallow place in a river where you can walk across",
+  "definition": "endroit peu profond d'une rivière où l'on peut traverser à pied",
+  "example": "Les chevaux ont traversé la rivière au gué sans difficulté.",
+  "natives": {
+   "en": [
+    "ford"
+   ],
+   "tr": [
+    "sığ geçit"
+   ],
+   "de": [
+    "Furt"
+   ],
+   "es": [
+    "vado"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/lièvre:hare_animal": {
+  "target": "fr",
+  "sense_id": 6680,
+  "lemma": "lièvre",
+  "sense_key": "hare_animal",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a wild animal like a large rabbit with long ears",
+  "definition": "animal sauvage aux longues oreilles, plus grand qu’un lapin",
+  "example": "Au crépuscule, un lièvre traverse le champ en courant.",
+  "natives": {
+   "en": [
+    "hare"
+   ],
+   "tr": [
+    "yaban tavşanı",
+    "tavşan"
+   ],
+   "de": [
+    "Hase"
+   ],
+   "es": [
+    "liebre"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/contraction:economic_contraction": {
+  "target": "fr",
+  "sense_id": 2874,
+  "lemma": "contraction",
+  "sense_key": "economic_contraction",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a reduction in economic activity or output",
+  "definition": "baisse de l'activité économique et de la production d'un pays",
+  "example": "La crise a provoqué une contraction du commerce mondial.",
+  "natives": {
+   "en": [
+    "contraction",
+    "downturn",
+    "decline"
+   ],
+   "tr": [
+    "daralma",
+    "küçülme"
+   ],
+   "de": [
+    "Rückgang",
+    "Schrumpfung"
+   ],
+   "es": [
+    "contracción"
+   ]
+  },
+  "other_senses": [
+   "muscle_contraction — the tightening of a muscle or other body tissue",
+   "shortened_word — a shortened form of a word or phrase"
+  ]
+ },
+ "fr/rappeler:recall_remember": {
+  "target": "fr",
+  "sense_id": 9393,
+  "lemma": "rappeler",
+  "sense_key": "recall_remember",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to bring something back to your own memory",
+  "definition": "faire revenir une chose dans sa mémoire",
+  "example": "J'essaie de me rappeler le nom de ce restaurant.",
+  "natives": {
+   "en": [
+    "to remember",
+    "to recall"
+   ],
+   "tr": [
+    "hatırlamak",
+    "anımsamak"
+   ],
+   "de": [
+    "sich erinnern",
+    "sich entsinnen"
+   ],
+   "es": [
+    "recordar",
+    "acordarse"
+   ]
+  },
+  "other_senses": [
+   "remind — to make someone remember something",
+   "call_back — to phone someone again or return a call"
+  ]
+ },
+ "fr/inquiet:worried_anxious": {
+  "target": "fr",
+  "sense_id": 6128,
+  "lemma": "inquiet",
+  "sense_key": "worried_anxious",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "feeling nervous or uneasy about something",
+  "definition": "qui a peur qu’un problème arrive",
+  "example": "Je suis inquiet, car mon frère n’est pas encore rentré.",
+  "natives": {
+   "en": [
+    "worried",
+    "anxious",
+    "uneasy"
+   ],
+   "tr": [
+    "endişeli",
+    "kaygılı"
+   ],
+   "de": [
+    "besorgt",
+    "beunruhigt"
+   ],
+   "es": [
+    "preocupado",
+    "inquieto"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/honnête:decent_fair": {
+  "target": "fr",
+  "sense_id": 5719,
+  "lemma": "honnête",
+  "sense_key": "decent_fair",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "reasonable, fair, or acceptable in amount, price, or quality",
+  "definition": "qui est raisonnable et correct pour le prix ou la qualité",
+  "example": "Pour ce petit hôtel, le prix est vraiment honnête.",
+  "natives": {
+   "en": [
+    "reasonable",
+    "fair"
+   ],
+   "tr": [
+    "makul",
+    "uygun"
+   ],
+   "de": [
+    "fair",
+    "angemessen",
+    "anständig"
+   ],
+   "es": [
+    "razonable",
+    "justo",
+    "aceptable"
+   ]
+  },
+  "other_senses": [
+   "honest_truthful — truthful and morally upright; not cheating or deceiving"
+  ]
+ },
+ "fr/liaison:connection_link": {
+  "target": "fr",
+  "sense_id": 6615,
+  "lemma": "liaison",
+  "sense_key": "connection_link",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a connection or link between people, groups or things",
+  "definition": "rapport qui unit des personnes, des groupes ou des choses",
+  "example": "Cette liaison entre les deux équipes facilite leur travail.",
+  "natives": {
+   "en": [
+    "link",
+    "connection"
+   ],
+   "tr": [
+    "bağlantı",
+    "bağ"
+   ],
+   "de": [
+    "Verbindung",
+    "Kontakt"
+   ],
+   "es": [
+    "conexión",
+    "vínculo"
+   ]
+  },
+  "other_senses": [
+   "romantic_relationship — a romantic or sexual relationship between two people"
+  ]
+ },
+ "fr/furieusement:angrily_fiercely": {
+  "target": "fr",
+  "sense_id": 5227,
+  "lemma": "furieusement",
+  "sense_key": "angrily_fiercely",
+  "pos": "adverb",
+  "cefr": "B2",
+  "gloss_en": "in a very angry or violent way",
+  "definition": "avec une grande colère ou une force violente",
+  "example": "Il a claqué la porte furieusement après leur dispute.",
+  "natives": {
+   "en": [
+    "furiously",
+    "angrily",
+    "fiercely"
+   ],
+   "tr": [
+    "öfkeyle",
+    "öfkeli bir şekilde",
+    "hiddetle"
+   ],
+   "de": [
+    "wütend",
+    "zornig"
+   ],
+   "es": [
+    "furiosamente",
+    "violentamente"
+   ]
+  },
+  "other_senses": [
+   "intensely_extremely — to a very great degree; extremely"
+  ]
+ },
+ "fr/obtention:obtaining_getting": {
+  "target": "fr",
+  "sense_id": 7780,
+  "lemma": "obtention",
+  "sense_key": "obtaining_getting",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "the act of getting or obtaining something such as a diploma or a result",
+  "definition": "fait de recevoir quelque chose après une démarche ou un effort",
+  "example": "L’obtention de son diplôme a été célébrée en famille.",
+  "natives": {
+   "en": [
+    "obtaining"
+   ],
+   "tr": [
+    "elde etme"
+   ],
+   "de": [
+    "Erlangung",
+    "Erhalt",
+    "Erwerb"
+   ],
+   "es": [
+    "obtención"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/converger:move_toward_same_point": {
+  "target": "fr",
+  "sense_id": 2898,
+  "lemma": "converger",
+  "sense_key": "move_toward_same_point",
+  "pos": "verb",
+  "cefr": "C1",
+  "gloss_en": "to move or develop toward the same point, place, or result",
+  "definition": "se rapprocher progressivement d’un même lieu ou d’un même résultat",
+  "example": "Les deux routes convergent vers le centre du village.",
+  "natives": {
+   "en": [
+    "to converge"
+   ],
+   "tr": [
+    "birleşmek"
+   ],
+   "de": [
+    "zusammenlaufen",
+    "konvergieren"
+   ],
+   "es": [
+    "converger",
+    "confluir"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/complot:conspiracy_plot": {
+  "target": "fr",
+  "sense_id": 2542,
+  "lemma": "complot",
+  "sense_key": "conspiracy_plot",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a secret plan by a group to harm or overthrow someone",
+  "definition": "projet secret d'un groupe pour faire du mal à quelqu'un",
+  "example": "La police a découvert un complot contre le président.",
+  "natives": {
+   "en": [
+    "plot",
+    "conspiracy"
+   ],
+   "tr": [
+    "komplo"
+   ],
+   "de": [
+    "Verschwörung"
+   ],
+   "es": [
+    "conspiración",
+    "complot"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/couche:baby_nappy": {
+  "target": "fr",
+  "sense_id": 3007,
+  "lemma": "couche",
+  "sense_key": "baby_nappy",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "an absorbent garment worn by a baby",
+  "definition": "vêtement absorbant que porte un bébé pour rester propre",
+  "example": "Le bébé a besoin d'une couche propre après le repas.",
+  "natives": {
+   "en": [
+    "diaper",
+    "nappy"
+   ],
+   "tr": [
+    "bebek bezi"
+   ],
+   "de": [
+    "Windel"
+   ],
+   "es": [
+    "pañal"
+   ]
+  },
+  "other_senses": [
+   "layer_stratum — a thickness or level of substance covering a surface"
+  ]
+ },
+ "fr/étroitement:closely_connection": {
+  "target": "fr",
+  "sense_id": 12512,
+  "lemma": "étroitement",
+  "sense_key": "closely_connection",
+  "pos": "adverb",
+  "cefr": "B1",
+  "gloss_en": "in a close, connected way (linked, related)",
+  "definition": "d'une manière très liée ou fortement connectée",
+  "example": "Ces deux problèmes sont étroitement liés dans notre vie quotidienne.",
+  "natives": {
+   "en": [
+    "closely"
+   ],
+   "tr": [
+    "yakından",
+    "sıkı sıkıya"
+   ],
+   "de": [
+    "eng"
+   ],
+   "es": [
+    "estrechamente"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/attacher:fasten_attach": {
+  "target": "fr",
+  "sense_id": 1079,
+  "lemma": "attacher",
+  "sense_key": "fasten_attach",
+  "pos": "verb",
+  "cefr": "A2",
+  "gloss_en": "to fasten or connect something to something else",
+  "definition": "fixer une chose à une autre pour qu'elles restent ensemble",
+  "example": "Attache bien ton vélo au poteau avant d'entrer.",
+  "natives": {
+   "en": [
+    "to attach",
+    "to fasten",
+    "to tie"
+   ],
+   "tr": [
+    "bağlamak",
+    "tutturmak"
+   ],
+   "de": [
+    "befestigen",
+    "festmachen"
+   ],
+   "es": [
+    "atar",
+    "sujetar"
+   ]
+  },
+  "other_senses": [
+   "attach_value — to give importance or value to something"
+  ]
+ },
+ "fr/mobilier:furniture": {
+  "target": "fr",
+  "sense_id": 7254,
+  "lemma": "mobilier",
+  "sense_key": "furniture",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "the movable objects such as tables and chairs in a room",
+  "definition": "ensemble des objets comme les tables et les chaises dans une pièce",
+  "example": "Nous avons choisi le mobilier pour le nouvel appartement.",
+  "natives": {
+   "en": [
+    "furniture"
+   ],
+   "tr": [
+    "mobilya"
+   ],
+   "de": [
+    "Möbel"
+   ],
+   "es": [
+    "mobiliario",
+    "muebles"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/craintif:fearful_timorous": {
+  "target": "fr",
+  "sense_id": 3099,
+  "lemma": "craintif",
+  "sense_key": "fearful_timorous",
+  "pos": "adjective",
+  "cefr": "B2",
+  "gloss_en": "easily frightened or anxious about possible danger",
+  "definition": "qui a facilement peur et s’inquiète du danger",
+  "example": "Le chien craintif recule dès qu’un inconnu approche.",
+  "natives": {
+   "en": [
+    "timid",
+    "fearful"
+   ],
+   "tr": [
+    "ürkek",
+    "korkak"
+   ],
+   "de": [
+    "ängstlich",
+    "furchtsam",
+    "scheu"
+   ],
+   "es": [
+    "miedoso",
+    "temeroso",
+    "asustadizo"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/consonne:consonant_sound": {
+  "target": "fr",
+  "sense_id": 2786,
+  "lemma": "consonne",
+  "sense_key": "consonant_sound",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a speech sound or letter that is not a vowel",
+  "definition": "son ou lettre qui n'est pas une voyelle, comme b, c ou d",
+  "example": "Dans « table », la première lettre est une consonne.",
+  "natives": {
+   "en": [
+    "consonant"
+   ],
+   "tr": [
+    "ünsüz"
+   ],
+   "de": [
+    "Konsonant",
+    "Mitlaut"
+   ],
+   "es": [
+    "consonante"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/cultiver:develop_skill_or_quality": {
+  "target": "fr",
+  "sense_id": 3248,
+  "lemma": "cultiver",
+  "sense_key": "develop_skill_or_quality",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to develop a skill, quality, relationship, or interest through effort",
+  "definition": "développer une capacité, une qualité ou un intérêt grâce à des efforts réguliers",
+  "example": "Elle cultive sa curiosité en lisant chaque jour.",
+  "natives": {
+   "en": [
+    "to cultivate",
+    "to develop"
+   ],
+   "tr": [
+    "geliştirmek",
+    "beslemek"
+   ],
+   "de": [
+    "pflegen",
+    "entwickeln",
+    "fördern"
+   ],
+   "es": [
+    "cultivar",
+    "desarrollar",
+    "fomentar"
+   ]
+  },
+  "other_senses": [
+   "grow_crops — to prepare land and grow plants or crops"
+  ]
+ },
+ "fr/remonter:wind_watch_clock": {
+  "target": "fr",
+  "sense_id": 13266,
+  "lemma": "remonter",
+  "sense_key": "wind_watch_clock",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to wind a watch or clock",
+  "definition": "tourner une petite pièce pour faire fonctionner une montre ou une horloge",
+  "example": "Je dois remonter ma montre avant de partir.",
+  "natives": {
+   "en": [
+    "to wind",
+    "to wind up"
+   ],
+   "tr": [
+    "kurmak"
+   ],
+   "de": [
+    "aufziehen"
+   ],
+   "es": [
+    "dar cuerda"
+   ]
+  },
+  "other_senses": [
+   "go_back_up — to go or come back up; to climb back to a higher place",
+   "raise_lift — to lift or pull something upwards again",
+   "date_back — to go back in time, to have origins in a past period",
+   "reassemble_taken_apart — to reassemble something taken apart"
+  ]
+ },
+ "fr/urne:funeral_urn": {
+  "target": "fr",
+  "sense_id": 11710,
+  "lemma": "urne",
+  "sense_key": "funeral_urn",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a container that holds the ashes of a dead person",
+  "definition": "récipient où l'on garde les cendres d'une personne décédée",
+  "example": "La famille a placé l'urne dans le columbarium du cimetière.",
+  "natives": {
+   "en": [
+    "urn"
+   ],
+   "tr": [
+    "kül kabı"
+   ],
+   "de": [
+    "Urne"
+   ],
+   "es": [
+    "urna",
+    "urna funeraria"
+   ]
+  },
+  "other_senses": [
+   "ballot_box — a container into which voters put their ballots"
+  ]
+ },
+ "fr/vanter:praise_commend": {
+  "target": "fr",
+  "sense_id": 11759,
+  "lemma": "vanter",
+  "sense_key": "praise_commend",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to speak highly of someone or something",
+  "definition": "dire beaucoup de bien de quelqu'un ou de quelque chose",
+  "example": "Le directeur a vanté le travail de toute son équipe.",
+  "natives": {
+   "en": [
+    "to praise",
+    "to commend"
+   ],
+   "tr": [
+    "övmek",
+    "methetmek"
+   ],
+   "de": [
+    "loben",
+    "preisen"
+   ],
+   "es": [
+    "alabar",
+    "elogiar"
+   ]
+  },
+  "other_senses": [
+   "boast_brag — to praise oneself, to brag (se vanter)"
+  ]
+ },
+ "fr/réduction:price_discount": {
+  "target": "fr",
+  "sense_id": 10039,
+  "lemma": "réduction",
+  "sense_key": "price_discount",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a lower price, money taken off the usual price",
+  "definition": "baisse du prix habituel d'un produit ou d'un service",
+  "example": "Avec cette réduction, j'ai payé moins cher mon manteau.",
+  "natives": {
+   "en": [
+    "discount",
+    "reduction"
+   ],
+   "tr": [
+    "indirim"
+   ],
+   "de": [
+    "Rabatt",
+    "Preisnachlass",
+    "Ermäßigung"
+   ],
+   "es": [
+    "descuento"
+   ]
+  },
+  "other_senses": [
+   "act_of_reducing — the act of making something smaller or less"
+  ]
+ },
+ "fr/mener:carry_out_activity": {
+  "target": "fr",
+  "sense_id": 7138,
+  "lemma": "mener",
+  "sense_key": "carry_out_activity",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to carry out an activity, investigation, or project",
+  "definition": "réaliser une activité, une enquête ou un projet",
+  "example": "L’équipe mène une enquête après les plaintes des habitants.",
+  "natives": {
+   "en": [
+    "to conduct",
+    "to carry out"
+   ],
+   "tr": [
+    "yürütmek",
+    "gerçekleştirmek"
+   ],
+   "de": [
+    "durchführen"
+   ],
+   "es": [
+    "llevar a cabo",
+    "realizar"
+   ]
+  },
+  "other_senses": [
+   "take_someone_somewhere — to guide or take someone to a place",
+   "lead_direct — to guide or be in charge of a person or group",
+   "lead_result — to lead to or result in something"
+  ]
+ },
+ "fr/mésaventure:unpleasant_experience": {
+  "target": "fr",
+  "sense_id": 7516,
+  "lemma": "mésaventure",
+  "sense_key": "unpleasant_experience",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "an unfortunate or unpleasant experience, often minor",
+  "definition": "événement imprévu qui cause des ennuis ou un moment désagréable",
+  "example": "Quelle mésaventure : notre voiture est tombée en panne en pleine forêt !",
+  "natives": {
+   "en": [
+    "mishap",
+    "misadventure"
+   ],
+   "tr": [
+    "aksilik",
+    "talihsizlik"
+   ],
+   "de": [
+    "Missgeschick"
+   ],
+   "es": [
+    "contratiempo",
+    "percance"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/châtiment:punishment_penalty": {
+  "target": "fr",
+  "sense_id": 2215,
+  "lemma": "châtiment",
+  "sense_key": "punishment_penalty",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a severe punishment inflicted for a wrongdoing",
+  "definition": "peine sévère infligée à quelqu'un pour une faute grave",
+  "example": "Le juge a prononcé un châtiment exemplaire contre le coupable.",
+  "natives": {
+   "en": [
+    "punishment",
+    "penalty"
+   ],
+   "tr": [
+    "ceza"
+   ],
+   "de": [
+    "Strafe",
+    "Bestrafung"
+   ],
+   "es": [
+    "castigo",
+    "pena"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/épicerie:grocery_store": {
+  "target": "fr",
+  "sense_id": 12394,
+  "lemma": "épicerie",
+  "sense_key": "grocery_store",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a small shop selling food and everyday goods",
+  "definition": "petit magasin où l'on achète de la nourriture et des produits utiles chaque jour",
+  "example": "Je passe à l’épicerie acheter du pain et du lait.",
+  "natives": {
+   "en": [
+    "grocery store"
+   ],
+   "tr": [
+    "bakkal",
+    "market"
+   ],
+   "de": [
+    "Lebensmittelgeschäft",
+    "Lebensmittelladen"
+   ],
+   "es": [
+    "tienda de comestibles"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/adonner:devote_oneself": {
+  "target": "fr",
+  "sense_id": 371,
+  "lemma": "adonner",
+  "sense_key": "devote_oneself",
+  "pos": "verb",
+  "cefr": "B2",
+  "gloss_en": "to spend time and effort regularly on an activity",
+  "definition": "consacrer régulièrement du temps et des efforts à une activité",
+  "example": "Elle s’adonne au jardinage après le travail.",
+  "natives": {
+   "en": [
+    "to devote oneself",
+    "to engage in",
+    "to pursue"
+   ],
+   "tr": [
+    "uğraşmak",
+    "kendini vermek",
+    "kendini adamak"
+   ],
+   "de": [
+    "sich widmen"
+   ],
+   "es": [
+    "dedicarse",
+    "entregarse"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/subtilité:nuance_fineness": {
+  "target": "fr",
+  "sense_id": 10912,
+  "lemma": "subtilité",
+  "sense_key": "nuance_fineness",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "a delicate or nuanced quality that is difficult to notice",
+  "definition": "qualité de ce qui est fin et difficile à remarquer",
+  "example": "Il faut beaucoup d'attention pour saisir toutes les subtilités de ce texte.",
+  "natives": {
+   "en": [
+    "subtlety",
+    "nuance"
+   ],
+   "tr": [
+    "incelik",
+    "nüans"
+   ],
+   "de": [
+    "Feinheit",
+    "Nuance"
+   ],
+   "es": [
+    "sutileza",
+    "matiz"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/bouche:body_part_mouth": {
+  "target": "fr",
+  "sense_id": 1587,
+  "lemma": "bouche",
+  "sense_key": "body_part_mouth",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "the opening in the face used for eating, speaking, and breathing",
+  "definition": "partie du visage qui sert à manger et à parler",
+  "example": "Ouvre la bouche et dis ah pour le médecin.",
+  "natives": {
+   "en": [
+    "mouth"
+   ],
+   "tr": [
+    "ağız"
+   ],
+   "de": [
+    "Mund"
+   ],
+   "es": [
+    "boca"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/bleu:bruise": {
+  "target": "fr",
+  "sense_id": 1517,
+  "lemma": "bleu",
+  "sense_key": "bruise",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a dark mark on the skin after a blow",
+  "definition": "marque sombre sur la peau après un coup",
+  "example": "Il est tombé à vélo et il a un bleu au genou.",
+  "natives": {
+   "en": [
+    "bruise"
+   ],
+   "tr": [
+    "morluk",
+    "çürük"
+   ],
+   "de": [
+    "blauer Fleck"
+   ],
+   "es": [
+    "moratón",
+    "hematoma"
+   ]
+  },
+  "other_senses": [
+   "color_blue — having the colour of a clear sky"
+  ]
+ },
+ "fr/transférer:transfer_move": {
+  "target": "fr",
+  "sense_id": 11485,
+  "lemma": "transférer",
+  "sense_key": "transfer_move",
+  "pos": "verb",
+  "cefr": "B1",
+  "gloss_en": "to move money, data or something from one place to another",
+  "definition": "faire passer de l'argent ou des informations d'un endroit à un autre",
+  "example": "Je dois transférer de l'argent sur le compte de mon frère.",
+  "natives": {
+   "en": [
+    "to transfer"
+   ],
+   "tr": [
+    "aktarmak",
+    "transfer etmek"
+   ],
+   "de": [
+    "überweisen",
+    "übertragen",
+    "transferieren"
+   ],
+   "es": [
+    "transferir"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/longtemps:for_a_long_time": {
+  "target": "fr",
+  "sense_id": 6724,
+  "lemma": "longtemps",
+  "sense_key": "for_a_long_time",
+  "pos": "adverb",
+  "cefr": "A2",
+  "gloss_en": "for a long period of time",
+  "definition": "pendant une grande durée",
+  "example": "J'ai attendu longtemps devant la gare ce matin.",
+  "natives": {
+   "en": [
+    "for a long time"
+   ],
+   "tr": [
+    "uzun süre",
+    "uzun zaman"
+   ],
+   "de": [
+    "lange",
+    "lange Zeit"
+   ],
+   "es": [
+    "mucho tiempo"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/lustre:shine": {
+  "target": "fr",
+  "sense_id": 6789,
+  "lemma": "lustre",
+  "sense_key": "shine",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a shiny or bright quality on a surface",
+  "definition": "éclat visible sur une surface qui reflète la lumière",
+  "example": "Après le polissage, le meuble a retrouvé tout son lustre.",
+  "natives": {
+   "en": [
+    "shine",
+    "sheen"
+   ],
+   "tr": [
+    "parlaklık",
+    "ışıltı"
+   ],
+   "de": [
+    "Glanz",
+    "Schimmer"
+   ],
+   "es": [
+    "brillo"
+   ]
+  },
+  "other_senses": [
+   "chandelier — a decorative hanging ceiling light, often with several branches"
+  ]
+ },
+ "fr/ovale:oval_shape": {
+  "target": "fr",
+  "sense_id": 7963,
+  "lemma": "ovale",
+  "sense_key": "oval_shape",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a rounded shape like an egg, longer than it is wide",
+  "definition": "forme arrondie et allongée, comme celle d'un œuf",
+  "example": "Le miroir du salon a la forme d'un ovale parfait.",
+  "natives": {
+   "en": [
+    "oval"
+   ],
+   "tr": [
+    "oval"
+   ],
+   "de": [
+    "Oval"
+   ],
+   "es": [
+    "óvalo"
+   ]
+  },
+  "other_senses": [
+   "shaped_like_egg — shaped like an egg; oval"
+  ]
+ },
+ "fr/cabinet:government_ministers": {
+  "target": "fr",
+  "sense_id": 1816,
+  "lemma": "cabinet",
+  "sense_key": "government_ministers",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "the group of ministers advising or leading a government",
+  "definition": "groupe de ministres qui dirige un gouvernement ou conseille son chef",
+  "example": "Le cabinet a présenté son nouveau plan devant les députés.",
+  "natives": {
+   "en": [
+    "cabinet",
+    "government"
+   ],
+   "tr": [
+    "kabine",
+    "bakanlar kurulu"
+   ],
+   "de": [
+    "Kabinett",
+    "Regierung"
+   ],
+   "es": [
+    "gabinete"
+   ]
+  },
+  "other_senses": [
+   "professional_office — a professional's room or place of work"
+  ]
+ },
+ "fr/traditionnel:traditional_customary": {
+  "target": "fr",
+  "sense_id": 11423,
+  "lemma": "traditionnel",
+  "sense_key": "traditional_customary",
+  "pos": "adjective",
+  "cefr": "A2",
+  "gloss_en": "following long-established customs or ways",
+  "definition": "qui suit des habitudes anciennes gardées dans une famille ou une région",
+  "example": "Pour le mariage, ils ont choisi un repas traditionnel de leur région.",
+  "natives": {
+   "en": [
+    "traditional",
+    "customary"
+   ],
+   "tr": [
+    "geleneksel"
+   ],
+   "de": [
+    "traditionell"
+   ],
+   "es": [
+    "tradicional"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/licencié:laid_off_employee": {
+  "target": "fr",
+  "sense_id": 6674,
+  "lemma": "licencié",
+  "sense_key": "laid_off_employee",
+  "pos": "noun",
+  "cefr": "B2",
+  "gloss_en": "a person dismissed from a job, usually for economic or organizational reasons",
+  "definition": "personne qui a perdu son emploi pour des raisons économiques",
+  "example": "Après la fermeture de l'usine, plusieurs licenciés cherchent un nouveau travail.",
+  "natives": {
+   "en": [
+    "laid-off worker",
+    "redundant worker"
+   ],
+   "tr": [
+    "işten çıkarılan"
+   ],
+   "de": [
+    "Entlassener",
+    "Gekündigter"
+   ],
+   "es": [
+    "despedido"
+   ]
+  },
+  "other_senses": [
+   "degree_holder — a person holding an official licence or a university degree",
+   "sports_member — a person registered as a member of a sports club or federation"
+  ]
+ },
+ "fr/menteur:person_who_lies": {
+  "target": "fr",
+  "sense_id": 7118,
+  "lemma": "menteur",
+  "sense_key": "person_who_lies",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a person who tells lies",
+  "definition": "personne qui dit volontairement des choses fausses",
+  "example": "Personne ne croit ce menteur dans notre village.",
+  "natives": {
+   "en": [
+    "liar"
+   ],
+   "tr": [
+    "yalancı"
+   ],
+   "de": [
+    "Lügner"
+   ],
+   "es": [
+    "mentiroso"
+   ]
+  },
+  "other_senses": [
+   "describing_tells_lies — describing someone who tells lies"
+  ]
+ },
+ "fr/visible:able_to_be_seen": {
+  "target": "fr",
+  "sense_id": 11935,
+  "lemma": "visible",
+  "sense_key": "able_to_be_seen",
+  "pos": "adjective",
+  "cefr": "B1",
+  "gloss_en": "that can be seen; not hidden",
+  "definition": "que les yeux peuvent distinguer, car rien ne le cache",
+  "example": "Depuis la route, le château est visible malgré le brouillard.",
+  "natives": {
+   "en": [
+    "visible"
+   ],
+   "tr": [
+    "görünür",
+    "görülebilir"
+   ],
+   "de": [
+    "sichtbar"
+   ],
+   "es": [
+    "visible"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/fouille:archaeological_excavation": {
+  "target": "fr",
+  "sense_id": 5113,
+  "lemma": "fouille",
+  "sense_key": "archaeological_excavation",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "the digging of a site to uncover archaeological remains",
+  "definition": "travail de recherche dans le sol pour trouver des objets anciens",
+  "example": "Les archéologues ont découvert des poteries lors de la fouille du site.",
+  "natives": {
+   "en": [
+    "excavation",
+    "dig"
+   ],
+   "tr": [
+    "kazı"
+   ],
+   "de": [
+    "Ausgrabung"
+   ],
+   "es": [
+    "excavación"
+   ]
+  },
+  "other_senses": [
+   "search_inspection — a search of a person or place for hidden items"
+  ]
+ },
+ "fr/organiser:put_in_order": {
+  "target": "fr",
+  "sense_id": 7923,
+  "lemma": "organiser",
+  "sense_key": "put_in_order",
+  "pos": "verb",
+  "cefr": "A2",
+  "gloss_en": "to arrange things in a neat or logical order",
+  "definition": "mettre des choses dans un ordre logique et clair",
+  "example": "Elle aime organiser ses livres par couleur sur l'étagère.",
+  "natives": {
+   "en": [
+    "to organize",
+    "to arrange",
+    "to sort"
+   ],
+   "tr": [
+    "düzenlemek",
+    "sıralamak"
+   ],
+   "de": [
+    "ordnen",
+    "sortieren"
+   ],
+   "es": [
+    "ordenar",
+    "organizar"
+   ]
+  },
+  "other_senses": [
+   "arrange_plan — to plan and arrange an event or activity"
+  ]
+ },
+ "fr/généraliste:general_practitioner": {
+  "target": "fr",
+  "sense_id": 5580,
+  "lemma": "généraliste",
+  "sense_key": "general_practitioner",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "a doctor who treats a wide range of common health problems",
+  "definition": "médecin qui soigne les problèmes de santé courants et peut orienter vers un spécialiste",
+  "example": "J’ai pris rendez-vous chez le généraliste pour ma toux.",
+  "natives": {
+   "en": [
+    "general practitioner",
+    "GP",
+    "family doctor"
+   ],
+   "tr": [
+    "pratisyen hekim",
+    "pratisyen",
+    "aile hekimi"
+   ],
+   "de": [
+    "Hausarzt",
+    "Allgemeinmediziner"
+   ],
+   "es": [
+    "médico de cabecera",
+    "médico general"
+   ]
+  },
+  "other_senses": [
+   "generalist — covering or concerned with many areas rather than one specialty"
+  ]
+ },
+ "fr/foulard:scarf_neckwear": {
+  "target": "fr",
+  "sense_id": 5092,
+  "lemma": "foulard",
+  "sense_key": "scarf_neckwear",
+  "pos": "noun",
+  "cefr": "A2",
+  "gloss_en": "a piece of cloth worn around the neck or head",
+  "definition": "morceau de tissu qu'on porte autour du cou ou sur la tête",
+  "example": "Elle noue un foulard en soie autour de son cou.",
+  "natives": {
+   "en": [
+    "scarf",
+    "headscarf"
+   ],
+   "tr": [
+    "fular",
+    "atkı",
+    "eşarp"
+   ],
+   "de": [
+    "Schal"
+   ],
+   "es": [
+    "pañuelo",
+    "bufanda"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/espéranto:esperanto_language": {
+  "target": "fr",
+  "sense_id": 4482,
+  "lemma": "espéranto",
+  "sense_key": "esperanto_language",
+  "pos": "noun",
+  "cefr": "B1",
+  "gloss_en": "an internationally used constructed language created to be easy to learn",
+  "definition": "langue inventée pour faciliter les échanges entre personnes de pays différents",
+  "example": "Elle apprend l’espéranto avec des amis de plusieurs pays.",
+  "natives": {
+   "en": [
+    "Esperanto"
+   ],
+   "tr": [
+    "Esperanto"
+   ],
+   "de": [
+    "Esperanto"
+   ],
+   "es": [
+    "esperanto"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/jeudi:day_thursday": {
+  "target": "fr",
+  "sense_id": 6402,
+  "lemma": "jeudi",
+  "sense_key": "day_thursday",
+  "pos": "noun",
+  "cefr": "A1",
+  "gloss_en": "the day of the week between Wednesday and Friday",
+  "definition": "jour de la semaine entre mercredi et vendredi",
+  "example": "Nous sommes jeudi ; demain, vendredi, nous partirons en vacances.",
+  "natives": {
+   "en": [
+    "Thursday"
+   ],
+   "tr": [
+    "perşembe"
+   ],
+   "de": [
+    "Donnerstag"
+   ],
+   "es": [
+    "jueves"
+   ]
+  },
+  "other_senses": []
+ },
+ "fr/carcasse:animal_carcass": {
+  "target": "fr",
+  "sense_id": 1922,
+  "lemma": "carcasse",
+  "sense_key": "animal_carcass",
+  "pos": "noun",
+  "cefr": "C1",
+  "gloss_en": "the body or bony remains of a dead animal",
+  "definition": "corps sans vie d'un animal, souvent réduit à ses os",
+  "example": "Les vautours tournaient au-dessus de la carcasse du cerf.",
+  "natives": {
+   "en": [
+    "carcass"
+   ],
+   "tr": [
+    "leş"
+   ],
+   "de": [
+    "Kadaver",
+    "Tierkadaver",
+    "Aas"
+   ],
+   "es": [
+    "cadáver",
+    "carroña"
+   ]
+  },
+  "other_senses": [
+   "structural_frame — the rigid supporting frame or outer shell of a structure or machine"
+  ]
+ }
+}

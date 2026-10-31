@@ -1,0 +1,9 @@
+{
+ "207:fr":[{"severity":"minor","type":"automatic_length_rejection","note":"Definition accurately teaches taking control/possession but is 16 words under the counter; limit is 15."}],
+ "213:de":[{"severity":"minor","type":"automatic_equivalent_matching_false_positive","note":"Trat die Rechte ... mit Füßen is the correct split past-tense use of mit Füßen treten. Matcher rejects this valid reordered inflection."}],
+ "226:de":[{"severity":"minor","type":"automatic_answer_family_rejection","note":"Hängen explains the hanging relationship and is also a listed alternative. Meaning is correct; the current primary-family rule rejects its shared stem with aufhängen. Rewrite for compatibility or review the overlapping rule before import."}],
+ "241:de":[{"severity":"minor","type":"definition_word_choice","note":"Elephants are more naturally described with großen Ohren rather than langen Ohren. Trunk and species meaning are otherwise clear."}],
+ "257:fr":[{"severity":"minor","type":"automatic_answer_family_rejection","note":"Épaule accurately names the body part protected by an épaulière. Existing family checker rejects it; not a false-meaning claim. A definition referring to the arm/torso junction avoids the trigger."}],
+ "287:tr":[{"severity":"minor","type":"example_naturalness","note":"Farklı bölgelerin bölgesel yemekleri is redundant. Şenlikte bölgesel yemekleri tattık is simpler and natural."}],
+ "296:tr":[{"severity":"minor","type":"definition_word_choice","note":"Tek bir fırsatta gerçekleşen is a strained rendering of on one occasion. Yalnızca bir defa would teach the intended frequency more clearly."}]
+}

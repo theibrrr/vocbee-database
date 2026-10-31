@@ -214,6 +214,7 @@ pair: [deepseek, openai]              # çiftli doğrulamadaki A ve B
 merge_role: openai                    # belirsiz sense birleştirmede tek çağrı
 
 prompts:                              # prompt sürümleri (prompts/<ad>.<sürüm>.md)
+  final_verification: v3              # karar 104: anlam/olgu denetimi, sonra editoryal filtre; kör pilot
   senses_propose: v5                  # v5: çeviri parmak izi tr/de/es/fr, 2 anlamlı örnek
   senses_merge: v2
   senses_vote: v4                     # v4: ikincil anlamlarda sıkı keep, phrasal/niş örnekleri
@@ -225,7 +226,7 @@ prompts:                              # prompt sürümleri (prompts/<ad>.<sürü
   content_audit: v3
   content_arbiter: v3                 # v3: otomatik kontrol hatalarını mutlaka düzeltir, anlamı değiştirmez
   content_review: v2                  # karar 73: son içerik incelemesi, sadece sorun listesi; v2 (karar 75): yalnızca anlam sorunları
-  native_content: v3                  # karar 90, 92, 93: ana dilde tanım + örnek (Azure, partili); kontroller wabeely/native.py; v1 = pilot, v2 çalışmadı
+  native_content: v7                  # karar 111: kendi çıktısında açık kalite şüphesi; yalnız pilot, full onayı yok
 
 llm:
   max_retries: 5

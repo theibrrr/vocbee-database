@@ -1,0 +1,5 @@
+{
+ "159:de":[{"severity":"error","type":"example_case_inflection","note":"Mit einem Konsonant has an incorrect dative form. The weak masculine noun requires mit einem Konsonanten. Meaning is clear but the actual example grammar needs correction."}],
+ "185:de":[{"severity":"minor","type":"definition_circularity","note":"Erlangung defined through das Erlangen is near-circular and exposes the same obvious stem. Das Bekommen/Erreichen... would explain it more independently. Not a false-meaning claim."}],
+ "187:es":[{"severity":"minor","type":"example_naturalness","note":"El espejo tiene un óvalo perfecto is less natural/precise for its shape than El espejo tiene la forma de un óvalo perfecto or El contorno del espejo forma un óvalo perfecto."}]
+}

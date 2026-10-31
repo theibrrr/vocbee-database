@@ -1,0 +1,21 @@
+{
+ "52:tr":[{"severity":"minor","type":"target_scene_similarity","note":"Resting an elbow on the armrest while reading is close to target resting a hand on the armrest; a new purpose is added, so retain as a lower-confidence freshness note."}],
+ "53:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Program stores measurement results in memory as an array, still adapting source data stored as an array."}],
+ "53:es":[{"severity":"scene","type":"target_scene_reuse","note":"Program stores colours in a fixed-size array; the underlying storage event remains the target's data-in-array event."}],
+ "53:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Software arranges marks in a two-dimensional array, still a close adaptation of the target storage scene."}],
+ "64:de":[{"severity":"minor","type":"target_scene_similarity","note":"Dog waiting at the front door for food retains the target front-door anchor but changes the event/purpose; not a meaning error."}],
+ "67:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Called electrician because a socket smoked closely adapts calling electrician because lights stopped; same emergency-call frame with fault substitution."}],
+ "71:fr":[{"severity":"error","type":"sense_drift","note":"Definition describes the complete set of available capabilities, but adding une fonctionnalité de recherche vocale illustrates one individual feature, not the selected collective functionality sense."}],
+ "84:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Secretly preparing mother's birthday surprise retains the target surprise-party planning scene."}],
+ "84:de":[{"severity":"scene","type":"target_scene_reuse","note":"Secretly planning a colleague's farewell party repeats the target secret surprise-party planning setup."}],
+ "84:es":[{"severity":"scene","type":"target_scene_reuse","note":"Secretly preparing a party for mother repeats the target surprise-party planning scene."}],
+ "88:tr":[{"severity":"minor","type":"prompt_word_family_compliance","note":"Tuz in the definition is an obvious family member of tuzlu. Meaning remains correct and the answer is not literally repeated; keep this stricter prompt issue separate from semantic defects."}],
+ "88:es":[{"severity":"minor","type":"prompt_word_family_compliance","note":"Sal in the definition is an obvious family member of salado. Correct meaning; only stricter prompt-family compliance, not a literal answer repetition."}],
+ "91:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Snapping a magnetic box shut closely reuses the target lid/box closure event without a separate situation."}],
+ "91:es":[{"severity":"scene","type":"target_scene_reuse","note":"Closes a drawer before leaving instead of closing a lid before leaving; container substitution retains the target event."}],
+ "96:tr":[{"severity":"scene","type":"target_scene_reuse","note":"Honest while admitting a mistake directly adapts target truthful about her mistake and apologized."}],
+ "96:es":[{"severity":"scene","type":"target_scene_reuse","note":"Sincere about her error and explaining it retains the target own-mistake admission scene."}],
+ "96:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Honest while explaining his omission closely adapts being truthful about a mistake."}],
+ "97:es":[{"severity":"minor","type":"target_scene_similarity","note":"Packing clean underpants for training rather than for a trip retains the packing-clothes frame but changes the purpose; lower-confidence freshness note."}],
+ "100:es":[{"severity":"minor","type":"example_plausibility","note":"Leaving the blanket in the sun to warm the bed omits the intermediate use of the warm blanket; warming the blanket itself or placing it on the bed would be clearer."}]
+}

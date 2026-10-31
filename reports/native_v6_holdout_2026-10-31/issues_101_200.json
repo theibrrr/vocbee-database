@@ -1,0 +1,15 @@
+{
+ "103:fr":[{"severity":"error","type":"wrong_example_missing_equivalent","note":"Achievable received an unrelated captain-promotion sentence with no atteignable/réalisable. form_used is absent from the sentence; cloze cannot render. Exact sentence also occurs under elevation, suggesting a cross-entry mix-up in the response. Replace with Cette cible est atteignable avec un peu de travail."}],
+ "106:fr":[{"severity":"error","type":"example_agreement","note":"Son lourde armure has incorrect possessive agreement before lourde. Use sa lourde armure; son armure without the adjective would be grammatical."}],
+ "108:es":[{"severity":"minor","type":"automatic_language_false_positive","note":"Mientras caminaba a casa, empezó a llover and its definition are Spanish, not English."}],
+ "111:fr":[{"severity":"minor","type":"automatic_length_rejection","note":"Correct natural sentence has 13 words under the counter; shorten to the 12-word limit."}],
+ "115:fr":[{"severity":"minor","type":"automatic_language_false_positive","note":"The definition and example are French, not Spanish. Permission sense is clear."}],
+ "138:tr":[{"severity":"minor","type":"example_naturalness","note":"Her oda ayrı bir varlık sayılıyor is abstract and less idiomatic than choosing a clearer independent entity, e.g. two companies. Not a false-meaning claim."}],
+ "149:tr":[{"severity":"minor","type":"automatic_equivalent_matching_false_positive","note":"Aklımdan çıkmıyor is the correct person-inflected use of aklından çıkmamak. The matcher rejects it; the sentence itself is natural and correct."}],
+ "165:fr":[{"severity":"minor","type":"automatic_length_rejection","note":"Natural coherent example has 13 words under the tool; shorten by one word."}],
+ "170:tr":[{"severity":"error","type":"unnatural_primary_and_example","note":"Büyüyerek sığmamak is itself a strained listed equivalent; Kızım kışlık montuna artık büyüyerek sığmıyor mechanically inserts it. Natural Turkish: Kızım büyüdüğü için artık kışlık montuna sığmıyor, or Montu kızıma artık küçük geliyor. Fix equivalent/source constraint as well as the example; do not pretend this is only prompt failure."}],
+ "170:de":[{"severity":"minor","type":"automatic_formatting_rejection","note":"Größer werden, sodass etwas nicht mehr passt is a valid infinitive phrase with a subordinate clause. Final-word rule rejects it, not wrong meaning."}],
+ "170:es":[{"severity":"minor","type":"automatic_equivalent_matching_false_positive","note":"El abrigo le quedó pequeño is the correct use of quedarle pequeño. Matcher does not accept the clitic position; content is correct."}],
+ "178:de":[{"severity":"minor","type":"automatic_formatting_rejection","note":"Einen Behälter so sichern, dass nichts hinein- oder hinausgelangt is a valid infinitive definition. Final subordinate finite verb triggers the template rule."}],
+ "183:de":[{"severity":"minor","type":"unflagged_alternative","note":"Uses listed alternative Weltall instead of primary Weltraum without flagging. Meaning and sentence are correct; prompt adherence only."}]
+}

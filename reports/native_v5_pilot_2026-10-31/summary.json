@@ -1,0 +1,161 @@
+{
+  "model": "luna",
+  "effort": "medium",
+  "tier": "flex",
+  "prompt": "v5",
+  "items": 250,
+  "native_pairs": 1000,
+  "reviewed": 1000,
+  "cost_usd": 0.04323255,
+  "successful_calls": 30,
+  "service_tiers": {
+    "flex": 30
+  },
+  "content_filter_events": 0,
+  "retried_records": 59,
+  "final_automatic_failures": 1,
+  "flags": 0,
+  "verdicts": {
+    "needs_revision": 48,
+    "ok": 926,
+    "minor": 26
+  },
+  "issue_counts": {
+    "scene": 41,
+    "minor": 27,
+    "error": 3,
+    "cloze": 4
+  },
+  "comparison": {
+    "error": {
+      "v4": 7,
+      "v5": 3,
+      "resolved": [
+        "de/begehren:desire_want#tr",
+        "de/mäßig:moderate#fr",
+        "de/solange:as_long_as#en",
+        "en/blood:red_fluid#de",
+        "es/butaca:theater_seat#fr",
+        "tr/yamanmak:cling_to#en"
+      ],
+      "persisted": [
+        "fr/étroitement:closely_connection#tr"
+      ],
+      "new": [
+        "en/functionality:available_features#fr",
+        "tr/men etmek:forbid#fr"
+      ]
+    },
+    "cloze": {
+      "v4": 10,
+      "v5": 4,
+      "resolved": [
+        "de/eineinhalb:one_and_a_half#en",
+        "de/eineinhalb:one_and_a_half#es",
+        "de/eineinhalb:one_and_a_half#fr",
+        "de/eineinhalb:one_and_a_half#tr",
+        "tr/turuncu:orange_color#de",
+        "tr/turuncu:orange_color#fr"
+      ],
+      "persisted": [
+        "es/ayer:the_day_before#de",
+        "es/ayer:the_day_before#en",
+        "es/ayer:the_day_before#fr",
+        "es/ayer:the_day_before#tr"
+      ],
+      "new": []
+    },
+    "scene": {
+      "v4": 45,
+      "v5": 41,
+      "resolved": [
+        "de/Stützpunkt:military_base#fr",
+        "de/Stützpunkt:military_base#tr",
+        "en/beyond:more_than#fr",
+        "en/beyond:more_than#tr",
+        "en/canon:authoritative_works#de",
+        "en/canon:authoritative_works#es",
+        "en/canon:authoritative_works#fr",
+        "en/canon:authoritative_works#tr",
+        "en/functionality:available_features#tr",
+        "en/influenza:influenza_illness#tr",
+        "en/psychologist:mental_health_professional#tr",
+        "es/balanza:weighing_scale#tr",
+        "es/campus:university_grounds#tr",
+        "es/conveniencia:convenience#de",
+        "es/conveniencia:convenience#en",
+        "es/conveniencia:convenience#tr",
+        "es/curry:curry_powder#en",
+        "es/diputado:elected_representative#tr",
+        "es/escaso:insufficient_lacking#en",
+        "es/escaso:insufficient_lacking#tr",
+        "es/esquema:summary_outline#en",
+        "es/rendimiento:yield_return#tr",
+        "fr/adonner:devote_oneself#de",
+        "fr/cabinet:government_ministers#de",
+        "fr/espéranto:esperanto_language#tr",
+        "fr/rappeler:recall_remember#de",
+        "fr/remonter:wind_watch_clock#de",
+        "tr/on iki:number_twelve#de",
+        "tr/on iki:number_twelve#en",
+        "tr/on iki:number_twelve#es",
+        "tr/on iki:number_twelve#fr",
+        "tr/siper:protective_barrier#en",
+        "tr/siper:protective_barrier#es",
+        "tr/trans:trance_state#en",
+        "tr/trans:trance_state#es",
+        "tr/trans:trance_state#fr",
+        "tr/şikayet etmek:complain#en"
+      ],
+      "persisted": [
+        "en/array:ordered_collection#es",
+        "en/array:ordered_collection#fr",
+        "en/array:ordered_collection#tr",
+        "es/conveniencia:convenience#fr",
+        "fr/consonne:consonant_sound#es",
+        "tr/çıkmaz:dead_end#de",
+        "tr/çıkmaz:dead_end#es",
+        "tr/çıkmaz:dead_end#fr"
+      ],
+      "new": [
+        "de/Angel:fishing_rod#en",
+        "de/Topf:flowerpot#tr",
+        "de/abweisen:reject_refuse#tr",
+        "en/electrician:electrical_worker#tr",
+        "en/privately:in_secret#de",
+        "en/privately:in_secret#es",
+        "en/privately:in_secret#tr",
+        "en/snap:close_with_click#es",
+        "en/snap:close_with_click#tr",
+        "en/truthful:honest#es",
+        "en/truthful:honest#fr",
+        "en/truthful:honest#tr",
+        "fr/attacher:fasten_attach#tr",
+        "fr/bouche:body_part_mouth#de",
+        "fr/bouche:body_part_mouth#es",
+        "fr/bouche:body_part_mouth#tr",
+        "fr/châtiment:punishment_penalty#tr",
+        "fr/licencié:laid_off_employee#de",
+        "fr/licencié:laid_off_employee#en",
+        "fr/licencié:laid_off_employee#tr",
+        "fr/visible:able_to_be_seen#en",
+        "tr/ceket:jacket_clothing#es",
+        "tr/gıcık:annoying#de",
+        "tr/gıcık:annoying#en",
+        "tr/hâlâ:still_yet#fr",
+        "tr/karakter:letter_number_other#en",
+        "tr/karakter:letter_number_other#es",
+        "tr/kasa:cash_register#fr",
+        "tr/kilise:christian_religious_institution#de",
+        "tr/kilise:christian_religious_institution#en",
+        "tr/kilise:christian_religious_institution#es",
+        "tr/kilise:christian_religious_institution#fr",
+        "tr/kontrolör:inspector_checker#fr"
+      ]
+    }
+  },
+  "full_run_started": false,
+  "pipeline_import": false,
+  "source_unchanged": true,
+  "method": "All1000 pairs manually read with source, full native texts and actual cloze output. Same paired development sample, not independent or population error-rate evidence."
+}

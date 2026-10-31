@@ -1,0 +1,8 @@
+{"record": "de/unbeeindruckt:not_impressed#tr", "proposed_fields": {"definition": "bir şey karşısında hayranlık veya ilgi göstermeyen", "example": "Teklif karşısında etkilenmemiş görünüyordu.", "form_used": "etkilenmemiş"}, "checks": [], "applied": false}
+{"record": "en/achievable:possible_to_do#fr", "proposed_fields": {"example": "Cet objectif est atteignable avec un peu de travail.", "form_used": "atteignable"}, "checks": [], "applied": false}
+{"record": "en/armor:protective_covering#fr", "proposed_fields": {"example": "Le chevalier a revêtu sa lourde armure avant la bataille."}, "checks": [], "applied": false}
+{"record": "fr/allergique:allergic_reaction#tr", "proposed_fields": {"definition": "vücudu bazı maddelere olumsuz tepki veren"}, "checks": [], "applied": false}
+{"record": "fr/coucher:set_sun#tr", "proposed_fields": {"definition": "ufkun altına inerek görünmez olmak"}, "checks": [], "applied": false}
+{"record": "tr/amortisör:vehicle_shock_absorber#es", "proposed_fields": {"example": "Los amortiguadores suavizan los golpes en caminos irregulares."}, "checks": [], "applied": false}
+{"record": "tr/önde:in_front#de", "proposed_fields": {"definition": "an der Spitze oder vor anderen Personen oder Dingen"}, "checks": [], "applied": false}
+{"record": "en/outgrow:become_too_big#tr", "proposed_example": "Kızım büyüdüğü için artık kışlık montuna sığmıyor.", "needs_equivalent_review": true, "note": "The stored primary büyüyerek sığmamak forces unnatural phrasing. Choose a natural equivalent/frame before checking form_used and importing.", "applied": false}

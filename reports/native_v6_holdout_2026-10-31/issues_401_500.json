@@ -1,0 +1,9 @@
+{
+ "401:es":[{"severity":"error","type":"mixed_language_example","note":"Los amortiguadores machen die Fahrt auf unebenen Wegen angenehmer begins in Spanish then switches to German. Checker did not flag it. Rewrite fully in Spanish, e.g. Los amortiguadores suavizan los golpes en caminos irregulares."}],
+ "429:de":[{"severity":"minor","type":"automatic_formatting_rejection","note":"Etwas so weiterleiten, dass es eine Person oder einen Ort erreicht is a valid infinitive phrase with a subordinate clause; the final-word checker rejects it."}],
+ "474:en":[{"severity":"minor","type":"example_informativeness","note":"Example repeats the definition's genetic-material-to-egg proposition almost verbatim. Correct, but a concrete use could add context; not a meaning error."}],
+ "474:de":[{"severity":"minor","type":"example_informativeness","note":"Correct example repeats the definition's fertilization proposition. Optional extra context only; not wrong meaning."}],
+ "474:es":[{"severity":"minor","type":"example_informativeness","note":"Correct example repeats the definition's fertilization proposition. A concrete context would add information; not wrong meaning."}],
+ "474:fr":[{"severity":"minor","type":"example_informativeness","note":"Correct example repeats the definition's fertilization proposition. Optional contextual improvement, not wrong meaning."}],
+ "498:de":[{"severity":"error","type":"wrong_definition","note":"An einer Stelle, die anderen am nächsten liegt means nearest to others, not ahead/in front. Example race leader is correct. Replace definition with an der Spitze oder vor anderen Personen oder Dingen."}]
+}

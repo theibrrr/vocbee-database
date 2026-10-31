@@ -1,0 +1,15 @@
+{
+ "18:tr":[{"severity":"minor","type":"definition_naturalness","note":"Geri ödemesi gereken parası bulunan kişi is awkward and can suggest possession; borcu bulunan kişi would be clearer, though repayment still conveys the intended sense."}],
+ "19:fr":[{"severity":"minor","type":"example_naturalness","note":"Avec confiance en soi, elle... is stiff; a sentence with elle a confiance en elle would be more idiomatic while retaining the equivalent."}],
+ "20:tr":[{"severity":"scene","type":"target_scene_reuse","note":"The native example again returns to the military base after duty, closely adapting the target convoy's return after a long journey."}],
+ "20:fr":[{"severity":"scene","type":"target_scene_reuse","note":"Soldiers return to the base after patrol; this closely adapts the target convoy's return after a long journey."}],
+ "31:tr":[{"severity":"error","type":"example_grammar","note":"Kendi işini kurmaya arzu duyuyordu has incorrect complementation; kurma arzusu duyuyordu or kurmayı arzuluyordu is natural."}],
+ "35:en":[{"severity":"cloze","type":"unconstrained_number","note":"Add ____ cups of milk has no clue that fixes one and a half; almost any recipe quantity fits."}],
+ "35:tr":[{"severity":"cloze","type":"unconstrained_number","note":"Tarife ____ su bardağı süt ekle gives no constraint for bir buçuk."}],
+ "35:es":[{"severity":"cloze","type":"unconstrained_number","note":"Buying three metres does not determine how many are needed; uno y medio is not recoverable from context."}],
+ "35:fr":[{"severity":"cloze","type":"unconstrained_number","note":"Needing two metres does not determine how many are already owned; un et demi is arbitrary."}],
+ "39:tr":[{"severity":"minor","type":"example_naturalness","note":"İyi huylu davranıyor is a strained collocation; iyi huylu köpeğimiz ... sakin kalıyor would be natural."}],
+ "41:fr":[{"severity":"error","type":"wrong_language_word","note":"Pendant toute la tarde contains Spanish tarde; French requires après-midi or soirée as appropriate."}],
+ "46:en":[{"severity":"error","type":"sense_drift","note":"As long as you return it tonight expresses a condition, not temporal during-the-time-that/while, the selected solange sense."}],
+ "49:es":[{"severity":"minor","type":"definition_grammar","note":"Dar u conseguir uses the wrong conjunction form; u is used before an o sound, whereas conseguir requires o."}]
+}
