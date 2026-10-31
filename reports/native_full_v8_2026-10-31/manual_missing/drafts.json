@@ -1,0 +1,4898 @@
+{
+ "de/missachten:disregard_ignore#en": {
+  "lang": "en",
+  "definition": "to pay no attention to something or deliberately fail to follow it",
+  "example": "Drivers must not ignore the warning signs.",
+  "form_used": "ignore",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missachten:disregard_ignore#tr": {
+  "lang": "tr",
+  "definition": "bir şeyi önemsemeyip ona göre davranmamak",
+  "example": "Uyarıyı dikkate almayan sürücüler tehlike yaratır.",
+  "form_used": "dikkate almayan",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missachten:disregard_ignore#es": {
+  "lang": "es",
+  "definition": "desatender algo o no cumplir lo que se indica",
+  "example": "No debes ignorar las señales de advertencia.",
+  "form_used": "ignorar",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missachten:disregard_ignore#fr": {
+  "lang": "fr",
+  "definition": "refuser volontairement de respecter une consigne ou un avertissement",
+  "example": "Il ne faut pas ignorer les panneaux d'avertissement.",
+  "form_used": "ignorer",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:abuse_misuse#en": {
+  "lang": "en",
+  "definition": "to use something in a harmful or dishonest way",
+  "example": "He abused his power at work.",
+  "form_used": "abused",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:abuse_misuse#tr": {
+  "lang": "tr",
+  "definition": "bir şeyi zararlı ya da yanlış bir amaç için kullanmak",
+  "example": "Yetkisini iş yerinde kötüye kullandı.",
+  "form_used": "kötüye kullandı",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:abuse_misuse#es": {
+  "lang": "es",
+  "definition": "usar algo de forma indebida o con un fin dañino",
+  "example": "No debes abusar de tu autoridad en el trabajo.",
+  "form_used": "abusar",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:abuse_misuse#fr": {
+  "lang": "fr",
+  "definition": "utiliser quelque chose de manière nuisible ou pour un mauvais but",
+  "example": "Il a abusé de son pouvoir au travail.",
+  "form_used": "abusé",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:sexually_abuse#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:sexually_abuse#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:sexually_abuse#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missbrauchen:sexually_abuse#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missen:lack_be_without#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missen:lack_be_without#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missen:lack_be_without#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missen:lack_be_without#fr": {
+  "lang": "fr",
+  "definition": "continuer sans une personne ou une chose",
+  "example": "Je ne peux pas me passer de mon téléphone en voyage.",
+  "form_used": "me passer de",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missfallen:displease#en": {
+  "lang": "en",
+  "definition": "to cause someone to feel annoyed or uncomfortable",
+  "example": "His rude comments displease me during every meeting.",
+  "form_used": "displease",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missfallen:displease#tr": {
+  "lang": "tr",
+  "definition": "bir kişide öfke ya da rahatsızlık duygusu oluşturmak",
+  "example": "Bu kaba sözler hiç hoşuma gitmedi.",
+  "form_used": "hoşuma gitmedi",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missfallen:displease#es": {
+  "lang": "es",
+  "definition": "causar a alguien enfado o incomodidad",
+  "example": "Me disgustan sus comentarios durante las reuniones.",
+  "form_used": "disgustan",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missfallen:displease#fr": {
+  "lang": "fr",
+  "definition": "provoquer chez quelqu'un de l'irritation ou du malaise",
+  "example": "Ses remarques désobligeantes me déplaisent beaucoup.",
+  "form_used": "déplaisent",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misslingen:fail_go_wrong#en": {
+  "lang": "en",
+  "definition": "to not achieve the result that was hoped for",
+  "example": "The cake failed completely despite my careful planning.",
+  "form_used": "failed",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misslingen:fail_go_wrong#tr": {
+  "lang": "tr",
+  "definition": "istenen sonuca ulaşamamak ve kötü sonuçlanmak",
+  "example": "Yeni kek yapma denemem tamamen başarısız oldu.",
+  "form_used": "başarısız oldu",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misslingen:fail_go_wrong#es": {
+  "lang": "es",
+  "definition": "acabar con un resultado negativo y no lograr lo esperado",
+  "example": "El pastel salió mal, aunque seguí la receta.",
+  "form_used": "salió mal",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misslingen:fail_go_wrong#fr": {
+  "lang": "fr",
+  "definition": "échouer et produire un résultat qui ne convient pas",
+  "example": "J'ai raté le gâteau malgré mes efforts.",
+  "form_used": "raté",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misstrauisch:distrustful_suspicious#en": {
+  "lang": "en",
+  "definition": "not willing to trust someone because you doubt their honesty",
+  "example": "The suspicious new colleague checks every bill twice.",
+  "form_used": "suspicious",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misstrauisch:distrustful_suspicious#tr": {
+  "lang": "tr",
+  "definition": "insanların doğru söylediğine kolayca inanmayan",
+  "example": "Yeni çalışan her faturayı iki kez kontrol ediyor; çok şüpheci.",
+  "form_used": "şüpheci",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misstrauisch:distrustful_suspicious#es": {
+  "lang": "es",
+  "definition": "que no cree fácilmente en la honestidad de los demás",
+  "example": "El nuevo compañero es desconfiado y revisa cada factura.",
+  "form_used": "desconfiado",
+  "flag": "",
+  "reason": ""
+ },
+ "de/misstrauisch:distrustful_suspicious#fr": {
+  "lang": "fr",
+  "definition": "qui doute facilement de l'honnêteté des autres",
+  "example": "Le nouveau collègue est méfiant et vérifie chaque facture.",
+  "form_used": "méfiant",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missverstehen:misunderstand#en": {
+  "lang": "en",
+  "definition": "to understand something in a way that is not correct",
+  "example": "I misunderstood your short message and took the wrong train.",
+  "form_used": "misunderstood",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missverstehen:misunderstand#tr": {
+  "lang": "tr",
+  "definition": "bir sözün anlamını doğru kavrayamamak",
+  "example": "Kısa mesajını yanlış anladım, hemen seni aradım.",
+  "form_used": "yanlış anladım",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missverstehen:misunderstand#es": {
+  "lang": "es",
+  "definition": "comprender algo de una manera que no es correcta",
+  "example": "Malinterpreté su mensaje y respondí demasiado rápido.",
+  "form_used": "Malinterpreté",
+  "flag": "",
+  "reason": ""
+ },
+ "de/missverstehen:misunderstand#fr": {
+  "lang": "fr",
+  "definition": "donner un sens incorrect à ce qu'on entend ou lit",
+  "example": "J'ai mal compris ton message et j'ai répondu trop vite.",
+  "form_used": "mal compris",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:also_too#en": {
+  "lang": "en",
+  "definition": "used to show that someone or something is included as well",
+  "example": "I'm coming too, so save me a seat.",
+  "form_used": "too",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:also_too#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:also_too#es": {
+  "lang": "es",
+  "definition": "indica que alguien o algo se incluye igualmente",
+  "example": "Yo también voy a la fiesta esta noche.",
+  "form_used": "también",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:also_too#fr": {
+  "lang": "fr",
+  "definition": "indique qu'une personne ou une chose est également incluse",
+  "example": "Je viens aussi à la fête ce soir.",
+  "form_used": "aussi",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:together_with#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:together_with#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:together_with#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/mit:together_with#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schimpfen:swear_curse#en": {
+  "lang": "en",
+  "definition": "to use rude or offensive words when angry or upset",
+  "example": "He swore loudly when he dropped the heavy box.",
+  "form_used": "swore",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schimpfen:swear_curse#tr": {
+  "lang": "tr",
+  "definition": "öfke veya şaşkınlıkla kaba ve aşağılayıcı sözler söylemek",
+  "example": "Ayağını çarpınca yüksek sesle küfretti.",
+  "form_used": "küfretti",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schimpfen:swear_curse#es": {
+  "lang": "es",
+  "definition": "decir palabras vulgares o insultantes cuando se está enfadado",
+  "example": "El hombre maldijo en voz alta al golpearse el pie.",
+  "form_used": "maldijo",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schimpfen:swear_curse#fr": {
+  "lang": "fr",
+  "definition": "dire des mots grossiers ou insultants sous l'effet de la colère",
+  "example": "Il a juré très fort en se cognant le pied.",
+  "form_used": "juré",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlachten:slaughter_animals#en": {
+  "lang": "en",
+  "definition": "to kill an animal so its meat can be eaten",
+  "example": "They slaughtered a pig for the village feast.",
+  "form_used": "slaughtered",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlachten:slaughter_animals#tr": {
+  "lang": "tr",
+  "definition": "hayvanı etini yemek için öldürmek",
+  "example": "Kasap bayram için bir koyun kesti.",
+  "form_used": "kesti",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlachten:slaughter_animals#es": {
+  "lang": "es",
+  "definition": "matar un animal para aprovechar su carne como alimento",
+  "example": "En otoño, el granjero sacrificó un cerdo para vender la carne.",
+  "form_used": "sacrificó",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlachten:slaughter_animals#fr": {
+  "lang": "fr",
+  "definition": "tuer un animal afin que sa viande puisse être consommée",
+  "example": "L'éleveur abat un porc chaque automne pour la ferme.",
+  "form_used": "abat",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlafen:sleep_rest#en": {
+  "lang": "en",
+  "definition": "to rest with your eyes closed and not notice what is around you",
+  "example": "On weekends, I like to sleep until nine.",
+  "form_used": "sleep",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlafen:sleep_rest#tr": {
+  "lang": "tr",
+  "definition": "gözler kapalı ve çevreden habersiz biçimde dinlenmek",
+  "example": "Hafta sonları saat dokuza kadar uyumayı severim.",
+  "form_used": "uyumayı",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlafen:sleep_rest#es": {
+  "lang": "es",
+  "definition": "descansar con los ojos cerrados y sin percibir el entorno",
+  "example": "Los fines de semana me gusta dormir hasta las nueve.",
+  "form_used": "dormir",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlafen:sleep_rest#fr": {
+  "lang": "fr",
+  "definition": "se reposer les yeux fermés sans percevoir ce qui nous entoure",
+  "example": "Le week-end, j'aime dormir jusqu'à neuf heures.",
+  "form_used": "dormir",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlaflos:unable_to_sleep#en": {
+  "lang": "en",
+  "definition": "unable to get any rest during the night",
+  "example": "She had a sleepless night after the difficult conversation.",
+  "form_used": "sleepless",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlaflos:unable_to_sleep#tr": {
+  "lang": "tr",
+  "definition": "gece boyunca dinlenemeyen veya gözünü kapatamayan",
+  "example": "Tüm gece uykusuz kaldı, sabah erkenden yola çıktı.",
+  "form_used": "uykusuz",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlaflos:unable_to_sleep#es": {
+  "lang": "es",
+  "definition": "que no consigue descansar durante la noche",
+  "example": "Me quedé desvelado después de escuchar aquel ruido.",
+  "form_used": "desvelado",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlaflos:unable_to_sleep#fr": {
+  "lang": "fr",
+  "definition": "qui ne parvient pas à trouver le repos pendant la nuit",
+  "example": "Après cette dispute, elle est restée insomniaque toute la nuit.",
+  "form_used": "insomniaque",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagartig:sudden_abrupt#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagartig:sudden_abrupt#tr": {
+  "lang": "tr",
+  "definition": "önceden haber vermeden, çok kısa bir anda gerçekleşen",
+  "example": "Telefon çalınca oda birdenbire sessizleşti.",
+  "form_used": "birdenbire",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagartig:sudden_abrupt#es": {
+  "lang": "es",
+  "definition": "que ocurre en muy poco tiempo y sin aviso previo",
+  "example": "El silencio fue repentino después de la llamada.",
+  "form_used": "repentino",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagartig:sudden_abrupt#fr": {
+  "lang": "fr",
+  "definition": "qui se produit en très peu de temps et sans avertissement",
+  "example": "Après l'appel, le bureau est devenu soudain silencieux.",
+  "form_used": "soudain",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_defeat#en": {
+  "lang": "en",
+  "definition": "to win against an opponent in a game or competition",
+  "example": "Our team beat them by two goals.",
+  "form_used": "beat",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_defeat#tr": {
+  "lang": "tr",
+  "definition": "bir oyun ya da yarışmada rakibinden üstün gelmek",
+  "example": "Takımımız rakibini iki gol farkla yendi.",
+  "form_used": "yendi",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_defeat#es": {
+  "lang": "es",
+  "definition": "ganar a un rival en un juego o una competición",
+  "example": "Nuestro equipo derrotó al rival por dos goles.",
+  "form_used": "derrotó",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_defeat#fr": {
+  "lang": "fr",
+  "definition": "gagner contre un adversaire dans un jeu ou une compétition",
+  "example": "Notre équipe a battu son adversaire de deux buts.",
+  "form_used": "battu",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_heart#en": {
+  "lang": "en",
+  "definition": "to pulse regularly, especially of the heart",
+  "example": "I could feel my heart beat after the climb.",
+  "form_used": "beat",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_heart#tr": {
+  "lang": "tr",
+  "definition": "düzenli aralıklarla kasılıp gevşemek",
+  "example": "Merdivenlerden sonra kalbim hızlı hızlı attı.",
+  "form_used": "attı",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_heart#es": {
+  "lang": "es",
+  "definition": "palpitar de forma regular, especialmente el corazón",
+  "example": "Después de correr, sentí latir mi corazón.",
+  "form_used": "latir",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:beat_heart#fr": {
+  "lang": "fr",
+  "definition": "pulser régulièrement, surtout en parlant du cœur",
+  "example": "Mon cœur battait très vite après la course.",
+  "form_used": "battait",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:hit_strike#en": {
+  "lang": "en",
+  "definition": "to make forceful contact with someone or something",
+  "example": "He hit the ball too far across the field.",
+  "form_used": "hit",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:hit_strike#tr": {
+  "lang": "tr",
+  "definition": "birine ya da bir şeye güç kullanarak temas etmek",
+  "example": "Topa çok sert vurdu ve uzaklara gitti.",
+  "form_used": "vurdu",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:hit_strike#es": {
+  "lang": "es",
+  "definition": "dar un impacto fuerte a alguien o algo",
+  "example": "El jugador golpeó la pelota hacia la otra portería.",
+  "form_used": "golpeó",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlagen:hit_strike#fr": {
+  "lang": "fr",
+  "definition": "toucher quelqu'un ou quelque chose avec force",
+  "example": "Il a frappé le ballon trop loin.",
+  "form_used": "frappé",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlammig:muddy#en": {
+  "lang": "en",
+  "definition": "covered with wet, soft earth",
+  "example": "My shoes got muddy after the heavy rain.",
+  "form_used": "muddy",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlammig:muddy#tr": {
+  "lang": "tr",
+  "definition": "ıslak ve yumuşak toprakla kaplı",
+  "example": "Yağmurdan sonra ayakkabılarım çamurlu oldu.",
+  "form_used": "çamurlu",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlammig:muddy#es": {
+  "lang": "es",
+  "definition": "cubierto de tierra húmeda y blanda",
+  "example": "Mis zapatos quedaron embarrados después de la lluvia.",
+  "form_used": "embarrados",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlammig:muddy#fr": {
+  "lang": "fr",
+  "definition": "couvert de terre humide et molle",
+  "example": "Mes chaussures étaient boueuses après la forte pluie.",
+  "form_used": "boueuses",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlank:slim_thin#en": {
+  "lang": "en",
+  "definition": "having a narrow body shape that many people find attractive",
+  "example": "She looks slim in her new dress.",
+  "form_used": "slim",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlank:slim_thin#tr": {
+  "lang": "tr",
+  "definition": "zarif ve dar bir vücut yapısına sahip",
+  "example": "Bu elbiseyle çok ince görünüyor.",
+  "form_used": "ince",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlank:slim_thin#es": {
+  "lang": "es",
+  "definition": "de figura estrecha que muchas personas consideran atractiva",
+  "example": "Con ese vestido, parece más delgada.",
+  "form_used": "delgada",
+  "flag": "",
+  "reason": ""
+ },
+ "de/schlank:slim_thin#fr": {
+  "lang": "fr",
+  "definition": "qui a une silhouette étroite que beaucoup trouvent belle",
+  "example": "Elle paraît mince dans cette nouvelle robe.",
+  "form_used": "mince",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:contrast#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:contrast#de": {
+  "lang": "de",
+  "definition": "verbindet zwei unterschiedliche oder gegensätzliche Gedanken",
+  "example": "Das Zimmer ist klein, aber es hat eine schöne Aussicht.",
+  "form_used": "aber",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:contrast#es": {
+  "lang": "es",
+  "definition": "se usa para unir dos ideas diferentes u opuestas",
+  "example": "La habitación es pequeña, pero tiene una vista preciosa.",
+  "form_used": "pero",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:contrast#fr": {
+  "lang": "fr",
+  "definition": "sert à relier deux idées différentes ou opposées",
+  "example": "La pièce est petite, mais elle offre une jolie vue.",
+  "form_used": "mais",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:except#tr": {
+  "lang": "tr",
+  "definition": "bir gruptan ya da listeden dışarıda bırakılan şeyi belirtir",
+  "example": "Tom hariç herkes yeni planı kabul etti.",
+  "form_used": "hariç",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:except#de": {
+  "lang": "de",
+  "definition": "zeigt, dass eine Person oder Sache nicht mitgezählt wird",
+  "example": "Alle außer Tom stimmten dem neuen Plan zu.",
+  "form_used": "außer",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:except#es": {
+  "lang": "es",
+  "definition": "indica que alguien o algo queda fuera de un grupo",
+  "example": "Todos excepto Tom aceptaron el nuevo plan.",
+  "form_used": "excepto",
+  "flag": "",
+  "reason": ""
+ },
+ "en/but:except#fr": {
+  "lang": "fr",
+  "definition": "indique qu'une personne ou une chose est exclue d'un groupe",
+  "example": "Tout le monde sauf Tom a accepté le nouveau plan.",
+  "form_used": "sauf",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:meat_seller#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:meat_seller#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:meat_seller#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:meat_seller#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:prepare_meat#tr": {
+  "lang": "tr",
+  "definition": "bir hayvanın etini satış için hazırlamak",
+  "example": "Çiftçi domuzu düzgünce kesip parçaladı.",
+  "form_used": "kesip parçaladı",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:prepare_meat#de": {
+  "lang": "de",
+  "definition": "ein Tier töten und sein Fleisch für den Verkauf vorbereiten",
+  "example": "Der Bauer lernte, ein Schwein richtig zu schlachten.",
+  "form_used": "schlachten",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:prepare_meat#es": {
+  "lang": "es",
+  "definition": "separar el cuerpo de un animal y preparar su carne para venderla",
+  "example": "El granjero aprendió a despiezar bien un cerdo.",
+  "form_used": "despiezar",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butcher:prepare_meat#fr": {
+  "lang": "fr",
+  "definition": "séparer le corps d'un animal en morceaux pour préparer sa viande",
+  "example": "Le fermier a appris à découper correctement un cochon.",
+  "form_used": "découper",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butler:male_servant#tr": {
+  "lang": "tr",
+  "definition": "büyük bir evin düzenini sağlayıp sakinlerine hizmet eden erkek",
+  "example": "Kâhya konuklar bahçeyi konuşurken çay doldurdu.",
+  "form_used": "Kâhya",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butler:male_servant#de": {
+  "lang": "de",
+  "definition": "Mann, der einen großen Haushalt organisiert und die Bewohner bedient",
+  "example": "Der Butler schenkte Tee ein, während die Gäste über den Garten sprachen.",
+  "form_used": "Butler",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butler:male_servant#es": {
+  "lang": "es",
+  "definition": "hombre que organiza una casa grande y atiende a sus habitantes",
+  "example": "El mayordomo sirvió té mientras los invitados hablaban del jardín.",
+  "form_used": "mayordomo",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butler:male_servant#fr": {
+  "lang": "fr",
+  "definition": "homme employé pour organiser une grande maison et servir ses habitants",
+  "example": "Le majordome a servi le thé aux invités.",
+  "form_used": "majordome",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butt:rear_end#tr": {
+  "lang": "tr",
+  "definition": "otururken ağırlığın verildiği vücut bölümü",
+  "example": "Buzda kayıp kıçının üstüne düştü.",
+  "form_used": "kıçının",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butt:rear_end#de": {
+  "lang": "de",
+  "definition": "Körperteil, auf dem man sitzt",
+  "example": "Auf dem Eis rutschte er aus und landete auf dem Hintern.",
+  "form_used": "Hintern",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butt:rear_end#es": {
+  "lang": "es",
+  "definition": "parte del cuerpo sobre la que uno se sienta",
+  "example": "Resbaló en el hielo y cayó sentado sobre el trasero.",
+  "form_used": "trasero",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butt:rear_end#fr": {
+  "lang": "fr",
+  "definition": "partie du corps sur laquelle on s'assoit",
+  "example": "Il a glissé sur la glace et est tombé sur le derrière.",
+  "form_used": "derrière",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:dairy_spread#tr": {
+  "lang": "tr",
+  "definition": "sütten yapılan, ekmeğe sürülen sarı ve yumuşak yiyecek",
+  "example": "Her sabah kızarmış ekmeğine tereyağı sürer.",
+  "form_used": "tereyağı",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:dairy_spread#de": {
+  "lang": "de",
+  "definition": "weiches, gelbes Lebensmittel aus Milch, oft als Brotaufstrich verwendet",
+  "example": "Sie streicht sich jeden Morgen Butter auf den Toast.",
+  "form_used": "Butter",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:dairy_spread#es": {
+  "lang": "es",
+  "definition": "alimento amarillo y suave hecho de leche que suele untarse en el pan",
+  "example": "Ella pone mantequilla en su tostada cada mañana.",
+  "form_used": "mantequilla",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:dairy_spread#fr": {
+  "lang": "fr",
+  "definition": "aliment jaune et mou fait avec du lait, souvent étalé sur du pain",
+  "example": "Elle met du beurre sur ses tartines chaque matin.",
+  "form_used": "beurre",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:spread_butter_food#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:spread_butter_food#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:spread_butter_food#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butter:spread_butter_food#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butterfly:insect#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butterfly:insect#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butterfly:insect#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/butterfly:insect#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecution:prosecuting_authority#tr": {
+  "lang": "tr",
+  "definition": "suçlama yapan hukukçular veya resmi kurum",
+  "example": "Savcılık, sanık aleyhinde yeni kanıtlar sundu.",
+  "form_used": "Savcılık",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecution:prosecuting_authority#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecution:prosecuting_authority#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecution:prosecuting_authority#fr": {
+  "lang": "fr",
+  "definition": "juristes qui cherchent à prouver devant un tribunal qu'une personne a commis un crime",
+  "example": "Le ministère public a présenté de nouvelles preuves contre l'accusé.",
+  "form_used": "ministère public",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecutor:legal_official#tr": {
+  "lang": "tr",
+  "definition": "mahkemede birini suçla itham eden hukuk görevlisi",
+  "example": "Savcı öğleden sonraki duruşmada tanığı sorguladı.",
+  "form_used": "Savcı",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecutor:legal_official#de": {
+  "lang": "de",
+  "definition": "Jurist, der vor Gericht den Fall gegen eine beschuldigte Person vertritt",
+  "example": "Der Staatsanwalt befragte den Zeugen während der Anhörung am Nachmittag.",
+  "form_used": "Staatsanwalt",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecutor:legal_official#es": {
+  "lang": "es",
+  "definition": "abogado que presenta ante un juez el caso contra una persona acusada",
+  "example": "El fiscal interrogó al testigo durante la audiencia de la tarde.",
+  "form_used": "fiscal",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosecutor:legal_official#fr": {
+  "lang": "fr",
+  "definition": "juriste qui présente devant un tribunal le dossier contre une personne accusée",
+  "example": "Le procureur a interrogé le témoin pendant l'audience de l'après-midi.",
+  "form_used": "procureur",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:chances_future_success#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:chances_future_success#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:chances_future_success#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:chances_future_success#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:job_candidate#tr": {
+  "lang": "tr",
+  "definition": "bir iş ya da takım için seçilmesi düşünülen kişi",
+  "example": "Müdür, iki adayı ekiple tanışmaya davet etti.",
+  "form_used": "adayı",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:job_candidate#de": {
+  "lang": "de",
+  "definition": "Person, die für eine Stelle oder einen Platz im Team infrage kommt",
+  "example": "Der Manager lud zwei Kandidaten ein, das Team kennenzulernen.",
+  "form_used": "Kandidaten",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:job_candidate#es": {
+  "lang": "es",
+  "definition": "persona que se considera para un puesto de trabajo o un equipo",
+  "example": "El gerente invitó a dos candidatos a conocer al equipo.",
+  "form_used": "candidatos",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:job_candidate#fr": {
+  "lang": "fr",
+  "definition": "personne envisagée pour un poste ou une place dans une équipe",
+  "example": "Le responsable a invité deux candidats à rencontrer l'équipe.",
+  "form_used": "candidats",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:possibility#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:possibility#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:possibility#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:possibility#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:potential_customer#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:potential_customer#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:potential_customer#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prospect:potential_customer#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosper:become_successful#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosper:become_successful#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosper:become_successful#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosper:become_successful#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperity:wealth_success#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperity:wealth_success#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperity:wealth_success#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperity:wealth_success#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperous:wealthy_successful#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperous:wealthy_successful#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperous:wealthy_successful#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prosperous:wealthy_successful#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prostitute:sex_worker#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prostitute:sex_worker#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prostitute:sex_worker#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/prostitute:sex_worker#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:position_in_hierarchy#tr": {
+  "lang": "tr",
+  "definition": "kurumda kişinin yetkisini ya da önemini gösteren düzey",
+  "example": "Orduda yıllar geçirdikten sonra yüksek bir rütbeye ulaştı.",
+  "form_used": "rütbeye",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:position_in_hierarchy#de": {
+  "lang": "de",
+  "definition": "Stufe in einer Organisation, die Autorität oder Bedeutung einer Person zeigt",
+  "example": "Nach vielen Dienstjahren erreichte sie einen hohen Rang.",
+  "form_used": "Rang",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:position_in_hierarchy#es": {
+  "lang": "es",
+  "definition": "nivel de una organización que muestra la autoridad o importancia de alguien",
+  "example": "Alcanzó un rango alto después de años en el ejército.",
+  "form_used": "rango",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:position_in_hierarchy#fr": {
+  "lang": "fr",
+  "definition": "niveau dans une organisation qui indique l'autorité ou l'importance d'une personne",
+  "example": "Elle a atteint un grade élevé après des années dans l'armée.",
+  "form_used": "grade",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:row_line#tr": {
+  "lang": "tr",
+  "definition": "yan yana duran insan ya da nesnelerden oluşan çizgi",
+  "example": "Askerler denetim için düz bir sıra oluşturdu.",
+  "form_used": "sıra",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:row_line#de": {
+  "lang": "de",
+  "definition": "Linie aus Menschen oder Dingen, die nebeneinander stehen",
+  "example": "Die Soldaten standen zur Kontrolle in einer geraden Reihe.",
+  "form_used": "Reihe",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:row_line#es": {
+  "lang": "es",
+  "definition": "línea de personas o cosas colocadas unas junto a otras",
+  "example": "Los soldados formaron una fila recta para la inspección.",
+  "form_used": "fila",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rank:row_line#fr": {
+  "lang": "fr",
+  "definition": "ligne de personnes ou de choses placées les unes à côté des autres",
+  "example": "Les soldats formaient un rang bien droit pour l'inspection.",
+  "form_used": "rang",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:music_genre#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:music_genre#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:music_genre#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:music_genre#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:perform_rap#tr": {
+  "lang": "tr",
+  "definition": "bir dinleyici kitlesi için müzik üzerine ritimli sözler söylemek",
+  "example": "Okul konserinde rap yaptı.",
+  "form_used": "rap yaptı",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:perform_rap#de": {
+  "lang": "de",
+  "definition": "rhythmische Worte zur Musik vor einem Publikum vortragen",
+  "example": "Beim Schulfest rappte sie über den Takt.",
+  "form_used": "rappte",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:perform_rap#es": {
+  "lang": "es",
+  "definition": "interpretar palabras rítmicas sobre música ante un público",
+  "example": "Ella rapeó sobre la música en el concierto escolar.",
+  "form_used": "rapeó",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rap:perform_rap#fr": {
+  "lang": "fr",
+  "definition": "déclamer des paroles rythmées sur une musique devant un public",
+  "example": "Elle a rappé sur le rythme au concert de l'école.",
+  "form_used": "rappé",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:force_have_sex#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:force_have_sex#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:force_have_sex#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:force_have_sex#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:sexual_assault#tr": {
+  "lang": "tr",
+  "definition": "bir kişinin rızası olmadan cinsel ilişkiye zorlanması suçu",
+  "example": "Mahkeme geçen hafta tecavüzle ilgili kanıtları dinledi.",
+  "form_used": "tecavüzle",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:sexual_assault#de": {
+  "lang": "de",
+  "definition": "schwere Straftat, bei der jemand gegen seinen Willen zum Geschlechtsverkehr gezwungen wird",
+  "example": "Das Gericht hörte letzte Woche Beweise zur Vergewaltigung.",
+  "form_used": "Vergewaltigung",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:sexual_assault#es": {
+  "lang": "es",
+  "definition": "delito grave que consiste en obligar a alguien a tener relaciones sexuales sin su consentimiento",
+  "example": "El tribunal oyó pruebas sobre la violación la semana pasada.",
+  "form_used": "violación",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rape:sexual_assault#fr": {
+  "lang": "fr",
+  "definition": "crime grave qui consiste à obliger quelqu'un à avoir des rapports sexuels sans son consentement",
+  "example": "Le tribunal a entendu des témoignages sur le viol la semaine dernière.",
+  "form_used": "viol",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapid:very_fast#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapid:very_fast#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapid:very_fast#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapid:very_fast#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapidly:at_high_speed#tr": {
+  "lang": "tr",
+  "definition": "çok kısa zamanda, büyük bir süratle",
+  "example": "Ateş kuru ormanda hızla yayıldı.",
+  "form_used": "hızla",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapidly:at_high_speed#de": {
+  "lang": "de",
+  "definition": "mit hoher Geschwindigkeit und in sehr kurzer Zeit",
+  "example": "Das Feuer breitete sich schnell im trockenen Wald aus.",
+  "form_used": "schnell",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapidly:at_high_speed#es": {
+  "lang": "es",
+  "definition": "a gran velocidad y en muy poco tiempo",
+  "example": "El fuego se extendió rápidamente por el bosque seco.",
+  "form_used": "rápidamente",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rapidly:at_high_speed#fr": {
+  "lang": "fr",
+  "definition": "à grande vitesse et en très peu de temps",
+  "example": "Le feu s'est rapidement propagé dans la forêt sèche.",
+  "form_used": "rapidement",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:lightly_cooked#tr": {
+  "lang": "tr",
+  "definition": "içi kırmızı kalacak kadar kısa süre ısıtılmış et",
+  "example": "Restoranda bifteğini az pişmiş sipariş etti.",
+  "form_used": "az pişmiş",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:lightly_cooked#de": {
+  "lang": "de",
+  "definition": "nur kurz gegartes Fleisch, das innen noch rot ist",
+  "example": "Im Restaurant bestellte er sein Steak blutig.",
+  "form_used": "blutig",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:lightly_cooked#es": {
+  "lang": "es",
+  "definition": "carne cocinada brevemente que aún está roja por dentro",
+  "example": "Pidió el filete poco hecho en el restaurante.",
+  "form_used": "poco hecho",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:lightly_cooked#fr": {
+  "lang": "fr",
+  "definition": "viande cuite brièvement dont l'intérieur reste rouge",
+  "example": "Il a commandé son steak saignant au restaurant.",
+  "form_used": "saignant",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:uncommon#tr": {
+  "lang": "tr",
+  "definition": "çok az bulunan ya da sık görülmeyen",
+  "example": "Bu sıcak güney şehrinde kar nadir görülür.",
+  "form_used": "nadir",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:uncommon#de": {
+  "lang": "de",
+  "definition": "nicht oft vorkommend oder zu finden",
+  "example": "In dieser warmen Stadt im Süden schneit es selten.",
+  "form_used": "selten",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:uncommon#es": {
+  "lang": "es",
+  "definition": "que existe en poca cantidad o sucede pocas veces",
+  "example": "Es raro que nieve en esta cálida ciudad del sur.",
+  "form_used": "raro",
+  "flag": "",
+  "reason": ""
+ },
+ "en/rare:uncommon#fr": {
+  "lang": "fr",
+  "definition": "qui existe en petit nombre ou apparaît peu souvent",
+  "example": "La neige est rare dans cette ville chaude du sud.",
+  "form_used": "rare",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:cutting_stroke#tr": {
+  "lang": "tr",
+  "definition": "bıçak ya da keskin bir nesnenin açtığı dar ve uzun yara",
+  "example": "Doktor kolundaki kesiği dikkatlice temizledi.",
+  "form_used": "kesiği",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:cutting_stroke#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:cutting_stroke#es": {
+  "lang": "es",
+  "definition": "herida estrecha causada por un cuchillo u otro objeto afilado",
+  "example": "El médico limpió con cuidado el corte de su brazo.",
+  "form_used": "corte",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:cutting_stroke#fr": {
+  "lang": "fr",
+  "definition": "blessure étroite faite avec un couteau ou un autre objet tranchant",
+  "example": "Le médecin a soigneusement nettoyé l'entaille sur son bras.",
+  "form_used": "entaille",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:oblique_line#tr": {
+  "lang": "tr",
+  "definition": "yazıda ögeleri ayırmak için kullanılan yatay olmayan çizgi",
+  "example": "Tarihi sayılar arasına eğik çizgi koyarak yaz.",
+  "form_used": "eğik çizgi",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:oblique_line#de": {
+  "lang": "de",
+  "definition": "eine geneigte Linie, die in Texten Wörter oder Zahlen trennt",
+  "example": "Schreib das Datum mit einem Schrägstrich zwischen den Zahlen.",
+  "form_used": "Schrägstrich",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:oblique_line#es": {
+  "lang": "es",
+  "definition": "línea inclinada que separa elementos escritos, como en una fecha",
+  "example": "Escribe la fecha con una barra entre los números.",
+  "form_used": "barra",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slash:oblique_line#fr": {
+  "lang": "fr",
+  "definition": "trait incliné utilisé pour séparer des éléments dans un texte",
+  "example": "Écris la date avec une barre oblique entre les nombres.",
+  "form_used": "barre oblique",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:criticize_harshly#tr": {
+  "lang": "tr",
+  "definition": "birini ya da bir şeyi çok sert sözlerle kötülemek",
+  "example": "Eleştirmenler yeni filmi zayıf hikâyesi yüzünden sert eleştirdi.",
+  "form_used": "sert eleştirdi",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:criticize_harshly#de": {
+  "lang": "de",
+  "definition": "jemanden oder etwas mit sehr harten Worten schlecht beurteilen",
+  "example": "Die Kritiker verrissen den neuen Film wegen seiner schwachen Geschichte.",
+  "form_used": "verrissen",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:criticize_harshly#es": {
+  "lang": "es",
+  "definition": "decir cosas muy negativas sobre alguien o algo",
+  "example": "Los críticos criticaron duramente la nueva película por su historia débil.",
+  "form_used": "criticaron duramente",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:criticize_harshly#fr": {
+  "lang": "fr",
+  "definition": "attaquer quelqu'un ou quelque chose avec des paroles très sévères",
+  "example": "Les critiques ont éreinté le nouveau film pour son histoire faible.",
+  "form_used": "éreinté",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:rock_material#tr": {
+  "lang": "tr",
+  "definition": "ince ve düz tabakalara ayrılabilen sert gri taş",
+  "example": "Uzun ömürlü olduğu için mutfak zeminine arduvaz seçtiler.",
+  "form_used": "arduvaz",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:rock_material#de": {
+  "lang": "de",
+  "definition": "hartes graues Gestein, das in dünne, flache Platten zerbricht",
+  "example": "Sie wählten Schiefer für den Küchenboden, weil er lange hält.",
+  "form_used": "Schiefer",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:rock_material#es": {
+  "lang": "es",
+  "definition": "roca gris y dura que se separa en láminas planas y finas",
+  "example": "Eligieron pizarra para el suelo de la cocina porque dura mucho.",
+  "form_used": "pizarra",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:rock_material#fr": {
+  "lang": "fr",
+  "definition": "roche grise et dure qui se sépare en plaques fines et plates",
+  "example": "Ils ont choisi l'ardoise pour le sol de la cuisine.",
+  "form_used": "ardoise",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:scheduled#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:scheduled#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:scheduled#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:scheduled#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:writing_board#tr": {
+  "lang": "tr",
+  "definition": "çocukların üzerine tebeşirle yazı yazdığı küçük, düz yüzey",
+  "example": "Öğretmen toplamayı yazı tahtasına çözmesini istedi.",
+  "form_used": "yazı tahtasına",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:writing_board#de": {
+  "lang": "de",
+  "definition": "eine kleine, flache Fläche, auf die Kinder mit Kreide schreiben",
+  "example": "Der Lehrer ließ ihn die Aufgabe auf der Schiefertafel lösen.",
+  "form_used": "Schiefertafel",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:writing_board#es": {
+  "lang": "es",
+  "definition": "superficie pequeña y plana donde los niños escriben con tiza",
+  "example": "La maestra le pidió resolver la suma en la pizarra.",
+  "form_used": "pizarra",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slate:writing_board#fr": {
+  "lang": "fr",
+  "definition": "petite surface plate sur laquelle les enfants écrivent à la craie",
+  "example": "Le professeur lui a demandé de faire le calcul sur l'ardoise.",
+  "form_used": "ardoise",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:kill_animals_food#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:kill_animals_food#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:kill_animals_food#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:kill_animals_food#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:killing_of_animals#tr": {
+  "lang": "tr",
+  "definition": "et elde etmek için hayvanların öldürülmesi",
+  "example": "Çiftlik her sonbahar kesim için hayvan gönderiyor.",
+  "form_used": "kesim",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:killing_of_animals#de": {
+  "lang": "de",
+  "definition": "das Töten von Tieren, damit ihr Fleisch gegessen werden kann",
+  "example": "Der Hof schickt jeden Herbst Tiere zur Schlachtung.",
+  "form_used": "Schlachtung",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:killing_of_animals#es": {
+  "lang": "es",
+  "definition": "muerte de animales para obtener carne destinada al consumo",
+  "example": "La granja envía animales a la matanza cada otoño.",
+  "form_used": "matanza",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:killing_of_animals#fr": {
+  "lang": "fr",
+  "definition": "mise à mort d'animaux afin que leur viande soit consommée",
+  "example": "La ferme envoie des animaux à l'abattage chaque automne.",
+  "form_used": "abattage",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:mass_killing#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:mass_killing#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:mass_killing#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slaughter:mass_killing#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slave:enslaved_person#tr": {
+  "lang": "tr",
+  "definition": "özgürlüğü elinden alınmış ve çalışmaya zorlanan kişi",
+  "example": "Tarih kitabı, kölelerin özgürlük için nasıl savaştığını anlatıyor.",
+  "form_used": "kölelerin",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slave:enslaved_person#de": {
+  "lang": "de",
+  "definition": "eine Person, die jemandem gehört, arbeiten muss und nicht frei ist",
+  "example": "Das Geschichtsbuch erzählt, wie Sklaven für ihre Freiheit kämpften.",
+  "form_used": "Sklaven",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slave:enslaved_person#es": {
+  "lang": "es",
+  "definition": "persona obligada a trabajar para otra y privada de libertad",
+  "example": "El libro cuenta cómo los esclavos lucharon por su libertad.",
+  "form_used": "esclavos",
+  "flag": "",
+  "reason": ""
+ },
+ "en/slave:enslaved_person#fr": {
+  "lang": "fr",
+  "definition": "personne forcée de travailler pour quelqu'un et privée de liberté",
+  "example": "Le livre raconte comment les esclaves ont lutté pour leur liberté.",
+  "form_used": "esclaves",
+  "flag": "",
+  "reason": ""
+ },
+ "es/bulto:bundle_package#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/bulto:bundle_package#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/bulto:bundle_package#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/bulto:bundle_package#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/buque:ship_vessel#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/buque:ship_vessel#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/buque:ship_vessel#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/buque:ship_vessel#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burbuja:air_bubble#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burbuja:air_bubble#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burbuja:air_bubble#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burbuja:air_bubble#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burdel:brothel#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burdel:brothel#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burdel:brothel#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burdel:brothel#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burguesía:bourgeoisie_social_class#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burguesía:bourgeoisie_social_class#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burguesía:bourgeoisie_social_class#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burguesía:bourgeoisie_social_class#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:middle_class_person#en": {
+  "lang": "en",
+  "definition": "a person with a comfortable position between the working and upper classes",
+  "example": "The new neighbor is a middle-class person who works downtown.",
+  "form_used": "middle-class person",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:middle_class_person#tr": {
+  "lang": "tr",
+  "definition": "toplumda işçi sınıfı ile üst sınıf arasında yer alan kişi",
+  "example": "Yeni komşumuz bir burjuva ve büroda çalışıyor.",
+  "form_used": "burjuva",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:middle_class_person#de": {
+  "lang": "de",
+  "definition": "Person aus der wohlhabenden gesellschaftlichen Mitte",
+  "example": "Der neue Nachbar ist ein Bürgerlicher und arbeitet im Büro.",
+  "form_used": "Bürgerlicher",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:middle_class_person#fr": {
+  "lang": "fr",
+  "definition": "personne appartenant à la classe moyenne aisée",
+  "example": "Notre nouveau voisin est un bourgeois et travaille dans un bureau.",
+  "form_used": "bourgeois",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:relating_bourgeoisie_lifestyle#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:relating_bourgeoisie_lifestyle#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:relating_bourgeoisie_lifestyle#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burgués:relating_bourgeoisie_lifestyle#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burla:joke_prank#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burla:joke_prank#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burla:joke_prank#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/burla:joke_prank#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matadero:slaughterhouse#en": {
+  "lang": "en",
+  "definition": "a place where animals are killed to provide meat",
+  "example": "The trucks take the animals to the slaughterhouse in the morning.",
+  "form_used": "slaughterhouse",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matadero:slaughterhouse#tr": {
+  "lang": "tr",
+  "definition": "et elde etmek için hayvanların öldürüldüğü yer",
+  "example": "Kamyonlar hayvanları sabah mezbahaya götürüyor.",
+  "form_used": "mezbahaya",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matadero:slaughterhouse#de": {
+  "lang": "de",
+  "definition": "ein Ort, an dem Tiere zur Gewinnung von Fleisch getötet werden",
+  "example": "Die Lastwagen bringen die Tiere morgens zum Schlachthof.",
+  "form_used": "Schlachthof",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matadero:slaughterhouse#fr": {
+  "lang": "fr",
+  "definition": "lieu où les animaux sont tués pour fournir de la viande",
+  "example": "Les camions conduisent les animaux à l'abattoir le matin.",
+  "form_used": "l'abattoir",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:animal_slaughter#en": {
+  "lang": "en",
+  "definition": "the killing of animals to obtain meat or other products",
+  "example": "The slaughter follows rules for hygiene and animal welfare.",
+  "form_used": "slaughter",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:animal_slaughter#tr": {
+  "lang": "tr",
+  "definition": "hayvanların et ya da başka ürünler elde etmek için öldürülmesi",
+  "example": "Kesim, hijyen ve hayvan refahı kurallarına uygun yapılır.",
+  "form_used": "Kesim",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:animal_slaughter#de": {
+  "lang": "de",
+  "definition": "das Töten von Tieren zur Gewinnung von Fleisch oder anderen Produkten",
+  "example": "Die Schlachtung erfolgt nach Hygiene- und Tierschutzregeln.",
+  "form_used": "Schlachtung",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:animal_slaughter#fr": {
+  "lang": "fr",
+  "definition": "mise à mort d'animaux pour obtenir de la viande ou d'autres produits",
+  "example": "L'abattage respecte les règles d'hygiène et de bien-être animal.",
+  "form_used": "L'abattage",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:massacre#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:massacre#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:massacre#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matanza:massacre#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matar:kill_deprive_life#en": {
+  "lang": "en",
+  "definition": "to cause a person or animal to stop living",
+  "example": "A small fire can kill several people very quickly.",
+  "form_used": "kill",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matar:kill_deprive_life#tr": {
+  "lang": "tr",
+  "definition": "bir insanın ya da hayvanın yaşamını sona erdirmek",
+  "example": "Yangın kısa sürede birçok kişiyi öldürebilir.",
+  "form_used": "öldürebilir",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matar:kill_deprive_life#de": {
+  "lang": "de",
+  "definition": "einen Menschen oder ein Tier sterben lassen",
+  "example": "Das Feuer kann in kurzer Zeit viele Menschen töten.",
+  "form_used": "töten",
+  "flag": "",
+  "reason": ""
+ },
+ "es/matar:kill_deprive_life#fr": {
+  "lang": "fr",
+  "definition": "faire qu'une personne ou un animal cesse de vivre",
+  "example": "Le feu peut tuer beaucoup de personnes en peu de temps.",
+  "form_used": "tuer",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificar:kill_animal_religious#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificar:kill_animal_religious#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificar:kill_animal_religious#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificar:kill_animal_religious#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:giving_up_something#en": {
+  "lang": "en",
+  "definition": "the act of giving up something valuable to achieve a goal",
+  "example": "She made a sacrifice and canceled her vacation.",
+  "form_used": "sacrifice",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:giving_up_something#tr": {
+  "lang": "tr",
+  "definition": "değerli bir şeyden başka bir amaç uğruna vazgeçme",
+  "example": "Projeyi bitirmek için tatilinden vazgeçme fedakârlığı yaptı.",
+  "form_used": "fedakârlığı",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:giving_up_something#de": {
+  "lang": "de",
+  "definition": "das Aufgeben von etwas Wertvollem, um ein Ziel zu erreichen",
+  "example": "Für das Projekt brachte sie ein großes Opfer.",
+  "form_used": "Opfer",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:giving_up_something#fr": {
+  "lang": "fr",
+  "definition": "fait de renoncer à quelque chose de précieux pour atteindre un but",
+  "example": "Elle a fait un sacrifice en annulant ses vacances.",
+  "form_used": "sacrifice",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:ritual_offering#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:ritual_offering#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:ritual_offering#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sacrificio:ritual_offering#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:hint_at#en": {
+  "lang": "en",
+  "definition": "to make someone consider an unstated idea from clues",
+  "example": "His tone suggests that he may be worried.",
+  "form_used": "suggests",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:hint_at#tr": {
+  "lang": "tr",
+  "definition": "bir şeyi açıkça söylemeden karşı tarafa düşündürmek",
+  "example": "Bu sözleriyle bana başka bir şeyi ima etti.",
+  "form_used": "ima etti",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:hint_at#de": {
+  "lang": "de",
+  "definition": "etwas erkennen lassen, ohne es deutlich auszusprechen",
+  "example": "Sein Ton deutet an, dass er besorgt ist.",
+  "form_used": "deutet an",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:hint_at#fr": {
+  "lang": "fr",
+  "definition": "laisser penser quelque chose sans le dire clairement",
+  "example": "Son ton suggère qu'elle est inquiète.",
+  "form_used": "suggère",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:propose_idea#en": {
+  "lang": "en",
+  "definition": "to put forward an idea or plan for others to consider",
+  "example": "I suggested changing the meeting time to Friday.",
+  "form_used": "suggested",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:propose_idea#tr": {
+  "lang": "tr",
+  "definition": "bir düşünceyi ya da planı başkalarının değerlendirmesine sunmak",
+  "example": "Toplantıda çalışma saatlerini değiştirmeyi önereceğim.",
+  "form_used": "önereceğim",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:propose_idea#de": {
+  "lang": "de",
+  "definition": "eine Idee oder einen Plan zur Prüfung durch andere nennen",
+  "example": "Ich schlage vor, die Besprechung auf Freitag zu verschieben.",
+  "form_used": "schlage vor",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:propose_idea#fr": {
+  "lang": "fr",
+  "definition": "présenter une idée ou un plan pour que d'autres l'examinent",
+  "example": "Je vais proposer un nouvel horaire pendant la réunion.",
+  "form_used": "proposer",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:recommend#en": {
+  "lang": "en",
+  "definition": "to advise someone to choose or do something",
+  "example": "My friends recommended trying the new restaurant.",
+  "form_used": "recommended",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:recommend#tr": {
+  "lang": "tr",
+  "definition": "birine bir şeyi seçmesini ya da yapmasını öğütlemek",
+  "example": "Arkadaşlarım yeni restoranı denememi önerdi.",
+  "form_used": "önerdi",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:recommend#de": {
+  "lang": "de",
+  "definition": "jemandem raten, etwas zu wählen oder zu tun",
+  "example": "Meine Freunde empfahlen mir das neue Restaurant.",
+  "form_used": "empfahlen",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sugerir:recommend#fr": {
+  "lang": "fr",
+  "definition": "dire à quelqu'un de choisir ou de faire quelque chose",
+  "example": "Mes amis m'ont conseillé d'essayer le nouveau restaurant.",
+  "form_used": "conseillé",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:person_who_kills_self#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:person_who_kills_self#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:person_who_kills_self#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:person_who_kills_self#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:suicidal_involving_intention#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:suicidal_involving_intention#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:suicidal_involving_intention#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicida:suicidal_involving_intention#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicidio:suicide#en": {
+  "lang": "en",
+  "definition": "the intentional act of ending one's own life",
+  "example": "The clinic provides help to people with thoughts of suicide.",
+  "form_used": "suicide",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicidio:suicide#tr": {
+  "lang": "tr",
+  "definition": "kişinin kendi yaşamına bilerek son verme eylemi",
+  "example": "İntihar düşüncesi olan kişilere merkez destek sunuyor.",
+  "form_used": "İntihar",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicidio:suicide#de": {
+  "lang": "de",
+  "definition": "das absichtliche Beenden des eigenen Lebens",
+  "example": "Die Beratungsstelle hilft Menschen mit Suizidgedanken.",
+  "form_used": "Suizidgedanken",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suicidio:suicide#fr": {
+  "lang": "fr",
+  "definition": "fait de mettre volontairement fin à sa propre vie",
+  "example": "Le centre aide les personnes qui pensent au suicide.",
+  "form_used": "suicide",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suizo:from_switzerland#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suizo:from_switzerland#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suizo:from_switzerland#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/suizo:from_switzerland#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetador:bra_underwear#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetador:bra_underwear#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetador:bra_underwear#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetador:bra_underwear#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:fasten_attach#en": {
+  "lang": "en",
+  "definition": "to attach something firmly so it stays in one place",
+  "example": "Please fasten the shelf to the wall with these screws.",
+  "form_used": "fasten",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:fasten_attach#tr": {
+  "lang": "tr",
+  "definition": "bir şeyi hareket etmemesi için bir yere sağlam biçimde tutturmak",
+  "example": "Rafı şu vidalarla duvara sabitle.",
+  "form_used": "sabitle",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:fasten_attach#de": {
+  "lang": "de",
+  "definition": "etwas mit Schrauben oder Klebstoff dauerhaft an einer Stelle anbringen",
+  "example": "Wir befestigen das Regal mit Schrauben an der Wand.",
+  "form_used": "befestigen",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:fasten_attach#fr": {
+  "lang": "fr",
+  "definition": "attacher solidement quelque chose à un endroit pour qu'il ne bouge pas",
+  "example": "Fixe bien l'étagère au mur avec ces vis.",
+  "form_used": "Fixe",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:hold_grip#en": {
+  "lang": "en",
+  "definition": "to keep something steady in your hands so it does not fall",
+  "example": "Hold the ladder firmly while I climb up.",
+  "form_used": "Hold",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:hold_grip#tr": {
+  "lang": "tr",
+  "definition": "bir şeyin düşmesini ya da hareket etmesini önlemek için elinde bulundurmak",
+  "example": "Ben çıkarken merdiveni sıkıca tut.",
+  "form_used": "tut",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:hold_grip#de": {
+  "lang": "de",
+  "definition": "etwas mit der Hand gegen Verrutschen oder Herunterfallen sichern",
+  "example": "Kannst du die Leiter festhalten, während ich hinaufsteige?",
+  "form_used": "festhalten",
+  "flag": "",
+  "reason": ""
+ },
+ "es/sujetar:hold_grip#fr": {
+  "lang": "fr",
+  "definition": "garder quelque chose immobile avec les mains pour éviter sa chute",
+  "example": "Tiens bien l'échelle pendant que je monte.",
+  "form_used": "Tiens",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:break_law_rule#en": {
+  "lang": "en",
+  "definition": "to fail to obey a law, rule, or agreement",
+  "example": "The player broke the tournament rules and was sent off.",
+  "form_used": "broke",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:break_law_rule#tr": {
+  "lang": "tr",
+  "definition": "bir yasaya, kurala ya da anlaşmaya uymamak",
+  "example": "Oyuncu turnuva kurallarını ihlal etti ve oyundan çıkarıldı.",
+  "form_used": "ihlal etti",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:break_law_rule#de": {
+  "lang": "de",
+  "definition": "gegen ein Gesetz, eine Regel oder Vereinbarung handeln",
+  "example": "Der Spieler verletzte die Turnierregeln und wurde ausgeschlossen.",
+  "form_used": "verletzte",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:break_law_rule#fr": {
+  "lang": "fr",
+  "definition": "contrevenir à une loi, une règle ou un accord",
+  "example": "Le joueur a enfreint les règles du tournoi et a été exclu.",
+  "form_used": "enfreint",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:force_have_sex#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:force_have_sex#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:force_have_sex#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violar:force_have_sex#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violencia:physical_force#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violencia:physical_force#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violencia:physical_force#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violencia:physical_force#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:intensely#en": {
+  "lang": "en",
+  "definition": "with great force or energy, especially of feelings or natural events",
+  "example": "The wind blew violently as waves struck the boat.",
+  "form_used": "violently",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:intensely#tr": {
+  "lang": "tr",
+  "definition": "çok büyük güçle ya da yoğunlukla, özellikle doğa olaylarında",
+  "example": "Rüzgâr şiddetle esti, dalgalar tekneye vurdu.",
+  "form_used": "şiddetle",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:intensely#de": {
+  "lang": "de",
+  "definition": "mit großer Stärke, besonders bei Gefühlen oder Naturereignissen",
+  "example": "Der Wind wehte heftig, und Wellen schlugen gegen das Boot.",
+  "form_used": "heftig",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:intensely#fr": {
+  "lang": "fr",
+  "definition": "avec une grande intensité, surtout pour une émotion ou un phénomène naturel",
+  "example": "Le vent soufflait fort et les vagues frappaient le bateau.",
+  "form_used": "fort",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:with_violence#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:with_violence#tr": {
+  "lang": "tr",
+  "definition": "insanlara ya da eşyalara zarar verecek biçimde saldırgan davranarak",
+  "example": "Onu durdurmaya çalışınca şiddetle tepki verdi.",
+  "form_used": "şiddetle",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:with_violence#de": {
+  "lang": "de",
+  "definition": "auf aggressive Weise mit körperlicher Kraft und möglichem Schaden",
+  "example": "Er reagierte gewaltsam, als man ihn aufhalten wollte.",
+  "form_used": "gewaltsam",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violentamente:with_violence#fr": {
+  "lang": "fr",
+  "definition": "de manière agressive, en utilisant la force et en causant des dégâts",
+  "example": "Il a réagi violemment quand on a essayé de l'arrêter.",
+  "form_used": "violemment",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:intense_strong#en": {
+  "lang": "en",
+  "definition": "very strong and sudden, especially describing a storm or reaction",
+  "example": "The violent storm continued throughout the night.",
+  "form_used": "violent",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:intense_strong#tr": {
+  "lang": "tr",
+  "definition": "özellikle fırtına ya da tepki için çok güçlü ve ani",
+  "example": "Şiddetli fırtına bütün gece boyunca sürdü.",
+  "form_used": "Şiddetli",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:intense_strong#de": {
+  "lang": "de",
+  "definition": "sehr stark und plötzlich, besonders bei einem Sturm oder einer Reaktion",
+  "example": "Der heftige Sturm dauerte die ganze Nacht an.",
+  "form_used": "heftige",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:intense_strong#fr": {
+  "lang": "fr",
+  "definition": "très fort et soudain, surtout pour une tempête ou une réaction",
+  "example": "La tempête violente a duré toute la nuit.",
+  "form_used": "violente",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:using_force#en": {
+  "lang": "en",
+  "definition": "using physical force to hurt people or damage things",
+  "example": "The film includes violent scenes throughout the final act.",
+  "form_used": "violent",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:using_force#tr": {
+  "lang": "tr",
+  "definition": "insanlara ya da eşyalara fiziksel zarar vermek için güç kullanan",
+  "example": "Filmde birkaç sahnede şiddet içeren davranışlar görülüyor.",
+  "form_used": "şiddet içeren",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:using_force#de": {
+  "lang": "de",
+  "definition": "mit körperlicher Kraft handelnd, um Menschen oder Dinge zu verletzen",
+  "example": "Der Film zeigt in mehreren Szenen gewalttätiges Verhalten.",
+  "form_used": "gewalttätiges",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violento:using_force#fr": {
+  "lang": "fr",
+  "definition": "qui emploie la force physique pour blesser des personnes ou abîmer des choses",
+  "example": "Le film montre un comportement violent dans plusieurs scènes.",
+  "form_used": "violent",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violinista:violin_player#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violinista:violin_player#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violinista:violin_player#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violinista:violin_player#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violáceo:purple_colored#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violáceo:purple_colored#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violáceo:purple_colored#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violáceo:purple_colored#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violín:violin_instrument#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violín:violin_instrument#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violín:violin_instrument#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "es/violín:violin_instrument#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:lower_position#en": {
+  "lang": "en",
+  "definition": "to move something downward",
+  "example": "Please lower the blind before the sun gets too strong.",
+  "form_used": "lower",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:lower_position#tr": {
+  "lang": "tr",
+  "definition": "bir şeyi bulunduğu yerden daha aşağıya taşımak",
+  "example": "Güneş içeri girmesin diye storu indir.",
+  "form_used": "indir",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:lower_position#de": {
+  "lang": "de",
+  "definition": "etwas in eine tiefere Position bewegen",
+  "example": "Bitte senk das Rollo, die Sonne blendet.",
+  "form_used": "senk",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:lower_position#es": {
+  "lang": "es",
+  "definition": "poner algo a una altura menor",
+  "example": "Baja la persiana para protegerte del sol.",
+  "form_used": "Baja",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:reduce_amount_level#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:reduce_amount_level#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:reduce_amount_level#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaisser:reduce_amount_level#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaissé:lowered_reduced#en": {
+  "lang": "en",
+  "definition": "made to be at a smaller height, level, amount, or status",
+  "example": "The water level was lowered after the repairs.",
+  "form_used": "lowered",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaissé:lowered_reduced#tr": {
+  "lang": "tr",
+  "definition": "yüksekliği, miktarı ya da düzeyi önceye göre daha az olan",
+  "example": "Onarımdan sonra su seviyesi düşürülmüş.",
+  "form_used": "düşürülmüş",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaissé:lowered_reduced#de": {
+  "lang": "de",
+  "definition": "auf einer geringeren Höhe oder mit kleinerem Umfang",
+  "example": "Nach den Arbeiten war der Wasserstand gesenkt.",
+  "form_used": "gesenkt",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abaissé:lowered_reduced#es": {
+  "lang": "es",
+  "definition": "que tiene menos altura, cantidad o importancia que antes",
+  "example": "El nivel del agua fue rebajado tras las obras.",
+  "form_used": "rebajado",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandon:abandonment#en": {
+  "lang": "en",
+  "definition": "the act of permanently leaving something or someone",
+  "example": "The abandonment of the project delayed the workers.",
+  "form_used": "abandonment",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandon:abandonment#tr": {
+  "lang": "tr",
+  "definition": "bir işi ya da kişiyi geride bırakma eylemi",
+  "example": "Projenin terk edilmesi işçileri şaşırttı.",
+  "form_used": "terk edilmesi",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandon:abandonment#de": {
+  "lang": "de",
+  "definition": "das endgültige Zurücklassen einer Sache oder Person",
+  "example": "Die Aufgabe des Projekts überraschte die Arbeiter.",
+  "form_used": "Aufgabe",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandon:abandonment#es": {
+  "lang": "es",
+  "definition": "acción de dejar algo o a alguien para siempre",
+  "example": "El abandono del proyecto sorprendió a los trabajadores.",
+  "form_used": "abandono",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:give_up_quit#en": {
+  "lang": "en",
+  "definition": "to stop doing something or trying to achieve a plan",
+  "example": "After two years of lessons, he gave up piano.",
+  "form_used": "gave up",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:give_up_quit#tr": {
+  "lang": "tr",
+  "definition": "bir işi yapmayı ya da bir hedefe ulaşmaya çalışmayı durdurmak",
+  "example": "İki yıl sonra piyano çalmayı bıraktı.",
+  "form_used": "bıraktı",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:give_up_quit#de": {
+  "lang": "de",
+  "definition": "mit einer Tätigkeit oder einem Vorhaben aufhören",
+  "example": "Nach zwei Jahren gab er das Klavierspielen auf.",
+  "form_used": "gab",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:give_up_quit#es": {
+  "lang": "es",
+  "definition": "interrumpir una actividad o renunciar a un plan",
+  "example": "Tras dos años, decidió dejar el piano.",
+  "form_used": "dejar",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:leave_behind#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:leave_behind#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:leave_behind#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonner:leave_behind#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:abandoned_left#en": {
+  "lang": "en",
+  "definition": "left empty or without care, with nobody looking after it",
+  "example": "The abandoned dog waited outside the farm gate.",
+  "form_used": "abandoned",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:abandoned_left#tr": {
+  "lang": "tr",
+  "definition": "kimsenin ilgilenmediği ve yalnız kalmış olan",
+  "example": "Terk edilmiş köpek çiftlik kapısında bekliyordu.",
+  "form_used": "Terk edilmiş",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:abandoned_left#de": {
+  "lang": "de",
+  "definition": "ohne Bewohner oder Fürsorge zurückgelassen",
+  "example": "Der verlassene Hund wartete vor dem Hoftor.",
+  "form_used": "verlassene",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:abandoned_left#es": {
+  "lang": "es",
+  "definition": "sin compañía ni cuidados de otras personas",
+  "example": "El perro abandonado esperaba junto a la entrada.",
+  "form_used": "abandonado",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:neglected_given_up#en": {
+  "lang": "en",
+  "definition": "no longer being continued or cared for",
+  "example": "The abandoned project remained unfinished for months.",
+  "form_used": "abandoned",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:neglected_given_up#tr": {
+  "lang": "tr",
+  "definition": "sürdürülmeyen ya da tamamlanmadan durdurulmuş olan",
+  "example": "Zaman bulamayınca proje yarım bırakılmış.",
+  "form_used": "yarım bırakılmış",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:neglected_given_up#de": {
+  "lang": "de",
+  "definition": "nicht weitergeführt oder bis zum Ende gebracht",
+  "example": "Das aufgegebene Projekt blieb monatelang liegen.",
+  "form_used": "aufgegebene",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abandonné:neglected_given_up#es": {
+  "lang": "es",
+  "definition": "que ya no se continúa ni se lleva hasta el final",
+  "example": "El proyecto abandonado quedó sin terminar durante meses.",
+  "form_used": "abandonado",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abasourdi:stunned_astonished#en": {
+  "lang": "en",
+  "definition": "unable to react or speak because of great surprise",
+  "example": "She was stunned when she saw the final score.",
+  "form_used": "stunned",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abasourdi:stunned_astonished#tr": {
+  "lang": "tr",
+  "definition": "çok şaşırdığı için ne yapacağını bilemeyen",
+  "example": "Sonucu görünce tamamen afallamış kaldı.",
+  "form_used": "afallamış",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abasourdi:stunned_astonished#de": {
+  "lang": "de",
+  "definition": "so überrascht, dass man nicht weiß, was man sagen soll",
+  "example": "Nach der Nachricht blieb sie völlig fassungslos.",
+  "form_used": "fassungslos",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abasourdi:stunned_astonished#es": {
+  "lang": "es",
+  "definition": "tan sorprendido que no sabe cómo reaccionar",
+  "example": "Quedó atónito al conocer el resultado.",
+  "form_used": "atónito",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abats:animal_offal#en": {
+  "lang": "en",
+  "definition": "edible internal organs from a slaughtered animal, such as liver or heart",
+  "example": "The butcher sells fresh offal every Saturday morning.",
+  "form_used": "offal",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abats:animal_offal#tr": {
+  "lang": "tr",
+  "definition": "kesilen hayvanların karaciğer ve yürek gibi yenebilen iç organları",
+  "example": "Sakatat tezgâhı cumartesi sabahı erken açılıyor.",
+  "form_used": "Sakatat",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abats:animal_offal#de": {
+  "lang": "de",
+  "definition": "essbare Organe eines geschlachteten Tieres, etwa Leber oder Herz",
+  "example": "Der Metzger verkauft samstags frische Innereien.",
+  "form_used": "Innereien",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/abats:animal_offal#es": {
+  "lang": "es",
+  "definition": "órganos comestibles de un animal sacrificado, como el hígado o el corazón",
+  "example": "La casquería se vende fresca en ese mercado.",
+  "form_used": "casquería",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/propulsion:propulsion_force#en": {
+  "lang": "en",
+  "definition": "the force or system that moves a vehicle forward",
+  "example": "The ship's propulsion system was tested at sea.",
+  "form_used": "propulsion",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/propulsion:propulsion_force#tr": {
+  "lang": "tr",
+  "definition": "bir aracı ileri hareket ettiren kuvvet ya da düzenek",
+  "example": "Gemi için yeni bir itki sistemi geliştirildi.",
+  "form_used": "itki",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/propulsion:propulsion_force#de": {
+  "lang": "de",
+  "definition": "Kraft oder System, das ein Fahrzeug vorwärtsbewegt",
+  "example": "Der Antrieb des Schiffes wurde auf See getestet.",
+  "form_used": "Antrieb",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/propulsion:propulsion_force#es": {
+  "lang": "es",
+  "definition": "fuerza que hace avanzar un vehículo",
+  "example": "El barco usa propulsión eléctrica para avanzar.",
+  "form_used": "propulsión",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prose:prose_writing#en": {
+  "lang": "en",
+  "definition": "ordinary written language made of sentences, not poetic lines",
+  "example": "She enjoys reading prose during her summer vacation.",
+  "form_used": "prose",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prose:prose_writing#tr": {
+  "lang": "tr",
+  "definition": "şiir biçiminde olmayan, normal cümlelerle yazılmış anlatım",
+  "example": "Tatilde uzun bir düzyazı kitabı okudu.",
+  "form_used": "düzyazı",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prose:prose_writing#de": {
+  "lang": "de",
+  "definition": "gewöhnliche geschriebene Sprache in Sätzen statt in Versen",
+  "example": "Sie liest am liebsten Prosa auf langen Zugfahrten.",
+  "form_used": "Prosa",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prose:prose_writing#es": {
+  "lang": "es",
+  "definition": "lenguaje escrito normal, formado por frases y no por versos",
+  "example": "Ella prefiere leer prosa durante las vacaciones.",
+  "form_used": "prosa",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospère:prosperous#en": {
+  "lang": "en",
+  "definition": "successful and growing in wealth or business activity",
+  "example": "The prosperous company hired several new employees.",
+  "form_used": "prosperous",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospère:prosperous#tr": {
+  "lang": "tr",
+  "definition": "işleri iyi giden ve zenginliği ya da etkinliği artan",
+  "example": "Gelişen şirket yeni çalışanlar işe aldı.",
+  "form_used": "Gelişen",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospère:prosperous#de": {
+  "lang": "de",
+  "definition": "finanziell stark und wirtschaftlich wachsend",
+  "example": "Das Unternehmen ist erfolgreich und stellt neue Mitarbeiter ein.",
+  "form_used": "erfolgreich",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospère:prosperous#es": {
+  "lang": "es",
+  "definition": "que tiene buenos resultados y aumenta sus riquezas o actividad",
+  "example": "La empresa próspera contrató a varios empleados nuevos.",
+  "form_used": "próspera",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérer:thrive_succeed#en": {
+  "lang": "en",
+  "definition": "to grow stronger and become successful, especially in business",
+  "example": "Small businesses can thrive with loyal local customers.",
+  "form_used": "thrive",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérer:thrive_succeed#tr": {
+  "lang": "tr",
+  "definition": "özellikle işte güçlenip başarı kazanmak",
+  "example": "Yeni fikirlerle küçük işletme hızla gelişmeye başladı.",
+  "form_used": "gelişmeye",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérer:thrive_succeed#de": {
+  "lang": "de",
+  "definition": "stärker werden und besonders im Geschäftsleben Erfolg haben",
+  "example": "Das Geschäft kann mit guten Ideen gedeihen.",
+  "form_used": "gedeihen",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérer:thrive_succeed#es": {
+  "lang": "es",
+  "definition": "crecer con fuerza y tener éxito, sobre todo en los negocios",
+  "example": "La pequeña empresa espera prosperar con sus nuevas ideas.",
+  "form_used": "prosperar",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérité:prosperity#en": {
+  "lang": "en",
+  "definition": "the state of doing well, especially in financial terms",
+  "example": "The town enjoyed prosperity after the new factory opened.",
+  "form_used": "prosperity",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérité:prosperity#tr": {
+  "lang": "tr",
+  "definition": "özellikle para bakımından iyi durumda olma",
+  "example": "Bölge uzun yıllar boyunca refah içinde yaşadı.",
+  "form_used": "refah",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérité:prosperity#de": {
+  "lang": "de",
+  "definition": "gute wirtschaftliche Lage, besonders mit ausreichend Geld",
+  "example": "Der Wohlstand der Stadt wuchs über viele Jahre.",
+  "form_used": "Wohlstand",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prospérité:prosperity#es": {
+  "lang": "es",
+  "definition": "situación de éxito, especialmente cuando se tiene bastante dinero",
+  "example": "La prosperidad llegó a la región tras la apertura de la fábrica.",
+  "form_used": "prosperidad",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prostitution:sex_work#en": {
+  "lang": "en",
+  "definition": "the exchange of sexual services for money",
+  "example": "The report discusses prostitution without judging the people involved.",
+  "form_used": "prostitution",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prostitution:sex_work#tr": {
+  "lang": "tr",
+  "definition": "para karşılığında cinsel hizmet sunma faaliyeti",
+  "example": "Rapor, fuhuş konusunu tarafsız biçimde ele alıyor.",
+  "form_used": "fuhuş",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prostitution:sex_work#de": {
+  "lang": "de",
+  "definition": "sexuelle Dienstleistungen gegen Bezahlung anzubieten",
+  "example": "Der Bericht behandelt Prostitution sachlich und ohne Vorurteile.",
+  "form_used": "Prostitution",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/prostitution:sex_work#es": {
+  "lang": "es",
+  "definition": "intercambio de servicios sexuales por dinero",
+  "example": "El informe analiza la prostitución de manera neutral.",
+  "form_used": "prostitución",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:key_person#en": {
+  "lang": "en",
+  "definition": "a person with an important role in an event or activity",
+  "example": "She became a key player in the negotiations.",
+  "form_used": "key player",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:key_person#tr": {
+  "lang": "tr",
+  "definition": "bir olayda veya çalışmada önemli görev üstlenen kişi",
+  "example": "Kilit isimler yarın sabah yeniden bir araya gelecek.",
+  "form_used": "Kilit isimler",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:key_person#de": {
+  "lang": "de",
+  "definition": "Person, die bei einem Ereignis oder Vorhaben eine zentrale Rolle spielt",
+  "example": "Der Hauptakteur der Verhandlungen trifft morgen alle Beteiligten.",
+  "form_used": "Hauptakteur",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:key_person#es": {
+  "lang": "es",
+  "definition": "persona con un papel importante en un acontecimiento o actividad",
+  "example": "La protagonista de la negociación hablará con todos mañana.",
+  "form_used": "protagonista",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:main_character#en": {
+  "lang": "en",
+  "definition": "the central person in a story, movie, or play",
+  "example": "The protagonist returns home in the final chapter.",
+  "form_used": "protagonist",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:main_character#tr": {
+  "lang": "tr",
+  "definition": "öykü, film ya da oyundaki en önemli kişi",
+  "example": "Romanın başkahramanı sonunda kasabasına geri dönüyor.",
+  "form_used": "başkahramanı",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:main_character#de": {
+  "lang": "de",
+  "definition": "wichtigste Person in einer Geschichte, einem Film oder Theaterstück",
+  "example": "Die Hauptfigur findet am Ende den Weg nach Hause.",
+  "form_used": "Hauptfigur",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protagoniste:main_character#es": {
+  "lang": "es",
+  "definition": "personaje más importante de una historia, película u obra teatral",
+  "example": "La protagonista descubre la verdad en el último capítulo.",
+  "form_used": "protagonista",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:person_protects_supports#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:person_protects_supports#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:person_protects_supports#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:person_protects_supports#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:protective_shielding#en": {
+  "lang": "en",
+  "definition": "helping keep someone safe and cared for",
+  "example": "Her older brother has always been very protective of her.",
+  "form_used": "protective",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:protective_shielding#tr": {
+  "lang": "tr",
+  "definition": "tehlikeden uzak tutan ve ilgilenen",
+  "example": "Ağabeyi ona karşı her zaman çok koruyucu davrandı.",
+  "form_used": "koruyucu",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:protective_shielding#de": {
+  "lang": "de",
+  "definition": "für die Sicherheit und das Wohlergehen einer Person sorgend",
+  "example": "Ihr älterer Bruder war ihr gegenüber immer sehr beschützend.",
+  "form_used": "beschützend",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/protecteur:protective_shielding#es": {
+  "lang": "es",
+  "definition": "que ayuda a evitar peligros y cuida a alguien",
+  "example": "Su hermano mayor siempre fue muy protector con ella.",
+  "form_used": "protector",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:alone#en": {
+  "lang": "en",
+  "definition": "without another person present or keeping you company",
+  "example": "She lives alone in a small apartment.",
+  "form_used": "alone",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:alone#tr": {
+  "lang": "tr",
+  "definition": "yanında başka bir kişi bulunmadan",
+  "example": "Küçük dairede yalnız yaşıyor.",
+  "form_used": "yalnız",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:alone#de": {
+  "lang": "de",
+  "definition": "ohne eine andere Person bei sich zu haben",
+  "example": "Sie wohnt allein in einer kleinen Wohnung.",
+  "form_used": "allein",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:alone#es": {
+  "lang": "es",
+  "definition": "sin tener a ninguna otra persona al lado",
+  "example": "Ella vive sola en un apartamento pequeño.",
+  "form_used": "sola",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:only_one#en": {
+  "lang": "en",
+  "definition": "the one and no others; not more than one",
+  "example": "This is the only book I found on the subject.",
+  "form_used": "only",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:only_one#tr": {
+  "lang": "tr",
+  "definition": "sayısı bir olan, yanında başka bir tane bulunmayan",
+  "example": "Bu konuda bulduğum tek kitap buydu.",
+  "form_used": "tek",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:only_one#de": {
+  "lang": "de",
+  "definition": "ohne ein weiteres Exemplar oder eine andere Möglichkeit",
+  "example": "Das ist das einzige Buch zu diesem Thema.",
+  "form_used": "einzige",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seul:only_one#es": {
+  "lang": "es",
+  "definition": "que no tiene otro igual ni ningún acompañante",
+  "example": "Fue el único libro que encontré sobre el tema.",
+  "form_used": "único",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seulement:only_merely#en": {
+  "lang": "en",
+  "definition": "no more than this, and nothing else",
+  "example": "I only need a glass of water, thanks.",
+  "form_used": "only",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seulement:only_merely#tr": {
+  "lang": "tr",
+  "definition": "bundan fazlası değil, başka bir şey olmadan",
+  "example": "Ben sadece bir bardak su istiyorum, teşekkürler.",
+  "form_used": "sadece",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seulement:only_merely#de": {
+  "lang": "de",
+  "definition": "nicht mehr als das und nichts anderes",
+  "example": "Ich möchte nur ein Glas Wasser, danke.",
+  "form_used": "nur",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/seulement:only_merely#es": {
+  "lang": "es",
+  "definition": "nada más que eso, sin pedir ni hacer otra cosa",
+  "example": "Solo quiero un vaso de agua, gracias.",
+  "form_used": "Solo",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:biological_sex#en": {
+  "lang": "en",
+  "definition": "the biological category that distinguishes males from females",
+  "example": "Please mark your sex on the registration form.",
+  "form_used": "sex",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:biological_sex#tr": {
+  "lang": "tr",
+  "definition": "canlıları biyolojik özelliklerine göre erkek ya da dişi olarak ayıran özellik",
+  "example": "Formda her katılımcının cinsiyetini belirtmeniz gerekiyor.",
+  "form_used": "cinsiyetini",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:biological_sex#de": {
+  "lang": "de",
+  "definition": "biologische Einordnung als männlich oder weiblich",
+  "example": "Bitte tragen Sie Ihr Geschlecht in das Formular ein.",
+  "form_used": "Geschlecht",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:biological_sex#es": {
+  "lang": "es",
+  "definition": "característica biológica que distingue a machos y hembras",
+  "example": "El formulario pregunta el sexo de cada participante.",
+  "form_used": "sexo",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:genitalia#en": {
+  "lang": "en",
+  "definition": "the organs in the body involved in reproduction",
+  "example": "The doctor explained how to care for your genitals.",
+  "form_used": "genitals",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:genitalia#tr": {
+  "lang": "tr",
+  "definition": "üreme ve cinsel işlevlerle ilgili vücut bölümleri",
+  "example": "Doktor cinsel organ hakkında sakin ve açık konuştu.",
+  "form_used": "cinsel organ",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:genitalia#de": {
+  "lang": "de",
+  "definition": "Körperteile im Bereich, der für Fortpflanzung wichtig ist",
+  "example": "Der Arzt erklärte ihm die Pflege des Geschlechtsteils.",
+  "form_used": "Geschlechtsteils",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:genitalia#es": {
+  "lang": "es",
+  "definition": "partes del cuerpo situadas en la zona íntima",
+  "example": "El médico explicó cómo cuidar los genitales.",
+  "form_used": "genitales",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:sexual_activity#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:sexual_activity#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:sexual_activity#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexe:sexual_activity#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexualité:sexuality#en": {
+  "lang": "en",
+  "definition": "a person's intimate desires, identity, and experiences",
+  "example": "The course explores how culture influences people's sexuality.",
+  "form_used": "sexuality",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexualité:sexuality#tr": {
+  "lang": "tr",
+  "definition": "kişinin yakın ilişkilerindeki arzuları, kimliği ve deneyimleri",
+  "example": "Bu kitap, kültürün cinsellik üzerindeki etkisini inceliyor.",
+  "form_used": "cinsellik",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexualité:sexuality#de": {
+  "lang": "de",
+  "definition": "wie jemand sexuelle Gefühle, Identität und intime Beziehungen erlebt",
+  "example": "Sexualität kann sich im Laufe des Lebens verändern.",
+  "form_used": "Sexualität",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexualité:sexuality#es": {
+  "lang": "es",
+  "definition": "forma en que alguien vive sus deseos, identidad y relaciones íntimas",
+  "example": "La sexualidad puede cambiar a lo largo de la vida.",
+  "form_used": "sexualidad",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexuel:sexual_related_to_sex#en": {
+  "lang": "en",
+  "definition": "relating to intimate activity or its effects",
+  "example": "The course includes sexual health and relationships.",
+  "form_used": "sexual",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexuel:sexual_related_to_sex#tr": {
+  "lang": "tr",
+  "definition": "yakın ilişkiler veya bu ilişkilerle ilgili uygulamalarla bağlantılı",
+  "example": "Cinsel eğitim gençlere doğru bilgiler verir.",
+  "form_used": "Cinsel",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexuel:sexual_related_to_sex#de": {
+  "lang": "de",
+  "definition": "mit intimen Beziehungen oder entsprechenden Handlungen verbunden",
+  "example": "Sexuelle Aufklärung hilft Jugendlichen, Fragen zu stellen.",
+  "form_used": "Sexuelle",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexuel:sexual_related_to_sex#es": {
+  "lang": "es",
+  "definition": "relacionado con las relaciones íntimas o sus prácticas",
+  "example": "La educación sexual ayuda a comprender mejor el cuerpo.",
+  "form_used": "sexual",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexy:sexually_attractive#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexy:sexually_attractive#tr": {
+  "lang": "tr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexy:sexually_attractive#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "fr/sexy:sexually_attractive#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad vermek:give_name#en": {
+  "lang": "en",
+  "definition": "to choose what a person or thing will be called",
+  "example": "We named our new cat Snowball yesterday.",
+  "form_used": "named",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad vermek:give_name#de": {
+  "lang": "de",
+  "definition": "für jemanden oder etwas eine bestimmte Bezeichnung auswählen",
+  "example": "Wir nennen unseren neuen Kater ab heute Schneeball.",
+  "form_used": "nennen",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad vermek:give_name#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad vermek:give_name#fr": {
+  "lang": "fr",
+  "definition": "choisir comment appeler une personne ou une chose",
+  "example": "Nous avons nommé notre nouveau chat Nuage.",
+  "form_used": "nommé",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad:name#en": {
+  "lang": "en",
+  "definition": "a word used to identify a person, place, or thing",
+  "example": "I forgot my new friend's name again.",
+  "form_used": "name",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad:name#de": {
+  "lang": "de",
+  "definition": "ein Wort, mit dem man eine Person, einen Ort oder eine Sache bezeichnet",
+  "example": "Ich habe den Namen meines neuen Freundes vergessen.",
+  "form_used": "Namen",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad:name#es": {
+  "lang": "es",
+  "definition": "palabra que identifica a una persona, un lugar o una cosa",
+  "example": "He olvidado el nombre de mi nuevo amigo.",
+  "form_used": "nombre",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ad:name#fr": {
+  "lang": "fr",
+  "definition": "mot utilisé pour désigner une personne, un lieu ou une chose",
+  "example": "J'ai oublié le nom de mon nouvel ami.",
+  "form_used": "nom",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ada:island#en": {
+  "lang": "en",
+  "definition": "a piece of land with water all around it",
+  "example": "We go to this island by boat.",
+  "form_used": "island",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ada:island#de": {
+  "lang": "de",
+  "definition": "ein Stück Land mit Wasser auf allen Seiten",
+  "example": "Wir fahren mit dem Boot zu dieser Insel.",
+  "form_used": "Insel",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ada:island#es": {
+  "lang": "es",
+  "definition": "tierra rodeada de agua por todas partes",
+  "example": "Vamos a esta isla en barco cada verano.",
+  "form_used": "isla",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/ada:island#fr": {
+  "lang": "fr",
+  "definition": "terre entourée d'eau de tous les côtés",
+  "example": "Nous allons sur cette île en bateau.",
+  "form_used": "île",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:sacrificial_offering#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:sacrificial_offering#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:sacrificial_offering#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:sacrificial_offering#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:vow_offering#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:vow_offering#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:vow_offering#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adak:vow_offering#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adale:muscle#en": {
+  "lang": "en",
+  "definition": "soft tissue in the body that contracts to make movement possible",
+  "example": "My muscles feel sore after yesterday's workout.",
+  "form_used": "muscles",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adale:muscle#de": {
+  "lang": "de",
+  "definition": "weiches Körpergewebe, das sich zusammenzieht und dadurch Bewegungen ermöglicht",
+  "example": "Nach dem Training schmerzen meine Muskeln ein wenig.",
+  "form_used": "Muskeln",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adale:muscle#es": {
+  "lang": "es",
+  "definition": "tejido blando del cuerpo que permite mover sus partes al contraerse",
+  "example": "Me duelen los músculos después de correr.",
+  "form_used": "músculos",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adale:muscle#fr": {
+  "lang": "fr",
+  "definition": "tissu souple du corps qui se contracte pour produire des mouvements",
+  "example": "Mes muscles me font mal après l'entraînement.",
+  "form_used": "muscles",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adalet:justice_fairness#en": {
+  "lang": "en",
+  "definition": "fair treatment based on laws and moral rules",
+  "example": "The court promised justice for everyone affected.",
+  "form_used": "justice",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adalet:justice_fairness#de": {
+  "lang": "de",
+  "definition": "faire Behandlung nach Gesetzen und moralischen Regeln",
+  "example": "Alle hoffen auf Gerechtigkeit vor Gericht.",
+  "form_used": "Gerechtigkeit",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adalet:justice_fairness#es": {
+  "lang": "es",
+  "definition": "trato imparcial conforme a las leyes y a los principios morales",
+  "example": "La justicia debe proteger los derechos de todos.",
+  "form_used": "justicia",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adalet:justice_fairness#fr": {
+  "lang": "fr",
+  "definition": "traitement équitable selon les lois et les principes moraux",
+  "example": "La justice doit être la même pour tous.",
+  "form_used": "justice",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adaletsiz:unfair#en": {
+  "lang": "en",
+  "definition": "not treating people equally or according to what is right",
+  "example": "That seems unfair to everyone on the team.",
+  "form_used": "unfair",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adaletsiz:unfair#de": {
+  "lang": "de",
+  "definition": "nicht alle gleich oder nach den geltenden Regeln behandelnd",
+  "example": "Diese Entscheidung ist für alle ziemlich ungerecht.",
+  "form_used": "ungerecht",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adaletsiz:unfair#es": {
+  "lang": "es",
+  "definition": "que no trata a todos por igual ni respeta lo correcto",
+  "example": "Me parece injusto que cambien las reglas.",
+  "form_used": "injusto",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adaletsiz:unfair#fr": {
+  "lang": "fr",
+  "definition": "qui ne traite pas tout le monde de façon égale",
+  "example": "Cette décision semble injuste pour toute l'équipe.",
+  "form_used": "injuste",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adam öldürme:murder#en": {
+  "lang": "en",
+  "definition": "the crime of intentionally causing another person's death",
+  "example": "The investigation focuses on a murder in town.",
+  "form_used": "murder",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adam öldürme:murder#de": {
+  "lang": "de",
+  "definition": "vorsätzliche Tötung eines Menschen, die strafbar ist",
+  "example": "Die Polizei untersucht einen Mord in der Stadt.",
+  "form_used": "Mord",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adam öldürme:murder#es": {
+  "lang": "es",
+  "definition": "delito de causar intencionadamente la muerte de otra persona",
+  "example": "La policía investiga un asesinato ocurrido anoche.",
+  "form_used": "asesinato",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/adam öldürme:murder#fr": {
+  "lang": "fr",
+  "definition": "crime consistant à donner volontairement la mort à quelqu'un",
+  "example": "La police enquête sur un meurtre dans le quartier.",
+  "form_used": "meurtre",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:hashish#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:hashish#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:hashish#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:hashish#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:mystery_secret#en": {
+  "lang": "en",
+  "definition": "something secret or difficult to understand",
+  "example": "The cause of the noise remains a mystery.",
+  "form_used": "mystery",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:mystery_secret#de": {
+  "lang": "de",
+  "definition": "etwas Verborgenes, dessen Erklärung schwer zu finden ist",
+  "example": "Das Geheimnis blieb trotz vieler Fragen ungelöst.",
+  "form_used": "Geheimnis",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:mystery_secret#es": {
+  "lang": "es",
+  "definition": "algo oculto o difícil de explicar",
+  "example": "El misterio del viejo edificio sigue sin resolverse.",
+  "form_used": "misterio",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrar:mystery_secret#fr": {
+  "lang": "fr",
+  "definition": "chose cachée ou difficile à comprendre",
+  "example": "Le mystère de cette disparition reste entier.",
+  "form_used": "mystère",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarengiz:mysterious#en": {
+  "lang": "en",
+  "definition": "strange and hard to explain or understand",
+  "example": "A mysterious light appeared above the hills.",
+  "form_used": "mysterious",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarengiz:mysterious#de": {
+  "lang": "de",
+  "definition": "seltsam und schwer zu erklären oder zu verstehen",
+  "example": "Ein mysteriöses Licht erschien spät am Abend.",
+  "form_used": "mysteriöses",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarengiz:mysterious#es": {
+  "lang": "es",
+  "definition": "extraño y difícil de explicar o comprender",
+  "example": "Un sonido misterioso llegó desde el sótano.",
+  "form_used": "misterioso",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarengiz:mysterious#fr": {
+  "lang": "fr",
+  "definition": "étrange et difficile à expliquer ou à comprendre",
+  "example": "Un bruit mystérieux venait de la forêt.",
+  "form_used": "mystérieux",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarkeş:cannabis_user#en": {
+  "lang": "en",
+  "definition": "a person who regularly uses the drug made from cannabis",
+  "example": "The cannabis user spoke with a counselor.",
+  "form_used": "cannabis user",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarkeş:cannabis_user#de": {
+  "lang": "de",
+  "definition": "Person, die regelmäßig ein Rauschmittel aus Hanfpflanzen konsumiert",
+  "example": "Der Kiffer besucht jetzt eine Beratungsstelle.",
+  "form_used": "Kiffer",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarkeş:cannabis_user#es": {
+  "lang": "es",
+  "definition": "persona que consume habitualmente una droga obtenida del cannabis",
+  "example": "El marihuanero pidió ayuda en un centro de orientación.",
+  "form_used": "marihuanero",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/esrarkeş:cannabis_user#fr": {
+  "lang": "fr",
+  "definition": "personne qui consomme régulièrement une drogue issue du chanvre",
+  "example": "Le consommateur de cannabis a parlé à un conseiller.",
+  "form_used": "consommateur de cannabis",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:aesthetically_pleasing#en": {
+  "lang": "en",
+  "definition": "beautiful in appearance or pleasing in style",
+  "example": "The building has an aesthetic design and calm colors.",
+  "form_used": "aesthetic",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:aesthetically_pleasing#de": {
+  "lang": "de",
+  "definition": "schön anzusehen und stilistisch angenehm",
+  "example": "Das Gebäude wirkt ästhetisch und passt gut hierher.",
+  "form_used": "ästhetisch",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:aesthetically_pleasing#es": {
+  "lang": "es",
+  "definition": "agradable a la vista y de estilo armonioso",
+  "example": "El diseño estético combina bien con la sala.",
+  "form_used": "estético",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:aesthetically_pleasing#fr": {
+  "lang": "fr",
+  "definition": "agréable à regarder et d'un style harmonieux",
+  "example": "Le jardin a un aspect esthétique toute l'année.",
+  "form_used": "esthétique",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:cosmetic_surgery_improve#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:cosmetic_surgery_improve#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:cosmetic_surgery_improve#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/estetik:cosmetic_surgery_improve#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:meat_flesh#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:meat_flesh#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:meat_flesh#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:meat_flesh#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:soft_tissue_human#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:soft_tissue_human#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:soft_tissue_human#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/et:soft_tissue_human#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:leg_of_journey#en": {
+  "lang": "en",
+  "definition": "one section of a long journey or competition",
+  "example": "The cyclists completed the final stage before sunset.",
+  "form_used": "stage",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:leg_of_journey#de": {
+  "lang": "de",
+  "definition": "ein bestimmter Abschnitt einer Reise oder eines Rennens",
+  "example": "Die Fahrer beendeten die letzte Etappe vor Sonnenuntergang.",
+  "form_used": "Etappe",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:leg_of_journey#es": {
+  "lang": "es",
+  "definition": "parte de un recorrido o una carrera que cubre cierta distancia",
+  "example": "Los ciclistas terminaron la última etapa antes del anochecer.",
+  "form_used": "etapa",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:leg_of_journey#fr": {
+  "lang": "fr",
+  "definition": "portion d'un long trajet ou d'une course, sur une distance donnée",
+  "example": "Les coureurs ont terminé la dernière étape avant la nuit.",
+  "form_used": "étape",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:stage_phase#en": {
+  "lang": "en",
+  "definition": "a particular part of a process or period of development",
+  "example": "At this stage, the team is working independently.",
+  "form_used": "stage",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:stage_phase#de": {
+  "lang": "de",
+  "definition": "bestimmter Abschnitt eines Ablaufs oder einer Entwicklung",
+  "example": "In dieser Phase arbeitet das Team selbstständiger.",
+  "form_used": "Phase",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:stage_phase#es": {
+  "lang": "es",
+  "definition": "parte concreta de un proceso o de un desarrollo",
+  "example": "En esta etapa, el equipo trabaja con más autonomía.",
+  "form_used": "etapa",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/etap:stage_phase#fr": {
+  "lang": "fr",
+  "definition": "partie précise d'un processus ou d'une évolution",
+  "example": "Durant cette phase, l'équipe travaille seule.",
+  "form_used": "phase",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/festival:public_celebration#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/festival:public_celebration#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/festival:public_celebration#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/festival:public_celebration#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:conquer#en": {
+  "lang": "en",
+  "definition": "to take a place or country by force",
+  "example": "The army managed to conquer the city after months of fighting.",
+  "form_used": "conquer",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:conquer#de": {
+  "lang": "de",
+  "definition": "einen Ort oder ein Land gewaltsam unter eigene Kontrolle bringen",
+  "example": "Die Armee konnte die Stadt nach langer Belagerung erobern.",
+  "form_used": "erobern",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:conquer#es": {
+  "lang": "es",
+  "definition": "tomar por la fuerza un lugar o un país",
+  "example": "El ejército logró conquistar la ciudad tras meses de lucha.",
+  "form_used": "conquistar",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:conquer#fr": {
+  "lang": "fr",
+  "definition": "prendre un lieu ou un pays par la force",
+  "example": "L'armée a réussi à conquérir la ville après des mois de combat.",
+  "form_used": "conquérir",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:win_over#en": {
+  "lang": "en",
+  "definition": "to gain someone's affection or admiration",
+  "example": "She won over the audience with her warm smile.",
+  "form_used": "won over",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:win_over#de": {
+  "lang": "de",
+  "definition": "jemandes Zuneigung oder Vertrauen gewinnen",
+  "example": "Mit seiner Freundlichkeit eroberte er schnell ihr Herz.",
+  "form_used": "eroberte",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:win_over#es": {
+  "lang": "es",
+  "definition": "ganarse el cariño o la admiración de alguien",
+  "example": "Conquistó su cariño con pequeños gestos diarios.",
+  "form_used": "Conquistó",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fethetmek:win_over#fr": {
+  "lang": "fr",
+  "definition": "gagner l'affection ou l'admiration de quelqu'un",
+  "example": "Elle a conquis son cœur par sa gentillesse.",
+  "form_used": "conquis",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetih:conquest#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetih:conquest#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetih:conquest#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetih:conquest#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:object_body_part#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:object_body_part#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:object_body_part#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:object_body_part#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:obsession#en": {
+  "lang": "en",
+  "definition": "something that takes up far too much of someone's attention",
+  "example": "His obsession with old records fills every spare hour.",
+  "form_used": "obsession",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:obsession#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:obsession#es": {
+  "lang": "es",
+  "definition": "algo a lo que alguien dedica demasiada atención o importancia",
+  "example": "Su obsesión por los discos antiguos ocupa todo su tiempo libre.",
+  "form_used": "obsesión",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetiş:obsession#fr": {
+  "lang": "fr",
+  "definition": "chose à laquelle quelqu'un accorde trop d'attention ou d'importance",
+  "example": "Son obsession pour les vieux disques occupe tout son temps libre.",
+  "form_used": "obsession",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetva:religious_ruling#en": {
+  "lang": "en",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetva:religious_ruling#de": {
+  "lang": "de",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetva:religious_ruling#es": {
+  "lang": "es",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetva:religious_ruling#fr": {
+  "lang": "fr",
+  "definition": "",
+  "example": "",
+  "form_used": "",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetüs:unborn_offspring#en": {
+  "lang": "en",
+  "definition": "an unborn human developing inside the uterus",
+  "example": "The doctor said the fetus was developing normally.",
+  "form_used": "fetus",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetüs:unborn_offspring#de": {
+  "lang": "de",
+  "definition": "ungeborener Mensch, der sich in der Gebärmutter entwickelt",
+  "example": "Die Ärztin sagte, der Fötus entwickle sich normal.",
+  "form_used": "Fötus",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetüs:unborn_offspring#es": {
+  "lang": "es",
+  "definition": "ser humano no nacido que se desarrolla dentro del útero",
+  "example": "El médico dijo que el feto se desarrollaba con normalidad.",
+  "form_used": "feto",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fetüs:unborn_offspring#fr": {
+  "lang": "fr",
+  "definition": "être humain à naître qui se développe dans l'utérus",
+  "example": "Le médecin a dit que le fœtus se développait normalement.",
+  "form_used": "fœtus",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fidan:young_tree#en": {
+  "lang": "en",
+  "definition": "a young tree grown for planting",
+  "example": "We planted a sapling beside the garden wall.",
+  "form_used": "sapling",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fidan:young_tree#de": {
+  "lang": "de",
+  "definition": "junger Baum, der zum Einpflanzen vorbereitet ist",
+  "example": "Der Setzling braucht einen sonnigen Platz im Garten.",
+  "form_used": "Setzling",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fidan:young_tree#es": {
+  "lang": "es",
+  "definition": "pequeña planta leñosa preparada para crecer en otro lugar",
+  "example": "Plantamos un árbol joven junto al camino.",
+  "form_used": "árbol joven",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fidan:young_tree#fr": {
+  "lang": "fr",
+  "definition": "petite plante ligneuse prête à être mise en terre",
+  "example": "Nous avons planté un jeune arbre près du mur.",
+  "form_used": "jeune arbre",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fide:young_plant_seedling#en": {
+  "lang": "en",
+  "definition": "a young plant raised from a grain and ready to go into soil",
+  "example": "I planted the tomato seedlings in the garden.",
+  "form_used": "seedlings",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fide:young_plant_seedling#de": {
+  "lang": "de",
+  "definition": "junge Pflanze, die aus einem Samenkorn gezogen wurde und bald ins Beet kommt",
+  "example": "Die Setzlinge brauchen vor dem Einpflanzen Wasser.",
+  "form_used": "Setzlinge",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fide:young_plant_seedling#es": {
+  "lang": "es",
+  "definition": "ejemplar joven nacido de una semilla y listo para pasar al suelo",
+  "example": "Tras la helada, protegimos los plantones con una tela.",
+  "form_used": "plantones",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/fide:young_plant_seedling#fr": {
+  "lang": "fr",
+  "definition": "jeune végétal issu d'une graine, prêt à être mis en terre",
+  "example": "J'ai mis les plants de tomate dans le jardin.",
+  "form_used": "plants",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/kökten:radical#en": {
+  "lang": "en",
+  "definition": "addressing the basic causes of a problem and making major changes",
+  "example": "We need a radical solution to this problem.",
+  "form_used": "radical",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/kökten:radical#de": {
+  "lang": "de",
+  "definition": "die grundlegenden Ursachen betreffend und mit großen Veränderungen verbunden",
+  "example": "Diese Probleme erfordern einen radikalen Wandel in unserer Arbeitsweise.",
+  "form_used": "radikalen",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/kökten:radical#es": {
+  "lang": "es",
+  "definition": "que afecta a las causas básicas de algo y produce grandes cambios",
+  "example": "La empresa necesita un cambio radical en su organización.",
+  "form_used": "radical",
+  "flag": "",
+  "reason": ""
+ },
+ "tr/kökten:radical#fr": {
+  "lang": "fr",
+  "definition": "qui agit sur les causes profondes d'un problème et entraîne de grands changements",
+  "example": "Il faut une solution radicale pour éviter ces retards.",
+  "form_used": "radicale",
+  "flag": "",
+  "reason": ""
+ }
+}

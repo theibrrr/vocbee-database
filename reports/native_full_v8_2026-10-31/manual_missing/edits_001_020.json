@@ -1,0 +1,17 @@
+{
+ "3:en":{"definition":"to subject someone to unwanted sexual acts or exploitation","example":"The court convicted him of sexually abusing a patient.","form_used":"sexually abusing"},
+ "3:tr":{"definition":"birini istemediği cinsel davranışlara veya sömürüye maruz bırakmak","example":"Mahkeme, hastasına cinsel istismarda bulunan doktoru cezalandırdı.","form_used":"cinsel istismarda bulunan"},
+ "3:es":{"definition":"someter a alguien a actos íntimos sin su consentimiento","example":"El tribunal lo condenó por abusar sexualmente de una paciente.","form_used":"abusar sexualmente"},
+ "3:fr":{"definition":"imposer à une personne des actes intimes sans son consentement","example":"Le tribunal l'a condamné pour avoir abusé sexuellement d'une patiente.","form_used":"abusé sexuellement"},
+ "4:en":{"definition":"to manage in the absence of someone or something usually available","example":"We had to do without electricity all evening.","form_used":"do without"},
+ "4:tr":{"definition":"ihtiyaç duyulan birine ya da bir şeye sahip olmamak","example":"Zor günlerde ailesinin desteğinden yoksun kaldı.","form_used":"yoksun kaldı"},
+ "4:es":{"definition":"continuar sin disponer de una persona o cosa habitual","example":"Hoy tendremos que prescindir de tu ayuda.","form_used":"prescindir de"},
+ "9:tr":{"definition":"bir kişinin veya şeyin ayrıca kapsandığını belirten söz","example":"Ben de yarın sizinle gelmek istiyorum.","form_used":"de","flag":"grammar","reason":"Turkish additive de is a grammatical particle, manually checked in context."},
+ "10:en":{"definition":"accompanied by someone or using something","example":"She traveled with her sister last summer.","form_used":"with"},
+ "10:tr":{"definition":"birliktelik veya kullanılan araç ilişkisi kuran ilgeç","example":"Bugün kardeşim ile sinemaya gidiyorum.","form_used":"ile","flag":"grammar","reason":"This is a Turkish grammatical connector, manually checked in context."},
+ "10:es":{"definition":"en compañía de alguien o mediante alguna cosa","example":"Hoy voy al cine con mi hermana.","form_used":"con"},
+ "10:fr":{"definition":"en compagnie de quelqu'un ou au moyen de quelque chose","example":"Je voyage avec ma sœur cet été.","form_used":"avec"},
+ "14:fr":{"example":"Cette personne insomniaque peine à s'endormir chaque soir.","form_used":"insomniaque"},
+ "15:en":{"definition":"happening without warning or in very little time","example":"A sudden noise woke everyone in the house.","form_used":"sudden"},
+ "16:fr":{"example":"Notre équipe a battu ses rivaux par deux buts d'écart.","form_used":"a battu"}
+}

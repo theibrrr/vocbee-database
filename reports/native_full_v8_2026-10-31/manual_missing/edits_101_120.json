@@ -1,0 +1,15 @@
+{
+ "103:tr":{"example":"Sonucu görünce afallamış bir halde durdu.","form_used":"afallamış"},
+ "106:tr":{"example":"Öğrenciler, şiirin ardından bir düzyazı örneği okudu.","form_used":"düzyazı"},
+ "110:de":{"definition":"Anbieten sexueller Dienstleistungen gegen Bezahlung"},
+ "113:en":{"definition":"a person who keeps someone safe or provides support","example":"The teacher became a protector of vulnerable students.","form_used":"protector"},
+ "113:tr":{"definition":"birine tehlike karşısında yardım eden veya arka çıkan kişi","example":"Öğretmen, çekingen öğrencilerin koruyucusu olarak tanınıyordu.","form_used":"koruyucusu"},
+ "113:de":{"definition":"Person, die andere vor Gefahren bewahrt oder ihnen beisteht","example":"Der Lehrer galt als Beschützer der schüchternen Schüler.","form_used":"Beschützer"},
+ "113:es":{"definition":"persona que ayuda a alguien y lo defiende de peligros","example":"El profesor fue un protector de los alumnos más tímidos.","form_used":"protector"},
+ "116:es":{"definition":"que es uno solo, sin otros de la misma clase"},
+ "119:en":{"definition":"the external reproductive organs of the body"},
+ "120:en":{"definition":"physical intimacy between people, including intercourse","example":"They discussed sex openly with their family doctor.","form_used":"sex"},
+ "120:tr":{"definition":"kişiler arasındaki cinsel etkinlik veya ilişki","example":"Doktor, çiftin seks hakkındaki sorularını yanıtladı.","form_used":"seks"},
+ "120:de":{"definition":"körperliche Intimität zwischen Menschen, insbesondere Geschlechtsverkehr","example":"Das Paar sprach mit dem Arzt offen über Sex.","form_used":"Sex"},
+ "120:es":{"definition":"actividad íntima entre personas que puede incluir relaciones con penetración","example":"La pareja habló de sexo con su médico.","form_used":"sexo"}
+}

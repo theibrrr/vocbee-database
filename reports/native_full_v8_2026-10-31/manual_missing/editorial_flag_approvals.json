@@ -1,0 +1,16 @@
+[
+  {
+    "record": "de/mit:also_too#tr",
+    "reviewed_flag": "grammar",
+    "reason": "Turkish additive de is a grammatical particle, manually checked in context.",
+    "decision": "accepted",
+    "explanation": "Valid grammatical connector, manually read in context; editorial approval resolves the representation flag."
+  },
+  {
+    "record": "de/mit:together_with#tr",
+    "reviewed_flag": "grammar",
+    "reason": "This is a Turkish grammatical connector, manually checked in context.",
+    "decision": "accepted",
+    "explanation": "Valid grammatical connector, manually read in context; editorial approval resolves the representation flag."
+  }
+]

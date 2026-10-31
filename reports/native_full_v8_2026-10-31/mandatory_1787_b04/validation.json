@@ -1,0 +1,51 @@
+{
+  "reviewed": 1787,
+  "accepted": 1787,
+  "existing_pair_texts_preserved": 1099,
+  "revised_pairs": 688,
+  "edited_text_or_span_fields": 931,
+  "translation_fixes_prepared": 8,
+  "source_gloss_fixes_prepared": 11,
+  "source_usage_fixes_prepared": 9,
+  "originally_automatic_rejected": 634,
+  "original_flags": {
+    "ambiguous": 659,
+    "quality_equivalent": 29,
+    "source": 96,
+    "unverifiable": 319,
+    "grammar": 58,
+    "quality_grammar": 7,
+    "quality_language": 7,
+    "quality_cloze": 2
+  },
+  "target_counts": {
+    "de": 288,
+    "en": 496,
+    "es": 388,
+    "fr": 289,
+    "tr": 326
+  },
+  "native_counts": {
+    "en": 161,
+    "tr": 402,
+    "fr": 420,
+    "es": 267,
+    "de": 537
+  },
+  "automatic_rejections_after_review": 0,
+  "rendered_clozes": 1787,
+  "current_original_source_fingerprints_match": 1787,
+  "validation_note": "Counterpart deltas must accompany native overlays. Source changes remain prepared; all affected native pairs require revalidation before later import.",
+  "paid_api_calls": 0,
+  "pipeline_import": false,
+  "raw_unchanged": true,
+  "export_unchanged": true,
+  "starting_5h_remaining_percent": 31,
+  "ending_5h_remaining_percent": null,
+  "completed_at": "2026-10-31T20:19:32.036519+00:00",
+  "remaining_mandatory_pairs": 2000,
+  "random_10pct_started": false,
+  "tests_passed": 204,
+  "direct_read_reviewed": 1787,
+  "previous_completed_excluded": 2112
+}

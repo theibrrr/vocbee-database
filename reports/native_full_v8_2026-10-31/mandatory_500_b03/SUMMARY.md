@@ -1,0 +1,1 @@
+500/500 reviewed; 295 preserved, 205 revised; 286 fields changed. 6 counterpart deltas. 500 checks/clozes/source fingerprints passed. 204 tests passed. Baseline 37%; ending percentage pending. Remaining mandatory: 3787. No next batch started.

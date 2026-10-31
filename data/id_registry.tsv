@@ -6685,7 +6685,7 @@ word	en:worldview	6683
 word	en:worldwide	6684
 word	en:worm	6685
 word	en:worn	6686
-word	en:wornout	6687
+word	en:worn-out	6687
 word	en:worried	6688
 word	en:worry	6689
 word	en:worrying	6690
@@ -55535,7 +55535,7 @@ sense	en:worldwide:everywhere_in_the_world	11453
 sense	en:worm:small_creature	11454
 sense	en:worn:damaged_by_use	11455
 sense	en:worn:tired_look	11456
-sense	en:wornout:extremely_tired	11457
+sense	en:worn-out:extremely_tired	11457
 sense	en:worried:anxious	11458
 sense	en:worry:feel_anxious	11459
 sense	en:worry:cause_anxiety	11460
@@ -112397,7 +112397,7 @@ sense	en:trail:hang_down_drag	68315
 sense	en:tug:pull_hard_often	68316
 sense	en:turbulent:involving_confusion_conflict	68317
 sense	en:twinkle:shine_small_intermittent	68318
-sense	en:wornout:damaged_long_use	68319
+sense	en:worn-out:damaged_long_use	68319
 sense	tr:kabuk:outer_covering_tree	68320
 sense	tr:koruyucu:protecting_harm	68321
 sense	tr:kumpas:calipers_tool_measuring	68322
@@ -192275,7 +192275,7 @@ example	en:worldwide:everywhere_in_the_world#1	11453
 example	en:worm:small_creature#1	11454
 example	en:worn:damaged_by_use#1	11455
 example	en:worn:tired_look#1	11456
-example	en:wornout:extremely_tired#1	11457
+example	en:worn-out:extremely_tired#1	11457
 example	en:worried:anxious#1	11458
 example	en:worry:feel_anxious#1	11459
 example	en:worry:cause_anxiety#1	11460
@@ -249137,7 +249137,7 @@ example	en:trail:hang_down_drag#1	68315
 example	en:tug:pull_hard_often#1	68316
 example	en:turbulent:involving_confusion_conflict#1	68317
 example	en:twinkle:shine_small_intermittent#1	68318
-example	en:wornout:damaged_long_use#1	68319
+example	en:worn-out:damaged_long_use#1	68319
 example	tr:kabuk:outer_covering_tree#1	68320
 example	tr:koruyucu:protecting_harm#1	68321
 example	tr:kumpas:calipers_tool_measuring#1	68322

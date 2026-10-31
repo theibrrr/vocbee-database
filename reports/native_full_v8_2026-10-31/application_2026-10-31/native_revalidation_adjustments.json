@@ -1,0 +1,24 @@
+{
+  "de/erlöschen:expire_lapse#tr": {
+    "example": "Üyeliğiniz bir yıl sonra sona ermek zorunda.",
+    "form_used": "sona ermek"
+  },
+  "en/suit:be_convenient#tr": {
+    "example": "Bu plan herkese uygun olmak zorunda değil.",
+    "form_used": "uygun olmak"
+  },
+  "es/sacrificar:kill_animal_religious#tr": {
+    "example": "Hayvanları tanrılara kurban etmek eski bir gelenekti.",
+    "form_used": "kurban etmek"
+  },
+  "fr/risquer:risk_danger#tr": {
+    "example": "Bu hızda sürmek hayatını tehlikeye atmak demektir.",
+    "form_used": "tehlikeye atmak"
+  },
+  "fr/tantôt:sometimes_other_times#de": {
+    "form_used": "mal"
+  },
+  "es/sumergir:absorb_engross#tr": {
+    "form_used": "dalınca"
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "193":{"out":{"example":"Kahve makinesinden dökülen sıvıyı hemen temizledik.","form_used":"dökülen sıvıyı"},"note":"Smoothed awkward stacked location and participial modifiers."},
+ "197":{"out":{"example":"Le contrat détaille les règles et les conséquences de cela.","form_used":"de cela"},"note":"Valid pronoun en was not recognized against a lexical primary; natural formal de cela is explicit."},
+ "208":{"out":{"definition":"etwas am Rand kürzen, um ein ordentlicheres Aussehen zu erzielen"},"note":"Infinitival paraphrase for finite-clause template rejection."},
+ "209":{"out":{"example":"Die Untersuchung zeigte einen kleinen Tumor nahe ihrer Niere.","form_used":"Tumor"},"note":"Corrected masculine accusative article/adjective endings."},
+ "210":{"note":"Underground modifies train system adjectivally and correctly illustrates below-ground location; source flag rejected."},
+ "211":{"out":{"form_used":"Se aprovechó de"},"note":"Included actual reflexive pronoun in the counterpart span."},
+ "214":{"out":{"example":"Bir kitap buldum ki tam sana göre.","form_used":"ki"},"note":"Natural explanatory ki construction supplies the missing connector; actual Turkish grammar checked, without forcing a literal English relative-pronoun structure."},
+ "217":{"out":{"example":"Ce pont peut résister à des vents violents.","form_used":"résister à"},"note":"Avoided aux contraction while keeping a natural example."},
+ "222":{"out":{"example":"Die Polizei wollte den Verdächtigen in die Enge treiben.","form_used":"in die Enge treiben"},"note":"Natural infinitival construction avoids irregular split-verb matcher failure."},
+ "223":{"out":{"example":"Der Umfang der Untersuchung blieb auf die Stadt begrenzt.","form_used":"Umfang"},"note":"Replaced awkward law/geographical-coverage wording with a natural scope example."},
+ "225":{"out":{"example":"La location d'une voiture est simple avec cette agence.","form_used":"location"},"note":"Replaced German mit dieser with French avec cette; original flag misnamed the foreign language."},
+ "226":{"out":{"definition":"relatif au grand bassin fluvial et forestier du nord de l’Amérique du Sud"},"note":"Rephrased to avoid Amazone answer family."},
+ "227":{"out":{"definition":"als meist unangenehmes Ereignis in naher Zukunft eintreten"},"note":"Infinitival paraphrase for non-infinitival last-word rejection."},
+ "228":{"out":{"definition":"etwas dauerhaft und gegen Verrutschen gesichert anbringen"},"note":"Infinitival paraphrase for finite-clause template rejection."},
+ "232":{"out":{"definition":"die Augenbrauen oft aus Überraschung nach oben bewegen"},"note":"Moved infinitive to final position."},
+ "233":{"out":{"definition":"voler par la force ou la menace les biens d’une personne ou d’un commerce"},"note":"Shortened correct definition."},
+ "235":{"out":{"definition":"afficher une heure moins avancée que l’heure réelle"},"note":"Concise positive infinitive explains the exact clock use illustrated by the source example."},
+ "237":{"out":{"definition":"Behälter für eingehende oder einzuwerfende Post"},"note":"Rephrased to avoid answer-family Brief and Kasten."},
+ "238":{"out":{"definition":"kleines Reittier mit Mähne oder ein Spielzeug in dieser Form"},"note":"Rephrased small horse/toy sense without repeating Pferd root."},
+ "240":{"note":"Native pair correctly illustrates losing sight; uncommon Spanish source construction does not establish a material meaning error."}
+}

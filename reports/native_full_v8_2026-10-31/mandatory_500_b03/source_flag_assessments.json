@@ -1,0 +1,176 @@
+[
+  {
+    "record": "de/Jahrhundert:hundred_years#en",
+    "note": "Approximate days count is valid; native is exact.",
+    "original_target_definition": "ein Zeitraum von ungefähr 36.500 Tagen",
+    "original_target_example": "Das zwanzigste Jahrhundert dauerte von 1901 bis 2000."
+  },
+  {
+    "record": "de/Lady:respectful_woman#fr",
+    "note": "Native definition narrowed to refined woman.",
+    "original_target_definition": "eine vornehme Frau mit eleganten Umgangsformen",
+    "original_target_example": "Sie benimmt sich auch im Streit wie eine echte Lady."
+  },
+  {
+    "record": "de/wovon:relative_whereof#tr",
+    "note": "Colloquial relative valid; native correct.",
+    "original_target_definition": "zeigt auf eine Sache, über die gesprochen wird oder aus der etwas stammt",
+    "original_target_example": "Das ist ein Thema, wovon wir oft sprechen."
+  },
+  {
+    "record": "de/wovor:what_of_which#es",
+    "note": "Reference object behind positioned object; native question clarified.",
+    "original_target_definition": "fragt nach dem Gegenstand, der hinter etwas steht oder liegt",
+    "original_target_example": "Wovor steht der kleine Tisch im Wohnzimmer?"
+  },
+  {
+    "record": "en/closure:shutting_down#fr",
+    "note": "Native and gloss broadened to temporary or permanent closure.",
+    "original_target_definition": "the shutting of a business, school, or road, temporarily or permanently",
+    "original_target_example": "The factory closure left many workers looking for jobs."
+  },
+  {
+    "record": "en/indigenous:native_to_place#es",
+    "note": "From forests denotes plant origin; flag rejected.",
+    "original_target_definition": "living naturally in a place rather than arriving from somewhere else",
+    "original_target_example": "The garden protects indigenous plants from the island's forests."
+  },
+  {
+    "record": "en/race:ethnic_group#de",
+    "note": "Native uses socially attributed ancestry or features.",
+    "original_target_definition": "a group of people with the same skin color or origin",
+    "original_target_example": "People of every race live in this city."
+  },
+  {
+    "record": "en/wornout:damaged_long_use#tr",
+    "note": "Worn-out source spelling correction prepared.",
+    "original_target_definition": "damaged by long use and no longer fit for purpose",
+    "original_target_example": "The wornout shoes had holes in both soles."
+  },
+  {
+    "record": "en/wornout:extremely_tired#fr",
+    "note": "Previous worn out correction reused.",
+    "original_target_definition": "so tired that you have almost no energy left",
+    "original_target_example": "I felt wornout after working all day."
+  },
+  {
+    "record": "es/carbono:chemical_element#fr",
+    "note": "Carbon from air is understandable shorthand.",
+    "original_target_definition": "elemento químico presente en los diamantes y en todos los seres vivos",
+    "original_target_example": "Las plantas absorben carbono del aire para crecer."
+  },
+  {
+    "record": "es/disputar:compete_for#tr",
+    "note": "Diez equipos is Spanish; flag rejected.",
+    "original_target_definition": "intentar ganar algo compitiendo contra otros",
+    "original_target_example": "Diez equipos disputan el trofeo este año."
+  },
+  {
+    "record": "es/islandés:from_iceland#de",
+    "note": "Country of Reykjavik is understandable; native correct.",
+    "original_target_definition": "relativo al país de Reikiavik, a sus habitantes o a su lengua",
+    "original_target_example": "En Reikiavik escuchamos música islandesa durante el festival."
+  },
+  {
+    "record": "es/naranja:having_color_ripe#de",
+    "note": "Carrot and orange describe same hue; flag rejected.",
+    "original_target_definition": "que tiene el color de una zanahoria",
+    "original_target_example": "Compré una camisa naranja para la fiesta."
+  },
+  {
+    "record": "es/naranja:having_color_ripe#en",
+    "note": "Same valid colour description.",
+    "original_target_definition": "que tiene el color de una zanahoria",
+    "original_target_example": "Compré una camisa naranja para la fiesta."
+  },
+  {
+    "record": "fr/mal de tête:headache#de",
+    "note": "Comma joining French clauses acceptable; no cosmetic correction.",
+    "original_target_definition": "douleur qu'on ressent dans le crâne",
+    "original_target_example": "Ce bruit aggrave mon mal de tête, éteins la musique."
+  },
+  {
+    "record": "fr/reposer:place_down#es",
+    "note": "Native now explicitly returns cup to surface.",
+    "original_target_definition": "remettre quelque chose à sa place après l'avoir pris ou soulevé",
+    "original_target_example": "Elle a reposé le bébé endormi dans son lit."
+  },
+  {
+    "record": "fr/réclamer:complain_protest#en",
+    "note": "Complaint definition matches native; preserve protesting sense.",
+    "original_target_definition": "exprimer son mécontentement face à une situation ou à une décision",
+    "original_target_example": "Les voyageurs réclament contre cette décision depuis hier."
+  },
+  {
+    "record": "fr/réclamer:complain_protest#tr",
+    "note": "Same complaint sense; native correct.",
+    "original_target_definition": "exprimer son mécontentement face à une situation ou à une décision",
+    "original_target_example": "Les voyageurs réclament contre cette décision depuis hier."
+  },
+  {
+    "record": "tr/götürmek:endure#en",
+    "note": "Endure sense valid; prior dative correction reused; English rechecked.",
+    "original_target_definition": "zor ya da hoş olmayan bir duruma dayanmak",
+    "original_target_example": "Bu davranışlarını daha fazla götüremem."
+  },
+  {
+    "record": "tr/götürmek:endure#es",
+    "note": "Same dative correction; Spanish rechecked.",
+    "original_target_definition": "zor ya da hoş olmayan bir duruma dayanmak",
+    "original_target_example": "Bu davranışlarını daha fazla götüremem."
+  },
+  {
+    "record": "tr/kaydolmak:be_recorded#es",
+    "note": "Registration sense understandable; native correct.",
+    "original_target_definition": "bir bilgi listesine veya sisteme geçirilmek",
+    "original_target_example": "Başvurunuz sisteme bugün kaydoldu."
+  },
+  {
+    "record": "tr/küçülmek:become_smaller#de",
+    "note": "Melting ice can shrink; flag rejected.",
+    "original_target_definition": "boyut veya miktar bakımından az duruma gelmek",
+    "original_target_example": "Sıcak havada buz hızla küçüldü."
+  },
+  {
+    "record": "tr/pratisyen:practitioner_general#fr",
+    "note": "General-doctor source governs; gloss and native aligned.",
+    "original_target_definition": "tıpta bir dalda uzmanlaşmamış, her türlü hastaya bakan (hekim)",
+    "original_target_example": "Küçük kasabada çalışan pratisyen bir hekim bulduk."
+  },
+  {
+    "record": "tr/radyum:chemical_element#de",
+    "note": "Source luminosity clause removed in prepared delta.",
+    "original_target_definition": "karanlıkta ışık veren ve geçmişte tedavide kullanılan bir element",
+    "original_target_example": "Eski saatlerin kadranında radyum kullanılmış."
+  },
+  {
+    "record": "tr/radyum:chemical_element#en",
+    "note": "Same source delta; native correct.",
+    "original_target_definition": "karanlıkta ışık veren ve geçmişte tedavide kullanılan bir element",
+    "original_target_example": "Eski saatlerin kadranında radyum kullanılmış."
+  },
+  {
+    "record": "tr/transseksüel:transgender_person#de",
+    "note": "Dernek is Turkish; flag rejected.",
+    "original_target_definition": "doğduğunda verilen cinsiyetten farklı bir cinsiyet kimliği taşıyan kişiyle ilgili",
+    "original_target_example": "Dernek transseksüel bireylerin haklarını savunmak için çalışıyor."
+  },
+  {
+    "record": "tr/uyanmak:become_aware#en",
+    "note": "Gercege uyanmak is valid figurative realization.",
+    "original_target_definition": "bir durumun gerçek olduğunu anlamaya başlamak",
+    "original_target_example": "Uzun süre sonra acı gerçeğe uyandı."
+  },
+  {
+    "record": "tr/yetim:orphan_child#es",
+    "note": "Father-specific yetim; counterpart narrowed.",
+    "original_target_definition": "babası ölmüş olan çocuk",
+    "original_target_example": "Yetim çocuklara yardım eden bir dernekte çalışıyor."
+  },
+  {
+    "record": "tr/yetim:orphan_child#fr",
+    "note": "Father-specific yetim; counterpart narrowed.",
+    "original_target_definition": "babası ölmüş olan çocuk",
+    "original_target_example": "Yetim çocuklara yardım eden bir dernekte çalışıyor."
+  }
+]

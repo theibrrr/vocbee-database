@@ -1,0 +1,27 @@
+[
+  {
+    "kind": "gloss",
+    "key": "en/martyr:suffer_for_cause",
+    "resolution": "Use latest narrower approved gloss: to kill someone because of their religious or political beliefs.",
+    "reason": "The frozen English target definition explicitly says kill, so the earlier broader cause-suffering gloss is superseded."
+  },
+  {
+    "kind": "source_definition",
+    "key": "es/duquesa:duchess",
+    "resolution": "Same approved meaning reworded without the answer itself in the definition."
+  },
+  {
+    "kind": "source_example",
+    "key": "de/Viertelstunde:quarter_hour",
+    "resolution": "Approved word-order correction shortened to fit the existing example-length limit."
+  },
+  {
+    "kind": "source_spelling",
+    "key": "en/wornout",
+    "resolution": "Canonical adjective worn-out; preserve existing word, sense and example IDs, and the unchanged play form."
+  },
+  {
+    "kind": "native_revalidation",
+    "resolution": "Four Turkish examples use explicit valid forms; one repeated German adverb uses a single exact span. Existing validators unchanged."
+  }
+]

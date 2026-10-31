@@ -1,0 +1,177 @@
+{
+  "6": {
+    "out": {
+      "example": "Nous étudions un drame du siècle dernier en classe.",
+      "form_used": "drame"
+    }
+  },
+  "14": {
+    "translations": [
+      "merhaba",
+      "iyi günler"
+    ],
+    "out": {
+      "definition": "gün ortasında karşılaşanların birbirine söylediği samimi selamlaşma sözü",
+      "example": "Öğle arasında karşılaşınca herkese merhaba dedi.",
+      "form_used": "merhaba"
+    },
+    "note": "German Mahlzeit is a lunchtime greeting in this source, not a wish to enjoy food. Turkish functional greeting corrected."
+  },
+  "31": {
+    "out": {
+      "definition": "molesto porque la persona amada podría preferir a otra"
+    },
+    "note": "German definition and example clearly describe romantic jealousy; original English gloss describes envy and needs correction."
+  },
+  "44": {
+    "out": {
+      "example": "El niño está tumbado sobre la alfombra del salón.",
+      "form_used": "está tumbado"
+    }
+  },
+  "62": {
+    "out": {
+      "definition": "Fracasar en un objetivo o perder una oportunidad"
+    }
+  },
+  "63": {
+    "out": {
+      "definition": "Privar a alguien o algo de los cuidados necesarios"
+    }
+  },
+  "69": {
+    "out": {
+      "definition": "Poseer logros o resultados que demuestran la capacidad propia"
+    }
+  },
+  "120": {
+    "translations": [
+      "kindlich"
+    ],
+    "out": {
+      "definition": "die Beziehung und Pflichten eines Sohnes oder einer Tochter gegenüber den Eltern betreffend",
+      "example": "Sie zeigte ihren Eltern kindliche Liebe und tiefe Dankbarkeit.",
+      "form_used": "kindliche"
+    },
+    "note": "Kindlich can express the filial relationship in kindliche Liebe; retained with an unambiguous natural example rather than an invented adjective."
+  },
+  "168": {
+    "out": {
+      "definition": "golpear o recoger alimento con la parte dura de la boca de un ave"
+    }
+  },
+  "233": {
+    "out": {
+      "definition": "bir olayın gerçekleşmesinden belirli bir süre evvel"
+    }
+  },
+  "286": {
+    "out": {
+      "definition": "Quotient aus Summe und Anzahl einer Gruppe von Zahlen"
+    }
+  },
+  "323": {
+    "out": {
+      "definition": "relatif au pays de Montevideo, à sa population ou à sa culture"
+    }
+  },
+  "325": {
+    "out": {
+      "example": "Bu kupon pazar gününe kadar geçerli olmak zorunda.",
+      "form_used": "geçerli olmak"
+    }
+  },
+  "328": {
+    "out": {
+      "definition": "etwas mit der bisherigen Unterseite nach oben wenden"
+    }
+  },
+  "333": {
+    "out": {
+      "definition": "Tagesabschnitt zwischen zwölf Uhr und dem Abend"
+    }
+  },
+  "342": {
+    "out": {
+      "definition": "die Hälfte von hundert"
+    }
+  },
+  "368": {
+    "out": {
+      "example": "Aklını kurcalamak istemem ama o kazayı hâlâ düşünüyor musun?",
+      "form_used": "Aklını kurcalamak"
+    }
+  },
+  "374": {
+    "out": {
+      "definition": "Tel Aviv'in bulunduğu ülkeye ya da bu ülkenin halkına ait"
+    }
+  },
+  "378": {
+    "out": {
+      "definition": "hora nocturna marcada por las doce campanadas al comenzar otra jornada",
+      "example": "Regresamos a casa poco antes de la medianoche."
+    }
+  },
+  "391": {
+    "out": {
+      "example": "We decided to give again after hearing their story.",
+      "form_used": "give again"
+    }
+  },
+  "471": {
+    "out": {
+      "definition": "rotation du corps vers l’avant ou l’arrière en passant par-dessus la tête"
+    }
+  },
+  "488": {
+    "out": {
+      "definition": "Effectuer des rotations jusqu’au sol après avoir perdu l’équilibre",
+      "example": "Il a trébuché puis est tombé en roulant sur la pente.",
+      "form_used": "est tombé"
+    }
+  },
+  "490": {
+    "out": {
+      "definition": "eine große, ungenaue Anzahl im dreistelligen Bereich"
+    }
+  },
+  "97": {
+    "out": {
+      "definition": "mit lauter Stimme sprechen, um Aufmerksamkeit zu bekommen"
+    }
+  },
+  "394": {
+    "out": {
+      "example": "She gently put down the baby in his bed again.",
+      "form_used": "put down"
+    },
+    "note": "Native example now illustrates gently returning something to a resting place, matching narrower French source."
+  },
+  "469": {
+    "out": {
+      "definition": "militar que combate montado en lugar de hacerlo a pie"
+    }
+  },
+  "219": {
+    "out": {
+      "example": "Bugün toplantı olup olmadığını henüz bilmiyorum.",
+      "form_used": "olup olmadığını"
+    }
+  },
+  "232": {
+    "out": {
+      "form_used": "herum"
+    }
+  },
+  "380": {
+    "out": {
+      "form_used": "noch"
+    }
+  },
+  "452": {
+    "out": {
+      "form_used": "as quiet as"
+    }
+  }
+}

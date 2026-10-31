@@ -1,0 +1,377 @@
+[
+  {
+    "work": "native_work\\full",
+    "model": "luna",
+    "cost_usd": 6.449268985
+  },
+  {
+    "work": "native_work\\full",
+    "model": "sol",
+    "cost_usd": 3.8826691999999996
+  },
+  {
+    "work": "native_work\\full_v8_2026-10-31",
+    "model": "luna",
+    "cost_usd": 8.361128855
+  },
+  {
+    "work": "native_work\\pilot",
+    "model": "luna",
+    "cost_usd": 0.16901311
+  },
+  {
+    "work": "native_work\\pilot",
+    "model": "sol",
+    "cost_usd": 1.4860508
+  },
+  {
+    "work": "native_work\\pilot_v4_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.038868230000000004
+  },
+  {
+    "work": "native_work\\pilot_v5_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.04323255
+  },
+  {
+    "work": "native_work\\pilot_v6_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.03793705
+  },
+  {
+    "work": "native_work\\pilot_v6_holdout_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.07651153000000001
+  },
+  {
+    "work": "native_work\\pilot_v7_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.07540626
+  },
+  {
+    "work": "native_work\\pilot_v8_2026-10-31",
+    "model": "luna",
+    "cost_usd": 0.06532211
+  },
+  {
+    "work": "review_work_azure_de\\en",
+    "model": "sol",
+    "cost_usd": 2.0363928000000002
+  },
+  {
+    "work": "review_work_azure_de\\tr",
+    "model": "sol",
+    "cost_usd": 1.91291235
+  },
+  {
+    "work": "review_work_azure_de_codex103\\en",
+    "model": "astra",
+    "cost_usd": 0.956122
+  },
+  {
+    "work": "review_work_azure_de_codex103\\en",
+    "model": "sol",
+    "cost_usd": 0.6331687
+  },
+  {
+    "work": "review_work_azure_de_codex103\\tr",
+    "model": "astra",
+    "cost_usd": 1.537231
+  },
+  {
+    "work": "review_work_azure_de_codex103\\tr",
+    "model": "sol",
+    "cost_usd": 0.8361209000000001
+  },
+  {
+    "work": "review_work_azure_de_pilot\\en",
+    "model": "astra",
+    "cost_usd": 0.38234
+  },
+  {
+    "work": "review_work_azure_de_pilot\\en",
+    "model": "sol",
+    "cost_usd": 0.10963640000000001
+  },
+  {
+    "work": "review_work_azure_de_pilot\\tr",
+    "model": "astra",
+    "cost_usd": 0.42788
+  },
+  {
+    "work": "review_work_azure_de_pilot\\tr",
+    "model": "sol",
+    "cost_usd": 0.11515840000000001
+  },
+  {
+    "work": "review_work_azure_es\\de",
+    "model": "sol",
+    "cost_usd": 2.8280551
+  },
+  {
+    "work": "review_work_azure_es\\en",
+    "model": "sol",
+    "cost_usd": 3.65730035
+  },
+  {
+    "work": "review_work_azure_es\\es",
+    "model": "sol",
+    "cost_usd": 7.44647945
+  },
+  {
+    "work": "review_work_azure_es\\tr",
+    "model": "sol",
+    "cost_usd": 3.3521104999999998
+  },
+  {
+    "work": "review_work_azure_es_pilot\\de",
+    "model": "sol",
+    "cost_usd": 0.0329408
+  },
+  {
+    "work": "review_work_azure_es_pilot\\en",
+    "model": "sol",
+    "cost_usd": 0.07246075
+  },
+  {
+    "work": "review_work_azure_es_pilot\\es",
+    "model": "sol",
+    "cost_usd": 0.1688205
+  },
+  {
+    "work": "review_work_azure_es_pilot\\tr",
+    "model": "sol",
+    "cost_usd": 0.02495815
+  },
+  {
+    "work": "review_work_azure_fr\\de",
+    "model": "sol",
+    "cost_usd": 3.06405885
+  },
+  {
+    "work": "review_work_azure_fr\\en",
+    "model": "sol",
+    "cost_usd": 3.92918905
+  },
+  {
+    "work": "review_work_azure_fr\\es",
+    "model": "sol",
+    "cost_usd": 3.1482566
+  },
+  {
+    "work": "review_work_azure_fr\\fr",
+    "model": "sol",
+    "cost_usd": 8.0480795
+  },
+  {
+    "work": "review_work_azure_fr\\tr",
+    "model": "sol",
+    "cost_usd": 3.716729
+  },
+  {
+    "work": "review_work_azure_fr_pilot\\de",
+    "model": "sol",
+    "cost_usd": 0.0066265000000000004
+  },
+  {
+    "work": "review_work_azure_fr_pilot\\en",
+    "model": "sol",
+    "cost_usd": 0.01653975
+  },
+  {
+    "work": "review_work_azure_fr_pilot\\es",
+    "model": "sol",
+    "cost_usd": 0.01320215
+  },
+  {
+    "work": "review_work_azure_fr_pilot\\fr",
+    "model": "sol",
+    "cost_usd": 0.1038005
+  },
+  {
+    "work": "review_work_azure_fr_pilot\\tr",
+    "model": "sol",
+    "cost_usd": 0.016412799999999998
+  },
+  {
+    "work": "review_work_dict_full\\de",
+    "model": "luna",
+    "cost_usd": 0.453116115
+  },
+  {
+    "work": "review_work_dict_full\\de",
+    "model": "sol",
+    "cost_usd": 8.0125396
+  },
+  {
+    "work": "review_work_dict_full\\en",
+    "model": "luna",
+    "cost_usd": 0.510689155
+  },
+  {
+    "work": "review_work_dict_full\\en",
+    "model": "sol",
+    "cost_usd": 9.4713996
+  },
+  {
+    "work": "review_work_dict_full\\es",
+    "model": "luna",
+    "cost_usd": 0.50262076
+  },
+  {
+    "work": "review_work_dict_full\\es",
+    "model": "sol",
+    "cost_usd": 8.6387242
+  },
+  {
+    "work": "review_work_dict_full\\fr",
+    "model": "luna",
+    "cost_usd": 0.470952135
+  },
+  {
+    "work": "review_work_dict_full\\fr",
+    "model": "sol",
+    "cost_usd": 8.14387465
+  },
+  {
+    "work": "review_work_dict_full\\tr",
+    "model": "luna",
+    "cost_usd": 0.50320863
+  },
+  {
+    "work": "review_work_dict_full\\tr",
+    "model": "sol",
+    "cost_usd": 8.946166550000001
+  },
+  {
+    "work": "review_work_dict_pilot\\de",
+    "model": "luna",
+    "cost_usd": 0.00479376
+  },
+  {
+    "work": "review_work_dict_pilot\\de",
+    "model": "sol",
+    "cost_usd": 0.1040022
+  },
+  {
+    "work": "review_work_dict_pilot\\en",
+    "model": "luna",
+    "cost_usd": 0.004902505
+  },
+  {
+    "work": "review_work_dict_pilot\\en",
+    "model": "sol",
+    "cost_usd": 0.0963705
+  },
+  {
+    "work": "review_work_dict_pilot\\es",
+    "model": "luna",
+    "cost_usd": 0.00400104
+  },
+  {
+    "work": "review_work_dict_pilot\\es",
+    "model": "sol",
+    "cost_usd": 0.1022402
+  },
+  {
+    "work": "review_work_dict_pilot\\fr",
+    "model": "luna",
+    "cost_usd": 0.00377774
+  },
+  {
+    "work": "review_work_dict_pilot\\fr",
+    "model": "sol",
+    "cost_usd": 0.1075788
+  },
+  {
+    "work": "review_work_dict_pilot\\tr",
+    "model": "luna",
+    "cost_usd": 0.0047373599999999995
+  },
+  {
+    "work": "review_work_dict_pilot\\tr",
+    "model": "sol",
+    "cost_usd": 0.09517020000000001
+  },
+  {
+    "work": "review_work_final_pilot_2026-10-30",
+    "model": "sol",
+    "cost_usd": 2.17075335
+  },
+  {
+    "work": "review_work_followup\\decide_de",
+    "model": "sol",
+    "cost_usd": 0.09678405
+  },
+  {
+    "work": "review_work_followup\\decide_en",
+    "model": "sol",
+    "cost_usd": 0.06254105
+  },
+  {
+    "work": "review_work_followup\\decide_es",
+    "model": "sol",
+    "cost_usd": 0.100981
+  },
+  {
+    "work": "review_work_followup\\decide_fr",
+    "model": "sol",
+    "cost_usd": 0.10923540000000001
+  },
+  {
+    "work": "review_work_followup\\decide_tr",
+    "model": "sol",
+    "cost_usd": 0.2992709
+  },
+  {
+    "work": "review_work_followup\\missing_de",
+    "model": "sol",
+    "cost_usd": 0.4555585
+  },
+  {
+    "work": "review_work_followup\\missing_en",
+    "model": "sol",
+    "cost_usd": 1.97118985
+  },
+  {
+    "work": "review_work_followup\\missing_es",
+    "model": "sol",
+    "cost_usd": 0.64688655
+  },
+  {
+    "work": "review_work_followup\\missing_fr",
+    "model": "sol",
+    "cost_usd": 0.6701075
+  },
+  {
+    "work": "review_work_followup\\missing_tr",
+    "model": "sol",
+    "cost_usd": 0.43582475
+  },
+  {
+    "work": "review_work_followup\\repair_de",
+    "model": "sol",
+    "cost_usd": 0.10325619999999999
+  },
+  {
+    "work": "review_work_followup\\repair_en",
+    "model": "sol",
+    "cost_usd": 0.0604376
+  },
+  {
+    "work": "review_work_followup\\repair_es",
+    "model": "sol",
+    "cost_usd": 0.06097615
+  },
+  {
+    "work": "review_work_followup\\repair_fr",
+    "model": "sol",
+    "cost_usd": 0.0697152
+  },
+  {
+    "work": "review_work_followup\\repair_tr",
+    "model": "sol",
+    "cost_usd": 0.1008231
+  }
+]

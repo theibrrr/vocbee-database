@@ -1,0 +1,17 @@
+{
+ "1":{"out":{"definition":"someone from the country whose capital is Yerevan, or descended from its people"},"note":"Rephrased country name to avoid the answer-family leak; meaning preserved."},
+ "4":{"note":"Native pair correct. Source currency wording is a minor stylistic concern, not grounds to reject this pair."},
+ "7":{"out":{"definition":"persona que acude a una casa o evento por deseo de quien la recibe"},"note":"Shortened an otherwise correct definition."},
+ "9":{"out":{"definition":"la totalité des éléments ou des membres d’une chose"},"note":"Removed direct answer ensemble from definition."},
+ "11":{"note":"Native definition correctly describes part of the heart muscle. Source says insufficient blood, not a complete whole-heart blockage; source flag overstates the issue."},
+ "12":{"note":"Correct pair; flag explanation reverses primary and alternative, but actually uses the listed primary correctly."},
+ "14":{"out":{"example":"Erkek hayvan dişinin yanına yavaşça yaklaştı.","form_used":"Erkek hayvan"},"note":"Replaced generic tree-nesting claim about male animals with a plausible ordinary example."},
+ "15":{"out":{"definition":"endroit où un cours d’eau rejoint un autre ou une étendue d’eau"},"note":"Shortened correct definition."},
+ "17":{"out":{"definition":"personne soutenant un parti favorable à l’égalité et à la protection des plus modestes"},"note":"Shortened correct definition."},
+ "22":{"out":{"example":"Son effondrement physique après la course inquiétait ses proches.","form_used":"effondrement physique"},"note":"Smoothed the original French collocation while retaining the supplied counterpart."},
+ "25":{"note":"Native pair correctly illustrates departure; no material source-sense fault established from the uncommon German train wording."},
+ "28":{"out":{"definition":"faltar algo que se esperaba recibir o ver"},"note":"Replaced a valid negative infinitive with a positive infinitival paraphrase that also passes the template check."},
+ "32":{"out":{"definition":"relatif à une région historique de Tchéquie, à ses habitants et à leur langue"},"note":"Shortened correct definition."},
+ "37":{"note":"Matches actual source definition and example about an easily seen ulterior motive; broad English gloss does not override this selected sense."},
+ "38":{"out":{"example":"Esperamos que pueda irle mejor en su nuevo empleo.","form_used":"irle"},"note":"Natural infinitival construction makes the clitic-bearing primary explicitly match; old conjugated sentence was also grammatical."}
+}

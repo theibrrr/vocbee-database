@@ -1,0 +1,32 @@
+[
+  {
+    "target": "de",
+    "key": "eifersüchtig:jealous_envious",
+    "new_gloss_en": "feeling unhappy because a loved person might prefer someone else"
+  },
+  {
+    "target": "en",
+    "key": "martyr:suffer_for_cause",
+    "new_gloss_en": "to kill someone because of their religious or political beliefs"
+  },
+  {
+    "target": "fr",
+    "key": "pingouin:auk_seabird",
+    "new_gloss_en": "a black-and-white seabird of northern seas"
+  },
+  {
+    "target": "tr",
+    "key": "katot:negative_electrode",
+    "new_gloss_en": "the electrode where reduction occurs"
+  },
+  {
+    "target": "tr",
+    "key": "tire:dash_punctuation",
+    "new_gloss_en": "a short punctuation mark used to join or divide words"
+  },
+  {
+    "target": "tr",
+    "key": "yetim:orphan_child",
+    "new_gloss_en": "a child whose father has died"
+  }
+]

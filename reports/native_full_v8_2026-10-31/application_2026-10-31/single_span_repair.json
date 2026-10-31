@@ -1,0 +1,17 @@
+{
+  "record": "es/sumergir:absorb_engross#tr",
+  "old_form_used": "daldı",
+  "new_form_used": "dalınca",
+  "example": "Kitaba dalınca saatin kaç olduğunu unuttu.",
+  "checks_passed": true,
+  "exported_with_existing_write_native": true,
+  "statistics": {
+    "missing": 0,
+    "stale": 0,
+    "flagged": 0,
+    "highlight_missing": 0,
+    "cloze_missing": 0,
+    "written": 1
+  },
+  "total_hints": 934962
+}

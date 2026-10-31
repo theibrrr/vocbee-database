@@ -1,0 +1,14 @@
+{
+  "batch_counts": {
+    "manual_missing": 612,
+    "mandatory_500": 500,
+    "mandatory_500_b02": 500,
+    "mandatory_500_b03": 500,
+    "mandatory_1787_b04": 1787,
+    "mandatory_2000_b05": 2000
+  },
+  "completed_mandatory_pairs": 5899,
+  "required_mandatory_pairs": 5899,
+  "remaining_mandatory_pairs": 0,
+  "duplicate_pairs": 0
+}

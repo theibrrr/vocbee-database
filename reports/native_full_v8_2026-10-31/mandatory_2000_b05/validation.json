@@ -1,0 +1,53 @@
+{
+  "reviewed": 2000,
+  "accepted": 2000,
+  "existing_pair_texts_preserved": 1201,
+  "revised_pairs": 799,
+  "edited_text_or_span_fields": 1086,
+  "translation_fixes_prepared": 21,
+  "source_gloss_fixes_prepared": 13,
+  "source_usage_fixes_prepared": 8,
+  "originally_automatic_rejected": 708,
+  "original_flags": {
+    "ambiguous": 736,
+    "source": 104,
+    "quality_equivalent": 37,
+    "quality_naturalness": 2,
+    "unverifiable": 357,
+    "grammar": 60,
+    "quality_grammar": 6,
+    "quality_cloze": 2,
+    "quality_language": 11
+  },
+  "target_counts": {
+    "de": 326,
+    "en": 551,
+    "es": 434,
+    "fr": 331,
+    "tr": 358
+  },
+  "native_counts": {
+    "fr": 475,
+    "tr": 455,
+    "en": 175,
+    "es": 298,
+    "de": 597
+  },
+  "automatic_rejections_after_review": 0,
+  "rendered_clozes": 2000,
+  "current_original_source_fingerprints_match": 2000,
+  "validation_note": "Counterpart deltas must accompany native overlays. Source changes remain prepared; all affected native pairs require revalidation before later import.",
+  "paid_api_calls": 0,
+  "pipeline_import": false,
+  "raw_unchanged": true,
+  "export_unchanged": true,
+  "starting_5h_remaining_percent": null,
+  "ending_5h_remaining_percent": null,
+  "completed_at": "2026-10-31T21:39:17.681952+00:00",
+  "remaining_mandatory_pairs": 0,
+  "random_10pct_started": false,
+  "unit_tests_passed": 204,
+  "total_mandatory_reviewed": 5899,
+  "duplicate_pairs": 0,
+  "usage_measurement_note": "User reported a renewed limit during the batch; no numeric new baseline was supplied. Consumption cannot be inferred across the renewal."
+}

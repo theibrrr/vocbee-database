@@ -1,0 +1,30 @@
+{
+  "first_pass_pairs": 267132,
+  "failed_pairs": 21987,
+  "retry_batch_size": 20,
+  "by_target": {
+    "de": {
+      "senses": 2609,
+      "batches": 131
+    },
+    "en": {
+      "senses": 4256,
+      "batches": 213
+    },
+    "es": {
+      "senses": 3614,
+      "batches": 181
+    },
+    "fr": {
+      "senses": 3294,
+      "batches": 165
+    },
+    "tr": {
+      "senses": 2839,
+      "batches": 142
+    }
+  },
+  "total_batches": 832,
+  "input_sha256": "beca3e5f596a941887cb4fae95931adfc52862543da4a5f9218f261de83cab69",
+  "method": "Exact replay of cached first-pass replies through unchanged deterministic checks; no API calls"
+}

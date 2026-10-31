@@ -1,0 +1,58 @@
+{
+  "1": {
+    "out": {
+      "example": "La baisse des températures est un signe de l’hiver."
+    }
+  },
+  "2": {
+    "out": {
+      "definition": "image prise avec un appareil pour conserver un souvenir"
+    }
+  },
+  "3": {
+    "out": {
+      "definition": "a team sport where players hit a ball and run around a field"
+    }
+  },
+  "12": {
+    "out": {
+      "definition": "langue parlée au pays dont Tokyo est la capitale"
+    }
+  },
+  "14": {
+    "out": {
+      "definition": "yemek yiyenlere yemeğin hoş geçmesini dilemek için söylenen söz"
+    },
+    "note": "Afiyet olsun is the practical Turkish meal greeting; definition matches the equivalent, with German lunchtime greeting broader."
+  },
+  "17": {
+    "out": {
+      "definition": "a period lasting a fourth of sixty minutes"
+    },
+    "note": "Native meaning correct. German source example needs: Um zwölf fährt der Bus ab, eine Viertelstunde später, um 12:15, kommt er an. Source delta pending."
+  },
+  "18": {
+    "note": "Native meaning correct. German source example needs: Um zwölf fährt der Bus ab, eine Viertelstunde später, um 12:15, kommt er an. Source delta pending."
+  },
+  "22": {
+    "out": {
+      "definition": "showing the day or time when something happens"
+    }
+  },
+  "23": {
+    "out": {
+      "definition": "bir olay veya durum belirli bir zaman boyunca sona ermeden kalmak",
+      "example": "Yağmur bütün gece boyunca sürmeye devam etti.",
+      "form_used": "sürmeye"
+    }
+  },
+  "27": {
+    "out": {
+      "example": "Böbrekler fazla suyu idrar yoluyla dışarı atmak zorundadır.",
+      "form_used": "atmak"
+    }
+  },
+  "29": {
+    "note": "Native definition and example match use-mind sense. German source example belongs to belief sense; pending source example: Vor der Entscheidung denke ich gründlich über das Problem nach."
+  }
+}

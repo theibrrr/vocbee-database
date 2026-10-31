@@ -1,0 +1,67 @@
+[
+  {
+    "target": "de",
+    "key": "los:away_from_here",
+    "new_gloss_en": "an exclamation urging someone to begin or hurry"
+  },
+  {
+    "target": "tr",
+    "key": "batmak:be_in_debt",
+    "new_gloss_en": "to lose all one’s money or go bankrupt"
+  },
+  {
+    "target": "de",
+    "key": "eifersüchtig:jealous_envious",
+    "new_gloss_en": "feeling unhappy because a loved person might prefer someone else"
+  },
+  {
+    "target": "fr",
+    "key": "pingouin:auk_seabird",
+    "new_gloss_en": "a black-and-white seabird of northern seas"
+  },
+  {
+    "target": "tr",
+    "key": "katot:negative_electrode",
+    "new_gloss_en": "the electrode where reduction occurs"
+  },
+  {
+    "target": "tr",
+    "key": "tire:dash_punctuation",
+    "new_gloss_en": "a short punctuation mark used to join or divide words"
+  },
+  {
+    "target": "tr",
+    "key": "pratisyen:practitioner_general",
+    "new_gloss_en": "providing general medical care without specialization"
+  },
+  {
+    "target": "tr",
+    "key": "bacı:older_sister",
+    "new_gloss_en": "a female sibling, or a woman addressed familiarly as a sister"
+  },
+  {
+    "target": "tr",
+    "key": "ırgalamak:not_matter",
+    "new_gloss_en": "to concern someone or matter to them, often used in negatives"
+  },
+  {
+    "target": "es",
+    "key": "u:and_conjunction",
+    "new_gloss_en": "or, replacing o before a word beginning with the o sound"
+  },
+  {
+    "target": "tr",
+    "key": "ilk:at_first",
+    "new_gloss_en": "first in order, before other people or things"
+  },
+  {
+    "target": "fr",
+    "key": "reposer:place_down",
+    "new_gloss_en": "to put something back down after picking it up"
+  },
+  {
+    "target": "tr",
+    "key": "isabet:well_done",
+    "new_gloss_en": "an expression that something is appropriate or well timed"
+  }
+]

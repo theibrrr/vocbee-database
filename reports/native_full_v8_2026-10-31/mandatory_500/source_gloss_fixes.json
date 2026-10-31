@@ -1,0 +1,22 @@
+[
+  {
+    "target": "de",
+    "key": "los:away_from_here",
+    "new_gloss_en": "an exclamation urging someone to begin or hurry"
+  },
+  {
+    "target": "en",
+    "key": "martyr:suffer_for_cause",
+    "new_gloss_en": "to kill or cause suffering to someone because of their religious or political beliefs"
+  },
+  {
+    "target": "tr",
+    "key": "batmak:be_in_debt",
+    "new_gloss_en": "to lose all one’s money or go bankrupt"
+  },
+  {
+    "target": "tr",
+    "key": "yetim:orphan_child",
+    "new_gloss_en": "a child whose father has died"
+  }
+]

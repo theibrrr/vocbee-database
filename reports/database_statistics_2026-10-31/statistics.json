@@ -1,0 +1,1383 @@
+{
+  "created_at": "2026-10-31T08:48:10.425924+00:00",
+  "database": "dist\\content.db",
+  "size_bytes": 196292608,
+  "meta": [
+    {
+      "key": "built_at",
+      "value": "2026-10-31T02:37:52Z"
+    },
+    {
+      "key": "content_schema_version",
+      "value": "2"
+    },
+    {
+      "key": "content_version",
+      "value": "2.3.0-dev"
+    },
+    {
+      "key": "models",
+      "value": "{\"arbiter\": \"gpt-6-luna\", \"deepseek\": \"deepseek-flash\", \"openai\": \"gpt-6-luna\", \"reviewer\": \"deepseek-v4-pro\", \"reviewer_flash\": \"deepseek-flash\"}"
+    },
+    {
+      "key": "native_langs",
+      "value": "[\"de\", \"en\", \"es\", \"fr\", \"tr\"]"
+    },
+    {
+      "key": "pairs",
+      "value": "[{\"target\": \"en\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"tr\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"de\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"es\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"fr\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}]"
+    },
+    {
+      "key": "prompt_versions",
+      "value": "{\"de\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v3\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"en\": {\"content_arbiter\": \"v3\", \"content_audit\": \"v3\", \"content_generate\": \"v3\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v3\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v5\", \"senses_vote\": \"v4\", \"translate\": \"v3\", \"translate_arbiter\": \"v3\", \"translate_check\": \"v4\"}, \"es\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v3\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"fr\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v3\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"tr\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v4\", \"content_generate\": \"v4\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v3\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v6\", \"senses_vote\": \"v6\", \"translate\": \"v4\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}}"
+    },
+    {
+      "key": "target_lang",
+      "value": "en,tr,de,es,fr"
+    },
+    {
+      "key": "target_langs",
+      "value": "[\"en\", \"tr\", \"de\", \"es\", \"fr\"]"
+    },
+    {
+      "key": "upcoming_langs",
+      "value": "[]"
+    },
+    {
+      "key": "counts",
+      "value": "{\"concepts\": 66783, \"examples\": 66783, \"hints\": 819126, \"senses\": 66783, \"translations\": 451970, \"words\": 43540, \"puzzles\": 18651}"
+    }
+  ],
+  "totals": {
+    "words": 43540,
+    "senses": 66783,
+    "concepts": 66783,
+    "puzzles": 18651,
+    "puzzle_words": 115389,
+    "puzzle_bonus_words": 436917,
+    "definitions": 275997,
+    "examples": 275997,
+    "translations": 451970,
+    "example_translations": 0,
+    "hints": 819126,
+    "curricula": 0,
+    "curriculum_items": 0
+  },
+  "languages": [
+    {
+      "senses": 14649,
+      "words": 8167,
+      "game_eligible_senses": 12356,
+      "lang": "en",
+      "all_word_rows": 8167,
+      "puzzles": 4162,
+      "words_with_play_form": 6709,
+      "multi_sense_words": 4345,
+      "puzzle_unique_senses": 7859,
+      "puzzle_unique_words": 5890
+    },
+    {
+      "senses": 12745,
+      "words": 9142,
+      "game_eligible_senses": 11097,
+      "lang": "tr",
+      "all_word_rows": 9142,
+      "puzzles": 3987,
+      "words_with_play_form": 8032,
+      "multi_sense_words": 2859,
+      "puzzle_unique_senses": 7655,
+      "puzzle_unique_words": 6560
+    },
+    {
+      "senses": 12202,
+      "words": 8926,
+      "game_eligible_senses": 8694,
+      "lang": "de",
+      "all_word_rows": 8926,
+      "puzzles": 2882,
+      "words_with_play_form": 6213,
+      "multi_sense_words": 2618,
+      "puzzle_unique_senses": 5431,
+      "puzzle_unique_words": 4642
+    },
+    {
+      "senses": 13979,
+      "words": 8834,
+      "game_eligible_senses": 10927,
+      "lang": "es",
+      "all_word_rows": 8834,
+      "puzzles": 3841,
+      "words_with_play_form": 6776,
+      "multi_sense_words": 3993,
+      "puzzle_unique_senses": 7258,
+      "puzzle_unique_words": 5707
+    },
+    {
+      "senses": 13208,
+      "words": 8471,
+      "game_eligible_senses": 10349,
+      "lang": "fr",
+      "all_word_rows": 8471,
+      "puzzles": 3779,
+      "words_with_play_form": 6522,
+      "multi_sense_words": 3696,
+      "puzzle_unique_senses": 6991,
+      "puzzle_unique_words": 5538
+    }
+  ],
+  "levels": [
+    {
+      "senses": 1143,
+      "distinct_words": 970,
+      "game_eligible_senses": 1083,
+      "lang": "en",
+      "cefr": "A1",
+      "puzzles": 285
+    },
+    {
+      "senses": 2304,
+      "distinct_words": 1840,
+      "game_eligible_senses": 2108,
+      "lang": "en",
+      "cefr": "A2",
+      "puzzles": 774
+    },
+    {
+      "senses": 4366,
+      "distinct_words": 3294,
+      "game_eligible_senses": 3805,
+      "lang": "en",
+      "cefr": "B1",
+      "puzzles": 1414
+    },
+    {
+      "senses": 5341,
+      "distinct_words": 3821,
+      "game_eligible_senses": 4245,
+      "lang": "en",
+      "cefr": "B2",
+      "puzzles": 1277
+    },
+    {
+      "senses": 1495,
+      "distinct_words": 1133,
+      "game_eligible_senses": 1115,
+      "lang": "en",
+      "cefr": "C1",
+      "puzzles": 412
+    },
+    {
+      "senses": 1309,
+      "distinct_words": 1130,
+      "game_eligible_senses": 1103,
+      "lang": "tr",
+      "cefr": "A1",
+      "puzzles": 278
+    },
+    {
+      "senses": 3125,
+      "distinct_words": 2633,
+      "game_eligible_senses": 2508,
+      "lang": "tr",
+      "cefr": "A2",
+      "puzzles": 934
+    },
+    {
+      "senses": 3856,
+      "distinct_words": 3213,
+      "game_eligible_senses": 3515,
+      "lang": "tr",
+      "cefr": "B1",
+      "puzzles": 1322
+    },
+    {
+      "senses": 3472,
+      "distinct_words": 2925,
+      "game_eligible_senses": 3133,
+      "lang": "tr",
+      "cefr": "B2",
+      "puzzles": 1124
+    },
+    {
+      "senses": 983,
+      "distinct_words": 932,
+      "game_eligible_senses": 838,
+      "lang": "tr",
+      "cefr": "C1",
+      "puzzles": 329
+    },
+    {
+      "senses": 957,
+      "distinct_words": 870,
+      "game_eligible_senses": 851,
+      "lang": "de",
+      "cefr": "A1",
+      "puzzles": 216
+    },
+    {
+      "senses": 2345,
+      "distinct_words": 2126,
+      "game_eligible_senses": 1868,
+      "lang": "de",
+      "cefr": "A2",
+      "puzzles": 691
+    },
+    {
+      "senses": 4080,
+      "distinct_words": 3451,
+      "game_eligible_senses": 2986,
+      "lang": "de",
+      "cefr": "B1",
+      "puzzles": 1096
+    },
+    {
+      "senses": 3877,
+      "distinct_words": 3233,
+      "game_eligible_senses": 2472,
+      "lang": "de",
+      "cefr": "B2",
+      "puzzles": 706
+    },
+    {
+      "senses": 943,
+      "distinct_words": 865,
+      "game_eligible_senses": 517,
+      "lang": "de",
+      "cefr": "C1",
+      "puzzles": 173
+    },
+    {
+      "senses": 951,
+      "distinct_words": 842,
+      "game_eligible_senses": 862,
+      "lang": "es",
+      "cefr": "A1",
+      "puzzles": 238
+    },
+    {
+      "senses": 2623,
+      "distinct_words": 2225,
+      "game_eligible_senses": 2247,
+      "lang": "es",
+      "cefr": "A2",
+      "puzzles": 824
+    },
+    {
+      "senses": 4253,
+      "distinct_words": 3467,
+      "game_eligible_senses": 3423,
+      "lang": "es",
+      "cefr": "B1",
+      "puzzles": 1318
+    },
+    {
+      "senses": 5019,
+      "distinct_words": 3901,
+      "game_eligible_senses": 3677,
+      "lang": "es",
+      "cefr": "B2",
+      "puzzles": 1180
+    },
+    {
+      "senses": 1133,
+      "distinct_words": 970,
+      "game_eligible_senses": 718,
+      "lang": "es",
+      "cefr": "C1",
+      "puzzles": 281
+    },
+    {
+      "senses": 923,
+      "distinct_words": 822,
+      "game_eligible_senses": 804,
+      "lang": "fr",
+      "cefr": "A1",
+      "puzzles": 217
+    },
+    {
+      "senses": 2449,
+      "distinct_words": 2099,
+      "game_eligible_senses": 2048,
+      "lang": "fr",
+      "cefr": "A2",
+      "puzzles": 788
+    },
+    {
+      "senses": 4080,
+      "distinct_words": 3326,
+      "game_eligible_senses": 3330,
+      "lang": "fr",
+      "cefr": "B1",
+      "puzzles": 1306
+    },
+    {
+      "senses": 4571,
+      "distinct_words": 3586,
+      "game_eligible_senses": 3373,
+      "lang": "fr",
+      "cefr": "B2",
+      "puzzles": 1131
+    },
+    {
+      "senses": 1185,
+      "distinct_words": 1049,
+      "game_eligible_senses": 794,
+      "lang": "fr",
+      "cefr": "C1",
+      "puzzles": 337
+    }
+  ],
+  "puzzles": [],
+  "translation_matrix": [
+    {
+      "target": "de",
+      "native_lang": "en",
+      "translation_rows": 21148,
+      "translated_senses": 12202
+    },
+    {
+      "target": "de",
+      "native_lang": "es",
+      "translation_rows": 19901,
+      "translated_senses": 12202
+    },
+    {
+      "target": "de",
+      "native_lang": "fr",
+      "translation_rows": 19570,
+      "translated_senses": 12202
+    },
+    {
+      "target": "de",
+      "native_lang": "tr",
+      "translation_rows": 20017,
+      "translated_senses": 12202
+    },
+    {
+      "target": "en",
+      "native_lang": "de",
+      "translation_rows": 26344,
+      "translated_senses": 14649
+    },
+    {
+      "target": "en",
+      "native_lang": "es",
+      "translation_rows": 25917,
+      "translated_senses": 14649
+    },
+    {
+      "target": "en",
+      "native_lang": "fr",
+      "translation_rows": 25103,
+      "translated_senses": 14649
+    },
+    {
+      "target": "en",
+      "native_lang": "tr",
+      "translation_rows": 26187,
+      "translated_senses": 14649
+    },
+    {
+      "target": "es",
+      "native_lang": "de",
+      "translation_rows": 23249,
+      "translated_senses": 13979
+    },
+    {
+      "target": "es",
+      "native_lang": "en",
+      "translation_rows": 24378,
+      "translated_senses": 13979
+    },
+    {
+      "target": "es",
+      "native_lang": "fr",
+      "translation_rows": 21992,
+      "translated_senses": 13979
+    },
+    {
+      "target": "es",
+      "native_lang": "tr",
+      "translation_rows": 22674,
+      "translated_senses": 13979
+    },
+    {
+      "target": "fr",
+      "native_lang": "de",
+      "translation_rows": 22452,
+      "translated_senses": 13208
+    },
+    {
+      "target": "fr",
+      "native_lang": "en",
+      "translation_rows": 23393,
+      "translated_senses": 13208
+    },
+    {
+      "target": "fr",
+      "native_lang": "es",
+      "translation_rows": 21448,
+      "translated_senses": 13208
+    },
+    {
+      "target": "fr",
+      "native_lang": "tr",
+      "translation_rows": 21634,
+      "translated_senses": 13208
+    },
+    {
+      "target": "tr",
+      "native_lang": "de",
+      "translation_rows": 22251,
+      "translated_senses": 12745
+    },
+    {
+      "target": "tr",
+      "native_lang": "en",
+      "translation_rows": 21955,
+      "translated_senses": 12745
+    },
+    {
+      "target": "tr",
+      "native_lang": "es",
+      "translation_rows": 21328,
+      "translated_senses": 12745
+    },
+    {
+      "target": "tr",
+      "native_lang": "fr",
+      "translation_rows": 21029,
+      "translated_senses": 12745
+    }
+  ],
+  "pos": [
+    {
+      "lang": "de",
+      "pos": "adjective",
+      "senses": 1907
+    },
+    {
+      "lang": "de",
+      "pos": "adverb",
+      "senses": 628
+    },
+    {
+      "lang": "de",
+      "pos": "conjunction",
+      "senses": 48
+    },
+    {
+      "lang": "de",
+      "pos": "determiner",
+      "senses": 16
+    },
+    {
+      "lang": "de",
+      "pos": "interjection",
+      "senses": 17
+    },
+    {
+      "lang": "de",
+      "pos": "modal",
+      "senses": 8
+    },
+    {
+      "lang": "de",
+      "pos": "noun",
+      "senses": 6151
+    },
+    {
+      "lang": "de",
+      "pos": "numeral",
+      "senses": 45
+    },
+    {
+      "lang": "de",
+      "pos": "particle",
+      "senses": 12
+    },
+    {
+      "lang": "de",
+      "pos": "preposition",
+      "senses": 126
+    },
+    {
+      "lang": "de",
+      "pos": "pronoun",
+      "senses": 34
+    },
+    {
+      "lang": "de",
+      "pos": "verb",
+      "senses": 3210
+    },
+    {
+      "lang": "en",
+      "pos": "adjective",
+      "senses": 2710
+    },
+    {
+      "lang": "en",
+      "pos": "adverb",
+      "senses": 784
+    },
+    {
+      "lang": "en",
+      "pos": "conjunction",
+      "senses": 39
+    },
+    {
+      "lang": "en",
+      "pos": "determiner",
+      "senses": 50
+    },
+    {
+      "lang": "en",
+      "pos": "interjection",
+      "senses": 13
+    },
+    {
+      "lang": "en",
+      "pos": "modal",
+      "senses": 26
+    },
+    {
+      "lang": "en",
+      "pos": "noun",
+      "senses": 7610
+    },
+    {
+      "lang": "en",
+      "pos": "numeral",
+      "senses": 34
+    },
+    {
+      "lang": "en",
+      "pos": "particle",
+      "senses": 1
+    },
+    {
+      "lang": "en",
+      "pos": "preposition",
+      "senses": 124
+    },
+    {
+      "lang": "en",
+      "pos": "pronoun",
+      "senses": 73
+    },
+    {
+      "lang": "en",
+      "pos": "verb",
+      "senses": 3185
+    },
+    {
+      "lang": "es",
+      "pos": "adjective",
+      "senses": 2518
+    },
+    {
+      "lang": "es",
+      "pos": "adverb",
+      "senses": 412
+    },
+    {
+      "lang": "es",
+      "pos": "conjunction",
+      "senses": 23
+    },
+    {
+      "lang": "es",
+      "pos": "determiner",
+      "senses": 17
+    },
+    {
+      "lang": "es",
+      "pos": "interjection",
+      "senses": 22
+    },
+    {
+      "lang": "es",
+      "pos": "noun",
+      "senses": 7715
+    },
+    {
+      "lang": "es",
+      "pos": "numeral",
+      "senses": 23
+    },
+    {
+      "lang": "es",
+      "pos": "particle",
+      "senses": 1
+    },
+    {
+      "lang": "es",
+      "pos": "preposition",
+      "senses": 50
+    },
+    {
+      "lang": "es",
+      "pos": "pronoun",
+      "senses": 42
+    },
+    {
+      "lang": "es",
+      "pos": "verb",
+      "senses": 3156
+    },
+    {
+      "lang": "fr",
+      "pos": "adjective",
+      "senses": 2401
+    },
+    {
+      "lang": "fr",
+      "pos": "adverb",
+      "senses": 442
+    },
+    {
+      "lang": "fr",
+      "pos": "conjunction",
+      "senses": 25
+    },
+    {
+      "lang": "fr",
+      "pos": "determiner",
+      "senses": 14
+    },
+    {
+      "lang": "fr",
+      "pos": "interjection",
+      "senses": 18
+    },
+    {
+      "lang": "fr",
+      "pos": "noun",
+      "senses": 7120
+    },
+    {
+      "lang": "fr",
+      "pos": "numeral",
+      "senses": 44
+    },
+    {
+      "lang": "fr",
+      "pos": "preposition",
+      "senses": 76
+    },
+    {
+      "lang": "fr",
+      "pos": "pronoun",
+      "senses": 62
+    },
+    {
+      "lang": "fr",
+      "pos": "verb",
+      "senses": 3006
+    },
+    {
+      "lang": "tr",
+      "pos": "adjective",
+      "senses": 2083
+    },
+    {
+      "lang": "tr",
+      "pos": "adverb",
+      "senses": 569
+    },
+    {
+      "lang": "tr",
+      "pos": "conjunction",
+      "senses": 43
+    },
+    {
+      "lang": "tr",
+      "pos": "determiner",
+      "senses": 23
+    },
+    {
+      "lang": "tr",
+      "pos": "interjection",
+      "senses": 79
+    },
+    {
+      "lang": "tr",
+      "pos": "noun",
+      "senses": 7379
+    },
+    {
+      "lang": "tr",
+      "pos": "numeral",
+      "senses": 59
+    },
+    {
+      "lang": "tr",
+      "pos": "particle",
+      "senses": 6
+    },
+    {
+      "lang": "tr",
+      "pos": "preposition",
+      "senses": 74
+    },
+    {
+      "lang": "tr",
+      "pos": "pronoun",
+      "senses": 66
+    },
+    {
+      "lang": "tr",
+      "pos": "verb",
+      "senses": 2364
+    }
+  ],
+  "status": [
+    {
+      "status": "active",
+      "n": 66783
+    }
+  ],
+  "puzzle_details": [
+    {
+      "lang": "de",
+      "cefr": "A1",
+      "puzzles": 216,
+      "avg_answers": 5.79,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "de",
+      "cefr": "A2",
+      "puzzles": 691,
+      "avg_answers": 6.2,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "de",
+      "cefr": "B1",
+      "puzzles": 1096,
+      "avg_answers": 6.05,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "de",
+      "cefr": "B2",
+      "puzzles": 706,
+      "avg_answers": 5.94,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "de",
+      "cefr": "C1",
+      "puzzles": 173,
+      "avg_answers": 5.26,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "en",
+      "cefr": "A1",
+      "puzzles": 285,
+      "avg_answers": 5.96,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "en",
+      "cefr": "A2",
+      "puzzles": 774,
+      "avg_answers": 6.36,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "en",
+      "cefr": "B1",
+      "puzzles": 1414,
+      "avg_answers": 6.3,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "en",
+      "cefr": "B2",
+      "puzzles": 1277,
+      "avg_answers": 6.39,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "en",
+      "cefr": "C1",
+      "puzzles": 412,
+      "avg_answers": 5.62,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "es",
+      "cefr": "A1",
+      "puzzles": 238,
+      "avg_answers": 5.75,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "es",
+      "cefr": "A2",
+      "puzzles": 824,
+      "avg_answers": 6.23,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "es",
+      "cefr": "B1",
+      "puzzles": 1318,
+      "avg_answers": 6.32,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "es",
+      "cefr": "B2",
+      "puzzles": 1180,
+      "avg_answers": 6.32,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "es",
+      "cefr": "C1",
+      "puzzles": 281,
+      "avg_answers": 5.54,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "fr",
+      "cefr": "A1",
+      "puzzles": 217,
+      "avg_answers": 5.71,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "fr",
+      "cefr": "A2",
+      "puzzles": 788,
+      "avg_answers": 6.2,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "fr",
+      "cefr": "B1",
+      "puzzles": 1306,
+      "avg_answers": 6.46,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "fr",
+      "cefr": "B2",
+      "puzzles": 1131,
+      "avg_answers": 6.42,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "fr",
+      "cefr": "C1",
+      "puzzles": 337,
+      "avg_answers": 5.5,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "tr",
+      "cefr": "A1",
+      "puzzles": 278,
+      "avg_answers": 5.74,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "tr",
+      "cefr": "A2",
+      "puzzles": 934,
+      "avg_answers": 6.18,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "tr",
+      "cefr": "B1",
+      "puzzles": 1322,
+      "avg_answers": 6.39,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "tr",
+      "cefr": "B2",
+      "puzzles": 1124,
+      "avg_answers": 6.21,
+      "min_answers": 4,
+      "max_answers": 8
+    },
+    {
+      "lang": "tr",
+      "cefr": "C1",
+      "puzzles": 329,
+      "avg_answers": 5.51,
+      "min_answers": 4,
+      "max_answers": 8
+    }
+  ],
+  "wheel_sizes": [
+    {
+      "lang": "de",
+      "letters": 5,
+      "puzzles": 7
+    },
+    {
+      "lang": "de",
+      "letters": 6,
+      "puzzles": 95
+    },
+    {
+      "lang": "de",
+      "letters": 7,
+      "puzzles": 429
+    },
+    {
+      "lang": "de",
+      "letters": 8,
+      "puzzles": 926
+    },
+    {
+      "lang": "de",
+      "letters": 9,
+      "puzzles": 1425
+    },
+    {
+      "lang": "en",
+      "letters": 5,
+      "puzzles": 100
+    },
+    {
+      "lang": "en",
+      "letters": 6,
+      "puzzles": 539
+    },
+    {
+      "lang": "en",
+      "letters": 7,
+      "puzzles": 1039
+    },
+    {
+      "lang": "en",
+      "letters": 8,
+      "puzzles": 1248
+    },
+    {
+      "lang": "en",
+      "letters": 9,
+      "puzzles": 1236
+    },
+    {
+      "lang": "es",
+      "letters": 5,
+      "puzzles": 10
+    },
+    {
+      "lang": "es",
+      "letters": 6,
+      "puzzles": 146
+    },
+    {
+      "lang": "es",
+      "letters": 7,
+      "puzzles": 704
+    },
+    {
+      "lang": "es",
+      "letters": 8,
+      "puzzles": 1453
+    },
+    {
+      "lang": "es",
+      "letters": 9,
+      "puzzles": 1528
+    },
+    {
+      "lang": "fr",
+      "letters": 5,
+      "puzzles": 12
+    },
+    {
+      "lang": "fr",
+      "letters": 6,
+      "puzzles": 189
+    },
+    {
+      "lang": "fr",
+      "letters": 7,
+      "puzzles": 756
+    },
+    {
+      "lang": "fr",
+      "letters": 8,
+      "puzzles": 1360
+    },
+    {
+      "lang": "fr",
+      "letters": 9,
+      "puzzles": 1462
+    },
+    {
+      "lang": "tr",
+      "letters": 5,
+      "puzzles": 295
+    },
+    {
+      "lang": "tr",
+      "letters": 6,
+      "puzzles": 879
+    },
+    {
+      "lang": "tr",
+      "letters": 7,
+      "puzzles": 1177
+    },
+    {
+      "lang": "tr",
+      "letters": 8,
+      "puzzles": 1042
+    },
+    {
+      "lang": "tr",
+      "letters": 9,
+      "puzzles": 594
+    }
+  ],
+  "definition_coverage": [
+    {
+      "target": "de",
+      "text_lang": "de",
+      "senses": 12202
+    },
+    {
+      "target": "de",
+      "text_lang": "en",
+      "senses": 9532
+    },
+    {
+      "target": "de",
+      "text_lang": "es",
+      "senses": 9545
+    },
+    {
+      "target": "de",
+      "text_lang": "fr",
+      "senses": 9532
+    },
+    {
+      "target": "de",
+      "text_lang": "tr",
+      "senses": 9302
+    },
+    {
+      "target": "en",
+      "text_lang": "de",
+      "senses": 11529
+    },
+    {
+      "target": "en",
+      "text_lang": "en",
+      "senses": 14649
+    },
+    {
+      "target": "en",
+      "text_lang": "es",
+      "senses": 11615
+    },
+    {
+      "target": "en",
+      "text_lang": "fr",
+      "senses": 11552
+    },
+    {
+      "target": "en",
+      "text_lang": "tr",
+      "senses": 11335
+    },
+    {
+      "target": "es",
+      "text_lang": "de",
+      "senses": 11067
+    },
+    {
+      "target": "es",
+      "text_lang": "en",
+      "senses": 11175
+    },
+    {
+      "target": "es",
+      "text_lang": "es",
+      "senses": 13979
+    },
+    {
+      "target": "es",
+      "text_lang": "fr",
+      "senses": 11176
+    },
+    {
+      "target": "es",
+      "text_lang": "tr",
+      "senses": 11109
+    },
+    {
+      "target": "fr",
+      "text_lang": "de",
+      "senses": 10487
+    },
+    {
+      "target": "fr",
+      "text_lang": "en",
+      "senses": 10550
+    },
+    {
+      "target": "fr",
+      "text_lang": "es",
+      "senses": 10581
+    },
+    {
+      "target": "fr",
+      "text_lang": "fr",
+      "senses": 13208
+    },
+    {
+      "target": "fr",
+      "text_lang": "tr",
+      "senses": 10446
+    },
+    {
+      "target": "tr",
+      "text_lang": "de",
+      "senses": 9625
+    },
+    {
+      "target": "tr",
+      "text_lang": "en",
+      "senses": 9667
+    },
+    {
+      "target": "tr",
+      "text_lang": "es",
+      "senses": 9711
+    },
+    {
+      "target": "tr",
+      "text_lang": "fr",
+      "senses": 9678
+    },
+    {
+      "target": "tr",
+      "text_lang": "tr",
+      "senses": 12745
+    }
+  ],
+  "example_coverage": [
+    {
+      "target": "de",
+      "text_lang": "de",
+      "senses": 12202
+    },
+    {
+      "target": "de",
+      "text_lang": "en",
+      "senses": 9532
+    },
+    {
+      "target": "de",
+      "text_lang": "es",
+      "senses": 9545
+    },
+    {
+      "target": "de",
+      "text_lang": "fr",
+      "senses": 9532
+    },
+    {
+      "target": "de",
+      "text_lang": "tr",
+      "senses": 9302
+    },
+    {
+      "target": "en",
+      "text_lang": "de",
+      "senses": 11529
+    },
+    {
+      "target": "en",
+      "text_lang": "en",
+      "senses": 14649
+    },
+    {
+      "target": "en",
+      "text_lang": "es",
+      "senses": 11615
+    },
+    {
+      "target": "en",
+      "text_lang": "fr",
+      "senses": 11552
+    },
+    {
+      "target": "en",
+      "text_lang": "tr",
+      "senses": 11335
+    },
+    {
+      "target": "es",
+      "text_lang": "de",
+      "senses": 11067
+    },
+    {
+      "target": "es",
+      "text_lang": "en",
+      "senses": 11175
+    },
+    {
+      "target": "es",
+      "text_lang": "es",
+      "senses": 13979
+    },
+    {
+      "target": "es",
+      "text_lang": "fr",
+      "senses": 11176
+    },
+    {
+      "target": "es",
+      "text_lang": "tr",
+      "senses": 11109
+    },
+    {
+      "target": "fr",
+      "text_lang": "de",
+      "senses": 10487
+    },
+    {
+      "target": "fr",
+      "text_lang": "en",
+      "senses": 10550
+    },
+    {
+      "target": "fr",
+      "text_lang": "es",
+      "senses": 10581
+    },
+    {
+      "target": "fr",
+      "text_lang": "fr",
+      "senses": 13208
+    },
+    {
+      "target": "fr",
+      "text_lang": "tr",
+      "senses": 10446
+    },
+    {
+      "target": "tr",
+      "text_lang": "de",
+      "senses": 9625
+    },
+    {
+      "target": "tr",
+      "text_lang": "en",
+      "senses": 9667
+    },
+    {
+      "target": "tr",
+      "text_lang": "es",
+      "senses": 9711
+    },
+    {
+      "target": "tr",
+      "text_lang": "fr",
+      "senses": 9678
+    },
+    {
+      "target": "tr",
+      "text_lang": "tr",
+      "senses": 12745
+    }
+  ],
+  "puzzle_eligible_coverage": [
+    {
+      "lang": "de",
+      "eligible_senses": 8694,
+      "used_in_grid": 5431
+    },
+    {
+      "lang": "en",
+      "eligible_senses": 12356,
+      "used_in_grid": 7859
+    },
+    {
+      "lang": "es",
+      "eligible_senses": 10927,
+      "used_in_grid": 7258
+    },
+    {
+      "lang": "fr",
+      "eligible_senses": 10349,
+      "used_in_grid": 6991
+    },
+    {
+      "lang": "tr",
+      "eligible_senses": 11097,
+      "used_in_grid": 7655
+    }
+  ],
+  "level_totals": [
+    {
+      "cefr": "A1",
+      "senses": 5283,
+      "distinct_words": 4634,
+      "puzzles": 1234
+    },
+    {
+      "cefr": "A2",
+      "senses": 12846,
+      "distinct_words": 10923,
+      "puzzles": 4011
+    },
+    {
+      "cefr": "B1",
+      "senses": 20635,
+      "distinct_words": 16751,
+      "puzzles": 6456
+    },
+    {
+      "cefr": "B2",
+      "senses": 22280,
+      "distinct_words": 17466,
+      "puzzles": 5418
+    },
+    {
+      "cefr": "C1",
+      "senses": 5739,
+      "distinct_words": 4949,
+      "puzzles": 1532
+    }
+  ]
+}

@@ -1,0 +1,750 @@
+{
+  "translation_fixes.jsonl": [
+    {
+      "target": "en",
+      "key": "entry:competition_submission",
+      "field": "translation_fr",
+      "new_value": "œuvre présentée",
+      "alternatives": [
+        "envoi"
+      ],
+      "severity": "error",
+      "reason": "Corrected source counterparts from participation/candidacy activity to the submitted work; translation delta must be applied with this approved pair.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "en",
+      "key": "gasp:breathe_suddenly_because",
+      "field": "translation_fr",
+      "new_value": "inspirer brusquement",
+      "alternatives": [
+        "avoir le souffle coupé"
+      ],
+      "severity": "error",
+      "reason": "Haleter means panting and is unsuitable for a single surprised intake of breath. Corrected counterpart and native pair together; retain translation delta for import.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "es",
+      "key": "donde:relative_where",
+      "field": "translation_tr",
+      "new_value": "-dığı yer",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "Normalized malformed (-) notation to a standard bound relative marker; example and actual span are correct. Apply notation delta with the reviewed pair.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "es",
+      "key": "superlativo:grammar_superlative",
+      "field": "translation_tr",
+      "new_value": "en yüksek dereceyi bildiren",
+      "alternatives": [
+        "üstünlük derecesinde"
+      ],
+      "severity": "error",
+      "reason": "Replaced malformed en üstünlük bildiren with a grammatical counterpart; source delta accompanies the revised native pair.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "faillir:almost_do",
+      "field": "translation_en",
+      "new_value": "almost",
+      "alternatives": [
+        "nearly"
+      ],
+      "severity": "error",
+      "reason": "Replaced variable-verb placeholder to almost do with actual English grammatical equivalents; existing almost fell is natural and correct.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "siéger:serve_member_council",
+      "field": "translation_tr",
+      "new_value": "üye olarak görev yapmak",
+      "alternatives": [
+        "üyelik görevini yürütmek"
+      ],
+      "severity": "error",
+      "reason": "Corrected unnatural üyelik yapmak counterpart; existing example already uses the natural role expression.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "onun:his_her_its",
+      "field": "translation_fr",
+      "new_value": "son",
+      "alternatives": [
+        "sa",
+        "ses"
+      ],
+      "severity": "error",
+      "reason": "Split comma-joined grammatical variants into actual alternatives. Existing sentence and Sa span are correct.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "paça:soup_trotters",
+      "field": "translation_de",
+      "new_value": "Suppe aus Tierfüßen",
+      "alternatives": [
+        "Paça-Suppe"
+      ],
+      "severity": "error",
+      "reason": "Replaced unnatural Fußsuppe with clear German wording and removed culturally wrong traditional-pork claim for Turkish paça. Counterpart delta accompanies the revised pair.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "de",
+      "key": "Mahlzeit:informal_greeting_around",
+      "field": "translation_tr",
+      "new_value": "merhaba",
+      "alternatives": [
+        "iyi günler"
+      ],
+      "severity": "error",
+      "reason": "German Mahlzeit is a lunchtime greeting in this source, not a wish to enjoy food. Turkish functional greeting corrected.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "es",
+      "key": "antelación:advance_notice",
+      "field": "translation_tr",
+      "new_value": "önceden",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "Erkenlik is not a natural equivalent; önceden expresses antelación in advance-time constructions.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "terbiye:mixture_ingredients_such",
+      "field": "translation_de",
+      "new_value": "Legierung aus Eigelb und Sahne",
+      "alternatives": [
+        "Legierung"
+      ],
+      "severity": "error",
+      "reason": "Culinary Legierung is valid, unlike the alloy interpretation in the flag. Counterpart clarified for this culinary sense.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "yetim:orphan_child",
+      "field": "translation_de",
+      "new_value": "vaterlose Waise",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "Turkish yetim specifically denotes a child whose father has died. Broad German Waise narrowed; existing prior-party source-gloss correction also applies.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "de",
+      "key": "Mahlzeit:informal_greeting_around",
+      "field": "translation_fr",
+      "new_value": "bonjour",
+      "alternatives": [
+        "salut"
+      ],
+      "severity": "error",
+      "reason": "Functional lunchtime greeting; bon appétit is a meal wish.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "es",
+      "key": "cocido:stew_dish",
+      "field": "translation_fr",
+      "new_value": "ragoût espagnol",
+      "alternatives": [
+        "cocido"
+      ],
+      "severity": "error",
+      "reason": "Replace distinct French dish pot-au-feu with descriptive Spanish stew equivalent.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "barrage:roadblock",
+      "field": "translation_es",
+      "new_value": "barrera",
+      "alternatives": [
+        "bloqueo"
+      ],
+      "severity": "error",
+      "reason": "Correct physical roadblock equivalent; checkpoint control was too broad.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "manquer:nearly_fail_to_do",
+      "field": "translation_en",
+      "new_value": "to almost",
+      "alternatives": [
+        "to nearly"
+      ],
+      "severity": "error",
+      "reason": "French manquer de + infinitive describes nearly doing something; remove dummy do from English counterpart.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "yetim:orphan_child",
+      "field": "translation_es",
+      "new_value": "huérfano de padre",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "Father-specific Turkish yetim; narrow counterpart to match source.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "yetim:orphan_child",
+      "field": "translation_fr",
+      "new_value": "orphelin de père",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "Father-specific Turkish yetim; narrow counterpart to match source.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "de",
+      "key": "Mahlzeit:informal_greeting_around",
+      "field": "translation_es",
+      "new_value": "hola",
+      "alternatives": [
+        "buenas tardes"
+      ],
+      "severity": "error",
+      "reason": "Functional lunchtime greeting; meal wish buen provecho does not match this source sense.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "de",
+      "key": "entfallen:be_cancelled",
+      "field": "translation_en",
+      "new_value": "to be canceled",
+      "alternatives": [],
+      "severity": "error",
+      "reason": "American spelling normalized in counterpart and example.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "en",
+      "key": "overflow:excess_amount",
+      "field": "translation_de",
+      "new_value": "überschüssige Menge",
+      "alternatives": [
+        "Überlauf"
+      ],
+      "severity": "error",
+      "reason": "Use natural excess-amount counterpart rather than unrelated river flood.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "en",
+      "key": "spell:write_letters",
+      "field": "translation_tr",
+      "new_value": "harf harf söylemek",
+      "alternatives": [
+        "hecelemek"
+      ],
+      "severity": "error",
+      "reason": "Spelling letters differs from syllabifying; add explicit natural equivalent.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "en",
+      "key": "subject:person_animal_studied",
+      "field": "translation_de",
+      "new_value": "Versuchsobjekt",
+      "alternatives": [
+        "Versuchsperson"
+      ],
+      "severity": "error",
+      "reason": "Add natural human experiment-subject alternative already used correctly in example.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "manquer:nearly_fail_to_do",
+      "field": "translation_de",
+      "new_value": "beinahe",
+      "alternatives": [
+        "fast"
+      ],
+      "severity": "error",
+      "reason": "Remove placeholder etwas tun; French manquer de expresses nearly doing something.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "fr",
+      "key": "signer:sign_language",
+      "field": "translation_es",
+      "new_value": "signar",
+      "alternatives": [
+        "comunicarse en lengua de signos"
+      ],
+      "severity": "error",
+      "reason": "Add natural descriptive equivalent matching existing correct signed communication example.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "tr",
+      "key": "güneşlemek:sun_dry",
+      "field": "translation_de",
+      "new_value": "in der Sonne trocknen",
+      "alternatives": [
+        "sonnen"
+      ],
+      "severity": "error",
+      "reason": "Add explicit transitive sun-drying counterpart.",
+      "source": "codex_native_mandatory_500"
+    },
+    {
+      "target": "de",
+      "key": "abraten:advise_against",
+      "field": "translation_tr",
+      "new_value": "yapmamayı tavsiye etmek",
+      "alternatives": [
+        "yapmamayı önermek",
+        "vazgeçirmeye çalışmak"
+      ],
+      "severity": "error",
+      "reason": "Add functional advise-against counterpart to avoid placeholder yapma in example.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "en",
+      "key": "her:belonging_to_female",
+      "field": "translation_fr",
+      "new_value": "son",
+      "alternatives": [
+        "sa",
+        "ses"
+      ],
+      "severity": "error",
+      "reason": "Separate French possessive variants rather than one comma-joined equivalent.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "en",
+      "key": "insecure:lacking_confidence",
+      "field": "translation_fr",
+      "new_value": "peu sûr de soi",
+      "alternatives": [
+        "peu assuré"
+      ],
+      "severity": "error",
+      "reason": "Add natural insecurity adjective alternative for matcher-compatible example.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "en",
+      "key": "outgrow:become_too_big",
+      "field": "translation_es",
+      "new_value": "quedarle pequeño",
+      "alternatives": [
+        "quedarle chico",
+        "crecer demasiado para"
+      ],
+      "severity": "error",
+      "reason": "Add natural outgrowing construction; preserve actual growth meaning.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "en",
+      "key": "their:belonging_one_person",
+      "field": "translation_fr",
+      "new_value": "son",
+      "alternatives": [
+        "sa",
+        "ses"
+      ],
+      "severity": "error",
+      "reason": "Split distinct French possessive forms for matching.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "es",
+      "key": "ascender:get_promoted",
+      "field": "translation_fr",
+      "new_value": "être promu",
+      "alternatives": [
+        "monter en grade"
+      ],
+      "severity": "error",
+      "reason": "Correct intransitive get-promoted counterpart rather than active promote-someone.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "es",
+      "key": "cuyo:whose_relative",
+      "field": "translation_tr",
+      "new_value": "ki onun",
+      "alternatives": [
+        "-nın"
+      ],
+      "severity": "error",
+      "reason": "Use explicit Turkish possessive relative construction matching counterpart.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "es",
+      "key": "desconocer:not_recognize",
+      "field": "translation_fr",
+      "new_value": "ne pas reconnaître",
+      "alternatives": [
+        "méconnaître"
+      ],
+      "severity": "error",
+      "reason": "Add equivalent for failure to recognize; retain actual known-person meaning.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "es",
+      "key": "ferroviario:railway_worker",
+      "field": "translation_tr",
+      "new_value": "demir yolu işçisi",
+      "alternatives": [
+        "demiryolu işçisi"
+      ],
+      "severity": "error",
+      "reason": "Replace incorrect demir yolcu with railway worker.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "alibi:evidence_was_elsewhere",
+      "field": "translation_tr",
+      "new_value": "sağlam mazeret",
+      "alternatives": [
+        "alibi"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "bilan:total_number_people",
+      "field": "translation_en",
+      "new_value": "casualty toll",
+      "alternatives": [
+        "death toll"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "copiner:be_friends_girls",
+      "field": "translation_es",
+      "new_value": "ser amigos",
+      "alternatives": [
+        "ser amigas"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "faillir:almost_do",
+      "field": "translation_de",
+      "new_value": "fast",
+      "alternatives": [
+        "beinahe"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "fleurir:decorate_place_object",
+      "field": "translation_en",
+      "new_value": "decorate with flowers",
+      "alternatives": [
+        "flower"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "principal:main_most_important",
+      "field": "translation_de",
+      "new_value": "wichtigste",
+      "alternatives": [
+        "Haupt-",
+        "hauptsächlich"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "fr",
+      "key": "risquer:be_likely",
+      "field": "translation_tr",
+      "new_value": "muhtemel olmak",
+      "alternatives": [
+        "olası olmak",
+        "ihtimali bulunmak",
+        "ihtimali olmak"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "tr",
+      "key": "emanet:something_entrusted",
+      "field": "translation_en",
+      "new_value": "entrusted item",
+      "alternatives": [
+        "deposit"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "tr",
+      "key": "kendisi:he_she_polite",
+      "field": "translation_es",
+      "new_value": "él",
+      "alternatives": [
+        "ella"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "tr",
+      "key": "kendisi:he_she_polite",
+      "field": "translation_fr",
+      "new_value": "il",
+      "alternatives": [
+        "elle"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "tr",
+      "key": "servis:maintenance_repair_vehicle",
+      "field": "translation_de",
+      "new_value": "Wartung",
+      "alternatives": [
+        "Reparatur",
+        "Service"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    },
+    {
+      "target": "tr",
+      "key": "yaptırmak:cause_to_do",
+      "field": "translation_en",
+      "new_value": "have something done",
+      "alternatives": [
+        "get something done"
+      ],
+      "severity": "error",
+      "reason": "Meaning and grammar checked; original representation/alternative note resolved by editorial review.",
+      "source": "codex_native_mandatory_2000_b05"
+    }
+  ],
+  "source_gloss_fixes.json": [
+    {
+      "target": "de",
+      "key": "los:away_from_here",
+      "new_gloss_en": "an exclamation urging someone to begin or hurry"
+    },
+    {
+      "target": "en",
+      "key": "martyr:suffer_for_cause",
+      "new_gloss_en": "to kill someone because of their religious or political beliefs"
+    },
+    {
+      "target": "tr",
+      "key": "batmak:be_in_debt",
+      "new_gloss_en": "to lose all one’s money or go bankrupt"
+    },
+    {
+      "target": "tr",
+      "key": "yetim:orphan_child",
+      "new_gloss_en": "a child whose father has died"
+    },
+    {
+      "target": "de",
+      "key": "eifersüchtig:jealous_envious",
+      "new_gloss_en": "feeling unhappy because a loved person might prefer someone else"
+    },
+    {
+      "target": "fr",
+      "key": "pingouin:auk_seabird",
+      "new_gloss_en": "a black-and-white seabird of northern seas"
+    },
+    {
+      "target": "tr",
+      "key": "katot:negative_electrode",
+      "new_gloss_en": "the electrode where reduction occurs"
+    },
+    {
+      "target": "tr",
+      "key": "tire:dash_punctuation",
+      "new_gloss_en": "a short punctuation mark used to join or divide words"
+    },
+    {
+      "target": "en",
+      "key": "closure:shutting_down",
+      "new_gloss_en": "the temporary or permanent shutting of a business, school, or road"
+    },
+    {
+      "target": "fr",
+      "key": "manquer:nearly_fail_to_do",
+      "new_gloss_en": "to nearly do something, often something undesirable"
+    },
+    {
+      "target": "tr",
+      "key": "pratisyen:practitioner_general",
+      "new_gloss_en": "providing general medical care without specialization"
+    },
+    {
+      "target": "de",
+      "key": "Strang:rope_cord",
+      "new_gloss_en": "a strong rope or cord used for tying or pulling"
+    },
+    {
+      "target": "tr",
+      "key": "bacı:older_sister",
+      "new_gloss_en": "a female sibling, or a woman addressed familiarly as a sister"
+    },
+    {
+      "target": "tr",
+      "key": "ırgalamak:not_matter",
+      "new_gloss_en": "to concern someone or matter to them, often used in negatives"
+    },
+    {
+      "target": "es",
+      "key": "u:and_conjunction",
+      "new_gloss_en": "or, replacing o before a word beginning with the o sound"
+    },
+    {
+      "target": "tr",
+      "key": "ilk:at_first",
+      "new_gloss_en": "first in order, before other people or things"
+    },
+    {
+      "target": "fr",
+      "key": "reposer:place_down",
+      "new_gloss_en": "to put something back down after picking it up"
+    },
+    {
+      "target": "tr",
+      "key": "isabet:well_done",
+      "new_gloss_en": "an expression that something is appropriate or well timed"
+    }
+  ],
+  "source_fixes.json": [
+    {
+      "target": "de",
+      "key": "Viertelstunde:quarter_hour",
+      "field": "example",
+      "new_value": "Um zwölf fährt der Bus ab, eine Viertelstunde später, um 12:15, kommt er an.",
+      "reason": "Correct verb placement.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "de",
+      "key": "denken:use_mind_consider",
+      "field": "example",
+      "new_value": "Vor der Entscheidung denke ich gründlich über das Problem nach.",
+      "reason": "Illustrate thinking rather than believing.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "en",
+      "key": "wornout:extremely_tired",
+      "field": "example",
+      "new_value": "I felt worn out after working all day.",
+      "reason": "Correct adjective spelling.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "es",
+      "key": "duquesa:duchess",
+      "field": "definition",
+      "new_value": "mujer que posee un ducado o tiene el título nobiliario de duquesa",
+      "reason": "Avoid inaccurate rank immediately below king.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "tr",
+      "key": "yüzlerce:hundreds_of",
+      "field": "definition",
+      "new_value": "birkaç yüz dolayında, kesin sayısı belirtilmeyen çoklukta",
+      "reason": "Express approximate hundreds rather than a strict numerical range.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "en",
+      "key": "wornout:damaged_long_use",
+      "field": "example",
+      "new_value": "The worn-out shoes had holes in both soles.",
+      "reason": "Correct adjective spelling.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "tr",
+      "key": "götürmek:endure",
+      "field": "example",
+      "new_value": "Bu davranışlarına daha fazla götüremem.",
+      "reason": "Reuse approved dative correction; English and Spanish native outputs directly rechecked.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "tr",
+      "key": "radyum:chemical_element",
+      "field": "definition",
+      "new_value": "radyoaktif özellik gösteren ve geçmişte tedavide kullanılan bir element",
+      "reason": "Avoid attributing luminous paint emission directly to the element.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "tr",
+      "key": "gündelik:daily_wage",
+      "field": "definition",
+      "new_value": "bir işçiye bir günlük çalışması karşılığında verilen para",
+      "reason": "A day wage does not require 24 hours of work.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    },
+    {
+      "target": "tr",
+      "key": "sübvanse:subsidize",
+      "field": "pos",
+      "old_value": "noun",
+      "new_value": "verb",
+      "reason": "The frozen definition, example and all counterparts describe subsidizing; verbal usage is incorrectly tagged as a noun.",
+      "status": "prepared_not_applied",
+      "source_change_requires_revalidation_of_other_native_pairs": true
+    }
+  ]
+}

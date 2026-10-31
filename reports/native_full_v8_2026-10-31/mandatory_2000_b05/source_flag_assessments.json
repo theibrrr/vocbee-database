@@ -1,0 +1,626 @@
+[
+  {
+    "record": "de/Euro:currency_euro#fr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "offizielles Geld, mit dem man in vielen Ländern bezahlen kann",
+    "original_target_example": "In Deutschland bezahle ich meinen Kaffee mit Euro."
+  },
+  {
+    "record": "de/Fleisch:soft_tissue_human#es",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "weiches Gewebe unter der Haut von Menschen und Tieren",
+    "original_target_example": "Nach dem Sturz war sein Fleisch am Arm verletzt."
+  },
+  {
+    "record": "de/Fleisch:soft_tissue_human#fr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "weiches Gewebe unter der Haut von Menschen und Tieren",
+    "original_target_example": "Nach dem Sturz war sein Fleisch am Arm verletzt."
+  },
+  {
+    "record": "de/Jahrhundert:hundred_years#es",
+    "note": "The approximation is explicitly approximate; a century is approximately 36,500 days.",
+    "original_target_definition": "ein Zeitraum von ungefähr 36.500 Tagen",
+    "original_target_example": "Das zwanzigste Jahrhundert dauerte von 1901 bis 2000."
+  },
+  {
+    "record": "de/Jahrhundert:hundred_years#tr",
+    "note": "The approximation is explicitly approximate; a century is approximately 36,500 days.",
+    "original_target_definition": "ein Zeitraum von ungefähr 36.500 Tagen",
+    "original_target_example": "Das zwanzigste Jahrhundert dauerte von 1901 bis 2000."
+  },
+  {
+    "record": "de/Lady:respectful_woman#en",
+    "note": "The source selects the refined-woman sense; native texts follow that selected meaning.",
+    "original_target_definition": "eine vornehme Frau mit eleganten Umgangsformen",
+    "original_target_example": "Sie benimmt sich auch im Streit wie eine echte Lady."
+  },
+  {
+    "record": "de/Lady:respectful_woman#es",
+    "note": "The source selects the refined-woman sense; native texts follow that selected meaning.",
+    "original_target_definition": "eine vornehme Frau mit eleganten Umgangsformen",
+    "original_target_example": "Sie benimmt sich auch im Streit wie eine echte Lady."
+  },
+  {
+    "record": "de/Lady:respectful_woman#tr",
+    "note": "The source selects the refined-woman sense; native texts follow that selected meaning.",
+    "original_target_definition": "eine vornehme Frau mit eleganten Umgangsformen",
+    "original_target_example": "Sie benimmt sich auch im Streit wie eine echte Lady."
+  },
+  {
+    "record": "de/abgehen:depart_leave#tr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "einen Ort verlassen",
+    "original_target_example": "Der Zug wird in fünf Minuten abgehen."
+  },
+  {
+    "record": "de/denken:use_mind_consider#en",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "etwas mit dem Verstand prüfen oder verstehen wollen",
+    "original_target_example": "Ich denke, wir nehmen heute den Bus."
+  },
+  {
+    "record": "de/denken:use_mind_consider#fr",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "etwas mit dem Verstand prüfen oder verstehen wollen",
+    "original_target_example": "Ich denke, wir nehmen heute den Bus."
+  },
+  {
+    "record": "de/dicht:not_leaking#en",
+    "note": "The negative source example still correctly illustrates whether a seal leaks.",
+    "original_target_definition": "so verschlossen, dass keine Flüssigkeit oder Luft hindurchkommt",
+    "original_target_example": "Die Flasche ist nicht dicht, das Wasser läuft aus."
+  },
+  {
+    "record": "de/dicht:not_leaking#es",
+    "note": "The negative source example still correctly illustrates whether a seal leaks.",
+    "original_target_definition": "so verschlossen, dass keine Flüssigkeit oder Luft hindurchkommt",
+    "original_target_example": "Die Flasche ist nicht dicht, das Wasser läuft aus."
+  },
+  {
+    "record": "de/los:away_from_here#es",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "als Aufforderung, sofort anzufangen oder sich zu beeilen",
+    "original_target_example": "Los, wir müssen uns beeilen, der Bus kommt gleich!"
+  },
+  {
+    "record": "de/los:away_from_here#fr",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "als Aufforderung, sofort anzufangen oder sich zu beeilen",
+    "original_target_example": "Los, wir müssen uns beeilen, der Bus kommt gleich!"
+  },
+  {
+    "record": "de/los:away_from_here#tr",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "als Aufforderung, sofort anzufangen oder sich zu beeilen",
+    "original_target_example": "Los, wir müssen uns beeilen, der Bus kommt gleich!"
+  },
+  {
+    "record": "de/vag:vague_unclear#en",
+    "note": "The German variant is usable; no forced headword rewrite.",
+    "original_target_definition": "nicht genau festgelegt oder deutlich ausgedrückt",
+    "original_target_example": "Der Auftrag blieb vag und ließ viel Spielraum."
+  },
+  {
+    "record": "de/vag:vague_unclear#es",
+    "note": "The German variant is usable; no forced headword rewrite.",
+    "original_target_definition": "nicht genau festgelegt oder deutlich ausgedrückt",
+    "original_target_example": "Der Auftrag blieb vag und ließ viel Spielraum."
+  },
+  {
+    "record": "de/vag:vague_unclear#fr",
+    "note": "The German variant is usable; no forced headword rewrite.",
+    "original_target_definition": "nicht genau festgelegt oder deutlich ausgedrückt",
+    "original_target_example": "Der Auftrag blieb vag und ließ viel Spielraum."
+  },
+  {
+    "record": "de/vag:vague_unclear#tr",
+    "note": "The German variant is usable; no forced headword rewrite.",
+    "original_target_definition": "nicht genau festgelegt oder deutlich ausgedrückt",
+    "original_target_example": "Der Auftrag blieb vag und ließ viel Spielraum."
+  },
+  {
+    "record": "de/worauf:relative_on_which#en",
+    "note": "The relative construction is understandable and valid for this selected use.",
+    "original_target_definition": "bezieht sich auf einen genannten Ort oder Gegenstand, an dessen Oberfläche etwas ist",
+    "original_target_example": "Das ist der Tisch, worauf ich die Tasche gelegt habe."
+  },
+  {
+    "record": "de/wovor:what_of_which#en",
+    "note": "The queried object is behind the referenced object; the native wording preserves the in-front-of relation.",
+    "original_target_definition": "fragt nach dem Gegenstand, der hinter etwas steht oder liegt",
+    "original_target_example": "Wovor steht der kleine Tisch im Wohnzimmer?"
+  },
+  {
+    "record": "de/wovor:what_of_which#fr",
+    "note": "The queried object is behind the referenced object; the native wording preserves the in-front-of relation.",
+    "original_target_definition": "fragt nach dem Gegenstand, der hinter etwas steht oder liegt",
+    "original_target_example": "Wovor steht der kleine Tisch im Wohnzimmer?"
+  },
+  {
+    "record": "de/wovor:what_of_which#tr",
+    "note": "The queried object is behind the referenced object; the native wording preserves the in-front-of relation.",
+    "original_target_definition": "fragt nach dem Gegenstand, der hinter etwas steht oder liegt",
+    "original_target_example": "Wovor steht der kleine Tisch im Wohnzimmer?"
+  },
+  {
+    "record": "en/indigenous:native_to_place#de",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "living naturally in a place rather than arriving from somewhere else",
+    "original_target_example": "The garden protects indigenous plants from the island's forests."
+  },
+  {
+    "record": "en/indigenous:native_to_place#fr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "living naturally in a place rather than arriving from somewhere else",
+    "original_target_example": "The garden protects indigenous plants from the island's forests."
+  },
+  {
+    "record": "en/indigenous:native_to_place#tr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "living naturally in a place rather than arriving from somewhere else",
+    "original_target_example": "The garden protects indigenous plants from the island's forests."
+  },
+  {
+    "record": "en/race:ethnic_group#es",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "a group of people with the same skin color or origin",
+    "original_target_example": "People of every race live in this city."
+  },
+  {
+    "record": "en/race:ethnic_group#fr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "a group of people with the same skin color or origin",
+    "original_target_example": "People of every race live in this city."
+  },
+  {
+    "record": "en/underground:below_ground#tr",
+    "note": "An underground train system correctly uses the below-ground adjective.",
+    "original_target_definition": "located or happening below the surface of the earth",
+    "original_target_example": "The city has an underground train system that is very fast."
+  },
+  {
+    "record": "en/wornout:damaged_long_use#de",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "damaged by long use and no longer fit for purpose",
+    "original_target_example": "The wornout shoes had holes in both soles."
+  },
+  {
+    "record": "en/wornout:extremely_tired#es",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "so tired that you have almost no energy left",
+    "original_target_example": "I felt wornout after working all day."
+  },
+  {
+    "record": "es/arrendar:rent_out_property#en",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "ceder una propiedad para que otra persona la use a cambio de dinero",
+    "original_target_example": "Mis padres decidieron arrendar el apartamento durante el verano."
+  },
+  {
+    "record": "es/arrendar:rent_out_property#tr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "ceder una propiedad para que otra persona la use a cambio de dinero",
+    "original_target_example": "Mis padres decidieron arrendar el apartamento durante el verano."
+  },
+  {
+    "record": "es/carbono:chemical_element#en",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "elemento químico presente en los diamantes y en todos los seres vivos",
+    "original_target_example": "Las plantas absorben carbono del aire para crecer."
+  },
+  {
+    "record": "es/cegar:lose_sight#de",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "perder la capacidad de ver por un problema en los ojos",
+    "original_target_example": "Mi abuelo cegó de un ojo tras una infección."
+  },
+  {
+    "record": "es/cegar:lose_sight#tr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "perder la capacidad de ver por un problema en los ojos",
+    "original_target_example": "Mi abuelo cegó de un ojo tras una infección."
+  },
+  {
+    "record": "es/crimen:illegal_act#de",
+    "note": "The wording especially mentions homicide without restricting every offense to a death.",
+    "original_target_definition": "delito grave, especialmente el que causa la muerte de una persona",
+    "original_target_example": "La policía investigó el crimen durante varias semanas."
+  },
+  {
+    "record": "es/desenvolver:carry_out#tr",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "llevar a cabo una actividad o tarea planificada",
+    "original_target_example": "Durante años, desenvolvió una intensa labor comunitaria."
+  },
+  {
+    "record": "es/disputar:compete_for#en",
+    "note": "Diez equipos is Spanish, not German.",
+    "original_target_definition": "intentar ganar algo compitiendo contra otros",
+    "original_target_example": "Diez equipos disputan el trofeo este año."
+  },
+  {
+    "record": "es/disputar:compete_for#fr",
+    "note": "Diez equipos is Spanish, not German.",
+    "original_target_definition": "intentar ganar algo compitiendo contra otros",
+    "original_target_example": "Diez equipos disputan el trofeo este año."
+  },
+  {
+    "record": "es/duquesa:duchess#de",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "mujer que tiene el título nobiliario más alto, justo debajo del rey",
+    "original_target_example": "La duquesa inauguró el nuevo museo de la ciudad."
+  },
+  {
+    "record": "es/duquesa:duchess#fr",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "mujer que tiene el título nobiliario más alto, justo debajo del rey",
+    "original_target_example": "La duquesa inauguró el nuevo museo de la ciudad."
+  },
+  {
+    "record": "es/franco:currency_unit#fr",
+    "note": "Country of Paris is a circumlocution for France, not a claim that Paris is a country.",
+    "original_target_definition": "unidad monetaria usada en el país de París antes del euro",
+    "original_target_example": "Antes del euro, en París se pagaba en francos."
+  },
+  {
+    "record": "es/garrapata:tick_parasite#de",
+    "note": "The actual source says animal, not insect.",
+    "original_target_definition": "animal pequeño que se pega a la piel y chupa sangre",
+    "original_target_example": "Le quitamos una garrapata al perro después del paseo."
+  },
+  {
+    "record": "es/garrapata:tick_parasite#fr",
+    "note": "The actual source says animal, not insect.",
+    "original_target_definition": "animal pequeño que se pega a la piel y chupa sangre",
+    "original_target_example": "Le quitamos una garrapata al perro después del paseo."
+  },
+  {
+    "record": "es/garrapata:tick_parasite#tr",
+    "note": "The actual source says animal, not insect.",
+    "original_target_definition": "animal pequeño que se pega a la piel y chupa sangre",
+    "original_target_example": "Le quitamos una garrapata al perro después del paseo."
+  },
+  {
+    "record": "es/islandés:from_iceland#en",
+    "note": "Country of Reykjavik identifies Iceland; the capital is not classified as a country.",
+    "original_target_definition": "relativo al país de Reikiavik, a sus habitantes o a su lengua",
+    "original_target_example": "En Reikiavik escuchamos música islandesa durante el festival."
+  },
+  {
+    "record": "es/islandés:from_iceland#tr",
+    "note": "Country of Reykjavik identifies Iceland; the capital is not classified as a country.",
+    "original_target_definition": "relativo al país de Reikiavik, a sus habitantes o a su lengua",
+    "original_target_example": "En Reikiavik escuchamos música islandesa durante el festival."
+  },
+  {
+    "record": "es/islandés:icelandic_language#en",
+    "note": "Country of Reykjavik identifies Iceland; the capital is not classified as a country.",
+    "original_target_definition": "lengua germánica hablada en el país de Reikiavik",
+    "original_target_example": "Estudia islandés para leer las sagas en su lengua original."
+  },
+  {
+    "record": "es/naranja:having_color_ripe#tr",
+    "note": "The carrot comparison correctly identifies the orange hue.",
+    "original_target_definition": "que tiene el color de una zanahoria",
+    "original_target_example": "Compré una camisa naranja para la fiesta."
+  },
+  {
+    "record": "es/terciario:service_sector#de",
+    "note": "Nominal use identifies the tertiary sector; the native examples explicitly name that sector.",
+    "original_target_definition": "parte de la economía dedicada a actividades como el comercio, el transporte y la educación",
+    "original_target_example": "El terciario aporta muchos puestos de trabajo en la ciudad."
+  },
+  {
+    "record": "es/terciario:service_sector#fr",
+    "note": "Nominal use identifies the tertiary sector; the native examples explicitly name that sector.",
+    "original_target_definition": "parte de la economía dedicada a actividades como el comercio, el transporte y la educación",
+    "original_target_example": "El terciario aporta muchos puestos de trabajo en la ciudad."
+  },
+  {
+    "record": "fr/bras:body_part_arm#es",
+    "note": "Tomber de vélo is a usable French construction.",
+    "original_target_definition": "partie du corps entre l'épaule et la main",
+    "original_target_example": "Il s'est cassé le bras en tombant de vélo."
+  },
+  {
+    "record": "fr/bras:body_part_arm#tr",
+    "note": "Tomber de vélo is a usable French construction.",
+    "original_target_definition": "partie du corps entre l'épaule et la main",
+    "original_target_example": "Il s'est cassé le bras en tombant de vélo."
+  },
+  {
+    "record": "fr/celui-ci:the_latter#en",
+    "note": "The demonstrative identifies the last-mentioned person in this example.",
+    "original_target_definition": "la deuxième des deux choses dont on vient de parler",
+    "original_target_example": "Paul a appelé Marc, mais celui-ci n'a pas répondu."
+  },
+  {
+    "record": "fr/enfuir:run_away_flee#en",
+    "note": "The example explicitly uses s’enfuir; keeping the lexical lemma without a reflexive prefix is a representation issue.",
+    "original_target_definition": "partir très vite pour échapper à un danger",
+    "original_target_example": "Le voleur a essayé de s'enfuir quand il a vu la police."
+  },
+  {
+    "record": "fr/enfuir:run_away_flee#es",
+    "note": "The example explicitly uses s’enfuir; keeping the lexical lemma without a reflexive prefix is a representation issue.",
+    "original_target_definition": "partir très vite pour échapper à un danger",
+    "original_target_example": "Le voleur a essayé de s'enfuir quand il a vu la police."
+  },
+  {
+    "record": "fr/enfuir:run_away_flee#tr",
+    "note": "The example explicitly uses s’enfuir; keeping the lexical lemma without a reflexive prefix is a representation issue.",
+    "original_target_definition": "partir très vite pour échapper à un danger",
+    "original_target_example": "Le voleur a essayé de s'enfuir quand il a vu la police."
+  },
+  {
+    "record": "fr/fouet:whisk_kitchen#de",
+    "note": "The actual source definition is French.",
+    "original_target_definition": "ustensile de cuisine pour battre les œufs ou la crème",
+    "original_target_example": "Il utilise un fouet pour monter les blancs en neige."
+  },
+  {
+    "record": "fr/fouet:whisk_kitchen#en",
+    "note": "The actual source definition is French.",
+    "original_target_definition": "ustensile de cuisine pour battre les œufs ou la crème",
+    "original_target_example": "Il utilise un fouet pour monter les blancs en neige."
+  },
+  {
+    "record": "fr/mal:bad_wrong#es",
+    "note": "The selected moral-wrongness sense is correctly represented.",
+    "original_target_definition": "qui est contraire aux règles ou à la morale",
+    "original_target_example": "Il est mal de tricher pendant un examen."
+  },
+  {
+    "record": "fr/pingouin:auk_seabird#de",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "oiseau marin noir et blanc des mers du Nord",
+    "original_target_example": "Un pingouin plonge rapidement pour attraper un poisson."
+  },
+  {
+    "record": "fr/pingouin:auk_seabird#en",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "oiseau marin noir et blanc des mers du Nord",
+    "original_target_example": "Un pingouin plonge rapidement pour attraper un poisson."
+  },
+  {
+    "record": "fr/reposer:place_down#tr",
+    "note": "Native definition was adjusted to putting something back after lifting it; gloss delta prepared.",
+    "original_target_definition": "remettre quelque chose à sa place après l'avoir pris ou soulevé",
+    "original_target_example": "Elle a reposé le bébé endormi dans son lit."
+  },
+  {
+    "record": "fr/réclamer:complain_protest#de",
+    "note": "The protest/complaint sense is preserved; no cosmetic modernization of the source.",
+    "original_target_definition": "exprimer son mécontentement face à une situation ou à une décision",
+    "original_target_example": "Les voyageurs réclament contre cette décision depuis hier."
+  },
+  {
+    "record": "tr/albino:person_with_albinism#en",
+    "note": "Target definition and example directly checked; native pair preserves the selected meaning. No material source rewrite required.",
+    "original_target_definition": "derisinde, saçında ve gözlerinde doğuştan renk maddesi bulunmayan kişi veya hayvan",
+    "original_target_example": "Albino olan bu tavşanın tüyleri tamamen beyazdı."
+  },
+  {
+    "record": "tr/bacı:older_sister#de",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "kişinin kız kardeşi",
+    "original_target_example": "Bacım evlenince annemle babam düğünde çok duygulandı."
+  },
+  {
+    "record": "tr/bacı:older_sister#es",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "kişinin kız kardeşi",
+    "original_target_example": "Bacım evlenince annemle babam düğünde çok duygulandı."
+  },
+  {
+    "record": "tr/batmak:be_in_debt#es",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "işleri kötü gidip bütün parasını kaybetmek, iflas etmek",
+    "original_target_example": "İşler kötü gidince sonunda battı."
+  },
+  {
+    "record": "tr/bileşik:compound_combined#de",
+    "note": "Bileşik modifies madde adjectivally in the source example.",
+    "original_target_definition": "iki ya da daha fazla parçadan veya maddeden oluşan",
+    "original_target_example": "Bu bileşik madde suda kolayca çözünür."
+  },
+  {
+    "record": "tr/bileşik:compound_combined#en",
+    "note": "Bileşik modifies madde adjectivally in the source example.",
+    "original_target_definition": "iki ya da daha fazla parçadan veya maddeden oluşan",
+    "original_target_example": "Bu bileşik madde suda kolayca çözünür."
+  },
+  {
+    "record": "tr/bileşik:compound_combined#es",
+    "note": "Bileşik modifies madde adjectivally in the source example.",
+    "original_target_definition": "iki ya da daha fazla parçadan veya maddeden oluşan",
+    "original_target_example": "Bu bileşik madde suda kolayca çözünür."
+  },
+  {
+    "record": "tr/bileşik:compound_combined#fr",
+    "note": "Bileşik modifies madde adjectivally in the source example.",
+    "original_target_definition": "iki ya da daha fazla parçadan veya maddeden oluşan",
+    "original_target_example": "Bu bileşik madde suda kolayca çözünür."
+  },
+  {
+    "record": "tr/bürokrat:bureaucrat#fr",
+    "note": "The selected Turkish sense specifies a senior public administrator; native definition follows it.",
+    "original_target_definition": "devlet kurumlarında çalışan üst düzey yönetici",
+    "original_target_example": "Bakanlıktaki bürokrat, yeni yönetmeliğin hazırlanmasını ekibine bıraktı."
+  },
+  {
+    "record": "tr/gündelik:daily_wage#es",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "bir işçiye yirmi dört saatlik çalışması karşılığında verilen para",
+    "original_target_example": "Gündeliğini akşam işten çıkınca aldı."
+  },
+  {
+    "record": "tr/iken:although_whereas#de",
+    "note": "The two clauses can contrast their situations while remaining simultaneous.",
+    "original_target_definition": "iki cümle arasında karşıtlık kuran bağlaç",
+    "original_target_example": "Ben evde iken o dışarıda vakit geçiriyor."
+  },
+  {
+    "record": "tr/iken:although_whereas#es",
+    "note": "The two clauses can contrast their situations while remaining simultaneous.",
+    "original_target_definition": "iki cümle arasında karşıtlık kuran bağlaç",
+    "original_target_example": "Ben evde iken o dışarıda vakit geçiriyor."
+  },
+  {
+    "record": "tr/ilk:at_first#en",
+    "note": "Native examples now illustrate being first in order; gloss delta prepared.",
+    "original_target_definition": "başkalarından önce, sırada en önde",
+    "original_target_example": "Sabah sınıfa ilk ben geldim."
+  },
+  {
+    "record": "tr/ilk:at_first#es",
+    "note": "Native examples now illustrate being first in order; gloss delta prepared.",
+    "original_target_definition": "başkalarından önce, sırada en önde",
+    "original_target_example": "Sabah sınıfa ilk ben geldim."
+  },
+  {
+    "record": "tr/isabet:well_done#fr",
+    "note": "The fitting/appropriate expression is retained; gloss delta prepared.",
+    "original_target_definition": "bir şeyin tam yerinde ve uygun olduğunu bildiren söz",
+    "original_target_example": "İsabet oldu, ben de tam seni arayacaktım."
+  },
+  {
+    "record": "tr/katot:negative_electrode#en",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "indirgenme tepkimesinin gerçekleştiği elektrot",
+    "original_target_example": "Deneyde elektronlar katoda doğru hareket ediyordu."
+  },
+  {
+    "record": "tr/kaydolmak:be_recorded#de",
+    "note": "Being entered into a system is a valid use of kaydolmak.",
+    "original_target_definition": "bir bilgi listesine veya sisteme geçirilmek",
+    "original_target_example": "Başvurunuz sisteme bugün kaydoldu."
+  },
+  {
+    "record": "tr/kaydolmak:be_recorded#en",
+    "note": "Being entered into a system is a valid use of kaydolmak.",
+    "original_target_definition": "bir bilgi listesine veya sisteme geçirilmek",
+    "original_target_example": "Başvurunuz sisteme bugün kaydoldu."
+  },
+  {
+    "record": "tr/küçülmek:become_smaller#es",
+    "note": "Melting ice becomes smaller in hot weather; no source error.",
+    "original_target_definition": "boyut veya miktar bakımından az duruma gelmek",
+    "original_target_example": "Sıcak havada buz hızla küçüldü."
+  },
+  {
+    "record": "tr/matematik:mathematical#de",
+    "note": "The actual source illustrates a mathematical model; native texts are grammatical.",
+    "original_target_definition": "sayılarla ve hesaplama yöntemleriyle ilgili",
+    "original_target_example": "Bu matematik model, hava durumunu doğru tahmin etti."
+  },
+  {
+    "record": "tr/matematik:mathematical#en",
+    "note": "The actual source illustrates a mathematical model; native texts are grammatical.",
+    "original_target_definition": "sayılarla ve hesaplama yöntemleriyle ilgili",
+    "original_target_example": "Bu matematik model, hava durumunu doğru tahmin etti."
+  },
+  {
+    "record": "tr/oksit:oxide_compound#fr",
+    "note": "Yakıcı identifies the combustion-supporting gas; it does not mean oxygen is fuel.",
+    "original_target_definition": "bir elementin havadaki yakıcı gazla birleşmesinden oluşan kimyasal bileşik",
+    "original_target_example": "Demir uzun süre nemli havada kalınca oksit oluşur."
+  },
+  {
+    "record": "tr/pas:dirt_grime#de",
+    "note": "The selected surface-grime sense is followed, rather than replacing it with the separate rust sense.",
+    "original_target_definition": "bir yüzeyde birikip onu kirli gösteren tabaka",
+    "original_target_example": "Masanın üstündeki pası ıslak bezle sildim."
+  },
+  {
+    "record": "tr/pas:dirt_grime#en",
+    "note": "The selected surface-grime sense is followed, rather than replacing it with the separate rust sense.",
+    "original_target_definition": "bir yüzeyde birikip onu kirli gösteren tabaka",
+    "original_target_example": "Masanın üstündeki pası ıslak bezle sildim."
+  },
+  {
+    "record": "tr/pratisyen:practitioner_general#de",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "tıpta bir dalda uzmanlaşmamış, her türlü hastaya bakan (hekim)",
+    "original_target_example": "Küçük kasabada çalışan pratisyen bir hekim bulduk."
+  },
+  {
+    "record": "tr/pratisyen:practitioner_general#en",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "tıpta bir dalda uzmanlaşmamış, her türlü hastaya bakan (hekim)",
+    "original_target_example": "Küçük kasabada çalışan pratisyen bir hekim bulduk."
+  },
+  {
+    "record": "tr/radyum:chemical_element#fr",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "karanlıkta ışık veren ve geçmişte tedavide kullanılan bir element",
+    "original_target_example": "Eski saatlerin kadranında radyum kullanılmış."
+  },
+  {
+    "record": "tr/sübvanse:subsidize#es",
+    "note": "Native verbal meanings are correct; source POS correction from noun to verb is prepared separately.",
+    "original_target_definition": "bir ürünün ya da hizmetin fiyatını düşürmek için parasal destek sağlamak",
+    "original_target_example": "Belediye, öğrencilerin ulaşımını sübvanse ediyor."
+  },
+  {
+    "record": "tr/sübvanse:subsidize#fr",
+    "note": "Native verbal meanings are correct; source POS correction from noun to verb is prepared separately.",
+    "original_target_definition": "bir ürünün ya da hizmetin fiyatını düşürmek için parasal destek sağlamak",
+    "original_target_example": "Belediye, öğrencilerin ulaşımını sübvanse ediyor."
+  },
+  {
+    "record": "tr/tashih:correction_proofreading#de",
+    "note": "Correction marks legitimately illustrate the act or result of correcting text.",
+    "original_target_definition": "bir metindeki yanlışları düzeltme işi",
+    "original_target_example": "Öğretmen metindeki tashih işaretlerini tek tek açıkladı."
+  },
+  {
+    "record": "tr/tire:dash_punctuation#fr",
+    "note": "The native pair follows the actual target definition; misleading English gloss is corrected in source_gloss_fixes.json.",
+    "original_target_definition": "sözcükleri bölmek veya birleştirmek için kullanılan kısa çizgi işareti",
+    "original_target_example": "Editör, metindeki tireleri dikkatle kontrol etti."
+  },
+  {
+    "record": "tr/trans:transgender_person#de",
+    "note": "Dernekte is Turkish; the source is not German.",
+    "original_target_definition": "cinsiyet kimliği doğumda kendisine verilen cinsiyetten farklı olan kişi",
+    "original_target_example": "Dernekte bir trans, cinsiyet geçişi sırasında yaşadıklarını anlattı."
+  },
+  {
+    "record": "tr/trans:transgender_person#fr",
+    "note": "Dernekte is Turkish; the source is not German.",
+    "original_target_definition": "cinsiyet kimliği doğumda kendisine verilen cinsiyetten farklı olan kişi",
+    "original_target_example": "Dernekte bir trans, cinsiyet geçişi sırasında yaşadıklarını anlattı."
+  },
+  {
+    "record": "tr/transseksüel:transgender_person#fr",
+    "note": "Dernek is Turkish; the source is not German.",
+    "original_target_definition": "doğduğunda verilen cinsiyetten farklı bir cinsiyet kimliği taşıyan kişiyle ilgili",
+    "original_target_example": "Dernek transseksüel bireylerin haklarını savunmak için çalışıyor."
+  },
+  {
+    "record": "tr/uyanmak:become_aware#es",
+    "note": "The metaphorical becoming-aware use is preserved.",
+    "original_target_definition": "bir durumun gerçek olduğunu anlamaya başlamak",
+    "original_target_example": "Uzun süre sonra acı gerçeğe uyandı."
+  },
+  {
+    "record": "tr/uyanmak:become_aware#fr",
+    "note": "The metaphorical becoming-aware use is preserved.",
+    "original_target_definition": "bir durumun gerçek olduğunu anlamaya başlamak",
+    "original_target_example": "Uzun süre sonra acı gerçeğe uyandı."
+  },
+  {
+    "record": "tr/yüzlerce:hundreds_of#en",
+    "note": "Confirmed source correction is recorded in source_fixes.json; native pair follows the intended meaning. Not applied to the frozen source.",
+    "original_target_definition": "sayısı 100 ile 999 arasında olan",
+    "original_target_example": "Festivale yüzlerce kişi katıldı."
+  },
+  {
+    "record": "tr/ırgalamak:not_matter#fr",
+    "note": "Affirmative lexical meaning concerns/matters; a negative example does not reverse the definition. Gloss delta prepared.",
+    "original_target_definition": "birini ilgilendirmek, onun için önem taşımak",
+    "original_target_example": "Bu kadar eleştiri beni artık ırgalamıyor."
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "status": "applied_and_export_verified",
+  "pairs": 267132,
+  "by_target": {
+    "en": 58596,
+    "tr": 50980,
+    "de": 48808,
+    "es": 55916,
+    "fr": 52832
+  },
+  "manual_overlays": 5899,
+  "translation_fixes": 47,
+  "source_fixes": 12,
+  "gloss_fixes": 18,
+  "paid_api_calls": 0,
+  "completed_at": "2026-10-31T21:56:55.815722+00:00",
+  "export_verified": true,
+  "unit_tests_passed": 204,
+  "remaining_mandatory_pairs": 0,
+  "app_published": false,
+  "final_database_review_started": false,
+  "exported_native_pairs_verified": 267132,
+  "content_db_sha256": "bf717daaf588962e8797632f96130b2fc33f58dd1314b659a26e62ca1a473df7"
+}

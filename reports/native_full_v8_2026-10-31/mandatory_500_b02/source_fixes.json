@@ -1,0 +1,47 @@
+[
+  {
+    "target": "de",
+    "key": "Viertelstunde:quarter_hour",
+    "field": "example",
+    "new_value": "Um zwölf fährt der Bus ab, eine Viertelstunde später, um 12:15, kommt er an.",
+    "reason": "Correct verb placement.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "de",
+    "key": "denken:use_mind_consider",
+    "field": "example",
+    "new_value": "Vor der Entscheidung denke ich gründlich über das Problem nach.",
+    "reason": "Illustrate thinking rather than believing.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "en",
+    "key": "wornout:extremely_tired",
+    "field": "example",
+    "new_value": "I felt worn out after working all day.",
+    "reason": "Correct adjective spelling.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "es",
+    "key": "duquesa:duchess",
+    "field": "definition",
+    "new_value": "mujer que posee un ducado o tiene el título nobiliario de duquesa",
+    "reason": "Avoid inaccurate rank immediately below king.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "yüzlerce:hundreds_of",
+    "field": "definition",
+    "new_value": "birkaç yüz dolayında, kesin sayısı belirtilmeyen çoklukta",
+    "reason": "Express approximate hundreds rather than a strict numerical range.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  }
+]

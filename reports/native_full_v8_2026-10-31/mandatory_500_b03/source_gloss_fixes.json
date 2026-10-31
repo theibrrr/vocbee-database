@@ -1,0 +1,27 @@
+[
+  {
+    "target": "de",
+    "key": "eifersüchtig:jealous_envious",
+    "new_gloss_en": "feeling unhappy because a loved person might prefer someone else"
+  },
+  {
+    "target": "en",
+    "key": "closure:shutting_down",
+    "new_gloss_en": "the temporary or permanent shutting of a business, school, or road"
+  },
+  {
+    "target": "fr",
+    "key": "manquer:nearly_fail_to_do",
+    "new_gloss_en": "to nearly do something, often something undesirable"
+  },
+  {
+    "target": "tr",
+    "key": "pratisyen:practitioner_general",
+    "new_gloss_en": "providing general medical care without specialization"
+  },
+  {
+    "target": "tr",
+    "key": "yetim:orphan_child",
+    "new_gloss_en": "a child whose father has died"
+  }
+]

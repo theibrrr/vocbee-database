@@ -1,0 +1,37 @@
+{
+  "en": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\pipeline_v2.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\pipeline_v2.db",
+    "backup_sha256": "1f2481ab22a9d1178bb3e42392a3f6fcfc65aed9efeb687fbc5848dd6bba98a8"
+  },
+  "tr": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\pipeline_tr.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\pipeline_tr.db",
+    "backup_sha256": "94ddb90f62c5d32dbf34f85949d59076324d945a4ddcbe801d79192b58907387"
+  },
+  "de": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\pipeline_de.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\pipeline_de.db",
+    "backup_sha256": "c315c500c2fa5fe0de51a53765e13b9256f2f2f6839388658f1621a01964921b"
+  },
+  "es": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\pipeline_es.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\pipeline_es.db",
+    "backup_sha256": "a2ce5b7f88cacb19ee43e44e0abd183a213e85ec37351c538bf32d9c6a9d0648"
+  },
+  "fr": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\pipeline_fr.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\pipeline_fr.db",
+    "backup_sha256": "e6c2371e6a41c1d48ce30d4760eda60593210af2663dfc0d3c2a06c91c1ae39e"
+  },
+  "content.db": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\dist\\content.db",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\content.db",
+    "backup_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58"
+  },
+  "id_registry.tsv": {
+    "path": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\data\\id_registry.tsv",
+    "backup": "C:\\Users\\ibrahim\\Desktop\\projects\\msi_git\\vocbee\\vocbee-database\\build\\backups\\native_v8_reviewed_2026-10-31\\id_registry.tsv",
+    "backup_sha256": "46dacf1c34466d9c3d3dc68530270db5a3a931b31970ae230d43e7773db963d0"
+  }
+}

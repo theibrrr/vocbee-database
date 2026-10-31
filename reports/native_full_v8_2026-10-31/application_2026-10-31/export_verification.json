@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "exported_native_pairs_verified": 267132,
+  "mandatory_overlays_verified": 5899,
+  "native_hint_counts": {
+    "native_cloze": 267132,
+    "native_definition": 267132
+  },
+  "word_and_sense_ids_preserved": true,
+  "sense_count": 66783,
+  "frozen_puzzles_unchanged": true,
+  "integrity": "ok",
+  "foreign_key_errors": 0,
+  "content_db_sha256": "bf717daaf588962e8797632f96130b2fc33f58dd1314b659a26e62ca1a473df7"
+}

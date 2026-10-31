@@ -1,0 +1,6 @@
+{
+ "de/misslingen:fail_go_wrong#en":{"example":"My attempt to bake the cake failed completely.","form_used":"failed"},
+ "en/prostitute:sex_worker#es":{"definition":"persona que ofrece servicios sexuales a cambio de dinero"},
+ "es/sacrificio:ritual_offering#tr":{"example":"Köylüler, törende bir kuzuyu kurban olarak sundular.","form_used":"kurban"},
+ "tr/et:soft_tissue_human#de":{"definition":"weiche Körpersubstanz unter der Haut von Menschen oder Tieren"}
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "target": "tr",
+    "key": "ilk:at_first",
+    "new_gloss_en": "first in order, before other people or things"
+  },
+  {
+    "target": "fr",
+    "key": "reposer:place_down",
+    "new_gloss_en": "to put something back down after picking it up"
+  },
+  {
+    "target": "tr",
+    "key": "isabet:well_done",
+    "new_gloss_en": "an expression that something is appropriate or well timed"
+  }
+]

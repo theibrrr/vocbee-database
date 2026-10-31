@@ -1,0 +1,8 @@
+{
+ "70":{"out":{"definition":"rester sur place jusqu’à une arrivée ou un événement"},"note":"Final paraphrase also avoids attendu answer family."},
+ "91":{"out":{"definition":"pelo que crece en la mandíbula y las mejillas de un hombre"},"note":"Final paraphrase avoids barbilla answer family."},
+ "121":{"out":{"definition":"etwas rasch von einer Seite auf die andere wenden"},"note":"Use allowed synonym wenden instead of answer-root drehen."},
+ "131":{"out":{"definition":"jemanden mit hartnäckigem Nachhaken lange unter Druck setzen"},"note":"Final paraphrase avoids Fragen answer family."},
+ "233":{"out":{"definition":"voler par la force ou la menace les biens d’autrui"},"note":"Further shortened after counter split contracted French words."},
+ "299":{"out":{"definition":"laisser une action nécessaire inaccomplie"},"note":"Correct final French paraphrase; discarded incorrect-language draft before approval."}
+}

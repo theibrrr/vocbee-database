@@ -1,0 +1,33 @@
+{
+  "source_fixes.json": [
+    {
+      "target": "es",
+      "key": "duquesa:duchess",
+      "field": "definition",
+      "new_value": "mujer que posee un ducado o lleva el título nobiliario correspondiente",
+      "reason": "Preserve approved meaning without revealing the answer in its definition."
+    },
+    {
+      "target": "de",
+      "key": "Viertelstunde:quarter_hour",
+      "field": "example",
+      "new_value": "Der Bus kommt eine Viertelstunde später, um 12:15, an.",
+      "form_used": "Viertelstunde",
+      "reason": "Correct word order while respecting the existing example-length limit."
+    },
+    {
+      "target": "en",
+      "key": "wornout:extremely_tired",
+      "field": "lemma",
+      "new_value": "worn-out",
+      "reason": "Use standard adjective spelling and preserve every public word/sense/example ID by registry key migration."
+    },
+    {
+      "target": "en",
+      "key": "wornout:damaged_long_use",
+      "field": "lemma",
+      "new_value": "worn-out",
+      "reason": "Use standard adjective spelling and preserve every public word/sense/example ID by registry key migration."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "kind": "word",
+    "old_key": "en:wornout",
+    "new_key": "en:worn-out",
+    "id": 6687
+  },
+  {
+    "kind": "sense",
+    "old_key": "en:wornout:extremely_tired",
+    "new_key": "en:worn-out:extremely_tired",
+    "id": 11457
+  },
+  {
+    "kind": "sense",
+    "old_key": "en:wornout:damaged_long_use",
+    "new_key": "en:worn-out:damaged_long_use",
+    "id": 68319
+  },
+  {
+    "kind": "example",
+    "old_key": "en:wornout:extremely_tired#1",
+    "new_key": "en:worn-out:extremely_tired#1",
+    "id": 11457
+  },
+  {
+    "kind": "example",
+    "old_key": "en:wornout:damaged_long_use#1",
+    "new_key": "en:worn-out:damaged_long_use#1",
+    "id": 68319
+  }
+]

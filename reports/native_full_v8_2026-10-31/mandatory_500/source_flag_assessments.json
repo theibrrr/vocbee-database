@@ -1,0 +1,158 @@
+[
+  {
+    "record": "de/Euro:currency_euro#es",
+    "note": "Native pair correct. Source currency wording is a minor stylistic concern, not grounds to reject this pair.",
+    "original_target_definition": "offizielles Geld, mit dem man in vielen Ländern bezahlen kann",
+    "original_target_example": "In Deutschland bezahle ich meinen Kaffee mit Euro."
+  },
+  {
+    "record": "de/Herzinfarkt:heart_attack#tr",
+    "note": "Native definition correctly describes part of the heart muscle. Source says insufficient blood, not a complete whole-heart blockage; source flag overstates the issue.",
+    "original_target_definition": "eine plötzliche schwere Krankheit, bei der das Organ für den Blutkreislauf nicht genug Blut bekommt",
+    "original_target_example": "Nach dem Herzinfarkt musste er mehrere Wochen im Krankenhaus bleiben."
+  },
+  {
+    "record": "de/abgehen:depart_leave#fr",
+    "note": "Native pair correctly illustrates departure; no material source-sense fault established from the uncommon German train wording.",
+    "original_target_definition": "einen Ort verlassen",
+    "original_target_example": "Der Zug wird in fünf Minuten abgehen."
+  },
+  {
+    "record": "de/los:away_from_here#en",
+    "note": "Original native output followed a misleading English gloss. Corrected to the actual German source meaning: start/hurry, not leave. Gloss needs correction in the later source-data pass.",
+    "original_target_definition": "als Aufforderung, sofort anzufangen oder sich zu beeilen",
+    "original_target_example": "Los, wir müssen uns beeilen, der Bus kommt gleich!"
+  },
+  {
+    "record": "en/martyr:suffer_for_cause#es",
+    "note": "German-independent English source is correctly transitive. Native definition followed reversed gloss; corrected agent/object direction. Gloss needs later correction.",
+    "original_target_definition": "to kill someone because of their religious or political beliefs",
+    "original_target_example": "Many early believers were martyred for their faith."
+  },
+  {
+    "record": "en/martyr:suffer_for_cause#fr",
+    "note": "Corrected transitive meaning to match the English definition/example, rather than reversed gloss.",
+    "original_target_definition": "to kill someone because of their religious or political beliefs",
+    "original_target_example": "Many early believers were martyred for their faith."
+  },
+  {
+    "record": "en/martyr:suffer_for_cause#tr",
+    "note": "Corrected victim/agent reversal in definition; passive example remains appropriate.",
+    "original_target_definition": "to kill someone because of their religious or political beliefs",
+    "original_target_example": "Many early believers were martyred for their faith."
+  },
+  {
+    "record": "en/underground:below_ground#de",
+    "note": "Underground modifies train system adjectivally and correctly illustrates below-ground location; source flag rejected.",
+    "original_target_definition": "located or happening below the surface of the earth",
+    "original_target_example": "The city has an underground train system that is very fast."
+  },
+  {
+    "record": "es/cegar:lose_sight#en",
+    "note": "Native pair correctly illustrates losing sight; uncommon Spanish source construction does not establish a material meaning error.",
+    "original_target_definition": "perder la capacidad de ver por un problema en los ojos",
+    "original_target_example": "Mi abuelo cegó de un ojo tras una infección."
+  },
+  {
+    "record": "es/crimen:illegal_act#fr",
+    "note": "Native crime definition now reflects seriousness. Spanish source says especially death, not necessarily death; source flag overstates the issue.",
+    "original_target_definition": "delito grave, especialmente el que causa la muerte de una persona",
+    "original_target_example": "La policía investigó el crimen durante varias semanas."
+  },
+  {
+    "record": "es/franco:currency_unit#de",
+    "note": "Native geography is correct. Country of Paris is an awkward circumlocution for France, not an explicit claim that Paris is a country; no material content fault established.",
+    "original_target_definition": "unidad monetaria usada en el país de París antes del euro",
+    "original_target_example": "Antes del euro, en París se pagaba en francos."
+  },
+  {
+    "record": "es/islandés:icelandic_language#tr",
+    "note": "Native Icelandic-language pair is correct. Source country of Reykjavík is a capital-based circumlocution; source flag is overstrict under the user's rubric.",
+    "original_target_definition": "lengua germánica hablada en el país de Reikiavik",
+    "original_target_example": "Estudia islandés para leer las sagas en su lengua original."
+  },
+  {
+    "record": "fr/bras:body_part_arm#en",
+    "note": "Correct native pair. French source phrasing is understandable and no material meaning error established; editorial flag resolved.",
+    "original_target_definition": "partie du corps entre l'épaule et la main",
+    "original_target_example": "Il s'est cassé le bras en tombant de vélo."
+  },
+  {
+    "record": "fr/mal de tête:headache#es",
+    "note": "Native pair correct. French permits juxtaposed clauses; source punctuation is not a material content error.",
+    "original_target_definition": "douleur qu'on ressent dans le crâne",
+    "original_target_example": "Ce bruit aggrave mon mal de tête, éteins la musique."
+  },
+  {
+    "record": "fr/mal de tête:headache#tr",
+    "note": "Native pair correct. Source punctuation concern does not justify rejecting the content.",
+    "original_target_definition": "douleur qu'on ressent dans le crâne",
+    "original_target_example": "Ce bruit aggrave mon mal de tête, éteins la musique."
+  },
+  {
+    "record": "fr/mal:bad_wrong#de",
+    "note": "Native moral-wrong sense correctly taught; stylistic French source wording is not a material meaning fault.",
+    "original_target_definition": "qui est contraire aux règles ou à la morale",
+    "original_target_example": "Il est mal de tricher pendant un examen."
+  },
+  {
+    "record": "tr/albino:person_with_albinism#es",
+    "note": "Native low-pigment definition is accurate. Source simplification is a precision note, not a reason to reject this learner pair.",
+    "original_target_definition": "derisinde, saçında ve gözlerinde doğuştan renk maddesi bulunmayan kişi veya hayvan",
+    "original_target_example": "Albino olan bu tavşanın tüyleri tamamen beyazdı."
+  },
+  {
+    "record": "tr/albino:person_with_albinism#fr",
+    "note": "Native low-pigment definition is accurate; source nuance does not invalidate this pair.",
+    "original_target_definition": "derisinde, saçında ve gözlerinde doğuştan renk maddesi bulunmayan kişi veya hayvan",
+    "original_target_example": "Albino olan bu tavşanın tüyleri tamamen beyazdı."
+  },
+  {
+    "record": "tr/batmak:be_in_debt#en",
+    "note": "Native pair correctly follows actual Turkish bankruptcy definition/example. English gloss is too broad and needs correction; native text is accepted.",
+    "original_target_definition": "işleri kötü gidip bütün parasını kaybetmek, iflas etmek",
+    "original_target_example": "İşler kötü gidince sonunda battı."
+  },
+  {
+    "record": "tr/götürmek:endure#de",
+    "note": "Native endurance sense is correct. Marked Turkish source collocation retained as a source-usage note for final database review; no unsupported sense deletion.",
+    "original_target_definition": "zor ya da hoş olmayan bir duruma dayanmak",
+    "original_target_example": "Bu davranışlarını daha fazla götüremem."
+  },
+  {
+    "record": "tr/ilk:at_first#de",
+    "note": "First/before-anything-else meanings overlap in this learner context; native pair correct, no material source defect.",
+    "original_target_definition": "başkalarından önce, sırada en önde",
+    "original_target_example": "Sabah sınıfa ilk ben geldim."
+  },
+  {
+    "record": "tr/küçülmek:become_smaller#fr",
+    "note": "Ice can shrink as it melts in warm weather. Source flag is factually unfounded; native pair accepted.",
+    "original_target_definition": "boyut veya miktar bakımından az duruma gelmek",
+    "original_target_example": "Sıcak havada buz hızla küçüldü."
+  },
+  {
+    "record": "tr/tartışma:discussion_debate#en",
+    "note": "Source example is entirely Turkish, not German. Source flag is a language-identification false positive.",
+    "original_target_definition": "bir konu üzerinde fikir alışverişi yapma işi",
+    "original_target_example": "Derste çevre sorunları hakkında uzun bir tartışma yaptık."
+  },
+  {
+    "record": "tr/transseksüel:transgender_person#es",
+    "note": "Source is entirely Turkish. German-language allegation is false; native Spanish pair correct.",
+    "original_target_definition": "doğduğunda verilen cinsiyetten farklı bir cinsiyet kimliği taşıyan kişiyle ilgili",
+    "original_target_example": "Dernek transseksüel bireylerin haklarını savunmak için çalışıyor."
+  },
+  {
+    "record": "tr/uyanmak:become_aware#de",
+    "note": "Removed direct answer erkennen; Turkish awakening-to-a-truth expression is understandable and does not establish a wrong sense.",
+    "original_target_definition": "bir durumun gerçek olduğunu anlamaya başlamak",
+    "original_target_example": "Uzun süre sonra acı gerçeğe uyandı."
+  },
+  {
+    "record": "tr/yetim:orphan_child#en",
+    "note": "Native definition now follows actual Turkish father-deceased sense rather than the broader English gloss; example remains compatible.",
+    "original_target_definition": "babası ölmüş olan çocuk",
+    "original_target_example": "Yetim çocuklara yardım eden bir dernekte çalışıyor."
+  }
+]

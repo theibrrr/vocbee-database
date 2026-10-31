@@ -1,0 +1,12 @@
+{
+  "target": "tr",
+  "key": "götürmek:endure",
+  "field": "example",
+  "old_value": "Bu davranışlarını daha fazla götüremem.",
+  "new_value": "Bu davranışlarına daha fazla götüremem.",
+  "form_used": "götüremem",
+  "reason": "Dictionary records this endurance sense with dative (-e); keep sense, correct object case.",
+  "evidence": "https://kelimeler.gen.tr/goturmek-nedir-ne-demek-136892",
+  "status": "prepared_not_applied",
+  "source_change_requires_revalidation_of_other_native_pairs": true
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "target": "tr",
+    "key": "batmak:be_in_debt",
+    "new_gloss_en": "to lose all one’s money or go bankrupt"
+  },
+  {
+    "target": "fr",
+    "key": "pingouin:auk_seabird",
+    "new_gloss_en": "a black-and-white seabird of northern seas"
+  },
+  {
+    "target": "tr",
+    "key": "katot:negative_electrode",
+    "new_gloss_en": "the electrode where reduction occurs"
+  },
+  {
+    "target": "tr",
+    "key": "tire:dash_punctuation",
+    "new_gloss_en": "a short punctuation mark used to join or divide words"
+  },
+  {
+    "target": "en",
+    "key": "closure:shutting_down",
+    "new_gloss_en": "the temporary or permanent shutting of a business, school, or road"
+  },
+  {
+    "target": "fr",
+    "key": "manquer:nearly_fail_to_do",
+    "new_gloss_en": "to nearly do something, often something undesirable"
+  },
+  {
+    "target": "tr",
+    "key": "pratisyen:practitioner_general",
+    "new_gloss_en": "providing general medical care without specialization"
+  },
+  {
+    "target": "de",
+    "key": "Strang:rope_cord",
+    "new_gloss_en": "a strong rope or cord used for tying or pulling"
+  },
+  {
+    "target": "tr",
+    "key": "bacı:older_sister",
+    "new_gloss_en": "a female sibling, or a woman addressed familiarly as a sister"
+  },
+  {
+    "target": "tr",
+    "key": "ırgalamak:not_matter",
+    "new_gloss_en": "to concern someone or matter to them, often used in negatives"
+  },
+  {
+    "target": "es",
+    "key": "u:and_conjunction",
+    "new_gloss_en": "or, replacing o before a word beginning with the o sound"
+  }
+]

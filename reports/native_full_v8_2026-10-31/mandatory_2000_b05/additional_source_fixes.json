@@ -1,0 +1,12 @@
+[
+  {
+    "target": "tr",
+    "key": "sübvanse:subsidize",
+    "field": "pos",
+    "old_value": "noun",
+    "new_value": "verb",
+    "reason": "The frozen definition, example and all counterparts describe subsidizing; verbal usage is incorrectly tagged as a noun.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  }
+]

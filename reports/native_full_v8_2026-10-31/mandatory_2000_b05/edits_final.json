@@ -1,0 +1,198 @@
+{
+  "201": {
+    "out": {
+      "definition": "Placer un insigne royal pour faire quelqu’un roi ou reine"
+    }
+  },
+  "310": {
+    "out": {
+      "definition": "asks about the object behind another object or person"
+    }
+  },
+  "368": {
+    "out": {
+      "example": "Le bateau perd l’équilibre quand les passagers changent de côté."
+    }
+  },
+  "453": {
+    "out": {
+      "definition": "Flüssigkeit vollständig aus einem Behälter entfernen"
+    }
+  },
+  "623": {
+    "out": {
+      "example": "Der Funktionär erklärte die neuen Regeln des Verbands.",
+      "form_used": "Funktionär"
+    }
+  },
+  "773": {
+    "out": {
+      "definition": "enfant de sexe mâle dans la relation avec les parents"
+    }
+  },
+  "1016": {
+    "out": {
+      "definition": "professionnel traitant les problèmes de mastication et les caries"
+    }
+  },
+  "1094": {
+    "out": {
+      "example": "Mon fils sera grand et adulte dans quelques années.",
+      "form_used": "grand"
+    }
+  },
+  "1131": {
+    "out": {
+      "example": "Binici yarıştan önce atını dikkatle hazırladı.",
+      "form_used": "Binici"
+    }
+  },
+  "1252": {
+    "out": {
+      "example": "Le médecin veut soumettre le patient à plusieurs examens.",
+      "form_used": "soumettre"
+    }
+  },
+  "1369": {
+    "out": {
+      "example": "Özgünlük sanatçının en belirgin özelliği olmaya devam ediyor.",
+      "form_used": "özelliği olmaya"
+    },
+    "translations": [
+      "özelliği olmak"
+    ]
+  },
+  "1392": {
+    "out": {
+      "example": "Hayat yalnızca çalışmaktan ibaret olmak zorunda değil.",
+      "form_used": "ibaret olmak"
+    },
+    "translations": [
+      "ibaret olmak"
+    ]
+  },
+  "1398": {
+    "out": {
+      "definition": "gern andere unterstützend und gut mit ihnen zusammenarbeitend"
+    }
+  },
+  "1578": {
+    "out": {
+      "example": "Bu bölge bolca farklı bitki içeriyor.",
+      "form_used": "bolca farklı bitki içeriyor"
+    },
+    "translations": [
+      "dolu olmak",
+      "bolca içermek"
+    ]
+  },
+  "1579": {
+    "out": {
+      "definition": "wegen zu großer Füllung Inhalt aus dem Gefäß herausfließen lassen"
+    }
+  },
+  "1607": {
+    "out": {
+      "definition": "ein gleich großer Anteil bei der Aufteilung eines Ganzen in ein halbes Dutzend Teile"
+    }
+  },
+  "1608": {
+    "out": {
+      "definition": "the integer equal to twice thirty-five"
+    }
+  },
+  "1609": {
+    "out": {
+      "definition": "die Zahl, die dem Doppelten von dreißig entspricht"
+    }
+  },
+  "1679": {
+    "out": {
+      "definition": "Rester sur place jusqu’à l’arrivée de quelqu’un ou jusqu’à un événement"
+    }
+  },
+  "1828": {
+    "out": {
+      "definition": "dont la teinte rappelle le sang sous l’effet du soleil ou d’une émotion"
+    }
+  },
+  "1852": {
+    "out": {
+      "definition": "palabra ante sustantivos para señalar entidades concretas distantes"
+    }
+  },
+  "1874": {
+    "out": {
+      "definition": "a royal daughter or the wife of a monarch’s son"
+    }
+  },
+  "1915": {
+    "out": {
+      "definition": "fait de raconter l’aspect d’une chose ou le déroulement d’un événement"
+    }
+  },
+  "1961": {
+    "out": {
+      "definition": "a large approximate count such as 200, 300, or 400"
+    }
+  },
+  "1987": {
+    "out": {
+      "definition": "esposa del padre de alguien que no lo ha dado a luz"
+    }
+  },
+  "248": {
+    "out": {
+      "form_used": "s’est enthousiasmée pour"
+    }
+  },
+  "298": {
+    "out": {
+      "form_used": "ni café ni té"
+    }
+  },
+  "1619": {
+    "out": {
+      "form_used": "Bir"
+    }
+  },
+  "1759": {
+    "out": {
+      "form_used": "O"
+    }
+  },
+  "1760": {
+    "out": {
+      "form_used": "Soit"
+    }
+  },
+  "442": {
+    "out": {
+      "example": "Il est possible de ne pas aimer ce film.",
+      "form_used": "ne pas aimer"
+    },
+    "translations": [
+      "ne pas aimer"
+    ]
+  },
+  "477": {
+    "out": {
+      "example": "Das ist derselbe Rucksack wie auf deinem Foto.",
+      "form_used": "derselbe"
+    },
+    "translations": [
+      "derselbe",
+      "genau derselbe"
+    ]
+  },
+  "1949": {
+    "out": {
+      "example": "I would rather have something done by a professional.",
+      "form_used": "have something done"
+    },
+    "translations": [
+      "have something done",
+      "get something done"
+    ]
+  }
+}

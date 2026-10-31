@@ -1,0 +1,38 @@
+[
+  {
+    "target": "en",
+    "key": "wornout:damaged_long_use",
+    "field": "example",
+    "new_value": "The worn-out shoes had holes in both soles.",
+    "reason": "Correct adjective spelling.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "en",
+    "key": "wornout:extremely_tired",
+    "field": "example",
+    "new_value": "I felt worn out after working all day.",
+    "reason": "Reuse prior correction.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "götürmek:endure",
+    "field": "example",
+    "new_value": "Bu davranışlarına daha fazla götüremem.",
+    "reason": "Reuse approved dative correction; English and Spanish native outputs directly rechecked.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "radyum:chemical_element",
+    "field": "definition",
+    "new_value": "radyoaktif özellik gösteren ve geçmişte tedavide kullanılan bir element",
+    "reason": "Avoid attributing luminous paint emission directly to the element.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "record": "de/Euro:currency_euro#en",
+    "note": "German currency construction is understandable; no material source error.",
+    "original_target_definition": "offizielles Geld, mit dem man in vielen Ländern bezahlen kann",
+    "original_target_example": "In Deutschland bezahle ich meinen Kaffee mit Euro."
+  },
+  {
+    "record": "de/Viertelstunde:quarter_hour#en",
+    "note": "German source word order correction prepared.",
+    "original_target_definition": "eine Zeitspanne von fünfzehn Minuten",
+    "original_target_example": "Um zwölf startet der Bus, eine Viertelstunde später, um 12:15, ankommt er."
+  },
+  {
+    "record": "de/Viertelstunde:quarter_hour#es",
+    "note": "Same German source word order correction prepared.",
+    "original_target_definition": "eine Zeitspanne von fünfzehn Minuten",
+    "original_target_example": "Um zwölf startet der Bus, eine Viertelstunde später, um 12:15, ankommt er."
+  },
+  {
+    "record": "de/denken:use_mind_consider#tr",
+    "note": "Source example illustrates belief; use-mind example correction prepared.",
+    "original_target_definition": "etwas mit dem Verstand prüfen oder verstehen wollen",
+    "original_target_example": "Ich denke, wir nehmen heute den Bus."
+  },
+  {
+    "record": "de/worauf:relative_on_which#fr",
+    "note": "Colloquial worauf relative usage is understandable; no forced source rewrite.",
+    "original_target_definition": "bezieht sich auf einen genannten Ort oder Gegenstand, an dessen Oberfläche etwas ist",
+    "original_target_example": "Das ist der Tisch, worauf ich die Tasche gelegt habe."
+  },
+  {
+    "record": "de/worauf:relative_on_which#tr",
+    "note": "Same colloquial relative usage; native surface reference is correct.",
+    "original_target_definition": "bezieht sich auf einen genannten Ort oder Gegenstand, an dessen Oberfläche etwas ist",
+    "original_target_example": "Das ist der Tisch, worauf ich die Tasche gelegt habe."
+  },
+  {
+    "record": "de/wovon:relative_whereof#es",
+    "note": "Colloquial wovon relative usage is understandable; no forced rewrite.",
+    "original_target_definition": "zeigt auf eine Sache, über die gesprochen wird oder aus der etwas stammt",
+    "original_target_example": "Das ist ein Thema, wovon wir oft sprechen."
+  },
+  {
+    "record": "de/wovon:relative_whereof#fr",
+    "note": "Same colloquial relative usage; native dont is correct.",
+    "original_target_definition": "zeigt auf eine Sache, über die gesprochen wird oder aus der etwas stammt",
+    "original_target_example": "Das ist ein Thema, wovon wir oft sprechen."
+  },
+  {
+    "record": "en/martyr:suffer_for_cause#de",
+    "note": "English source definition is authoritative here; native corrected to killing someone for beliefs, prior glossary delta reused.",
+    "original_target_definition": "to kill someone because of their religious or political beliefs",
+    "original_target_example": "Many early believers were martyred for their faith."
+  },
+  {
+    "record": "en/underground:below_ground#es",
+    "note": "Underground modifies train system normally as an adjective; flag rejected.",
+    "original_target_definition": "located or happening below the surface of the earth",
+    "original_target_example": "The city has an underground train system that is very fast."
+  },
+  {
+    "record": "en/underground:below_ground#fr",
+    "note": "Same valid adjective usage; flag rejected.",
+    "original_target_definition": "located or happening below the surface of the earth",
+    "original_target_example": "The city has an underground train system that is very fast."
+  },
+  {
+    "record": "en/wornout:extremely_tired#tr",
+    "note": "English worn out spelling correction prepared.",
+    "original_target_definition": "so tired that you have almost no energy left",
+    "original_target_example": "I felt wornout after working all day."
+  },
+  {
+    "record": "es/arrendar:rent_out_property#fr",
+    "note": "Spanish source leaves the direction of rental implicit; selected definition and native rental-out example are coherent.",
+    "original_target_definition": "ceder una propiedad para que otra persona la use a cambio de dinero",
+    "original_target_example": "Mis padres decidieron arrendar el apartamento durante el verano."
+  },
+  {
+    "record": "es/disputar:compete_for#de",
+    "note": "Diez equipos disputan el trofeo este año is Spanish; language flag rejected.",
+    "original_target_definition": "intentar ganar algo compitiendo contra otros",
+    "original_target_example": "Diez equipos disputan el trofeo este año."
+  },
+  {
+    "record": "es/duquesa:duchess#tr",
+    "note": "Spanish definition overstates noble rank; correction prepared.",
+    "original_target_definition": "mujer que tiene el título nobiliario más alto, justo debajo del rey",
+    "original_target_example": "La duquesa inauguró el nuevo museo de la ciudad."
+  },
+  {
+    "record": "es/terciario:service_sector#en",
+    "note": "Nominal use el terciario for sector is understandable; native sector wording is clear.",
+    "original_target_definition": "parte de la economía dedicada a actividades como el comercio, el transporte y la educación",
+    "original_target_example": "El terciario aporta muchos puestos de trabajo en la ciudad."
+  },
+  {
+    "record": "fr/celui-ci:the_latter#de",
+    "note": "Celui-ci normally points to the latter Marc here; no material ambiguity requiring a source change.",
+    "original_target_definition": "la deuxième des deux choses dont on vient de parler",
+    "original_target_example": "Paul a appelé Marc, mais celui-ci n'a pas répondu."
+  },
+  {
+    "record": "fr/fouet:whisk_kitchen#tr",
+    "note": "French source is French, not Turkish; flag rejected.",
+    "original_target_definition": "ustensile de cuisine pour battre les œufs ou la crème",
+    "original_target_example": "Il utilise un fouet pour monter les blancs en neige."
+  },
+  {
+    "record": "fr/pingouin:auk_seabird#es",
+    "note": "French source does not say flightless; only English gloss needs correction.",
+    "original_target_definition": "oiseau marin noir et blanc des mers du Nord",
+    "original_target_example": "Un pingouin plonge rapidement pour attraper un poisson."
+  },
+  {
+    "record": "fr/reposer:place_down#en",
+    "note": "Source includes returning to a place; native example adjusted to put baby back in bed.",
+    "original_target_definition": "remettre quelque chose à sa place après l'avoir pris ou soulevé",
+    "original_target_example": "Elle a reposé le bébé endormi dans son lit."
+  },
+  {
+    "record": "tr/bürokrat:bureaucrat#en",
+    "note": "Government administrative official fits bureaucrat; seniority wording does not invalidate selected native output.",
+    "original_target_definition": "devlet kurumlarında çalışan üst düzey yönetici",
+    "original_target_example": "Bakanlıktaki bürokrat, yeni yönetmeliğin hazırlanmasını ekibine bıraktı."
+  },
+  {
+    "record": "tr/katot:negative_electrode#fr",
+    "note": "Source correctly defines reduction electrode; English polarity gloss correction prepared.",
+    "original_target_definition": "indirgenme tepkimesinin gerçekleştiği elektrot",
+    "original_target_example": "Deneyde elektronlar katoda doğru hareket ediyordu."
+  },
+  {
+    "record": "tr/kaydolmak:be_recorded#fr",
+    "note": "Kaydoldu is understandable in this passive registration sense; native recorded application is correct.",
+    "original_target_definition": "bir bilgi listesine veya sisteme geçirilmek",
+    "original_target_example": "Başvurunuz sisteme bugün kaydoldu."
+  },
+  {
+    "record": "tr/pas:dirt_grime#es",
+    "note": "Pas can refer to surface grime in this separate sense; preserve distinct rust neighbor.",
+    "original_target_definition": "bir yüzeyde birikip onu kirli gösteren tabaka",
+    "original_target_example": "Masanın üstündeki pası ıslak bezle sildim."
+  },
+  {
+    "record": "tr/tire:dash_punctuation#en",
+    "note": "Source and equivalent indicate hyphen; English dash gloss corrected.",
+    "original_target_definition": "sözcükleri bölmek veya birleştirmek için kullanılan kısa çizgi işareti",
+    "original_target_example": "Editör, metindeki tireleri dikkatle kontrol etti."
+  },
+  {
+    "record": "tr/trans:transgender_person#en",
+    "note": "Dernekte is Turkish; source language flag rejected.",
+    "original_target_definition": "cinsiyet kimliği doğumda kendisine verilen cinsiyetten farklı olan kişi",
+    "original_target_example": "Dernekte bir trans, cinsiyet geçişi sırasında yaşadıklarını anlattı."
+  },
+  {
+    "record": "tr/yetim:orphan_child#de",
+    "note": "Father-specific Turkish yetim retained; German counterpart narrowed and prior gloss correction reused.",
+    "original_target_definition": "babası ölmüş olan çocuk",
+    "original_target_example": "Yetim çocuklara yardım eden bir dernekte çalışıyor."
+  },
+  {
+    "record": "tr/yüzlerce:hundreds_of#de",
+    "note": "Approximate hundreds source definition correction prepared.",
+    "original_target_definition": "sayısı 100 ile 999 arasında olan",
+    "original_target_example": "Festivale yüzlerce kişi katıldı."
+  },
+  {
+    "record": "tr/yüzlerce:hundreds_of#es",
+    "note": "Same approximate hundreds correction prepared.",
+    "original_target_definition": "sayısı 100 ile 999 arasında olan",
+    "original_target_example": "Festivale yüzlerce kişi katıldı."
+  }
+]

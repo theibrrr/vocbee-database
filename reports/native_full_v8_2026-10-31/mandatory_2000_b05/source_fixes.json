@@ -1,0 +1,75 @@
+[
+  {
+    "target": "de",
+    "key": "denken:use_mind_consider",
+    "field": "example",
+    "new_value": "Vor der Entscheidung denke ich gründlich über das Problem nach.",
+    "reason": "Illustrate thinking rather than believing.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "en",
+    "key": "wornout:extremely_tired",
+    "field": "example",
+    "new_value": "I felt worn out after working all day.",
+    "reason": "Correct adjective spelling.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "es",
+    "key": "duquesa:duchess",
+    "field": "definition",
+    "new_value": "mujer que posee un ducado o tiene el título nobiliario de duquesa",
+    "reason": "Avoid inaccurate rank immediately below king.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "yüzlerce:hundreds_of",
+    "field": "definition",
+    "new_value": "birkaç yüz dolayında, kesin sayısı belirtilmeyen çoklukta",
+    "reason": "Express approximate hundreds rather than a strict numerical range.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "en",
+    "key": "wornout:damaged_long_use",
+    "field": "example",
+    "new_value": "The worn-out shoes had holes in both soles.",
+    "reason": "Correct adjective spelling.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "radyum:chemical_element",
+    "field": "definition",
+    "new_value": "radyoaktif özellik gösteren ve geçmişte tedavide kullanılan bir element",
+    "reason": "Avoid attributing luminous paint emission directly to the element.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "gündelik:daily_wage",
+    "field": "definition",
+    "new_value": "bir işçiye bir günlük çalışması karşılığında verilen para",
+    "reason": "A day wage does not require 24 hours of work.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  },
+  {
+    "target": "tr",
+    "key": "sübvanse:subsidize",
+    "field": "pos",
+    "old_value": "noun",
+    "new_value": "verb",
+    "reason": "The frozen definition, example and all counterparts describe subsidizing; verbal usage is incorrectly tagged as a noun.",
+    "status": "prepared_not_applied",
+    "source_change_requires_revalidation_of_other_native_pairs": true
+  }
+]
