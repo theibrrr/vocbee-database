@@ -1,0 +1,299 @@
+{
+  "languages": {
+    "en": {
+      "old": 4162,
+      "new": 4162,
+      "retired": 157,
+      "created": 157,
+      "preserved": 4005,
+      "bonus_cleanup_puzzles": 116,
+      "unfilled": {},
+      "reason_counts": {
+        "stale level role": 70,
+        "excluded grid word": 32,
+        "missing sense": 37,
+        "inactive, ineligible or changed answer": 19
+      },
+      "budgets": {
+        "A1": {
+          "target_types": 821,
+          "cap": 205,
+          "borrowed": {
+            "lower": 0,
+            "upper": 205
+          }
+        },
+        "A2": {
+          "target_types": 1612,
+          "cap": 403,
+          "borrowed": {
+            "lower": 339,
+            "upper": 403
+          }
+        },
+        "B1": {
+          "target_types": 2787,
+          "cap": 696,
+          "borrowed": {
+            "lower": 622,
+            "upper": 667
+          }
+        },
+        "B2": {
+          "target_types": 2986,
+          "cap": 746,
+          "borrowed": {
+            "lower": 719,
+            "upper": 231
+          }
+        },
+        "C1": {
+          "target_types": 833,
+          "cap": 416,
+          "borrowed": {
+            "lower": 416,
+            "upper": 0
+          }
+        }
+      }
+    },
+    "tr": {
+      "old": 3991,
+      "new": 3987,
+      "retired": 208,
+      "created": 204,
+      "preserved": 3783,
+      "bonus_cleanup_puzzles": 142,
+      "unfilled": {
+        "C1": 4
+      },
+      "reason_counts": {
+        "excluded grid word": 62,
+        "inactive, ineligible or changed answer": 26,
+        "missing sense": 108,
+        "stale level role": 16
+      },
+      "budgets": {
+        "A1": {
+          "target_types": 851,
+          "cap": 212,
+          "borrowed": {
+            "lower": 0,
+            "upper": 212
+          }
+        },
+        "A2": {
+          "target_types": 1972,
+          "cap": 493,
+          "borrowed": {
+            "lower": 432,
+            "upper": 485
+          }
+        },
+        "B1": {
+          "target_types": 2850,
+          "cap": 712,
+          "borrowed": {
+            "lower": 682,
+            "upper": 666
+          }
+        },
+        "B2": {
+          "target_types": 2596,
+          "cap": 649,
+          "borrowed": {
+            "lower": 649,
+            "upper": 279
+          }
+        },
+        "C1": {
+          "target_types": 782,
+          "cap": 391,
+          "borrowed": {
+            "lower": 391,
+            "upper": 0
+          }
+        }
+      }
+    },
+    "de": {
+      "old": 2889,
+      "new": 2882,
+      "retired": 306,
+      "created": 299,
+      "preserved": 2583,
+      "bonus_cleanup_puzzles": 37,
+      "unfilled": {
+        "C1": 7
+      },
+      "reason_counts": {
+        "excluded grid word": 126,
+        "stale level role": 96,
+        "missing sense": 54,
+        "inactive, ineligible or changed answer": 36
+      },
+      "budgets": {
+        "A1": {
+          "target_types": 674,
+          "cap": 168,
+          "borrowed": {
+            "lower": 0,
+            "upper": 168
+          }
+        },
+        "A2": {
+          "target_types": 1598,
+          "cap": 399,
+          "borrowed": {
+            "lower": 360,
+            "upper": 396
+          }
+        },
+        "B1": {
+          "target_types": 2429,
+          "cap": 607,
+          "borrowed": {
+            "lower": 588,
+            "upper": 498
+          }
+        },
+        "B2": {
+          "target_types": 2012,
+          "cap": 503,
+          "borrowed": {
+            "lower": 503,
+            "upper": 116
+          }
+        },
+        "C1": {
+          "target_types": 462,
+          "cap": 231,
+          "borrowed": {
+            "lower": 231,
+            "upper": 0
+          }
+        }
+      }
+    },
+    "es": {
+      "old": 3842,
+      "new": 3841,
+      "retired": 180,
+      "created": 179,
+      "preserved": 3662,
+      "bonus_cleanup_puzzles": 75,
+      "unfilled": {
+        "C1": 1
+      },
+      "reason_counts": {
+        "missing sense": 62,
+        "excluded grid word": 105,
+        "stale level role": 5,
+        "inactive, ineligible or changed answer": 8
+      },
+      "budgets": {
+        "A1": {
+          "target_types": 711,
+          "cap": 177,
+          "borrowed": {
+            "lower": 0,
+            "upper": 177
+          }
+        },
+        "A2": {
+          "target_types": 1841,
+          "cap": 460,
+          "borrowed": {
+            "lower": 319,
+            "upper": 458
+          }
+        },
+        "B1": {
+          "target_types": 2754,
+          "cap": 688,
+          "borrowed": {
+            "lower": 657,
+            "upper": 655
+          }
+        },
+        "B2": {
+          "target_types": 2848,
+          "cap": 712,
+          "borrowed": {
+            "lower": 712,
+            "upper": 195
+          }
+        },
+        "C1": {
+          "target_types": 615,
+          "cap": 307,
+          "borrowed": {
+            "lower": 307,
+            "upper": 0
+          }
+        }
+      }
+    },
+    "fr": {
+      "old": 3786,
+      "new": 3779,
+      "retired": 137,
+      "created": 130,
+      "preserved": 3649,
+      "bonus_cleanup_puzzles": 299,
+      "unfilled": {
+        "C1": 7
+      },
+      "reason_counts": {
+        "excluded grid word": 6,
+        "stale level role": 52,
+        "inactive, ineligible or changed answer": 12,
+        "missing sense": 70
+      },
+      "budgets": {
+        "A1": {
+          "target_types": 639,
+          "cap": 159,
+          "borrowed": {
+            "lower": 0,
+            "upper": 159
+          }
+        },
+        "A2": {
+          "target_types": 1667,
+          "cap": 416,
+          "borrowed": {
+            "lower": 300,
+            "upper": 401
+          }
+        },
+        "B1": {
+          "target_types": 2630,
+          "cap": 657,
+          "borrowed": {
+            "lower": 623,
+            "upper": 619
+          }
+        },
+        "B2": {
+          "target_types": 2621,
+          "cap": 655,
+          "borrowed": {
+            "lower": 655,
+            "upper": 215
+          }
+        },
+        "C1": {
+          "target_types": 688,
+          "cap": 344,
+          "borrowed": {
+            "lower": 344,
+            "upper": 0
+          }
+        }
+      }
+    }
+  },
+  "budget_errors": [],
+  "identity_and_idempotence_passed": true
+}

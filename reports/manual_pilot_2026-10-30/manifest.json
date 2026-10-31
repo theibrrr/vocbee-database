@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "seed": 20261030,
+  "sample_senses": 500,
+  "per_target": 100,
+  "per_target_level": 20,
+  "selection": "stratified random; exported senses only",
+  "content_meta": {
+    "built_at": "2026-10-30T18:48:54Z",
+    "content_version": "2.3.0-dev"
+  },
+  "sample_sha256": "31cfb7f77d237a5da4e7f77f8a45858b0b9ae928f92a71baea3120de9d12fc02",
+  "baseline_usage": {
+    "five_hour_remaining_percent": 76,
+    "reset_in_minutes": 283,
+    "weekly_remaining_percent": 97
+  },
+  "review_priorities": [
+    "meaning correctness",
+    "puzzle correctness",
+    "definition and example correctness"
+  ],
+  "ignore": "cosmetic spelling preferences unless meaning changes",
+  "review_model": "gpt-6.1-sol medium (current chat)",
+  "usage_after": {
+    "five_hour_remaining_percent": 66,
+    "weekly_remaining_percent": 95,
+    "five_hour_used_percentage_points": 10,
+    "weekly_used_percentage_points": 2,
+    "sample_senses": 500,
+    "total_exported_senses": 66563,
+    "linear_full_five_hour_allowances": 13.312600000000002,
+    "linear_full_weekly_allowances": 2.66252,
+    "limits": "Approximation from integer percentage indicators; assumes no reset or simultaneous usage. Not a wall-clock duration or recall estimate. Includes exported native texts only; excludes fixes and full puzzle review."
+  }
+}

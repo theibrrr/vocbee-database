@@ -1,0 +1,94 @@
+{
+  "validated": 22,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14873,
+      "key": "exile:force_live_outside"
+    },
+    {
+      "sense_id": 14874,
+      "key": "exterior:relating_outside"
+    },
+    {
+      "sense_id": 14875,
+      "key": "eye:look_closely_often"
+    },
+    {
+      "sense_id": 14876,
+      "key": "faithful:accurately_representing_original"
+    },
+    {
+      "sense_id": 14877,
+      "key": "ferry:carry_people_goods"
+    },
+    {
+      "sense_id": 14878,
+      "key": "flap:piece_hangs_down"
+    },
+    {
+      "sense_id": 14879,
+      "key": "flicker:unsteady_light_brief"
+    },
+    {
+      "sense_id": 14880,
+      "key": "flock:gather_move_somewhere"
+    },
+    {
+      "sense_id": 14881,
+      "key": "flutter:move_lightly_quickly"
+    },
+    {
+      "sense_id": 14882,
+      "key": "form:shape_structure"
+    },
+    {
+      "sense_id": 14883,
+      "key": "frame:make_innocent_person"
+    },
+    {
+      "sense_id": 14884,
+      "key": "frontier:outer_edge_settled"
+    },
+    {
+      "sense_id": 14885,
+      "key": "grace:short_prayer_thanks"
+    },
+    {
+      "sense_id": 14886,
+      "key": "grand:thousand_dollars_pounds"
+    },
+    {
+      "sense_id": 14887,
+      "key": "grave:very_serious"
+    },
+    {
+      "sense_id": 14888,
+      "key": "hatch:come_out_egg"
+    },
+    {
+      "sense_id": 14889,
+      "key": "idle:engine_run_while"
+    },
+    {
+      "sense_id": 14890,
+      "key": "intent:intention_purpose"
+    },
+    {
+      "sense_id": 14891,
+      "key": "lecture:criticize_long_serious"
+    },
+    {
+      "sense_id": 14892,
+      "key": "limp:soft_weak_without"
+    },
+    {
+      "sense_id": 14893,
+      "key": "loan:give_money_temporarily"
+    },
+    {
+      "sense_id": 14894,
+      "key": "lobby:try_persuade_politicians"
+    }
+  ]
+}

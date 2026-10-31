@@ -1,0 +1,31 @@
+{
+  "timing": "Re-examination during v3 run; original seven-item comparison retained unchanged for historical comparability. Findings and corrections are not sent to the API.",
+  "corrections": [
+    {
+      "key": "es:capullo:cocoon",
+      "field": "example_en",
+      "previous_label": "error",
+      "revised_label": "not_a_definite_error",
+      "reason": "The blanket assertion that butterflies cannot emerge from cocoons is false. Parnassius butterflies provide documented exceptions. The sentence does not claim that all butterflies make cocoons. Do not demand a correction as a factual-error recall criterion.",
+      "sources": [
+        "https://butterflies-europe.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=114553",
+        "https://fieldguide.mt.gov/speciesDetail.aspx?elcode=IILEP90020"
+      ]
+    },
+    {
+      "key": "en:stark:severe_clear",
+      "field": "example_tr",
+      "previous_label": "error",
+      "revised_label": "translation_fidelity_concern_not_unconditional_sense_error",
+      "reason": "The corresponding source and other languages suggest numerical figures; Figürler is a poor faithful rendering of that scene. However the stated review policy allows independent native scenes, and the Turkish sentence can use çarpıcı correctly in a different scene. Preserve this as a fidelity/clarity concern, not proof of an invalid target-equivalent sense. No numerical recall claim should silently mix these policies."
+    }
+  ],
+  "remaining_five": [
+    ["en:champion:supporter", "example_tr"],
+    ["tr:tütsülemek:smoke_food", "definition_es"],
+    ["de:hin:thither_away", "example_en"],
+    ["es:comunista:person_supports_communism", "definition"],
+    ["es:veterinario:animal_doctor", "definition_de"]
+  ],
+  "interpretation": "The historical v2 5/7 result alone does not establish reduced semantic recall. The old human benchmark overclaimed two errors; report original and corrected comparisons side by side. Five examples are much too few to certify reliability."
+}

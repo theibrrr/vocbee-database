@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "reviewed": 500,
+  "unique_keys": 500,
+  "native_checks": 2000,
+  "findings": 200,
+  "cost_usd": 0.774,
+  "known_errors_found": 7,
+  "known_errors_total": 7,
+  "known_improvements_found": 6,
+  "known_improvements_total": 6,
+  "manual_assessments": {
+    "substantive_issue": 65,
+    "improvement_or_lower_severity": 80,
+    "reject": 51,
+    "needs_verification": 4
+  },
+  "full_current_scope_linear_cost_usd": 103.039524,
+  "limits": "Manual assessment is one reviewer; known-error set is small and not independent ground truth. Broadening/refining a valid learner definition is not necessarily a genuine error. No proposals applied."
+}

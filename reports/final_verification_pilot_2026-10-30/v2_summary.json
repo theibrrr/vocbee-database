@@ -1,0 +1,28 @@
+{
+  "version": "v2",
+  "reviewed": 500,
+  "unique_keys": 500,
+  "native_checks": 2000,
+  "native_status_counts": {
+    "unavailable": 406,
+    "ok": 1534,
+    "issue": 60
+  },
+  "findings": 73,
+  "cost_usd": 0.6700863,
+  "known_errors_found": 5,
+  "known_errors_total": 7,
+  "known_improvements_found": 6,
+  "known_improvements_total": 6,
+  "manual_assessments": {
+    "substantive_issue": 50,
+    "improvement_or_lower_severity": 17,
+    "reject": 4,
+    "needs_verification": 2
+  },
+  "v1_rejected_field_notes_repeated": 0,
+  "v1_substantive_field_notes_repeated": 43,
+  "full_current_scope_linear_cost_usd": 89.2059087738,
+  "decision": "Not approved as a standalone final gate: two known semantic/factual errors missed. Human review required; no full run started.",
+  "limits": "Same 500-item snapshot, prompt tuned after inspecting v1; small known-error set and one human reviewer. Proposed replacements are not applied or individually validated. Cost is a local usage-ledger estimate, not a live Azure balance."
+}

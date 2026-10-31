@@ -1,0 +1,85 @@
+{
+  "en": {
+    "old": 4162,
+    "new": 4162,
+    "retired": 157,
+    "created": 157,
+    "preserved": 4005,
+    "bonus_cleanup_puzzles": 116,
+    "unfilled": {},
+    "reason_counts": {
+      "stale level role": 70,
+      "excluded grid word": 32,
+      "missing sense": 37,
+      "inactive, ineligible or changed answer": 19
+    }
+  },
+  "tr": {
+    "old": 3991,
+    "new": 3987,
+    "retired": 208,
+    "created": 204,
+    "preserved": 3783,
+    "bonus_cleanup_puzzles": 142,
+    "unfilled": {
+      "C1": 4
+    },
+    "reason_counts": {
+      "excluded grid word": 62,
+      "inactive, ineligible or changed answer": 26,
+      "missing sense": 108,
+      "stale level role": 16
+    }
+  },
+  "de": {
+    "old": 2889,
+    "new": 2882,
+    "retired": 306,
+    "created": 299,
+    "preserved": 2583,
+    "bonus_cleanup_puzzles": 37,
+    "unfilled": {
+      "C1": 7
+    },
+    "reason_counts": {
+      "excluded grid word": 126,
+      "stale level role": 96,
+      "missing sense": 54,
+      "inactive, ineligible or changed answer": 36
+    }
+  },
+  "es": {
+    "old": 3842,
+    "new": 3841,
+    "retired": 180,
+    "created": 179,
+    "preserved": 3662,
+    "bonus_cleanup_puzzles": 75,
+    "unfilled": {
+      "C1": 1
+    },
+    "reason_counts": {
+      "missing sense": 62,
+      "excluded grid word": 105,
+      "stale level role": 5,
+      "inactive, ineligible or changed answer": 8
+    }
+  },
+  "fr": {
+    "old": 3786,
+    "new": 3779,
+    "retired": 137,
+    "created": 130,
+    "preserved": 3649,
+    "bonus_cleanup_puzzles": 299,
+    "unfilled": {
+      "C1": 7
+    },
+    "reason_counts": {
+      "excluded grid word": 6,
+      "stale level role": 52,
+      "inactive, ineligible or changed answer": 12,
+      "missing sense": 70
+    }
+  }
+}

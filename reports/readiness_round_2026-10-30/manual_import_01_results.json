@@ -1,0 +1,98 @@
+{
+  "tr": {
+    "validated": 13,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 13311,
+        "key": "kabuk:outer_covering_tree"
+      },
+      {
+        "sense_id": 13312,
+        "key": "koruyucu:protecting_harm"
+      },
+      {
+        "sense_id": 13313,
+        "key": "kumpas:calipers_tool_measuring"
+      },
+      {
+        "sense_id": 13314,
+        "key": "kundaklamak:swaddle_baby"
+      },
+      {
+        "sense_id": 13315,
+        "key": "kurmay:leading_adviser_politician"
+      },
+      {
+        "sense_id": 13316,
+        "key": "mükellef:lavish_richly_provided"
+      },
+      {
+        "sense_id": 13317,
+        "key": "mülakat:interview_conducted_publication"
+      },
+      {
+        "sense_id": 13318,
+        "key": "neon:lamp_illuminated_sign"
+      },
+      {
+        "sense_id": 13319,
+        "key": "panel:meeting_where_invited"
+      },
+      {
+        "sense_id": 13320,
+        "key": "pozitif:showing_test_has"
+      },
+      {
+        "sense_id": 13321,
+        "key": "sofa:hall_house_onto"
+      },
+      {
+        "sense_id": 13322,
+        "key": "taşlamak:mock_criticize_through"
+      },
+      {
+        "sense_id": 13323,
+        "key": "zımba:tool_punch_holes"
+      }
+    ]
+  },
+  "de": {
+    "validated": 8,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 12533,
+        "key": "Kluft:distinctive_clothing_outfit"
+      },
+      {
+        "sense_id": 12534,
+        "key": "Kult:religious_worship_rituals"
+      },
+      {
+        "sense_id": 12535,
+        "key": "Ladung:electric_charge"
+      },
+      {
+        "sense_id": 12536,
+        "key": "ansehnlich:attractive_pleasing_appearance"
+      },
+      {
+        "sense_id": 12537,
+        "key": "verheiraten:get_married_reflexively"
+      },
+      {
+        "sense_id": 12538,
+        "key": "wohl:comfortably_well_expressing"
+      },
+      {
+        "sense_id": 12539,
+        "key": "zu:marker_before_infinitive"
+      },
+      {
+        "sense_id": 12540,
+        "key": "Haft:imprisonment_punishment_following"
+      }
+    ]
+  }
+}

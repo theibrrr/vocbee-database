@@ -1,0 +1,34 @@
+{
+  "reviewed_senses": 500,
+  "verdicts": {
+    "no_issue_found": 486,
+    "improvement_only": 5,
+    "error_found": 7,
+    "needs_verification": 2
+  },
+  "findings_by_verdict": {
+    "error": 7,
+    "improvement": 6,
+    "needs_verification": 2
+  },
+  "exported_native_pairs_reviewed": 1594,
+  "native_pairs_unavailable_not_reviewed": 406,
+  "translation_rows_reviewed": 3315,
+  "linked_puzzles_checked": 774,
+  "puzzles_with_current_content_mismatch": 19,
+  "invalid_spans": 0,
+  "applied_fixes": 0,
+  "external_api_calls": 0,
+  "usage_after": {
+    "five_hour_remaining_percent": 66,
+    "weekly_remaining_percent": 95,
+    "five_hour_used_percentage_points": 10,
+    "weekly_used_percentage_points": 2,
+    "sample_senses": 500,
+    "total_exported_senses": 66563,
+    "linear_full_five_hour_allowances": 13.312600000000002,
+    "linear_full_weekly_allowances": 2.66252,
+    "limits": "Approximation from integer percentage indicators; assumes no reset or simultaneous usage. Not a wall-clock duration or recall estimate. Includes exported native texts only; excludes fixes and full puzzle review."
+  },
+  "caution": "Counts are findings, not measured recall or a certified error rate. Equal language/level strata are not population-weighted."
+}

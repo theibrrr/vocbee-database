@@ -1,0 +1,34 @@
+{
+  "en": {
+    "validated": 4,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 14959,
+        "key": "obsess:think_worry_about"
+      },
+      {
+        "sense_id": 14960,
+        "key": "populate:live_area_form"
+      },
+      {
+        "sense_id": 14961,
+        "key": "score:written_representation_musical"
+      },
+      {
+        "sense_id": 14962,
+        "key": "squad:small_group_soldiers"
+      }
+    ]
+  },
+  "de": {
+    "validated": 1,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 12541,
+        "key": "einschlagen:strike_place_lightning"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2275 @@
+[
+  {
+    "review_id": 68,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 14057,
+    "lang": "en",
+    "payload": {
+      "lemma": "cooperative",
+      "pos": "noun",
+      "sense_key": "business_owned_run",
+      "gloss": "a business owned and run jointly by its members",
+      "cefr": "B2",
+      "history": [
+        {
+          "gen": {
+            "definition": "a business owned and controlled by the people who work in it",
+            "example": "The farmers formed a cooperative to sell their milk together.",
+            "form_used": "cooperative"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": false,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true
+            },
+            "feedback": "Broaden the definition beyond people who work in the business; for example, say it is owned and run jointly by its members."
+          }
+        },
+        {
+          "gen": {
+            "definition": "a company that its workers or users own together and share",
+            "example": "The farmers formed a cooperative to sell their milk at fair prices.",
+            "form_used": "cooperative"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": false,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true
+            },
+            "feedback": "Include that the members jointly run or manage the business, for example: “a business that its members own and run together.”"
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "a business owned and jointly managed by its members",
+        "example": "At our cooperative, members vote on prices and new equipment.",
+        "form_used": "cooperative",
+        "confident": true,
+        "reason": "The definition includes joint management, and the example shows members taking part in business decisions."
+      },
+      "deterministic_problems": [
+        "definition is (almost) the same as the definition of another sense of this word: 'owned and run jointly by its members'; write a clearly different one"
+      ],
+      "current": {
+        "definition": "a business owned and jointly managed by its members",
+        "example": "At our cooperative, members vote on prices and new equipment.",
+        "form_used": "cooperative"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:23Z",
+    "target": "en"
+  },
+  {
+    "review_id": 69,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14074,
+    "lang": "es",
+    "payload": {
+      "lemma": "curl",
+      "pos": "verb",
+      "sense_key": "form_curved_spiral",
+      "gloss": "to form a curved or spiral shape, or make something take this shape",
+      "cefr": "B1",
+      "a": "enroscarse",
+      "b": "acurrucarse",
+      "checks": {
+        "A_on_B": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "Both fit the example, but 'enroscarse' is the more general equivalent of the sense 'form a curved or spiral shape'; 'acurrucarse' means to curl up specifically for warmth/comfort, which is narrower and fits mainly the cat example."
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "“Enroscarse” means to coil or curl into a spiral, but “acurrucarse” is the more natural, general equivalent for the cat curling up in the example."
+        }
+      },
+      "arbiter": {
+        "primary": "curvar(se)",
+        "alternatives": [
+          "enroscar(se)",
+          "rizar(se)"
+        ],
+        "confident": true,
+        "reason": "“Curvar(se)” is the broadest natural equivalent for forming or giving something a curved shape; “enroscar(se)” and “rizar(se)” are also natural when a coil or curl is intended. “Acurrucarse” fits the cat example but is narrower, referring to curling up into a compact posture."
+      },
+      "current": "curvar(se)"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:55Z",
+    "target": "en"
+  },
+  {
+    "review_id": 70,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14123,
+    "lang": "de",
+    "payload": {
+      "lemma": "do",
+      "pos": "verb",
+      "sense_key": "form_questions_negatives",
+      "gloss": "used to form questions and negatives, or to add emphasis",
+      "cefr": "A1",
+      "a": "kein eigenständiges Wort",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "„Kein eigenständiges Wort“ beschreibt die fehlende direkte Entsprechung, ist aber keine deutsche Übersetzung des Hilfsverbs do. Im Beispielsatz wird die Frage im Deutschen durch die Satzstellung gebildet."
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [
+          "doch"
+        ],
+        "confident": true,
+        "reason": "In ordinary German questions and negatives, auxiliary “do” has no direct equivalent; German uses word order or “nicht” instead. “Doch” can render “do” when it adds emphasis."
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:26:50Z",
+    "target": "en"
+  },
+  {
+    "review_id": 71,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14123,
+    "lang": "es",
+    "payload": {
+      "lemma": "do",
+      "pos": "verb",
+      "sense_key": "form_questions_negatives",
+      "gloss": "used to form questions and negatives, or to add emphasis",
+      "cefr": "A1",
+      "a": "no se traduce",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "In this auxiliary use, do has no direct Spanish equivalent and is not translated."
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [],
+        "confident": true,
+        "reason": "This auxiliary do has no direct Spanish equivalent; the question is formed without translating it."
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:26:50Z",
+    "target": "en"
+  },
+  {
+    "review_id": 72,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14311,
+    "lang": "tr",
+    "payload": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "sense_key": "subject_when_talking",
+      "gloss": "a subject used when talking about weather, time, or distance",
+      "cefr": "A1",
+      "a": "o",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "“O” is the standard Turkish subject pronoun, but Turkish usually omits the pronoun in weather expressions; the example is naturally translated without it."
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Türkçede hava, zaman ve uzaklık bildiren bu tür cümlelerde İngilizcedeki biçimsel özne genellikle karşılıksız bırakılır; “o” doğal değildir."
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:28:59Z",
+    "target": "en"
+  },
+  {
+    "review_id": 73,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14311,
+    "lang": "es",
+    "payload": {
+      "lemma": "it",
+      "pos": "pronoun",
+      "sense_key": "subject_when_talking",
+      "gloss": "a subject used when talking about weather, time, or distance",
+      "cefr": "A1",
+      "a": "llover",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "This impersonal subject is usually omitted in Spanish; “llover” means “to rain,” not “it.”"
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [],
+        "confident": true,
+        "reason": "This impersonal subject is normally omitted in Spanish; “llover” means “to rain,” not “it.”"
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:28:59Z",
+    "target": "en"
+  },
+  {
+    "review_id": 74,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 14389,
+    "lang": "en",
+    "payload": {
+      "lemma": "monthly",
+      "pos": "adverb",
+      "sense_key": "once_every_month",
+      "gloss": "once every month",
+      "cefr": "A2",
+      "history": [],
+      "arbiter": {
+        "accept": true,
+        "definition": "at intervals of one calendar month",
+        "example": "We pay the rent monthly, on the first day.",
+        "form_used": "monthly",
+        "confident": true,
+        "reason": "The definition expresses the recurring interval in different wording and avoids the near-duplicate phrasing."
+      },
+      "deterministic_problems": [
+        "definition must not use words from the same word family as 'monthly' (found: month); it is shown as a hint before the word is found"
+      ],
+      "current": {
+        "definition": "at intervals of one calendar month",
+        "example": "We pay the rent monthly, on the first day.",
+        "form_used": "monthly"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:30:01Z",
+    "target": "en"
+  },
+  {
+    "review_id": 75,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14448,
+    "lang": "de",
+    "payload": {
+      "lemma": "pardon",
+      "pos": "interjection",
+      "sense_key": "ask_repeat_what",
+      "gloss": "used to ask someone to repeat what they said",
+      "cefr": "A2",
+      "a": "Wie bitte",
+      "b": "Wie bitte?",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "„Wie bitte?“ is a natural, standard way to ask someone to repeat what they said, and it fits the example."
+        }
+      },
+      "arbiter": {
+        "primary": "Wie bitte?",
+        "alternatives": [
+          "Bitte?",
+          "Was?"
+        ],
+        "confident": true,
+        "reason": "„Wie bitte?“ is the standard, natural German interjection for asking someone to repeat what they said and fits the example."
+      },
+      "current": "Wie bitte?"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:30:38Z",
+    "target": "en"
+  },
+  {
+    "review_id": 76,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14448,
+    "lang": "es",
+    "payload": {
+      "lemma": "pardon",
+      "pos": "interjection",
+      "sense_key": "ask_repeat_what",
+      "gloss": "used to ask someone to repeat what they said",
+      "cefr": "A2",
+      "a": "¿cómo",
+      "b": "¿perdón?",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "¿Cómo? is a natural way to ask someone to repeat themselves, but ¿perdón? is the more common and polite general equivalent for this sense."
+        }
+      },
+      "arbiter": {
+        "primary": "¿perdón?",
+        "alternatives": [
+          "¿cómo?"
+        ],
+        "confident": true,
+        "reason": "¿Perdón? is the common, polite way to ask someone to repeat themselves; ¿cómo? is also natural but less general."
+      },
+      "current": "¿perdón?"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:30:38Z",
+    "target": "en"
+  },
+  {
+    "review_id": 77,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14520,
+    "lang": "es",
+    "payload": {
+      "lemma": "quarter",
+      "pos": "noun",
+      "sense_key": "us_coin_worth",
+      "gloss": "a US coin worth 25 cents",
+      "cefr": "A2",
+      "a": "moneda de veinticinco centavos",
+      "b": "moneda de 25 centavos",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "Both are accurate equivalents, but “moneda de 25 centavos” is more concise and natural as a primary dictionary translation."
+        }
+      },
+      "arbiter": {
+        "primary": "moneda de 25 centavos",
+        "alternatives": [
+          "cuarto de dólar"
+        ],
+        "confident": true,
+        "reason": "Es la opción más concisa y natural para una moneda estadounidense de esa denominación; «cuarto de dólar» también es una alternativa válida."
+      },
+      "current": "moneda de 25 centavos"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:58Z",
+    "target": "en"
+  },
+  {
+    "review_id": 78,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14520,
+    "lang": "fr",
+    "payload": {
+      "lemma": "quarter",
+      "pos": "noun",
+      "sense_key": "us_coin_worth",
+      "gloss": "a US coin worth 25 cents",
+      "cefr": "A2",
+      "a": "pièce de vingt-cinq cents",
+      "b": "pièce de 25 cents",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "Both mean a 25-cent coin and fit the example; spelling out the amount is equally natural in French."
+        }
+      },
+      "arbiter": {
+        "primary": "pièce de 25 cents",
+        "alternatives": [
+          "quart de dollar"
+        ],
+        "confident": true,
+        "reason": "« Pièce de 25 cents » is a natural, concise equivalent for the US coin; « quart de dollar » is also acceptable."
+      },
+      "current": "pièce de 25 cents"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:58Z",
+    "target": "en"
+  },
+  {
+    "review_id": 79,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14606,
+    "lang": "de",
+    "payload": {
+      "lemma": "senior",
+      "pos": "noun",
+      "sense_key": "student_final_year",
+      "gloss": "a student in the final year of high school or college",
+      "cefr": "B2",
+      "a": "Oberstufenschüler",
+      "b": "Schüler der Abschlussklasse",
+      "checks": {
+        "A_on_B": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "Both convey a final-year student, but 'Oberstufenschüler' is the standard, concise dictionary equivalent for a high-school senior, while 'Schüler der Abschlussklasse' is a longer paraphrase-like phrase."
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "„Oberstufenschüler“ is a valid but broader term for a student in the upper grades. „Schüler der Abschlussklasse“ more directly means a student in the final year and fits the sense better."
+        }
+      },
+      "arbiter": {
+        "primary": "Schüler/Student im Abschlussjahr",
+        "alternatives": [
+          "Abiturient",
+          "Schüler der Abschlussklasse",
+          "Abschlussstudent"
+        ],
+        "confident": true,
+        "reason": "This covers the final year of either secondary school or college. „Oberstufenschüler“ is broader and does not necessarily mean the final year; the alternatives are natural in the relevant school or college context."
+      },
+      "current": "Schüler/Student im Abschlussjahr"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:33:44Z",
+    "target": "en"
+  },
+  {
+    "review_id": 80,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14732,
+    "lang": "de",
+    "payload": {
+      "lemma": "their",
+      "pos": "determiner",
+      "sense_key": "belonging_one_person",
+      "gloss": "belonging to one person whose gender is unknown or unspecified",
+      "cefr": "B1",
+      "a": "sein",
+      "b": "sein/ihr",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "“Sein” means “his” or “its” and does not by itself express an unknown or unspecified person’s gender; “sein/ihr” conveys that distinction."
+        }
+      },
+      "arbiter": {
+        "primary": "sein/ihr",
+        "alternatives": [
+          "sein"
+        ],
+        "confident": true,
+        "reason": "„Sein/ihr“ is a common compact equivalent when the person’s gender is unknown or unspecified. „Sein“ can also be used with grammatically masculine „jemand“, though on its own it may be read as “his.”"
+      },
+      "current": "sein/ihr"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:34:54Z",
+    "target": "en"
+  },
+  {
+    "review_id": 81,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14732,
+    "lang": "fr",
+    "payload": {
+      "lemma": "their",
+      "pos": "determiner",
+      "sense_key": "belonging_one_person",
+      "gloss": "belonging to one person whose gender is unknown or unspecified",
+      "cefr": "B1",
+      "a": "son",
+      "b": "son, sa, ses",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "Son is correct only with a masculine singular noun; the general equivalent must also include sa and ses, depending on the possessed noun."
+        }
+      },
+      "arbiter": {
+        "primary": "son, sa, ses",
+        "alternatives": [],
+        "confident": true,
+        "reason": "French possessives agree with the thing belonging to someone, not with the person whose gender is unknown; the form depends on the noun."
+      },
+      "current": "son, sa, ses"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:34:54Z",
+    "target": "en"
+  },
+  {
+    "review_id": 82,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14720,
+    "lang": "tr",
+    "payload": {
+      "lemma": "taste",
+      "pos": "verb",
+      "sense_key": "have_particular_flavor",
+      "gloss": "to have a particular flavor",
+      "cefr": "A2",
+      "a": "tat vermek",
+      "b": "tadı ... olmak",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "“Tadı ... olmak” means to have a particular flavor and fits the sense and example. “Tat vermek” means to give flavor, so it does not express the soup’s own taste."
+        }
+      },
+      "arbiter": {
+        "primary": "tadı ... olmak",
+        "alternatives": [
+          "tadı ... gelmek"
+        ],
+        "confident": true,
+        "reason": "“Tadı ... olmak” naturally means to have a particular flavor; “tadı ... gelmek” is also a common equivalent, especially for a subjective impression."
+      },
+      "current": "tadı ... olmak"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:34:58Z",
+    "target": "en"
+  },
+  {
+    "review_id": 3,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 28,
+    "lang": "tr",
+    "payload": {
+      "lemma": "birgün",
+      "pos": "adverb",
+      "sense_key": "one_day_particular",
+      "gloss": "on a certain day; one day (past or future)",
+      "cefr": "B1",
+      "history": [
+        {
+          "gen": {
+            "definition": "geçmişte ya da gelecekte belirli bir günde",
+            "example": "Birgün okuldan eve dönerken eski arkadaşımla karşılaştım.",
+            "form_used": "Birgün",
+            "gender": ""
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": false,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "Use “geçmişte ya da gelecekte belirli bir tarihte” to avoid repeating “gün.” Write the example as “Bir gün okuldan eve dönerken eski arkadaşımla karşılaştım.”"
+          }
+        },
+        {
+          "gen": {
+            "definition": "geçmişte ya da gelecekte belirli bir günde",
+            "example": "Birgün okuldan eve dönerken eski arkadaşımla karşılaştım.",
+            "form_used": "Birgün",
+            "gender": ""
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": false,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "Use “geçmişte ya da gelecekte belirli bir tarihte” to avoid repeating “gün.” Write the example as “Bir gün okuldan eve dönerken eski arkadaşımla karşılaştım.”"
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "geçmişte ya da gelecekte belirli bir tarihte",
+        "example": "Bir gün okuldan eve dönerken eski arkadaşımla karşılaştım.",
+        "form_used": "Bir gün",
+        "gender": "",
+        "confident": true,
+        "reason": "Tanım ve örnek, belirtilen anlamı standart yazımla karşılıyor."
+      },
+      "deterministic_problems": [
+        "example must contain the word 'birgün' (an inflected form is fine)"
+      ],
+      "current": {
+        "definition": "geçmişte ya da gelecekte belirli bir tarihte",
+        "example": "Bir gün okuldan eve dönerken eski arkadaşımla karşılaştım.",
+        "form_used": "Bir gün",
+        "gender": ""
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-17T18:27:12Z",
+    "target": "tr"
+  },
+  {
+    "review_id": 311,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12769,
+    "lang": "fr",
+    "payload": {
+      "lemma": "aylık",
+      "pos": "adjective",
+      "sense_key": "having_age_duration",
+      "gloss": "having an age or duration measured in months",
+      "cefr": "A2",
+      "a": "âgé de",
+      "b": "âgé",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "« âgé » seul ne rend pas la durée en mois ; il faut « âgé de » (ou « de trois mois ») pour exprimer l'âge mesuré en mois."
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "« Âgé de » signifie qu’une personne a un âge exprimé en mois et convient à l’exemple (« âgé de trois mois »). « Âgé » seul ne précise pas cette durée."
+        }
+      },
+      "arbiter": {
+        "primary": "de ... mois",
+        "alternatives": [
+          "âgé de"
+        ],
+        "confident": true,
+        "reason": "« De ... mois » convient aussi bien à un âge qu’à une durée (« un bébé de trois mois », « un contrat de trois mois »). « Âgé de » est naturel pour l’âge, mais ne couvre pas aussi largement la durée."
+      },
+      "current": "de ... mois"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:23:21Z",
+    "target": "tr"
+  },
+  {
+    "review_id": 312,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12883,
+    "lang": "fr",
+    "payload": {
+      "lemma": "fasıl",
+      "pos": "noun",
+      "sense_key": "performance_traditional_turkish",
+      "gloss": "a performance of traditional Turkish classical music in a set sequence",
+      "cefr": "B2",
+      "a": "fasıl",
+      "b": "concert de musique classique turque",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "The proposed phrase is a descriptive paraphrase rather than a dictionary equivalent; 'fasıl' is a specific genre/term best kept as 'fasıl' (or a short equivalent), and the description is too general and not a natural primary translation."
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "reason": "invalid"
+        }
+      },
+      "arbiter": {
+        "primary": "fasıl",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Fasıl is the specific Turkish musical term; the longer phrase describes it rather than giving a concise equivalent."
+      },
+      "current": "fasıl"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:40Z",
+    "target": "tr"
+  },
+  {
+    "review_id": 313,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 13006,
+    "lang": "tr",
+    "payload": {
+      "lemma": "klasör",
+      "pos": "noun",
+      "sense_key": "location_computer_organize",
+      "gloss": "a location on a computer used to organize files",
+      "cefr": "A2",
+      "history": [],
+      "arbiter": {
+        "accept": true,
+        "definition": "bilgisayarda dosyaları düzenli tutmaya yarayan bölüm",
+        "example": "Belgeleri bu klasöre taşıyalım.",
+        "form_used": "klasöre",
+        "gender": "",
+        "confident": true,
+        "reason": "Örnek cümleyi değiştirdim; kelime uygun anlamda bir kez kullanılıyor."
+      },
+      "deterministic_problems": [
+        "example must contain the word 'klasör' (an inflected form is fine)"
+      ],
+      "current": {
+        "definition": "bilgisayarda dosyaları düzenli tutmaya yarayan bölüm",
+        "example": "Belgeleri bu klasöre taşıyalım.",
+        "form_used": "klasöre",
+        "gender": ""
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:26:49Z",
+    "target": "tr"
+  },
+  {
+    "review_id": 314,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13252,
+    "lang": "en",
+    "payload": {
+      "lemma": "yemiş",
+      "pos": "noun",
+      "sense_key": "nuts_dried_fruit",
+      "gloss": "nuts and dried fruit eaten as snacks",
+      "cefr": "B1",
+      "a": "nuts and dried fruit",
+      "b": "nuts",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "The sense covers both nuts and dried fruit, so 'nuts' alone narrows the meaning and contradicts the broader gloss; 'nuts and dried fruit' is the accurate general equivalent."
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "“Yemiş” in this sense can include both nuts and dried fruit; “nuts and dried fruit” is more complete and fits the example."
+        }
+      },
+      "arbiter": {
+        "primary": "nuts, dried fruit",
+        "alternatives": [
+          "snacks"
+        ],
+        "confident": true,
+        "reason": "The sense includes both nuts and dried fruit, so “nuts” alone is too narrow. “Nuts, dried fruit” captures both in a concise dictionary-style equivalent."
+      },
+      "current": "nuts, dried fruit"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:01Z",
+    "target": "tr"
+  },
+  {
+    "review_id": 163,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 12038,
+    "lang": "de",
+    "payload": {
+      "lemma": "Junge",
+      "pos": "noun",
+      "sense_key": "young_animal_animal",
+      "gloss": "a young animal or an animal's offspring",
+      "cefr": "B1",
+      "model": "n",
+      "hint": "m"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:24:40Z",
+    "target": "de"
+  },
+  {
+    "review_id": 164,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 12105,
+    "lang": "de",
+    "payload": {
+      "lemma": "Orange",
+      "pos": "noun",
+      "sense_key": "color_between_red",
+      "gloss": "the color between red and yellow",
+      "cefr": "A1",
+      "model": "n",
+      "hint": "f"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:34Z",
+    "target": "de"
+  },
+  {
+    "review_id": 165,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12447,
+    "lang": "tr",
+    "payload": {
+      "lemma": "schalten",
+      "pos": "verb",
+      "sense_key": "switch_device_circuit",
+      "gloss": "to switch a device or circuit to a different operating state",
+      "cefr": "B1",
+      "a": "kapatmak",
+      "b": "açıp kapatmak",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "The proposed 'açıp kapatmak' means 'to turn on and off' (both directions), which is a description rather than a single equivalent and contradicts the example where only turning off is meant. 'Kapatmak' is the correct general equivalent for switching a device off."
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "“Kapatmak” fits the example, but it only means switching off. “Açıp kapatmak” is a more general equivalent for switching a device or circuit between operating states."
+        }
+      },
+      "arbiter": {
+        "primary": "açmak/kapatmak",
+        "alternatives": [
+          "açıp kapatmak",
+          "kapatmak"
+        ],
+        "confident": true,
+        "reason": "The sense covers switching to either operating state, so “açmak/kapatmak” is broader than “kapatmak” alone while fitting the example’s switch-off action."
+      },
+      "current": "açmak/kapatmak"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:43Z",
+    "target": "de"
+  },
+  {
+    "review_id": 166,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 12487,
+    "lang": "de",
+    "payload": {
+      "lemma": "vermissen",
+      "pos": "verb",
+      "sense_key": "notice_missing",
+      "gloss": "to notice that someone or something is missing",
+      "cefr": "B1",
+      "history": [],
+      "arbiter": {
+        "accept": true,
+        "definition": "die Abwesenheit von jemandem oder etwas bemerken",
+        "example": "Als sie nach Hause kam, vermisste sie sofort ihren Schlüssel.",
+        "form_used": "vermisste",
+        "gender": "",
+        "confident": true,
+        "reason": "Die Definition endet mit einem Infinitiv und beschreibt den gemeinten Sinn; das Beispiel enthält die passende Verbform genau einmal."
+      },
+      "deterministic_problems": [
+        "definition is (almost) the same as the definition of another sense of this word: 'über die Abwesenheit von jemandem oder etwas traurig sein'; write a clearly different one"
+      ],
+      "current": {
+        "definition": "die Abwesenheit von jemandem oder etwas bemerken",
+        "example": "Als sie nach Hause kam, vermisste sie sofort ihren Schlüssel.",
+        "form_used": "vermisste",
+        "gender": ""
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:32:00Z",
+    "target": "de"
+  },
+  {
+    "review_id": 167,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12505,
+    "lang": "en",
+    "payload": {
+      "lemma": "wovor",
+      "pos": "adverb",
+      "sense_key": "asking_what_fears",
+      "gloss": "asking what someone fears or is protected from",
+      "cefr": "B1",
+      "a": "what",
+      "b": "what ... afraid of",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "“What” alone does not express what someone is afraid of or protected from; “what … afraid of” conveys the sense."
+        }
+      },
+      "arbiter": {
+        "primary": "what ... of",
+        "alternatives": [
+          "what ... from"
+        ],
+        "confident": true,
+        "reason": "In the example, “wovor” is naturally rendered as “what … of” in “What are you afraid of?” “What … from” also works when asking what someone is protected from."
+      },
+      "current": "what ... of"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:32:24Z",
+    "target": "de"
+  },
+  {
+    "review_id": 156,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 13409,
+    "lang": "es",
+    "payload": {
+      "lemma": "ala",
+      "pos": "noun",
+      "sense_key": "side_part_aircraft",
+      "gloss": "a side part of an aircraft that helps it fly",
+      "cefr": "B1",
+      "model": "f",
+      "hint": "m"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:23:07Z",
+    "target": "es"
+  },
+  {
+    "review_id": 157,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 13455,
+    "lang": "es",
+    "payload": {
+      "lemma": "ateo",
+      "pos": "noun",
+      "sense_key": "person_does_not",
+      "gloss": "a person who does not believe in any god",
+      "cefr": "B1",
+      "history": [
+        {
+          "gen": {
+            "definition": "persona que piensa que no existe ningún ser superior",
+            "example": "Mi vecino es ateo y no celebra ninguna fiesta religiosa.",
+            "form_used": "ateo",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": false,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The example links atheism to not celebrating religious holidays, which can imply an inaccurate generalization. Use a real-life context about the person's beliefs, such as a conversation about whether God exists."
+          }
+        },
+        {
+          "gen": {
+            "definition": "persona que piensa que no existe ningún ser superior",
+            "example": "Mi vecino es ateo y no celebra ninguna fiesta religiosa.",
+            "form_used": "ateo",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": false,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The example links atheism to not celebrating religious holidays, which can imply an inaccurate generalization. Use a real-life context about the person's beliefs, such as a conversation about whether God exists."
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "persona que no cree en ningún dios",
+        "example": "En el debate sobre Dios, mi compañero ateo pidió la palabra.",
+        "form_used": "ateo",
+        "gender": "m",
+        "confident": true,
+        "reason": "La definición expresa el sentido y el ejemplo ofrece un contexto neutral sobre una conversación acerca de Dios."
+      },
+      "deterministic_problems": [
+        "definition is (almost) the same as the definition of another sense of this word: 'que no cree en ningún dios'; write a clearly different one"
+      ],
+      "current": {
+        "definition": "persona que no cree en ningún dios",
+        "example": "En el debate sobre Dios, mi compañero ateo pidió la palabra.",
+        "form_used": "ateo",
+        "gender": "m"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:23:54Z",
+    "target": "es"
+  },
+  {
+    "review_id": 158,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 13469,
+    "lang": "es",
+    "payload": {
+      "lemma": "batería",
+      "pos": "noun",
+      "sense_key": "musician_plays_drum",
+      "gloss": "a musician who plays a drum kit",
+      "cefr": "B2",
+      "model": "m",
+      "hint": "f"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:24:06Z",
+    "target": "es"
+  },
+  {
+    "review_id": 159,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13570,
+    "lang": "tr",
+    "payload": {
+      "lemma": "contra",
+      "pos": "preposition",
+      "sense_key": "against_through_physical",
+      "gloss": "against something through physical contact or collision",
+      "cefr": "A2",
+      "a": "-e karşı",
+      "b": "-e/-a çarparak",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "“-e karşı” usually expresses opposition or position, not physical collision. “-e/-a çarparak” conveys the collision sense, though the natural Turkish sentence is “duvara çarptı.”"
+        }
+      },
+      "arbiter": {
+        "primary": "-e/-a",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Türkçede çarpma hedefi yönelme hâliyle kurulur: “top duvara çarptı.” “-e/-a karşı” ise genellikle karşıtlık bildirir."
+      },
+      "current": "-e/-a"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:40Z",
+    "target": "es"
+  },
+  {
+    "review_id": 160,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13609,
+    "lang": "tr",
+    "payload": {
+      "lemma": "deber",
+      "pos": "verb",
+      "sense_key": "indicate_probable",
+      "gloss": "to indicate that something is probable",
+      "cefr": "B1",
+      "a": "olmak",
+      "b": "olmalı",
+      "checks": {
+        "A_on_B": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "Both express probability, but 'olmalı' (the -malı form of 'olmak') is the natural Turkish equivalent for 'deber' in the sense of indicating probability, as in 'Saat beş olmalı'. The bare infinitive 'olmak' alone does not convey the modal probability meaning."
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "Bu anlamda deber, olasılık veya tahmin bildirir; Türkçede olmalı karşılığıdır. Olmak yalnızca “to be/become” anlamındadır."
+        }
+      },
+      "arbiter": {
+        "primary": "-malı/-meli",
+        "alternatives": [
+          "olmalı"
+        ],
+        "confident": true,
+        "reason": "In this sense, deber marks probability or inference. Turkish -malı/-meli is the general equivalent; olmalı works in the example but is less general."
+      },
+      "current": "-malı/-meli"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:26:43Z",
+    "target": "es"
+  },
+  {
+    "review_id": 161,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13670,
+    "lang": "tr",
+    "payload": {
+      "lemma": "en",
+      "pos": "preposition",
+      "sense_key": "indicating_time_when",
+      "gloss": "indicating the time when something happens",
+      "cefr": "A1",
+      "a": "-de",
+      "b": "-de/-da",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "-de is a standard Turkish locative suffix for indicating when something happens; -de/-da is its vowel-harmony variant notation, so both are suitable."
+        }
+      },
+      "arbiter": {
+        "primary": "-de/-da/-te/-ta",
+        "alternatives": [
+          "-de/-da"
+        ],
+        "confident": true,
+        "reason": "The Turkish locative suffix also marks when something happens; its form varies with vowel harmony and consonant assimilation."
+      },
+      "current": "-de/-da/-te/-ta"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:27:16Z",
+    "target": "es"
+  },
+  {
+    "review_id": 162,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 13802,
+    "lang": "es",
+    "payload": {
+      "lemma": "inclusive",
+      "pos": "adverb",
+      "sense_key": "even_emphasize_unexpected",
+      "gloss": "even; used to emphasize an unexpected or extreme case",
+      "cefr": "B2",
+      "history": [
+        {
+          "gen": {
+            "definition": "se usa para destacar que algo sorprende por ser extremo o poco esperado",
+            "example": "Inclusive mi abuelo pidió comida por internet.",
+            "form_used": "Inclusive",
+            "gender": ""
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": false,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The word \"inclusive\" is not an adverb in Spanish; the adverb is \"incluso\". The example uses \"inclusive\" incorrectly. Rewrite the example with the correct adverb form, e.g. \"Incluso mi abuelo pidió comida por internet.\""
+          }
+        },
+        {
+          "gen": {
+            "definition": "también cuando se trata de un caso sorprendente o extremo",
+            "example": "Lo hizo inclusive bajo la lluvia.",
+            "form_used": "inclusive",
+            "gender": ""
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The example is not natural Spanish: \"inclusive\" is not used this way in standard Spanish. Use a natural sentence with \"inclusive\" meaning \"incluso\", e.g. \"Inclusive los niños pequeños entendieron la explicación.\" Also make the definition clearer, e.g. \"incluso, para señalar un caso extremo o inesperado\"."
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "incluso, para señalar un caso extremo o inesperado",
+        "example": "Inclusive los niños pequeños entendieron la explicación.",
+        "form_used": "Inclusive",
+        "gender": "",
+        "confident": true,
+        "reason": "La definición aclara el sentido y el ejemplo usa «inclusive» de forma natural para destacar un caso inesperado."
+      },
+      "deterministic_problems": [
+        "definition must not use words from the same word family as 'inclusive' (found: incluso); it is shown as a hint before the word is found"
+      ],
+      "current": {
+        "definition": "incluso, para señalar un caso extremo o inesperado",
+        "example": "Inclusive los niños pequeños entendieron la explicación.",
+        "form_used": "Inclusive",
+        "gender": ""
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:29:17Z",
+    "target": "es"
+  },
+  {
+    "review_id": 163,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13936,
+    "lang": "de",
+    "payload": {
+      "lemma": "ojo",
+      "pos": "interjection",
+      "sense_key": "warn_tell_them",
+      "gloss": "used to warn someone or tell them to pay attention",
+      "cefr": "B1",
+      "a": "Achtung",
+      "b": "Achtung!",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "„Achtung!“ ist eine natürliche, allgemeine Entsprechung für diese Warnung und passt zum Beispielsatz."
+        }
+      },
+      "arbiter": {
+        "primary": "Achtung!",
+        "alternatives": [
+          "Vorsicht!",
+          "Aufgepasst!"
+        ],
+        "confident": true,
+        "reason": "„Achtung!“ is a natural, general German equivalent for warning someone or calling their attention. „Vorsicht!“ and „Aufgepasst!“ are also natural, with slightly different nuances."
+      },
+      "current": "Achtung!"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:12Z",
+    "target": "es"
+  },
+  {
+    "review_id": 164,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 13954,
+    "lang": "es",
+    "payload": {
+      "lemma": "parte",
+      "pos": "noun",
+      "sense_key": "official_report_notice",
+      "gloss": "an official report or notice",
+      "cefr": "B2",
+      "model": "m",
+      "hint": "f"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:31:29Z",
+    "target": "es"
+  },
+  {
+    "review_id": 165,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14096,
+    "lang": "en",
+    "payload": {
+      "lemma": "señora",
+      "pos": "noun",
+      "sense_key": "respectful_title_before",
+      "gloss": "a respectful title before a woman's surname, equivalent to Mrs.",
+      "cefr": "A1",
+      "a": "Mrs.",
+      "b": "Mrs.",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "reason": "invalid"
+        }
+      },
+      "arbiter": {
+        "primary": "Mrs.",
+        "alternatives": [
+          "Ms."
+        ],
+        "confident": true,
+        "reason": "“Mrs.” is the standard equivalent before a surname; “Ms.” is also natural when marital status is unspecified."
+      },
+      "current": "Mrs."
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:33:59Z",
+    "target": "es"
+  },
+  {
+    "review_id": 166,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 14164,
+    "lang": "en",
+    "payload": {
+      "lemma": "tópico",
+      "pos": "noun",
+      "sense_key": "overused_expression_commonplace",
+      "gloss": "an overused expression or commonplace idea; a cliché",
+      "cefr": "B2",
+      "a": "cliché",
+      "b": "cliché",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "reason": "invalid"
+        }
+      },
+      "arbiter": {
+        "primary": "cliché",
+        "alternatives": [
+          "platitude",
+          "commonplace",
+          "truism"
+        ],
+        "confident": true,
+        "reason": "“Cliché” is the natural, general equivalent for an overused expression or idea and fits the example."
+      },
+      "current": "cliché"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:35:00Z",
+    "target": "es"
+  },
+  {
+    "review_id": 201,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12604,
+    "lang": "tr",
+    "payload": {
+      "lemma": "aller",
+      "pos": "verb",
+      "sense_key": "going_do_expressing",
+      "gloss": "to be going to do something, expressing a future action",
+      "cefr": "A1",
+      "a": "-ecek",
+      "b": "-ecek/-acak",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "-ecek is a standard future suffix and fits the example; -ecek/-acak indicates the same suffix with vowel harmony, so neither is a better primary equivalent."
+        }
+      },
+      "arbiter": {
+        "primary": "-ecek/-acak",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Türkçedeki gelecek zaman eki, bu kullanımda Fransızca aller + mastar yapısının geleceğe dönük anlamını doğal biçimde karşılar; iki biçim ünlü uyumuna göre kullanılır."
+      },
+      "current": "-ecek/-acak"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:22:58Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 202,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 12650,
+    "lang": "fr",
+    "payload": {
+      "lemma": "bio",
+      "pos": "noun",
+      "sense_key": "biology_school_subject",
+      "gloss": "biology, especially as a school subject",
+      "cefr": "A2",
+      "model": "f",
+      "hint": "m"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:23:45Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 203,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 12759,
+    "lang": "fr",
+    "payload": {
+      "lemma": "coréen",
+      "pos": "noun",
+      "sense_key": "korean_language",
+      "gloss": "the Korean language",
+      "cefr": "B1",
+      "history": [
+        {
+          "gen": {
+            "definition": "langue parlée par les habitants de la péninsule asiatique du même nom",
+            "example": "Elle apprend le coréen parce qu'elle veut travailler à Séoul.",
+            "form_used": "coréen",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The definition’s “du même nom” is unclear and unnatural. Use a clearer phrasing, such as « langue parlée dans les deux pays de la péninsule asiatique située à l’est de la Chine »."
+          }
+        },
+        {
+          "gen": {
+            "definition": "langue parlée par les habitants de la péninsule asiatique du même nom",
+            "example": "Elle apprend le coréen parce qu'elle veut travailler à Séoul.",
+            "form_used": "coréen",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": false,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The definition’s “du même nom” is unclear and unnatural. Use a clearer phrasing, such as « langue parlée dans les deux pays de la péninsule asiatique située à l’est de la Chine »."
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "langue parlée dans les deux pays de la péninsule asiatique à l’est de la Chine",
+        "example": "Elle apprend le coréen parce qu'elle veut travailler à Séoul.",
+        "form_used": "coréen",
+        "gender": "m",
+        "confident": true,
+        "reason": "La définition est reformulée clairement en 15 mots et l’exemple convient à ce sens."
+      },
+      "deterministic_problems": [
+        "definition has 16 words; it must be at most 15 words"
+      ],
+      "current": {
+        "definition": "langue parlée dans les deux pays de la péninsule asiatique à l’est de la Chine",
+        "example": "Elle apprend le coréen parce qu'elle veut travailler à Séoul.",
+        "form_used": "coréen",
+        "gender": "m"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:25:19Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 204,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12837,
+    "lang": "tr",
+    "payload": {
+      "lemma": "en",
+      "pos": "preposition",
+      "sense_key": "indicating_means_transport",
+      "gloss": "indicating a means of transport",
+      "cefr": "A1",
+      "a": "ile",
+      "b": "-le/-la",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "“İle” indicates the means of transport and fits the example; “-le/-la” is also a valid suffix equivalent, but “ile” is clearer as a primary translation."
+        }
+      },
+      "arbiter": {
+        "primary": "-le/-la",
+        "alternatives": [
+          "ile"
+        ],
+        "confident": true,
+        "reason": "Ulaşım aracını belirtirken Türkçede en doğal karşılık genellikle araç adına eklenen -le/-la ekidir: trenle. “İle” de kabul edilebilir."
+      },
+      "current": "-le/-la"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:26:42Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 205,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 12866,
+    "lang": "fr",
+    "payload": {
+      "lemma": "expression",
+      "pos": "noun",
+      "sense_key": "act_communicating_thoughts",
+      "gloss": "the act of communicating thoughts or feelings through words, gestures, or art",
+      "cefr": "B1",
+      "history": [],
+      "arbiter": {
+        "accept": true,
+        "definition": "action de communiquer ses pensées ou ses sentiments par des mots, des gestes ou l’art",
+        "example": "Son expression artistique a beaucoup évolué cette année.",
+        "form_used": "expression",
+        "gender": "f",
+        "confident": true,
+        "reason": "La définition compte 15 mots et évite la famille du mot cible. L’exemple est naturel et emploie le mot dans le sens visé."
+      },
+      "deterministic_problems": [
+        "definition has 16 words; it must be at most 15 words"
+      ],
+      "current": {
+        "definition": "action de communiquer ses pensées ou ses sentiments par des mots, des gestes ou l’art",
+        "example": "Son expression artistique a beaucoup évolué cette année.",
+        "form_used": "expression",
+        "gender": "f"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:27:08Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 206,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12897,
+    "lang": "es",
+    "payload": {
+      "lemma": "flûte",
+      "pos": "interjection",
+      "sense_key": "mild_expression_annoyance",
+      "gloss": "a mild expression of annoyance or disappointment",
+      "cefr": "B1",
+      "a": "vaya",
+      "b": "¡Vaya!",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "«¡Vaya!» and «vaya» are both natural mild expressions of annoyance or disappointment here; the difference is only punctuation."
+        }
+      },
+      "arbiter": {
+        "primary": "¡Vaya!",
+        "alternatives": [
+          "¡Caramba!"
+        ],
+        "confident": true,
+        "reason": "«¡Vaya!» is a natural, broadly understood mild expression of annoyance or disappointment and fits the example. «¡Caramba!» is another acceptable, slightly more emphatic option."
+      },
+      "current": "¡Vaya!"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:27:37Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 207,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 12926,
+    "lang": "fr",
+    "payload": {
+      "lemma": "greffe",
+      "pos": "noun",
+      "sense_key": "grafting_shoot_bud",
+      "gloss": "grafting a shoot or bud onto another plant",
+      "cefr": "B2",
+      "model": "f",
+      "hint": "m"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:28:17Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 208,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12953,
+    "lang": "tr",
+    "payload": {
+      "lemma": "il",
+      "pos": "pronoun",
+      "sense_key": "impersonal_subject_pronoun",
+      "gloss": "impersonal subject pronoun used in weather and time expressions",
+      "cefr": "A1",
+      "a": "hava",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "“Hava” means “weather/air,” not the French impersonal subject pronoun “il.”"
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Turkish has no equivalent dummy subject pronoun in weather expressions; it is omitted, as in “Il pleut” → “Yağmur yağıyor.” “Hava” means “weather/air,” not the pronoun."
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:28:51Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 209,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 12953,
+    "lang": "es",
+    "payload": {
+      "lemma": "il",
+      "pos": "pronoun",
+      "sense_key": "impersonal_subject_pronoun",
+      "gloss": "impersonal subject pronoun used in weather and time expressions",
+      "cefr": "A1",
+      "a": "llover",
+      "b": "—",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "proposed",
+          "reason": "« Llover » is the standard Spanish equivalent for impersonal weather expressions such as « il pleut »."
+        }
+      },
+      "arbiter": {
+        "primary": "—",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Spanish omits the impersonal subject pronoun in weather and time expressions. For example, «il pleut» is «llueve»; «llover» names the verb, not an equivalent of «il»."
+      },
+      "current": "—"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:28:51Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 210,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 13007,
+    "lang": "fr",
+    "payload": {
+      "lemma": "laitier",
+      "pos": "noun",
+      "sense_key": "person_sells_delivers",
+      "gloss": "a person who sells or delivers milk",
+      "cefr": "B1",
+      "history": [
+        {
+          "gen": {
+            "definition": "personne qui vend ou apporte aux maisons une boisson blanche venant des vaches",
+            "example": "Le laitier passe devant chez nous chaque matin.",
+            "form_used": "laitier",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": false,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The definition contains \"laitier\" itself (\"une boisson blanche venant des vaches\" is fine, but the word appears in the definition? No—actually the definition avoids the lemma; the issue is that \"laitier\" is not in the definition. Re-check: the definition does not contain the word. However, the definition is acceptable. The real problem: the definition is fine and avoids the lemma. So the only failing check is definition_avoids_lemma? It is true. Let me correct: all checks pass except none. Actually the definition is fine. The example is fine. So passed should be true. But the definition uses \"boisson blanche venant des vaches\" which is a paraphrase, acceptable. I will set passed true."
+          }
+        },
+        {
+          "gen": {
+            "definition": "personne qui vend ou apporte chez les gens une boisson blanche",
+            "example": "Le laitier passe tôt devant notre immeuble chaque matin.",
+            "form_used": "laitier",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": true,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The definition is vague: \"une boisson blanche\" is a riddle, not a clear definition. Say what the drink is, e.g. \"personne qui vend ou livre du lait aux clients\"."
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "personne qui vend ou livre aux clients le produit de la traite",
+        "example": "Le laitier livre du lait à nos voisins chaque matin.",
+        "form_used": "laitier",
+        "gender": "m",
+        "confident": true,
+        "reason": "La définition précise le produit sans reprendre la racine du mot, et l’exemple montre une livraison."
+      },
+      "deterministic_problems": [
+        "example must not contain other words built from 'laitier' (found: lait); the sentence is shown with 'laitier' blanked out"
+      ],
+      "current": {
+        "definition": "personne qui vend ou livre aux clients le produit de la traite",
+        "example": "Le laitier livre du lait à nos voisins chaque matin.",
+        "form_used": "laitier",
+        "gender": "m"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:29:30Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 211,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 12969,
+    "lang": "fr",
+    "payload": {
+      "lemma": "indicatif",
+      "pos": "noun",
+      "sense_key": "verb_mood_state",
+      "gloss": "the verb mood used to state facts",
+      "cefr": "B1",
+      "history": [
+        {
+          "gen": {
+            "definition": "forme du verbe qui présente une action comme réelle",
+            "example": "Dans « il mange », le verbe est à l'indicatif.",
+            "form_used": "indicatif",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": false,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The example explains the grammatical category rather than showing it in a real-life context. Use a sentence in which the indicative states a fact, such as « Il affirme qu’elle travaille à Paris. »"
+          }
+        },
+        {
+          "gen": {
+            "definition": "forme du verbe utilisée pour énoncer un fait réel",
+            "example": "Dans « il pleut », le verbe est à l'indicatif.",
+            "form_used": "indicatif",
+            "gender": "m"
+          },
+          "audit": {
+            "passed": false,
+            "checks": {
+              "definition_matches_sense": true,
+              "definition_avoids_lemma": true,
+              "example_matches_sense": true,
+              "example_level_ok": true,
+              "example_not_definition": false,
+              "natural_and_grammatical": true,
+              "no_sensitive_content": true,
+              "gender_ok": true
+            },
+            "feedback": "The example explains the grammatical term rather than showing it in a real-life context. Use a sentence where someone states a fact, such as « Elle affirme qu’il est déjà huit heures. »"
+          }
+        }
+      ],
+      "arbiter": {
+        "accept": true,
+        "definition": "mode verbal qui sert à énoncer des faits",
+        "example": "Dans son courriel, il écrit que le dossier est complet à l’indicatif.",
+        "form_used": "indicatif",
+        "gender": "m",
+        "confident": true,
+        "reason": "La définition décrit le mode grammatical sans employer le mot ni un mot de sa famille. L’exemple place l’indicatif dans le contexte d’un courriel qui énonce un fait."
+      },
+      "deterministic_problems": [
+        "example has 13 words; it must have 5-12 words"
+      ],
+      "current": {
+        "definition": "mode verbal qui sert à énoncer des faits",
+        "example": "Dans son courriel, il écrit que le dossier est complet à l’indicatif.",
+        "form_used": "indicatif",
+        "gender": "m"
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:29:33Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 212,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13059,
+    "lang": "es",
+    "payload": {
+      "lemma": "mince",
+      "pos": "interjection",
+      "sense_key": "exclamation_expressing_surprise",
+      "gloss": "an exclamation expressing surprise or annoyance",
+      "cefr": "B1",
+      "a": "vaya",
+      "b": "¡Vaya!",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "equal",
+          "reason": "“Vaya” is a natural equivalent for expressing surprise or annoyance; the exclamation marks in “¡Vaya!” are just punctuation."
+        }
+      },
+      "arbiter": {
+        "primary": "¡Vaya!",
+        "alternatives": [
+          "¡Caramba!",
+          "¡Caray!"
+        ],
+        "confident": true,
+        "reason": "«¡Vaya!» is a natural, general exclamation of surprise or mild annoyance and fits the example."
+      },
+      "current": "¡Vaya!"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:30:11Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 213,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13239,
+    "lang": "de",
+    "payload": {
+      "lemma": "que",
+      "pos": "pronoun",
+      "sense_key": "relative_pronoun_meaning",
+      "gloss": "relative pronoun meaning whom or which as the object of a clause",
+      "cefr": "A2",
+      "a": "den",
+      "b": "den/die/das",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": false,
+          "better": "own",
+          "reason": "„Den“ fits the example, but as a general equivalent it covers only masculine accusative; the French relative pronoun can also refer to feminine or neuter nouns. „Den/die/das“ is more appropriate."
+        }
+      },
+      "arbiter": {
+        "primary": "den/die/das",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Als direktes Objekt richtet sich das deutsche Relativpronomen nach Genus und Numerus des Bezugsworts; „den“ allein deckt nur maskuline Singularformen ab."
+      },
+      "current": "den/die/das"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:33:00Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 214,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13337,
+    "lang": "de",
+    "payload": {
+      "lemma": "son",
+      "pos": "determiner",
+      "sense_key": "his_her_masculine",
+      "gloss": "his, her, or its, with masculine singular nouns or feminine singular nouns beginning with a vowel sound",
+      "cefr": "A1",
+      "a": "sein",
+      "b": "sein/ihr",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "„Sein“ fits the masculine noun „sac“ in the example, but as a general equivalent of French „son“ it omits „ihr“; „sein/ihr“ covers both possessors."
+        }
+      },
+      "arbiter": {
+        "primary": "sein/ihr",
+        "alternatives": [],
+        "confident": true,
+        "reason": "French son can refer to a male, female, or inanimate possessor; German uses sein or ihr according to the possessor."
+      },
+      "current": "sein/ihr"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:34:15Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 215,
+    "kind": "gender",
+    "entity": "sense",
+    "entity_id": 13421,
+    "lang": "fr",
+    "payload": {
+      "lemma": "vase",
+      "pos": "noun",
+      "sense_key": "soft_mud_bottom",
+      "gloss": "soft mud at the bottom of a river or lake",
+      "cefr": "B2",
+      "model": "f",
+      "hint": "m"
+    },
+    "reason": "gender differs from Wikidata/article-count hint",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:35:18Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 216,
+    "kind": "content",
+    "entity": "sense",
+    "entity_id": 13429,
+    "lang": "fr",
+    "payload": {
+      "lemma": "violet",
+      "pos": "adjective",
+      "sense_key": "purple_color",
+      "gloss": "purple in color",
+      "cefr": "A1",
+      "history": [],
+      "arbiter": {
+        "accept": true,
+        "definition": "qui rappelle la couleur d'une aubergine mûre",
+        "example": "Elle porte une robe violette pour la fête.",
+        "form_used": "violette",
+        "gender": "",
+        "confident": true,
+        "reason": "La définition distingue le sens par une comparaison concrète, et l’adjectif s’accorde avec « robe »."
+      },
+      "deterministic_problems": [
+        "example must contain the word 'violet' (an inflected form is fine)"
+      ],
+      "current": {
+        "definition": "qui rappelle la couleur d'une aubergine mûre",
+        "example": "Elle porte une robe violette pour la fête.",
+        "form_used": "violette",
+        "gender": ""
+      }
+    },
+    "reason": "content not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:35:29Z",
+    "target": "fr"
+  },
+  {
+    "review_id": 217,
+    "kind": "translation",
+    "entity": "sense",
+    "entity_id": 13443,
+    "lang": "tr",
+    "payload": {
+      "lemma": "à",
+      "pos": "preposition",
+      "sense_key": "indicates_time_when",
+      "gloss": "indicates the time when something happens",
+      "cefr": "A1",
+      "a": "-de",
+      "b": "-de/-da",
+      "checks": {
+        "A_on_B": {
+          "acceptable": false,
+          "reason": "invalid"
+        },
+        "B_on_A": {
+          "acceptable": true,
+          "better": "own",
+          "reason": "-de/-da is the general Turkish equivalent for indicating when something happens; -de is only one form, chosen according to vowel harmony."
+        }
+      },
+      "arbiter": {
+        "primary": "-de/-da",
+        "alternatives": [],
+        "confident": true,
+        "reason": "Zaman bildiren à, Türkçede bulunma hâli ekiyle karşılanır: film saat sekizde başlıyor. -de/-da, ünlü uyumuna göre değişen genel biçimdir."
+      },
+      "current": "-de/-da"
+    },
+    "reason": "translation not settled by arbiter",
+    "status": "open",
+    "resolution": null,
+    "created_at": "2026-10-30T18:35:46Z",
+    "target": "fr"
+  }
+]

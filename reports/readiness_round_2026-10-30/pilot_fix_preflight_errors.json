@@ -1,0 +1,98 @@
+[
+  {
+    "target": "en",
+    "key": "champion:supporter",
+    "field": "example_tr",
+    "problems": [
+      "example has 11 words; it must have 4-10 words"
+    ]
+  },
+  {
+    "target": "en",
+    "key": "socialism:political_system",
+    "field": "definition",
+    "problems": [
+      "definition has 22 words; it must be at most 15 words"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "şifre:access_code",
+    "field": "example_fr",
+    "problems": [
+      "example has 13 words; it must have 5-12 words"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "deniz ürünleri:seafood",
+    "field": "definition",
+    "problems": [
+      "definition must not use words from the same word family as 'deniz ürünleri' (found: deniz); it is shown as a hint before the word is found"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "sümük:nasal_mucus",
+    "field": "definition_de",
+    "problems": [
+      "definition must not contain the primary equivalent 'Nasenschleim' or a word of its family (found: nase)"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "yüzölçümü:surface_area",
+    "field": "example_en",
+    "problems": [
+      "example has 15 words; it must have 5-12 words"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "tütsülemek:smoke_food",
+    "field": "definition_es",
+    "problems": [
+      "definition has 23 words; it must be at most 15 words"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "tütsülemek:smoke_food",
+    "field": "definition_fr",
+    "problems": [
+      "definition has 20 words; it must be at most 15 words"
+    ]
+  },
+  {
+    "target": "de",
+    "key": "arabisch:arabic_language",
+    "field": "definition_fr",
+    "problems": [
+      "definition has 23 words; it must be at most 15 words"
+    ]
+  },
+  {
+    "target": "es",
+    "key": "sí mismo:oneself",
+    "field": "definition_tr",
+    "problems": [
+      "definition has 16 words; it must be at most 15 words"
+    ]
+  },
+  {
+    "target": "es",
+    "key": "veterinario:animal_doctor",
+    "field": "definition_de",
+    "problems": [
+      "definition must not contain the primary equivalent 'Tierarzt' or a word of its family (found: tiere)"
+    ]
+  },
+  {
+    "target": "es",
+    "key": "recortar:cut_out",
+    "field": "definition_de",
+    "problems": [
+      "definition has 19 words; it must be at most 15 words"
+    ]
+  }
+]

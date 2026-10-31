@@ -62,3 +62,64 @@ Aşama 3 (content): 919 kelimenin anlamları
   content: 360/919
   content: 370/919
   content: 380/919
+  content: 390/919
+  content: 400/919
+  content: 410/919
+  content: 420/919
+  content: 430/919
+  content: 440/919
+  content: 450/919
+  content: 460/919
+  content: 470/919
+  content: 480/919
+  content: 490/919
+  content: 500/919
+  content: 510/919
+  content: 520/919
+  content: 530/919
+  content: 540/919
+  content: 550/919
+  content: 560/919
+  content: 570/919
+  content: 580/919
+  content: 590/919
+  content: 600/919
+  content: 610/919
+  content: 620/919
+  content: 630/919
+  content: 640/919
+  content: 650/919
+  content: 660/919
+  content: 670/919
+  content: 680/919
+  content: 690/919
+  content: 700/919
+  content: 710/919
+  content: 720/919
+  content: 730/919
+  content: 740/919
+  content: 750/919
+  content: 760/919
+  content: 770/919
+  content: 780/919
+  content: 790/919
+  content: 800/919
+  content: 810/919
+  content: 820/919
+  content: 830/919
+  content: 840/919
+  content: 850/919
+  content: 860/919
+  content: 870/919
+  content: 880/919
+  content: 890/919
+  content: 900/919
+  content: 910/919
+  content: 919/919
+
+Bitti. Çağrı: 12073 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.9967
+  arbiter: $0.1528
+  deepseek: $0.3351
+  openai: $0.5088
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+GEN EXIT 0

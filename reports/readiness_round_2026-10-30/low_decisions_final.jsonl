@@ -1,0 +1,331 @@
+{"target": "en", "index": 1, "key": "contest:dispute", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 2, "key": "currency:general_acceptance", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 3, "key": "exultant:joyful_triumph", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 4, "key": "facilities:toilets", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 5, "key": "harbor:safe_place", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 6, "key": "hub:device_connecting", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 7, "key": "mischief:harm_trouble", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 8, "key": "operator:mathematical_operator", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 9, "key": "penetrate:understand_deeply", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 10, "key": "populate:fill_with_information", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 11, "key": "thereof:of_that", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 12, "key": "vector:math_quantity", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 13, "key": "vector:disease_carrier", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 14, "key": "adolescent:young_person", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "relating_young_people"}
+{"target": "en", "index": 15, "key": "album:music_release", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "book_keeping_photographs"}
+{"target": "en", "index": 16, "key": "anatomy:body_structure", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "scientific_study_structure"}
+{"target": "en", "index": 17, "key": "aquatic:living_in_water", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "taking_place_water"}
+{"target": "en", "index": 18, "key": "arch:curved_structure", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "bend_make_bend"}
+{"target": "en", "index": 19, "key": "array:ordered_collection", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "large_varied_group"}
+{"target": "en", "index": 20, "key": "articulate:express_clearly", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "able_express_ideas"}
+{"target": "en", "index": 21, "key": "assault:violent_attack", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "attack_violently"}
+{"target": "en", "index": 22, "key": "associate:connect_in_mind", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_you_work"}
+{"target": "en", "index": 23, "key": "attached:joined_fastened", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "feeling_affection_strong"}
+{"target": "en", "index": 24, "key": "belong:be_owned_by", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "proper_usual_place"}
+{"target": "en", "index": 25, "key": "benefit:advantage", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "help_have_good"}
+{"target": "en", "index": 26, "key": "brow:eyebrow", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "forehead"}
+{"target": "en", "index": 27, "key": "bureau:government_department", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "piece_furniture_drawers"}
+{"target": "en", "index": 28, "key": "bustle:move_busily", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "busy_noisy_activity"}
+{"target": "en", "index": 29, "key": "canteen:eating_place", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "small_container_carrying"}
+{"target": "en", "index": 30, "key": "capitalist:capitalist", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "based_private_ownership"}
+{"target": "en", "index": 31, "key": "catalog:list_of_items", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_organized_list"}
+{"target": "en", "index": 32, "key": "caution:carefulness", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "warn_about_danger"}
+{"target": "en", "index": 33, "key": "chirp:bird_sound", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_short_high"}
+{"target": "en", "index": 34, "key": "chuckle:quiet_laugh", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "laugh_quietly_often"}
+{"target": "en", "index": 35, "key": "communist:communist_supporter", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "relating_communism_supporters"}
+{"target": "en", "index": 36, "key": "comparative:comparative_form", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "involving_comparison_two"}
+{"target": "en", "index": 37, "key": "complement:something_that_completes", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "complete_improve_going"}
+{"target": "en", "index": 38, "key": "complication:added_problem", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "additional_medical_problem"}
+{"target": "en", "index": 39, "key": "compress:medical_pad", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "press_smaller_space"}
+{"target": "en", "index": 40, "key": "conduct:behavior", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "allow_heat_electricity"}
+{"target": "en", "index": 41, "key": "contest:competition", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "challenge_oppose_decision"}
+{"target": "en", "index": 42, "key": "corporal:bodily", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "soldier_rank_below"}
+{"target": "en", "index": 43, "key": "crow:black_bird", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_loud_call"}
+{"target": "en", "index": 44, "key": "dazzle:bright_light", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_temporarily_unable"}
+{"target": "en", "index": 45, "key": "detail:small_fact_or_feature", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "describe_fully"}
+{"target": "en", "index": 46, "key": "devour:eat_greedily", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "read_eagerly_quickly"}
+{"target": "en", "index": 47, "key": "dimension:measurement_extent", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "aspect_feature_situation"}
+{"target": "en", "index": 48, "key": "diplomacy:international_relations", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "skill_dealing_people"}
+{"target": "en", "index": 49, "key": "discount:price_reduction", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "reduce_usual_price"}
+{"target": "en", "index": 50, "key": "dispute:argument_disagreement", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "argue_about"}
+{"target": "en", "index": 51, "key": "dread:fear_greatly", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "strong_feeling_fear"}
+{"target": "en", "index": 52, "key": "droop:hang_down", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "bend_hang_downward"}
+{"target": "en", "index": 53, "key": "drum:musical_instrument", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hit_surface_repeatedly"}
+{"target": "en", "index": 54, "key": "economically:in_terms_of_money", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "way_avoids_wasting"}
+{"target": "en", "index": 55, "key": "edge:border_line", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "move_slowly_carefully"}
+{"target": "en", "index": 56, "key": "editorial:editorial_opinion_article", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "relating_preparing_content"}
+{"target": "en", "index": 57, "key": "embrace:hug", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "act_holding_closely"}
+{"target": "en", "index": 58, "key": "exile:forced_absence", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "force_live_outside"}
+{"target": "en", "index": 59, "key": "exterior:outer_surface", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "relating_outside"}
+{"target": "en", "index": 60, "key": "eye:organ_of_sight", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "look_closely_often"}
+{"target": "en", "index": 61, "key": "faithful:loyal", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "accurately_representing_original"}
+{"target": "en", "index": 62, "key": "ferry:boat_service", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "carry_people_goods"}
+{"target": "en", "index": 63, "key": "flap:move_up_and_down", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "piece_hangs_down"}
+{"target": "en", "index": 64, "key": "flicker:unsteady_light", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "unsteady_light_brief"}
+{"target": "en", "index": 65, "key": "flock:group_of_animals", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "gather_move_somewhere"}
+{"target": "en", "index": 66, "key": "flutter:quick_light_movement", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "move_lightly_quickly"}
+{"target": "en", "index": 67, "key": "form:type_kind", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "shape_structure"}
+{"target": "en", "index": 68, "key": "frame:border_structure", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_innocent_person"}
+{"target": "en", "index": 69, "key": "frontier:border_between_countries", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "outer_edge_settled"}
+{"target": "en", "index": 70, "key": "grace:elegance", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "short_prayer_thanks"}
+{"target": "en", "index": 71, "key": "grand:impressive_large", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "thousand_dollars_pounds"}
+{"target": "en", "index": 72, "key": "grave:burial_place", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "very_serious"}
+{"target": "en", "index": 73, "key": "hatch:opening_in_deck", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "come_out_egg"}
+{"target": "en", "index": 74, "key": "idle:not_working", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "engine_run_while"}
+{"target": "en", "index": 75, "key": "intent:focused_determined", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "intention_purpose"}
+{"target": "en", "index": 76, "key": "lecture:academic_talk", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "criticize_long_serious"}
+{"target": "en", "index": 77, "key": "limp:walk_with_difficulty", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "soft_weak_without"}
+{"target": "en", "index": 78, "key": "loan:money_borrowed", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "give_money_temporarily"}
+{"target": "en", "index": 79, "key": "lobby:entrance_hall", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "try_persuade_politicians"}
+{"target": "en", "index": 80, "key": "local:nearby_area", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_lives_particular"}
+{"target": "en", "index": 81, "key": "manner:way_of_doing", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "socially_accepted_ways"}
+{"target": "en", "index": 82, "key": "manuscript:handwritten_document", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "author_s_original"}
+{"target": "en", "index": 83, "key": "marine:sea_related", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "soldier_trained_serve"}
+{"target": "en", "index": 84, "key": "mask:face_covering", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hide_conceal"}
+{"target": "en", "index": 85, "key": "master:expert_skilled_person", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "learn_understand_completely"}
+{"target": "en", "index": 86, "key": "mechanism:working_parts", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "way_process_happens"}
+{"target": "en", "index": 87, "key": "memorial:monument", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "created_held_remember"}
+{"target": "en", "index": 88, "key": "miniature:very_small", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "very_small_model"}
+{"target": "en", "index": 89, "key": "mirror:glass_reflection", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "reflect_closely_represent"}
+{"target": "en", "index": 90, "key": "mock:not_real", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "laugh_unkind_way"}
+{"target": "en", "index": 91, "key": "mole:small_burrowing_animal", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "secret_agent_inside"}
+{"target": "en", "index": 92, "key": "mortar:building_material", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "weapon_fires_explosive"}
+{"target": "en", "index": 93, "key": "motion:movement", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "signal_movement_hand"}
+{"target": "en", "index": 94, "key": "narrative:story_account", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "spoken_written_account"}
+{"target": "en", "index": 95, "key": "natural:existing_in_nature", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "good_activity_without"}
+{"target": "en", "index": 96, "key": "network:connected_system", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "meet_people_build"}
+{"target": "en", "index": 97, "key": "obsess:preoccupy_mind", "original_action": "covered_or_repair", "final_action": "new_sense_authored", "proof": "think_worry_about"}
+{"target": "en", "index": 98, "key": "odd:strange", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "occasional_happening_time"}
+{"target": "en", "index": 99, "key": "outlaw:criminal_fugitive", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_illegal"}
+{"target": "en", "index": 100, "key": "parrot:bird", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "repeat_else_s"}
+{"target": "en", "index": 101, "key": "partisan:supporter", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "strongly_supporting_one"}
+{"target": "en", "index": 102, "key": "pawn:chess_piece_or_person_used", "original_action": "add_candidate", "final_action": "covered_by_existing_sense", "proof": "Existing chess_piece_or_person_used gloss explicitly already includes a person used by others; duplicate candidate."}
+{"target": "en", "index": 103, "key": "peep:quick_look", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "look_quickly_secretly"}
+{"target": "en", "index": 104, "key": "personify:embody_quality", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "describe_thing_idea"}
+{"target": "en", "index": 105, "key": "phantom:ghostly_apparition", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "ghost_spirit_dead"}
+{"target": "en", "index": 106, "key": "placement:job_placement", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "temporary_job_provides"}
+{"target": "en", "index": 107, "key": "plague:disease", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "cause_continual_worry"}
+{"target": "en", "index": 108, "key": "populate:fill_with_people", "original_action": "covered_or_repair", "final_action": "new_sense_authored", "proof": "live_area_form"}
+{"target": "en", "index": 109, "key": "probe:investigation", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "investigate_closely_examining"}
+{"target": "en", "index": 110, "key": "provision:supply_arrangement", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "food_other_necessary"}
+{"target": "en", "index": 111, "key": "provoke:deliberately_anger", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "cause_reaction_feeling"}
+{"target": "en", "index": 112, "key": "radical:far_reaching_change", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "involving_great_complete"}
+{"target": "en", "index": 113, "key": "rally:public_meeting", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "come_together_support"}
+{"target": "en", "index": 114, "key": "ration:fixed_allowance", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "limit_amount_food"}
+{"target": "en", "index": 115, "key": "rattle:shaking_sound", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_short_knocking"}
+{"target": "en", "index": 116, "key": "rear:rear_position", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "raise_children_young"}
+{"target": "en", "index": 117, "key": "refresh:page_reload", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "make_feel_less"}
+{"target": "en", "index": 118, "key": "representation:depiction", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "act_speaking_acting"}
+{"target": "en", "index": 119, "key": "reprint:reprinted_edition", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "print_book_other"}
+{"target": "en", "index": 120, "key": "reproduction:copying_process", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "copy_picture_artwork"}
+{"target": "en", "index": 121, "key": "resort:holiday_place", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "use_undesirable_because"}
+{"target": "en", "index": 122, "key": "rocket:space_vehicle", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "rise_increase_very"}
+{"target": "en", "index": 123, "key": "roundabout:traffic_circle", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "indirect_rather_than"}
+{"target": "en", "index": 124, "key": "scenery:natural_landscape", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "painted_backgrounds_other"}
+{"target": "en", "index": 125, "key": "score:points_in_game", "original_action": "covered_or_repair", "final_action": "new_sense_authored", "proof": "written_representation_musical"}
+{"target": "en", "index": 126, "key": "scribble:hasty_writing", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "write_draw_quickly"}
+{"target": "en", "index": 127, "key": "serum:blood_fluid", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "concentrated_liquid_cosmetic"}
+{"target": "en", "index": 128, "key": "slaughter:killing_of_animals", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "kill_animals_food"}
+{"target": "en", "index": 129, "key": "sneer:scornful_expression", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "speak_smile_way"}
+{"target": "en", "index": 130, "key": "spark:small_flash", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "cause_start_happen"}
+{"target": "en", "index": 131, "key": "spring:season", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "jump_move_suddenly"}
+{"target": "en", "index": 132, "key": "spur:encouragement_stimulus", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "encourage_act_make"}
+{"target": "en", "index": 133, "key": "squad:sports_team", "original_action": "covered_or_repair", "final_action": "new_sense_authored", "proof": "small_group_soldiers"}
+{"target": "en", "index": 134, "key": "stew:cooked_dish", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "cook_food_slowly"}
+{"target": "en", "index": 135, "key": "sticky:adhesive", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "unpleasantly_hot_humid"}
+{"target": "en", "index": 136, "key": "stir:mix_with_spoon", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "excitement_commotion_caused"}
+{"target": "en", "index": 137, "key": "stockpile:stored_supply", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "accumulate_large_supply"}
+{"target": "en", "index": 138, "key": "subject:topic_of_study", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_animal_studied"}
+{"target": "en", "index": 139, "key": "superficial:not_deep", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "lacking_thoroughness_serious"}
+{"target": "en", "index": 140, "key": "suppress:stop_by_force", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "prevent_feelings_being"}
+{"target": "en", "index": 141, "key": "sustainable:environmentally_friendly", "original_action": "add_candidate", "final_action": "covered_by_existing_sense", "proof": "Existing sense gloss already explicitly covers continuing over time; generic rate/level continuation does not need a duplicate sense."}
+{"target": "en", "index": 142, "key": "taunt:mocking_remark", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "mock_provoke_unkind"}
+{"target": "en", "index": 143, "key": "temple:religious_building", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "either_flat_areas"}
+{"target": "en", "index": 144, "key": "threshold:doorway_threshold", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "level_begins_happen"}
+{"target": "en", "index": 145, "key": "thunder:loud_weather_sound", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 146, "key": "trail:path", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hang_down_drag"}
+{"target": "en", "index": 147, "key": "tug:pull_hard", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "pull_hard_often"}
+{"target": "en", "index": 148, "key": "turbulent:stormy_air_water", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "involving_confusion_conflict"}
+{"target": "en", "index": 149, "key": "twinkle:shining_light", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "shine_small_intermittent"}
+{"target": "en", "index": 150, "key": "wornout:extremely_tired", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "damaged_long_use"}
+{"target": "en", "index": 151, "key": "lest:in_order_to_avoid", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 152, "key": "seafood:seafood_as_food", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 153, "key": "to:infinitive_marker", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 154, "key": "to:infinitive_marker", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "en", "index": 155, "key": "wornout:extremely_tired", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 1, "key": "ajanda:agenda_list", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 2, "key": "antisosyal:unsociable_person", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 3, "key": "atmosferik:mood_ambience", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 4, "key": "ağırlığında olmak:weigh", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 5, "key": "balık tutma:fishing_activity", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 6, "key": "barış içinde:peacefully", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 7, "key": "başarılı bir şekilde:successfully", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 8, "key": "başka türlü:different_kind", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 9, "key": "benzeri:similar_like", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 10, "key": "bohça:trousseau", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 11, "key": "daha az:less_comparative", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 12, "key": "daha fazla:more_comparative", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 13, "key": "daha iyi:better_comparative", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 14, "key": "daha kötü:worse", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 15, "key": "daha çok:more", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 16, "key": "denk:counterpart", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 17, "key": "diferansiyel:car_gear", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 18, "key": "dilbilgisel:grammatical", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 19, "key": "duş yapmak:take_shower", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 20, "key": "düşünce:way_of_thinking", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 21, "key": "el sallama:hand_waving", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 22, "key": "el sıkışma:handshake", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 23, "key": "fantastik:wonderful", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 24, "key": "fitness:physical_condition", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "tr", "index": 25, "key": "geriye kalmak:lag_behind", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 26, "key": "gibi davranmak:treat_someone", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 27, "key": "gibi davranmak:act_like", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 28, "key": "gibi davranmak:act_as_if", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 29, "key": "gibi görünmek:seem_like", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 30, "key": "gündoğumu:sunrise", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 31, "key": "hayal:imagination_faculty", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "tr", "index": 32, "key": "hikaye:story_narrative", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 33, "key": "hikaye:fiction_literary", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 34, "key": "husus:respect_regard", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 35, "key": "içindekiler:ingredients", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 36, "key": "işkadını:businesswoman", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 37, "key": "kazanan:winner", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 38, "key": "kendim:myself", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 39, "key": "kendimiz:ourselves", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 40, "key": "kendin:yourself", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 41, "key": "kimin:whose_interrogative", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 42, "key": "kuyrukluyıldız:comet", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 43, "key": "kült:cult", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 44, "key": "mahzen:dungeon_prison", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 45, "key": "meme:internet_meme", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 46, "key": "menekşe:violet_color", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 47, "key": "momentum:driving_force", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 48, "key": "mücevher:gemstone", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 49, "key": "pano:display_screen", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 50, "key": "paten kayma:roller_skating", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 51, "key": "polo:shirt", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 52, "key": "salınım:release_emission", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 53, "key": "sual:question", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 54, "key": "subjektif:based_on_opinion", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 55, "key": "sözdizim:syntax_grammar", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 56, "key": "tarife:import_tax", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 57, "key": "termal:thermal_spa", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 58, "key": "tiran:tyrannical", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 59, "key": "ulak:messenger", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 60, "key": "uzanmak:last_duration", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 61, "key": "uç:extreme_far", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "tr", "index": 62, "key": "ya:oh_well", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 63, "key": "yaygın olarak:commonly", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 64, "key": "yaşça büyük:older_in_age", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 65, "key": "yemek pişirme:cooking", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 66, "key": "yemek yapma:cooking_activity", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 67, "key": "yeni başlayan:beginner", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 68, "key": "yukarı kaldırmak:lift_up", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 69, "key": "çalışır durumda:operational", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 70, "key": "çağrılmak:be_named", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 71, "key": "çini:tile_art", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 72, "key": "ön taraf:front_side", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 73, "key": "özünde:in_essence", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 74, "key": "öğe:element_component", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 75, "key": "üzgünüm:sorry_apology", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 76, "key": "afiyet:enjoyment_of_food", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 77, "key": "kabuk:outer_covering", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "outer_covering_tree"}
+{"target": "tr", "index": 78, "key": "katletmek:massacre_kill", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 79, "key": "koruyucu:guardian_caretaker", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "protecting_harm"}
+{"target": "tr", "index": 80, "key": "kumpas:plot_scheme", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "calipers_tool_measuring"}
+{"target": "tr", "index": 81, "key": "kundaklamak:set_on_fire", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "swaddle_baby"}
+{"target": "tr", "index": 82, "key": "kurmay:staff_officer", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "leading_adviser_politician"}
+{"target": "tr", "index": 83, "key": "mükellef:taxpayer", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "lavish_richly_provided"}
+{"target": "tr", "index": 84, "key": "mülakat:job_interview", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "interview_conducted_publication"}
+{"target": "tr", "index": 85, "key": "neon:chemical_element", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "lamp_illuminated_sign"}
+{"target": "tr", "index": 86, "key": "panel:discussion_group", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "meeting_where_invited"}
+{"target": "tr", "index": 87, "key": "pozitif:positive_optimistic", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "showing_test_has"}
+{"target": "tr", "index": 88, "key": "sayfiye:summer_house", "original_action": "add_candidate", "final_action": "covered_by_existing_sense", "proof": "Existing summer_house gloss already covers a house OR PLACE for summer holidays; no duplicate location sense."}
+{"target": "tr", "index": 89, "key": "sofa:couch", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hall_house_onto"}
+{"target": "tr", "index": 90, "key": "taşlamak:throw_stones", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "mock_criticize_through"}
+{"target": "tr", "index": 91, "key": "yazlık:summer_house", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 92, "key": "zımba:stapler", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "tool_punch_holes"}
+{"target": "tr", "index": 93, "key": "börek:filled_pastry", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 94, "key": "kuruyemiş:nuts_dried_fruit", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "tr", "index": 95, "key": "men etmek:forbid", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 1, "key": "Frost:frost_ice", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "de", "index": 2, "key": "Fräulein:unmarried_woman", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 3, "key": "Grimm:anger_rage", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 4, "key": "Jüngling:young_man", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 5, "key": "Menü:food_menu", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "de", "index": 6, "key": "Tag:greeting_hello", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 7, "key": "am meisten:most_quantity", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 8, "key": "irritieren:annoy_bother", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 9, "key": "ne:surprise_interjection", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 10, "key": "übrigbleiben:be_left_over", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 11, "key": "Haft:detention_custody", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "imprisonment_punishment_following"}
+{"target": "de", "index": 12, "key": "Kluft:gap_chasm", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "distinctive_clothing_outfit"}
+{"target": "de", "index": 13, "key": "Kult:religious_group", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "religious_worship_rituals"}
+{"target": "de", "index": 14, "key": "Ladung:cargo_load", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "electric_charge"}
+{"target": "de", "index": 15, "key": "ansehnlich:considerable_size", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "attractive_pleasing_appearance"}
+{"target": "de", "index": 16, "key": "einschlagen:hit_strike", "original_action": "covered_or_repair", "final_action": "new_sense_authored", "proof": "strike_place_lightning"}
+{"target": "de", "index": 17, "key": "harmonisch:pleasing_balanced", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 18, "key": "verheiraten:marry_someone", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "get_married_reflexively"}
+{"target": "de", "index": 19, "key": "wohl:probably_presumably", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "comfortably_well_expressing"}
+{"target": "de", "index": 20, "key": "zu:too_excessively", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "marker_before_infinitive"}
+{"target": "de", "index": 21, "key": "nebeneinander:side_by_side", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "de", "index": 22, "key": "übrigbleiben:be_left_over", "original_action": "repair_reviewed", "final_action": "repair_reviewed", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 1, "key": "ahorcado:hanged_person", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 2, "key": "alzado:raised_up", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 3, "key": "borrado:erased_deleted", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 4, "key": "civil:polite_courteous", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 5, "key": "disgusto:displeasure_dislike", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 6, "key": "excitar:stimulate_activate", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 7, "key": "joyería:jewelry", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 8, "key": "listado:listed", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 9, "key": "malicioso:mischievous_playful", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 10, "key": "miserable:wretched_poor", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 11, "key": "perpetua:life_sentence", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 12, "key": "vestido:suit_clothing", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "es", "index": 13, "key": "adhesión:joining_membership", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "sticking_one_substance"}
+{"target": "es", "index": 14, "key": "apresurar:hurry_speed_up", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hurry_act_quickly"}
+{"target": "es", "index": 15, "key": "aproximar:bring_near", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "move_nearer"}
+{"target": "es", "index": 16, "key": "capitalista:capitalist_person", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "relating_capitalism_based"}
+{"target": "es", "index": 17, "key": "cava:sparkling_wine", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "cellar_room_where"}
+{"target": "es", "index": 18, "key": "criollo:local_native", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "born_americas_parents"}
+{"target": "es", "index": 19, "key": "derivado:derived_from", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "product_obtained_processing"}
+{"target": "es", "index": 20, "key": "fino:thin_slender", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "high_quality_delicately"}
+{"target": "es", "index": 21, "key": "furtivo:stealthy_secret", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "hunting_fishing_illegally"}
+{"target": "es", "index": 22, "key": "infante:royal_child", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "young_child"}
+{"target": "es", "index": 23, "key": "islandés:from_iceland", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "icelandic_language"}
+{"target": "es", "index": 24, "key": "minar:weaken_undermine", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "place_explosive_mines"}
+{"target": "es", "index": 25, "key": "obsesionar:preoccupy_obsess", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "es", "index": 26, "key": "parlante:loudspeaker", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "talking_capable_producing"}
+{"target": "es", "index": 27, "key": "revestir:cover_surface", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "have_take_particular"}
+{"target": "es", "index": 28, "key": "sensibilidad:capacity_to_feel", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "body_s_ability"}
+{"target": "es", "index": 29, "key": "señor:mister_title", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 1, "key": "abstraire:abstract_mentally", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 2, "key": "antécédent:grammar_antecedent", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 3, "key": "bandeau:banner_sign", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 4, "key": "confondre:bewilder", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 5, "key": "consumer:consume_use_up", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 6, "key": "faire un pas:take_step", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 7, "key": "heure du déjeuner:lunchtime", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 8, "key": "inédit:unprecedented_novelty", "original_action": "drop", "final_action": "drop", "proof": "Removed misleading sense; recorded fixes and pre-change backup preserved."}
+{"target": "fr", "index": 9, "key": "laisser entrer:let_in", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 10, "key": "largeur:breadth_scope", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 11, "key": "proposition:statement_claim", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 12, "key": "représentatif:political_delegate", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 13, "key": "tantôt:later_today", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 14, "key": "tracer:track_follow", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 15, "key": "zoologique:animal_park", "original_action": "keep", "final_action": "keep", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 16, "key": "afghan:afghan_adjective", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_afghanistan"}
+{"target": "fr", "index": 17, "key": "africain:african_continent", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_africa"}
+{"target": "fr", "index": 18, "key": "ascendant:rising_upward", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "ancestor_parent_grandparent"}
+{"target": "fr", "index": 19, "key": "brigade:organized_unit", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "team_cooks_working"}
+{"target": "fr", "index": 20, "key": "brésilien:from_brazil", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_brazil"}
+{"target": "fr", "index": 21, "key": "confronter:compare_side_by_side", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "bring_people_face"}
+{"target": "fr", "index": 22, "key": "couturier:fashion_designer", "original_action": "covered_or_repair", "final_action": "covered_or_repair", "proof": "Current retained sense and reviewed follow-up fixes."}
+{"target": "fr", "index": 23, "key": "défait:undone_defeated", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "looking_exhausted_distressed"}
+{"target": "fr", "index": 24, "key": "dément:insane_mad", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "extreme_excessive_astonishing"}
+{"target": "fr", "index": 25, "key": "embrouiller:confuse_muddle", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "tangle_threads_similar"}
+{"target": "fr", "index": 26, "key": "fardeau:heavy_burden", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "difficult_responsibility_source"}
+{"target": "fr", "index": 27, "key": "indien:indian_origin", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "person_india"}
+{"target": "fr", "index": 28, "key": "malaise:feeling_unwell", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "sudden_episode_feeling"}
+{"target": "fr", "index": 29, "key": "méconnaître:fail_to_recognize", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "lack_knowledge_understanding"}
+{"target": "fr", "index": 30, "key": "siéger:hold_meeting", "original_action": "add_candidate", "final_action": "new_sense_authored", "proof": "serve_member_council"}

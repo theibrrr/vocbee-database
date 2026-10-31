@@ -1,0 +1,94 @@
+{
+  "validated": 22,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14851,
+      "key": "comparative:involving_comparison_two"
+    },
+    {
+      "sense_id": 14852,
+      "key": "complement:complete_improve_going"
+    },
+    {
+      "sense_id": 14853,
+      "key": "complication:additional_medical_problem"
+    },
+    {
+      "sense_id": 14854,
+      "key": "compress:press_smaller_space"
+    },
+    {
+      "sense_id": 14855,
+      "key": "conduct:allow_heat_electricity"
+    },
+    {
+      "sense_id": 14856,
+      "key": "contest:challenge_oppose_decision"
+    },
+    {
+      "sense_id": 14857,
+      "key": "corporal:soldier_rank_below"
+    },
+    {
+      "sense_id": 14858,
+      "key": "crow:make_loud_call"
+    },
+    {
+      "sense_id": 14859,
+      "key": "dazzle:make_temporarily_unable"
+    },
+    {
+      "sense_id": 14860,
+      "key": "detail:describe_fully"
+    },
+    {
+      "sense_id": 14861,
+      "key": "devour:read_eagerly_quickly"
+    },
+    {
+      "sense_id": 14862,
+      "key": "dimension:aspect_feature_situation"
+    },
+    {
+      "sense_id": 14863,
+      "key": "diplomacy:skill_dealing_people"
+    },
+    {
+      "sense_id": 14864,
+      "key": "discount:reduce_usual_price"
+    },
+    {
+      "sense_id": 14865,
+      "key": "dispute:argue_about"
+    },
+    {
+      "sense_id": 14866,
+      "key": "dread:strong_feeling_fear"
+    },
+    {
+      "sense_id": 14867,
+      "key": "droop:bend_hang_downward"
+    },
+    {
+      "sense_id": 14868,
+      "key": "drum:hit_surface_repeatedly"
+    },
+    {
+      "sense_id": 14869,
+      "key": "economically:way_avoids_wasting"
+    },
+    {
+      "sense_id": 14870,
+      "key": "edge:move_slowly_carefully"
+    },
+    {
+      "sense_id": 14871,
+      "key": "editorial:relating_preparing_content"
+    },
+    {
+      "sense_id": 14872,
+      "key": "embrace:act_holding_closely"
+    }
+  ]
+}

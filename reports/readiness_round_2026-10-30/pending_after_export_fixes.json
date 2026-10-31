@@ -1,0 +1,17 @@
+{
+  "de": [
+    {
+      "key": "verlegen:move_appointment_event",
+      "field": "translation_tr",
+      "new_value": "zamanını değiştirmek",
+      "alternatives": [
+        "yeniden planlamak",
+        "ertelemek"
+      ],
+      "form_used": "",
+      "severity": "error",
+      "source": "codex_readiness_round_102",
+      "reason": "Rescheduling can move an appointment earlier or later; ertelemek alone restricts the meaning to postponing."
+    }
+  ]
+}

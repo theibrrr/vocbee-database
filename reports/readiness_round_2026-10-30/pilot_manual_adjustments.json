@@ -1,0 +1,86 @@
+[
+  {
+    "target": "en",
+    "key": "champion:supporter",
+    "field": "example_tr",
+    "new_value": "Yıllarca toplu taşımanın savunucusu olarak çalıştı.",
+    "form_used": "savunucusu"
+  },
+  {
+    "target": "en",
+    "key": "socialism:political_system",
+    "field": "definition",
+    "new_value": "an economic system based on collective ownership or control of productive resources",
+    "form_used": ""
+  },
+  {
+    "target": "tr",
+    "key": "şifre:access_code",
+    "field": "example_fr",
+    "new_value": "L'appareil affiche un avertissement après trois saisies incorrectes du code d’accès.",
+    "form_used": "code d’accès"
+  },
+  {
+    "target": "tr",
+    "key": "deniz ürünleri:seafood",
+    "field": "definition",
+    "new_value": "balık ve kalamar gibi suda yaşayan canlılardan elde edilen yiyecekler",
+    "form_used": ""
+  },
+  {
+    "target": "tr",
+    "key": "sümük:nasal_mucus",
+    "field": "definition_de",
+    "new_value": "klebriges Sekret, das beim Schnäuzen ins Taschentuch gelangt",
+    "form_used": ""
+  },
+  {
+    "target": "tr",
+    "key": "yüzölçümü:surface_area",
+    "field": "example_en",
+    "new_value": "The country's area is larger than that of its neighbors.",
+    "form_used": "area"
+  },
+  {
+    "target": "tr",
+    "key": "tütsülemek:smoke_food",
+    "field": "definition_es",
+    "new_value": "conservar y aromatizar alimentos mediante las emanaciones de madera que arde lentamente",
+    "form_used": ""
+  },
+  {
+    "target": "tr",
+    "key": "tütsülemek:smoke_food",
+    "field": "definition_fr",
+    "new_value": "conserver et aromatiser des aliments grâce aux émanations de bois brûlant lentement",
+    "form_used": ""
+  },
+  {
+    "target": "de",
+    "key": "arabisch:arabic_language",
+    "field": "definition_fr",
+    "new_value": "relatif à une langue sémitique parlée au Moyen-Orient et en Afrique du Nord",
+    "form_used": ""
+  },
+  {
+    "target": "es",
+    "key": "sí mismo:oneself",
+    "field": "definition_tr",
+    "new_value": "cümlenin öznesiyle aynı kişiyi belirtmek veya işi yapan kişiyi vurgulamak için kullanılan söz",
+    "form_used": ""
+  },
+  {
+    "target": "es",
+    "key": "veterinario:animal_doctor",
+    "field": "definition_de",
+    "new_value": "medizinische Fachperson, die Hunde, Katzen, Vögel und andere nichtmenschliche Patienten behandelt",
+    "form_used": ""
+  },
+  {
+    "target": "es",
+    "key": "recortar:cut_out",
+    "field": "definition_de",
+    "new_value": "Teile oder Ränder mit einer Schere entfernen, um etwas eine bestimmte Form zu geben",
+    "form_used": ""
+  }
+]

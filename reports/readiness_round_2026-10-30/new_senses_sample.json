@@ -1,0 +1,2474 @@
+[
+  {
+    "sense_id": 13904,
+    "word_id": 426,
+    "lexeme_id": 467,
+    "candidate_id": null,
+    "sense_key": "pull_toward_else",
+    "pos": "verb",
+    "gloss": "to pull something toward something else, as a magnet does",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 14057,
+    "grammar": null,
+    "lemma": "attract",
+    "target": "en",
+    "definition": "to make something move closer to another thing",
+    "example": "The magnet can attract small metal objects from nearby.",
+    "translations": [
+      [
+        "de",
+        "anziehen"
+      ],
+      [
+        "de",
+        "anlocken"
+      ],
+      [
+        "es",
+        "atraer"
+      ],
+      [
+        "fr",
+        "attirer"
+      ],
+      [
+        "tr",
+        "çekmek"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14314,
+    "word_id": 3357,
+    "lexeme_id": 3786,
+    "candidate_id": null,
+    "sense_key": "unhappy_because_you",
+    "pos": "adjective",
+    "gloss": "unhappy because someone you love shows interest in another person",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 14467,
+    "grammar": null,
+    "lemma": "jealous",
+    "target": "en",
+    "definition": "feeling upset because someone you love seems interested in another person",
+    "example": "He felt jealous when his partner danced with someone else.",
+    "translations": [
+      [
+        "de",
+        "eifersüchtig"
+      ],
+      [
+        "es",
+        "celoso"
+      ],
+      [
+        "fr",
+        "jaloux"
+      ],
+      [
+        "tr",
+        "kıskanç"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14384,
+    "word_id": 3852,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "person_not_legally",
+    "pos": "noun",
+    "gloss": "a person who is not legally an adult",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 14537,
+    "grammar": null,
+    "lemma": "minor",
+    "target": "en",
+    "definition": "someone below the age when the law treats them as grown up",
+    "example": "The court said a minor cannot sign this contract alone.",
+    "translations": [
+      [
+        "de",
+        "Minderjährige"
+      ],
+      [
+        "de",
+        "minderjährige Person"
+      ],
+      [
+        "es",
+        "menor"
+      ],
+      [
+        "es",
+        "menor de edad"
+      ],
+      [
+        "fr",
+        "mineur"
+      ],
+      [
+        "fr",
+        "personne mineure"
+      ],
+      [
+        "tr",
+        "reşit olmayan"
+      ],
+      [
+        "tr",
+        "ergin olmayan"
+      ],
+      [
+        "tr",
+        "küçük"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13898,
+    "word_id": 364,
+    "lexeme_id": 401,
+    "candidate_id": null,
+    "sense_key": "individual_object_item",
+    "pos": "noun",
+    "gloss": "an individual object or item, especially of clothing",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 14051,
+    "grammar": null,
+    "lemma": "article",
+    "target": "en",
+    "definition": "a single object, especially one piece of clothing",
+    "example": "She packed several articles for the trip, including a coat.",
+    "translations": [
+      [
+        "de",
+        "Stück"
+      ],
+      [
+        "de",
+        "Artikel"
+      ],
+      [
+        "de",
+        "Kleidungsstück"
+      ],
+      [
+        "es",
+        "prenda"
+      ],
+      [
+        "es",
+        "artículo"
+      ],
+      [
+        "es",
+        "objeto"
+      ],
+      [
+        "fr",
+        "article"
+      ],
+      [
+        "fr",
+        "pièce"
+      ],
+      [
+        "fr",
+        "vêtement"
+      ],
+      [
+        "tr",
+        "parça"
+      ],
+      [
+        "tr",
+        "eşya"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14280,
+    "word_id": 2973,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "jump_one_foot",
+    "pos": "verb",
+    "gloss": "to jump on one foot or make a short jump",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 14433,
+    "grammar": null,
+    "lemma": "hop",
+    "target": "en",
+    "definition": "to move up from the ground using one foot, or make a small jump",
+    "example": "The children hop across the puddles after the rain.",
+    "translations": [
+      [
+        "de",
+        "hüpfen"
+      ],
+      [
+        "de",
+        "springen"
+      ],
+      [
+        "es",
+        "saltar"
+      ],
+      [
+        "es",
+        "brincar"
+      ],
+      [
+        "fr",
+        "sauter"
+      ],
+      [
+        "fr",
+        "sautiller"
+      ],
+      [
+        "tr",
+        "sekmek"
+      ],
+      [
+        "tr",
+        "zıplamak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14317,
+    "word_id": 3371,
+    "lexeme_id": 3802,
+    "candidate_id": null,
+    "sense_key": "place_where_two",
+    "pos": "noun",
+    "gloss": "a place where two parts or pieces are connected",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.5,
+    "frequency_rank": null,
+    "concept_id": 14470,
+    "grammar": null,
+    "lemma": "joint",
+    "target": "en",
+    "definition": "a place where two parts or pieces are connected",
+    "example": "Water can get into the joint between the two pipes.",
+    "translations": [
+      [
+        "de",
+        "Verbindung"
+      ],
+      [
+        "de",
+        "Fuge"
+      ],
+      [
+        "es",
+        "unión"
+      ],
+      [
+        "es",
+        "empalme"
+      ],
+      [
+        "es",
+        "junta"
+      ],
+      [
+        "fr",
+        "joint"
+      ],
+      [
+        "fr",
+        "jointure"
+      ],
+      [
+        "fr",
+        "jonction"
+      ],
+      [
+        "fr",
+        "raccord"
+      ],
+      [
+        "tr",
+        "ek yeri"
+      ],
+      [
+        "tr",
+        "bağlantı yeri"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14301,
+    "word_id": 3238,
+    "lexeme_id": 3659,
+    "candidate_id": null,
+    "sense_key": "cause_feel_such",
+    "pos": "verb",
+    "gloss": "to cause someone to feel something, such as confidence or fear",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 14454,
+    "grammar": null,
+    "lemma": "inspire",
+    "target": "en",
+    "definition": "to make someone feel a particular emotion",
+    "example": "The quiet music inspired a deep sense of calm.",
+    "translations": [
+      [
+        "de",
+        "hervorrufen"
+      ],
+      [
+        "de",
+        "wecken"
+      ],
+      [
+        "es",
+        "inspirar"
+      ],
+      [
+        "es",
+        "despertar"
+      ],
+      [
+        "es",
+        "provocar"
+      ],
+      [
+        "fr",
+        "susciter"
+      ],
+      [
+        "fr",
+        "inspirer"
+      ],
+      [
+        "fr",
+        "provoquer"
+      ],
+      [
+        "tr",
+        "uyandırmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14378,
+    "word_id": 7815,
+    "lexeme_id": 9197,
+    "candidate_id": null,
+    "sense_key": "birds_other_animals",
+    "pos": "verb",
+    "gloss": "for birds or other animals to move seasonally between regions",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 14531,
+    "grammar": null,
+    "lemma": "migrate",
+    "target": "en",
+    "definition": "to travel to another region at certain times of year",
+    "example": "Many birds migrate south before the cold winter arrives.",
+    "translations": [
+      [
+        "de",
+        "ziehen"
+      ],
+      [
+        "de",
+        "wandern"
+      ],
+      [
+        "es",
+        "migrar"
+      ],
+      [
+        "fr",
+        "migrer"
+      ],
+      [
+        "tr",
+        "göç etmek"
+      ],
+      [
+        "tr",
+        "göçmek"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14333,
+    "word_id": 3477,
+    "lexeme_id": 3928,
+    "candidate_id": null,
+    "sense_key": "activity_washing_clothes",
+    "pos": "noun",
+    "gloss": "the activity of washing clothes and household fabrics",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 14486,
+    "grammar": null,
+    "lemma": "laundry",
+    "target": "en",
+    "definition": "the job of washing clothes and other cloth things",
+    "example": "I do the laundry every Saturday morning.",
+    "translations": [
+      [
+        "de",
+        "Wäschewaschen"
+      ],
+      [
+        "de",
+        "Wäsche machen"
+      ],
+      [
+        "es",
+        "colada"
+      ],
+      [
+        "es",
+        "lavado de ropa"
+      ],
+      [
+        "es",
+        "lavandería"
+      ],
+      [
+        "fr",
+        "lessive"
+      ],
+      [
+        "tr",
+        "çamaşır yıkama"
+      ],
+      [
+        "tr",
+        "çamaşır"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14552,
+    "word_id": 5124,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "device_control_television",
+    "pos": "noun",
+    "gloss": "a device used to control a television or other equipment from a distance",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.5,
+    "frequency_rank": null,
+    "concept_id": 14705,
+    "grammar": null,
+    "lemma": "remote",
+    "target": "en",
+    "definition": "a small device for changing channels and volume from your seat",
+    "example": "Can you pass me the remote? I want to change channels.",
+    "translations": [
+      [
+        "de",
+        "Fernbedienung"
+      ],
+      [
+        "es",
+        "mando"
+      ],
+      [
+        "es",
+        "control remoto"
+      ],
+      [
+        "es",
+        "mando a distancia"
+      ],
+      [
+        "fr",
+        "télécommande"
+      ],
+      [
+        "tr",
+        "kumanda"
+      ],
+      [
+        "tr",
+        "uzaktan kumanda"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12812,
+    "word_id": 1292,
+    "lexeme_id": 1478,
+    "candidate_id": null,
+    "sense_key": "become_covered_coated",
+    "pos": "verb",
+    "gloss": "to become covered or coated in a substance",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 4.5,
+    "frequency_rank": null,
+    "concept_id": 12818,
+    "grammar": null,
+    "lemma": "bulanmak",
+    "target": "tr",
+    "definition": "başka bir maddeyle kaplanır duruma gelmek",
+    "example": "Yağmurdan sonra ayakkabılarımız çamura bulandı.",
+    "translations": [
+      [
+        "de",
+        "sich bedecken"
+      ],
+      [
+        "de",
+        "sich überziehen"
+      ],
+      [
+        "de",
+        "verschmutzen"
+      ],
+      [
+        "en",
+        "to get covered"
+      ],
+      [
+        "es",
+        "cubrirse"
+      ],
+      [
+        "es",
+        "ensuciarse"
+      ],
+      [
+        "es",
+        "mancharse"
+      ],
+      [
+        "fr",
+        "se couvrir"
+      ],
+      [
+        "fr",
+        "se salir"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13261,
+    "word_id": 8950,
+    "lexeme_id": 10069,
+    "candidate_id": null,
+    "sense_key": "believe_lie_taken",
+    "pos": "verb",
+    "gloss": "to believe a lie or be taken in by a trick",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13267,
+    "grammar": null,
+    "lemma": "yutmak",
+    "target": "tr",
+    "definition": "söylenen bir yalanı doğru sanmak veya bir oyuna kanmak",
+    "example": "Bu kez onun bahanelerini yutmadım.",
+    "translations": [
+      [
+        "de",
+        "auf etwas hereinfallen"
+      ],
+      [
+        "de",
+        "schlucken"
+      ],
+      [
+        "en",
+        "to fall for"
+      ],
+      [
+        "en",
+        "to swallow"
+      ],
+      [
+        "es",
+        "tragarse"
+      ],
+      [
+        "es",
+        "creerse"
+      ],
+      [
+        "fr",
+        "gober"
+      ],
+      [
+        "fr",
+        "avaler"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13207,
+    "word_id": 7923,
+    "lexeme_id": 8908,
+    "candidate_id": null,
+    "sense_key": "communication_interaction_another",
+    "pos": "noun",
+    "gloss": "communication or interaction with another person or group",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13213,
+    "grammar": null,
+    "lemma": "temas",
+    "target": "tr",
+    "definition": "bir kişiyle ya da grupla iletişim kurma durumu",
+    "example": "Yeni müşterilerle temas kurmak için toplantıya katıldım.",
+    "translations": [
+      [
+        "de",
+        "Kontakt"
+      ],
+      [
+        "de",
+        "Verbindung"
+      ],
+      [
+        "en",
+        "contact"
+      ],
+      [
+        "en",
+        "communication"
+      ],
+      [
+        "en",
+        "interaction"
+      ],
+      [
+        "es",
+        "contacto"
+      ],
+      [
+        "es",
+        "comunicación"
+      ],
+      [
+        "fr",
+        "contact"
+      ],
+      [
+        "fr",
+        "communication"
+      ],
+      [
+        "fr",
+        "relation"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13086,
+    "word_id": 6188,
+    "lexeme_id": 6995,
+    "candidate_id": null,
+    "sense_key": "potty_small_child",
+    "pos": "noun",
+    "gloss": "a potty used by a small child",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13092,
+    "grammar": null,
+    "lemma": "oturak",
+    "target": "tr",
+    "definition": "küçük çocukların tuvalet ihtiyacını gidermek için kullandığı kap",
+    "example": "Tuvalet eğitimi sırasında oturağı banyoda tuttuk.",
+    "translations": [
+      [
+        "de",
+        "Töpfchen"
+      ],
+      [
+        "de",
+        "Kindertopf"
+      ],
+      [
+        "en",
+        "potty"
+      ],
+      [
+        "es",
+        "orinal"
+      ],
+      [
+        "es",
+        "bacinilla"
+      ],
+      [
+        "fr",
+        "pot"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12963,
+    "word_id": 3930,
+    "lexeme_id": 4443,
+    "candidate_id": null,
+    "sense_key": "smoke_cigarette_other",
+    "pos": "verb",
+    "gloss": "to smoke a cigarette or other tobacco product",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12969,
+    "grammar": null,
+    "lemma": "içmek",
+    "target": "tr",
+    "definition": "sigara ya da tütün kullanmak",
+    "example": "Dedem artık günde bir tane içiyor.",
+    "translations": [
+      [
+        "de",
+        "rauchen"
+      ],
+      [
+        "en",
+        "to smoke"
+      ],
+      [
+        "es",
+        "fumar"
+      ],
+      [
+        "fr",
+        "fumer"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12845,
+    "word_id": 1930,
+    "lexeme_id": 2211,
+    "candidate_id": null,
+    "sense_key": "process_making_cloth",
+    "pos": "noun",
+    "gloss": "the process of making cloth by interlacing threads",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 12851,
+    "grammar": null,
+    "lemma": "dokuma",
+    "target": "tr",
+    "definition": "iplikleri birbirinin arasından geçirerek kumaş yapma işi",
+    "example": "Atölyede geleneksel yöntemlerle dokuma yapıyorlar.",
+    "translations": [
+      [
+        "de",
+        "Weben"
+      ],
+      [
+        "de",
+        "Weberei"
+      ],
+      [
+        "en",
+        "weaving"
+      ],
+      [
+        "es",
+        "tejido"
+      ],
+      [
+        "fr",
+        "tissage"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12903,
+    "word_id": 2797,
+    "lexeme_id": 3175,
+    "candidate_id": null,
+    "sense_key": "gas_digestive_system",
+    "pos": "noun",
+    "gloss": "gas in the digestive system that can cause bloating",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 12909,
+    "grammar": null,
+    "lemma": "gaz",
+    "target": "tr",
+    "definition": "bağırsaklarda biriken ve karında şişkinlik yapan hava",
+    "example": "Fasulye yediğimde karnımda çok gaz oluyor.",
+    "translations": [
+      [
+        "de",
+        "Blähungen"
+      ],
+      [
+        "de",
+        "Blähung"
+      ],
+      [
+        "en",
+        "gas"
+      ],
+      [
+        "en",
+        "wind"
+      ],
+      [
+        "es",
+        "gases"
+      ],
+      [
+        "fr",
+        "gaz"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12904,
+    "word_id": 2830,
+    "lexeme_id": 3211,
+    "candidate_id": null,
+    "sense_key": "weasel_small_mammal",
+    "pos": "noun",
+    "gloss": "a weasel, a small mammal with a long body and short legs",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12910,
+    "grammar": null,
+    "lemma": "gelincik",
+    "target": "tr",
+    "definition": "küçük, uzun gövdeli ve kısa bacaklı bir memeli hayvan",
+    "example": "Kümesin çevresinde bir gelincik gördük.",
+    "translations": [
+      [
+        "de",
+        "Wiesel"
+      ],
+      [
+        "en",
+        "weasel"
+      ],
+      [
+        "es",
+        "comadreja"
+      ],
+      [
+        "fr",
+        "belette"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13039,
+    "word_id": 5044,
+    "lexeme_id": 5707,
+    "candidate_id": null,
+    "sense_key": "narrow_partly_close",
+    "pos": "verb",
+    "gloss": "to narrow or partly close one's eyes",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13045,
+    "grammar": null,
+    "lemma": "kısmak",
+    "target": "tr",
+    "definition": "gözleri biraz daraltıp yarı kapalı duruma getirmek",
+    "example": "Güneş çok parlak olduğu için gözlerini kıstı.",
+    "translations": [
+      [
+        "de",
+        "zusammenkneifen"
+      ],
+      [
+        "en",
+        "to squint"
+      ],
+      [
+        "en",
+        "to narrow"
+      ],
+      [
+        "es",
+        "entrecerrar"
+      ],
+      [
+        "es",
+        "entornar"
+      ],
+      [
+        "fr",
+        "plisser les yeux"
+      ],
+      [
+        "fr",
+        "plisser"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12800,
+    "word_id": 1035,
+    "lexeme_id": 1182,
+    "candidate_id": null,
+    "sense_key": "horsepower_unit_express",
+    "pos": "noun",
+    "gloss": "horsepower, a unit used to express engine power",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12806,
+    "grammar": null,
+    "lemma": "beygir",
+    "target": "tr",
+    "definition": "motor gücünü ölçmek için kullanılan bir birim",
+    "example": "Bu arabanın motoru yüz yirmi beygir gücünde.",
+    "translations": [
+      [
+        "de",
+        "PS"
+      ],
+      [
+        "de",
+        "Pferdestärke"
+      ],
+      [
+        "en",
+        "horsepower"
+      ],
+      [
+        "es",
+        "caballo"
+      ],
+      [
+        "es",
+        "caballo de vapor"
+      ],
+      [
+        "fr",
+        "cheval-vapeur"
+      ],
+      [
+        "fr",
+        "cheval"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12465,
+    "word_id": 7982,
+    "lexeme_id": 8144,
+    "candidate_id": null,
+    "sense_key": "measure_how_long",
+    "pos": "verb",
+    "gloss": "to measure how long something takes using a stopwatch",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12441,
+    "grammar": null,
+    "lemma": "stoppen",
+    "target": "de",
+    "definition": "die Dauer eines Vorgangs mit einer Uhr messen",
+    "example": "Der Trainer stoppt meine Zeit bei jeder Runde.",
+    "translations": [
+      [
+        "en",
+        "to time"
+      ],
+      [
+        "es",
+        "cronometrar"
+      ],
+      [
+        "fr",
+        "chronométrer"
+      ],
+      [
+        "tr",
+        "kronometreyle ölçmek"
+      ],
+      [
+        "tr",
+        "süre tutmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12264,
+    "word_id": 5150,
+    "lexeme_id": 5179,
+    "candidate_id": null,
+    "sense_key": "serve_ball_tennis",
+    "pos": "verb",
+    "gloss": "to serve the ball in tennis or a similar sport",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 5.0,
+    "frequency_rank": null,
+    "concept_id": 12240,
+    "grammar": null,
+    "lemma": "aufschlagen",
+    "target": "de",
+    "definition": "den Ball zu Beginn eines Punktes über das Netz ins Spiel bringen",
+    "example": "Sie muss beim Tennis den Ball über das Netz aufschlagen.",
+    "translations": [
+      [
+        "en",
+        "to serve"
+      ],
+      [
+        "es",
+        "sacar"
+      ],
+      [
+        "es",
+        "servir"
+      ],
+      [
+        "fr",
+        "servir"
+      ],
+      [
+        "tr",
+        "servis atmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12485,
+    "word_id": 8401,
+    "lexeme_id": 8581,
+    "candidate_id": null,
+    "sense_key": "move_appointment_event",
+    "pos": "verb",
+    "gloss": "to move an appointment or event to another time",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 5.0,
+    "frequency_rank": null,
+    "concept_id": 12461,
+    "grammar": null,
+    "lemma": "verlegen",
+    "target": "de",
+    "definition": "einen Termin oder eine Veranstaltung auf eine andere Zeit verschieben",
+    "example": "Wegen des Arztbesuchs müssen wir das Treffen verlegen.",
+    "translations": [
+      [
+        "en",
+        "to reschedule"
+      ],
+      [
+        "en",
+        "to postpone"
+      ],
+      [
+        "es",
+        "reprogramar"
+      ],
+      [
+        "es",
+        "aplazar"
+      ],
+      [
+        "es",
+        "cambiar de fecha"
+      ],
+      [
+        "es",
+        "posponer"
+      ],
+      [
+        "fr",
+        "décaler"
+      ],
+      [
+        "fr",
+        "reporter"
+      ],
+      [
+        "tr",
+        "ertelemek"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12474,
+    "word_id": 8254,
+    "lexeme_id": 8433,
+    "candidate_id": null,
+    "sense_key": "maintain_facility_institution",
+    "pos": "verb",
+    "gloss": "to maintain a facility or institution by providing resources",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 12450,
+    "grammar": null,
+    "lemma": "unterhalten",
+    "target": "de",
+    "definition": "für den laufenden Betrieb eines Gebäudes oder einer Einrichtung sorgen",
+    "example": "Die Gemeinde muss das Schwimmbad ganzjährig unterhalten.",
+    "translations": [
+      [
+        "en",
+        "to maintain"
+      ],
+      [
+        "en",
+        "to fund"
+      ],
+      [
+        "en",
+        "to support"
+      ],
+      [
+        "es",
+        "mantener"
+      ],
+      [
+        "es",
+        "sostener"
+      ],
+      [
+        "fr",
+        "entretenir"
+      ],
+      [
+        "tr",
+        "işletmek"
+      ],
+      [
+        "tr",
+        "bakımını yapmak"
+      ],
+      [
+        "tr",
+        "idame ettirmek"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12368,
+    "word_id": 6335,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "completely_entirely",
+    "pos": "adverb",
+    "gloss": "completely or entirely",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 12344,
+    "grammar": null,
+    "lemma": "ganz",
+    "target": "de",
+    "definition": "ohne etwas auszulassen oder übrig zu lassen",
+    "example": "Ich habe das Buch ganz gelesen.",
+    "translations": [
+      [
+        "en",
+        "completely"
+      ],
+      [
+        "en",
+        "entirely"
+      ],
+      [
+        "es",
+        "completamente"
+      ],
+      [
+        "es",
+        "enteramente"
+      ],
+      [
+        "fr",
+        "entièrement"
+      ],
+      [
+        "fr",
+        "complètement"
+      ],
+      [
+        "tr",
+        "tamamen"
+      ],
+      [
+        "tr",
+        "bütünüyle"
+      ]
+    ]
+  },
+  {
+    "sense_id": 11955,
+    "word_id": 647,
+    "lexeme_id": 648,
+    "candidate_id": null,
+    "sense_key": "group_buildings_bordered",
+    "pos": "noun",
+    "gloss": "a group of buildings bordered by streets",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.5,
+    "frequency_rank": null,
+    "concept_id": 11931,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "Block",
+    "target": "de",
+    "definition": "mehrere Gebäude, die von Straßen umgeben sind",
+    "example": "Wir treffen uns an der Ecke vor dem Block.",
+    "translations": [
+      [
+        "en",
+        "block"
+      ],
+      [
+        "es",
+        "manzana"
+      ],
+      [
+        "fr",
+        "pâté de maisons"
+      ],
+      [
+        "fr",
+        "îlot"
+      ],
+      [
+        "tr",
+        "blok"
+      ],
+      [
+        "tr",
+        "ada"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12383,
+    "word_id": 6572,
+    "lexeme_id": 6652,
+    "candidate_id": null,
+    "sense_key": "become_healthy_again",
+    "pos": "verb",
+    "gloss": "to become healthy again or close up, especially a wound",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12359,
+    "grammar": null,
+    "lemma": "heilen",
+    "target": "de",
+    "definition": "wieder gesund werden oder sich nach einer Verletzung schließen",
+    "example": "Nach einigen Tagen ist die Wunde gut geheilt.",
+    "translations": [
+      [
+        "en",
+        "to heal"
+      ],
+      [
+        "es",
+        "curarse"
+      ],
+      [
+        "es",
+        "cicatrizar"
+      ],
+      [
+        "es",
+        "sanar"
+      ],
+      [
+        "fr",
+        "guérir"
+      ],
+      [
+        "tr",
+        "iyileşmek"
+      ],
+      [
+        "tr",
+        "kapanmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12486,
+    "word_id": 8406,
+    "lexeme_id": 8586,
+    "candidate_id": null,
+    "sense_key": "lose_game_competition",
+    "pos": "verb",
+    "gloss": "to lose a game, competition, or contest",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12462,
+    "grammar": null,
+    "lemma": "verlieren",
+    "target": "de",
+    "definition": "in einem Spiel oder Wettkampf nicht gewinnen",
+    "example": "Unsere Mannschaft hat das Spiel am Samstag verloren.",
+    "translations": [
+      [
+        "en",
+        "to lose"
+      ],
+      [
+        "es",
+        "perder"
+      ],
+      [
+        "fr",
+        "perdre"
+      ],
+      [
+        "tr",
+        "kaybetmek"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12323,
+    "word_id": 5864,
+    "lexeme_id": 5917,
+    "candidate_id": null,
+    "sense_key": "address_discuss_topic",
+    "pos": "verb",
+    "gloss": "to address or discuss a topic, question, or point",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 5.0,
+    "frequency_rank": null,
+    "concept_id": 12299,
+    "grammar": null,
+    "lemma": "eingehen",
+    "target": "de",
+    "definition": "ein Thema genauer behandeln und wichtige Punkte dazu nennen",
+    "example": "Sie möchte im Gespräch auf alle Fragen eingehen.",
+    "translations": [
+      [
+        "en",
+        "to address"
+      ],
+      [
+        "en",
+        "to discuss"
+      ],
+      [
+        "es",
+        "abordar"
+      ],
+      [
+        "es",
+        "tratar"
+      ],
+      [
+        "fr",
+        "aborder"
+      ],
+      [
+        "fr",
+        "traiter"
+      ],
+      [
+        "tr",
+        "değinmek"
+      ],
+      [
+        "tr",
+        "ele almak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 11994,
+    "word_id": 1219,
+    "lexeme_id": 1220,
+    "candidate_id": null,
+    "sense_key": "number_multiplied_another",
+    "pos": "noun",
+    "gloss": "a number multiplied by another number to produce a product",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 11970,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "Faktor",
+    "target": "de",
+    "definition": "eine Zahl, die mit einer anderen Zahl multipliziert wird",
+    "example": "In der Aufgabe ist der Faktor drei leicht zu erkennen.",
+    "translations": [
+      [
+        "en",
+        "factor"
+      ],
+      [
+        "es",
+        "factor"
+      ],
+      [
+        "fr",
+        "facteur"
+      ],
+      [
+        "tr",
+        "çarpan"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13976,
+    "word_id": 6548,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "person_peru",
+    "pos": "noun",
+    "gloss": "a person from Peru",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 14065,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "peruano",
+    "target": "es",
+    "definition": "persona que nació o vive en el país cuya capital es Lima",
+    "example": "Mi vecino es peruano y prepara ceviche los domingos.",
+    "translations": [
+      [
+        "de",
+        "Peruaner"
+      ],
+      [
+        "en",
+        "Peruvian"
+      ],
+      [
+        "fr",
+        "Péruvien"
+      ],
+      [
+        "fr",
+        "Péruvienne"
+      ],
+      [
+        "tr",
+        "Perulu"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13505,
+    "word_id": 1513,
+    "lexeme_id": 1717,
+    "candidate_id": null,
+    "sense_key": "letter_symbol_writing",
+    "pos": "noun",
+    "gloss": "a letter or symbol used in writing or printing",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 13594,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "carácter",
+    "target": "es",
+    "definition": "signo escrito que representa una letra, un número u otra marca",
+    "example": "El texto tiene un carácter extraño al final.",
+    "translations": [
+      [
+        "de",
+        "Zeichen"
+      ],
+      [
+        "de",
+        "Schriftzeichen"
+      ],
+      [
+        "en",
+        "character"
+      ],
+      [
+        "en",
+        "letter"
+      ],
+      [
+        "en",
+        "symbol"
+      ],
+      [
+        "fr",
+        "caractère"
+      ],
+      [
+        "fr",
+        "signe"
+      ],
+      [
+        "tr",
+        "karakter"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13843,
+    "word_id": 5110,
+    "lexeme_id": 5797,
+    "candidate_id": null,
+    "sense_key": "language_spoken_kurdish",
+    "pos": "noun",
+    "gloss": "the language spoken by the Kurdish people",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 13932,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "kurdo",
+    "target": "es",
+    "definition": "lengua hablada por un pueblo de Oriente Próximo, sobre todo en Turquía, Irak e Irán",
+    "example": "Mi abuela solo habla kurdo y yo estoy aprendiendo poco a poco.",
+    "translations": [
+      [
+        "de",
+        "Kurdisch"
+      ],
+      [
+        "en",
+        "Kurdish"
+      ],
+      [
+        "fr",
+        "kurde"
+      ],
+      [
+        "tr",
+        "Kürtçe"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13984,
+    "word_id": 6627,
+    "lexeme_id": 7532,
+    "candidate_id": null,
+    "sense_key": "prepared_surface_where",
+    "pos": "noun",
+    "gloss": "a prepared surface where aircraft take off and land",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 4.0,
+    "frequency_rank": null,
+    "concept_id": 14073,
+    "grammar": "{\"gender\": \"f\"}",
+    "lemma": "pista",
+    "target": "es",
+    "definition": "zona larga y plana donde los aviones despegan y aterrizan",
+    "example": "El avión esperó en la pista antes de despegar.",
+    "translations": [
+      [
+        "de",
+        "Landebahn"
+      ],
+      [
+        "de",
+        "Startbahn"
+      ],
+      [
+        "en",
+        "runway"
+      ],
+      [
+        "fr",
+        "piste"
+      ],
+      [
+        "fr",
+        "piste d’atterrissage"
+      ],
+      [
+        "tr",
+        "pist"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13703,
+    "word_id": 3662,
+    "lexeme_id": 4123,
+    "candidate_id": null,
+    "sense_key": "spoil_go_bad",
+    "pos": "verb",
+    "gloss": "to spoil or go bad, especially food",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 13792,
+    "grammar": null,
+    "lemma": "estropear",
+    "target": "es",
+    "definition": "ponerse en mal estado, especialmente al hablar de alimentos",
+    "example": "Dejé la leche fuera y se estropeó.",
+    "translations": [
+      [
+        "de",
+        "schlecht werden"
+      ],
+      [
+        "de",
+        "verderben"
+      ],
+      [
+        "en",
+        "to spoil"
+      ],
+      [
+        "en",
+        "to go bad"
+      ],
+      [
+        "en",
+        "to go off"
+      ],
+      [
+        "fr",
+        "se gâter"
+      ],
+      [
+        "fr",
+        "gâter"
+      ],
+      [
+        "fr",
+        "tourner"
+      ],
+      [
+        "tr",
+        "bozulmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14079,
+    "word_id": 7620,
+    "lexeme_id": 8636,
+    "candidate_id": null,
+    "sense_key": "stage_turn_competition",
+    "pos": "noun",
+    "gloss": "a stage or turn in a competition or series of activities",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 5.0,
+    "frequency_rank": null,
+    "concept_id": 14168,
+    "grammar": "{\"gender\": \"f\"}",
+    "lemma": "ronda",
+    "target": "es",
+    "definition": "cada parte de una competición o actividad que se hace por turnos",
+    "example": "En la primera ronda del concurso participaron diez cantantes.",
+    "translations": [
+      [
+        "de",
+        "Runde"
+      ],
+      [
+        "en",
+        "round"
+      ],
+      [
+        "fr",
+        "manche"
+      ],
+      [
+        "fr",
+        "tour"
+      ],
+      [
+        "tr",
+        "tur"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13837,
+    "word_id": 5046,
+    "lexeme_id": 5724,
+    "candidate_id": null,
+    "sense_key": "sweet_thick_liquid",
+    "pos": "noun",
+    "gloss": "a sweet, thick liquid made with sugar and used in food or drinks",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13926,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "jarabe",
+    "target": "es",
+    "definition": "líquido dulce y espeso que se añade a postres o bebidas",
+    "example": "Añadimos jarabe de arce a las tortitas del desayuno.",
+    "translations": [
+      [
+        "de",
+        "Sirup"
+      ],
+      [
+        "en",
+        "syrup"
+      ],
+      [
+        "fr",
+        "sirop"
+      ],
+      [
+        "tr",
+        "şurup"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13412,
+    "word_id": 384,
+    "lexeme_id": 434,
+    "candidate_id": null,
+    "sense_key": "move_away_reflexively",
+    "pos": "verb",
+    "gloss": "to move away from someone or something, used reflexively",
+    "cefr": "A2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 13501,
+    "grammar": null,
+    "lemma": "alejar",
+    "target": "es",
+    "definition": "moverse para estar más lejos de alguien o algo",
+    "example": "Me alejé del perro porque empezó a ladrar.",
+    "translations": [
+      [
+        "de",
+        "sich entfernen"
+      ],
+      [
+        "de",
+        "weggehen"
+      ],
+      [
+        "en",
+        "to move away"
+      ],
+      [
+        "fr",
+        "s'éloigner"
+      ],
+      [
+        "tr",
+        "uzaklaşmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13731,
+    "word_id": 3938,
+    "lexeme_id": 4444,
+    "candidate_id": null,
+    "sense_key": "person_philippines",
+    "pos": "noun",
+    "gloss": "a person from the Philippines",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 4.0,
+    "frequency_rank": null,
+    "concept_id": 13820,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "filipino",
+    "target": "es",
+    "definition": "persona nacida en un país asiático formado por muchas islas",
+    "example": "Conocí a un filipino durante mi viaje por Asia.",
+    "translations": [
+      [
+        "de",
+        "Philippiner"
+      ],
+      [
+        "de",
+        "Filipino"
+      ],
+      [
+        "en",
+        "Filipino"
+      ],
+      [
+        "fr",
+        "Philippin"
+      ],
+      [
+        "tr",
+        "Filipinli"
+      ]
+    ]
+  },
+  {
+    "sense_id": 14156,
+    "word_id": 8450,
+    "lexeme_id": 9577,
+    "candidate_id": null,
+    "sense_key": "cause_produce_result",
+    "pos": "verb",
+    "gloss": "to cause or produce a result, such as problems or benefits",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 14245,
+    "grammar": null,
+    "lemma": "traer",
+    "target": "es",
+    "definition": "hacer que aparezca una consecuencia, buena o mala",
+    "example": "La nueva ley puede traer muchos beneficios a la ciudad.",
+    "translations": [
+      [
+        "de",
+        "mit sich bringen"
+      ],
+      [
+        "de",
+        "bringen"
+      ],
+      [
+        "en",
+        "to bring"
+      ],
+      [
+        "en",
+        "to cause"
+      ],
+      [
+        "en",
+        "to produce"
+      ],
+      [
+        "fr",
+        "apporter"
+      ],
+      [
+        "fr",
+        "générer"
+      ],
+      [
+        "tr",
+        "getirmek"
+      ],
+      [
+        "tr",
+        "yol açmak"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13364,
+    "word_id": 7630,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "having_same_meaning",
+    "pos": "adjective",
+    "gloss": "having the same meaning or expressing the same thing",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13467,
+    "grammar": null,
+    "lemma": "synonyme",
+    "target": "fr",
+    "definition": "qui exprime la même idée ou possède le même sens qu’un autre mot",
+    "example": "Dans ce texte, ces deux expressions sont synonymes.",
+    "translations": [
+      [
+        "de",
+        "gleichbedeutend"
+      ],
+      [
+        "de",
+        "synonym"
+      ],
+      [
+        "en",
+        "synonymous"
+      ],
+      [
+        "es",
+        "sinónimo"
+      ],
+      [
+        "es",
+        "equivalente"
+      ],
+      [
+        "tr",
+        "eş anlamlı"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12833,
+    "word_id": 2768,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "number_people_group",
+    "pos": "noun",
+    "gloss": "the number of people in a group or organization",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 12936,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "effectif",
+    "target": "fr",
+    "definition": "nombre de personnes qui composent un groupe ou une organisation",
+    "example": "L’effectif de notre équipe augmente chaque année.",
+    "translations": [
+      [
+        "de",
+        "Gruppengröße"
+      ],
+      [
+        "de",
+        "Mitarbeiterzahl"
+      ],
+      [
+        "de",
+        "Mitgliederzahl"
+      ],
+      [
+        "en",
+        "headcount"
+      ],
+      [
+        "en",
+        "strength"
+      ],
+      [
+        "es",
+        "número de miembros"
+      ],
+      [
+        "es",
+        "número de integrantes"
+      ],
+      [
+        "es",
+        "plantilla"
+      ],
+      [
+        "tr",
+        "mevcut"
+      ],
+      [
+        "tr",
+        "kişi sayısı"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13208,
+    "word_id": 6103,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "presenting_difficulties_uncertainty",
+    "pos": "adjective",
+    "gloss": "presenting difficulties or uncertainty",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.5,
+    "frequency_rank": null,
+    "concept_id": 13311,
+    "grammar": null,
+    "lemma": "problématique",
+    "target": "fr",
+    "definition": "qui pose des difficultés ou dont la solution reste incertaine",
+    "example": "Cette décision reste problématique malgré nos longues discussions.",
+    "translations": [
+      [
+        "de",
+        "problematisch"
+      ],
+      [
+        "en",
+        "problematic"
+      ],
+      [
+        "en",
+        "difficult"
+      ],
+      [
+        "es",
+        "problemático"
+      ],
+      [
+        "es",
+        "complicado"
+      ],
+      [
+        "tr",
+        "sorunlu"
+      ],
+      [
+        "tr",
+        "problemli"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12948,
+    "word_id": 3919,
+    "lexeme_id": 4044,
+    "candidate_id": null,
+    "sense_key": "heroin_highly_addictive",
+    "pos": "noun",
+    "gloss": "heroin, a highly addictive drug made from morphine",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 3.0,
+    "frequency_rank": null,
+    "concept_id": 13051,
+    "grammar": "{\"gender\": \"f\"}",
+    "lemma": "héroïne",
+    "target": "fr",
+    "definition": "drogue très dangereuse et addictive fabriquée à partir de la morphine",
+    "example": "La police a saisi plusieurs kilos d'héroïne à la frontière.",
+    "translations": [
+      [
+        "de",
+        "Heroin"
+      ],
+      [
+        "en",
+        "heroin"
+      ],
+      [
+        "es",
+        "heroína"
+      ],
+      [
+        "tr",
+        "eroin"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13021,
+    "word_id": 4584,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "room_premises_particular",
+    "pos": "noun",
+    "gloss": "a room or premises used for a particular activity",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13124,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "local",
+    "target": "fr",
+    "definition": "espace fermé utilisé pour une activité particulière",
+    "example": "Le club cherche un local plus grand pour ses répétitions.",
+    "translations": [
+      [
+        "de",
+        "Räumlichkeiten"
+      ],
+      [
+        "de",
+        "Raum"
+      ],
+      [
+        "de",
+        "Räumlichkeit"
+      ],
+      [
+        "en",
+        "space"
+      ],
+      [
+        "en",
+        "premises"
+      ],
+      [
+        "en",
+        "venue"
+      ],
+      [
+        "es",
+        "local"
+      ],
+      [
+        "tr",
+        "mekân"
+      ],
+      [
+        "tr",
+        "yer"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13063,
+    "word_id": 4988,
+    "lexeme_id": 5144,
+    "candidate_id": null,
+    "sense_key": "self_contained_component",
+    "pos": "noun",
+    "gloss": "a self-contained component of a larger device or system",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13166,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "module",
+    "target": "fr",
+    "definition": "élément autonome qui remplit une fonction dans un appareil ou un système plus vaste",
+    "example": "Le technicien a remplacé le module défectueux sans arrêter toute l’installation.",
+    "translations": [
+      [
+        "de",
+        "Modul"
+      ],
+      [
+        "en",
+        "module"
+      ],
+      [
+        "en",
+        "component"
+      ],
+      [
+        "en",
+        "unit"
+      ],
+      [
+        "es",
+        "módulo"
+      ],
+      [
+        "tr",
+        "modül"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13283,
+    "word_id": 6811,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "competing_another_person",
+    "pos": "adjective",
+    "gloss": "competing with another person or group for the same thing",
+    "cefr": "B2",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13386,
+    "grammar": null,
+    "lemma": "rival",
+    "target": "fr",
+    "definition": "qui cherche à obtenir la même chose qu’une autre personne ou un autre groupe",
+    "example": "Les deux équipes rivales veulent gagner le championnat.",
+    "translations": [
+      [
+        "de",
+        "konkurrierend"
+      ],
+      [
+        "de",
+        "rivalisierend"
+      ],
+      [
+        "en",
+        "rival"
+      ],
+      [
+        "en",
+        "competing"
+      ],
+      [
+        "es",
+        "rival"
+      ],
+      [
+        "es",
+        "competidor"
+      ],
+      [
+        "tr",
+        "rakip"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13233,
+    "word_id": 6373,
+    "lexeme_id": 6582,
+    "candidate_id": null,
+    "sense_key": "small_problem_unexpected",
+    "pos": "noun",
+    "gloss": "a small problem or unexpected difficulty",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13336,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "pépin",
+    "target": "fr",
+    "definition": "petit problème inattendu mais pas très grave",
+    "example": "Il y a un petit pépin avec la réservation de l'hôtel.",
+    "translations": [
+      [
+        "de",
+        "Problem"
+      ],
+      [
+        "de",
+        "Problemchen"
+      ],
+      [
+        "de",
+        "Schwierigkeit"
+      ],
+      [
+        "en",
+        "snag"
+      ],
+      [
+        "en",
+        "glitch"
+      ],
+      [
+        "en",
+        "hitch"
+      ],
+      [
+        "en",
+        "problem"
+      ],
+      [
+        "es",
+        "contratiempo"
+      ],
+      [
+        "es",
+        "problema"
+      ],
+      [
+        "tr",
+        "aksilik"
+      ],
+      [
+        "tr",
+        "sorun"
+      ]
+    ]
+  },
+  {
+    "sense_id": 13203,
+    "word_id": 6076,
+    "lexeme_id": null,
+    "candidate_id": null,
+    "sense_key": "main_most_important_2",
+    "pos": "noun",
+    "gloss": "the main or most important thing",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13306,
+    "grammar": "{\"gender\": \"m\"}",
+    "lemma": "principal",
+    "target": "fr",
+    "definition": "ce qui est le plus important dans un ensemble",
+    "example": "Le principal, c'est de rester calme pendant l'examen.",
+    "translations": [
+      [
+        "de",
+        "das Wichtigste"
+      ],
+      [
+        "de",
+        "Hauptsache"
+      ],
+      [
+        "en",
+        "main thing"
+      ],
+      [
+        "en",
+        "most important thing"
+      ],
+      [
+        "es",
+        "lo principal"
+      ],
+      [
+        "es",
+        "lo más importante"
+      ],
+      [
+        "tr",
+        "en önemlisi"
+      ],
+      [
+        "tr",
+        "en önemli şey"
+      ]
+    ]
+  },
+  {
+    "sense_id": 12964,
+    "word_id": 4013,
+    "lexeme_id": 4141,
+    "candidate_id": null,
+    "sense_key": "process_printing_text",
+    "pos": "noun",
+    "gloss": "the process of printing text or images on paper",
+    "cefr": "B1",
+    "cefr_disputed": 0,
+    "game_eligible": 1,
+    "commonness": 2.0,
+    "frequency_rank": null,
+    "concept_id": 13067,
+    "grammar": "{\"gender\": \"f\"}",
+    "lemma": "impression",
+    "target": "fr",
+    "definition": "action de faire apparaître des textes ou des images sur du papier avec une machine",
+    "example": "L’impression de ces affiches prendra toute la matinée.",
+    "translations": [
+      [
+        "de",
+        "Druck"
+      ],
+      [
+        "de",
+        "Drucken"
+      ],
+      [
+        "en",
+        "printing"
+      ],
+      [
+        "es",
+        "impresión"
+      ],
+      [
+        "tr",
+        "baskı"
+      ],
+      [
+        "tr",
+        "basım"
+      ]
+    ]
+  }
+]

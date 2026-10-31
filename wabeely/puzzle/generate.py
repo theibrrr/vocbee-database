@@ -268,7 +268,8 @@ def level_candidates(entries: dict[str, Entry], level: str, levels: list[str]) -
 
 
 def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules: Rules, lang: str,
-                bonus_idx: dict[str, list[tuple[str, int]]]) -> tuple[list[dict], dict]:
+                bonus_idx: dict[str, list[tuple[str, int]]], *,
+                preserved: list[dict] | None = None, max_new: int | None = None) -> tuple[list[dict], dict]:
     cand = level_candidates(entries, level, levels)
     role_of = {pf: r for pf, (r, _) in cand.items()}
     sense_of = {pf: s for pf, (_, s) in cand.items()}
@@ -287,6 +288,14 @@ def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules:
     usage: Counter = Counter()
     borrowed: dict[str, set] = defaultdict(set)   # role -> borrowed play forms
     used_wheels: set[str] = set()
+    # Repair only: frozen, unaffected puzzles consume the same repetition and
+    # borrowing budgets as newly built ones. Their payloads and IDs stay intact.
+    for p in preserved or []:
+        used_wheels.add(signature(p["wheel"]))
+        for w in p["words"]:
+            usage[w["answer"]] += 1
+            if w["level_role"] != "target":
+                borrowed[w["level_role"]].add(w["answer"])
     built: list[tuple[str, Grid, dict, float, int, int]] = []
     fails: Counter = Counter()
 
@@ -375,7 +384,11 @@ def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules:
     heap = [(-new_score(s), len(cache[s]), tie[s], s) for s in wheels]
     heapq.heapify(heap)
     while heap:
+        if max_new is not None and len(built) >= max_new:
+            break
         _, nc, tb, s = heapq.heappop(heap)
+        if s in used_wheels:
+            continue
         cur = new_score(s)
         if cur == 0:
             continue
@@ -384,6 +397,8 @@ def build_level(level: str, entries: dict[str, Entry], levels: list[str], rules:
             continue
         try_wheel(s, 1)
     for s in sorted(wheels, key=lambda s: (len(cache[s]), tie[s])):
+        if max_new is not None and len(built) >= max_new:
+            break
         if s not in used_wheels:
             try_wheel(s, 2)
 
@@ -542,7 +557,7 @@ def apply_puzzles(con: sqlite3.Connection, lang: str, puzzles: list[dict]) -> di
     sense_ok = {
         sid: pf for sid, pf in con.execute(
             "SELECT s.sense_id, w.play_form FROM senses s JOIN words w USING(word_id) "
-            "WHERE w.lang = ? AND s.status = 'active'", (lang,))
+            "WHERE w.lang = ? AND s.status = 'active' AND s.game_eligible = 1", (lang,))
     }
     word_ids = {wid for (wid,) in con.execute("SELECT word_id FROM words WHERE lang = ?", (lang,))}
     old = [pid for (pid,) in con.execute("SELECT puzzle_id FROM puzzles WHERE lang = ?", (lang,))]

@@ -1,0 +1,102 @@
+[
+  {
+    "key": "en:echo:repeat_sound",
+    "field": "example_de",
+    "reason": "reject"
+  },
+  {
+    "key": "en:thrive:grow_well",
+    "field": "example_tr",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "definition",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "translation_en",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "definition_en",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "example_en",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "translation_de",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "definition_de",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "example_de",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "translation_es",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "definition_es",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "example_es",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "translation_fr",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "definition_fr",
+    "reason": "reject"
+  },
+  {
+    "key": "tr:geviş:rumination_chewing_cud",
+    "field": "example_fr",
+    "reason": "reject"
+  },
+  {
+    "key": "de:Öffentlichkeit:public_visibility",
+    "field": "meaning_review",
+    "reason": "needs_verification"
+  },
+  {
+    "key": "de:strukturieren:organize_structure",
+    "field": "example_tr",
+    "reason": "reject"
+  },
+  {
+    "key": "es:comunista:person_supports_communism",
+    "field": "definition",
+    "reason": "Target field already changed by readiness fixes; preserve that correction."
+  },
+  {
+    "key": "fr:nettoyant:product_remove_dirt",
+    "field": "example",
+    "reason": "Target field already changed by readiness fixes; preserve that correction."
+  },
+  {
+    "key": "fr:gay:homosexual",
+    "field": "definition_de",
+    "reason": "Optional gender-scope refinement; adequate native explanation retained."
+  }
+]

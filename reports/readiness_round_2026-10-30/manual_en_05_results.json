@@ -1,0 +1,94 @@
+{
+  "validated": 22,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14916,
+      "key": "peep:look_quickly_secretly"
+    },
+    {
+      "sense_id": 14917,
+      "key": "personify:describe_thing_idea"
+    },
+    {
+      "sense_id": 14918,
+      "key": "phantom:ghost_spirit_dead"
+    },
+    {
+      "sense_id": 14919,
+      "key": "placement:temporary_job_provides"
+    },
+    {
+      "sense_id": 14920,
+      "key": "plague:cause_continual_worry"
+    },
+    {
+      "sense_id": 14921,
+      "key": "probe:investigate_closely_examining"
+    },
+    {
+      "sense_id": 14922,
+      "key": "provision:food_other_necessary"
+    },
+    {
+      "sense_id": 14923,
+      "key": "provoke:cause_reaction_feeling"
+    },
+    {
+      "sense_id": 14924,
+      "key": "radical:involving_great_complete"
+    },
+    {
+      "sense_id": 14925,
+      "key": "rally:come_together_support"
+    },
+    {
+      "sense_id": 14926,
+      "key": "ration:limit_amount_food"
+    },
+    {
+      "sense_id": 14927,
+      "key": "rattle:make_short_knocking"
+    },
+    {
+      "sense_id": 14928,
+      "key": "rear:raise_children_young"
+    },
+    {
+      "sense_id": 14929,
+      "key": "refresh:make_feel_less"
+    },
+    {
+      "sense_id": 14930,
+      "key": "representation:act_speaking_acting"
+    },
+    {
+      "sense_id": 14931,
+      "key": "reprint:print_book_other"
+    },
+    {
+      "sense_id": 14932,
+      "key": "reproduction:copy_picture_artwork"
+    },
+    {
+      "sense_id": 14933,
+      "key": "resort:use_undesirable_because"
+    },
+    {
+      "sense_id": 14934,
+      "key": "rocket:rise_increase_very"
+    },
+    {
+      "sense_id": 14935,
+      "key": "roundabout:indirect_rather_than"
+    },
+    {
+      "sense_id": 14936,
+      "key": "scenery:painted_backgrounds_other"
+    },
+    {
+      "sense_id": 14937,
+      "key": "scribble:write_draw_quickly"
+    }
+  ]
+}

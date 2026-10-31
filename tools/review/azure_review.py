@@ -178,6 +178,33 @@ SCHEMA_NOTES["properties"]["note_decisions"] = {"type": "array", "items": {
     "properties": {"key": {"type": "string"}, "field": {"type": "string"},
                    "verdict": {"type": "string", "enum": ["accept", "reject"]}, "reason": {"type": "string"}}}}
 
+# Explicit coverage is needed before a final verification batch counts as done.
+FINAL_SCHEMA = json.loads(json.dumps(SCHEMA))
+FINAL_SCHEMA["required"].append("checks")
+FINAL_SCHEMA["properties"]["checks"] = {"type": "array", "items": {
+    "type": "object", "additionalProperties": False, "required": ["key", "target", "natives"],
+    "properties": {"key": {"type": "string"},
+                   "target": {"type": "string", "enum": ["ok", "issue", "uncertain"]},
+                   "natives": {"type": "array", "items": {
+                       "type": "object", "additionalProperties": False, "required": ["lang", "status"],
+                       "properties": {"lang": {"type": "string"}, "status": {"type": "string",
+                           "enum": ["ok", "issue", "uncertain", "unavailable"]}}}}}}}
+
+
+def validate_final_coverage(result: dict, expected: list[str], entries: dict) -> None:
+    checks = result.get("checks") or []
+    keys = [x["key"] for x in checks]
+    if result.get("reviewed") != len(expected) or len(keys) != len(set(keys)) or keys != expected:
+        raise ValueError("final verification coverage: missing, duplicate, reordered or unexpected keys")
+    for x in checks:
+        item = entries[x["key"]]
+        langs = [n["lang"] for n in x["natives"]]
+        wanted = {"en", "tr", "de", "es", "fr"} - {item["lang"]}
+        if len(langs) != 4 or set(langs) != wanted:
+            raise ValueError(f"final verification coverage: wrong native languages for {x['key']}")
+    if any(f["key"] not in expected for f in result.get("fixes", [])):
+        raise ValueError("final verification fixes reference an unassigned key")
+
 # decision 100: a decision on each listed item (prompts/dictionary_followup.v1.md)
 FOLLOWUP_SCHEMA = {"type": "object", "additionalProperties": False, "required": ["decisions"], "properties": {
     "decisions": {"type": "array", "items": {
@@ -396,6 +423,9 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
             user = (bf.read_text(encoding="utf-8") + "\n\nJUNIOR EDITOR'S NOTES\n=====================\n"
                     + (json.dumps(notes, ensure_ascii=False, indent=1) if notes else "(none)"))
             body = build_body(m, *prompt_messages(prompt, user), effort, max_out, SCHEMA_NOTES, "review_notes")
+        elif prompt and schema == "final":
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              FINAL_SCHEMA, "final_verification")
         elif prompt and schema == "followup":
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
                               FOLLOWUP_SCHEMA, "followup")
@@ -472,6 +502,16 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
                     continue
                 unknown = [f["key"] for f in result["fixes"] if f["key"] not in entries]
                 saved = {"batch": bf.stem, "reviewed": result["reviewed"], "fixes": result["fixes"]}
+                if schema == "final":
+                    expected = json.loads((work / "coverage.json").read_text(encoding="utf-8"))[bf.stem]
+                    try:
+                        validate_final_coverage(result, expected, entries)
+                    except (ValueError, KeyError) as e:
+                        (out_dir / f"{bf.stem}.coverage_error.json").write_text(
+                            json.dumps({"error": str(e), "result": result}, ensure_ascii=False, indent=2), encoding="utf-8")
+                        print(f"{bf.stem}: COVERAGE ERROR {e}", flush=True)
+                        continue
+                    saved["checks"] = result["checks"]
                 if "note_decisions" in result:
                     saved["note_decisions"] = result["note_decisions"]
                 (out_dir / f"{bf.stem}.review.json").write_text(json.dumps(saved, ensure_ascii=False, indent=2),
@@ -527,7 +567,7 @@ if __name__ == "__main__":
     ap.add_argument("--patient", action="store_true", help="flex: wait without limit, never switch tier (decision 95)")
     ap.add_argument("--max-cost", type=float, help="no new call once this run has spent this many dollars")
     ap.add_argument("--estimate-only", action="store_true", help="print the cost estimate and stop")
-    ap.add_argument("--schema", default="review", choices=["review", "followup"],
+    ap.add_argument("--schema", default="review", choices=["review", "followup", "final"],
                     help="followup: decisions on listed items (prompts/dictionary_followup, decision 100)")
     ap.add_argument("--notes-from", metavar="RESULTS_DIR", help="with --prompt: the fixes in WORK/RESULTS_DIR go to the "
                     "model as the junior editor's notes, and it judges each (decision 98)")

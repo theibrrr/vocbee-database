@@ -1,0 +1,200 @@
+{
+  "en": {
+    "changed_puzzles": 0,
+    "added_links": 0,
+    "changes": []
+  },
+  "tr": {
+    "changed_puzzles": 28,
+    "added_links": 32,
+    "changes": [
+      {
+        "puzzle_id": 2010254,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2010267,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2020803,
+        "added": [
+          16679
+        ]
+      },
+      {
+        "puzzle_id": 2020850,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2020859,
+        "added": [
+          8687,
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2030583,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2030711,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2030997,
+        "added": [
+          16679
+        ]
+      },
+      {
+        "puzzle_id": 2031035,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2031184,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2031185,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2031186,
+        "added": [
+          8687,
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2031198,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2031230,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2031279,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2040429,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2040500,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2040646,
+        "added": [
+          9625
+        ]
+      },
+      {
+        "puzzle_id": 2040650,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2040689,
+        "added": [
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2040993,
+        "added": [
+          8687,
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2041008,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2041036,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2041055,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2041061,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2050303,
+        "added": [
+          8687
+        ]
+      },
+      {
+        "puzzle_id": 2050304,
+        "added": [
+          8687,
+          14527
+        ]
+      },
+      {
+        "puzzle_id": 2050318,
+        "added": [
+          8687
+        ]
+      }
+    ]
+  },
+  "de": {
+    "changed_puzzles": 0,
+    "added_links": 0,
+    "changes": []
+  },
+  "es": {
+    "changed_puzzles": 0,
+    "added_links": 0,
+    "changes": []
+  },
+  "fr": {
+    "changed_puzzles": 0,
+    "added_links": 0,
+    "changes": []
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "key": "en:champion:supporter",
+    "field": "example_tr",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "en:stark:severe_clear",
+    "field": "example_tr",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "en:grow:gradually_become",
+    "field": "example_fr",
+    "original_severity": "improvement",
+    "matched": true
+  },
+  {
+    "key": "tr:tütsülemek:smoke_food",
+    "field": "definition_es",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "tr:tütsülemek:smoke_food",
+    "field": "definition_de",
+    "original_severity": "improvement",
+    "matched": true
+  },
+  {
+    "key": "de:hin:thither_away",
+    "field": "example_en",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "de:Öffentlichkeit:public_visibility",
+    "field": "source_alignment",
+    "original_severity": "needs_verification",
+    "matched": false
+  },
+  {
+    "key": "tr:araştırmak:search_for",
+    "field": "example_tr",
+    "original_severity": "needs_verification",
+    "matched": false
+  },
+  {
+    "key": "es:comunista:person_supports_communism",
+    "field": "definition",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "es:veterinario:animal_doctor",
+    "field": "definition_de",
+    "original_severity": "error",
+    "matched": true
+  },
+  {
+    "key": "es:capullo:cocoon",
+    "field": "example_en",
+    "original_severity": "error",
+    "matched": false
+  },
+  {
+    "key": "es:anagrama:word_puzzle",
+    "field": "example_fr",
+    "original_severity": "improvement",
+    "matched": true
+  },
+  {
+    "key": "fr:nettoyant:product_remove_dirt",
+    "field": "example",
+    "original_severity": "improvement",
+    "matched": true
+  },
+  {
+    "key": "fr:grimper:rise_increase",
+    "field": "definition_tr",
+    "original_severity": "improvement",
+    "matched": true
+  },
+  {
+    "key": "fr:délicat:fragile_fine",
+    "field": "definition_de",
+    "original_severity": "improvement",
+    "matched": true
+  }
+]

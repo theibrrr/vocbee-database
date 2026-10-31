@@ -1,0 +1,37 @@
+{
+  "en": {
+    "applied": 20,
+    "skipped": 19,
+    "rejected": 0,
+    "not_found": 0,
+    "rejected_list": []
+  },
+  "tr": {
+    "applied": 12,
+    "skipped": 9,
+    "rejected": 0,
+    "not_found": 0,
+    "rejected_list": []
+  },
+  "de": {
+    "applied": 13,
+    "skipped": 9,
+    "rejected": 0,
+    "not_found": 0,
+    "rejected_list": []
+  },
+  "es": {
+    "applied": 12,
+    "skipped": 11,
+    "rejected": 0,
+    "not_found": 0,
+    "rejected_list": []
+  },
+  "fr": {
+    "applied": 8,
+    "skipped": 8,
+    "rejected": 0,
+    "not_found": 0,
+    "rejected_list": []
+  }
+}

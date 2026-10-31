@@ -1,0 +1,30 @@
+{
+  "es": {
+    "validated": 1,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 14214,
+        "key": "granito:pimple_skin"
+      }
+    ]
+  },
+  "tr": {
+    "validated": 3,
+    "skipped": 0,
+    "created": [
+      {
+        "sense_id": 13324,
+        "key": "karşıdaki:the_one_opposite"
+      },
+      {
+        "sense_id": 13325,
+        "key": "yufka:thin_fragile"
+      },
+      {
+        "sense_id": 13326,
+        "key": "yuvalamak:make_nest"
+      }
+    ]
+  }
+}

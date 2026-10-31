@@ -1,0 +1,90 @@
+{
+  "validated": 21,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14895,
+      "key": "local:person_lives_particular"
+    },
+    {
+      "sense_id": 14896,
+      "key": "manner:socially_accepted_ways"
+    },
+    {
+      "sense_id": 14897,
+      "key": "manuscript:author_s_original"
+    },
+    {
+      "sense_id": 14898,
+      "key": "marine:soldier_trained_serve"
+    },
+    {
+      "sense_id": 14899,
+      "key": "mask:hide_conceal"
+    },
+    {
+      "sense_id": 14900,
+      "key": "master:learn_understand_completely"
+    },
+    {
+      "sense_id": 14901,
+      "key": "mechanism:way_process_happens"
+    },
+    {
+      "sense_id": 14902,
+      "key": "memorial:created_held_remember"
+    },
+    {
+      "sense_id": 14903,
+      "key": "miniature:very_small_model"
+    },
+    {
+      "sense_id": 14904,
+      "key": "mirror:reflect_closely_represent"
+    },
+    {
+      "sense_id": 14905,
+      "key": "mock:laugh_unkind_way"
+    },
+    {
+      "sense_id": 14906,
+      "key": "mole:secret_agent_inside"
+    },
+    {
+      "sense_id": 14907,
+      "key": "mortar:weapon_fires_explosive"
+    },
+    {
+      "sense_id": 14908,
+      "key": "motion:signal_movement_hand"
+    },
+    {
+      "sense_id": 14909,
+      "key": "narrative:spoken_written_account"
+    },
+    {
+      "sense_id": 14910,
+      "key": "natural:good_activity_without"
+    },
+    {
+      "sense_id": 14911,
+      "key": "network:meet_people_build"
+    },
+    {
+      "sense_id": 14912,
+      "key": "odd:occasional_happening_time"
+    },
+    {
+      "sense_id": 14913,
+      "key": "outlaw:make_illegal"
+    },
+    {
+      "sense_id": 14914,
+      "key": "parrot:repeat_else_s"
+    },
+    {
+      "sense_id": 14915,
+      "key": "partisan:strongly_supporting_one"
+    }
+  ]
+}

@@ -117,6 +117,105 @@ class PuzzleGenerateTest(unittest.TestCase):
         result = apply_puzzles(self.con, "en", puzzles)
         self.assertIn(puzzles[0]["puzzle_id"], result["skipped"])
 
+    def test_puzzles_with_ineligible_senses_are_skipped(self):
+        puzzles, _ = self.run_gen()
+        sid = puzzles[0]["words"][0]["sense_id"]
+        self.con.execute("UPDATE senses SET game_eligible=0 WHERE sense_id=?", (sid,))
+        self.assertIn(puzzles[0]["puzzle_id"], apply_puzzles(self.con, "en", puzzles)["skipped"])
+
+    def test_repair_preserves_good_payloads_and_never_reuses_retired_ids(self):
+        import copy
+        from wabeely.puzzle.repair import repair_frozen
+        puzzles, _ = self.run_gen()
+        good = puzzles[0]
+        bad = copy.deepcopy(puzzles[1])
+        bad["words"][0]["sense_id"] = 99999
+        frozen = {"puzzles": [good, bad], "retired_puzzle_ids": [1_010_900, 1_020_900]}
+        rules = {lv: self.rules for lv in ("A1", "A2")}
+        fixed, report = repair_frozen(self.con, "en", frozen, rules, [], set())
+        self.assertEqual(report["retired"], [bad["puzzle_id"]])
+        self.assertIn("missing sense", report["retired_reasons"][str(bad["puzzle_id"])])
+        self.assertEqual(report["reason_counts"]["missing sense"], 1)
+        self.assertEqual(len(fixed["puzzles"]), 2)
+        self.assertIn(good, fixed["puzzles"])
+        self.assertGreater(report["created"][0], 1_010_900)
+        self.assertTrue(set(report["created"]).isdisjoint(fixed["retired_puzzle_ids"]))
+        second, again = repair_frozen(self.con, "en", fixed, rules, [], set())
+        self.assertEqual(second, fixed)
+        self.assertEqual(again["created"], [])
+
+    def test_missing_bonus_is_removed_without_retiring_a_healthy_grid(self):
+        import copy
+        from wabeely.puzzle.repair import repair_frozen
+        original, _ = self.run_gen()
+        puzzles = copy.deepcopy(original)
+        puzzles[0]["bonus_word_ids"].append(999999)
+        fixed, report = repair_frozen(self.con, "en", {"puzzles": puzzles},
+                                      {lv: self.rules for lv in ("A1", "A2")}, [], set())
+        self.assertEqual(report["retired"], [])
+        self.assertEqual(report["created"], [])
+        self.assertEqual(report["bonus_updates"][str(puzzles[0]["puzzle_id"])], [999999])
+        self.assertEqual(fixed["puzzles"], original)
+        self.assertIn(999999, puzzles[0]["bonus_word_ids"])
+        again, unchanged = repair_frozen(self.con, "en", fixed,
+                                        {lv: self.rules for lv in ("A1", "A2")}, [], set())
+        self.assertEqual(again, fixed)
+        self.assertEqual(unchanged["retired"], [])
+
+    def test_shortfall_requires_explicit_opt_in_and_preserves_good_grids(self):
+        import copy
+        from unittest.mock import patch
+        from wabeely.puzzle.repair import repair_frozen
+        puzzles, _ = self.run_gen()
+        bad = copy.deepcopy(puzzles[1])
+        bad["words"][0]["sense_id"] = 99999
+        frozen = {"puzzles": [puzzles[0], bad]}
+        rules = {lv: self.rules for lv in ("A1", "A2")}
+        with patch("wabeely.puzzle.repair.build_level", return_value=([], {})):
+            with self.assertRaises(ValueError):
+                repair_frozen(self.con, "en", frozen, rules, [], set())
+            fixed, report = repair_frozen(self.con, "en", frozen, rules, [], set(), allow_shortfall=True)
+        self.assertEqual(fixed["puzzles"], [puzzles[0]])
+        self.assertEqual(report["unfilled"], {bad["cefr"]: 1})
+        self.assertIn(bad["puzzle_id"], fixed["retired_puzzle_ids"])
+        self.assertEqual(report["created"], [])
+        self.assertEqual(frozen["puzzles"][1], bad)
+
+    def test_repair_retries_layout_order_without_relaxing_rules(self):
+        import copy
+        from unittest.mock import patch
+        from wabeely.puzzle.generate import build_level
+        from wabeely.puzzle.repair import repair_frozen
+        puzzles, _ = self.run_gen()
+        bad = copy.deepcopy(puzzles[1])
+        bad["words"][0]["sense_id"] = 99999
+        calls = []
+
+        def first_attempt_fails(*args, **kwargs):
+            calls.append(args[3])
+            return ([], {}) if len(calls) == 1 else build_level(*args, **kwargs)
+
+        with patch("wabeely.puzzle.repair.build_level", side_effect=first_attempt_fails):
+            fixed, report = repair_frozen(self.con, "en", {"puzzles": [puzzles[0], bad]},
+                                          {lv: self.rules for lv in ("A1", "A2")}, [], set())
+        self.assertGreaterEqual(len(calls), 2)
+        self.assertEqual(calls[1].seed, calls[0].seed + 1)
+        self.assertEqual(calls[1].max_uses_per_level, calls[0].max_uses_per_level)
+        self.assertEqual(calls[1].max_dim, calls[0].max_dim)
+        self.assertIn(puzzles[0], fixed["puzzles"])
+        self.assertEqual(len(report["created"]), 1)
+
+    def test_repair_generation_respects_preserved_word_usage(self):
+        from collections import Counter
+        from wabeely.puzzle.generate import build_level, load_entries
+        puzzles, _ = self.run_gen()
+        kept = next(p for p in puzzles if p["cefr"] == "A1")
+        generated, _ = build_level("A1", load_entries(self.con, "en", set()), ["A1", "A2"],
+                                   self.rules, "en", {}, preserved=[kept], max_new=2)
+        self.assertLessEqual(len(generated), 2)
+        usage = Counter(w["answer"] for p in [kept] + generated for w in p["words"])
+        self.assertLessEqual(max(usage.values()), self.rules.max_uses_per_level)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,168 @@
+{
+  "en": [],
+  "tr": [
+    {
+      "puzzle_id": 2010254,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2010267,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2020850,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2020859,
+      "missing_word_ids": [
+        8687,
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2030583,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2030711,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2031035,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2031184,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2031185,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2031186,
+      "missing_word_ids": [
+        8687,
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2031198,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2031230,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2031279,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2040429,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2040500,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2040646,
+      "missing_word_ids": [
+        9625
+      ]
+    },
+    {
+      "puzzle_id": 2040650,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2040689,
+      "missing_word_ids": [
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2040993,
+      "missing_word_ids": [
+        8687,
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2041008,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2041036,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2041055,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2041061,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2050303,
+      "missing_word_ids": [
+        8687
+      ]
+    },
+    {
+      "puzzle_id": 2050304,
+      "missing_word_ids": [
+        8687,
+        14527
+      ]
+    },
+    {
+      "puzzle_id": 2050318,
+      "missing_word_ids": [
+        8687
+      ]
+    }
+  ],
+  "de": [],
+  "es": [],
+  "fr": []
+}

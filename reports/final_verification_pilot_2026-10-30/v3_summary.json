@@ -1,0 +1,38 @@
+{
+  "version": "v3",
+  "reviewed": 500,
+  "unique_keys": 500,
+  "batches": 25,
+  "native_checks": 2000,
+  "native_status_counts": {
+    "unavailable": 406,
+    "ok": 1528,
+    "issue": 64,
+    "uncertain": 2
+  },
+  "findings": 85,
+  "senses_with_findings": 63,
+  "cost_usd": 0.7266518,
+  "historical_seven_found": 6,
+  "historical_seven_total": 7,
+  "revised_clearer_five_found": 5,
+  "revised_clearer_five_total": 5,
+  "known_improvements_found": 6,
+  "known_improvements_total": 6,
+  "manual_assessments": {
+    "substantive_issue": 46,
+    "improvement_or_lower_severity": 22,
+    "reject": 16,
+    "needs_verification": 1
+  },
+  "v1_rejected_field_notes_repeated": 1,
+  "wrong_gevis_cluster_field_notes": 13,
+  "wrong_span_field_notes": 2,
+  "all_checks_valid": true,
+  "batch_inputs_unchanged": true,
+  "tests": "192/192 passed",
+  "full_run_started": false,
+  "independent_500_started": false,
+  "full_current_scope_linear_cost_usd": 96.7362475268,
+  "limits": "Same tuned 500-item set; historical seven contains two reclassified judgments, so report corrected five and historical seven separately. Manual classifications are one reviewer, not certified precision. User clarification accepts adequate learner explanations and rejects unnecessary technical distinctions. No proposed changes applied."
+}

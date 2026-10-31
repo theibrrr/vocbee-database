@@ -1,0 +1,477 @@
+{
+  "counts": {
+    "native_unavailable": 406,
+    "native_present": 1594,
+    "target_senses": 500,
+    "related_puzzles": 774
+  },
+  "structural_and_current_content_issues": [
+    {
+      "puzzle_id": 1010259,
+      "lang": "en",
+      "problems": [
+        "stale level role 10790 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 1020473,
+      "lang": "en",
+      "problems": [
+        "ineligible sense 6491"
+      ]
+    },
+    {
+      "puzzle_id": 1041274,
+      "lang": "en",
+      "problems": [
+        "stale level role 6618 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 2020798,
+      "lang": "tr",
+      "problems": [
+        "ineligible sense 19003"
+      ]
+    },
+    {
+      "puzzle_id": 2040765,
+      "lang": "tr",
+      "problems": [
+        "stale level role 24388 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 3010186,
+      "lang": "de",
+      "problems": [
+        "stale level role 36195 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 3030724,
+      "lang": "de",
+      "problems": [
+        "stale level role 34992 upper -> lower"
+      ]
+    },
+    {
+      "puzzle_id": 3030875,
+      "lang": "de",
+      "problems": [
+        "ineligible sense 28110"
+      ]
+    },
+    {
+      "puzzle_id": 3040242,
+      "lang": "de",
+      "problems": [
+        "ineligible sense 28110"
+      ]
+    },
+    {
+      "puzzle_id": 3040275,
+      "lang": "de",
+      "problems": [
+        "ineligible sense 30829",
+        "ineligible sense 36370"
+      ]
+    },
+    {
+      "puzzle_id": 3040650,
+      "lang": "de",
+      "problems": [
+        "stale level role 29736 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 3040681,
+      "lang": "de",
+      "problems": [
+        "ineligible sense 30829"
+      ]
+    },
+    {
+      "puzzle_id": 4030879,
+      "lang": "es",
+      "problems": [
+        "ineligible sense 45237"
+      ]
+    },
+    {
+      "puzzle_id": 5020254,
+      "lang": "fr",
+      "problems": [
+        "ineligible sense 56910"
+      ]
+    },
+    {
+      "puzzle_id": 5030197,
+      "lang": "fr",
+      "problems": [
+        "ineligible sense 56910"
+      ]
+    },
+    {
+      "puzzle_id": 5030746,
+      "lang": "fr",
+      "problems": [
+        "ineligible sense 56910"
+      ]
+    },
+    {
+      "puzzle_id": 5031290,
+      "lang": "fr",
+      "problems": [
+        "ineligible sense 56910"
+      ]
+    },
+    {
+      "puzzle_id": 5031305,
+      "lang": "fr",
+      "problems": [
+        "ineligible sense 56910",
+        "stale level role 62252 target -> non_neighbor"
+      ]
+    },
+    {
+      "puzzle_id": 5041119,
+      "lang": "fr",
+      "problems": [
+        "stale level role 53779 target -> non_neighbor"
+      ]
+    }
+  ],
+  "invalid_or_missing_spans": [],
+  "manual_grid_sample": [
+    {
+      "puzzle_id": 1010008,
+      "lang": "en",
+      "cefr": "A1",
+      "wheel": "EFLID",
+      "grid": [
+        ".L...",
+        "FIELD",
+        ".D.I.",
+        "...F.",
+        "FILE."
+      ],
+      "words": [
+        [
+          "FIELD",
+          4637
+        ],
+        [
+          "FILE",
+          4656
+        ],
+        [
+          "LID",
+          6338
+        ],
+        [
+          "LIFE",
+          6343
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 1010011,
+      "lang": "en",
+      "cefr": "A1",
+      "wheel": "AYDDD",
+      "grid": [
+        "...A.",
+        "...D.",
+        "DADDY",
+        "A.A..",
+        "Y.D.."
+      ],
+      "words": [
+        [
+          "ADD",
+          330
+        ],
+        [
+          "DAY",
+          506
+        ],
+        [
+          "DAD",
+          3362
+        ],
+        [
+          "DADDY",
+          3363
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 2010007,
+      "lang": "tr",
+      "cefr": "A1",
+      "wheel": "İPSAH",
+      "grid": [
+        "....H",
+        "....A",
+        "SAHİP",
+        "..İ.İ",
+        "PİS.S"
+      ],
+      "words": [
+        [
+          "HAPİS",
+          18106
+        ],
+        [
+          "HİS",
+          18392
+        ],
+        [
+          "PİS",
+          22062
+        ],
+        [
+          "SAHİP",
+          22534
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 2010011,
+      "lang": "tr",
+      "cefr": "A1",
+      "wheel": "ZLGEİ",
+      "grid": [
+        "....G",
+        "GİZLE",
+        "E.İ.L",
+        "Z.L..",
+        "İ...."
+      ],
+      "words": [
+        [
+          "GEL",
+          17570
+        ],
+        [
+          "GEZİ",
+          17657
+        ],
+        [
+          "GİZLE",
+          17732
+        ],
+        [
+          "ZİL",
+          25479
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 3010002,
+      "lang": "de",
+      "cefr": "A1",
+      "wheel": "STAEW",
+      "grid": [
+        "....A",
+        "ETWAS",
+        "T.A.T",
+        "W.S..",
+        "A...."
+      ],
+      "words": [
+        [
+          "AST",
+          26996
+        ],
+        [
+          "ETWA",
+          34446
+        ],
+        [
+          "ETWAS",
+          34449
+        ],
+        [
+          "WAS",
+          37704
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 3010015,
+      "lang": "de",
+      "cefr": "A1",
+      "wheel": "GUTSUA",
+      "grid": [
+        "..AST",
+        "..U..",
+        "T.G..",
+        "A.U..",
+        "GAST.",
+        "..T.."
+      ],
+      "words": [
+        [
+          "AST",
+          26996
+        ],
+        [
+          "AUGUST",
+          27080
+        ],
+        [
+          "GAST",
+          28449
+        ],
+        [
+          "TAG",
+          31527
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 4010006,
+      "lang": "es",
+      "cefr": "A1",
+      "wheel": "HEBMRA",
+      "grid": [
+        "HABER",
+        "A.A..",
+        "MAR..",
+        "B....",
+        "R....",
+        "E...."
+      ],
+      "words": [
+        [
+          "BAR",
+          39997
+        ],
+        [
+          "HABER",
+          44954
+        ],
+        [
+          "HAMBRE",
+          44987
+        ],
+        [
+          "MAR",
+          46555
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 4010016,
+      "lang": "es",
+      "cefr": "A1",
+      "wheel": "EBRIAH",
+      "grid": [
+        "A....H",
+        "HIERBA",
+        "I....B",
+        "..AIRE",
+        ".....R"
+      ],
+      "words": [
+        [
+          "AHI",
+          38930
+        ],
+        [
+          "AIRE",
+          38931
+        ],
+        [
+          "HABER",
+          44954
+        ],
+        [
+          "HIERBA",
+          45059
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 5010025,
+      "lang": "fr",
+      "cefr": "A1",
+      "wheel": "RAOUUT",
+      "grid": [
+        "...RAT.",
+        "....U.A",
+        "....T.U",
+        "...AOUT",
+        "TOUR..O",
+        "...TROU",
+        "......R"
+      ],
+      "words": [
+        [
+          "AOUT",
+          52323
+        ],
+        [
+          "ART",
+          52518
+        ],
+        [
+          "AUTO",
+          52762
+        ],
+        [
+          "AUTOUR",
+          52789
+        ],
+        [
+          "RAT",
+          60980
+        ],
+        [
+          "TOUR",
+          62969
+        ],
+        [
+          "TROU",
+          63149
+        ]
+      ]
+    },
+    {
+      "puzzle_id": 5010028,
+      "lang": "fr",
+      "cefr": "A1",
+      "wheel": "RIEECRD",
+      "grid": [
+        ".....E.",
+        ".....C.",
+        ".CRIER.",
+        ".R...I.",
+        "DECRIRE",
+        ".E...E.",
+        ".R....."
+      ],
+      "words": [
+        [
+          "CRIER",
+          54719
+        ],
+        [
+          "CREER",
+          54790
+        ],
+        [
+          "DECRIRE",
+          55428
+        ],
+        [
+          "ECRIRE",
+          63795
+        ]
+      ]
+    }
+  ],
+  "limits": "Sample-linked exported puzzles only; bonus completeness, whole-dataset progression and all puzzle clue semantics not exhaustively assessed."
+}

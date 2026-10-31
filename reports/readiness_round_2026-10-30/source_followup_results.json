@@ -1,0 +1,26 @@
+{
+  "text_fixes": {
+    "fr": {
+      "applied": 20,
+      "skipped": 0,
+      "rejected": 0,
+      "not_found": 0,
+      "rejected_list": []
+    },
+    "es": {
+      "applied": 16,
+      "skipped": 0,
+      "rejected": 0,
+      "not_found": 0,
+      "rejected_list": []
+    },
+    "tr": {
+      "applied": 16,
+      "skipped": 0,
+      "rejected": 0,
+      "not_found": 0,
+      "rejected_list": []
+    }
+  },
+  "gloss_repairs": 16
+}

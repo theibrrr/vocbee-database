@@ -1,0 +1,90 @@
+{
+  "validated": 21,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14938,
+      "key": "serum:concentrated_liquid_cosmetic"
+    },
+    {
+      "sense_id": 14939,
+      "key": "slaughter:kill_animals_food"
+    },
+    {
+      "sense_id": 14940,
+      "key": "sneer:speak_smile_way"
+    },
+    {
+      "sense_id": 14941,
+      "key": "spark:cause_start_happen"
+    },
+    {
+      "sense_id": 14942,
+      "key": "spring:jump_move_suddenly"
+    },
+    {
+      "sense_id": 14943,
+      "key": "spur:encourage_act_make"
+    },
+    {
+      "sense_id": 14944,
+      "key": "stew:cook_food_slowly"
+    },
+    {
+      "sense_id": 14945,
+      "key": "sticky:unpleasantly_hot_humid"
+    },
+    {
+      "sense_id": 14946,
+      "key": "stir:excitement_commotion_caused"
+    },
+    {
+      "sense_id": 14947,
+      "key": "stockpile:accumulate_large_supply"
+    },
+    {
+      "sense_id": 14948,
+      "key": "subject:person_animal_studied"
+    },
+    {
+      "sense_id": 14949,
+      "key": "superficial:lacking_thoroughness_serious"
+    },
+    {
+      "sense_id": 14950,
+      "key": "suppress:prevent_feelings_being"
+    },
+    {
+      "sense_id": 14951,
+      "key": "taunt:mock_provoke_unkind"
+    },
+    {
+      "sense_id": 14952,
+      "key": "temple:either_flat_areas"
+    },
+    {
+      "sense_id": 14953,
+      "key": "threshold:level_begins_happen"
+    },
+    {
+      "sense_id": 14954,
+      "key": "trail:hang_down_drag"
+    },
+    {
+      "sense_id": 14955,
+      "key": "tug:pull_hard_often"
+    },
+    {
+      "sense_id": 14956,
+      "key": "turbulent:involving_confusion_conflict"
+    },
+    {
+      "sense_id": 14957,
+      "key": "twinkle:shine_small_intermittent"
+    },
+    {
+      "sense_id": 14958,
+      "key": "wornout:damaged_long_use"
+    }
+  ]
+}

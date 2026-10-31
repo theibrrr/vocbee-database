@@ -1,0 +1,66 @@
+{
+  "validated": 15,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 14199,
+      "key": "adhesión:sticking_one_substance"
+    },
+    {
+      "sense_id": 14200,
+      "key": "apresurar:hurry_act_quickly"
+    },
+    {
+      "sense_id": 14201,
+      "key": "aproximar:move_nearer"
+    },
+    {
+      "sense_id": 14202,
+      "key": "capitalista:relating_capitalism_based"
+    },
+    {
+      "sense_id": 14203,
+      "key": "cava:cellar_room_where"
+    },
+    {
+      "sense_id": 14204,
+      "key": "criollo:born_americas_parents"
+    },
+    {
+      "sense_id": 14205,
+      "key": "derivado:product_obtained_processing"
+    },
+    {
+      "sense_id": 14206,
+      "key": "fino:high_quality_delicately"
+    },
+    {
+      "sense_id": 14207,
+      "key": "furtivo:hunting_fishing_illegally"
+    },
+    {
+      "sense_id": 14208,
+      "key": "infante:young_child"
+    },
+    {
+      "sense_id": 14209,
+      "key": "islandés:icelandic_language"
+    },
+    {
+      "sense_id": 14210,
+      "key": "minar:place_explosive_mines"
+    },
+    {
+      "sense_id": 14211,
+      "key": "parlante:talking_capable_producing"
+    },
+    {
+      "sense_id": 14212,
+      "key": "revestir:have_take_particular"
+    },
+    {
+      "sense_id": 14213,
+      "key": "sensibilidad:body_s_ability"
+    }
+  ]
+}

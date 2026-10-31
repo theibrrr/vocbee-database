@@ -1,0 +1,39 @@
+{
+  "total": 331,
+  "dispositions": {
+    "keep": 118,
+    "new_sense_authored": 185,
+    "covered_by_existing_sense": 3,
+    "covered_or_repair": 8,
+    "repair_reviewed": 10,
+    "drop": 7
+  },
+  "pipeline_counts": {
+    "en": {
+      "manual_new_senses": 134,
+      "content_review": 0,
+      "open_queue": 0
+    },
+    "tr": {
+      "manual_new_senses": 13,
+      "content_review": 0,
+      "open_queue": 0
+    },
+    "de": {
+      "manual_new_senses": 9,
+      "content_review": 0,
+      "open_queue": 0
+    },
+    "es": {
+      "manual_new_senses": 15,
+      "content_review": 0,
+      "open_queue": 0
+    },
+    "fr": {
+      "manual_new_senses": 14,
+      "content_review": 0,
+      "open_queue": 0
+    }
+  },
+  "all331_reconciled": true
+}

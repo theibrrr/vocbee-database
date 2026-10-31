@@ -1,0 +1,47 @@
+{
+  "en": {
+    "authored_or_restored": 134,
+    "new": 134,
+    "restored": 0,
+    "missing_native_primaries": 0,
+    "fk_violations": 0,
+    "content_review": 0,
+    "open_queue": 0
+  },
+  "tr": {
+    "authored_or_restored": 16,
+    "new": 13,
+    "restored": 3,
+    "missing_native_primaries": 0,
+    "fk_violations": 0,
+    "content_review": 0,
+    "open_queue": 0
+  },
+  "de": {
+    "authored_or_restored": 9,
+    "new": 9,
+    "restored": 0,
+    "missing_native_primaries": 0,
+    "fk_violations": 0,
+    "content_review": 0,
+    "open_queue": 0
+  },
+  "es": {
+    "authored_or_restored": 16,
+    "new": 15,
+    "restored": 1,
+    "missing_native_primaries": 0,
+    "fk_violations": 0,
+    "content_review": 0,
+    "open_queue": 0
+  },
+  "fr": {
+    "authored_or_restored": 14,
+    "new": 14,
+    "restored": 0,
+    "missing_native_primaries": 0,
+    "fk_violations": 0,
+    "content_review": 0,
+    "open_queue": 0
+  }
+}

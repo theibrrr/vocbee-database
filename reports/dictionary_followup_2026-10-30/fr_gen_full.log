@@ -61,3 +61,62 @@ Aşama 3 (content): 855 kelimenin anlamları
   content: 340/855
   content: 350/855
   content: 360/855
+  content: 370/855
+  content: 380/855
+  content: 390/855
+  content: 400/855
+  content: 410/855
+  content: 420/855
+  content: 430/855
+  content: 440/855
+  content: 450/855
+  content: 460/855
+  content: 470/855
+  content: 480/855
+  content: 490/855
+  content: 500/855
+  content: 510/855
+  content: 520/855
+  content: 530/855
+  content: 540/855
+  content: 550/855
+  content: 560/855
+  content: 570/855
+  content: 580/855
+  content: 590/855
+  content: 600/855
+  content: 610/855
+  content: 620/855
+  content: 630/855
+  content: 640/855
+  content: 650/855
+  content: 660/855
+  content: 670/855
+  content: 680/855
+  content: 690/855
+  content: 700/855
+  content: 710/855
+  content: 720/855
+  content: 730/855
+  content: 740/855
+  content: 750/855
+  content: 760/855
+  content: 770/855
+  content: 780/855
+  content: 790/855
+  content: 800/855
+  content: 810/855
+  content: 820/855
+  content: 830/855
+  content: 840/855
+  content: 850/855
+  content: 855/855
+
+Bitti. Çağrı: 11240 (önbellekten: 5, hata: 0), bu çalıştırmanın maliyeti: $0.8648
+  arbiter: $0.1542
+  deepseek: $0.3663
+  openai: $0.3443
+1 kayıt başarısız (tekrar `run` ile yeniden denenir):
+  senses word 8710 (vacances): IntegrityError: FOREIGN KEY constraint failed
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+GEN EXIT 0

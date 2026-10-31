@@ -1,0 +1,6 @@
+﻿"review_id";"kind";"lang";"lemma";"pos";"sense_key";"gloss";"reason";"option_a";"option_b";"arbiter";"current";"decision";"cefr";"game_eligible";"translation";"definition";"example"
+"163";"gender";"de";"Junge";"";"young_animal_animal";"";"";"";"";"";"";"accept";"";"";"";"";""
+"164";"gender";"de";"Orange";"";"color_between_red";"";"";"";"";"";"";"accept";"";"";"";"";""
+"165";"translation";"tr";"schalten";"";"switch_device_circuit";"";"";"";"";"";"";"accept";"";"";"";"";""
+"166";"content";"de";"vermissen";"";"notice_missing";"";"";"";"";"";"";"accept";"";"";"";"";""
+"167";"translation";"en";"wovor";"";"asking_what_fears";"";"";"";"";"";"";"accept";"";"";"";"";""

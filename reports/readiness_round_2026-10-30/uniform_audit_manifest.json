@@ -1,0 +1,21 @@
+{
+  "population": 26397,
+  "sample_size": 264,
+  "seed": 20261031,
+  "method": "uniform simple random sample without replacement from all pre-readiness applied manual_fixes rows excluding add_sense",
+  "previous_stratified_extra_sample": 150,
+  "overlap_with_previous": 3,
+  "fields": {
+    "definition": 55,
+    "example": 77,
+    "translation_tr": 27,
+    "translation": 15,
+    "translation_es": 17,
+    "translation_fr": 18,
+    "translation_en": 6,
+    "drop_sense": 12,
+    "translation_de": 35,
+    "cefr": 1,
+    "pos": 1
+  }
+}

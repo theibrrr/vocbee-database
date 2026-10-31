@@ -59,3 +59,54 @@ Aşama 3 (content): 781 kelimenin anlamları
   content: 330/781
   content: 340/781
   content: 350/781
+  content: 360/781
+  content: 370/781
+  content: 380/781
+  content: 390/781
+  content: 400/781
+  content: 410/781
+  content: 420/781
+  content: 430/781
+  content: 440/781
+  content: 450/781
+  content: 460/781
+  content: 470/781
+  content: 480/781
+  content: 490/781
+  content: 500/781
+  content: 510/781
+  content: 520/781
+  content: 530/781
+  content: 540/781
+  content: 550/781
+  content: 560/781
+  content: 570/781
+  content: 580/781
+  content: 590/781
+  content: 600/781
+  content: 610/781
+  content: 620/781
+  content: 630/781
+  content: 640/781
+  content: 650/781
+  content: 660/781
+  content: 670/781
+  content: 680/781
+  content: 690/781
+  content: 700/781
+  content: 710/781
+  content: 720/781
+  content: 730/781
+  content: 740/781
+  content: 750/781
+  content: 760/781
+  content: 770/781
+  content: 780/781
+  content: 781/781
+
+Bitti. Çağrı: 9902 (önbellekten: 4, hata: 0), bu çalıştırmanın maliyeti: $0.7867
+  arbiter: $0.1225
+  deepseek: $0.3299
+  openai: $0.3342
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+GEN EXIT 0

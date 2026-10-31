@@ -1,0 +1,62 @@
+{
+  "validated": 14,
+  "skipped": 0,
+  "created": [
+    {
+      "sense_id": 13468,
+      "key": "afghan:person_afghanistan"
+    },
+    {
+      "sense_id": 13469,
+      "key": "africain:person_africa"
+    },
+    {
+      "sense_id": 13470,
+      "key": "ascendant:ancestor_parent_grandparent"
+    },
+    {
+      "sense_id": 13471,
+      "key": "brigade:team_cooks_working"
+    },
+    {
+      "sense_id": 13472,
+      "key": "brésilien:person_brazil"
+    },
+    {
+      "sense_id": 13473,
+      "key": "confronter:bring_people_face"
+    },
+    {
+      "sense_id": 13474,
+      "key": "défait:looking_exhausted_distressed"
+    },
+    {
+      "sense_id": 13475,
+      "key": "dément:extreme_excessive_astonishing"
+    },
+    {
+      "sense_id": 13476,
+      "key": "embrouiller:tangle_threads_similar"
+    },
+    {
+      "sense_id": 13477,
+      "key": "fardeau:difficult_responsibility_source"
+    },
+    {
+      "sense_id": 13478,
+      "key": "indien:person_india"
+    },
+    {
+      "sense_id": 13479,
+      "key": "malaise:sudden_episode_feeling"
+    },
+    {
+      "sense_id": 13480,
+      "key": "méconnaître:lack_knowledge_understanding"
+    },
+    {
+      "sense_id": 13481,
+      "key": "siéger:serve_member_council"
+    }
+  ]
+}

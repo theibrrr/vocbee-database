@@ -1,0 +1,203 @@
+{
+  "status": "complete_v4_excluded_with_documented_19_puzzle_count_reduction",
+  "steps": {
+    "queue": "complete",
+    "low_331": "complete",
+    "audit_1pct": "complete_264_uniform_plus150_stratified",
+    "pilot_findings": "complete_verified_v3_and_original_manual_findings",
+    "puzzles": "complete_all_retained_valid_with_documented_19_C1_count_reduction",
+    "export": "complete_final_verification_passed",
+    "azure_pilot": "v3_complete_independent_500_pending"
+  },
+  "v4": "excluded_by_user",
+  "steering": "Prepare readiness overnight, excluding native v4 and further paid pilots/full review. User requests all missing-sense content be authored directly by Codex, without API calls.",
+  "applied_fixes": 174,
+  "backup_complete": true,
+  "low_decisions_reviewed": 331,
+  "new_sense_candidates_pending_paid_content": 0,
+  "tests": "201/201 passed",
+  "azure_pilot_estimate_usd": 0.8,
+  "azure_pilot_work": "review_work_final_pilot_2026-10-30",
+  "queue": {
+    "resolved_records": 53,
+    "content_review_remaining": 0,
+    "open_review_queue_remaining": 0
+  },
+  "azure_pilot": {
+    "status": "v3_complete",
+    "v1_completed": true,
+    "v1_cost_usd": 0.774,
+    "v1_known_errors_found": 7,
+    "v1_known_errors_total": 7,
+    "v2_approved": true,
+    "v2_estimate_usd": 0.8,
+    "work": "review_work_final_pilot_2026-10-30",
+    "results": "results_sol_medium_v3",
+    "log": "build/final_pilot_v3_2026-10-30.log",
+    "session_id": 64321,
+    "v2_cost_usd": 0.6700863,
+    "v2_known_errors_found": 5,
+    "v2_findings": 73,
+    "full_run_started": false,
+    "v3_approved": true,
+    "v3_estimate_usd": 0.8,
+    "v3_cost_usd": 0.7266518,
+    "v3_historical_seven_found": 6,
+    "v3_revised_five_found": 5,
+    "v3_findings": 85,
+    "v3_senses_with_findings": 63
+  },
+  "night_automation_id": "wabeely-gece-al-mas-na-devam",
+  "export": {
+    "status": "complete_verified",
+    "session_id": null,
+    "log": "build/readiness_export_audit_restored.log",
+    "source_export_complete": true,
+    "source_words": 43540,
+    "source_senses": 66783,
+    "puzzle_refresh_log": "build/readiness_bonus_export_final.log",
+    "final_verification": "reports/readiness_round_2026-10-30/final_verification.json"
+  },
+  "audit": {
+    "reviewed": 411,
+    "repair_items": 2,
+    "repairs_applied": true,
+    "initial150_is_extra_stratified_not_one_percent": true,
+    "uniform_sample_size": 264,
+    "population": 26397,
+    "uniform_restored_senses": 4,
+    "restoration_results": "reports/readiness_round_2026-10-30/audit_restoration_results.json",
+    "uniform_reviewed": 264,
+    "unique_reviewed_total": 411,
+    "uniform_material_repairs": 4,
+    "uniform_repairs_applied": true,
+    "verdicts": "reports\\readiness_round_2026-10-30\\uniform_audit_verdicts.jsonl",
+    "reviewed_explanation": "411 unique:264 uniform plus150 stratified minus3 overlap; initial2 repairs and uniform4 restored senses distinct.",
+    "uniform_sample_observed_incorrect_drop_rate": 0.015151515151515152,
+    "restored_senses": 4
+  },
+  "new_senses_sample": {
+    "reviewed": 50,
+    "repairs": 2,
+    "one_pending_export_completion": false
+  },
+  "review_policy_clarification": "User: answer must not be directly given away; acceptable learner explanations and technical dictionary distinctions (e.g. geviş / yeniden çiğneme) do not warrant correction unless they materially misteach the meaning. Apply this in human evaluation of ongoing v3; do not alter an in-flight prompt.",
+  "manual_new_senses": {
+    "status": "complete_185_added_3_covered_including5_reconciled",
+    "file": "reports/readiness_round_2026-10-30/manual_tr_01.jsonl",
+    "candidate_pool": 183,
+    "generation": "direct Codex, no API",
+    "excluded": [
+      {
+        "target": "tr",
+        "lemma": "sayfiye",
+        "reason": "Existing summer_house gloss already covers a house OR PLACE for summer holidays; no duplicate location sense."
+      },
+      {
+        "target": "en",
+        "lemma": "pawn",
+        "reason": "Existing chess_piece_or_person_used gloss explicitly already includes a person used by others; duplicate candidate."
+      },
+      {
+        "target": "en",
+        "lemma": "sustainable",
+        "reason": "Existing sense gloss already explicitly covers continuing over time; generic rate/level continuation does not need a duplicate sense."
+      }
+    ],
+    "created_count": 185,
+    "results": "reports/readiness_round_2026-10-30/manual_import_01_results.json",
+    "remaining_candidate_count": 0,
+    "completed_languages": [
+      "en",
+      "tr",
+      "de",
+      "es",
+      "fr"
+    ],
+    "en_last_candidate_index": 132,
+    "recovered_from_previous_covered": 5,
+    "pipeline_counts": {
+      "en": {
+        "manual_new_senses": 134,
+        "content_review": 0,
+        "open_queue": 0
+      },
+      "tr": {
+        "manual_new_senses": 13,
+        "content_review": 0,
+        "open_queue": 0
+      },
+      "de": {
+        "manual_new_senses": 9,
+        "content_review": 0,
+        "open_queue": 0
+      },
+      "es": {
+        "manual_new_senses": 15,
+        "content_review": 0,
+        "open_queue": 0
+      },
+      "fr": {
+        "manual_new_senses": 14,
+        "content_review": 0,
+        "open_queue": 0
+      }
+    }
+  },
+  "puzzles": {
+    "status": "applied_and_audited",
+    "initial_error": "tr/C1 requires51 generated47",
+    "files_changed": true,
+    "retry_error": "tr/C1 requires51, best49 after8 seeds; wait for fresh content export before retry or explicitly report shortfall",
+    "session_id": 35841,
+    "log": "build/readiness_puzzle_repair_final_source.log",
+    "retired": 988,
+    "created": 969,
+    "preserved_ids": 17682,
+    "bonus_cleanup_puzzles": 669,
+    "count_reduction": 19,
+    "unfilled_by_language": {
+      "tr": 4,
+      "de": 7,
+      "es": 1,
+      "fr": 7
+    },
+    "backups": "build/puzzle_repair_final_proposal/*.json.before",
+    "grid_rules_relaxed": false,
+    "bonus_completeness_refresh": {
+      "changed_puzzles": 28,
+      "added_links": 32,
+      "report": "bonus_refresh.json"
+    }
+  },
+  "continuation": {
+    "reason": "User explicitly authorizes existing Codex credits (about23) for continuation; work while host permits, then wait for reset. No credit purchase or paid generation API authorization.",
+    "reset_epoch": 1793410619,
+    "next_action": "None for this preparation round. Later: independent500 pilot / native v4 / full flex by user decision.",
+    "running_sessions": []
+  },
+  "internal_gloss_repairs": 17,
+  "pilot_fixes": {
+    "results": "reports/readiness_round_2026-10-30/pilot_fix_results.json",
+    "applied": 65,
+    "rejected": 0,
+    "publicness_resolved": true
+  },
+  "report": "docs/findings/readiness_round_2026-10-31.md",
+  "finished_at": "2026-10-31T02:40:22.931275+00:00",
+  "final_verification": {
+    "integrity": "ok",
+    "foreign_key_errors": 0,
+    "errors": 0,
+    "identity_changes": 0,
+    "invalid_ranges": 0,
+    "incomplete_bonus_lists": 0,
+    "skipped_puzzles": 0,
+    "totals": {
+      "words": 43540,
+      "senses": 66783,
+      "puzzles": 18651
+    }
+  },
+  "night_automation_status": "deleted_after_completion"
+}

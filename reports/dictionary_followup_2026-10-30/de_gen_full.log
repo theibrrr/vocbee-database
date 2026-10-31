@@ -58,3 +58,35 @@ Aşama 3 (content): 587 kelimenin anlamları
   content: 320/587
   content: 330/587
   content: 340/587
+  content: 350/587
+  content: 360/587
+  content: 370/587
+  content: 380/587
+  content: 390/587
+  content: 400/587
+  content: 410/587
+  content: 420/587
+  content: 430/587
+  content: 440/587
+  content: 450/587
+  content: 460/587
+  content: 470/587
+  content: 480/587
+  content: 490/587
+  content: 500/587
+  content: 510/587
+  content: 520/587
+  content: 530/587
+  content: 540/587
+  content: 550/587
+  content: 560/587
+  content: 570/587
+  content: 580/587
+  content: 587/587
+
+Bitti. Çağrı: 7673 (önbellekten: 1, hata: 0), bu çalıştırmanın maliyeti: $0.6073
+  arbiter: $0.1083
+  deepseek: $0.2592
+  openai: $0.2397
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+GEN EXIT 0

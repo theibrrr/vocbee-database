@@ -60,3 +60,29 @@ Aşama 3 (content): 550 kelimenin anlamları
   content: 340/550
   content: 350/550
   content: 360/550
+  content: 370/550
+  content: 380/550
+  content: 390/550
+  content: 400/550
+  content: 410/550
+  content: 420/550
+  content: 430/550
+  content: 440/550
+  content: 450/550
+  content: 460/550
+  content: 470/550
+  content: 480/550
+  content: 490/550
+  content: 500/550
+  content: 510/550
+  content: 520/550
+  content: 530/550
+  content: 540/550
+  content: 550/550
+
+Bitti. Çağrı: 6950 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.6104
+  arbiter: $0.0844
+  deepseek: $0.1784
+  openai: $0.3475
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+GEN EXIT 0
