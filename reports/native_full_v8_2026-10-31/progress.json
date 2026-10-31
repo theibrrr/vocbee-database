@@ -1,5 +1,5 @@
 {
-  "status": "applied_and_export_verified_needs_final_database_review",
+  "status": "applied_v8_random_1pct_review_complete_proposals_pending",
   "created_at": "2026-10-31T09:45:14.823849+01:00",
   "work": "native_work\\full_v8_2026-10-31",
   "model": "luna",
@@ -28,7 +28,7 @@
   "reviewed": 5899,
   "authorization": "User explicitly requested full V8 flex generation, followed by flagged/failing output review and then a separate full database review. Generation estimate shown before launch.",
   "log": "native_work\\full_v8_2026-10-31\\run_luna_medium_v8.log",
-  "next_step": "Proposed: fresh applied-V8 snapshot -> proportional random 10% human audit of remaining unreviewed unflagged pairs -> fixes -> native-aware API reviewer pilot and estimate -> full review -> human adjudication/final checks -> app release. Planning only; no new run authorized by this documentation request.",
+  "next_step": "Report completed 1% human audit; 30 proposals pending application. No automatic 10% expansion. Prepare native-aware API reviewer pilot/estimate only within subsequent user instructions.",
   "worker_pid": 17900,
   "first_flex_response_confirmed": true,
   "diagnosis": "First pass finished: 6680 batches attempted, 6656 successful cached replies. The 99.6% display counted only successful first-pass responses and did not reflect active retry progress. At 19:02 local, 154 retry replies completed and flex was actively responding; no capacity wait observed. No standard requests launched.",
@@ -147,5 +147,11 @@
   "next_review_plan": "docs/plan_native_final_review_2026-10-31.md",
   "clean_10pct_sample_selected": false,
   "clean_10pct_review_started": false,
-  "full_api_review_started": false
+  "full_api_review_started": false,
+  "random_1pct_review_completed": true,
+  "random_1pct_reviewed": 2612,
+  "random_1pct_report": "reports/native_full_v8_2026-10-31/random_1pct_2026-10-31/REPORT.md",
+  "random_1pct_substantive": 9,
+  "random_1pct_minor": 21,
+  "random_1pct_proposals_applied": false
 }

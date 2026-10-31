@@ -1,12 +1,12 @@
 # Uygulanmış V8 sonrası kalite planı
 
-Durum: **plan önerisi; örneklem ve yeni API koşusu başlamadı**. Kullanıcı 2026-10-31 tarihinde sonraki aşamalarda %10 rastgele test ve full API review'in yerini açıklamamızı istedi. Bu istek ücretli koşu başlatma talimatı değildir. Güncel sonuç/devir: `docs/handoff_2026-10-31.md`; uygulama kanıtı: `reports/native_full_v8_2026-10-31/application_2026-10-31/REPORT.md`.
+Durum: **Kullanıcının %10 yerine istediği %1 ön inceleme tamamlandı; yeni API koşusu başlamadı**. 2.612 çift doğrudan okundu: 2.582 sorunsuz, 21 küçük not, 9 esas düzeltme. Bu 30 öneri henüz uygulanmadı. Kanıt `docs/findings/native_random_1pct_2026-10-31.md`. Aşağıdaki %10 kapsamı önceki geniş plan önerisidir; otomatik genişletme izni değildir. Kullanıcı 2026-10-31 tarihinde sonraki aşamalarda %10 rastgele test ve full API review'in yerini açıklamamızı istedi. Bu istek ücretli koşu başlatma talimatı değildir. Güncel sonuç/devir: `docs/handoff_2026-10-31.md`; uygulama kanıtı: `reports/native_full_v8_2026-10-31/application_2026-10-31/REPORT.md`.
 
 ## 1. Güncel girdiyi dondur
 
 267.132 anadil çifti artık DB'de. Eski ham V8 girdileri korunur; yeni inceleme güncel hedef tanımı/örneği, sözcük türü, karşılıklar, komşu anlamlar ve uygulanmış anadil tanımı/örneği/form_used üzerinden hazırlanır. Export'un gerçekten gösterdiği boşluk/vurgu da girdiye eklenir. Güncel DB hash'leri ve kelime/anlam eşlemesi kaydedilir. Salt okunur hazırlık ücretli çağrı yapmaz.
 
-## 2. %10 rastgele insan incelemesi
+## 2. Rastgele insan incelemesi — %1 tamamlandı; olası genişletme
 
 - Amaç: üretimin kendisinin işaretlemediği anlam, doğallık ve boşluk hatalarının sıklığını görmek; yalnız otomatik geçişe güvenmemek.
 - Birim **anlam × anadil çifti**; o çiftin tanımı ve örneği birlikte doğrudan okunur. Rastgele birkaç örneğe bakıp kalanları incelenmiş sayma.

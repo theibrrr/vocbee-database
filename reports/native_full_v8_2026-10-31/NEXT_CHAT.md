@@ -17,3 +17,10 @@
 4. İnsan kararıyla son düzeltmeler, son DB kontrolleri/sürüm, uygulamaya aktarım ve 20 dil çiftinde kullanım testi.
 
 Bu son sohbet dokümantasyon ve plan içindir. Örneklem, yeni ücretli API, alt ajan, publish ve push başlamadı. Yeni çalıştırma talimatının kapsamını izle; önceki onayları tekrar sorma, ancak bu planı otomatik çalıştırma izni sayma. .env okuma, önbellek/DB silme, puzzle --force yok. Ücretli aşamada güncel tahmin gerekir.
+
+
+## EN SON: %1 rastgele inceleme tamamlandı
+
+Kullanıcı %10 yerine önce %1 istedi. `random_1pct_2026-10-31/selection.json`: 261.231 adaydan 2.612 çift, seed20261107; güncel uygulanmış V8, hedef×anadil×CEFR orantılı. 2.612/2.612 doğrudan okundu: 2.582 sorunsuz, 21 küçük not, 9 esas düzeltme (%0,34; 7 anlam/kapsam/karşılık ve 2 cevap biçimi). Ağır/tamamen ters-alakasız bulgu 0; tüm DB için hatasızlık iddiası yok.
+
+Rapor `random_1pct_2026-10-31/REPORT.md` ve `docs/findings/native_random_1pct_2026-10-31.md`. 2.612 boşluk/vurgu ve kaynak eşleşti; 30 öneri kontrollerden geçti; 204 test geçti. **Bu 30 yeni öneri DB’ye uygulanmadı.** Önceki V8+5.899 karar uygulanmış durumda, DB hash’i aynı. Tamamlanan %1’i sonraki insan örnekleminde tekrar sayma. %10 genişletme, yeni API koşusu, alt ajan ve publish yapılmadı. Sırada 30 öneriyi değerlendirme/uygulama; native-aware reviewer hazırlığı/pilot/tahmin var. Kullanıcı istemeden başka parti veya ücretli koşu başlatma.

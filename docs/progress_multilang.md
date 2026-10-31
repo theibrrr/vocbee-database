@@ -4,12 +4,15 @@
 
 ## Güncel durum (2026-10-31)
 
+- **Son işlem: %1 rastgele inceleme bitti.** 261.231 adaydan 2.612 çift doğrudan okundu: 2.582 sorunsuz, 21 küçük not, 9 esas düzeltme (%0,34); ağır bulgu 0. 30 öneri henüz uygulanmadı; DB değişmedi. Kanıt docs/findings/native_random_1pct_2026-10-31.md. %10 genişletme ve full API review başlamadı; bu 2.612 çifti sonraki örneklemde tekrar sayma.
+
+
 - Güncel devir: [handoff_2026-10-31.md](handoff_2026-10-31.md); sonraki aşamalar: [plan_native_final_review_2026-10-31.md](plan_native_final_review_2026-10-31.md).
 - V8 (V9 değil) üretimi tamamlandı: 66.783 kaynak anlam, 267.132 native çift. Beş dil, 20 çift, A1–C1.
 - 612 eksik ve 5.287 işaretli/otomatik red dahil 5.899 zorunlu çift altı partide doğrudan incelendi; kalan 0. Önceki partileri tekrarlama.
 - Kullanıcının uygulama talimatıyla V8 + onaylı katman beş pipeline DB'ye aktarıldı; dist/content.db güncel. 47 karşılık, 18 gloss, 12 kaynak alanı düzeltmesi; değişen 10 anlamın 40 native çifti tekrar kontrol edildi.
 - 267.132 native tanım ve 267.132 native boşluk son dosyada doğrulandı; kimlikler ve 18.651 bulmaca aynı. Bütünlük temiz, 204 test geçti. Yedekler build/backups/native_v8_reviewed_2026-10-31; kanıt reports/native_full_v8_2026-10-31/application_2026-10-31/REPORT.md.
-- Sıradaki öneri: güncel işaretsiz V8'den yaklaşık %10 insan incelemesi, ardından bütün DB'yi kapsayan ayrı API review. Reviewer önce native tanım/örnek/boşluk alanlarını içerecek şekilde hazırlanmalı, pilot ve yeni tahmin yapılmalı. Örneklem, ücretli koşu ve uygulamaya publish başlamadı. Bu liste plan kaydıdır.
+- Önceki %10 önerisi kullanıcı talimatıyla %1 olarak denendi ve tamamlandı; sırada bulguların değerlendirilmesi/uygulanması, ardından bütün DB’yi kapsayan API review hazırlığı var. Reviewer önce native tanım/örnek/boşluk alanlarını içerecek şekilde hazırlanmalı, pilot ve yeni tahmin yapılmalı. %10 genişletme, ücretli koşu ve uygulamaya publish başlamadı.
 
 ## Tarihsel durum (2026-10-17)
 

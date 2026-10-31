@@ -1,0 +1,356 @@
+[
+  {
+    "index": 373,
+    "record": "de/klagen:file_lawsuit#fr",
+    "form_used": "poursuivi … en justice",
+    "masked": "Elle a ____ son employeur ____ pour licenciement abusif."
+  },
+  {
+    "index": 459,
+    "record": "de/widerfahren:happen_to_someone#tr",
+    "form_used": "başına ... geldi",
+    "masked": "Yolculuğunda ____ ne ____?"
+  },
+  {
+    "index": 462,
+    "record": "de/würfeln:cut_into_cubes#es",
+    "form_used": "corta … en dados",
+    "masked": "____ las patatas ____ antes de cocinarlas."
+  },
+  {
+    "index": 531,
+    "record": "en/blade:cutting_edge#tr",
+    "form_used": "bıçağın ağzı",
+    "masked": "____ pas içindeydi."
+  },
+  {
+    "index": 535,
+    "record": "en/bolt:secure_with_bolt#es",
+    "form_used": "cerró con pestillo",
+    "masked": "____ la puerta ____ antes de salir."
+  },
+  {
+    "index": 552,
+    "record": "en/can:be_allowed_to#es",
+    "form_used": "puedes",
+    "masked": "____ levantarte de la mesa cuando termines de comer."
+  },
+  {
+    "index": 582,
+    "record": "en/collapse:lose_consciousness#de",
+    "form_used": "wurde … ohnmächtig",
+    "masked": "Nach ihrem Schwindelgefühl ____ sie im Wartezimmer ____."
+  },
+  {
+    "index": 595,
+    "record": "en/contribute:write_for_publication#tr",
+    "form_used": "yazı yazıyor",
+    "masked": "Yerel gazeteye her hafta köşe ____."
+  },
+  {
+    "index": 643,
+    "record": "en/disguise:change_appearance#de",
+    "form_used": "verkleidete…sich",
+    "masked": "Mit Hut und Brille ____ er sich, um unerkannt zu bleiben."
+  },
+  {
+    "index": 645,
+    "record": "en/dispose:get_rid_of#fr",
+    "form_used": "Débarrassez-vous…de",
+    "masked": "____-vous ____ ces piles au centre de recyclage."
+  },
+  {
+    "index": 668,
+    "record": "en/engulf:swallow_up#de",
+    "form_used": "hüllte … ein",
+    "masked": "Dichter Rauch ____ das alte Gebäude ein."
+  },
+  {
+    "index": 726,
+    "record": "en/hose:spray_with_water#de",
+    "form_used": "spritzte … ab",
+    "masked": "Nach dem Spiel ____ ich die matschigen Stiefel im Hof ab."
+  },
+  {
+    "index": 735,
+    "record": "en/indulge:allow_yourself_pleasure#de",
+    "form_used": "gönnte sich",
+    "masked": "Im Urlaub ____ sie sich ein langes Bad."
+  },
+  {
+    "index": 783,
+    "record": "en/meet:join_come_together#de",
+    "form_used": "fließen … zusammen",
+    "masked": "Die beiden Flüsse ____ nahe der alten Brücke zusammen."
+  },
+  {
+    "index": 905,
+    "record": "en/respond:reply#fr",
+    "form_used": "a répondu",
+    "masked": "Elle n’a pas ____ à mon message hier."
+  },
+  {
+    "index": 931,
+    "record": "en/simulate:pretend_feeling#de",
+    "form_used": "täuschte … vor",
+    "masked": "Sie ____ Interesse an seiner Geschichte vor, um höflich zu sein."
+  },
+  {
+    "index": 957,
+    "record": "en/spread:extend_over_area#es",
+    "form_used": "se…extendió",
+    "masked": "El fuego se ____ rápidamente por la hierba seca."
+  },
+  {
+    "index": 995,
+    "record": "en/there:existence#fr",
+    "form_used": "il y a",
+    "masked": "____ une petite boutique près de mon école."
+  },
+  {
+    "index": 1041,
+    "record": "en/will:willingness#es",
+    "form_used": "estoy dispuesto a",
+    "masked": "____ ayudarte con las bolsas."
+  },
+  {
+    "index": 1058,
+    "record": "es/acudir:turn_to_for_help#de",
+    "form_used": "wende … mich an",
+    "masked": "Bei Fragen ____ ich mich an meine Lehrerin."
+  },
+  {
+    "index": 1108,
+    "record": "es/asar:roast_cook#tr",
+    "form_used": "fırında pişirdim",
+    "masked": "Tavuğu ____ yavaşça ____."
+  },
+  {
+    "index": 1179,
+    "record": "es/comprimir:press_squeeze#de",
+    "form_used": "drückte…zusammen",
+    "masked": "Sie ____ die Kleidung zusammen, damit sie in den Koffer passte."
+  },
+  {
+    "index": 1182,
+    "record": "es/concordar:be_in_agreement#de",
+    "form_used": "stimmen … überein",
+    "masked": "Die Nachbarn ____ darin ____, dass ein Park fehlt."
+  },
+  {
+    "index": 1230,
+    "record": "es/desenvolver:unwrap_open#de",
+    "form_used": "packten…aus",
+    "masked": "Die Kinder ____ ihre Geschenke gleich aus."
+  },
+  {
+    "index": 1253,
+    "record": "es/distracción:loss_of_attention#tr",
+    "form_used": "dikkat dağınıklığı",
+    "masked": "____ yüzünden anahtarlarımı arabada unuttum."
+  },
+  {
+    "index": 1273,
+    "record": "es/enorgullecer:make_proud#de",
+    "form_used": "machte … stolz",
+    "masked": "Sein Einsatz ____ seine Eltern ____."
+  },
+  {
+    "index": 1277,
+    "record": "es/entretener:delay_hold_up#de",
+    "form_used": "hielt … auf",
+    "masked": "Der Stau ____ uns auf, und wir verpassten den Zug."
+  },
+  {
+    "index": 1289,
+    "record": "es/estirar:stretch_extend#de",
+    "form_used": "Rolle … aus",
+    "masked": "____ den Teig mit einem Nudelholz dünn aus."
+  },
+  {
+    "index": 1309,
+    "record": "es/filtrar:leak_information#de",
+    "form_used": "ließ … durchsickern",
+    "masked": "Jemand ____ die vertraulichen Zahlen ____."
+  },
+  {
+    "index": 1332,
+    "record": "es/gratuito:unfounded#tr",
+    "form_used": "asılsız",
+    "masked": "____ suçlamalar toplantıda herkesi rahatsız etti."
+  },
+  {
+    "index": 1477,
+    "record": "es/publicidad:publicity_attention#tr",
+    "form_used": "medyanın…ilgisi",
+    "masked": "Olay ____ büyük ____ çekti."
+  },
+  {
+    "index": 1539,
+    "record": "es/someter:subject_to#en",
+    "form_used": "subjected … to",
+    "masked": "The clinic ____ every patient to a routine check."
+  },
+  {
+    "index": 1574,
+    "record": "es/vagar:wander_roam#de",
+    "form_used": "streifen … umher",
+    "masked": "Die Füchse ____ nachts durch die Felder ____."
+  },
+  {
+    "index": 1639,
+    "record": "fr/avancé:advanced_level#tr",
+    "form_used": "ileri düzey",
+    "masked": "____ bir İngilizce kursuna kaydoldu."
+  },
+  {
+    "index": 1687,
+    "record": "fr/communiquer:transmit_pass_on#de",
+    "form_used": "wird … übertragen",
+    "masked": "Die Grippe wird in Schulen schnell ____."
+  },
+  {
+    "index": 1766,
+    "record": "fr/entraîner:take_lead_along#tr",
+    "form_used": "Yanında … götürdü",
+    "masked": "____ kardeşini de pazara ____."
+  },
+  {
+    "index": 1779,
+    "record": "fr/fainéant:lazy_person#tr",
+    "form_used": "tembel",
+    "masked": "____ öğrenci ödevini son ana bıraktı."
+  },
+  {
+    "index": 1836,
+    "record": "fr/interrompre:interrupt_speech#tr",
+    "form_used": "sözünü kesmek",
+    "masked": "____ istemem ama otobüs geldi."
+  },
+  {
+    "index": 1848,
+    "record": "fr/largeur:breadth_scope#tr",
+    "form_used": "açık görüşlülüğü",
+    "masked": "____ sayesinde farklı fikirleri dinledi."
+  },
+  {
+    "index": 1940,
+    "record": "fr/prodiguer:give_offer#de",
+    "form_used": "reichlich … geben",
+    "masked": "Die Ärztin konnte ____ gute Ratschläge ____."
+  },
+  {
+    "index": 1961,
+    "record": "fr/rappeler:recall_remember#de",
+    "form_used": "mich … erinnern",
+    "masked": "Ich kann mich an den Namen nicht ____."
+  },
+  {
+    "index": 1965,
+    "record": "fr/rattraper:catch_retrieve#de",
+    "form_used": "fing … auf",
+    "masked": "Sie ____ die Tasche auf, bevor sie fiel."
+  },
+  {
+    "index": 1978,
+    "record": "fr/retarder:put_back_clock#en",
+    "form_used": "put … back",
+    "masked": "I ____ the clock ____ by ten minutes."
+  },
+  {
+    "index": 2020,
+    "record": "fr/souper:eat_supper#de",
+    "form_used": "essen … zu Abend",
+    "masked": "Nach der Arbeit ____ wir zu Hause ____."
+  },
+  {
+    "index": 2051,
+    "record": "fr/tressaillir:startle_flinch#de",
+    "form_used": "zuckte … zusammen",
+    "masked": "Als das Telefon klingelte, ____ sie zusammen."
+  },
+  {
+    "index": 2067,
+    "record": "fr/vanter:boast_brag#de",
+    "form_used": "gibt … an",
+    "masked": "Er ____ gern mit seinen guten Noten an."
+  },
+  {
+    "index": 2086,
+    "record": "fr/vêtir:put_on_clothes#de",
+    "form_used": "kleidet … ein",
+    "masked": "Die Hilfsorganisation ____ Kinder vor dem Winter ein."
+  },
+  {
+    "index": 2115,
+    "record": "tr/addetmek:consider_as#de",
+    "form_used": "betrachteten … als",
+    "masked": "Sie ____ sein Fernbleiben ____ respektlos."
+  },
+  {
+    "index": 2142,
+    "record": "tr/ayırmak:set_aside_reserve#fr",
+    "form_used": "mets … de côté",
+    "masked": "Je ____ un peu d’argent ____ pour les vacances."
+  },
+  {
+    "index": 2193,
+    "record": "tr/bunalmak:be_bored#es",
+    "form_used": "me aburro",
+    "masked": "____ cuando todos los días son iguales."
+  },
+  {
+    "index": 2200,
+    "record": "tr/daralmak:feel_oppressed#de",
+    "form_used": "fühle … mich beengt",
+    "masked": "In dem lauten Raum ____ ich mich ____."
+  },
+  {
+    "index": 2203,
+    "record": "tr/dayanmak:lean_on#de",
+    "form_used": "lehnte sich … an",
+    "masked": "Er ____ sich an die Wand, um kurz auszuruhen."
+  },
+  {
+    "index": 2207,
+    "record": "tr/denemek:test_try_out#de",
+    "form_used": "probierte … aus",
+    "masked": "Sie ____ das neue Fahrrad im Laden aus."
+  },
+  {
+    "index": 2240,
+    "record": "tr/egzersiz yapmak:do_exercise#es",
+    "form_used": "hago ejercicio",
+    "masked": "____ en el parque antes de trabajar."
+  },
+  {
+    "index": 2327,
+    "record": "tr/işaret etmek:point_at#de",
+    "form_used": "zeigte … auf",
+    "masked": "Der Junge ____ den Vogel im Baum."
+  },
+  {
+    "index": 2396,
+    "record": "tr/mesaj atmak:send_message#de",
+    "form_used": "schicke … eine Nachricht",
+    "masked": "Ich ____ dir später ____."
+  },
+  {
+    "index": 2489,
+    "record": "tr/tahmin etmek:predict#de",
+    "form_used": "sagt … vorher",
+    "masked": "Der Wetterbericht ____ für morgen Regen ____."
+  },
+  {
+    "index": 2517,
+    "record": "tr/tiksinmek:feel_disgust#de",
+    "form_used": "ekelte … sich",
+    "masked": "Sie ____ sich vor dem faulen Essen."
+  },
+  {
+    "index": 2600,
+    "record": "tr/üye olmak:sign_up#de",
+    "form_used": "mich … angemeldet",
+    "masked": "Ich habe mich gestern auf der Website ____."
+  }
+]

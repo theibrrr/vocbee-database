@@ -1,0 +1,444 @@
+[
+  {
+    "index": 31,
+    "record": "de/Beilage:food_side_dish#fr",
+    "out": {
+      "definition": "petite portion de nourriture servie avec le plat principal",
+      "example": "J’ai choisi des légumes en accompagnement du poisson.",
+      "form_used": "en accompagnement"
+    },
+    "translations": [
+      "accompagnement",
+      "garniture"
+    ],
+    "masked": "J’ai choisi des légumes ____ du poisson.",
+    "verdict": "minor"
+  },
+  {
+    "index": 57,
+    "record": "de/Eichel:acorn_fruit#es",
+    "out": {
+      "definition": "fruto duro del roble, a menudo utilizado como alimento por algunos animales",
+      "example": "Las ardillas guardan bellotas para el invierno.",
+      "form_used": "bellotas"
+    },
+    "translations": [
+      "bellota"
+    ],
+    "masked": "Las ardillas guardan ____ para el invierno.",
+    "verdict": "minor"
+  },
+  {
+    "index": 343,
+    "record": "de/gebären:give_birth#fr",
+    "out": {
+      "definition": "faire naître un enfant ou un petit animal",
+      "example": "Notre chatte va bientôt mettre au monde ses petits.",
+      "form_used": "mettre au monde"
+    },
+    "translations": [
+      "accoucher",
+      "mettre au monde"
+    ],
+    "masked": "Notre chatte va bientôt ____ ses petits.",
+    "verdict": "minor"
+  },
+  {
+    "index": 368,
+    "record": "de/je:ever_at_any_time#es",
+    "out": {
+      "definition": "en algún momento, sobre todo en preguntas o frases negativas",
+      "example": "¿Has visitado alguna vez la costa en invierno?",
+      "form_used": "alguna vez"
+    },
+    "translations": [
+      "alguna vez",
+      "jamás"
+    ],
+    "masked": "¿Has visitado ____ la costa en invierno?",
+    "verdict": "minor"
+  },
+  {
+    "index": 463,
+    "record": "de/zu:marker_before_infinitive#en",
+    "out": {
+      "definition": "a small word placed before a verb's base form in some constructions",
+      "example": "She hopes to arrive before the rain starts.",
+      "form_used": "to"
+    },
+    "translations": [
+      "to"
+    ],
+    "masked": "She hopes ____ arrive before the rain starts.",
+    "verdict": "error"
+  },
+  {
+    "index": 468,
+    "record": "de/zweifach:double_twofold#tr",
+    "out": {
+      "definition": "iki parçadan oluşan ya da iki kez gerçekleşen",
+      "example": "Sözleşmeyi iki kez yazdırıp taraflara birer kopya verdik.",
+      "form_used": "iki kez"
+    },
+    "translations": [
+      "çift",
+      "iki kat",
+      "iki kez"
+    ],
+    "masked": "Sözleşmeyi ____ yazdırıp taraflara birer kopya verdik.",
+    "verdict": "error"
+  },
+  {
+    "index": 487,
+    "record": "en/agreement:state_having_same#tr",
+    "out": {
+      "definition": "birden fazla kişinin aynı görüşü paylaşması durumu",
+      "example": "Komite üyeleri sorunun çözümü konusunda fikir birliğine vardı.",
+      "form_used": "fikir birliğine"
+    },
+    "translations": [
+      "fikir birliği",
+      "hemfikirlik",
+      "aynı fikirde olma",
+      "görüş birliği"
+    ],
+    "masked": "Komite üyeleri sorunun çözümü konusunda ____ vardı.",
+    "verdict": "minor"
+  },
+  {
+    "index": 596,
+    "record": "en/conveniently:in_a_useful_way#tr",
+    "out": {
+      "definition": "bir işi kolaylaştıracak ya da amaca uyacak biçimde",
+      "example": "Belgeler erişime uygun bir şekilde düzenlenmişti.",
+      "form_used": "uygun bir şekilde"
+    },
+    "translations": [
+      "elverişli bir şekilde",
+      "uygun bir şekilde"
+    ],
+    "masked": "Belgeler erişime ____ düzenlenmişti.",
+    "verdict": "minor"
+  },
+  {
+    "index": 619,
+    "record": "en/custody:legal_custody#tr",
+    "out": {
+      "definition": "çocuğun bakımı ve korunmasından hukuken sorumlu olma hakkı",
+      "example": "Boşanmadan sonra kızlarının velayetini paylaşmaya karar verdiler.",
+      "form_used": "velayetini"
+    },
+    "translations": [
+      "velayet"
+    ],
+    "masked": "Boşanmadan sonra kızlarının ____ paylaşmaya karar verdiler.",
+    "verdict": "error"
+  },
+  {
+    "index": 680,
+    "record": "en/favorite:preferred#tr",
+    "out": {
+      "definition": "bütün seçenekler arasında en çok beğenilen",
+      "example": "Mavi benim favori gömlek rengim.",
+      "form_used": "favori"
+    },
+    "translations": [
+      "en sevilen",
+      "favori",
+      "gözde"
+    ],
+    "masked": "Mavi benim ____ gömlek rengim.",
+    "verdict": "minor"
+  },
+  {
+    "index": 692,
+    "record": "en/found:establish_organization#tr",
+    "out": {
+      "definition": "bir şirketin veya derneğin faaliyete başlamasını sağlamak",
+      "example": "Mahalle sakinleri ailelere yardım etmek için bir dernek kurdu.",
+      "form_used": "kurdu"
+    },
+    "translations": [
+      "kurmak",
+      "tesis etmek",
+      "oluşturmak"
+    ],
+    "masked": "Mahalle sakinleri ailelere yardım etmek için bir dernek ____.",
+    "verdict": "minor"
+  },
+  {
+    "index": 701,
+    "record": "en/garage:repair_shop#es",
+    "out": {
+      "definition": "lugar donde se reparan automóviles",
+      "example": "Llevamos el coche al taller cuando falló el motor.",
+      "form_used": "taller"
+    },
+    "translations": [
+      "taller",
+      "taller mecánico"
+    ],
+    "masked": "Llevamos el coche al ____ cuando falló el motor.",
+    "verdict": "minor"
+  },
+  {
+    "index": 750,
+    "record": "en/jealous:envious#tr",
+    "out": {
+      "definition": "başkasının sahip olduğu şeyi istediği için mutsuz olan",
+      "example": "Kıskanç çocuk kardeşinin yeni bisikletine bakıyordu.",
+      "form_used": "Kıskanç"
+    },
+    "translations": [
+      "kıskanç"
+    ],
+    "masked": "____ çocuk kardeşinin yeni bisikletine bakıyordu.",
+    "verdict": "minor"
+  },
+  {
+    "index": 789,
+    "record": "en/mile:distance_unit#de",
+    "out": {
+      "definition": "Längeneinheit, die ungefähr 1,6 Kilometern entspricht",
+      "example": "Die nächste Stadt ist zehn Meilen von unserem Bauernhof entfernt.",
+      "form_used": "Meilen"
+    },
+    "translations": [
+      "Meile"
+    ],
+    "masked": "Die nächste Stadt ist zehn ____ von unserem Bauernhof entfernt.",
+    "verdict": "minor"
+  },
+  {
+    "index": 896,
+    "record": "en/relaxing:restful#tr",
+    "out": {
+      "definition": "hoş ve dinlenmeye elverişli, yoğun iş veya stres gerektirmeyen",
+      "example": "Göl kenarında kitap okuyarak dinlendirici bir öğleden sonra geçirdik.",
+      "form_used": "dinlendirici"
+    },
+    "translations": [
+      "dinlendirici",
+      "rahatlatıcı"
+    ],
+    "masked": "Göl kenarında kitap okuyarak ____ bir öğleden sonra geçirdik.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1082,
+    "record": "es/amerindio:native_american#tr",
+    "out": {
+      "definition": "Atlas Okyanusu'nun batısındaki kıtaların ilk halklarıyla ve onların soyundan gelenlerle ilgili",
+      "example": "Amerika yerlisi sanatçıların eserleri müzede sergileniyor.",
+      "form_used": "Amerika yerlisi"
+    },
+    "translations": [
+      "Amerika yerlisi"
+    ],
+    "masked": "____ sanatçıların eserleri müzede sergileniyor.",
+    "verdict": "error"
+  },
+  {
+    "index": 1340,
+    "record": "es/hindú:india_related#de",
+    "out": {
+      "definition": "den südasiatischen Staat mit der Hauptstadt Neu-Delhi, seine Bevölkerung oder Kultur betreffend",
+      "example": "Im Restaurant probierten wir würzige indische Gerichte.",
+      "form_used": "indische"
+    },
+    "translations": [
+      "indisch"
+    ],
+    "masked": "Im Restaurant probierten wir würzige ____ Gerichte.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1428,
+    "record": "es/paraguayo:from_paraguay#fr",
+    "out": {
+      "definition": "relatif au pays sud-américain dont Asuncion est la capitale, ou à ses habitants",
+      "example": "La cuisine paraguayenne est appréciée dans toute la région.",
+      "form_used": "paraguayenne"
+    },
+    "translations": [
+      "paraguayen"
+    ],
+    "masked": "La cuisine ____ est appréciée dans toute la région.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1501,
+    "record": "es/reparación:fixing_repair#fr",
+    "out": {
+      "definition": "action de remettre en état un objet cassé ou qui ne fonctionne plus",
+      "example": "Le technicien a terminé la réparation de la machine.",
+      "form_used": "réparation"
+    },
+    "translations": [
+      "réparation"
+    ],
+    "masked": "Le technicien a terminé la ____ de la machine.",
+    "verdict": "error"
+  },
+  {
+    "index": 1589,
+    "record": "es/árabe:relating_arab_peoples#en",
+    "out": {
+      "definition": "connected with the peoples traditionally speaking the language of the Quran",
+      "example": "We listened to Arab music at the museum.",
+      "form_used": "Arab"
+    },
+    "translations": [
+      "Arab",
+      "Arabic"
+    ],
+    "masked": "We listened to ____ music at the museum.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1667,
+    "record": "fr/celtique:celtic_related#es",
+    "out": {
+      "definition": "relativo a pueblos históricos de Europa vinculados a lenguas como el irlandés y el galés",
+      "example": "Eligió un diseño celta para la portada del libro.",
+      "form_used": "celta"
+    },
+    "translations": [
+      "celta",
+      "céltico"
+    ],
+    "masked": "Eligió un diseño ____ para la portada del libro.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1800,
+    "record": "fr/geler:freeze_weather#de",
+    "out": {
+      "definition": "Temperaturen unter null Grad Celsius aufweisen",
+      "example": "Heute Nacht könnte es frieren; deck die Pflanzen ab.",
+      "form_used": "frieren"
+    },
+    "translations": [
+      "frieren"
+    ],
+    "masked": "Heute Nacht könnte es ____; deck die Pflanzen ab.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1806,
+    "record": "fr/grillé:burnt_out#es",
+    "out": {
+      "definition": "dañado por demasiado calor o uso y que ya no funciona",
+      "example": "El motor quedó quemado por el exceso de calor.",
+      "form_used": "quemado"
+    },
+    "translations": [
+      "quemado",
+      "fundido"
+    ],
+    "masked": "El motor quedó ____ por el exceso de calor.",
+    "verdict": "error"
+  },
+  {
+    "index": 1830,
+    "record": "fr/indirect:not_direct_route#tr",
+    "out": {
+      "definition": "en kısa ya da düz yolu izlemeyen, daha uzun bir yol kullanan",
+      "example": "Yol çalışmalarından kaçınmak için dolambaçlı bir yol izledik.",
+      "form_used": "dolambaçlı"
+    },
+    "translations": [
+      "dolambaçlı",
+      "dolaylı"
+    ],
+    "masked": "Yol çalışmalarından kaçınmak için ____ bir yol izledik.",
+    "verdict": "minor"
+  },
+  {
+    "index": 1910,
+    "record": "fr/paresseux:sloth_animal#de",
+    "out": {
+      "definition": "ein sich langsam bewegendes Säugetier, das in Bäumen Mittel- und Südamerikas lebt",
+      "example": "Das Faultier hing ruhig an einem Ast.",
+      "form_used": "Faultier"
+    },
+    "translations": [
+      "Faultier"
+    ],
+    "masked": "Das ____ hing ruhig an einem Ast.",
+    "verdict": "minor"
+  },
+  {
+    "index": 2246,
+    "record": "tr/enstrümantal:music_instrumental#en",
+    "out": {
+      "definition": "describing music performed without singing or other vocal parts",
+      "example": "We listened to instrumental music during dinner.",
+      "form_used": "instrumental"
+    },
+    "translations": [
+      "instrumental"
+    ],
+    "masked": "We listened to ____ music during dinner.",
+    "verdict": "error"
+  },
+  {
+    "index": 2290,
+    "record": "tr/haftalık:weekly_wages#de",
+    "out": {
+      "definition": "Geld, das jemand für die Arbeit in einem Zeitraum von sieben Tagen erhält",
+      "example": "Sein Wochenlohn reicht kaum für die Miete.",
+      "form_used": "Wochenlohn"
+    },
+    "translations": [
+      "Wochenlohn",
+      "Wochengehalt"
+    ],
+    "masked": "Sein ____ reicht kaum für die Miete.",
+    "verdict": "error"
+  },
+  {
+    "index": 2421,
+    "record": "tr/onun:of_that_person#fr",
+    "out": {
+      "definition": "déterminant indiquant que quelque chose appartient à une personne déjà mentionnée",
+      "example": "Sa maison est tout près de l’école.",
+      "form_used": "Sa"
+    },
+    "translations": [
+      "son",
+      "sa",
+      "ses"
+    ],
+    "masked": "____ maison est tout près de l’école.",
+    "verdict": "error"
+  },
+  {
+    "index": 2544,
+    "record": "tr/viyola:viola_instrument#es",
+    "out": {
+      "definition": "instrumento de cuerda frotada, de tamaño intermedio y registro contralto",
+      "example": "Practicó la viola antes del ensayo de orquesta.",
+      "form_used": "la viola"
+    },
+    "translations": [
+      "viola"
+    ],
+    "masked": "Practicó ____ antes del ensayo de orquesta.",
+    "verdict": "minor"
+  },
+  {
+    "index": 2568,
+    "record": "tr/zurna:wind_instrument#es",
+    "out": {
+      "definition": "instrumento de viento de sonido fuerte, con doble lengüeta, usado en fiestas",
+      "example": "La zurna sonó durante toda la celebración de la boda.",
+      "form_used": "zurna"
+    },
+    "translations": [
+      "zurna"
+    ],
+    "masked": "La ____ sonó durante toda la celebración de la boda.",
+    "verdict": "minor"
+  }
+]

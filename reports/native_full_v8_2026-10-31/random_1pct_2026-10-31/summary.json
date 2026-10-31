@@ -1,0 +1,214 @@
+{
+  "status": "complete",
+  "population": 261231,
+  "selected": 2612,
+  "directly_read": 2612,
+  "seed": 20261107,
+  "valid": 2582,
+  "minor": 21,
+  "substantive_corrections": 9,
+  "severe_errors_found": 0,
+  "meaning_scope_or_counterpart_errors": 7,
+  "grammatical_answer_form_errors": 2,
+  "percent_valid": 98.85145482388974,
+  "percent_minor": 0.8039816232771823,
+  "percent_substantive": 0.3445635528330781,
+  "percent_without_substantive_issue": 99.65543644716692,
+  "error_categories": {
+    "counterpart": 1,
+    "example_sense": 2,
+    "definition_scope": 2,
+    "definition_meaning": 2,
+    "example_form": 2
+  },
+  "minor_categories": {
+    "naturalness": 8,
+    "definition_specificity": 5,
+    "clarity": 2,
+    "answer_root": 1,
+    "definition_scope": 1,
+    "grammar": 4
+  },
+  "stored_clozes_and_ranges_verified": 2612,
+  "current_source_fingerprints_verified": 2612,
+  "original_automatic_warnings": 1,
+  "proposals_checked": 30,
+  "proposal_check_failures": 0,
+  "unit_tests_passed": 204,
+  "content_db_unchanged": true,
+  "content_db_sha256": "bf717daaf588962e8797632f96130b2fc33f58dd1314b659a26e62ca1a473df7",
+  "production_db_modified": false,
+  "paid_api_calls": 0,
+  "full_api_review_started": false,
+  "completed_at": "2026-10-31T22:42:24.792562+00:00",
+  "pair_counts": [
+    {
+      "target": "de",
+      "native": "en",
+      "total": 119,
+      "valid": 118,
+      "error": 1
+    },
+    {
+      "target": "de",
+      "native": "es",
+      "total": 119,
+      "valid": 117,
+      "minor": 2
+    },
+    {
+      "target": "de",
+      "native": "fr",
+      "total": 119,
+      "valid": 117,
+      "minor": 2
+    },
+    {
+      "target": "de",
+      "native": "tr",
+      "total": 119,
+      "valid": 118,
+      "error": 1
+    },
+    {
+      "target": "en",
+      "native": "de",
+      "total": 140,
+      "valid": 139,
+      "minor": 1
+    },
+    {
+      "target": "en",
+      "native": "es",
+      "total": 144,
+      "valid": 143,
+      "minor": 1
+    },
+    {
+      "target": "en",
+      "native": "fr",
+      "total": 142,
+      "valid": 142
+    },
+    {
+      "target": "en",
+      "native": "tr",
+      "total": 142,
+      "valid": 135,
+      "minor": 6,
+      "error": 1
+    },
+    {
+      "target": "es",
+      "native": "de",
+      "total": 135,
+      "valid": 134,
+      "minor": 1
+    },
+    {
+      "target": "es",
+      "native": "en",
+      "total": 138,
+      "valid": 137,
+      "minor": 1
+    },
+    {
+      "target": "es",
+      "native": "fr",
+      "total": 137,
+      "valid": 135,
+      "minor": 1,
+      "error": 1
+    },
+    {
+      "target": "es",
+      "native": "tr",
+      "total": 137,
+      "valid": 136,
+      "error": 1
+    },
+    {
+      "target": "fr",
+      "native": "de",
+      "total": 129,
+      "valid": 127,
+      "minor": 2
+    },
+    {
+      "target": "fr",
+      "native": "en",
+      "total": 131,
+      "valid": 131
+    },
+    {
+      "target": "fr",
+      "native": "es",
+      "total": 130,
+      "valid": 128,
+      "minor": 1,
+      "error": 1
+    },
+    {
+      "target": "fr",
+      "native": "tr",
+      "total": 130,
+      "valid": 129,
+      "minor": 1
+    },
+    {
+      "target": "tr",
+      "native": "de",
+      "total": 123,
+      "valid": 122,
+      "error": 1
+    },
+    {
+      "target": "tr",
+      "native": "en",
+      "total": 126,
+      "valid": 125,
+      "error": 1
+    },
+    {
+      "target": "tr",
+      "native": "es",
+      "total": 126,
+      "valid": 124,
+      "minor": 2
+    },
+    {
+      "target": "tr",
+      "native": "fr",
+      "total": 126,
+      "valid": 125,
+      "error": 1
+    }
+  ],
+  "level_counts": {
+    "A1": {
+      "valid": 202,
+      "minor": 1,
+      "error": 1
+    },
+    "A2": {
+      "valid": 499,
+      "minor": 3,
+      "error": 2
+    },
+    "B1": {
+      "valid": 799,
+      "minor": 9,
+      "error": 1
+    },
+    "B2": {
+      "valid": 862,
+      "minor": 6,
+      "error": 3
+    },
+    "C1": {
+      "valid": 220,
+      "error": 2,
+      "minor": 2
+    }
+  }
+}

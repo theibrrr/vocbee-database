@@ -1,0 +1,9 @@
+[
+  {
+    "index": 1082,
+    "problems": [
+      "definition must not contain the primary equivalent 'Amerika yerlisi' or a word of its family (found: amerika, yerli)"
+    ],
+    "masked": "____ sanatçıların eserleri müzede sergileniyor."
+  }
+]

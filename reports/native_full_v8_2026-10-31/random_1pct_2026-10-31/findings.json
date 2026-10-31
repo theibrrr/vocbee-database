@@ -1,0 +1,1317 @@
+[
+  {
+    "record": "de/Beilage:food_side_dish#fr",
+    "index": 31,
+    "original": {
+      "index": 31,
+      "record": "de/Beilage:food_side_dish#fr",
+      "target": "de",
+      "lang": "fr",
+      "lemma": "Beilage",
+      "sense_key": "food_side_dish",
+      "sense_id": 902,
+      "export_sense_id": 27306,
+      "pos": "noun",
+      "cefr": "A2",
+      "gloss": "a small portion of food served with the main dish",
+      "source_definition": "eine kleine Portion Essen, die man zusammen mit dem Hauptgericht bekommt",
+      "source_example": "Zum Schnitzel bestelle ich eine Beilage aus Kartoffeln.",
+      "translations": [
+        "accompagnement",
+        "garniture"
+      ],
+      "out": {
+        "definition": "petite portion de nourriture servie avec le plat principal",
+        "example": "J'ai choisi des légumes en accompagnement avec le poisson.",
+        "form_used": "en accompagnement"
+      },
+      "masked": "J'ai choisi des légumes ____ avec le poisson.",
+      "highlights": "24-41",
+      "source_fingerprint": "563ad244a81ec264",
+      "other_senses": [
+        "supplement_insert — an extra sheet or section added to a publication"
+      ]
+    },
+    "decision": {
+      "index": 31,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Side-dish meaning is correct; en accompagnement avec le poisson is slightly clumsy. Prefer en accompagnement du poisson.",
+      "proposal": {
+        "example": "J’ai choisi des légumes en accompagnement du poisson."
+      }
+    }
+  },
+  {
+    "record": "de/Eichel:acorn_fruit#es",
+    "index": 57,
+    "original": {
+      "index": 57,
+      "record": "de/Eichel:acorn_fruit#es",
+      "target": "de",
+      "lang": "es",
+      "lemma": "Eichel",
+      "sense_key": "acorn_fruit",
+      "sense_id": 1492,
+      "export_sense_id": 27878,
+      "pos": "noun",
+      "cefr": "B1",
+      "gloss": "the nut of an oak tree",
+      "source_definition": "die braune Nuss eines großen Laubbaums mit gelappten Blättern",
+      "source_example": "Im Herbst sammeln die Kinder im Wald viele Eicheln.",
+      "translations": [
+        "bellota"
+      ],
+      "out": {
+        "definition": "fruto duro de un árbol grande de hojas caducas",
+        "example": "Las ardillas guardan bellotas para el invierno.",
+        "form_used": "bellotas"
+      },
+      "masked": "Las ardillas guardan ____ para el invierno.",
+      "highlights": "21-29",
+      "source_fingerprint": "441f30a20ca3de20",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 57,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_specificity",
+      "note": "Example and acorn equivalent are correct. Definition omits oak and describes many tree fruits; make the identifying tree explicit.",
+      "proposal": {
+        "definition": "fruto duro del roble, a menudo utilizado como alimento por algunos animales"
+      }
+    }
+  },
+  {
+    "record": "de/gebären:give_birth#fr",
+    "index": 343,
+    "original": {
+      "index": 343,
+      "record": "de/gebären:give_birth#fr",
+      "target": "de",
+      "lang": "fr",
+      "lemma": "gebären",
+      "sense_key": "give_birth",
+      "sense_id": 8261,
+      "export_sense_id": 34705,
+      "pos": "verb",
+      "cefr": "B2",
+      "gloss": "to give birth to a child or young animal",
+      "source_definition": "ein Kind oder ein junges Tier zur Welt bringen",
+      "source_example": "Die Frau im Krankenhaus wird bald ein Baby gebären.",
+      "translations": [
+        "accoucher",
+        "mettre au monde"
+      ],
+      "out": {
+        "definition": "faire naître un enfant ou un petit animal",
+        "example": "Notre chatte va accoucher bientôt.",
+        "form_used": "accoucher"
+      },
+      "masked": "Notre chatte va ____ bientôt.",
+      "highlights": "16-25",
+      "source_fingerprint": "43710cdb8ab01bcb",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 343,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Birth meaning is correct. For a cat, mettre bas is the natural French verb; accoucher is usually used of a woman.",
+      "proposal": {
+        "example": "Notre chatte va bientôt mettre au monde ses petits.",
+        "form_used": "mettre au monde"
+      }
+    }
+  },
+  {
+    "record": "de/je:ever_at_any_time#es",
+    "index": 368,
+    "original": {
+      "index": 368,
+      "record": "de/je:ever_at_any_time#es",
+      "target": "de",
+      "lang": "es",
+      "lemma": "je",
+      "sense_key": "ever_at_any_time",
+      "sense_id": 8951,
+      "export_sense_id": 35289,
+      "pos": "adverb",
+      "cefr": "B1",
+      "gloss": "at any time, in questions or negative statements",
+      "source_definition": "zu irgendeinem Zeitpunkt, vor allem in Fragen und Verneinungen",
+      "source_example": "Hast du je so etwas Schönes gesehen?",
+      "translations": [
+        "alguna vez",
+        "jamás"
+      ],
+      "out": {
+        "definition": "en algún momento, sobre todo en preguntas o frases negativas",
+        "example": "¿Has alguna vez visitado la costa en invierno?",
+        "form_used": "alguna vez"
+      },
+      "masked": "¿Has ____ visitado la costa en invierno?",
+      "highlights": "5-15",
+      "source_fingerprint": "212fd8b879f51542",
+      "other_senses": [
+        "per_each — for each unit, as in prices or quantities"
+      ]
+    },
+    "decision": {
+      "index": 368,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Meaning is clear, but the adverb interrupts the normal auxiliary-participle sequence. Prefer the ordinary Spanish order.",
+      "proposal": {
+        "example": "¿Has visitado alguna vez la costa en invierno?"
+      }
+    }
+  },
+  {
+    "record": "de/zu:marker_before_infinitive#en",
+    "index": 463,
+    "original": {
+      "index": 463,
+      "record": "de/zu:marker_before_infinitive#en",
+      "target": "de",
+      "lang": "en",
+      "lemma": "zu",
+      "sense_key": "marker_before_infinitive",
+      "sense_id": 12539,
+      "export_sense_id": 68341,
+      "pos": "particle",
+      "cefr": "A2",
+      "gloss": "marker used before an infinitive",
+      "source_definition": "kennzeichnet die Grundform eines Verbs in bestimmten Satzkonstruktionen",
+      "source_example": "Sie versucht, jeden Morgen früher zu kommen.",
+      "translations": [
+        "infinitive marker"
+      ],
+      "out": {
+        "definition": "a small word placed before a verb's base form in some constructions",
+        "example": "The infinitive marker comes before the main verb.",
+        "form_used": "infinitive marker"
+      },
+      "masked": "The ____ comes before the main verb.",
+      "highlights": "4-21",
+      "source_fingerprint": "f40f5ccb1aa65416",
+      "other_senses": [
+        "too_excessively — more than is wanted or needed; excessively",
+        "towards_direction — in the direction of; toward a place or person",
+        "closed_shut — in a closed state, as of a door or shop"
+      ]
+    },
+    "decision": {
+      "index": 463,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "counterpart",
+      "note": "The English equivalent is a metalinguistic label (infinitive marker), not the English infinitive marker to. Example describes the label instead of demonstrating the equivalent.",
+      "translations_proposal": [
+        "to"
+      ],
+      "proposal": {
+        "example": "She hopes to arrive before the rain starts.",
+        "form_used": "to"
+      }
+    }
+  },
+  {
+    "record": "de/zweifach:double_twofold#tr",
+    "index": 468,
+    "original": {
+      "index": 468,
+      "record": "de/zweifach:double_twofold#tr",
+      "target": "de",
+      "lang": "tr",
+      "lemma": "zweifach",
+      "sense_key": "double_twofold",
+      "sense_id": 11669,
+      "export_sense_id": 38120,
+      "pos": "adjective",
+      "cefr": "B2",
+      "gloss": "consisting of two parts or happening twice",
+      "source_definition": "in doppelter Zahl vorhanden oder wiederholt geschehen",
+      "source_example": "Wir benötigen den Vertrag zweifach, für Käufer und Verkäufer.",
+      "translations": [
+        "çift",
+        "iki kat",
+        "iki kez"
+      ],
+      "out": {
+        "definition": "iki parçadan oluşan ya da iki kez gerçekleşen",
+        "example": "Bu odada çift kişilik yatak var.",
+        "form_used": "çift"
+      },
+      "masked": "Bu odada ____ kişilik yatak var.",
+      "highlights": "9-13",
+      "source_fingerprint": "6625b5dfcad0aa6a",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 468,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "example_sense",
+      "note": "German source means two copies/twofold or twice. Çift kişilik yatak describes a bed for two people, not duplication or a twofold event.",
+      "proposal": {
+        "example": "Sözleşmeyi iki kez yazdırıp taraflara birer kopya verdik.",
+        "form_used": "iki kez"
+      }
+    }
+  },
+  {
+    "record": "en/agreement:state_having_same#tr",
+    "index": 487,
+    "original": {
+      "index": 487,
+      "record": "en/agreement:state_having_same#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "agreement",
+      "sense_key": "state_having_same",
+      "sense_id": 13875,
+      "export_sense_id": 64325,
+      "pos": "noun",
+      "cefr": "B1",
+      "gloss": "the state of having the same opinion",
+      "source_definition": "a situation in which people share the same view",
+      "source_example": "The committee expressed agreement with her view of the problem.",
+      "translations": [
+        "fikir birliği",
+        "hemfikirlik",
+        "aynı fikirde olma",
+        "görüş birliği"
+      ],
+      "out": {
+        "definition": "birden fazla kişinin aynı görüşü paylaşması durumu",
+        "example": "Komite, sorun hakkındaki görüşüyle fikir birliği içinde olduğunu belirtti.",
+        "form_used": "fikir birliği"
+      },
+      "masked": "Komite, sorun hakkındaki görüşüyle ____ içinde olduğunu belirtti.",
+      "highlights": "35-48",
+      "source_fingerprint": "ed4af5ca611489e7",
+      "other_senses": [
+        "arrangement — an arrangement or decision that people accept together",
+        "grammatical_agreement — in grammar, words changing form to match each other"
+      ]
+    },
+    "decision": {
+      "index": 487,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "clarity",
+      "note": "Definition is correct. Example leaves the holder of görüşü unstated and can read like the committee agrees with itself; make participants explicit.",
+      "proposal": {
+        "example": "Komite üyeleri sorunun çözümü konusunda fikir birliğine vardı.",
+        "form_used": "fikir birliğine"
+      }
+    }
+  },
+  {
+    "record": "en/conveniently:in_a_useful_way#tr",
+    "index": 596,
+    "original": {
+      "index": 596,
+      "record": "en/conveniently:in_a_useful_way#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "conveniently",
+      "sense_key": "in_a_useful_way",
+      "sense_id": 2257,
+      "export_sense_id": 3090,
+      "pos": "adverb",
+      "cefr": "B2",
+      "gloss": "in a way that makes something easy or suits a purpose",
+      "source_definition": "in a way that makes something easy to do",
+      "source_example": "The hotel is conveniently located near the train station.",
+      "translations": [
+        "elverişli bir şekilde",
+        "uygun bir şekilde"
+      ],
+      "out": {
+        "definition": "bir işi kolaylaştıracak ya da amaca uyacak biçimde",
+        "example": "Otel, tren istasyonunun yakınında elverişli bir şekilde yer alıyor.",
+        "form_used": "elverişli bir şekilde"
+      },
+      "masked": "Otel, tren istasyonunun yakınında ____ yer alıyor.",
+      "highlights": "34-55",
+      "source_fingerprint": "5698d04acac7c577",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 596,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "The meaning is understandable, but elverişli bir şekilde yer alıyor is a literal and awkward Turkish collocation.",
+      "proposal": {
+        "example": "Belgeler erişime uygun bir şekilde düzenlenmişti.",
+        "form_used": "uygun bir şekilde"
+      }
+    }
+  },
+  {
+    "record": "en/custody:legal_custody#tr",
+    "index": 619,
+    "original": {
+      "index": 619,
+      "record": "en/custody:legal_custody#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "custody",
+      "sense_key": "legal_custody",
+      "sense_id": 12191,
+      "export_sense_id": 12143,
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "legal responsibility for caring for a child or keeping something safe",
+      "source_definition": "legal responsibility for looking after a child or protecting valuable items",
+      "source_example": "After the divorce, they agreed to share custody of their daughter.",
+      "translations": [
+        "velayet"
+      ],
+      "out": {
+        "definition": "çocuğun bakımından veya değerli eşyaların korunmasından hukuken sorumlu olma",
+        "example": "Boşanmadan sonra kızlarının velayetini paylaşmaya karar verdiler.",
+        "form_used": "velayetini"
+      },
+      "masked": "Boşanmadan sonra kızlarının ____ paylaşmaya karar verdiler.",
+      "highlights": "28-38",
+      "source_fingerprint": "c82593440bf46bfb",
+      "other_senses": [
+        "police_detention — the state of being held by the police or in prison"
+      ]
+    },
+    "decision": {
+      "index": 619,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "definition_scope",
+      "note": "English custody can cover safekeeping property, but the sole Turkish equivalent velayet denotes parental authority/care of a child. The native definition wrongly extends velayet to safekeeping valuables. Example itself is correct.",
+      "proposal": {
+        "definition": "çocuğun bakımı ve korunmasından hukuken sorumlu olma hakkı"
+      }
+    }
+  },
+  {
+    "record": "en/favorite:preferred#tr",
+    "index": 680,
+    "original": {
+      "index": 680,
+      "record": "en/favorite:preferred#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "favorite",
+      "sense_key": "preferred",
+      "sense_id": 3896,
+      "export_sense_id": 4585,
+      "pos": "adjective",
+      "cefr": "A1",
+      "gloss": "liked more than others",
+      "source_definition": "liked more than all others",
+      "source_example": "Blue is my favorite color for a shirt.",
+      "translations": [
+        "en sevilen",
+        "favori",
+        "gözde"
+      ],
+      "out": {
+        "definition": "bütün seçenekler arasında en çok beğenilen",
+        "example": "Mavi benim en sevilen gömlek rengim.",
+        "form_used": "en sevilen"
+      },
+      "masked": "Mavi benim ____ gömlek rengim.",
+      "highlights": "11-21",
+      "source_fingerprint": "05b99655680fb26a",
+      "other_senses": [
+        "preferred_thing — the person or thing you like best",
+        "competitor_considered_most — a competitor considered most likely to win"
+      ]
+    },
+    "decision": {
+      "index": 680,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Definition is correct; benim en sevilen gömlek rengim uses an unnatural passive instead of personal preference.",
+      "proposal": {
+        "example": "Mavi benim favori gömlek rengim.",
+        "form_used": "favori"
+      }
+    }
+  },
+  {
+    "record": "en/found:establish_organization#tr",
+    "index": 692,
+    "original": {
+      "index": 692,
+      "record": "en/found:establish_organization#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "found",
+      "sense_key": "establish_organization",
+      "sense_id": 4224,
+      "export_sense_id": 4879,
+      "pos": "verb",
+      "cefr": "B2",
+      "gloss": "to start an organization, company, or institution",
+      "source_definition": "to start an organization, company, or institution",
+      "source_example": "They decided to found a new charity to help local families.",
+      "translations": [
+        "kurmak",
+        "tesis etmek",
+        "oluşturmak"
+      ],
+      "out": {
+        "definition": "bir kuruluşu, şirketi veya kurumu başlatmak",
+        "example": "Mahalle sakinleri ailelere yardım etmek için bir dernek kurdu.",
+        "form_used": "kurdu"
+      },
+      "masked": "Mahalle sakinleri ailelere yardım etmek için bir dernek ____.",
+      "highlights": "56-61",
+      "source_fingerprint": "1f249f41da9c784b",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 692,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "answer_root",
+      "note": "Meaning and example are correct. The native definition uses kuruluşu, a derivative of the primary answer kurmak; current deterministic check flags answer-family leakage.",
+      "proposal": {
+        "definition": "bir şirketin veya derneğin faaliyete başlamasını sağlamak"
+      }
+    }
+  },
+  {
+    "record": "en/garage:repair_shop#es",
+    "index": 701,
+    "original": {
+      "index": 701,
+      "record": "en/garage:repair_shop#es",
+      "target": "en",
+      "lang": "es",
+      "lemma": "garage",
+      "sense_key": "repair_shop",
+      "sense_id": 4351,
+      "export_sense_id": 5003,
+      "pos": "noun",
+      "cefr": "A2",
+      "gloss": "a place where cars are repaired or sold",
+      "source_definition": "a place where workers fix cars or sell them",
+      "source_example": "We took the car to the garage after the engine stopped.",
+      "translations": [
+        "taller",
+        "taller mecánico"
+      ],
+      "out": {
+        "definition": "lugar donde se reparan o venden automóviles",
+        "example": "Llevamos el coche al taller cuando falló el motor.",
+        "form_used": "taller"
+      },
+      "masked": "Llevamos el coche al ____ cuando falló el motor.",
+      "highlights": "21-27",
+      "source_fingerprint": "2678acae3c904669",
+      "other_senses": [
+        "building_for_cars — a building where you keep a car"
+      ]
+    },
+    "decision": {
+      "index": 701,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_scope",
+      "note": "Repair-shop example is correct. Spanish taller denotes repair/workshop premises; the definition imports the broader English garage vehicle-sales use.",
+      "proposal": {
+        "definition": "lugar donde se reparan automóviles"
+      }
+    }
+  },
+  {
+    "record": "en/jealous:envious#tr",
+    "index": 750,
+    "original": {
+      "index": 750,
+      "record": "en/jealous:envious#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "jealous",
+      "sense_key": "envious",
+      "sense_id": 5543,
+      "export_sense_id": 6044,
+      "pos": "adjective",
+      "cefr": "B1",
+      "gloss": "unhappy because someone has something you want",
+      "source_definition": "unhappy because another person has something you want",
+      "source_example": "She felt jealous when her brother got a new bike.",
+      "translations": [
+        "kıskanç"
+      ],
+      "out": {
+        "definition": "başkasının sahip olduğu şeyi istediği için mutsuz olan",
+        "example": "Kardeşinin yeni bisikletini görünce kıskanç oldu.",
+        "form_used": "kıskanç"
+      },
+      "masked": "Kardeşinin yeni bisikletini görünce ____ oldu.",
+      "highlights": "36-43",
+      "source_fingerprint": "35a2319842b06739",
+      "other_senses": [
+        "unhappy_because_you — unhappy because someone you love shows interest in another person"
+      ]
+    },
+    "decision": {
+      "index": 750,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "The envy meaning is correct; kıskanç oldu is a stiff way to describe becoming jealous in this context.",
+      "proposal": {
+        "example": "Kıskanç çocuk kardeşinin yeni bisikletine bakıyordu.",
+        "form_used": "Kıskanç"
+      }
+    }
+  },
+  {
+    "record": "en/mile:distance_unit#de",
+    "index": 789,
+    "original": {
+      "index": 789,
+      "record": "en/mile:distance_unit#de",
+      "target": "en",
+      "lang": "de",
+      "lemma": "mile",
+      "sense_key": "distance_unit",
+      "sense_id": 6338,
+      "export_sense_id": 6759,
+      "pos": "noun",
+      "cefr": "B1",
+      "gloss": "a unit of distance equal to about 1.6 kilometres",
+      "source_definition": "a unit of distance equal to about 1.6 kilometers",
+      "source_example": "The nearest town is ten miles away from our farm.",
+      "translations": [
+        "Meile"
+      ],
+      "out": {
+        "definition": "Längeneinheit, die ungefähr 1,6 Kilometer entspricht",
+        "example": "Die nächste Stadt ist zehn Meilen von unserem Bauernhof entfernt.",
+        "form_used": "Meilen"
+      },
+      "masked": "Die nächste Stadt ist zehn ____ von unserem Bauernhof entfernt.",
+      "highlights": "27-33",
+      "source_fingerprint": "23860e8db9268336",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 789,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "grammar",
+      "note": "Correct distance and meaning; entsprechen requires dative plural Kilometern.",
+      "proposal": {
+        "definition": "Längeneinheit, die ungefähr 1,6 Kilometern entspricht"
+      }
+    }
+  },
+  {
+    "record": "en/relaxing:restful#tr",
+    "index": 896,
+    "original": {
+      "index": 896,
+      "record": "en/relaxing:restful#tr",
+      "target": "en",
+      "lang": "tr",
+      "lemma": "relaxing",
+      "sense_key": "restful",
+      "sense_id": 8375,
+      "export_sense_id": 848,
+      "pos": "adjective",
+      "cefr": "B1",
+      "gloss": "pleasant and restful, not busy or stressful",
+      "source_definition": "pleasant, with little activity and no need to hurry or work",
+      "source_example": "We spent a relaxing afternoon reading by the lake.",
+      "translations": [
+        "dinlendirici",
+        "rahatlatıcı"
+      ],
+      "out": {
+        "definition": "az etkinlik içeren, acele veya iş gerektirmeyen hoş",
+        "example": "Göl kenarında kitap okuyarak dinlendirici bir öğleden sonra geçirdik.",
+        "form_used": "dinlendirici"
+      },
+      "masked": "Göl kenarında kitap okuyarak ____ bir öğleden sonra geçirdik.",
+      "highlights": "29-41",
+      "source_fingerprint": "94cc022a610c4d51",
+      "other_senses": [
+        "calming — making you feel calm and less worried"
+      ]
+    },
+    "decision": {
+      "index": 896,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Meaning and example are correct; the Turkish definition ends awkwardly with the bare adjective hoş.",
+      "proposal": {
+        "definition": "hoş ve dinlenmeye elverişli, yoğun iş veya stres gerektirmeyen"
+      }
+    }
+  },
+  {
+    "record": "es/amerindio:native_american#tr",
+    "index": 1082,
+    "original": {
+      "index": 1082,
+      "record": "es/amerindio:native_american#tr",
+      "target": "es",
+      "lang": "tr",
+      "lemma": "amerindio",
+      "sense_key": "native_american",
+      "sense_id": 859,
+      "export_sense_id": 39155,
+      "pos": "adjective",
+      "cefr": "C1",
+      "gloss": "relating to the indigenous peoples of the Americas",
+      "source_definition": "perteneciente a los pueblos indígenas del continente situado entre los océanos Atlántico y Pacífico",
+      "source_example": "El museo muestra arte amerindio de los mayas y aztecas.",
+      "translations": [
+        "Amerika yerlisi"
+      ],
+      "out": {
+        "definition": "avrupa'dan önce kıtalarda yaşayan yerli halklarla ilgili olan",
+        "example": "Amerika yerlisi sanatçıların eserleri müzede sergileniyor.",
+        "form_used": "Amerika yerlisi"
+      },
+      "masked": "____ sanatçıların eserleri müzede sergileniyor.",
+      "highlights": "0-15",
+      "source_fingerprint": "36677ed00b3473ea",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 1082,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "definition_meaning",
+      "note": "Avrupa’dan önce kıtalarda yaşayan is incomplete and literally means before Europe. It omits Europeans’ arrival and does not clearly identify the indigenous peoples of the Americas. The example itself is correct.",
+      "proposal": {
+        "definition": "Atlas Okyanusu'nun batısındaki kıtaların ilk halklarıyla ve onların soyundan gelenlerle ilgili"
+      }
+    }
+  },
+  {
+    "record": "es/hindú:india_related#de",
+    "index": 1340,
+    "original": {
+      "index": 1340,
+      "record": "es/hindú:india_related#de",
+      "target": "es",
+      "lang": "de",
+      "lemma": "hindú",
+      "sense_key": "india_related",
+      "sense_id": 6787,
+      "export_sense_id": 45078,
+      "pos": "adjective",
+      "cefr": "B2",
+      "gloss": "relating to India, its people, or culture",
+      "source_definition": "que tiene que ver con la India, su gente o su cultura",
+      "source_example": "La comida hindú usa muchas especias y verduras.",
+      "translations": [
+        "indisch"
+      ],
+      "out": {
+        "definition": "das Land, seine Bevölkerung oder Kultur betreffend",
+        "example": "Im Restaurant probierten wir würzige indische Gerichte.",
+        "form_used": "indische"
+      },
+      "masked": "Im Restaurant probierten wir würzige ____ Gerichte.",
+      "highlights": "37-45",
+      "source_fingerprint": "c6efd50e845b4bf9",
+      "other_senses": [
+        "hindu_related — relating to Hinduism or its followers"
+      ]
+    },
+    "decision": {
+      "index": 1340,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_specificity",
+      "note": "Indian-food example is correct, but das Land does not identify which country the definition refers to.",
+      "proposal": {
+        "definition": "den südasiatischen Staat mit der Hauptstadt Neu-Delhi, seine Bevölkerung oder Kultur betreffend"
+      }
+    }
+  },
+  {
+    "record": "es/paraguayo:from_paraguay#fr",
+    "index": 1428,
+    "original": {
+      "index": 1428,
+      "record": "es/paraguayo:from_paraguay#fr",
+      "target": "es",
+      "lang": "fr",
+      "lemma": "paraguayo",
+      "sense_key": "from_paraguay",
+      "sense_id": 9367,
+      "export_sense_id": 47720,
+      "pos": "adjective",
+      "cefr": "B2",
+      "gloss": "relating to Paraguay or its people",
+      "source_definition": "que pertenece al país sudamericano cuya capital es Asunción",
+      "source_example": "La selección paraguaya jugó en Asunción ante miles de aficionados.",
+      "translations": [
+        "paraguayen"
+      ],
+      "out": {
+        "definition": "relatif à ce pays d’Amérique du Sud ou à ses habitants",
+        "example": "La cuisine paraguayenne est appréciée dans toute la région.",
+        "form_used": "paraguayenne"
+      },
+      "masked": "La cuisine ____ est appréciée dans toute la région.",
+      "highlights": "11-23",
+      "source_fingerprint": "7d57399275dbbd42",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 1428,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_specificity",
+      "note": "Example and equivalent are correct. Ce pays does not identify Paraguay; add the capital or another clear identifier.",
+      "proposal": {
+        "definition": "relatif au pays sud-américain dont Asuncion est la capitale, ou à ses habitants"
+      }
+    }
+  },
+  {
+    "record": "es/reparación:fixing_repair#fr",
+    "index": 1501,
+    "original": {
+      "index": 1501,
+      "record": "es/reparación:fixing_repair#fr",
+      "target": "es",
+      "lang": "fr",
+      "lemma": "reparación",
+      "sense_key": "fixing_repair",
+      "sense_id": 11036,
+      "export_sense_id": 49374,
+      "pos": "noun",
+      "cefr": "A2",
+      "gloss": "the act of mending or fixing something that is broken",
+      "source_definition": "acción de arreglar algo que está roto o no funciona",
+      "source_example": "El técnico vino a casa para la reparación de la lavadora.",
+      "translations": [
+        "réparation"
+      ],
+      "out": {
+        "definition": "action de remettre en état un objet cassé ou qui ne fonctionne plus",
+        "example": "Le technicien est venu réparer la machine à laver.",
+        "form_used": "réparer"
+      },
+      "masked": "Le technicien est venu ____ la machine à laver.",
+      "highlights": "23-30",
+      "source_fingerprint": "9dd0e687bdaf4ca6",
+      "other_senses": [
+        "compensation_redress — compensation for harm, loss, or injustice"
+      ]
+    },
+    "decision": {
+      "index": 1501,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "example_form",
+      "note": "Target reparación and French equivalent réparation are nouns, but the example and blank use the infinitive réparer. Same topic, wrong grammatical answer form; it is a derivation, not an inflection.",
+      "proposal": {
+        "example": "Le technicien a terminé la réparation de la machine.",
+        "form_used": "réparation"
+      }
+    }
+  },
+  {
+    "record": "es/árabe:relating_arab_peoples#en",
+    "index": 1589,
+    "original": {
+      "index": 1589,
+      "record": "es/árabe:relating_arab_peoples#en",
+      "target": "es",
+      "lang": "en",
+      "lemma": "árabe",
+      "sense_key": "relating_arab_peoples",
+      "sense_id": 14196,
+      "export_sense_id": 67260,
+      "pos": "adjective",
+      "cefr": "A2",
+      "gloss": "relating to Arab peoples, their culture, or their language",
+      "source_definition": "relacionado con pueblos, culturas y lenguas de Oriente Medio y el norte de África",
+      "source_example": "En el museo escuchamos música árabe durante una hora.",
+      "translations": [
+        "Arab",
+        "Arabic"
+      ],
+      "out": {
+        "definition": "connected with a people, its culture, or its language",
+        "example": "We listened to Arab music at the museum.",
+        "form_used": "Arab"
+      },
+      "masked": "We listened to ____ music at the museum.",
+      "highlights": "15-19",
+      "source_fingerprint": "93683cd0b1e5c442",
+      "other_senses": [
+        "arab_person — a person from an Arab country or of Arab origin",
+        "arabic_language — the Arabic language"
+      ]
+    },
+    "decision": {
+      "index": 1589,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_specificity",
+      "note": "Arab music example is correct; a people gives no indication which people are meant.",
+      "proposal": {
+        "definition": "connected with the peoples traditionally speaking the language of the Quran"
+      }
+    }
+  },
+  {
+    "record": "fr/celtique:celtic_related#es",
+    "index": 1667,
+    "original": {
+      "index": 1667,
+      "record": "fr/celtique:celtic_related#es",
+      "target": "fr",
+      "lang": "es",
+      "lemma": "celtique",
+      "sense_key": "celtic_related",
+      "sense_id": 2027,
+      "export_sense_id": 53584,
+      "pos": "adjective",
+      "cefr": "C1",
+      "gloss": "relating to the Celts, their languages or culture",
+      "source_definition": "qui concerne des peuples anciens d'Europe et leurs langues ou traditions",
+      "source_example": "Elle a choisi un motif celtique pour la couverture de son livre.",
+      "translations": [
+        "celta",
+        "céltico"
+      ],
+      "out": {
+        "definition": "relativo a los antiguos pueblos de Europa, sus lenguas o tradiciones",
+        "example": "Eligió un diseño celta para la portada del libro.",
+        "form_used": "celta"
+      },
+      "masked": "Eligió un diseño ____ para la portada del libro.",
+      "highlights": "17-22",
+      "source_fingerprint": "8d066452528e50c0",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 1667,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "definition_specificity",
+      "note": "Example and equivalent identify the Celts correctly, but the definition only says ancient peoples of Europe and does not distinguish the intended peoples.",
+      "proposal": {
+        "definition": "relativo a pueblos históricos de Europa vinculados a lenguas como el irlandés y el galés"
+      }
+    }
+  },
+  {
+    "record": "fr/geler:freeze_weather#de",
+    "index": 1800,
+    "original": {
+      "index": 1800,
+      "record": "fr/geler:freeze_weather#de",
+      "target": "fr",
+      "lang": "de",
+      "lemma": "geler",
+      "sense_key": "freeze_weather",
+      "sense_id": 5342,
+      "export_sense_id": 56919,
+      "pos": "verb",
+      "cefr": "B1",
+      "gloss": "to be cold enough for water to turn to ice",
+      "source_definition": "faire si froid que l'eau devient de la glace",
+      "source_example": "Il a gelé cette nuit et le lac est tout blanc.",
+      "translations": [
+        "frieren"
+      ],
+      "out": {
+        "definition": "bei Temperaturen unter null Grad herrschen",
+        "example": "Heute Nacht könnte es frieren; deck die Pflanzen ab.",
+        "form_used": "frieren"
+      },
+      "masked": "Heute Nacht könnte es ____; deck die Pflanzen ab.",
+      "highlights": "22-29",
+      "source_fingerprint": "7e4e0a751f6f4015",
+      "other_senses": [
+        "turn_ice_make — to turn into ice or make something turn into ice"
+      ]
+    },
+    "decision": {
+      "index": 1800,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "grammar",
+      "note": "Example correctly illustrates freezing weather. Bei Temperaturen unter null Grad herrschen is an incomplete German definition phrase.",
+      "proposal": {
+        "definition": "Temperaturen unter null Grad Celsius aufweisen"
+      }
+    }
+  },
+  {
+    "record": "fr/grillé:burnt_out#es",
+    "index": 1806,
+    "original": {
+      "index": 1806,
+      "record": "fr/grillé:burnt_out#es",
+      "target": "fr",
+      "lang": "es",
+      "lemma": "grillé",
+      "sense_key": "burnt_out",
+      "sense_id": 5519,
+      "export_sense_id": 57075,
+      "pos": "adjective",
+      "cefr": "B2",
+      "gloss": "damaged by excessive heat or use and no longer working",
+      "source_definition": "qui ne fonctionne plus à cause d'une chaleur ou d'un usage excessif",
+      "source_example": "Après la surchauffe, le moteur de la machine est complètement grillé.",
+      "translations": [
+        "quemado",
+        "fundido"
+      ],
+      "out": {
+        "definition": "dañado por demasiado calor o uso y que ya no funciona",
+        "example": "El motor se quemó por el exceso de calor.",
+        "form_used": "quemó"
+      },
+      "masked": "El motor se ____ por el exceso de calor.",
+      "highlights": "12-17",
+      "source_fingerprint": "dc2e3a3906b38575",
+      "other_senses": [
+        "toasted_grilled — cooked or browned by direct dry heat"
+      ]
+    },
+    "decision": {
+      "index": 1806,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "example_form",
+      "note": "French grillé and Spanish quemado describe the burnt-out state. The native example instead blanks the finite event verb quemó; this is not the adjective being taught.",
+      "proposal": {
+        "example": "El motor quedó quemado por el exceso de calor.",
+        "form_used": "quemado"
+      }
+    }
+  },
+  {
+    "record": "fr/indirect:not_direct_route#tr",
+    "index": 1830,
+    "original": {
+      "index": 1830,
+      "record": "fr/indirect:not_direct_route#tr",
+      "target": "fr",
+      "lang": "tr",
+      "lemma": "indirect",
+      "sense_key": "not_direct_route",
+      "sense_id": 6007,
+      "export_sense_id": 57618,
+      "pos": "adjective",
+      "cefr": "B1",
+      "gloss": "not going straight; taking a longer or roundabout way",
+      "source_definition": "qui passe par un détour au lieu d’aller tout droit",
+      "source_example": "Nous avons pris un chemin indirect pour éviter les travaux.",
+      "translations": [
+        "dolambaçlı",
+        "dolaylı"
+      ],
+      "out": {
+        "definition": "en kısa ya da düz yolu izlemeyip daha uzun bir yol kullanmak",
+        "example": "Yol çalışmalarından kaçınmak için dolambaçlı bir yol izledik.",
+        "form_used": "dolambaçlı"
+      },
+      "masked": "Yol çalışmalarından kaçınmak için ____ bir yol izledik.",
+      "highlights": "34-44",
+      "source_fingerprint": "a2cac3f7f7d060bc",
+      "other_senses": [
+        "not_straightforward — not direct or open in manner; hinted rather than stated",
+        "involving_intermediary_rather — involving an intermediary rather than direct contact"
+      ]
+    },
+    "decision": {
+      "index": 1830,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "grammar",
+      "note": "The adjective is defined with a Turkish infinitive rather than an adjectival phrase; example and meaning are otherwise correct.",
+      "proposal": {
+        "definition": "en kısa ya da düz yolu izlemeyen, daha uzun bir yol kullanan"
+      }
+    }
+  },
+  {
+    "record": "fr/paresseux:sloth_animal#de",
+    "index": 1910,
+    "original": {
+      "index": 1910,
+      "record": "fr/paresseux:sloth_animal#de",
+      "target": "fr",
+      "lang": "de",
+      "lemma": "paresseux",
+      "sense_key": "sloth_animal",
+      "sense_id": 8064,
+      "export_sense_id": 59650,
+      "pos": "noun",
+      "cefr": "B1",
+      "gloss": "a slow tree-dwelling animal of Central and South America",
+      "source_definition": "animal lent d’Amérique centrale et du Sud qui vit dans les arbres",
+      "source_example": "Le paresseux se déplace très lentement, suspendu aux branches.",
+      "translations": [
+        "Faultier"
+      ],
+      "out": {
+        "definition": "ein langsam bewegendes Säugetier, das in Bäumen Mittel- und Südamerikas lebt",
+        "example": "Das Faultier hing ruhig an einem Ast.",
+        "form_used": "Faultier"
+      },
+      "masked": "Das ____ hing ruhig an einem Ast.",
+      "highlights": "4-12",
+      "source_fingerprint": "01b696b744de1a2d",
+      "other_senses": [
+        "lazy_person — not wanting to work or make an effort"
+      ]
+    },
+    "decision": {
+      "index": 1910,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "grammar",
+      "note": "The sloth meaning and example are correct. The German participial definition lacks reflexive sich: sich langsam bewegendes Säugetier.",
+      "proposal": {
+        "definition": "ein sich langsam bewegendes Säugetier, das in Bäumen Mittel- und Südamerikas lebt"
+      }
+    }
+  },
+  {
+    "record": "tr/enstrümantal:music_instrumental#en",
+    "index": 2246,
+    "original": {
+      "index": 2246,
+      "record": "tr/enstrümantal:music_instrumental#en",
+      "target": "tr",
+      "lang": "en",
+      "lemma": "enstrümantal",
+      "sense_key": "music_instrumental",
+      "sense_id": 3170,
+      "export_sense_id": 17009,
+      "pos": "adjective",
+      "cefr": "B2",
+      "gloss": "music performed by instruments only, without singing",
+      "source_definition": "şarkı söylemeden, yalnızca çalgılarla yapılan",
+      "source_example": "Yemek boyunca enstrümantal müzik dinledik.",
+      "translations": [
+        "instrumental"
+      ],
+      "out": {
+        "definition": "music without singing, made only by playing strings, keys, or percussion",
+        "example": "We listened to instrumental music during dinner.",
+        "form_used": "instrumental"
+      },
+      "masked": "We listened to ____ music during dinner.",
+      "highlights": "15-27",
+      "source_fingerprint": "0cd2b5b568c6ef81",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 2246,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "definition_scope",
+      "note": "The definition limits instrumental music to strings, keys or percussion and excludes wind instruments. Instrumental means without singing, not a restricted set of instrument families.",
+      "proposal": {
+        "definition": "describing music performed without singing or other vocal parts"
+      }
+    }
+  },
+  {
+    "record": "tr/haftalık:weekly_wages#de",
+    "index": 2290,
+    "original": {
+      "index": 2290,
+      "record": "tr/haftalık:weekly_wages#de",
+      "target": "tr",
+      "lang": "de",
+      "lemma": "haftalık",
+      "sense_key": "weekly_wages",
+      "sense_id": 4224,
+      "export_sense_id": 26527,
+      "pos": "noun",
+      "cefr": "B1",
+      "gloss": "money earned or paid for one week of work",
+      "source_definition": "yedi günlük çalışma karşılığında alınan ücret",
+      "source_example": "Her cuma haftalığımı alıp eve dönüyorum.",
+      "translations": [
+        "Wochenlohn",
+        "Wochengehalt"
+      ],
+      "out": {
+        "definition": "Geld, das man als Gegenleistung für sieben Arbeitstage erhält",
+        "example": "Sein Wochenlohn reicht kaum für die Miete.",
+        "form_used": "Wochenlohn"
+      },
+      "masked": "Sein ____ reicht kaum für die Miete.",
+      "highlights": "5-15",
+      "source_fingerprint": "b5032f7a34edc84b",
+      "other_senses": [
+        "weekly — happening or done once every week",
+        "weekly_publication — a newspaper or magazine published once a week",
+        "lasting_one_week — lasting one week"
+      ]
+    },
+    "decision": {
+      "index": 2290,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "definition_meaning",
+      "note": "Weekly pay does not require seven actual working days. Sieben Arbeitstage incorrectly turns a calendar period into a required amount of labor; source wording also deserves clarification.",
+      "proposal": {
+        "definition": "Geld, das jemand für die Arbeit in einem Zeitraum von sieben Tagen erhält"
+      },
+      "source_definition_proposal": "bir haftalık çalışma karşılığında alınan ücret"
+    }
+  },
+  {
+    "record": "tr/onun:of_that_person#fr",
+    "index": 2421,
+    "original": {
+      "index": 2421,
+      "record": "tr/onun:of_that_person#fr",
+      "target": "tr",
+      "lang": "fr",
+      "lemma": "onun",
+      "sense_key": "of_that_person",
+      "sense_id": 7845,
+      "export_sense_id": 21668,
+      "pos": "pronoun",
+      "cefr": "A1",
+      "gloss": "of him, of her, of it; genitive form of 'o'",
+      "source_definition": "sözü edilen kişiye ya da şeye ait olanı belirten söz",
+      "source_example": "Onun evi okula çok yakın.",
+      "translations": [
+        "de lui",
+        "d'elle"
+      ],
+      "out": {
+        "definition": "forme qui relie une personne ou une chose à quelqu'un déjà mentionné",
+        "example": "J'ai parlé de lui à mes amis hier.",
+        "form_used": "de lui"
+      },
+      "masked": "J'ai parlé ____ à mes amis hier.",
+      "highlights": "11-17",
+      "source_fingerprint": "3c4286bb79a9b71d",
+      "other_senses": [
+        "his_her_its — belonging to him, her, or it; possessive form of 'o'"
+      ]
+    },
+    "decision": {
+      "index": 2421,
+      "verdict": "error",
+      "severity": "moderate",
+      "category": "example_sense",
+      "note": "Source is possessive onun evi. J’ai parlé de lui means I talked about him and illustrates a topic complement, not the possessive/genitive relation. The French counterpart representation should be corrected with the native example.",
+      "translations_proposal": [
+        "son",
+        "sa",
+        "ses"
+      ],
+      "proposal": {
+        "definition": "déterminant indiquant que quelque chose appartient à une personne déjà mentionnée",
+        "example": "Sa maison est tout près de l’école.",
+        "form_used": "Sa"
+      }
+    }
+  },
+  {
+    "record": "tr/viyola:viola_instrument#es",
+    "index": 2544,
+    "original": {
+      "index": 2544,
+      "record": "tr/viyola:viola_instrument#es",
+      "target": "tr",
+      "lang": "es",
+      "lemma": "viyola",
+      "sense_key": "viola_instrument",
+      "sense_id": 10877,
+      "export_sense_id": 24715,
+      "pos": "noun",
+      "cefr": "C1",
+      "gloss": "a string instrument slightly larger than a violin",
+      "source_definition": "keman ailesinden, kemandan biraz büyük ve daha kalın sesli bir yaylı çalgı",
+      "source_example": "Viyola partisini çalarken alto anahtarını okumakta zorlandım.",
+      "translations": [
+        "viola"
+      ],
+      "out": {
+        "definition": "instrumento de cuerda frotada, más grande y grave que el instrumento sostenido bajo la barbilla",
+        "example": "Practicó la viola antes del ensayo de orquesta.",
+        "form_used": "la viola"
+      },
+      "masked": "Practicó ____ antes del ensayo de orquesta.",
+      "highlights": "9-17",
+      "source_fingerprint": "22d9b88d5be523b6",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 2544,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "clarity",
+      "note": "Viola meaning and example are correct. The unnamed comparison with the instrument held under the chin is ambiguous because a viola is held there too.",
+      "proposal": {
+        "definition": "instrumento de cuerda frotada, de tamaño intermedio y registro contralto"
+      }
+    }
+  },
+  {
+    "record": "tr/zurna:wind_instrument#es",
+    "index": 2568,
+    "original": {
+      "index": 2568,
+      "record": "tr/zurna:wind_instrument#es",
+      "target": "tr",
+      "lang": "es",
+      "lemma": "zurna",
+      "sense_key": "wind_instrument",
+      "sense_id": 11696,
+      "export_sense_id": 25519,
+      "pos": "noun",
+      "cefr": "B2",
+      "gloss": "a loud double-reed wind instrument played at weddings and festivals",
+      "source_definition": "düğünlerde ve şenliklerde çalınan, çift kamışlı, yüksek sesli bir üflemeli çalgı",
+      "source_example": "Düğünde zurna çalınınca herkes oynamaya başladı.",
+      "translations": [
+        "zurna"
+      ],
+      "out": {
+        "definition": "instrumento de viento fuerte, con doble lengüeta, usado en fiestas",
+        "example": "La zurna sonó durante toda la celebración de la boda.",
+        "form_used": "zurna"
+      },
+      "masked": "La ____ sonó durante toda la celebración de la boda.",
+      "highlights": "3-8",
+      "source_fingerprint": "2a7d076f632f7553",
+      "other_senses": []
+    },
+    "decision": {
+      "index": 2568,
+      "verdict": "minor",
+      "severity": "minor",
+      "category": "naturalness",
+      "note": "Instrumento de viento fuerte attaches fuerte awkwardly; it is the sound that is loud.",
+      "proposal": {
+        "definition": "instrumento de viento de sonido fuerte, con doble lengüeta, usado en fiestas"
+      }
+    }
+  }
+]

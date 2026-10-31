@@ -1,0 +1,22 @@
+{
+  "en/found:establish_organization#tr": {
+    "index": 692,
+    "verdict": "minor",
+    "severity": "minor",
+    "category": "answer_root",
+    "note": "Meaning and example are correct. The native definition uses kuruluşu, a derivative of the primary answer kurmak; current deterministic check flags answer-family leakage.",
+    "proposal": {
+      "definition": "bir şirketin veya derneğin faaliyete başlamasını sağlamak"
+    }
+  },
+  "es/amerindio:native_american#tr": {
+    "index": 1082,
+    "verdict": "error",
+    "severity": "moderate",
+    "category": "definition_meaning",
+    "note": "Avrupa’dan önce kıtalarda yaşayan is incomplete and literally means before Europe. It omits Europeans’ arrival and does not clearly identify the indigenous peoples of the Americas. The example itself is correct.",
+    "proposal": {
+      "definition": "Atlas Okyanusu'nun batısındaki kıtaların ilk halklarıyla ve onların soyundan gelenlerle ilgili"
+    }
+  }
+}
