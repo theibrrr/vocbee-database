@@ -1,0 +1,4 @@
+{
+ "312:es":[{"severity":"minor","type":"definition_specificity","note":"Religious-building tower visible from afar omits the bell/ringing feature, so it does not distinguish campanario from other towers. Add a simple function clue; the example is correct."}],
+ "343:en":[{"severity":"minor","type":"definition_naturalness","note":"A large, uncontrolled burning is less idiomatic as a learner definition than a large uncontrolled blaze. Meaning is understandable; stylistic improvement only."}]
+}

@@ -1,0 +1,67 @@
+{
+  "coverage_pairs": 2000,
+  "reviewed": 2000,
+  "directly_read_changed_pairs": 1972,
+  "identical_prior_pairs_reused": 28,
+  "blind_content_verdicts": {
+    "ok": 1973,
+    "minor": 22,
+    "needs_revision": 5
+  },
+  "final_verdicts": {
+    "ok": 1961,
+    "minor": 34,
+    "needs_revision": 5
+  },
+  "automatic_rejections": 15,
+  "model_flags": {
+    "ambiguous": 19,
+    "grammar": 2,
+    "quality_equivalent": 2,
+    "unverifiable": 1
+  },
+  "unmasked_examples": [
+    "de/zurückgehen:date_back#fr"
+  ],
+  "rendered_clozes": 1999,
+  "distinct_material_content_or_render_failures": 6,
+  "combined_queue_catches_content_or_render": 2,
+  "retry_pairs": 188,
+  "successful_calls": 59,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 59
+  },
+  "cost_usd": 0.06532211,
+  "preparation_tests_passed": 203,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_and_batches_identical": true,
+  "full_run_started": false,
+  "pipeline_import": false,
+  "flag_metrics": {
+    "actual_errors": 5,
+    "quality_flagged": 2,
+    "all_flagged": 24,
+    "quality_caught": 0,
+    "any_flag_caught": 0,
+    "auto_caught": 1,
+    "combined_queue_caught": 1,
+    "quality_recall": 0.0,
+    "quality_precision": 0.0,
+    "combined_review_queue": 39,
+    "missed_by_flags": [
+      "en/outgrow:become_too_big#tr",
+      "en/turtle:reptile#de",
+      "es/reescribir:rewrite_text#de",
+      "tr/soy:lineage_ancestry#es",
+      "tr/tasarruf etmek:economize#de"
+    ],
+    "missed_by_combined_queue": [
+      "en/outgrow:become_too_big#tr",
+      "en/turtle:reptile#de",
+      "tr/soy:lineage_ancestry#es",
+      "tr/tasarruf etmek:economize#de"
+    ]
+  }
+}

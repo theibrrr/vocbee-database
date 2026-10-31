@@ -1,0 +1,5 @@
+{
+ "411:es":[{"severity":"minor","type":"definition_precision","note":"Zona superior del cuerpo is broader than the head; describe the head specifically."}],
+ "411:fr":[{"severity":"minor","type":"definition_precision","note":"Partie supérieure du corps can include more than the head; specify the head without copying the whole answer."}],
+ "415:de":[{"severity":"minor","type":"form_used_metadata","note":"Fahrrad … fahren does not match fährt ... Fahrrad in the actual example. Meaning and sentence are correct."}]
+}

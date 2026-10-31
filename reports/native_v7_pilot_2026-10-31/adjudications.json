@@ -1,0 +1,3 @@
+[
+ {"record":"es/funcionar:work_operate#tr","verdict":"minor","issues":[{"severity":"minor","type":"definition_role_clarity","note":"Final audit: bir makine ya da sistemin görevini ... yerine getirmek has a grammatical possessive-object parse (performing a machine/system's task). It does not establish the subject of functioning clearly, but the intended machine-operation meaning remains understandable. Downgraded from definite grammar error to clarity note; original blinded label is preserved. This decision is independent of flag status."}]}
+]

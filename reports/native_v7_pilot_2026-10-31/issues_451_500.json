@@ -1,0 +1,5 @@
+{
+ "471:de":[{"severity":"error","type":"example_case_valency","note":"Nach ... wurde mir ganz benommen uses the dative construction of mir wurde schwindelig with benommen. Use wurde ich ganz benommen or fühlte ich mich ganz benommen. Duden/PONS examples use a nominative experiencer or sich fühlen."}],
+ "480:de":[{"severity":"minor","type":"definition_clarity","note":"Durch weniger Verschwendung Geld oder Ressourcen verwenden is strained and leaves the reduced-consumption relation unclear. Geld oder Ressourcen nicht unnötig verbrauchen is a clearer definition."}],
+ "483:de":[{"severity":"minor","type":"definition_overspecification","note":"Ein junger Offizier confuses junior rank with young age; low rank is correctly included. Remove junger; the example may of course describe a young lieutenant."}]
+}

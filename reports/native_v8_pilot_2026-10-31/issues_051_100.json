@@ -1,0 +1,4 @@
+{
+ "58:tr":[{"severity":"minor","type":"form_used_mismatch","note":"Example says hakkı tanır, but form_used gives hak tanır. Give the actual inflected phrase; semantic content is correct."}],
+ "62:tr":[{"severity":"minor","type":"form_used_mismatch","note":"Example has çalışmaya devam etmeli while form_used gives çalışmaya devam etmek. Correct the metadata to the actual modal form; sentence is natural."}]
+}

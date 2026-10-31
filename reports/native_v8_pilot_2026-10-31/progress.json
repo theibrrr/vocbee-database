@@ -1,0 +1,89 @@
+{
+  "status": "complete",
+  "created_at": "2026-10-31T08:26:21.918021+00:00",
+  "work": "native_work\\pilot_v8_2026-10-31",
+  "model": "luna",
+  "effort": "medium",
+  "tier": "flex",
+  "prompt": "v8",
+  "meaning_count": 500,
+  "native_pairs": 2000,
+  "reviewed": 2000,
+  "prompt_sha256": "599b5bcc899d345e19decff961d552da6b537a0be4cf8f41c45df2c70b6dd5f6",
+  "source_db_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58",
+  "input_sha256": "d8bf14b5ab5fe5d4ec17636b52fbf3d91709ae8c9ecf5cf9cd9ffa5adf996d2a",
+  "same_input_as_v7": true,
+  "baseline": "reports/native_v7_pilot_2026-10-31",
+  "comparison": "Paired development sample; prior findings not shown to model",
+  "tests_passed": 203,
+  "full_run_started": false,
+  "pipeline_import": false,
+  "session_id": null,
+  "estimated_usd_including_retry": 0.09,
+  "budget_guard_usd": 0.2,
+  "last_source_index": 500,
+  "coverage_pairs": 2000,
+  "directly_read_changed_pairs": 1972,
+  "identical_prior_pairs_reused": 28,
+  "blind_content_verdicts": {
+    "ok": 1973,
+    "minor": 22,
+    "needs_revision": 5
+  },
+  "final_verdicts": {
+    "ok": 1961,
+    "minor": 34,
+    "needs_revision": 5
+  },
+  "automatic_rejections": 15,
+  "model_flags": {
+    "ambiguous": 19,
+    "grammar": 2,
+    "quality_equivalent": 2,
+    "unverifiable": 1
+  },
+  "unmasked_examples": [
+    "de/zurückgehen:date_back#fr"
+  ],
+  "rendered_clozes": 1999,
+  "retry_pairs": 188,
+  "successful_calls": 59,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 59
+  },
+  "cost_usd": 0.06532211,
+  "preparation_tests_passed": 203,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_and_batches_identical": true,
+  "flag_metrics": {
+    "actual_errors": 5,
+    "quality_flagged": 2,
+    "all_flagged": 24,
+    "quality_caught": 0,
+    "any_flag_caught": 0,
+    "auto_caught": 1,
+    "combined_queue_caught": 1,
+    "quality_recall": 0.0,
+    "quality_precision": 0.0,
+    "combined_review_queue": 39,
+    "missed_by_flags": [
+      "en/outgrow:become_too_big#tr",
+      "en/turtle:reptile#de",
+      "es/reescribir:rewrite_text#de",
+      "tr/soy:lineage_ancestry#es",
+      "tr/tasarruf etmek:economize#de"
+    ],
+    "missed_by_combined_queue": [
+      "en/outgrow:become_too_big#tr",
+      "en/turtle:reptile#de",
+      "tr/soy:lineage_ancestry#es",
+      "tr/tasarruf etmek:economize#de"
+    ]
+  },
+  "completed_at": "2026-10-31T08:39:08.523620+00:00",
+  "report": "docs/findings/native_v8_pilot_2026-10-31.md",
+  "distinct_material_content_or_render_failures": 6,
+  "combined_queue_catches_content_or_render": 2
+}

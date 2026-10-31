@@ -1,0 +1,5 @@
+{
+ "165:tr":[{"severity":"minor","type":"definition_coordination_clarity","note":"Ciltteki sorunları yatıştırmak ya da korumak leaves the object of protecting unclear and seems to coordinate protecting the problems. Cildi yatıştırmak ya da korumak is clearer; ointment sense remains understandable."}],
+ "170:tr":[{"severity":"error","type":"unnatural_primary_and_example","note":"Çocuk eski montuna büyüyerek sığmadı still mechanically inserts the awkward stored primary büyüyerek sığmamak. Use a natural construction such as Çocuk büyüdüğü için eski montuna artık sığmıyor, with equivalent/frame review."}],
+ "195:de":[{"severity":"error","type":"definition_reflexive_grammar","note":"Langsam bewegendes Reptil lacks sich for moving itself. Use sich langsam bewegendes Reptil or a simpler langsames Reptil."}]
+}

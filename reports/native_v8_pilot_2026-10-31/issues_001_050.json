@@ -1,0 +1,4 @@
+{
+ "5:tr":[{"severity":"minor","type":"definition_role_clarity","note":"Bir topluluğun ... üyeliğini sona erdirmek is less clear than bir topluluktaki üyeliği sona erdirme; clarify whose membership ends. Intended withdrawal sense remains understandable."}],
+ "12:tr":[{"severity":"minor","type":"form_used_mismatch","note":"Example has Doğum günümde while form_used gives dictionary form Doğum günü. Use the actual inflected form; check rendered cloze separately."}]
+}

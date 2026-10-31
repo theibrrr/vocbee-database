@@ -1,0 +1,5 @@
+{
+ "269:en":[{"severity":"minor","type":"definition_colour_precision","note":"Soil/wood correctly indicate brown, but between red and yellow without a darkness qualifier can suggest orange. The simpler dark soil/wood description is clearer; not a major false-meaning verdict."}],
+ "290:tr":[{"severity":"error","type":"example_false_causal_claim","note":"Emniyet kemeri takmak kaza riskini azaltır confuses crash probability with injury risk. Replace kaza riskini with ciddi yaralanma riskini. Other native examples correctly refer to injury."}],
+ "294:tr":[{"severity":"minor","type":"definition_equivalent_scope","note":"İnsanları ya da eşyaları farklı yerlere koyma eylemi describes ayırma more directly than primary ayrılık. Explain being apart/relationship separation to align with the actual example. Broad source sense covers separation, so treated as a small scope note."}]
+}

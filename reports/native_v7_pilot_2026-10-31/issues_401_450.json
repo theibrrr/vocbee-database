@@ -1,0 +1,4 @@
+{
+ "405:en":[{"severity":"minor","type":"form_used_mismatch","note":"form_used sob ered up has a spurious space; the actual example says sobered up. Rendered cloze was checked and correctly hides sobered up, so this is metadata cleanup, not a broken sentence/clue."}],
+ "412:es":[{"severity":"minor","type":"definition_negation_clarity","note":"Que ya no existe o está presente has unclear scope of no and can be read as allowing presence. Que ya no se encuentra presente is clearer for eliminated. Example is correct."}]
+}

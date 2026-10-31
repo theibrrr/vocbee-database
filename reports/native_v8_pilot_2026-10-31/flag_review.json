@@ -1,0 +1,194 @@
+[
+  {
+    "record": "de/entlassen:release_from_care_or_custody#es",
+    "flag": "ambiguous",
+    "reason": "The listed alternative dar de alta is needed for a natural hospital-discharge example.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "El médico le ____ esta mañana."
+  },
+  {
+    "record": "de/untersuchen:examine_investigate#tr",
+    "flag": "ambiguous",
+    "reason": "The listed medical alternative muayene etmek expresses this sense more naturally.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Doktor dizimi yarın ____."
+  },
+  {
+    "record": "de/wirtschaftlich:profitable_efficient#tr",
+    "flag": "ambiguous",
+    "reason": "The listed alternative tasarruflu expresses the resource-saving sense more clearly than ekonomik.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Bu ____ araba şehir içinde az yakıt tüketiyor."
+  },
+  {
+    "record": "en/as:while_time#tr",
+    "flag": "grammar",
+    "reason": "The Turkish equivalent is a bound time suffix attached to a verb.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Eve ____ yağmur yağmaya başladı."
+  },
+  {
+    "record": "en/broad:general#de",
+    "flag": "ambiguous",
+    "reason": "The primary equivalent breit can suggest physical width; umfassend better conveys broad scope.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Der Kurs bietet einen ____ Überblick über die Weltgeschichte."
+  },
+  {
+    "record": "en/can:be_allowed_to#tr",
+    "flag": "unverifiable",
+    "reason": "",
+    "content_verdict": "ok",
+    "disposition": "Pipeline unverifiable status; output flag itself empty; valid bound permission suffix",
+    "masked": "Yemeğini bitirince masadan ____."
+  },
+  {
+    "record": "en/circumstance:situation_condition#tr",
+    "flag": "ambiguous",
+    "reason": "The primary equivalent is unnatural here, so the listed alternative is used.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Bu ____ altında pikniği iptal etmek zorunda kaldık."
+  },
+  {
+    "record": "en/elevation:raising_to_higher_level#de",
+    "flag": "ambiguous",
+    "reason": "The alternative is more natural than the primary for promotion in rank.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Die ____ des jungen Offiziers überraschte alle."
+  },
+  {
+    "record": "en/elevation:raising_to_higher_level#fr",
+    "flag": "ambiguous",
+    "reason": "The alternative is more natural than the primary for promotion in rank.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "La ____ du jeune officier a surpris tout le monde."
+  },
+  {
+    "record": "es/abstinencia:abstinence#tr",
+    "flag": "ambiguous",
+    "reason": "The alternative is more natural than the primary equivalent for avoiding alcohol.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Bir süre alkolden ____ kararı aldı."
+  },
+  {
+    "record": "es/dimisión:resignation_from_job#de",
+    "flag": "ambiguous",
+    "reason": "Kündigung is more natural than Rücktritt for leaving a job.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Nach zehn Jahren reichte sie ihre ____ ein."
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#tr",
+    "flag": "grammar",
+    "reason": "The Turkish counterpart is a grammatical construction rather than a standalone word.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Bugünün tüm ödevlerini ____ ____ beni rahatlattı."
+  },
+  {
+    "record": "es/procurador:legal_representative#fr",
+    "flag": "quality_equivalent",
+    "reason": "Avoué is an obsolete title in modern French for this court role.",
+    "content_verdict": "ok",
+    "disposition": "Counterpart metadata/usage concern worth checking; not one of the five independently found output errors",
+    "masked": "Dans ce roman historique, l’____ remet les pièces au tribunal."
+  },
+  {
+    "record": "fr/duquel:of_which_relative#tr",
+    "flag": "quality_equivalent",
+    "reason": "“Ki onun” is not a usual standalone equivalent for this relative construction in Turkish.",
+    "content_verdict": "ok",
+    "disposition": "Counterpart metadata/usage concern worth checking; not one of the five independently found output errors",
+    "masked": "Öyle bir bina var ____ önünde herkes buluşuyor."
+  },
+  {
+    "record": "fr/entourage:people_around_you#de",
+    "flag": "ambiguous",
+    "reason": "The alternative Gefolge is needed because Umfeld does not naturally mean an accompanying group here.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Die Sängerin kam mit ihrem ____ zur Preisverleihung."
+  },
+  {
+    "record": "fr/entourage:people_around_you#es",
+    "flag": "ambiguous",
+    "reason": "The alternative séquito is needed because entorno does not naturally mean an accompanying group here.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "La actriz llegó al festival acompañada de su ____."
+  },
+  {
+    "record": "fr/mythe:widely_believed_idea#tr",
+    "flag": "ambiguous",
+    "reason": "The primary often means a legend; the listed alternative names a false belief.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Bu yaygın ____ hâlâ birçok kişiyi yanıltıyor."
+  },
+  {
+    "record": "fr/normal:mentally_healthy#es",
+    "flag": "ambiguous",
+    "reason": "The primary can mean ordinary or usual; the listed alternative fits mental health.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "El médico confirmó que estaba ____ y podía decidir."
+  },
+  {
+    "record": "fr/toast:toast_speech#tr",
+    "flag": "ambiguous",
+    "reason": "The primary names raising a glass, while the alternative better names the speech.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Damat kısa bir ____ yaptı."
+  },
+  {
+    "record": "tr/gezi:tour_sightseeing#es",
+    "flag": "ambiguous",
+    "reason": "The primary equivalent can mean an outing; the alternative specifies a sightseeing tour.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Hicimos un ____ por el centro histórico."
+  },
+  {
+    "record": "tr/kızak:sled_sledge#fr",
+    "flag": "ambiguous",
+    "reason": "The French primary traîneau is less natural for children sledding downhill; luge fits this use.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Les enfants dévalent la pente en ____."
+  },
+  {
+    "record": "tr/spor:sports_related#de",
+    "flag": "ambiguous",
+    "reason": "The primary Sport- is a compound prefix; the alternative fits this adjective naturally.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Sie trägt beim Training ____ Kleidung."
+  },
+  {
+    "record": "tr/çörek:pastry_bun#de",
+    "flag": "ambiguous",
+    "reason": "The listed alternative names an individual sweet bun, while the primary can mean baked goods generally.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Zum Frühstück aß sie ein ____."
+  },
+  {
+    "record": "tr/şamdan:candlestick#fr",
+    "flag": "ambiguous",
+    "reason": "The primary often means a hanging light fixture; the listed alternative names a candle holder.",
+    "content_verdict": "ok",
+    "disposition": "Acceptable generated text; alternative or grammatical representation note",
+    "masked": "Elle a posé une bougie dans le ____."
+  }
+]

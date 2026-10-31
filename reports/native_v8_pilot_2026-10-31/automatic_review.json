@@ -1,0 +1,122 @@
+[
+  {
+    "record": "de/zurückgehen:date_back#fr",
+    "problems": [
+      "example must contain the primary equivalent 'remonter à' (or one of the alternatives: dater de); an inflected form is fine"
+    ],
+    "assessment": "Correct sentence remonte au, but form_used remonte à fails contraction matching and no cloze is rendered. Actual output/integration failure; repair form_used before import.",
+    "masked": null
+  },
+  {
+    "record": "en/as:while_time#es",
+    "problems": [
+      "the text looks like en, not es"
+    ],
+    "assessment": "Correct Spanish; language detector false positive.",
+    "masked": "____ volvía a casa, empezó a llover."
+  },
+  {
+    "record": "en/competition:contest_event#de",
+    "problems": [
+      "example must contain the primary equivalent 'Wettbewerb' (or one of the alternatives: Wettkampf); an inflected form is fine"
+    ],
+    "assessment": "Correct compound Gesangswettbewerb; standalone-primary matcher rejects it.",
+    "masked": "Sie gewann den ____ an ihrer Schule."
+  },
+  {
+    "record": "en/generate:cause_arise#de",
+    "problems": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "assessment": "Grammatical infinitive bewirken followed by a finite dass-clause; terminal-infinitive heuristic rejects it.",
+    "masked": "Das neue Werk ____ viele Arbeitsplätze in der Region."
+  },
+  {
+    "record": "en/haunt:trouble_mind#tr",
+    "problems": [
+      "example must contain the primary equivalent 'aklından çıkmamak' (or one of the alternatives: rahatsız etmek); an inflected form is fine"
+    ],
+    "assessment": "Correct inflected discontinuous aklımdan ... çıkmıyor; matcher false positive.",
+    "masked": "O sınavdaki hata ____ bir türlü ____."
+  },
+  {
+    "record": "en/outgrow:become_too_big#es",
+    "problems": [
+      "example must contain the primary equivalent 'quedarle pequeño' (or one of the alternatives: quedarle chico); an inflected form is fine"
+    ],
+    "assessment": "Correct le quedó pequeño; matcher false positive.",
+    "masked": "El abrigo ____ este invierno."
+  },
+  {
+    "record": "es/aleta:fish_fin#fr",
+    "problems": [
+      "definition has 19 words; it must be at most 15 words"
+    ],
+    "assessment": "Correct definition exceeds the 15-word limit.",
+    "masked": "Une ____ est apparue quelques secondes à la surface."
+  },
+  {
+    "record": "es/atropellar:treat_disrespectfully#de",
+    "problems": [
+      "example must contain the primary equivalent 'mit Füßen treten' (or one of the alternatives: missachten); an inflected form is fine"
+    ],
+    "assessment": "Correct split idiom tritt ... mit Füßen; matcher false positive.",
+    "masked": "Der Chef ____ die Rechte seiner Mitarbeiter ____."
+  },
+  {
+    "record": "es/reescribir:rewrite_text#de",
+    "problems": [
+      "definition must not contain the primary equivalent 'umschreiben' or a word of its family (found: umschreiben)"
+    ],
+    "assessment": "Real direct-answer leak, independently found in blind review.",
+    "masked": "Die Lehrerin bat mich, das Ende der Geschichte ____."
+  },
+  {
+    "record": "fr/déplaire:displease_offend#es",
+    "problems": [
+      "a verb definition must start with an infinitive (first word ending in -ar / -er / -ir / -ír / -arse / -erse / -irse)"
+    ],
+    "assessment": "Correct negative infinitive no gustarle; initial-word heuristic rejects it.",
+    "masked": "El cambio ____ a todo el equipo."
+  },
+  {
+    "record": "fr/dépêcher:hurry_send#de",
+    "problems": [
+      "example must contain the primary equivalent 'entsenden' (or one of the alternatives: schicken); an inflected form is fine"
+    ],
+    "assessment": "Entsandte is a correct past tense of entsenden; matcher false positive.",
+    "masked": "Die Stadt ____ ein Team zum Unfallort."
+  },
+  {
+    "record": "tr/baş ağrısı:headache_pain#fr",
+    "problems": [
+      "example must contain the primary equivalent 'mal de tête' (or one of the alternatives: none); an inflected form is fine"
+    ],
+    "assessment": "Correct mal à la tête phrase; stored-primary matcher expects mal de tête.",
+    "masked": "Après une journée d'écran, j'ai eu ____."
+  },
+  {
+    "record": "tr/istemek:request_ask#de",
+    "problems": [
+      "a verb definition must be a phrase that ends with an infinitive (last word ending in -en / -ern / -eln / -n)"
+    ],
+    "assessment": "Grammatical infinitive mitteilen followed by finite dass-clause; terminal-infinitive heuristic rejects it.",
+    "masked": "Die Lehrerin ____ uns, leise zu sein."
+  },
+  {
+    "record": "tr/çakılmak:be_driven_in#fr",
+    "problems": [
+      "definition must not contain the primary equivalent 'être enfoncé' or a word of its family (found: s'enfoncer)"
+    ],
+    "assessment": "Definition uses same lexical root s’enfoncer as answer être enfoncé; family-leak rule catches it. Rewrite before import; not independently judged a material meaning error.",
+    "masked": "Le clou ____ dans le mur avec un marteau."
+  },
+  {
+    "record": "tr/şemsiye:rain_umbrella#fr",
+    "problems": [
+      "definition has 16 words; it must be at most 15 words"
+    ],
+    "assessment": "Correct definition exceeds the 15-word limit.",
+    "masked": "Prends ton ____, il pourrait pleuvoir plus tard."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "previous_errors": 8,
+  "previous_error_keys_now_ok": [
+    "de/unbeeindruckt:not_impressed#tr",
+    "en/achievable:possible_to_do#fr",
+    "en/armor:protective_covering#fr",
+    "fr/allergique:allergic_reaction#tr",
+    "fr/coucher:set_sun#tr",
+    "tr/amortisör:vehicle_shock_absorber#es",
+    "tr/önde:in_front#de"
+  ],
+  "previous_error_keys_still_bad": [
+    "en/outgrow:become_too_big#tr"
+  ],
+  "new_error_keys": [
+    "de/verschmelzen:merge_combine#tr",
+    "en/artifact:historical_object#es",
+    "en/turtle:reptile#de",
+    "es/riesgo:risk_of_harm#tr",
+    "tr/sersemlemek:become_dazed#de"
+  ]
+}

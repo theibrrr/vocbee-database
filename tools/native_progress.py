@@ -13,15 +13,33 @@ The database is opened read-only and closed after each refresh, so the running j
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sqlite3
 import sys
 import time
+from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DB = ROOT / "build" / "azure_review.db"
+
+
+def read_log(path: Path) -> str:
+    if not path.exists():
+        return ""
+    raw = path.read_bytes()
+    encoding = "utf-16" if raw.startswith((b"\xff\xfe", b"\xfe\xff")) else "utf-8"
+    return raw.decode(encoding, errors="replace")
+
+
+def generation_state(work: Path) -> tuple[bool, dict | None]:
+    """V8 has generation plus one retry, without the legacy Sol second opinion."""
+    text = read_log(work / "run_luna_medium_v8.log")
+    result = ROOT / "reports" / f"native_{work.name}" / "worker_result.json"
+    status = json.loads(result.read_text(encoding="utf-8-sig")) if result.exists() else None
+    return bool(re.search(r"^1\. tur:", text, re.MULTILINE)), status
 
 
 def snapshot(work: Path) -> str:
@@ -44,12 +62,19 @@ def snapshot(work: Path) -> str:
         c.close()
     now = datetime.now().strftime("%H:%M:%S")
     out = [f"[{now}] {work} — {total} parti"]
+    first_finished, worker_status = generation_state(work)
+    if worker_status:
+        out.append(f"  durum: {worker_status['status']} (üretim çıkışı: {worker_status.get('generation_exit_code')})")
+    elif first_finished:
+        out.append("  İlk tur tamamlandı; otomatik düzeltme turu çalışıyor. İlk tur yüzdesi artık ilerlemeyi göstermez.")
     if not rows:
         out.append("  henüz çağrı yok")
     for model, effort, first, retry, second, err, cost, inp, cached, outp, t0, t1 in rows:
         first, retry, second, err = first or 0, retry or 0, second or 0, err or 0
         line = f"  {model} {effort}: "
-        if first:
+        if first and first_finished:
+            line += f"ilk tur: {total} parti işlendi, {first} başarılı yanıt, {total-first} yanıtsız/başarısız"
+        elif first:
             line += f"1. tur {first}/{total} (%{100 * first / max(total, 1):.1f})"
         if retry:
             line += f", tekrar {retry}"
@@ -58,7 +83,7 @@ def snapshot(work: Path) -> str:
         line += f", hata {err} | ${cost:.3f} | girdi {inp:,} (önbellek {cached:,}) çıktı {outp:,}"
         out.append(line)
         per10 = pace.get(model, 0)
-        if first and first < total:
+        if first and first < total and not first_finished:
             if per10:
                 left = (total - first) / per10 * 10
                 out.append(f"    son 10 dk: {per10} çağrı → 1. tur için ~{left / 60:.1f} saat; "
@@ -66,7 +91,7 @@ def snapshot(work: Path) -> str:
             else:
                 out.append("    son 10 dk: çağrı yok (flex bekliyor olabilir)")
     for log in sorted(work.glob("run_*.log")):
-        lines = log.read_text(encoding="utf-8", errors="replace").splitlines()
+        lines = read_log(log).splitlines()
         waits = sum("flex bekleniyor" in x or "no_capacity" in x for x in lines)
         tail = [x for x in lines if x.strip()][-2:]
         out.append(f"  {log.name}: {len(lines)} satır, flex beklemesi {waits}")
@@ -91,6 +116,17 @@ def overall(work: Path) -> tuple[float, str, float, float | None]:
     finally:
         c.close()
     first = first or 0
+    if (work / "run_luna_medium_v8.log").exists():
+        first_finished, status = generation_state(work)
+        if status:
+            if status.get("generation_exit_code") == 0:
+                return 100.0, "üretim bitti; inceleme bekliyor", cost, None
+            return 95 * first / total, "üretim durdu; kontrol gerekiyor", cost, None
+        if first_finished:
+            retry = c_retry_count(work)
+            return 95.0, f"otomatik düzeltme turu: {retry} başarılı yanıt", cost, None
+        left = (total - first) / recent * 10 / 60 if recent else None
+        return 95 * first / total, "Luna yazıyor", cost, left
     luna_log = work / "run_luna.log"
     sol_log = work / "run_sol_second.log"
     luna_txt = luna_log.read_text(encoding="utf-8", errors="replace") if luna_log.exists() else ""
@@ -108,12 +144,46 @@ def overall(work: Path) -> tuple[float, str, float, float | None]:
     return 95 * first / total, "flex kapasitesi bekleniyor" if waiting else "Luna yazıyor", cost, left
 
 
+def c_retry_count(work: Path) -> int:
+    with closing(sqlite3.connect(f"file:{DB.as_posix()}?mode=ro", uri=True, timeout=5)) as conn:
+        return conn.execute("SELECT count(*) FROM calls WHERE work LIKE ? AND ok=1 AND batch LIKE 'retry_%'",
+                            (f"%{work.name}",)).fetchone()[0]
+
+
+def v8_bar(work: Path) -> str:
+    first_finished, status = generation_state(work)
+    log = read_log(work / "run_luna_medium_v8.log")
+    report = ROOT / "reports" / f"native_{work.name}"
+    if status and status.get("generation_exit_code") == 0:
+        return f"Üretim   [{'█' * 30}] %100.0"
+    if first_finished:
+        phase = "Düzeltme"
+        done = len(set(re.findall(r"\b(retry_[a-z]+_\d+):", log)))
+        plan = report / "retry_plan.json"
+        if not plan.exists():
+            return f"{phase} [{'░' * 30}] {done} parti tamamlandı; toplam hesaplanıyor"
+        total = json.loads(plan.read_text(encoding="utf-8-sig"))["total_batches"]
+    else:
+        phase = "Üretim  "
+        done = len(set(re.findall(r"\b(batch_[a-z]+_\d+):", log)))
+        total = len(list((work / "batches").glob("batch_*.txt")))
+    pct = min(99.9, 100 * done / max(total, 1))
+    full = int(30 * pct / 100)
+    suffix = " · son kontroller" if done >= total else ""
+    if status and status.get("generation_exit_code") != 0:
+        suffix = " · durdu"
+    return f"{phase} [{'█' * full}{'░' * (30 - full)}] %{pct:5.1f}  {done}/{total}{suffix}"
+
+
 def bar(work: Path) -> str:
+    if (work / "run_luna_medium_v8.log").exists():
+        return v8_bar(work)
     pct, what, cost, left = overall(work)
     n = 30
     full = int(round(pct / 100 * n))
     eta = f" | ~{left:.1f} saat kaldı" if left else ""
-    return f"[{'█' * full}{'░' * (n - full)}] %{pct:5.1f} | {what}{eta} | ${cost:.2f}"
+    percentage = "ilk tur bitti" if what.startswith("otomatik düzeltme turu:") else f"%{pct:5.1f}"
+    return f"[{'█' * full}{'░' * (n - full)}] {percentage} | {what}{eta} | ${cost:.2f}"
 
 
 def main() -> int:
@@ -126,12 +196,16 @@ def main() -> int:
     if not (work / "batches").exists():
         print(f"{work} bulunamadı")
         return 2
+    previous_width = 0
     while True:
         try:
             if a.detail:
                 print(snapshot(work) + "\n", flush=True)
             else:   # one line, rewritten in place
-                print("\r" + bar(work) + " " * 8, end="" if a.watch else "\n", flush=True)
+                line = bar(work)
+                print("\r" + line + " " * max(previous_width - len(line), 0),
+                      end="" if a.watch else "\n", flush=True)
+                previous_width = len(line)
         except sqlite3.OperationalError as e:      # the job is writing right now: try again next time
             print(f"\rokunamadı ({e}); sonra tekrar denenecek", end="", flush=True)
         if not a.watch:

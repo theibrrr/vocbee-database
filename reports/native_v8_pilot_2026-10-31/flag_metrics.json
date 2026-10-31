@@ -1,0 +1,25 @@
+{
+  "actual_errors": 5,
+  "quality_flagged": 2,
+  "all_flagged": 24,
+  "quality_caught": 0,
+  "any_flag_caught": 0,
+  "auto_caught": 1,
+  "combined_queue_caught": 1,
+  "quality_recall": 0.0,
+  "quality_precision": 0.0,
+  "combined_review_queue": 39,
+  "missed_by_flags": [
+    "en/outgrow:become_too_big#tr",
+    "en/turtle:reptile#de",
+    "es/reescribir:rewrite_text#de",
+    "tr/soy:lineage_ancestry#es",
+    "tr/tasarruf etmek:economize#de"
+  ],
+  "missed_by_combined_queue": [
+    "en/outgrow:become_too_big#tr",
+    "en/turtle:reptile#de",
+    "tr/soy:lineage_ancestry#es",
+    "tr/tasarruf etmek:economize#de"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "207:de":[{"severity":"minor","type":"form_used_argument_overreach","note":"form_used includes des Grundstücks, an object rather than part of sich bemächtigen. Check the rendered blank and retain context by marking only the actual verb/reflexive parts."}],
+ "207:fr":[{"severity":"minor","type":"form_used_argument_overreach","note":"form_used includes du terrain, the governed object. Keep the verb and required preposition rather than hiding the terrain noun as part of the lexical answer."}],
+ "219:tr":[{"severity":"minor","type":"definition_specificity","note":"Genç bir binek hayvanı does not specifically identify a horse and adds youth rather than small size. Küçük bir at is more accurate; the example is good."}],
+ "219:de":[{"severity":"minor","type":"definition_specificity","note":"Junges Reittier is broader than horse and specifies young rather than small. A clearer horse/size description would improve the clue; example is correct."}],
+ "219:fr":[{"severity":"minor","type":"definition_specificity","note":"Jeune animal de selle is broader than a small horse. Specify a small equine animal or its toy representation; example is correct."}],
+ "250:tr":[{"severity":"error","type":"definition_grammar","note":"Bir makine ya da sistemin görevini aksatmadan yerine getirmek mismatches genitive sistemin and an infinitive. Use aksaklık olmadan beklenen işi yerine getirmek; the example is correct."}]
+}

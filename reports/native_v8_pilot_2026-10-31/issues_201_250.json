@@ -1,0 +1,8 @@
+{
+ "202:tr":[{"severity":"minor","type":"example_naturalness","note":"Şimdi bugün is redundant and can read as a discourse opening rather than the intended current-time adverb. Drop bugün to make the temporal use natural."}],
+ "219:tr":[{"severity":"minor","type":"definition_equivalent_scope","note":"At yavrusu restricts small horse to a foal; a small adult horse is possible too. Explain small size/toy rather than requiring young age."}],
+ "219:de":[{"severity":"minor","type":"definition_specificity","note":"Junges Huftier is too broad to identify a horse and adds youth rather than small size. Specify a small equine animal or toy; the example is coherent."}],
+ "234:tr":[{"severity":"minor","type":"form_used_mismatch","note":"The actual phrase is sonucunu çıkardım, but form_used is sonuç çıkardım. Use the inflected text; meaning is correct."}],
+ "241:en":[{"severity":"minor","type":"example_factual_wording","note":"Drank through its long trunk can suggest direct straw-like drinking. A simpler sprayed water/sucked up water example avoids an unnecessary anatomy claim. This is a qualification note, not a definite false-meaning verdict."}],
+ "250:tr":[{"severity":"minor","type":"definition_role_clarity","note":"Bir makinenin ya da sistemin görevini ... yerine getirmek has a grammatical possessive-object reading but leaves who functions unclear. Use beklenen işi hatasız yerine getirmek. Same conservative criterion as the V7 final adjudication; not a definite grammar error."}]
+}

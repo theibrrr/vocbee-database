@@ -1,0 +1,12 @@
+{
+  "verdicts_sha256": "acacc2900b1b351f80973febb3265382ac1b671fc76151c156c6142ac65358e8",
+  "evaluated": 2000,
+  "prior_identical_reused": 39,
+  "changed_texts_read": 1961,
+  "content_verdicts": {
+    "ok": 1974,
+    "minor": 19,
+    "needs_revision": 7
+  },
+  "flags_hidden_during_labeling": true
+}

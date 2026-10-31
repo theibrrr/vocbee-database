@@ -20,6 +20,7 @@ class NativePilot(unittest.TestCase):
         v7 = np_.schema_for_version("v7")
         self.assertEqual(flags(original), np_.FLAGS)
         self.assertIn("quality_grammar", flags(v7))
+        self.assertEqual(flags(np_.schema_for_version("v8")), flags(v7))
         self.assertEqual(flags(np_.SCHEMA), np_.FLAGS)
         flags(v7).append("local_change")
         self.assertNotIn("local_change", flags(np_.schema_for_version("v7")))

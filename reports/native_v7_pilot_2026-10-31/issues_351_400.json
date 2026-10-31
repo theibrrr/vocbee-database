@@ -1,0 +1,4 @@
+{
+ "378:tr":[{"severity":"minor","type":"example_naturalness","note":"Skor iki iki berabereydi is understandable but awkward. Devre arasında skor iki ikiydi or Maç devre arasında iki iki berabereydi is more natural."}],
+ "390:es":[{"severity":"minor","type":"example_sense_clarity","note":"Initial Tristemente, tuvo que... may mean unfortunately rather than the sad manner in the definition. Se despidió tristemente... would unambiguously illustrate manner. Same criterion as V6, not an unequivocal wrong-sense verdict."}]
+}

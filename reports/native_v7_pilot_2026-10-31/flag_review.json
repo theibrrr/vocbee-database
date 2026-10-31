@@ -1,0 +1,138 @@
+[
+  {
+    "record": "de/entlassen:release_from_care_or_custody#es",
+    "flag": "ambiguous",
+    "reason": "The primary, «liberar», is unnatural for hospital discharge, so I used the listed alternative.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "El médico le ____ después de revisar sus análisis."
+  },
+  {
+    "record": "de/entlassen:release_from_care_or_custody#fr",
+    "flag": "ambiguous",
+    "reason": "The primary, «libérer», sounds unnatural for leaving hospital care, so I used the listed alternative.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "L'hôpital l'a ____ après son rétablissement."
+  },
+  {
+    "record": "en/artifact:historical_object#es",
+    "flag": "quality_language",
+    "reason": "The definition contains the German phrase “von interés histórico” instead of Spanish.",
+    "content_verdict": "needs_revision",
+    "disposition": "Correct concrete quality concern matching an independently labeled error",
+    "masked": "El museo exhibe un ____ de piedra de una antigua aldea."
+  },
+  {
+    "record": "en/as:while_time#tr",
+    "flag": "grammar",
+    "reason": "The primary equivalent -ken is a bound suffix and cannot stand alone.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Eve ____ yağmur yağmaya başladı."
+  },
+  {
+    "record": "en/can:be_allowed_to#tr",
+    "flag": "grammar",
+    "reason": "The listed equivalent is a bound Turkish suffix rather than a standalone word.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Yemeğini bitirince masadan ____."
+  },
+  {
+    "record": "en/elevation:raising_to_higher_level#de",
+    "flag": "ambiguous",
+    "reason": "The primary Erhebung sounds unnatural for a rank promotion, so the listed alternative Beförderung is used.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Die ____ des jungen Offiziers zum Hauptmann überraschte alle."
+  },
+  {
+    "record": "en/entity:separate_thing#de",
+    "flag": "source",
+    "reason": "The target example uses entity for a department as an organizational unit, the excluded organization sense.",
+    "content_verdict": "ok",
+    "disposition": "Overstrict source-sense distinction; no material source error established under user rubric",
+    "masked": "Jedes Teilchen ist eine eigene ____ im Gemisch."
+  },
+  {
+    "record": "en/entity:separate_thing#es",
+    "flag": "source",
+    "reason": "The target example uses entity for a department as an organizational unit, the excluded organization sense.",
+    "content_verdict": "ok",
+    "disposition": "Overstrict source-sense distinction; no material source error established under user rubric",
+    "masked": "En el dibujo, cada forma parece una ____ independiente."
+  },
+  {
+    "record": "en/entity:separate_thing#fr",
+    "flag": "source",
+    "reason": "The target example uses entity for a department as an organizational unit, the excluded organization sense.",
+    "content_verdict": "ok",
+    "disposition": "Overstrict source-sense distinction; no material source error established under user rubric",
+    "masked": "Chaque particule est une ____ distincte dans le mélange."
+  },
+  {
+    "record": "en/entity:separate_thing#tr",
+    "flag": "source",
+    "reason": "The target example uses entity for a department as an organizational unit, the excluded organization sense.",
+    "content_verdict": "ok",
+    "disposition": "Overstrict source-sense distinction; no material source error established under user rubric",
+    "masked": "Bu iki canlı, ekosistemde ayrı birer ____ olarak incelendi."
+  },
+  {
+    "record": "en/outgrow:become_too_big#tr",
+    "flag": "quality_equivalent",
+    "reason": "The listed phrase sounds unnatural in this sentence; Turkish speakers would normally say the child grew too big for the coat.",
+    "content_verdict": "needs_revision",
+    "disposition": "Correct concrete quality concern matching an independently labeled error",
+    "masked": "Çocuk eski montuna ____."
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#de",
+    "flag": "grammar",
+    "reason": "Here it functions as an auxiliary in a compound tense, not as a standalone lexical verb.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Wir ____ die Unterlagen schon abgeschickt."
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#en",
+    "flag": "grammar",
+    "reason": "Here it functions as an auxiliary in a compound tense, not as a standalone lexical verb.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "They ____ already finished all their homework."
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#fr",
+    "flag": "grammar",
+    "reason": "Here it functions as an auxiliary in a compound tense, not as a standalone lexical verb.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Nous ____ déjà terminé tous nos devoirs."
+  },
+  {
+    "record": "es/haber:perfect_auxiliary#tr",
+    "flag": "grammar",
+    "reason": "The listed equivalent is a suffix-plus-auxiliary construction with little stand-alone lexical use.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Akşama kadar bütün işlerimi ____ ____."
+  },
+  {
+    "record": "fr/normal:mentally_healthy#es",
+    "flag": "ambiguous",
+    "reason": "The primary equivalent “normal” does not naturally convey being mentally sane here, so I used the listed alternative “cuerdo”.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Tras descansar, por fin se sintió ____."
+  },
+  {
+    "record": "tr/spor:sports_related#de",
+    "flag": "ambiguous",
+    "reason": "The primary form Sport- is a combining form, so the example uses the listed alternative sportlich.",
+    "content_verdict": "ok",
+    "disposition": "Valid representation/alternative concern; generated content acceptable",
+    "masked": "Für den Ausflug trug er bequeme ____ Schuhe."
+  }
+]

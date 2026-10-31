@@ -81,9 +81,9 @@ SCHEMA = {
 
 
 def schema_for_version(version: str) -> dict:
-    """V7 adds explicit quality doubts; earlier versions keep their exact schema/cache keys."""
+    """V7/V8 add explicit quality doubts; earlier versions keep their exact schema/cache keys."""
     schema = json.loads(json.dumps(SCHEMA))
-    if version == "v7":
+    if version in ("v7", "v8"):
         schema["properties"]["entries"]["items"]["properties"]["natives"]["items"]["properties"]["flag"]["enum"] += QUALITY_FLAGS
     return schema
 

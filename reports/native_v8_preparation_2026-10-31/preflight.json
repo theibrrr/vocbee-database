@@ -1,0 +1,20 @@
+{
+  "status": "prepared_not_run",
+  "prompt": "v8",
+  "prompt_sha256": "599b5bcc899d345e19decff961d552da6b537a0be4cf8f41c45df2c70b6dd5f6",
+  "batches_rendered": 50,
+  "v6_schema_unchanged": true,
+  "v7_v8_schema_identical": true,
+  "source_db_sha256": "d55a1f8f556e0cc3c5784d4bd607d93f6ee10704d0e881b5adfdb45f09525f58",
+  "paid_api_started": false,
+  "full_run_started": false,
+  "pipeline_import": false,
+  "baseline_reports": [
+    "docs/findings/native_v6_holdout_2026-10-31.md",
+    "docs/findings/native_v7_pilot_2026-10-31.md"
+  ],
+  "worked_examples_unchanged": true,
+  "source_unchanged": true,
+  "tests_passed": 203,
+  "test_log": "build/native_v8_tests_2026-10-31.log"
+}

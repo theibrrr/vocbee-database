@@ -1,0 +1,5 @@
+{
+ "315:de":[{"severity":"minor","type":"definition_grammar_frame","note":"Infinitive können defines an ability rather than an adjectival property; use fähig, mit anderen ... mitzuhalten."}],
+ "323:de":[{"severity":"minor","type":"form_used_metadata","note":"Form includes vom Netzwerk, which is a complement rather than part of the equivalent trennen; use Trenne."}],
+ "333:tr":[{"severity":"minor","type":"definition_naturalness","note":"Evlenmek üzere olduğu kişiye söz vermiş is unnecessarily circular and awkward; evlenmek için sözleşmiş kadın is clearer."}]
+}

@@ -1,0 +1,18 @@
+{
+  "previous_errors": 6,
+  "previous_error_keys_now_without_major_error": [
+    "de/verschmelzen:merge_combine#tr",
+    "en/artifact:historical_object#es",
+    "es/riesgo:risk_of_harm#tr",
+    "tr/sersemlemek:become_dazed#de"
+  ],
+  "previous_error_keys_still_bad": [
+    "en/outgrow:become_too_big#tr",
+    "en/turtle:reptile#de"
+  ],
+  "new_error_keys": [
+    "es/reescribir:rewrite_text#de",
+    "tr/soy:lineage_ancestry#es",
+    "tr/tasarruf etmek:economize#de"
+  ]
+}

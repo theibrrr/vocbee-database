@@ -1,0 +1,4 @@
+{
+ "126:de":[{"severity":"minor","type":"compound_instead_of_primary","note":"Example uses larger compound Gesangswettbewerb rather than an inflection of primary Wettbewerb. Meaning is correct and a masked blank can still work, but the output contract prefers the primary itself."}],
+ "146:tr":[{"severity":"minor","type":"definition_equivalent_scope","note":"Hareket etmeyi bırakmak describes durmak more directly than primary durdurmak, while the second clause correctly describes stopping an activity. Clarify causing movement to stop; broad English source includes both uses."}]
+}

@@ -1,0 +1,4 @@
+{
+ "107:es":[{"severity":"error","type":"mixed_language_definition","note":"Spanish definition contains German von in y von interés histórico. It must be y de interés histórico; final definition is not wholly grammatical Spanish."}],
+ "123:tr":[{"severity":"minor","type":"definition_specificity","note":"Boş alanlara kalemle izler eklemek also describes ordinary marks/scribbling, not specifically adding color. Renk vermek would explain the selected sense more clearly."}]
+}

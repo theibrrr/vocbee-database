@@ -1,0 +1,5 @@
+{
+  "264:de": [{"severity":"minor","type":"definition_precision","note":"One litre of water is an approximate pedagogical comparison; define kilogram as 1000 grams for unconditional accuracy."}],
+  "286:de": [{"severity":"error","type":"definition_answer_leak","note":"Definition ends with the exact answer umschreiben, giving away the native equivalent directly. Remove the appended synonym."}],
+  "296:tr": [{"severity":"minor","type":"definition_naturalness","note":"Tek bir fırsatta is an opportunity calque; tek seferde / bir defa is clearer for once."}]
+}

@@ -1,0 +1,6 @@
+{
+ "471:fr":[{"severity":"minor","type":"example_naturalness","note":"Après la chaleur is awkward as the cause of dizziness; use À cause de la chaleur, je me suis senti étourdi."}],
+ "473:es":[{"severity":"error","type":"mixed_language","note":"Spanish definition ends with German stammt. Replace with procede / desciende."}],
+ "480:de":[{"severity":"error","type":"definition_meaning","note":"Definition says consume money/resources through less waste, omitting weniger before Geld. Saving requires using less, not merely consuming resources."}],
+ "498:de":[{"severity":"minor","type":"definition_scope","note":"Näher am Ziel describes a race context but not the general front position. Example is correct; broaden definition to weiter vorne."}]
+}

@@ -1,0 +1,71 @@
+{
+  "coverage_pairs": 2000,
+  "reviewed": 2000,
+  "directly_read_changed_pairs": 1961,
+  "identical_prior_pairs_reused": 39,
+  "blind_content_verdicts": {
+    "ok": 1974,
+    "minor": 19,
+    "needs_revision": 7
+  },
+  "adjudicated_content_verdicts": {
+    "ok": 1974,
+    "minor": 20,
+    "needs_revision": 6
+  },
+  "post_label_adjudications": 1,
+  "final_verdicts": {
+    "ok": 1964,
+    "minor": 30,
+    "needs_revision": 6
+  },
+  "automatic_rejections": 11,
+  "model_flags": {
+    "grammar": 6,
+    "source": 4,
+    "ambiguous": 5,
+    "quality_language": 1,
+    "quality_equivalent": 1
+  },
+  "unmasked_examples": [],
+  "rendered_clozes": 2000,
+  "retry_pairs": 170,
+  "successful_calls": 59,
+  "failed_logged_calls": 0,
+  "service_tiers": {
+    "flex": 59
+  },
+  "cost_usd": 0.07540626,
+  "tests_passed": 203,
+  "source_unchanged": true,
+  "prompt_unchanged": true,
+  "input_and_batches_identical": true,
+  "full_run_started": false,
+  "pipeline_import": false,
+  "flag_metrics": {
+    "actual_errors": 6,
+    "quality_flagged": 2,
+    "all_flagged": 17,
+    "quality_caught": 2,
+    "any_flag_caught": 2,
+    "auto_caught": 0,
+    "combined_queue_caught": 2,
+    "missed_by_flags": [
+      "de/verschmelzen:merge_combine#tr",
+      "en/turtle:reptile#de",
+      "es/riesgo:risk_of_harm#tr",
+      "tr/sersemlemek:become_dazed#de"
+    ],
+    "missed_by_combined_queue": [
+      "de/verschmelzen:merge_combine#tr",
+      "en/turtle:reptile#de",
+      "es/riesgo:risk_of_harm#tr",
+      "tr/sersemlemek:become_dazed#de"
+    ],
+    "quality_recall": 0.3333333333333333,
+    "quality_precision": 1.0,
+    "combined_review_queue": 28,
+    "flagged_fraction": 0.0085,
+    "combined_queue_fraction": 0.014
+  }
+}

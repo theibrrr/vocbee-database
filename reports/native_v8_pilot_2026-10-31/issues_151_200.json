@@ -1,0 +1,4 @@
+{
+ "170:tr":[{"severity":"error","type":"unnatural_primary_and_example","note":"Çocuk büyüyerek eski montuna sığmadı still forces the awkward stored primary. Natural Turkish: Çocuk büyüdüğü için artık eski montuna sığmıyor. Source counterpart/frame needs review too."}],
+ "195:de":[{"severity":"error","type":"definition_reflexive_grammar","note":"Langsam bewegendes Tier lacks sich for moving itself, as in V7. Use sich langsam bewegendes Tier or langsames Tier."}]
+}

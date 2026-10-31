@@ -1,0 +1,5 @@
+{
+ "73:es":[{"severity":"minor","type":"form_used_mismatch","note":"Example correctly says atrajo, but form_used says atrayó, which is not the conjugation present. Correct metadata to atrajo; the example meaning and grammar are good."}],
+ "93:tr":[{"severity":"error","type":"definition_grammar","note":"İki ya da daha fazla şeyin ... bir araya gelmek incorrectly combines genitive şeyin with an infinitive. Use tek bir bütün oluşturacak biçimde bir araya gelmek."}],
+ "100:tr":[{"severity":"minor","type":"form_used_mismatch","note":"The example has sertti but form_used is sert. The matcher may infer the inflection, but metadata should give the actual form sertti."}]
+}
