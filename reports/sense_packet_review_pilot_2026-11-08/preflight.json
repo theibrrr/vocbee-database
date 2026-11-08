@@ -1,0 +1,128 @@
+[
+  {
+    "target": "en",
+    "key": "handshake:greeting_grip",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "onto:moving_to_surface",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "erscheinen:be_published",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "eindeutig:definite_certain",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "bekommen:develop_begin_experience",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ganimet:unexpected_gain",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "başlıca:main_primary",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "confianza:trust_faith",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "faire semblant:pretend",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "public:public_audience",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "brute:violent_or_uncivilized_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "geben:exist_there_is",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zu:marker_before_infinitive",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zweifach:double_twofold",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "custody:legal_custody",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "amerindio:native_american",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "reparación:fixing_repair",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "grillé:burnt_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "enstrümantal:music_instrumental",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "haftalık:weekly_wages",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "onun:of_that_person",
+    "status": "ready",
+    "problems": []
+  }
+]

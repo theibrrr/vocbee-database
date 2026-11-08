@@ -10,7 +10,7 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 2. **Ücretli komutlar** (`python -m wabeely run ...`, `python -m wabeely smoke`) yalnızca kullanıcı onayıyla çalışır. Önce `run ... --estimate-only` ile tahmini göster. `--yes` sadece kullanıcı açıkça isterse.
 3. **`build/pipeline_v2.db` silinmez ve git'e girmez.** Tüm LLM yanıtları ve önbellek orada (~500 MB); kaybolursa aynı işler tekrar ödenir. `build/pipeline.db` eski pilot DB'si; dokunma.
 4. **Prompt dosyaları değiştirilmez.** Yeni sürüm aç (`prompts/<ad>.v<N+1>.md`), `config.yaml → prompts`'u güncelle, `docs/decisions.md`'ye karar ekle. Prompt örnekleri pilot listesinde olmayan kelimelerden seçilir.
-5. **Kararlar** `docs/decisions.md`'ye numaralı eklenir (şu an 116). Pilot/ölçek bulguları `docs/findings/` altına yazılır.
+5. **Kararlar** `docs/decisions.md`'ye numaralı eklenir (şu an 117). Pilot/ölçek bulguları `docs/findings/` altına yazılır.
 6. **Her kod değişikliğinden sonra testler:** `python -m unittest discover -s tests` (API çağırmaz). Komutlar `.venv` ile çalışır: sistem Python'unda zeyrek yok, Türkçe kontroller bozulur (karar 90).
 7. **`run --redo` sonrası Claude düzeltmeleri yeniden uygulanır:** `apply-fixes` ile `reports/claude_fixes.jsonl`, `claude_fixes_queue.jsonl`, `claude_fixes_final.jsonl` sırayla, sonra `export`.
 8. **Paralel ajan / büyük inceleme işleri** kullanım limitini hızla tüketir; kullanıcıya kalan işi yüzde olarak söyleyip onay al.
@@ -33,7 +33,11 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 | Bulmaca prototipleri ve son tahmin | `puzzle_investigate/` |
 | İlk brief (tarihsel) | `docs/original_brief.md` |
 
-## Güncel durum (2026-10-31)
+## Güncel inceleme (2026-11-08, karar 117)
+
+1.000 anlamlık ücretsiz anlam-paketi pilotu tamamlandı: EN/DE/TR/ES/FR 200'er anlam, 11 hatalı anlam (%1,1), 19 alan düzeltmesi. Ayrı 10/10 bilinen tohumda 22 alan; toplam 41 alan yedekli uygulandı, 33 bağlı native kontrolü doğrulandı. Bekleyen/red 0. Export temiz; 66.783 anlam, 267.132 native çift, bütün ID'ler ve 18.651 bulmaca korundu; 210 test geçti. Tam tarama/publish/push yok. Yaklaşık Codex okuma tahmini 10 saat; flex API senaryosu Luna $5,08 + yalnız işaretlilere Sol $1,17, %15 tekrar payıyla $7,18 (gerçek Luna işaret oranı henüz ölçülmedi). Azure kayıtlı toplam $122,8736. Sonuç ve Excel: `docs/findings/sense_packet_review_pilot_2026-11-08.md`, `reports/sense_packet_review_pilot_2026-11-08/changes.xlsx`. Yeni prompt `sense_packet_review.v1` immutable; paket builder ve toplayıcı API ile ortak. Sonraki adım tam tarama yöntemini kullanıcının seçmesi; ücretli koşu için ayrı onay gerekir. Önceki %1'deki 21 küçük öneri bu dar hata pilotunda uygulanmadı.
+
+## V8 üretimi ve önceki durum (2026-10-31)
 
 V8 native üretimi ve 5.899 zorunlu insan incelemesi tamamlandı; düzeltmeler beş pipeline DB'ye uygulandı, dist/content.db güncel. 66.783 anlam ×4 =267.132 çift; tüm native tanım/boşluklar mevcut, ID'ler ve 18.651 bulmaca korunmuş, 204 test geçmiş. V9 üretimi yok. Sonraki önerilen sıra: güncel uygulanmış V8'in işaretsiz havuzundan yaklaşık %10 insan incelemesi → native alanları da taşıyan reviewer hazırlığı/pilot/tahmin → tam API review → insan kararı/düzeltmeler → son kontroller ve uygulama. Örneklem veya yeni API koşusu başlamadı. Mevcut eski reviewer native tanım/örnekleri yüklemiyor; hazırlıksız çalıştırma. Güncel devir/plan yukarıdaki dosyalarda; tarihsel durumlar aşağıdadır.
 

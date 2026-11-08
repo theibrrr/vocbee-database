@@ -1,0 +1,94 @@
+{
+  "integrity": "ok",
+  "foreign_key_errors": 0,
+  "identity_and_puzzles": {
+    "words_ids_unchanged": 43540,
+    "senses_ids_unchanged": 66783,
+    "puzzles_unchanged": 18651,
+    "puzzle_words_unchanged": 115389,
+    "puzzle_bonus_words_unchanged": 436917
+  },
+  "id_registry_sha256": "74e1a779a4e98cec2bbc7eda5b78b0f745e7b143d1aad021bfa0f66f7cb953ef",
+  "new_ids": 0,
+  "exported_senses": 66783,
+  "native_health": {
+    "en": {
+      "pairs": 58596
+    },
+    "de": {
+      "pairs": 48808
+    },
+    "tr": {
+      "pairs": 50980
+    },
+    "es": {
+      "pairs": 55916
+    },
+    "fr": {
+      "pairs": 52832
+    }
+  },
+  "pipeline_comparison": {
+    "en": {
+      "senses": 14649,
+      "mismatches": [],
+      "export_case_normalizations": [],
+      "pipeline": "build\\pipeline_v2.db",
+      "size": 1100771328
+    },
+    "de": {
+      "senses": 12202,
+      "mismatches": [],
+      "export_case_normalizations": [],
+      "pipeline": "build\\pipeline_de.db",
+      "size": 1401315328
+    },
+    "tr": {
+      "senses": 12745,
+      "mismatches": [],
+      "export_case_normalizations": [
+        "dublaj:film_dubbing",
+        "gazel:ghazal_poem",
+        "gotik:relating_gothic_style",
+        "güveç:clay_cooking_pot",
+        "kıta:continent",
+        "parmaklık:railing_fence",
+        "vokal:vowel_sound"
+      ],
+      "pipeline": "build\\pipeline_tr.db",
+      "size": 1011269632
+    },
+    "es": {
+      "senses": 13979,
+      "mismatches": [],
+      "export_case_normalizations": [],
+      "pipeline": "build\\pipeline_es.db",
+      "size": 1544232960
+    },
+    "fr": {
+      "senses": 13208,
+      "mismatches": [],
+      "export_case_normalizations": [],
+      "pipeline": "build\\pipeline_fr.db",
+      "size": 1492344832
+    }
+  },
+  "applied_content_fields": 41,
+  "native_confirmation_rows": 33,
+  "pending": 0,
+  "rejected": 0,
+  "meta": {
+    "built_at": "2026-11-08T18:13:18Z",
+    "content_schema_version": "2",
+    "content_version": "2.3.0-dev",
+    "models": "{\"arbiter\": \"gpt-6-luna\", \"deepseek\": \"deepseek-flash\", \"openai\": \"gpt-6-luna\", \"reviewer\": \"deepseek-v4-pro\", \"reviewer_flash\": \"deepseek-flash\"}",
+    "native_langs": "[\"de\", \"en\", \"es\", \"fr\", \"tr\"]",
+    "pairs": "[{\"target\": \"en\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"en\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1143, \"A2\": 2304, \"B1\": 4366, \"B2\": 5341, \"C1\": 1495}}, {\"target\": \"tr\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"tr\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 1309, \"A2\": 3125, \"B1\": 3856, \"B2\": 3472, \"C1\": 983}}, {\"target\": \"de\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"de\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 957, \"A2\": 2345, \"B1\": 4080, \"B2\": 3877, \"C1\": 943}}, {\"target\": \"es\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"es\", \"native\": \"fr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 951, \"A2\": 2623, \"B1\": 4253, \"B2\": 5019, \"C1\": 1133}}, {\"target\": \"fr\", \"native\": \"en\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"tr\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"de\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}, {\"target\": \"fr\", \"native\": \"es\", \"levels\": [\"A1\", \"A2\", \"B1\", \"B2\", \"C1\"], \"senses\": {\"A1\": 923, \"A2\": 2449, \"B1\": 4080, \"B2\": 4571, \"C1\": 1185}}]",
+    "prompt_versions": "{\"de\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v8\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"en\": {\"content_arbiter\": \"v3\", \"content_audit\": \"v3\", \"content_generate\": \"v3\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v8\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v5\", \"senses_vote\": \"v4\", \"translate\": \"v3\", \"translate_arbiter\": \"v3\", \"translate_check\": \"v4\"}, \"es\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v8\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"fr\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v5\", \"content_generate\": \"v5\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v8\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v7\", \"senses_vote\": \"v7\", \"translate\": \"v5\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}, \"tr\": {\"content_arbiter\": \"v4\", \"content_audit\": \"v4\", \"content_generate\": \"v4\", \"content_review\": \"v2\", \"final_verification\": \"v3\", \"native_content\": \"v8\", \"senses_arbiter\": \"v1\", \"senses_merge\": \"v2\", \"senses_propose\": \"v6\", \"senses_vote\": \"v6\", \"translate\": \"v4\", \"translate_arbiter\": \"v4\", \"translate_check\": \"v5\"}}",
+    "target_lang": "en,tr,de,es,fr",
+    "target_langs": "[\"en\", \"tr\", \"de\", \"es\", \"fr\"]",
+    "upcoming_langs": "[]",
+    "counts": "{\"concepts\": 66783, \"examples\": 66783, \"hints\": 934962, \"senses\": 66783, \"translations\": 452012, \"words\": 43540, \"puzzles\": 18651}"
+  },
+  "content_sha256": "99ac8ed8eb73fc040f87723c1167d632b036bd5c4508864cf2cd444d43e3ad68"
+}

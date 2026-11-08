@@ -1,0 +1,5 @@
+en {'applied': 5, 'skipped': 5, 'rejected': 0, 'not_found': 0, 'rejected_list': []}
+de {'applied': 13, 'skipped': 7, 'rejected': 0, 'not_found': 0, 'rejected_list': []}
+tr {'applied': 10, 'skipped': 8, 'rejected': 0, 'not_found': 0, 'rejected_list': []}
+es {'applied': 6, 'skipped': 6, 'rejected': 0, 'not_found': 0, 'rejected_list': []}
+fr {'applied': 7, 'skipped': 7, 'rejected': 0, 'not_found': 0, 'rejected_list': []}

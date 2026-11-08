@@ -133,7 +133,7 @@ def batches(out, entries, size=20):
         if not keys: return
         name=f'batch_{len(index)+1:03d}'
         text=f"TARGET: {next(iter(entries.values()))['target']}\n\n"+'\n\n'.join(cur)+'\n'
-        (out/'batches'/f'{name}.txt').write_text(text,encoding='utf-8')
+        (out/'batches'/f'{name}.txt').write_bytes(text.encode('utf-8'))
         index.append(dict(batch=name,senses=len(keys),keys=keys.copy(),sha256=hashlib.sha256(text.encode()).hexdigest()))
         cur.clear(); keys.clear()
     for word,ks in groups.items():

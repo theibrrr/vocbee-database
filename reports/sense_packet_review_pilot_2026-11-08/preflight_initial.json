@@ -1,0 +1,146 @@
+[
+  {
+    "target": "en",
+    "key": "handshake:greeting_grip",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "onto:moving_to_surface",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "erscheinen:be_published",
+    "status": "rejected",
+    "problems": [
+      "definition_tr: [\"a verb definition must be a phrase that ends with an infinitive (last word ending in -mak / -mek)\"]"
+    ]
+  },
+  {
+    "target": "de",
+    "key": "eindeutig:definite_certain",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "bekommen:develop_begin_experience",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Raute:rhombus_shape",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ganimet:unexpected_gain",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "başlıca:main_primary",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "confianza:trust_faith",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "grandeza:greatness_quality",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "faire semblant:pretend",
+    "status": "rejected",
+    "problems": [
+      "example_tr: [\"example must contain the primary equivalent 'mış gibi yapmak' (or one of the alternatives: gibi davranmak, numara yapmak); an inflected form is fine\"]"
+    ]
+  },
+  {
+    "target": "fr",
+    "key": "public:public_audience",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "brute:violent_or_uncivilized_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "geben:exist_there_is",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zu:marker_before_infinitive",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zweifach:double_twofold",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "custody:legal_custody",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "amerindio:native_american",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "reparación:fixing_repair",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "grillé:burnt_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "enstrümantal:music_instrumental",
+    "status": "rejected",
+    "problems": [
+      "definition_fr: [\"definition must not contain the primary equivalent 'instrumental' or a word of its family (found: instruments)\"]"
+    ]
+  },
+  {
+    "target": "tr",
+    "key": "haftalık:weekly_wages",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "onun:of_that_person",
+    "status": "ready",
+    "problems": []
+  }
+]

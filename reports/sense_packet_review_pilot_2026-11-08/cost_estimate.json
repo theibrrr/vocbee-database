@@ -1,0 +1,55 @@
+{
+  "service_tier": "flex",
+  "assumption": "Sol flagged-sense rates equal final Codex pilot rates; actual Luna flags are unknown. No paid calls.",
+  "targets": {
+    "en": {
+      "senses": 14649,
+      "pilot_flagged": 2,
+      "pilot_size": 200,
+      "assumed_sol_senses": 148,
+      "luna_usd": 1.12522403,
+      "sol_usd": 0.2348253,
+      "estimate_only_output": "luna (gpt-6-luna, flex): 758 çağrı, 14649 anlam | girdi ~3,874,986 token (önbellekten ~1,028,006), çıktı ~3,910,940 → ~$1.13\nsol (gpt-6.1-sol, flex): 8 çağrı, 148 anlam | girdi ~39,456 token (önbellekten ~9,506), çıktı ~40,880 → ~$0.23\n"
+    },
+    "de": {
+      "senses": 12202,
+      "pilot_flagged": 3,
+      "pilot_size": 200,
+      "assumed_sol_senses": 185,
+      "luna_usd": 0.92222011,
+      "sol_usd": 0.29238309999999995,
+      "estimate_only_output": "luna (gpt-6-luna, flex): 620 çağrı, 12202 anlam | girdi ~3,140,344 token (önbellekten ~840,602), çıktı ~3,212,120 → ~$0.92\nsol (gpt-6.1-sol, flex): 10 çağrı, 185 anlam | girdi ~48,494 token (önbellekten ~12,222), çıktı ~51,100 → ~$0.29\n"
+    },
+    "tr": {
+      "senses": 12745,
+      "pilot_flagged": 2,
+      "pilot_size": 200,
+      "assumed_sol_senses": 128,
+      "luna_usd": 0.96485396,
+      "sol_usd": 0.2044214,
+      "estimate_only_output": "luna (gpt-6-luna, flex): 650 çağrı, 12745 anlam | girdi ~3,266,787 token (önbellekten ~881,342), çıktı ~3,364,700 → ~$0.96\nsol (gpt-6.1-sol, flex): 7 çağrı, 128 anlam | girdi ~33,762 token (önbellekten ~8,148), çıktı ~35,680 → ~$0.20\n"
+    },
+    "es": {
+      "senses": 13979,
+      "pilot_flagged": 1,
+      "pilot_size": 200,
+      "assumed_sol_senses": 70,
+      "luna_usd": 1.06366984,
+      "sol_usd": 0.11591069999999999,
+      "estimate_only_output": "luna (gpt-6-luna, flex): 717 çağrı, 13979 anlam | girdi ~3,614,792 token (önbellekten ~972,328), çıktı ~3,706,740 → ~$1.06\nsol (gpt-6.1-sol, flex): 4 çağrı, 70 anlam | girdi ~18,781 token (önbellekten ~4,074), çıktı ~20,200 → ~$0.12\n"
+    },
+    "fr": {
+      "senses": 13208,
+      "pilot_flagged": 3,
+      "pilot_size": 200,
+      "assumed_sol_senses": 200,
+      "luna_usd": 1.0039113499999999,
+      "sol_usd": 0.320298,
+      "estimate_only_output": "luna (gpt-6-luna, flex): 676 çağrı, 13208 anlam | girdi ~3,420,812 token (önbellekten ~916,650), çıktı ~3,496,480 → ~$1.00\nsol (gpt-6.1-sol, flex): 11 çağrı, 200 anlam | girdi ~53,199 token (önbellekten ~13,580), çıktı ~56,000 → ~$0.32\n"
+    }
+  },
+  "luna_usd": 5.07987929,
+  "sol_usd": 1.1678385,
+  "total_usd": 6.24771779,
+  "with_15pct_retry_allowance_usd": 7.1848754585
+}

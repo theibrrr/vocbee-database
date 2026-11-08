@@ -39,6 +39,9 @@ class SensePacketTests(unittest.TestCase):
             m.batches(out, entries, 4)
             index = m.read_json(out / 'index.json')
             self.assertEqual([x['senses'] for x in index], [3, 3])
+            import hashlib
+            for b in index:
+                self.assertEqual(hashlib.sha256((out/'batches'/(b['batch']+'.txt')).read_bytes()).hexdigest(),b['sha256'])
             with self.assertRaises(FileExistsError):
                 m.batches(out, entries, 4)
 

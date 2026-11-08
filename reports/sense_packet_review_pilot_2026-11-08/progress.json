@@ -1,5 +1,5 @@
 {
-  "status": "checkpoint_250",
+  "status": "complete",
   "reviewer": "codex_direct",
   "reviewed": [
     {
@@ -1251,9 +1251,3800 @@
       "target": "de",
       "key": "Atheist:person_without_belief_in_god",
       "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "gemein:mean_unkind",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "gemein:common_shared",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "Arbeitnehmer:employee_worker",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "Militärdienst:military_service",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "zunehmend:increasing",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "zunehmend:increasingly_ever_greater",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "blasen:blow_air",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "blasen:play_wind_instrument",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "jung:young_age",
+      "batch": "batch_003"
+    },
+    {
+      "target": "de",
+      "key": "erscheinen:appear_or_arrive",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "erscheinen:appear_seem",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "erscheinen:be_published",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Anlass:reason_cause",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Anlass:occasion_event_celebration",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Auftrag:task_assignment",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Auftrag:order_commission",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "vermögen:be_able_to",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Abendbrot:evening_meal",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Rolle:actor_role",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Rolle:spool_cylinder",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Rolle:function_part_has",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "infolgedessen:as_a_result",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Dusche:shower_fixture",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Dusche:act_washing_body",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "gewöhnen:become_accustomed",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "Opa:grandfather",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "unklar:not_clear",
+      "batch": "batch_004"
+    },
+    {
+      "target": "de",
+      "key": "zugehen:approach_someone",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "zugehen:close_shut",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "zugehen:proceed_happen",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "zugehen:reach_received_letter",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "ersetzen:replace_substitute",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "ersetzen:compensate_for",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Gymnasium:academic_high_school",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Anzeige:advertisement",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Anzeige:police_report",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Anzeige:display_indicator",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "peinlich:embarrassing",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Einfluss:influence_power",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "eindeutig:unambiguous_clear",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "eindeutig:definite_certain",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "App:software_application",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "illegal:against_the_law",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "nutzen:make_use_of",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "nutzen:be_of_use",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Tendenz:trend_tendency",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "hierbei:in_this_context",
+      "batch": "batch_005"
+    },
+    {
+      "target": "de",
+      "key": "Dreieck:triangle_shape",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Skelett:body_skeleton",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bergab:downhill",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bergab:deteriorating",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bekommen:receive_get",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bekommen:develop_begin_experience",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Stoß:push_impact",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Stoß:stack_pile",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "machtlos:powerless",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Nomen:grammatical_noun",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Übergang:transition_change",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Übergang:crossing_passage",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "außen:outside",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bewaffnet:armed",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "bemerkenswert:noteworthy_remarkable",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Entlassung:dismissal_from_job",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Entlassung:release_from_hospital",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Entlassung:release_from_prison",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "zuversichtlich:confident_optimistic",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Besitztum:property_possessions",
+      "batch": "batch_006"
+    },
+    {
+      "target": "de",
+      "key": "Kollege:workmate_colleague",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Zettel:slip_of_paper",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "einstellen:hire_employ",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "einstellen:adjust_setting",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "einstellen:stop_cease",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "einstellen:prepare_oneself_adapt",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Katze:domestic_cat",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Kurs:course_class",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Kurs:direction_route",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Kurs:exchange_rate",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Kurs:current_market_price",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "fürchterlich:terrible_awful",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Völkermord:genocide",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "bedrängen:pressure_persistently",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "bedrängen:crowd_physically",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Nacken:back_of_neck",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Gleichgewicht:physical_balance",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Gleichgewicht:state_of_equilibrium",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "versorgen:provide_supply",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "versorgen:care_for",
+      "batch": "batch_007"
+    },
+    {
+      "target": "de",
+      "key": "Schlagwort:catchword_slogan",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Schlagwort:keyword",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Klage:legal_lawsuit",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Klage:complaint_grievance",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Bruch:fracture_break",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Bruch:breach_violation",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Bruch:mathematical_fraction",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "auskommen:get_along_with",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "auskommen:manage_financially",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "auskommen:manage_without",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Olive:fruit",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Riss:tear_crack",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Riss:crack_gap",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Fels:rock_mass",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "bedauernswert:pitiable_unfortunate",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "metrisch:metric_measurement",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Kohlendioxid:carbon_dioxide",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Raute:rhombus_shape",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "Raute:hash_symbol",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "beheimaten:provide_home",
+      "batch": "batch_008"
+    },
+    {
+      "target": "de",
+      "key": "hinterher:following_behind",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "hinterher:afterwards",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "unser:our_possessive",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "Nervensystem:body_nervous_system",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "Lebensraum:habitat",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "E-Mail:electronic_message",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "unhöflich:impolite_rude",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "Dienstleistung:service_offering",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "französisch:french_related",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "gutaussehend:good_looking",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "flüchtig:cursory",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "flüchtig:fleeting",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "flüchtig:fugitive",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "bezahlen:pay_money",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "Reisepass:travel_passport",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "erobern:conquer_military",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "erobern:win_over_people",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "optimieren:optimize",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "separat:separate_apart",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "ethnisch:ethnic",
+      "batch": "batch_009"
+    },
+    {
+      "target": "de",
+      "key": "dürfen:be_allowed",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "nationalsozialistisch:nazi_ideology",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Rollstuhl:wheelchair",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "füreinander:for_each_other",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "vermitteln:convey_knowledge",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "vermitteln:arrange_or_broker",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "vermitteln:mediate_between",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "gierig:greedy_desire",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "länglich:elongated_oval",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "gegebenenfalls:if_necessary",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "bemerkbar:noticeable",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Unsterblichkeit:immortality",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "schnitzen:carve_by_cutting",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Schöpfung:act_of_creating",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Schöpfung:created_artistic_work",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "entgegeneilen:rush_towards",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Mitmensch:fellow_human",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "zusprechen:encourage_comfort",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "zusprechen:award_grant",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Ausschlag:skin_rash",
+      "batch": "batch_010"
+    },
+    {
+      "target": "de",
+      "key": "Analphabet:illiterate_person",
+      "batch": "batch_011"
+    },
+    {
+      "target": "de",
+      "key": "jahrhundertelang:lasting_centuries",
+      "batch": "batch_011"
+    },
+    {
+      "target": "de",
+      "key": "slawisch:slavic_peoples_languages",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "muhbir:informant",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "versiyon:version",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "elektrik süpürgesi:vacuum_cleaner",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "zencefil:ginger_spice",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "küçük:small_size",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "küçük:young_age",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "küçük:minor_unimportant",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "küçük:young_person",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "jargon:specialized_language",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "cambaz:acrobat",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "cambaz:tightrope_walker",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "cambaz:cunning_person",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "sağlık:health_state",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "gerekmek:be_needed",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "fiyort:coastal_inlet",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "asık:sullen_face",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "dramatize etmek:adapt_for_stage",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "dramatize etmek:exaggerate",
+      "batch": "batch_001"
+    },
+    {
+      "target": "tr",
+      "key": "borçlu:owing_money",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "borçlu:debtor_person",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "borçlu:indebted_help_good",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "boncuk:small_bead",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "magazin:celebrity_news",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "kalem:writing_implement",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "kalem:item_entry",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "göndermek:send_dispatch",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "muhtıra:memorandum",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "muhtıra:military_ultimatum",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "her zaman:always",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "kullanışlı:practical_useful",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "rafting:whitewater_rafting",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "sükunet:calmness",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "diyar:region_land",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "ferah:spacious_airy",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "ferah:relief_ease",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "galeri:art_gallery",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "galeri:showroom_business_where",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "yumurtlamak:lay_eggs",
+      "batch": "batch_002"
+    },
+    {
+      "target": "tr",
+      "key": "çevirmek:turn_rotate",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "çevirmek:translate",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "çevirmek:convert",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "çevirmek:surround",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "habitat:natural_environment",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "sözlükçe:glossary",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "jinekolog:gynecologist",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "top:ball_round_object",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "top:cannon_gun",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "top:roll_bolt_fabric",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "iksir:magic_potion",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "vaka:case_instance",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "şakacı:playful_joking",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "sağduyu:common_sense",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "düşünme:thinking",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "pamuk:cotton_material",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "ayakta durmak:be_standing",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "ayartmak:tempt",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "jimnastik:gymnastics_sport",
+      "batch": "batch_003"
+    },
+    {
+      "target": "tr",
+      "key": "ardından:after_that",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "ardından:behind_someone",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "sivil:not_military",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "sivil:plainclothes",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "fakat:but_however",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "kılıf:protective_cover",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "kılıf:pretext_conceal_real",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "çocukluk:childhood_period",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "doldurmak:fill_container",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "doldurmak:complete_form",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "doldurmak:occupy_time_space",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "heba olmak:be_wasted",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "tekil:grammar_singular",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "serum:medical_iv_fluid",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "serum:cosmetic_serum",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "örtüşmek:coincide_agree",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "örtüşmek:overlap",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "oryantal:belly_dancer",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "oryantal:eastern_oriental",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "silisyum:chemical_element_silicon",
+      "batch": "batch_004"
+    },
+    {
+      "target": "tr",
+      "key": "ganimet:war_booty",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "ganimet:unexpected_gain",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "dingin:calm_quiet",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "maket:scale_model",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "vızıldamak:buzz_insect",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "cenaze:funeral",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "cenaze:corpse",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "meteoroloji:weather_science",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "meteoroloji:weather_forecast_service",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "herif:man_guy",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "başka:other_different",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "başka:another_additional",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "başka:besides_apart_from",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "acele:hurry",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "acele:urgent",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "acele:quickly_hurriedly",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "cesaretlendirmek:encourage",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "sık sık:frequently",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "seslenmek:call_out_to",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "fena değil:fairly_good",
+      "batch": "batch_005"
+    },
+    {
+      "target": "tr",
+      "key": "popüler:well_known",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "safha:stage_phase",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "tuzak:trap_device",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "tuzak:trick_plot",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "süzmek:filter_strain",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "süzmek:look_scrutinize",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "deniz ürünleri:seafood",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "kanıtlamak:prove_demonstrate",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "retina:eye_retina",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "başka yerde:elsewhere",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "altyapı:infrastructure",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "altyapı:foundation_basis",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "nasır:callus",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "diş hekimi:dentist",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "üvey anne:stepmother",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "kaba:rude_impolite",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "kaba:coarse_rough",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "kaba:crude_unrefined",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "sayıca:numerically",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "mikrobiyoloji:study_of_microorganisms",
+      "batch": "batch_006"
+    },
+    {
+      "target": "tr",
+      "key": "çiş yapmak:urinate",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "geçenlerde:recently",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "bemol:flat_sign_music",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "sosyolojik:sociological",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "serbest:free_unrestricted",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "serbest:freely",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "bakan:government_minister",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "beyzbol:baseball_sport",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "sabote etmek:deliberately_undermine",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "gazlı içecek:carbonated_drink",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "gülücük:little_smile",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "sevgili:romantic_partner",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "sevgili:dear_beloved",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "süit:hotel_suite",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "şnorkel:diving_tube",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "her zamanki:usual_customary",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "ideolojik:relating_to_ideology",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "hemen hemen:almost",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "düşman:enemy_person",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "düşman:hostile",
+      "batch": "batch_007"
+    },
+    {
+      "target": "tr",
+      "key": "esas olarak:mainly",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "turuncu:orange_color",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "atölye:workshop_studio",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "atölye:practical_session_participants",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "arena:event_venue",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "arena:field_of_activity",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "pop:popular_music",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "idam:death_penalty",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "bu gece:tonight",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "kahretmek:grieve_distress",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "şu:this_that_demonstrative",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "şu:that_one_pronoun",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "gasp:robbery",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "oluk:roof_gutter",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "makam:official_position",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "makam:office_room_person",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "defnetmek:bury_dead",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "değişmez:unchangeable",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "çelişmek:contradict",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "bilgin:learned_person",
+      "batch": "batch_008"
+    },
+    {
+      "target": "tr",
+      "key": "ufacık:very_small",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "başlıca:main_primary",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "tornavida:screwdriver_tool",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "partner:romantic_partner",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "partner:business_partner",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "partner:person_one_dances",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "padişah:sultan_ruler",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "onur:self_respect_pride",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "dert:problem_trouble",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "hantal:clumsy_awkward",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "hantal:bulky_cumbersome",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "titreşmek:vibrate",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "kez:occasion_time",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "suçlamak:blame_accuse",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "aroma:pleasant_smell_or_flavor",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "kafasını karıştırmak:confuse",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "akut:medical_acute",
+      "batch": "batch_009"
+    },
+    {
+      "target": "tr",
+      "key": "tanımak:know_be_acquainted",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "tanımak:recognize",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "tanımak:acknowledge_admit",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "tanımak:grant_right_permission",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "kudret:power_ability",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "gramer:grammar_rules",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "sofa:hall_house_onto",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "reform:improvement_change",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "muhatap:addressee_interlocutor",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "yer ayırtma:reservation_booking",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "kıvrak:agile_nimble",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "kıvrak:skillful_deft",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "azarlamak:scold_reprimand",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "bale:ballet_dance",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "etik:ethical_moral",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "etik:ethics_moral",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "okuyucu:person_who_reads",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "alıştırma yapmak:practice_exercise",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "ekili:cultivated_planted",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "prototip:prototype",
+      "batch": "batch_010"
+    },
+    {
+      "target": "tr",
+      "key": "tasnif:classification",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "örneğin:for_example",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "jeolojik:geological",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "teleskop:optical_instrument",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "muhtaç olmak:need_or_depend_on",
+      "batch": "batch_011"
+    },
+    {
+      "target": "tr",
+      "key": "pir:master_expert",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "prolongar:extend_duration",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "prolongar:extend_length",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "localización:location_place",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "localización:finding_location",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "terriblemente:extremely_very",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "menta:mint_plant",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "evangelio:gospel_bible",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "evangelio:truth_doctrine",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "valiente:brave_courageous",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "certamen:competition_contest",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "impureza:lack_of_purity",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "impureza:unwanted_substance_mixed",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "casilla:form_box",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "casilla:board_square",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "casilla:mailbox",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "empleado:worker_employee",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "deportista:athlete_person",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "deportista:sporty",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "engaño:deception_trick",
+      "batch": "batch_001"
+    },
+    {
+      "target": "es",
+      "key": "educación:schooling_teaching",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "educación:good_manners",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "doctor:medical_doctor",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "doctor:university_degree",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "armónica:harmonica_instrument",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "encantar:love_like_very_much",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "deficiente:inadequate",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "adaptación:adjustment_process",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "adaptación:film_version",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "prestigioso:prestigious_reputable",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "escupir:spit_from_mouth",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "promulgar:enact_law",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "promulgar:announce_proclaim",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "fortalecer:make_stronger",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "cerca:nearby",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "cerca:fence_barrier",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "estudioso:studious",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "estudioso:scholar",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "irregularidad:lack_of_regularity",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "utópico:idealistic_unrealistic",
+      "batch": "batch_002"
+    },
+    {
+      "target": "es",
+      "key": "coreano:korean_language",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "coreano:person_korea",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "rescatar:save_from_danger",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "rescatar:recover_possession",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "economía:economic_system",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "economía:study_of_economics",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "independiente:not_dependent",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "paño:cloth_fabric",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "cesta:basket_container",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "algoritmo:computing_algorithm",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "avestruz:ostrich_bird",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "aleatorio:random_chance",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "frontera:border_between_countries",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "frontera:limit_boundary",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "consagrar:dedicate_devote",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "consagrar:religious_consecration",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "consagrar:establish_recognize",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "paralelo:parallel_lines",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "paralelo:similar_comparable",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "paralelo:happening_developing_same",
+      "batch": "batch_003"
+    },
+    {
+      "target": "es",
+      "key": "asunto:matter_topic",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "escritor:writer",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "carnal:fleshly_physical",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "máximo:highest_greatest",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "máximo:highest_possible_permitted",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "democrático:democratic_government",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "recluir:confine_imprison",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "fertilizante:fertilizer_substance",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "paquete:parcel_package",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "útero:uterus_womb",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "sinceramente:honestly_frankly",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "modalidad:type_or_mode",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "modalidad:sport_category",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "esquí:ski_equipment",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "esquí:skiing_sport",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "surtir:supply_provide",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "discernir:distinguish_tell_apart",
+      "batch": "batch_004"
+    },
+    {
+      "target": "es",
+      "key": "poner:put_place",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "poner:switch_on",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "poner:give_name",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "poner:play_show",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "poner:put_clothing_oneself",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "fortificación:defensive_fortification",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "fortificación:act_of_strengthening",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "disputar:compete_for",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "disputar:argue_quarrel",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "disputar:play_match",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "contemplar:consider_option",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "contemplar:look_at",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "contemplar:include_allow",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "diseñador:designer_creator",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "copar:occupy_all_places",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "copar:win_top_places",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "tramar:plot_scheme",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "embajador:ambassador",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "prestigio:reputation_standing",
+      "batch": "batch_005"
+    },
+    {
+      "target": "es",
+      "key": "dilatar:expand_widen",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "dilatar:delay_postpone",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "película:film_movie",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "siete:number_seven",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "israelita:israelite_people",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "surgimiento:emergence",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "álamo:poplar_tree",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "siervo:servant_slave",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "fusionar:merge_combine",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "orgullo:self_pride",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "orgullo:arrogance",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "investigador:researcher",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "investigador:investigative",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "investigador:person_investigates_crimes",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "discrepancia:disagreement_difference",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "liceo:secondary_school",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "decrecer:decrease_diminish",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "estufa:cooking_stove",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "estufa:room_heater",
+      "batch": "batch_006"
+    },
+    {
+      "target": "es",
+      "key": "prescindir:do_without",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "prescindir:exclude_omit",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "votante:voter",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "claro:easy_to_understand",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "claro:of_course",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "claro:bright_light",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "claro:light_colour",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "acre:unit_of_area",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "formalmente:in_a_formal_manner",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "formalmente:officially",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "semanal:weekly",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "respetuoso:showing_respect",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "regar:water_or_sprinkle",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "negativamente:adversely",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "deducir:infer_conclude",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "deducir:subtract_amount",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "eclesiástico:church_related",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "eclesiástico:clergyman",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "en otra parte:elsewhere",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "prisionero:captive_person",
+      "batch": "batch_007"
+    },
+    {
+      "target": "es",
+      "key": "micrófono:microphone_device",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "legendario:legendary",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "afueras:outskirts",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "dramático:theatrical_dramatic",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "dramático:very_serious_distressing",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "origen:origin_source",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "origen:nationality_ancestry",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "racha:streak_period",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "racha:gust_of_wind",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "promover:encourage_development",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "promover:organize_publicize_event",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "promover:promote_higher_rank",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "sucesor:person_who_follows",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "sucesor:person_takes_over",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "organizar:plan_arrange",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "organizar:put_in_order",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "etiqueta:label_tag",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "etiqueta:social_etiquette",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "mortalidad:death_rate",
+      "batch": "batch_008"
+    },
+    {
+      "target": "es",
+      "key": "seco:not_wet_dry",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "seco:dried_food",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "seco:abrupt_brusque",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "seco:wine_not_sweet",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "inspiración:creative_inspiration",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "tranquilo:calm_relaxed",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "tranquilo:quiet_place",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "crítico:critical_disapproving",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "crítico:crucial_decisive",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "crítico:person_evaluates_books",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "gigante:giant_huge",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "gigante:imaginary_person_enormous",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "y:and_conjunction",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "pizca:small_amount",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "controversia:controversy",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "alzado:raised_up",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "costura:sewing_activity",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "costura:seam_line",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "bombero:firefighter",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "valle:valley_landform",
+      "batch": "batch_009"
+    },
+    {
+      "target": "es",
+      "key": "votar:cast_vote",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "desempeñar:perform_role",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "desempeñar:act_in_play",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "confianza:trust_faith",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "confianza:self_confidence",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "confianza:familiarity_ease_dealing",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "agresivo:hostile_aggressive",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "agresivo:forceful_energetic",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "funcionario:civil_servant",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "pereza:laziness",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "válvula:mechanical_valve",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "válvula:body_valve",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "gustar:like_enjoy",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "caos:disorder_confusion",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "corromper:corrupt_morally",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "detector:detection_device",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "festival:festival_event",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "grandeza:greatness_quality",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "comisaría:police_station",
+      "batch": "batch_010"
+    },
+    {
+      "target": "es",
+      "key": "meter:put_in",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "meter:cause_to_be",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "meter:score_goal",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "casamiento:wedding_ceremony",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "retomar:resume_continue",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "fiebre:fever",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "león:lion_animal",
+      "batch": "batch_011"
+    },
+    {
+      "target": "es",
+      "key": "palabra:word_term",
+      "batch": "batch_011"
+    },
+    {
+      "target": "fr",
+      "key": "ultérieurement:later_in_time",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "réception:hotel_front_desk",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "réception:formal_party",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "réception:act_receiving_such",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "béquille:walking_crutch",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "béquille:kickstand_bike",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "saisie:seizure_confiscation",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "saisie:data_entry",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "impossible:not_possible",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "impossible:unbearable_person",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "thé:tea_drink",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "faire semblant:pretend",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "hésiter:be_undecided",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "habituel:usual_customary",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "postal:related_to_mail",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "pipe:smoking_pipe",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "appartement:flat_dwelling",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "dessein:intention_purpose",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "regarder:look_at",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "regarder:watch_view",
+      "batch": "batch_001"
+    },
+    {
+      "target": "fr",
+      "key": "corridor:hallway_passage",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "homosexualité:homosexuality",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "immiscer:meddle_interfere",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "fructueux:fruitful_successful",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "déchu:fallen_deposed",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "déchu:degenerate_degraded",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "bagarre:fight_brawl",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "figuier:fig_tree",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "montant:amount_sum",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "montant:rising",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "oasis:desert_oasis",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "oasis:peaceful_refuge",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "demoiselle:young_unmarried_woman",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "demoiselle:dragonfly",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "entrevoir:glimpse_see",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "entrevoir:foresee_expect",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "voilier:sailing_boat",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "guérir:recover_from_illness",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "guérir:cure_someone",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "virtuel:computer_simulated",
+      "batch": "batch_002"
+    },
+    {
+      "target": "fr",
+      "key": "concilier:reconcile_combine",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "haine:hatred",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "rencontrer:meet_person",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "rencontrer:encounter_something",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "ferry:ferry_boat",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "manager:manage_run",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "manager:person_manages_business",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "armé:armed_with_weapons",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "bac:school_exam",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "bac:container_tub",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "bac:ferry_boat",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "millier:thousand_quantity",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "ressusciter:bring_back_to_life",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "ressusciter:come_back_to_life",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "osciller:swing_back_forth",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "osciller:fluctuate",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "osciller:waver_hesitate",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "sortant:outgoing_leaving",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "mot:word_language",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "mot:short_message",
+      "batch": "batch_003"
+    },
+    {
+      "target": "fr",
+      "key": "abonné:subscriber",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "abonné:subscribed",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "mosaïque:mosaic_artwork",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "issu:originating_from",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "touche:keyboard_key",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "touche:small_amount",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "humanité:human_race",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "humanité:kindness_compassion_toward",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "annuel:yearly_annual",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "science:scientific_study",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "public:public_audience",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "public:open_to_all",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "public:provided_managed_government",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "sève:plant_sap",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "jetée:pier_structure",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "congé:leave_of_absence",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "enfantin:childish_immature",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "enfantin:childlike",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "enfantin:very_easy_do",
+      "batch": "batch_004"
+    },
+    {
+      "target": "fr",
+      "key": "courber:bend_make_curved",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "courber:bow_lower_body",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "basse:bass_instrument",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "serein:calm_serene",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "serein:clear_weather",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "mur:wall_structure",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "permanence:permanence_duration",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "permanence:office_hours",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "demande:request",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "demande:official_application",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "demande:economic_demand",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "promotion:price_discount",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "promotion:career_advancement",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "promotion:advertising_campaign",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "réforme:change_improvement",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "casier:locker_compartment",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "casier:crate_box",
+      "batch": "batch_005"
+    },
+    {
+      "target": "fr",
+      "key": "relevé:bank_statement",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "relevé:elevated_raised",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "relevé:record_measurements",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "relevé:spicy_flavor",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "étagère:shelf_furniture",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "obsolète:outdated_obsolete",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "poirier:pear_tree",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "localiser:find_location",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "localiser:limit_to_area",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "application:software_app",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "application:act_putting_rule",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "spécialiser:specialize_focus",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "limousine:luxury_car",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "serpent:snake_reptile",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "développer:grow_increase",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "développer:expand_business",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "développer:explain_in_detail",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "développer:develop_photographic_film",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "combinaison:combination",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "combinaison:one_piece_garment",
+      "batch": "batch_006"
+    },
+    {
+      "target": "fr",
+      "key": "baliser:mark_out_path",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "pose:installation_fitting",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "pose:body_position",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "saumon:fish_salmon",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "acceptable:acceptable_satisfactory",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "malade:sick_ill",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "malade:patient_person",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "jugement:opinion_assessment",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "jugement:legal_ruling",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "jugement:good_sense",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "enquêteur:investigator",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "enquêteur:surveyor_pollster",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "arrêté:official_decree",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "arrêté:stopped_halted",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "singer:imitate",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "satisfaire:satisfy",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "dépenser:spend_money",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "dépenser:use_up_energy",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "revivre:experience_again",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "revivre:live_again_recover",
+      "batch": "batch_007"
+    },
+    {
+      "target": "fr",
+      "key": "familiariser:make_familiar",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "parole:spoken_word",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "parole:word_utterance",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "parole:lyrics_song",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "parole:promise_assurance_one",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "décès:death",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "escargot:edible_snail",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "reconnaissable:recognizable",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "commis:sales_assistant",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "étreindre:hug_embrace",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "brute:violent_or_uncivilized_person",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "accompagnement:support_help",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "accompagnement:food_side_dish",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "accompagnement:music_played_support",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "démon:evil_spirit",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "bon:good_quality",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "bon:correct_right",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "bon:voucher_coupon",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "célibataire:unmarried_single",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "entraider:help_each_other",
+      "batch": "batch_008"
+    },
+    {
+      "target": "fr",
+      "key": "amérindien:native_american",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "flanc:body_side",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "flanc:mountain_side",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "écolier:schoolboy_pupil",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "rendre:give_back",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "rendre:make_become",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "rendre:go_particular_place",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "imperméable:waterproof_material",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "imperméable:raincoat",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "comptabilité:accounting_bookkeeping",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "analyse:analysis_examination",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "analyse:medical_test",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "kilo:kilogram_weight",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "délire:madness_ravings",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "délire:wild_fun",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "délire:absurdity",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "lavande:lavender_plant",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "loterie:lottery_game",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "finement:delicately_finely",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "finement:very_small_pieces",
+      "batch": "batch_009"
+    },
+    {
+      "target": "fr",
+      "key": "chuchoter:whisper_speak_softly",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "chameau:camel_animal",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "historique:historical_related_to_history",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "historique:history_of_past_events",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "historique:important_significant_history",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "envers:towards_attitude",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "envers:reverse_side_fabric",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "soucier:care_about",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "souvent:often_frequently",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "sincérité:honesty_sincerity",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "perche:long_pole",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "perche:perch_fish",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "entre:between_two_things",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "céder:give_way_yield",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "céder:break_under_pressure",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "céder:transfer_ownership",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "chaud:hot_temperature",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "chaud:heated_intense",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "ramper:crawl_creep",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "périple:long_journey",
+      "batch": "batch_010"
+    },
+    {
+      "target": "fr",
+      "key": "martyr:person_killed_for_beliefs",
+      "batch": "batch_011"
+    },
+    {
+      "target": "fr",
+      "key": "hindou:hindu_religion",
+      "batch": "batch_011"
+    },
+    {
+      "target": "fr",
+      "key": "aisé:easy",
+      "batch": "batch_011"
+    },
+    {
+      "target": "fr",
+      "key": "aisé:wealthy",
+      "batch": "batch_011"
     }
   ],
-  "seed_reviewed": [],
+  "seed_reviewed": [
+    {
+      "target": "de",
+      "key": "geben:exist_there_is"
+    },
+    {
+      "target": "de",
+      "key": "zu:marker_before_infinitive"
+    },
+    {
+      "target": "de",
+      "key": "zweifach:double_twofold"
+    },
+    {
+      "target": "en",
+      "key": "custody:legal_custody"
+    },
+    {
+      "target": "es",
+      "key": "amerindio:native_american"
+    },
+    {
+      "target": "es",
+      "key": "reparación:fixing_repair"
+    },
+    {
+      "target": "fr",
+      "key": "grillé:burnt_out"
+    },
+    {
+      "target": "tr",
+      "key": "enstrümantal:music_instrumental"
+    },
+    {
+      "target": "tr",
+      "key": "haftalık:weekly_wages"
+    },
+    {
+      "target": "tr",
+      "key": "onun:of_that_person"
+    }
+  ],
   "checkpoints": [
     {
       "reviewed": 250,
@@ -1262,15 +5053,43 @@
       "fix_rows": 6,
       "recorded_at": "2026-11-08T17:49:14.160297+00:00",
       "reading_minutes_approx": 3
+    },
+    {
+      "reviewed": 500,
+      "content_findings": 13,
+      "issues": 11,
+      "reading_minutes_approx": 3,
+      "notification_at_count": 537,
+      "recorded_at": "2026-11-08T17:51:49+00:00"
+    },
+    {
+      "reviewed": 750,
+      "content_findings": 14,
+      "affected_senses": 8,
+      "recorded_at": "2026-11-08T17:53:25.234758+00:00",
+      "reading_minutes_approx": 6
+    },
+    {
+      "reviewed": 1000,
+      "content_findings": 23,
+      "affected_senses": 13,
+      "recorded_at": "2026-11-08T17:54:29.994816+00:00",
+      "reading_minutes_approx": 9
     }
   ],
-  "remaining_random": 750,
-  "applied": 0,
+  "remaining_random": 0,
+  "applied": 41,
   "api_calls": 0,
   "azure_recorded_cost_usd": 122.8736,
   "notes": [
-    "Packet de/batch_003 was displayed in full; only its first 10 senses through Atheist are counted/adjudicated. Remaining 10 must be reviewed on continuation.",
-    "Prompt alternatives in definitions are permitted by existing decision 92; primary-answer leakage is in scope.",
-    "All source DBs are unchanged. Tests use mocked clients; printed mock costs are not real API spend."
-  ]
+    "All 1000 random senses and 10 separately labelled seeds directly reviewed.",
+    "Known seeds and worked geben example were disclosed beforehand; detection is not blind recall.",
+    "Checkpoint 500 notification was emitted at 537 due to reading complete batches; its finding count was then 11 issues / 13 proposed fields.",
+    "Elapsed reading time is approximate; preparations, interruption and implementation are excluded.",
+    "Alternatives in definitions are permitted under decision 92; primary answer leakage is in scope."
+  ],
+  "seed_detected": 10,
+  "final_random_content_fields": 19,
+  "final_random_affected_senses": 11,
+  "completed_at": "2026-11-08T18:15:18.139812+00:00"
 }

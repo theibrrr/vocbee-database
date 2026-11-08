@@ -1,4 +1,7 @@
-# Anlam paketi pilotu — 250 durağı (2026-11-08)
+# Tarihsel kayıt: anlam paketi pilotu — 250 durağı (2026-11-08)
+
+Bu ilk durak kaydıdır. Pilot sonradan 1.000/1.000'e tamamlandı; nihai sonuçlar
+`docs/findings/sense_packet_review_pilot_2026-11-08.md` ve buradaki `summary.json` içindedir.
 
 Kullanıcının her 250 anlamda durma talimatıyla ilk limit ölçüm durağı.
 Pilot tamamlanmadı. Rastgele 250/1.000 anlam: EN 200, DE 50; diğerleri 0.

@@ -1,0 +1,32 @@
+{
+  "en": {
+    "pilot_flagged_senses": 2,
+    "pilot_senses": 200,
+    "assumed_flagged_senses": 147,
+    "estimated_packet_senses": 148
+  },
+  "de": {
+    "pilot_flagged_senses": 4,
+    "pilot_senses": 200,
+    "assumed_flagged_senses": 245,
+    "estimated_packet_senses": 246
+  },
+  "tr": {
+    "pilot_flagged_senses": 2,
+    "pilot_senses": 200,
+    "assumed_flagged_senses": 128,
+    "estimated_packet_senses": 128
+  },
+  "es": {
+    "pilot_flagged_senses": 2,
+    "pilot_senses": 200,
+    "assumed_flagged_senses": 140,
+    "estimated_packet_senses": 140
+  },
+  "fr": {
+    "pilot_flagged_senses": 3,
+    "pilot_senses": 200,
+    "assumed_flagged_senses": 199,
+    "estimated_packet_senses": 200
+  }
+}

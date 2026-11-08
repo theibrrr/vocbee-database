@@ -1,0 +1,46 @@
+{
+  "random_senses": 1000,
+  "per_target_reviewed": {
+    "en": 200,
+    "de": 200,
+    "tr": 200,
+    "es": 200,
+    "fr": 200
+  },
+  "random_affected_senses": 11,
+  "random_corrected_fields": 19,
+  "random_affected_rate_pct": 1.1,
+  "seed_senses": 10,
+  "seed_detected": 10,
+  "seed_corrected_fields": 22,
+  "total_changed_fields": 41,
+  "confirmation_rows": 33,
+  "pending": 0,
+  "rejected": 0,
+  "confidence": {
+    "high": 74
+  },
+  "per_target_fields": {
+    "en": 3,
+    "de": 6,
+    "tr": 2,
+    "es": 3,
+    "fr": 5
+  },
+  "per_target_affected_senses": {
+    "en": 2,
+    "de": 3,
+    "tr": 2,
+    "es": 1,
+    "fr": 3
+  },
+  "reading_minutes_approx": 9,
+  "codex_full_reading_hours_approx": 10.017449999999998,
+  "prompt_sha256": "7045557d44f8ecbd7fe980cd324edc97d580044f929f4aa19830b2ae00832d3e",
+  "coverage_verified_at": "2026-11-08T18:10:23.018923+00:00",
+  "tests_passed": 210,
+  "api_calls": 0,
+  "azure_recorded_usd": 122.8736,
+  "export_verified": true,
+  "excel_verified": true
+}
