@@ -228,6 +228,16 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
         with conn:
             if nat is not None:
                 old = native_text.current(conn, sid, cfg.target_lang, nlang)
+                # A changed source makes current() return None, but the old texts still
+                # exist and must remain recoverable in the correction audit log.
+                audit_old = old
+                if audit_old is None:
+                    previous_d = conn.execute('SELECT text FROM definitions WHERE sense_id=? AND lang=?',
+                                              (sid, nlang)).fetchone()
+                    previous_e = conn.execute('SELECT text, form_used FROM examples WHERE sense_id=? AND lang=? ORDER BY example_id',
+                                              (sid, nlang)).fetchone()
+                    if previous_d and previous_e:
+                        audit_old = dict(definition=previous_d[0], example=previous_e[0], form_used=previous_e[1])
                 if field.startswith("definition_"):
                     v = native_text.tidy(v, nlang)
                     if old and old["definition"] == v:
@@ -247,7 +257,7 @@ def apply_fixes(cfg: Config, path: str | Path, *, source_default: str = "claude_
                         continue
                     native_text.record(conn, sid, cfg.target_lang, nlang, definition=None, example=None, form_used=None,
                                   decided_by=source)
-                log("applied", old)
+                log("applied", audit_old)
             elif field == "definition":
                 old = conn.execute("SELECT text FROM definitions WHERE sense_id=? AND lang=?",
                                    (sid, cfg.target_lang)).fetchone()

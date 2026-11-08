@@ -198,6 +198,28 @@ class NativePipeline(tem.ExportMulti):
         self.assertEqual(st["rejected"], 1)
         self.assertIn("stale or missing", st["rejected_list"][0])
 
+    def test_stale_native_acceptance_preserves_actual_old_texts(self):
+        cfg, conn, sid = self.de()
+        old_definition = 'karanlıkta ışık veren elektrikli araç'
+        old_example = 'Yatmadan önce koridordaki lambayı söndür.'
+        with conn:
+            native.record(conn, sid, 'de', 'tr', definition=old_definition,
+                          example=old_example, form_used='lambayı', decided_by='test')
+            conn.execute("UPDATE definitions SET text=text || ' im Haus' WHERE sense_id=? AND lang='de'", (sid,))
+        self.assertIsNone(native.current(conn, sid, 'de', 'tr'))
+        conn.close()
+        path = self.tmp / 'stale_fix.jsonl'
+        path.write_text(json.dumps(dict(key='Lampe:light_device', field='native_ok_tr', new_value='true')),
+                        encoding='utf-8')
+        stats = apply_fixes(cfg, path)
+        self.assertEqual(stats['applied'], 1, stats)
+        conn = db.connect(cfg.path('pipeline_db'))
+        old = json.loads(conn.execute("SELECT old_value FROM manual_fixes WHERE field='native_ok_tr'").fetchone()[0])
+        self.assertEqual(old['definition'], old_definition)
+        self.assertEqual(old['example'], old_example)
+        self.assertEqual(old['form_used'], 'lambayı')
+        conn.close()
+
 
 if __name__ == "__main__":
     unittest.main()

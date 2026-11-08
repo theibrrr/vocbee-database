@@ -49,3 +49,26 @@ class SensePacketTests(unittest.TestCase):
         self.assertNotIn('confidence', old['required'])
         self.assertIn('confidence', new['required'])
         self.assertEqual(new['properties']['confidence']['enum'], ['high','low'])
+
+    def test_collector_requires_all_source_dependencies(self):
+        m = module('collect_sense_review')
+        rows = [dict(field='definition'), dict(field='native_ok_tr')]
+        self.assertEqual(len(m.dependencies(rows, 'en')), 3)
+        rows += [dict(field='native_ok_'+n) for n in ['de','es','fr']]
+        self.assertEqual(m.dependencies(rows,'en'), [])
+        self.assertTrue(m.dependencies([dict(field='translation_tr')],'en'))
+        self.assertTrue(m.dependencies([dict(field='example_tr')],'en'))
+
+    def test_collector_rejects_conflicting_or_unsafe_fields(self):
+        m=module('collect_sense_review')
+        import json
+        with tempfile.TemporaryDirectory() as tmp:
+            path=Path(tmp)/'fixes.jsonl'
+            row=dict(key='x:y',target='en',field='drop_sense',old_value='',new_value='',
+                     alternatives=[],form_used='',severity='error',confidence='high',reason='x',source='test')
+            path.write_text(json.dumps(row),encoding='utf-8')
+            with self.assertRaises(ValueError):m.load_findings(path)
+            row['field']='translation_tr'
+            other=dict(row,new_value='a')
+            path.write_text(json.dumps(row)+'\n'+json.dumps(other),encoding='utf-8')
+            with self.assertRaises(ValueError):m.load_findings(path)
