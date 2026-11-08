@@ -171,6 +171,14 @@ SCHEMA = {
 }
 
 # decision 98: the second reviewer also judges every note of the first one (prompts/dictionary_review.v2.md)
+SENSE_SCHEMA = json.loads(json.dumps(SCHEMA))
+_sense_item = SENSE_SCHEMA['properties']['fixes']['items']
+for _name in ('target', 'old_value', 'confidence', 'source'):
+    _sense_item['required'].append(_name)
+    _sense_item['properties'][_name] = {'type': 'string'}
+_sense_item['properties']['confidence']['enum'] = ['high', 'low']
+_sense_item['properties']['severity']['enum'] = ['error']
+
 SCHEMA_NOTES = json.loads(json.dumps(SCHEMA))
 SCHEMA_NOTES["required"].append("note_decisions")
 SCHEMA_NOTES["properties"]["note_decisions"] = {"type": "array", "items": {
@@ -429,6 +437,9 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
         elif prompt and schema == "followup":
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
                               FOLLOWUP_SCHEMA, "followup")
+        elif prompt and (schema == "sense" or prompt.startswith("sense_packet_review.")):
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              SENSE_SCHEMA, "sense_review")
         elif prompt:
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out)
         else:
@@ -567,7 +578,7 @@ if __name__ == "__main__":
     ap.add_argument("--patient", action="store_true", help="flex: wait without limit, never switch tier (decision 95)")
     ap.add_argument("--max-cost", type=float, help="no new call once this run has spent this many dollars")
     ap.add_argument("--estimate-only", action="store_true", help="print the cost estimate and stop")
-    ap.add_argument("--schema", default="review", choices=["review", "followup", "final"],
+    ap.add_argument("--schema", default="review", choices=["review", "followup", "final", "sense"],
                     help="followup: decisions on listed items (prompts/dictionary_followup, decision 100)")
     ap.add_argument("--notes-from", metavar="RESULTS_DIR", help="with --prompt: the fixes in WORK/RESULTS_DIR go to the "
                     "model as the junior editor's notes, and it judges each (decision 98)")
