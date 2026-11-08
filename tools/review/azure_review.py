@@ -186,6 +186,56 @@ SCHEMA_NOTES["properties"]["note_decisions"] = {"type": "array", "items": {
     "properties": {"key": {"type": "string"}, "field": {"type": "string"},
                    "verdict": {"type": "string", "enum": ["accept", "reject"]}, "reason": {"type": "string"}}}}
 
+# decision 118: the senior editor of the sense-packet review judges the first reviewer's notes (sense_packet_verify)
+SENSE_SCHEMA_NOTES = json.loads(json.dumps(SENSE_SCHEMA))
+SENSE_SCHEMA_NOTES["required"].append("note_decisions")
+SENSE_SCHEMA_NOTES["properties"]["note_decisions"] = SCHEMA_NOTES["properties"]["note_decisions"]
+
+
+SENSE_CHECKS_SCHEMA = json.loads(json.dumps(SENSE_SCHEMA))   # sense_packet_review.v2+: a checklist entry per sense
+SENSE_CHECKS_SCHEMA["required"].append("checks")
+SENSE_CHECKS_SCHEMA["properties"]["checks"] = {"type": "array", "items": {
+    "type": "object", "additionalProperties": False, "required": ["key", "target", "natives"],
+    "properties": {"key": {"type": "string"},
+                   "target": {"type": "string", "enum": ["ok", "issue", "uncertain"]},
+                   "natives": {"type": "array", "items": {
+                       "type": "object", "additionalProperties": False, "required": ["lang", "status"],
+                       "properties": {"lang": {"type": "string"}, "status": {"type": "string",
+                           "enum": ["ok", "issue", "uncertain", "unavailable"]}}}}}}}
+
+
+SENSE_CHECKED_SCHEMA = json.loads(json.dumps(SENSE_SCHEMA))   # sense_packet_review.v3+: the keys read, in order
+SENSE_CHECKED_SCHEMA["required"].append("checked")
+SENSE_CHECKED_SCHEMA["properties"]["checked"] = {"type": "array", "items": {"type": "string"}}
+
+
+SENSE_FLAG_SCHEMA = {   # sense_packet_review.v4+: flags only (decision 118)
+    "type": "object", "additionalProperties": False, "required": ["reviewed", "checked", "flags"],
+    "properties": {
+        "reviewed": {"type": "integer"},
+        "checked": {"type": "array", "items": {"type": "string"}},
+        "flags": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["key", "fields", "problem", "confidence"],
+            "properties": {"key": {"type": "string"}, "fields": {"type": "array", "items": {"type": "string"}},
+                           "problem": {"type": "string"}, "confidence": {"type": "string", "enum": ["high", "low"]}}}}}}
+
+
+def sense_check_gaps(checks: list[dict], expected: list[str], target: str) -> list[str]:
+    """Keys of the batch without exactly one checks entry covering the four native languages (warning only)."""
+    wanted = {"en", "tr", "de", "es", "fr"} - {target}
+    seen = {}
+    for c in checks:
+        seen.setdefault(c["key"], []).append({n["lang"] for n in c["natives"]})
+    return [k for k in expected if len(seen.get(k, [])) != 1 or seen[k][0] != wanted]
+
+
+def flagged_blocks(batch: str, keys: set[str]) -> str:
+    """The TARGET line plus only the ## WORD blocks that contain one of the keys (whole words, siblings included)."""
+    head, *blocks = batch.split("\n## WORD: ")
+    keep = [b for b in blocks if any(f"[{k}]" in b for k in keys)]
+    return head.rstrip("\n") + "\n" + "".join("\n## WORD: " + b.rstrip("\n") + "\n" for b in keep)
+
+
 # Explicit coverage is needed before a final verification batch counts as done.
 FINAL_SCHEMA = json.loads(json.dumps(SCHEMA))
 FINAL_SCHEMA["required"].append("checks")
@@ -402,7 +452,9 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
         if verify:
             raise SystemExit("--prompt has no verify mode")
         system = None
-        out_dir = work / f"results_{name}_{effort}_{prompt.rsplit('.', 1)[1]}{tag}"
+        stem, ver = prompt.rsplit(".", 1)
+        kind = "_verify" if stem == "sense_packet_verify" else ""   # keep apart from a sense_packet_review run
+        out_dir = work / f"results_{name}_{effort}{kind}_{ver}{tag}"
     elif verify:
         system = VERIFY_BY_VERSION[version] + rules.read_text(encoding="utf-8")
         out_dir = work / verify
@@ -424,6 +476,16 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
             user = (bf.read_text(encoding="utf-8") + "\n\nPROPOSED FIXES\n=============\n"
                     + json.dumps(fixes, ensure_ascii=False, indent=1))
             body = build_body(m, system, user, effort, max_out, VERIFY_SCHEMA, "verify")
+        elif prompt and notes_from and prompt.startswith("sense_packet_verify."):   # decision 118
+            rp = work / notes_from / f"{bf.stem}.review.json"
+            fixes = json.loads(rp.read_text(encoding="utf-8"))["fixes"] if rp.exists() else []
+            if not fixes:
+                continue   # nothing flagged: the batch is not sent
+            notes = [{k: x.get(k, "") for k in ("key", "field", "old_value", "new_value", "alternatives", "form_used",
+                                                 "confidence", "reason")} for x in fixes]
+            user = (flagged_blocks(bf.read_text(encoding="utf-8"), {x["key"] for x in fixes})
+                    + "\n\nJUNIOR EDITOR'S NOTES\n=====================\n" + json.dumps(notes, ensure_ascii=False, indent=1))
+            body = build_body(m, *prompt_messages(prompt, user), effort, max_out, SENSE_SCHEMA_NOTES, "sense_verify")
         elif prompt and notes_from:   # decision 98: the first reviewer's fixes as the junior editor's notes
             rp = work / notes_from / f"{bf.stem}.review.json"
             notes = [{k: x[k] for k in ("key", "field", "new_value", "alternatives", "reason")}
@@ -437,6 +499,15 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
         elif prompt and schema == "followup":
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
                               FOLLOWUP_SCHEMA, "followup")
+        elif prompt == "sense_packet_review.v2":   # decision 118: per-sense, per-language checklist
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              SENSE_CHECKS_SCHEMA, "sense_review_checks")
+        elif prompt and prompt.startswith("sense_packet_review.v") and int(prompt.rsplit(".v", 1)[1]) >= 4:
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              SENSE_FLAG_SCHEMA, "sense_flags")   # v4+: flag only, Claude decides and corrects
+        elif prompt and prompt.startswith("sense_packet_review.") and prompt != "sense_packet_review.v1":
+            body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
+                              SENSE_CHECKED_SCHEMA, "sense_review_checked")   # v3+: list of checked keys
         elif prompt and (schema == "sense" or prompt.startswith("sense_packet_review.")):
             body = build_body(m, *prompt_messages(prompt, bf.read_text(encoding="utf-8")), effort, max_out,
                               SENSE_SCHEMA, "sense_review")
@@ -511,8 +582,12 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
                           f"emin değil {low} | {secs:.0f} sn | tier {data.get('service_tier')} | in {usage['input_tokens']} "
                           f"(önbellek {usage['cached_tokens']}) out {usage['output_tokens']} | ${cost:.4f}", flush=True)
                     continue
-                unknown = [f["key"] for f in result["fixes"] if f["key"] not in entries]
+                if "flags" in result:   # v4+ flag-only: no corrections; keep the shape the readers expect
+                    result["fixes"] = []
+                unknown = [f["key"] for f in result["fixes"] + result.get("flags", []) if f["key"] not in entries]
                 saved = {"batch": bf.stem, "reviewed": result["reviewed"], "fixes": result["fixes"]}
+                if "flags" in result:
+                    saved["flags"] = result["flags"]
                 if schema == "final":
                     expected = json.loads((work / "coverage.json").read_text(encoding="utf-8"))[bf.stem]
                     try:
@@ -525,9 +600,24 @@ def review(cfg, work: Path, rules: Path | None, name: str, effort: str, workers:
                     saved["checks"] = result["checks"]
                 if "note_decisions" in result:
                     saved["note_decisions"] = result["note_decisions"]
+                if "checked" in result:
+                    saved["checked"] = result["checked"]
+                    idx = {b["batch"]: b["keys"] for b in json.loads((work / "index.json").read_text(encoding="utf-8"))}
+                    saved["check_gaps"] = [k for k in idx.get(bf.stem, []) if k not in set(result["checked"])]
+                    if saved["check_gaps"]:
+                        print(f"{bf.stem}: UYARI kontrol listesinde eksik {len(saved['check_gaps'])} anlam", flush=True)
+                if "checks" in result and schema != "final":
+                    saved["checks"] = result["checks"]
+                    idx = {b["batch"]: b["keys"] for b in json.loads((work / "index.json").read_text(encoding="utf-8"))}
+                    gaps = sense_check_gaps(result["checks"], idx.get(bf.stem, []),
+                                            next(iter(entries.values()))["target"] if entries else "")
+                    saved["check_gaps"] = gaps
+                    if gaps:
+                        print(f"{bf.stem}: UYARI kontrol listesinde eksik/hatalı {len(gaps)} anlam", flush=True)
                 (out_dir / f"{bf.stem}.review.json").write_text(json.dumps(saved, ensure_ascii=False, indent=2),
                                                                  encoding="utf-8")
                 print(f"{bf.stem}: {result['reviewed']} kontrol, {len(result['fixes'])} öneri"
+                      f"{', ' + str(len(result['flags'])) + ' işaret' if 'flags' in result else ''}"
                       f"{f', bilinmeyen anahtar {unknown}' if unknown else ''} | {secs:.0f} sn | tier {data.get('service_tier')}"
                       f" | in {usage['input_tokens']} (önbellek {usage['cached_tokens']}) out {usage['output_tokens']}"
                       f" (düşünme {usage['reasoning_tokens']}) | ${cost:.4f}{' (önbellekten, ödenmedi)' if cached else ''}",

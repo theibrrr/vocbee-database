@@ -53,6 +53,27 @@ class SensePacketTests(unittest.TestCase):
         self.assertIn('confidence', new['required'])
         self.assertEqual(new['properties']['confidence']['enum'], ['high','low'])
 
+    def test_verify_sends_only_flagged_words(self):
+        m = module('azure_review')
+        batch = 'TARGET: de\n\n## WORD: a\n[a:x] noun\n  t\n[a:y] noun\n\n## WORD: b\n[b:z] verb\n  u\n'
+        out = m.flagged_blocks(batch, {'a:y'})
+        self.assertTrue(out.startswith('TARGET: de\n'))
+        self.assertIn('[a:x]', out)
+        self.assertIn('[a:y]', out)
+        self.assertNotIn('[b:z]', out)
+        self.assertIn('note_decisions', m.SENSE_SCHEMA_NOTES['required'])
+        self.assertIn('confidence', m.SENSE_SCHEMA_NOTES['properties']['fixes']['items']['required'])
+        self.assertNotIn('note_decisions', m.SENSE_SCHEMA['required'])
+
+    def test_sense_checklist_gaps(self):
+        m = module('azure_review')
+        nat = lambda langs: [dict(lang=l, status='ok') for l in langs]
+        checks = [dict(key='a:x', target='ok', natives=nat(['en', 'tr', 'es', 'fr'])),
+                  dict(key='b:y', target='ok', natives=nat(['en', 'tr', 'es']))]
+        self.assertEqual(m.sense_check_gaps(checks, ['a:x', 'b:y', 'c:z'], 'de'), ['b:y', 'c:z'])
+        self.assertIn('checks', m.SENSE_CHECKS_SCHEMA['required'])
+        self.assertNotIn('checks', m.SENSE_SCHEMA['required'])
+
     def test_collector_requires_all_source_dependencies(self):
         m = module('collect_sense_review')
         rows = [dict(field='definition'), dict(field='native_ok_tr')]
