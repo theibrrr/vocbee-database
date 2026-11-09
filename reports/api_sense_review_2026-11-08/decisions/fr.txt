@@ -1,0 +1,371 @@
+0|no|participle acceptable
+1|no|Schutz finden fits
+2|no|descriptive counterpart, taste
+3|no|participle acceptable
+4|fix|example_tr|Babaannemin cesaretini gerçekten takdir ediyorum.||takdir ediyorum|English word Patience in Turkish example
+5|fix|translation_de|Kanüle|Nadel; Injektionsnadel|||Spritze is a syringe
+5|fix|translation_es|aguja||||jeringuilla is a syringe
+6|no|taste
+7|no|araba also means shopping cart
+8|fix|translation_tr|köşe||||açı is an angle
+9|fix|example_en|We studied the Greek philosophers of antiquity.||antiquity|example said they studied during antiquity
+10|no|derived form
+11|fix|definition_de|kleine Platte, auf die man mit Kreide oder Stift schreibt|||definition described a classroom board
+11|fix|example_de|Die Schülerin schrieb ihre Antwort auf ihre kleine Tafel.||Tafel|example described a classroom board
+11|fix|definition_tr|üzerine tebeşir ya da kalemle yazılan küçük levha|||definition described a classroom board
+11|fix|example_tr|Öğrenci cevabını küçük kara tahtasına yazıp gösterdi.||kara tahtasına|example described a classroom board
+12|no|minor
+13|no|derived form
+14|fix|definition_tr|bir zararın bedelini düzenli ödeme karşılığında güvence altına almak|||German word gegen in Turkish definition
+15|no|minor
+16|fix|example_en|Her speech attracted the attention of the whole room.||attracted|example used the sibling sense
+17|no|minor
+18|no|acceptable
+19|no|structural
+20|no|Mal is the German baseball term
+21|no|descriptive counterpart, taste
+22|no|derived form
+23|fix|translation_tr|ölü ve yaralı sayısı||||can kaybı leaves out the injured
+24|no|minor
+25|fix|translation_tr|kenar||||kıyı is a shore
+26|fix|definition_en|an adult male of the horned farm animal kept for milk, often bearded|||definition did not identify the goat
+27|no|minor
+28|fix|translation_en|checkout|till|||cash register is the machine
+29|fix|definition_en|a small piece of bread or pastry with a savory topping|||definition described the topping
+30|no|minor
+31|no|minor
+32|fix|translation_tr|tehlikeli sahne||||dublörlük is the job of a stunt double
+33|no|minor
+34|no|derived form
+35|fix|definition_de|unerwartete Umstände, die zu einem guten Ergebnis führen|||definition included bad luck
+36|fix|definition_en|the act of putting one person or thing in place of another|||definition described the replacement itself
+36|fix|example_en|The change of director takes effect on Monday.||change|example described the replacement person
+36|fix|definition_de|der Austausch einer Person oder Sache gegen eine andere|||definition described the replacement itself
+36|fix|example_de|Der Wechsel des Direktors gilt ab Montag.||Wechsel|example described the replacement person
+37|no|compound highlighted
+38|no|false alarm
+39|fix|example_tr|Amcam her sonbahar ormanda avlanır.||avlanır|avlanmak cannot take an object
+40|fix|definition_en|to turn upside down in the water, said of a boat|||definition required sinking
+40|fix|definition_de|auf dem Wasser umkippen|||definition required sinking
+40|fix|definition_tr|bir tekne için, suda ters dönmek|||definition required sinking
+40|fix|definition_es|darse la vuelta en el agua, referido a una embarcación|||definition required sinking
+41|fix|translation_de|Bettseite||||Bett and Krankenbett are the bed itself
+42|fix|definition_tr|bir kişinin yaşadığı yerde|||definition added the workplace
+43|fix|definition|personne que l’on aime beaucoup|||English word person in French definition
+44|fix|definition_en|the ten years of life between 50 and 59|||definition included the forties
+44|fix|definition_de|Lebensjahre zwischen 50 und 59|||definition included the forties
+44|fix|definition_tr|50 ile 59 yaş arasındaki yaşam dönemi|||definition included the forties
+45|no|headword form out of scope
+46|no|minor
+47|fix|example_en|Furious, he gave him a slap across the face.||slap|sense is a slap to the face
+48|fix|translation_de|Platzierung|Rang|||Rangliste is the list
+49|no|minor
+50|no|derived form
+51|fix|definition_en|a short video, often made to accompany a song|||definition added audio extracts
+51|fix|definition_tr|özellikle bir şarkıya eşlik etmesi için hazırlanan kısa video|||definition added audio recordings
+52|no|derived form
+53|fix|example_es|Estas bayas silvestres son comestibles y dulces.||comestibles|German word und in Spanish example
+54|fix|translation_de|kommandieren||||befehlen is giving orders
+55|no|minor
+56|fix|translation_de|geschäftsreich||||geschäftig means busy
+57|no|descriptive counterpart, taste
+58|fix|definition_tr|katolik inancında günahlarını bir papaza anlatmak|||rahibe is a nun
+59|fix|definition_es|dejar una persona, un objeto o una tarea al cuidado de alguien|||definition reversed who is entrusted
+60|no|minor
+61|fix|translation_de|Kurator|Konservator|||Museumsleiter is the director
+62|no|acceptable
+63|fix|definition_de|ohne Unterbrechung und sich im Laufe der Zeit kaum ändernd|||English word and in German definition
+64|no|no better Turkish word
+65|fix|example_tr|Kabul edeceğini sanıyordum ama durum tam tersi.||tersi|example contradicted itself
+66|fix|definition_de|im Austausch, als Gegenleistung|||definition contained the answer für
+67|fix|definition_en|financial protection provided by an insurance policy|||definition added media reporting
+68|fix|translation_tr|haber yapmak|haberini yapmak|||izlemek means watch
+69|fix|translation_en|pencil|colored pencil|||crayon is a wax crayon; sense is a pencil
+69|fix|definition_en|a thin stick with a solid core used for writing or drawing|||rewritten for the pencil sense
+69|fix|example_en|The children drew a yellow sun with their pencils.||pencils|rewritten for the pencil sense
+69|fix|translation_de|Bleistift|Buntstift|||Wachsmalstift is a wax crayon
+69|fix|definition_de|Schreibgerät mit fester Mine zum Schreiben oder Zeichnen|||rewritten for the pencil sense
+69|fix|example_de|Die Kinder malten mit Buntstiften eine gelbe Sonne.||Buntstiften|rewritten for the pencil sense
+69|fix|translation_tr|kurşun kalem|boya kalemi|||mum boya is a wax crayon
+69|fix|definition_tr|yazı yazmak ya da çizim yapmak için kullanılan, katı uçlu araç|||rewritten for the pencil sense
+69|fix|example_tr|Çocuklar boya kalemleriyle sarı bir güneş çizdi.||boya kalemleriyle|rewritten for the pencil sense
+69|fix|translation_es|lápiz||||crayón is a wax crayon
+69|fix|definition_es|instrumento con mina sólida que sirve para escribir o dibujar|||rewritten for the pencil sense
+69|fix|example_es|Los niños dibujaron un sol amarillo con sus lápices.||lápices|rewritten for the pencil sense
+70|fix|example_en|The bike has a flat tire, so we walked.||flat|example used flat as a noun
+71|no|compound highlighted
+72|no|minor
+73|no|common phrasing
+74|no|descriptive counterpart, taste
+75|fix|definition_es|situado al interior de un lugar o recipiente|||definition contained the answer en
+76|fix|translation_tr|küçük bira||||fıçı bira is any draft beer
+77|no|minor
+78|no|minor
+79|no|minor
+80|fix|example_de|Sie teilte den Kuchen in acht Stücke.||teilte|example meant sharing with friends
+81|no|false alarm
+82|no|derived form
+83|fix|example_tr|Bu dükkân zeytinyağını litre litre satıyor.||satıyor|example described wholesale selling
+84|no|false alarm
+85|fix|definition_en|the colors and objects chosen to make a place attractive|||definitions described the act of decorating
+85|fix|example_en|The new decoration makes the room feel warmer.||decoration|examples described the act of decorating
+85|fix|definition_de|die Farben und Gegenstände, die einen Raum schmücken|||definitions described the act of decorating
+85|fix|example_de|Die neue Dekoration macht das Zimmer gemütlicher.||Dekoration|examples described the act of decorating
+85|fix|definition_tr|bir yeri güzel göstermek için seçilen renkler ve eşyalar|||definitions described the act of decorating
+85|fix|example_tr|Yeni dekorasyon odayı daha sıcak gösteriyor.||dekorasyon|examples described the act of decorating
+85|fix|definition_es|conjunto de colores y objetos que embellecen un lugar|||definitions described the act of decorating
+85|fix|example_es|La nueva decoración hace la habitación más acogedora.||decoración|examples described the act of decorating
+86|fix|definition_tr|üzerinde örtü bulunmayan ve dış etkilere doğrudan maruz kalan|||German word und in Turkish definition
+87|fix|example_tr|Okul yönetimi koridorda sigara içmeyi yasakladı.||yasakladı|example used the adjective yasak
+88|no|descriptive counterpart, taste
+89|no|derived form
+90|no|derived form
+91|fix|translation_tr|banyo etmek||||tab etmek is printing photos
+92|fix|definition_en|a female person mentioned earlier|||English she is not used for feminine things
+93|fix|example_en|The damaged roof now leaks when it rains.||damaged|example used the verb
+94|no|minor
+95|no|derived form
+96|fix|definition_en|used to join words or ideas, adding another item|||definition contained the answer and
+96|fix|definition_de|verbindet Wörter, Satzteile oder Aussagen, wobei eine weitere Information hinzukommt|||definition contained the answer und
+97|fix|translation_tr|uzman||||bilirkişi is an expert witness
+98|no|acceptable
+99|fix|translation_en|extremity||||limb is an arm or leg
+100|no|minor
+101|fix|example_de|Dieses Buch ist mein Favorit in der Bibliothek.||Favorit|example meant the expected winner
+101|fix|example_tr|Bu kitap kütüphanedeki favorim.||favorim|example meant the expected winner
+102|fix|translation_tr|aslına uygunluk|doğruluk|||sadakat is loyalty
+103|fix|definition_en|staying in one position without moving|||definitions added unchanging
+103|fix|definition_de|an einer Stelle bleibend, ohne sich zu bewegen|||definitions added unchanging
+103|fix|example_de|Die Kamera bleibt während der ganzen Szene fest.||fest|example described a fixed price
+103|fix|definition_tr|yerinden oynamayan|||definitions added unchanging
+103|fix|definition_es|que permanece en un lugar sin moverse|||definitions added unchanging
+103|fix|example_es|La cámara permaneció fija durante toda la escena.||fija|example described a fixed price
+104|fix|definition_tr|taç yapraklarıyla ilgili olan ya da bitki desenleri taşıyan|||German word botanische in Turkish definition
+105|fix|definition_tr|yarışmacının katılmaması ya da kurallara uymaması yüzünden ona verilen yenilgi|||definition gave the loss to the wrong side
+106|fix|definition_de|mit großer Intensität hörbar|||laut is only about sound
+107|no|false alarm
+108|fix|definition_tr|dürüstçe ve düşüncelerini saklamadan konuşarak|||German fragment in Turkish definition
+109|fix|translation_tr|keşiş||||rahip is a priest
+110|fix|translation_de|Entflohener||||Flüchtling is a refugee
+111|fix|definition_tr|erkek üreme hücresini yumurtayla birleştirerek yumurtanın gelişmeye başlamasını sağlamak|||definition read as the male cell developing
+112|fix|example_de|Im Deutschen ist „Tür“ grammatisch feminin.||feminin|Mädchen is neuter
+113|no|minor
+114|no|minor
+115|fix|definition_en|a short historical blade weapon with two cutting edges|||definition added polearms
+115|fix|definition_de|historische Hiebwaffe mit kurzer, zweischneidiger Klinge|||definition added polearms
+115|fix|definition_tr|iki ağzı keskin, kısa tarihî kesici silah|||definition added polearms
+115|fix|definition_es|arma blanca histórica de hoja corta y dos filos|||definition added polearms
+116|fix|translation_en|pardon|clemency|||reprieve is a postponement
+117|no|descriptive alternative, taste
+118|fix|example_en|My brother is the guitarist in a local band.||guitarist|example lacked the counterpart
+119|no|minor
+120|no|minor
+121|fix|translation_tr|kurnaz||||becerikli means skilful
+122|no|derived form
+123|fix|definition_tr|sözleri ya da davranışlarıyla birinde kırgınlık veya üzüntü yaratmak|||German word bei in Turkish definition
+124|fix|translation_en|human being||||humankind is collective
+124|fix|translation_es|hombre|ser humano|||humanidad is collective
+125|no|minor
+126|fix|example_de|Es regnet schon seit heute Morgen.||Es|example used referential es
+127|no|false alarm
+128|no|derived form
+129|no|minor
+130|fix|translation_de|einschüchtern||||beeindrucken means impress
+131|fix|translation_en|dialing code||||area code is regional
+132|no|attributive use acceptable
+133|no|pays de Yakarta is idiomatic
+134|no|derived form
+135|no|descriptive counterpart, taste
+136|no|minor
+137|no|derived form
+138|no|derived form
+139|fix|definition_tr|bir maçta ya da spor etkinliğinde yer alan kişi|||definition limited to age-group competitions
+140|no|minor
+141|no|minor
+142|no|structural
+143|no|minor
+144|fix|example_en|The flea market sold the old books as one lot.||lot|example used a lot of meaning many
+145|no|descriptive counterpart, taste
+146|no|descriptive counterpart, taste
+147|no|minor
+148|no|minor
+149|fix|definition_en|a place where people buy and sell goods|||definition added the economic system
+150|no|French mariage covers both; structural
+151|no|minor
+152|no|compound highlighted
+153|no|minor
+154|fix|translation_de|Masse||||Gewicht is weight
+155|no|structural
+156|fix|definition_es|gran número de personas reunidas en un mismo lugar|||definition was a sentence, not a definition
+157|fix|definition_tr|ödenecek ya da alınacak para toplamı|||definition added goods
+158|no|minor
+159|fix|definition_tr|tohumlardan yapılan, sarı renkli ve acımsı tadı olan sos|||definition read as sweet
+160|no|structural
+161|fix|example_tr|Anılarında kırsaldaki çocukluğunu ayrıntılarıyla anlatıyor.||Anılarında|example read as in her memory
+162|no|descriptive counterpart, taste
+163|no|buenas costumbres covers morals
+164|no|noun use acceptable
+165|no|minor
+166|fix|example|Elle a annoncé la nouvelle d'une voix neutre, sans émotion.||neutre|listening does not use a voice
+167|no|false alarm
+168|fix|definition_de|erst vor kurzer Zeit|||definition added a manner sense
+169|no|descriptive counterpart, taste
+170|no|descriptive counterpart, taste
+171|no|derived form
+172|fix|definition_tr|ortak bir amaç için birlikte çalışan insan topluluğu|||definition added arranging things
+173|fix|definition_en|used to present another possibility|||definition contained the answer or
+174|no|false alarm
+175|fix|definition_es|de un lado a otro, atravesando un lugar|||definition contained the answer por
+176|fix|definition_es|en cada unidad, como una persona, una hora o un kilómetro|||definition contained the answer por
+177|fix|translation_en|route|way|||journey is the trip
+178|no|minor
+179|fix|example_tr|Kitabın yayımlanma tarihi geçen hafta açıklandı.||yayımlanma|future time with past tense
+180|fix|definition|relatif à l’Iran, ancien ou actuel, à sa langue ou à sa culture|||target definition limited to the Achaemenid empire
+181|fix|example_tr|Ağaçkakan yaşlı meşenin gövdesine gagasıyla vuruyordu.||Ağaçkakan|German words in Turkish example
+182|fix|translation_en|to inject||||to prick is to pierce
+183|fix|example_tr|Yangının dumanı itfaiyecilerin gözlerini yakıyordu.||yakıyordu|chopping onions makes no smoke
+184|no|derived form
+185|fix|translation_de|Gnade||||Mitleid is pity
+186|fix|example_en|Mars is called the red planet because of its color.||planet|Mars is not the closest planet
+187|no|minor
+188|no|derived form
+189|no|derived form
+190|fix|example_de|Die Hühner sollen im Frühling wieder Eier legen.||Eier legen|a hen does not lay several eggs a day
+191|fix|example_en|The hen laid an egg this morning.||hen|a hen does not lay three eggs in a morning
+191|fix|example_de|Die Henne legte heute Morgen ein Ei.||Henne|a hen does not lay three eggs in a morning
+191|fix|example_tr|Tavuk bu sabah bir yumurta yumurtladı.||Tavuk|a hen does not lay three eggs in a morning
+191|fix|example_es|La gallina puso un huevo esta mañana.||gallina|a hen does not lay three eggs in a morning
+192|fix|definition_en|intended to be given to someone or used toward a particular purpose|||definition contained the answer for
+192|fix|definition_de|einer Person oder einem bestimmten Zweck zugedacht|||definition contained the answer für
+193|fix|definition_en|expresses support of a person, idea, or proposal|||definition contained the answer for
+193|fix|definition_de|drückt Zustimmung zu einer Person, Idee oder einem Vorschlag aus|||definition contained the answer für
+194|no|minor
+195|fix|definition_en|the son of a king or queen|||definition added male ruler
+195|fix|definition_de|Sohn eines Königs oder einer Königin|||definition added male ruler
+195|fix|definition_tr|bir kralın ya da kraliçenin erkek çocuğu|||definition added male ruler
+195|fix|definition_es|hijo de un rey o una reina|||definition added male ruler
+196|fix|definition_tr|nedenini ya da kaynağını bir şeyden almak|||definition reversed cause and result
+197|no|minor
+198|fix|example|Nous profitons pleinement de nos vacances à la mer.||profitons|target example used the take-advantage sense
+199|no|attributive use acceptable
+200|no|descriptive counterpart, taste
+201|no|kaygı can mean concern
+202|fix|example_en|Maya took over the chairing of the budget meeting.||chairing|example used the verb
+203|fix|definition_tr|önceki olayın ardından gelen zamanda ya da sırada|||German word oder in Turkish definition
+204|fix|example_en|He pressed the pedals to make his bike move.||pedals|example used a machine pedal
+205|no|derived form
+206|no|una cuarentena means about forty
+207|fix|definition_en|the whole number between 89 and 91|||definition described ninety-nine
+207|fix|definition_de|die ganze Zahl zwischen 89 und 91|||definition described ninety-nine
+208|no|false alarm
+209|fix|definition_tr|on dörtten sonra, on altıdan önce gelen sayı|||definition said after ten
+210|fix|example_tr|Onu ikna etmeye çalıştım ama dinlemedi.||ikna etmeye|example contradicted itself
+211|fix|translation_de|Petze||||Verräter is a traitor
+212|no|raqueta fits in snow context
+213|no|derived form
+214|no|derived form
+215|fix|translation_de|Rekonstruktion||||Wiederherstellung is restoration
+216|fix|example|L’armée va recruter de nouveaux soldats cette année.||recruter|target example used the hiring sense
+216|fix|translation_tr|bünyesine katmak||||işe almak is hiring
+216|fix|translation_es|incorporar|reclutar|||contratar is hiring
+217|fix|example_es|Abrió la ventana y después la volvió a cerrar.||volvió a cerrar|example closed a different thing
+218|fix|translation_es|enfriarse||||enfriar is transitive
+219|fix|definition_de|vor zu großer Füllung aus dem Gefäß fließen|||definition was causative
+220|no|false alarm
+221|no|structural
+222|fix|translation_de|zurückgeben||||zurückerstatten is refunding
+223|fix|translation_tr|emeklilik||||emekli maaşı is the pension
+223|fix|translation_de|Ruhestand||||Rente is the pension
+224|fix|definition_en|a long, loose garment worn by judges, lawyers, or clergy|||definition added bathrobes
+224|fix|definition_tr|yargıçların, avukatların ya da din adamlarının giydiği uzun ve bol giysi|||definition added bathrobes
+225|fix|definition_en|to divide something into pieces|||definition added stop working
+225|fix|definition_de|etwas in Stücke teilen|||definition added stop working
+225|fix|definition_tr|bir şeyi parçalara ayırmak|||definition added stop working
+225|fix|definition_es|hacer que algo se parta en trozos|||definition added stop working
+226|fix|definition_tr|dönerek ilerleyen ya da bunun için tasarlanmış|||German fragment in Turkish definition
+227|fix|example_en|This forest is the kingdom of birds.||kingdom|examples used the biological kingdom
+227|fix|example_tr|Bu orman, kuşların âlemi gibidir.||âlemi|examples used the biological kingdom
+227|fix|example_es|Este bosque es el reino de los pájaros.||reino|examples used the biological kingdom
+228|no|minor
+229|no|minor
+230|no|minor
+231|fix|example_tr|Birkaç aylık ilerlemeden sonra sağlığında bir gerileme oldu.||gerileme|example read as the disease receding
+232|fix|translation_tr|karar||||azim is determination
+233|no|derived form
+234|no|minor
+235|fix|definition_es|palabra informal para saludar a alguien|||hola is not used for goodbye
+236|fix|definition|personne qui connaît très bien un domaine, souvent grâce à ses études|||English word person in French definition
+237|no|derived form
+238|fix|definition_de|das erste Jahr der französischen gymnasialen Oberstufe|||definition said first year of secondary school
+239|fix|translation_en|breast||||chest is the upper torso
+240|fix|definition_en|a seat fixed to a horse's back for a rider|||definition added bicycle seats
+240|fix|definition_de|Sitz, der zum Reiten auf dem Rücken eines Pferdes befestigt wird|||definition added bicycle seats
+240|fix|definition_tr|binmek için atın sırtına takılan oturak|||definition added bicycle seats
+240|fix|definition_es|asiento sujeto al lomo de un caballo para montar|||definition added bicycle seats
+241|no|derived form
+242|no|cannot name north without the answer
+243|fix|definition_de|leitet eine Bedingung ein|||wenn does not introduce indirect questions
+243|fix|definition_tr|koşul bildiren bağlaç|||eğer does not introduce indirect questions
+244|no|minor
+245|fix|definition_de|in einer Reihe direkt nach der fünften Stelle folgend|||definition said fifth
+246|fix|translation_es|skate||||monopatín is the board
+246|fix|example_es|Practica skate en el parque con sus amigos.||skate|example used the board
+246|fix|definition_es|deporte de deslizarse y hacer trucos sobre una tabla con ruedas|||rewritten for the corrected counterpart
+247|fix|translation_es|skate||||monopatín is the board
+248|fix|definition_en|having very little light|||definition added dark color
+248|fix|definition_de|mit sehr wenig Licht|||definition added dark color
+248|fix|definition_tr|ışığın çok az olduğu|||definition added dark color
+248|fix|definition_es|con muy poca luz|||definition added dark color
+249|fix|example_tr|Bu müzede görme engelliler için sesli rehber var.||sesli|audio description is for blind people
+250|no|derived form
+251|fix|example_en|It is warm enough to eat lunch outside.||enough|example used an indoor room
+251|fix|example_es|Hace suficientemente calor para comer fuera.||suficientemente|example used an indoor room
+252|no|minor
+253|fix|definition_en|resting upon and touching the upper part of something|||definition contained the answer on
+254|fix|example_de|Die Stadt will die Arbeiten in den Ferien unterbrechen.||unterbrechen|example used the noun
+255|fix|translation_de|Verdacht||||Misstrauen is distrust
+256|fix|translation_de|Priesterseminar||||Seminar is an academic seminar
+257|fix|example_de|Der Arzt hält die Lage für ernst.||ernst|example used ernsthaft
+258|fix|definition_en|a partnered dance from Argentina|||definition added the music
+258|fix|definition_de|Paartanz aus Argentinien|||definition added the music
+258|fix|definition_tr|Arjantin kökenli, çiftlerin yaptığı bir dans|||definition added the music
+258|fix|definition_es|baile de pareja originario de Argentina|||definition added the music
+259|fix|definition_tr|büyük ölçüde veya yüksek miktarda|||stray word in in Turkish definition
+260|fix|example_tr|Kriz, ülkenin döviz rezervlerini hızla tüketti.||tüketti|German word schnell in Turkish example
+261|fix|definition_de|für den Staat Geld von jemandem oder für etwas verlangen|||definition said demanding money from the state
+262|no|compound highlighted
+263|no|attributive use acceptable
+264|fix|translation_en|tomb||||grave is the burial place
+265|fix|example_en|She spent the entirety of her savings on the trip.||entirety|example used whole as an adjective
+266|fix|example_en|The system can trace each parcel during delivery.||trace|example used track
+267|fix|translation_de|Schneide||||Klinge is the whole blade
+268|fix|definition_en|the number that comes after twenty-nine|||definition used a fact about April
+268|fix|definition_de|die Zahl, die nach neunundzwanzig kommt|||definition used a fact about April
+269|no|false alarm
+270|fix|example_en|The council voted with complete unanimity.||unanimity|example used the adverb
+271|no|minor
+272|fix|translation_en|venomous||||poisonous is generally toxic
+273|no|descriptive counterpart, taste
+274|fix|definition_es|pasando a través de un lugar o utilizando un medio determinado|||definition contained the answer por
+275|no|minor
+276|fix|definition_tr|20'ye yakın olan yaklaşık miktar|||definition centered on nineteen
+277|fix|example_en|Her grandfather lived to be one hundred.||lived|examples meant residing
+277|fix|example_de|Mein Großvater lebt noch, obwohl er schon neunzig ist.||lebt|examples meant residing
+277|fix|example_es|Mi abuelo todavía vive y tiene noventa años.||vive|examples meant residing
+278|fix|definition_tr|bir kişinin yapmayı ya da olmasını dilediği şey|||definition said plan or expect
+279|no|acceptable
+280|fix|definition|personne qui pratique une activité depuis longtemps et en connaît bien les habitudes|||English word person in French definition
+281|no|false alarm
+282|no|descriptive counterpart, taste
+283|fix|definition_en|marks a place someone is heading for or where something is|||definition contained the answer to
+284|fix|example_en|People made bronze tools during the Bronze Age.||Age|example put bronze in the Stone Age
+285|no|écaille d'huître is correct French
+286|fix|translation_de|entgehen||||entfallen is slipping from memory
+287|fix|definition_tr|aniden ve şiddetle ortaya çıkmak|||definition was negated
+288|no|minor
+289|fix|definition_tr|nikâhla birbirine bağlanmış iki kişi|||definition described the union
+290|fix|example_tr|Bilgili tarihçi eski el yazmalarından sıkça söz etti.||Bilgili|German word alte in Turkish example
+291|no|false alarm
+292|fix|translation_tr|etap|durak|||durak is a stop or station
+292|fix|definition_tr|yolculuğun iki mola yeri arasındaki bölümü|||definition described a stop
+292|fix|example_tr|Yolculuğun ilk etabı Lyon'da sona erdi.||etabı|example described a train stop

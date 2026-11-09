@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-11-09T07:43:45.064292+00:00",
+  "files": [
+    {
+      "source": "build\\pipeline_v2.db",
+      "backup": "build\\pipeline_v2_before_api_sense_review_2026-11-08.db",
+      "bytes": 1100771328,
+      "sha256": "6a07558952cfa32cd7bb6abad74569feeaecb7f481e23342cdb8255e60c91f3c"
+    },
+    {
+      "source": "build\\pipeline_de.db",
+      "backup": "build\\pipeline_de_before_api_sense_review_2026-11-08.db",
+      "bytes": 1401315328,
+      "sha256": "6778bc32524e3995b95ce7f66a6bd1c12f5185d7400a4bbb22b4f6a214ec67a6"
+    },
+    {
+      "source": "build\\pipeline_tr.db",
+      "backup": "build\\pipeline_tr_before_api_sense_review_2026-11-08.db",
+      "bytes": 1011269632,
+      "sha256": "54374d33b31b0015c08673eddb9d76cb7f4fd70e1e1f2a206292cfb283a47cb8"
+    },
+    {
+      "source": "build\\pipeline_es.db",
+      "backup": "build\\pipeline_es_before_api_sense_review_2026-11-08.db",
+      "bytes": 1544232960,
+      "sha256": "fb38ebfb73c887d29dd4e1ab04bb97c99227d0a3f09ccaf40b0a2f67ea96c3d3"
+    },
+    {
+      "source": "build\\pipeline_fr.db",
+      "backup": "build\\pipeline_fr_before_api_sense_review_2026-11-08.db",
+      "bytes": 1492344832,
+      "sha256": "ec8acadce952fb41382421ea8c62cb6d60a7c9a351617f8bbf4abf778f33bf5d"
+    },
+    {
+      "source": "dist\\content.db",
+      "backup": "build\\content_before_api_sense_review_2026-11-08.db",
+      "bytes": 218865664,
+      "sha256": "99ac8ed8eb73fc040f87723c1167d632b036bd5c4508864cf2cd444d43e3ad68"
+    },
+    {
+      "id_registry_sha256": "74e1a779a4e98cec2bbc7eda5b78b0f745e7b143d1aad021bfa0f66f7cb953ef"
+    }
+  ]
+}

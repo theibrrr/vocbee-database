@@ -1,0 +1,265 @@
+0|no|Turkish text is Turkish
+1|no|minor
+2|no|descriptive counterpart, taste
+3|no|derived form
+4|fix|definition_tr|birini, bir yeri ya da bir olayı akla getiren, saklanan küçük nesne|||definition added a past experience
+5|fix|definition_es|uno de los primeros seguidores de Jesús, que difundía el cristianismo|||definition read as the very first follower
+6|no|minor
+7|fix|translation_tr|iş||||iş yeri is a workplace
+8|fix|definition_en|recorded or broadcast material that you listen to|||definition added playback equipment
+8|fix|definition_tr|kaydedilmiş ya da yayımlanmış, dinlenebilen işitsel içerik|||definition added playback equipment
+8|fix|definition_es|grabación o transmisión que se puede escuchar|||definition added playback equipment
+8|fix|definition_fr|enregistrement ou diffusion que l’on peut écouter|||definition added playback equipment
+9|no|derived form
+10|fix|definition_en|an official document that proves who someone is|||definition added permission documents
+10|fix|definition_tr|kişinin kim olduğunu gösteren resmî belge|||definition added permission documents
+10|fix|definition_es|credencial oficial que confirma quién es una persona|||definition added permission documents
+10|fix|definition_fr|document officiel qui prouve qui est une personne|||definition added permission documents
+11|no|derived form
+12|fix|translation_tr|bank||||sıra is a school desk or row
+12|fix|example_tr|Parkta biraz dinlenmek için banka oturduk.||banka|example used sıra
+12|fix|definition_tr|birkaç kişinin oturabildiği, çoğunlukla parkta bulunan uzun oturak|||definition rewritten with the corrected counterpart
+13|no|minor
+14|no|attributive use acceptable
+15|fix|definition_es|caja junto a la casa donde el cartero deja el correo|||definition added outgoing mail
+15|fix|definition_fr|réceptacle près de la maison où le facteur dépose le courrier|||definition added outgoing mail
+16|no|derived form
+17|no|derived form
+18|no|train acceptable for rail travel
+19|no|derived form
+20|fix|example_es|Entre todos mis primos, Pablo es mi favorito.||favorito|example called the brother a cousin
+21|no|acceptable
+22|no|derived form
+23|no|chez le coiffeur covers the salon
+24|no|cannot name the violin without the answer
+25|fix|example_es|Pagó con un billete y le devolvieron monedas.||billete|example used billete as a ticket
+26|no|ayuntamiento also means municipality
+27|no|elliptical German is grammatical
+28|fix|definition_es|pequeño fruto conservado en vinagre o en agua con sal|||French word petit in Spanish definition
+29|no|descriptive alternative, taste
+30|fix|translation_tr|nefes|soluk|||esinti is a breeze
+31|fix|definition_en|a feeling of finding something funny, which people often show out loud|||definition described humour, not the feeling
+32|no|acceptable
+33|no|derived form
+34|fix|example_fr|Au hockey, elle a mis la balle dans le but.||hockey|example described ice hockey
+35|no|plural acceptable
+36|no|derived form
+37|no|derived form
+38|fix|example_en|Please check the contents of the package when it arrives.||contents|example checked contents before opening
+38|fix|example_tr|Paketi açınca içindekileri kontrol et.||içindekileri|example checked contents before opening
+39|fix|example|Die Konzentration von Salz im Toten Meer ist sehr hoch.||Konzentration|examples called seawater salt very low
+39|fix|example_en|The salt concentration in the Dead Sea is very high.||concentration|examples called seawater salt very low
+39|fix|example_tr|Lut Gölü'nde tuz derişimi çok yüksektir.||derişimi|examples called seawater salt very low
+39|fix|example_es|La concentración de sal en el mar Muerto es muy alta.||concentración|examples called seawater salt very low
+39|fix|example_fr|La concentration de sel dans la mer Morte est très élevée.||concentration|examples called seawater salt very low
+39|fix|definition_en|the amount of a substance contained in a mixture or solution|||rewritten with the corrected example
+39|fix|definition_tr|bir karışımda bulunan bir maddenin oranı|||rewritten with the corrected example
+39|fix|definition_es|cantidad de una sustancia contenida en una mezcla o disolución|||rewritten with the corrected example
+39|fix|definition_fr|quantité d’une substance contenue dans un mélange ou une solution|||rewritten with the corrected example
+40|fix|definition_tr|açık havada ısınmak ya da yemek pişirmek için yakılan alev|||definition described a place
+41|no|target includes cheese too
+42|no|acceptable
+43|no|acceptable
+44|no|weight is common usage
+45|no|hocico is common for animals
+46|no|minor
+47|fix|translation_tr|meyve püresi|püre|||marmelat is jam
+48|fix|example_tr|O Nazi, propaganda yayarak siyasi muhaliflere zulmetti.||Nazi|example used Nazi only as a modifier
+49|no|acceptable
+50|fix|definition_es|protección y atención que recibe una persona que necesita ayuda|||Spanish definition was ungrammatical
+51|fix|example_tr|Cumartesi akşamı tiyatroda bir opera izledik.||opera|example meant the opera house
+52|fix|translation_fr|placeur||||agent de sécurité is a security guard
+53|no|attributive use acceptable
+54|no|derived form
+55|fix|translation_es|pimiento||||pimentón is the spice powder
+56|no|noun modifier acceptable in Turkish
+57|fix|example_es|Mi pareja y yo vivimos juntos desde hace un año.||pareja|example used pareja as a couple
+58|fix|definition_en|a mammal of the group that includes monkeys, apes, and humans|||definition described the group, not one animal
+58|fix|definition_tr|maymunları ve insanları da kapsayan memeli grubundan bir hayvan|||definition described the group
+58|fix|definition_es|mamífero del grupo que incluye monos, simios y seres humanos|||definition described the group
+58|fix|definition_fr|mammifère du groupe qui comprend les singes et les humains|||definition described the group
+59|no|minor
+60|no|derived form
+61|no|target also includes the district
+62|fix|translation_tr|ustalık||||alışkanlık is a habit
+63|no|derived form
+64|fix|example_en|A Russian moved in next door with his family.||Russian|sense is a man; example said her
+65|fix|example_es|Ganó la partida de ajedrez antes de comer.||partida de ajedrez|ganó el ajedrez was unclear
+66|fix|definition_en|meat from a pig's back leg, usually cured or smoked|||ham is not from the back
+66|fix|definition_tr|domuzun arka bacağından elde edilen, genellikle tuzlanmış veya tütsülenmiş et|||ham is not from the back
+66|fix|definition_es|carne de la pata trasera del cerdo, normalmente curada o ahumada|||ham is not from the loin
+66|fix|definition_fr|viande de la cuisse du porc, souvent salée ou fumée|||ham is not from the back
+67|no|patin à glace names the activity too
+68|no|derived form
+69|no|false alarm
+70|no|minor
+71|no|derived form
+72|no|derived form
+73|fix|definition_en|the eighth zodiac sign, for people born from late October to late November|||definition left out November
+73|fix|definition_tr|ekim sonu ile kasım sonu arasında doğanların sekizinci burcu|||definition left out November
+73|fix|definition_es|octavo signo del zodiaco, de quienes nacen entre finales de octubre y finales de noviembre|||definition left out November
+73|fix|definition_fr|huitième signe du zodiaque, pour les personnes nées entre fin octobre et fin novembre|||definition left out November
+74|fix|translation_tr|kapı dürbünü|gözetleme deliği|||dürbün is binoculars
+75|no|minor
+76|fix|definition_tr|suyu tutmak için bir nehrin önüne yapılan büyük duvar|||definition said along the river
+77|fix|definition_en|a woman who studies at a college or university|||definition included school pupils
+77|fix|definition_tr|yüksekokulda veya üniversitede öğrenim gören kadın|||definition included school pupils
+77|fix|definition_es|mujer que cursa estudios en una universidad o escuela superior|||definition included school pupils
+77|fix|definition_fr|femme qui fait des études à l’université ou dans une grande école|||definition included school pupils
+78|no|minor
+79|fix|definition_es|cada uno de los tramos de la jornada, como la mañana o la tarde|||definition said a 24-hour period
+79|fix|definition_fr|partie des vingt-quatre heures, comme le matin, le midi ou le soir|||definition said a 24-hour period
+80|no|common definition
+81|fix|example|Sie interessiert sich sehr für Theater und spielt in einer Gruppe.||Theater|target example used the building sense
+82|no|attributive use acceptable
+83|no|descriptive counterpart, taste
+84|fix|definition_tr|konuşma sesi; ağızdan çıkan hava engellenmeden oluşur|||stray letter a in Turkish definition
+85|no|descriptive counterpart, taste
+86|fix|translation_en|rampart||||embankment is a raised bank for roads or floods
+87|fix|definition_tr|bir kapıyı anahtarla kapatıp açılmaz duruma getirmek|||definition said it cannot be opened with a key
+88|fix|definition_en|to choose and set a time or date for something|||definition added price and amount
+88|fix|definition_tr|bir iş için gün ya da saat saptamak|||definition added amount
+88|fix|definition_es|elegir y establecer una hora o una fecha|||definition added amount
+88|fix|definition_fr|choisir et établir une date ou une heure|||definition added amount
+89|no|pays de Buenos Aires is idiomatic
+90|fix|definition_tr|bir kişiye ya da şeye güç kullanarak veya sert sözlerle yüklenmek|||definition said resist
+91|fix|definition_fr|vers la surface supérieure de quelque chose ou posé dessus|||definition contained the answer sur
+92|fix|definition_es|indica un movimiento desde el interior hacia fuera|||definition contained the answer de
+92|fix|definition_fr|indique un mouvement depuis l'intérieur vers l'extérieur|||definition contained the answer de
+93|fix|definition_es|indica el lugar donde nació alguien o su procedencia|||definition contained the answer de
+93|fix|definition_fr|indique le lieu où une personne est née ou son origine|||definition contained the answer de
+94|no|derived form
+95|no|false alarm
+96|no|minor
+97|fix|example_tr|Bu çözüm çok pahalı olduğundan söz konusu olmamalı.||söz konusu olmamalı|example did not express ruling out
+98|no|minor
+99|no|acceptable
+100|no|minor
+101|fix|example_tr|Uzun zamandır daha sakin bir yaşamı arzuluyor.||arzuluyor|example was ungrammatical
+102|fix|definition_en|in someone's home, workplace, or organization, or in their company|||definition contained the answer at
+103|fix|definition_en|to pierce someone's skin, said of an insect|||insects such as mosquitoes do not inject venom
+103|fix|definition_tr|böcek olarak deriyi delip yaralamak|||insects such as mosquitoes do not inject venom
+103|fix|definition_es|perforar la piel, dicho de un insecto|||insects such as mosquitoes do not inject venom
+103|fix|definition_fr|percer la peau, pour un insecte|||insects such as mosquitoes do not inject venom
+104|no|minor
+105|no|minor
+106|fix|example_tr|Kuralı bir mesaj vermek için bilerek çiğnedi.||bilerek|example meant knowing, not on purpose
+107|no|derived form
+108|no|pays de Rio is idiomatic
+109|no|descriptive alternative, taste
+110|no|derived form
+111|no|false alarm
+112|no|derived form
+113|fix|definition_es|de un lado o lugar a otro, atravesando el interior de un espacio|||definition contained the answer por
+114|fix|definition_es|atravesando un lugar de un lado al otro|||definition contained the answer por
+115|no|minor
+116|no|derived form
+117|no|derived form
+118|no|minor
+119|no|noun use acceptable
+120|fix|definition_tr|bir nedenden ya da çıkış noktasından ortaya çıkmak|||definition reversed cause and result
+121|no|structural
+122|fix|definition_en|to be formally given out as an official order or decision|||definition described coming into force
+123|no|acceptable
+124|no|derived form
+125|no|derived form
+126|no|minor
+127|no|derived form
+128|no|acceptable
+129|no|derived form
+130|fix|definition_en|to stop pursuing an idea or plan|||dropping a remark means saying it
+131|fix|translation_es|hacer falta|faltar|||echar de menos reverses the roles
+132|no|participle acceptable
+133|no|minor
+134|no|minor
+135|fix|translation_tr|kullanıma açmak|açmak|||serbest bırakmak is setting free
+136|no|derived form
+137|fix|definition_tr|bir şeyin amacını ya da hangi işe yarayacağını belirtmek|||definition contained the answer için
+138|fix|definition_en|split into pieces or badly cracked|||definition added not working
+138|fix|definition_tr|parçalara ayrılmış ya da derin bir çatlakla hasar görmüş|||definition added not working
+138|fix|definition_es|partido en varios trozos o dañado por una grieta profunda|||definition added not working
+138|fix|definition_fr|séparé en plusieurs morceaux ou abîmé par une fissure profonde|||definition added not working
+139|fix|example_en|I hope you are well after your illness.||are|example used are as an auxiliary
+140|fix|example_en|I'll be back right away; please wait here.||right away|example was ungrammatical
+141|fix|example_en|Her difficult attempt succeeded the very first time.||succeeded|example contradicted itself
+142|fix|example_en|The morning looked gray and gloomy after the rain.||gloomy|example used dull as boring
+142|fix|translation_tr|kasvetli|donuk|||sıkıcı means boring
+143|no|acceptable
+144|no|minor
+145|fix|definition_en|to go to a certain place and stay upright there|||definitions described standing up
+145|fix|definition_tr|belli bir yere geçip orada ayakta beklemek|||definitions described standing up
+145|fix|translation_es|colocarse||||ponerse de pie is standing up
+145|fix|definition_es|ir a un lugar concreto y quedarse allí de pie|||definitions described standing up
+145|fix|example_es|Colócate junto a tu hermano para la foto.||Colócate|definitions described standing up
+145|fix|translation_fr|se placer||||se lever is standing up
+145|fix|definition_fr|aller à un endroit précis et y rester debout|||definitions described standing up
+145|fix|example_fr|Place-toi à côté de ton frère pour la photo.||Place-toi|definitions described standing up
+146|fix|translation_en|to listen to||||to hear is the perceiving sense
+147|no|kendini özdeşleştirmek is correct
+148|fix|example_tr|Bu ayakkabılar içten çok yumuşak ve sıcak.||içten|example meant indoors
+149|fix|definition_tr|tam olarak adı konmayan ya da tarif edilmeyen nesne veya durum|||definition contained the answer bir şey
+150|no|pays de Dublin is idiomatic
+151|no|pays de Reykjavik is idiomatic
+152|fix|example_es|La bandera israelí tiene una estrella azul sobre fondo blanco.||israelí|example said the star is blue and white
+153|no|pays de Rome is idiomatic
+154|no|acceptable
+155|fix|translation_es|alguna vez||||jamás means never
+155|fix|example_es|¿Has visitado alguna vez la costa en invierno?||alguna vez|word order was ungrammatical
+155|fix|definition_es|en cualquier momento, sobre todo en preguntas o frases negativas|||rewritten with the corrected counterpart
+156|no|acceptable
+157|no|acceptable
+158|fix|definition_fr|se dit d’un sol sec où peu de plantes peuvent vivre|||definition described something growing
+160|fix|translation_tr|ataşla tutturmak||||zımbalamak is stapling
+161|fix|definition_tr|birinin verdiği bir şeye kavuşmak|||definition said possess, not receive
+162|no|same meaning
+163|no|derived form
+164|fix|definition_en|in the company of someone|||definition added the instrument sense
+164|fix|definition_tr|birliktelik ilişkisi kuran ilgeç|||definition added the instrument sense
+164|fix|definition_es|en compañía de alguien|||definition added the instrument sense
+164|fix|definition_fr|en compagnie de quelqu'un|||definition added the instrument sense
+165|fix|example_tr|Dönüş yolculuğu için annemden sandviç aldık.||aldık|example meant buying for someone
+166|fix|definition_en|names the place someone is heading for|||definition contained the answer to
+167|no|descriptive counterpart, taste
+168|fix|definition_en|connects two alternatives, one of which applies|||definition contained the answer or
+169|no|c'est d'accord fits
+170|no|descriptive counterpart, taste
+171|fix|definition_es|para cada unidad de una cantidad|||definition contained the answer por
+172|no|derived form
+173|no|derived form
+174|fix|definition_en|to stay or move in the air without visible support|||definition added floating on liquid
+174|fix|definition_tr|görünür bir destek olmadan havada durmak ya da ilerlemek|||definition added floating on liquid
+174|fix|definition_es|mantenerse o moverse en el aire sin apoyo visible|||definition added floating on liquid
+174|fix|example_es|Un globo flotaba despacio sobre las casas.||flotaba|example floated on water
+174|fix|definition_fr|rester ou se déplacer dans l'air sans support visible|||definition added floating on liquid
+175|no|derived form
+176|no|derived form
+177|no|derived form
+178|no|parier que fits guessing
+179|no|minor
+180|no|descriptive counterpart, taste
+181|no|target covers both
+182|fix|translation_es|reunir|juntar|||reunirse is to gather oneself
+183|no|regalar fits in sports
+184|fix|translation_tr|anlamak||||duymak means hear
+185|fix|definition_es|indica la procedencia o el punto en que comienza un viaje|||definition contained the answer de
+185|fix|definition_fr|indique l'origine ou le point où commence un trajet|||definition contained the answer de
+186|no|false alarm
+187|no|derived form
+188|no|acceptable
+189|fix|definition_en|not tamed or controlled by people|||definition added fierce or chaotic
+190|no|logically correct
+191|fix|translation_tr|layık||||değer is a noun
+192|no|minor
+193|no|derived form
+194|fix|definition_es|indica movimiento hacia una persona o un lugar|||definition contained the answer a
+195|no|grammatical function word, structural
+196|fix|definition_tr|bir eylemin hangi amaçla yapıldığını belirten ilgeç|||definition contained the answer için
+197|fix|translation_fr|inévitable||||forcément is an adverb
+198|no|acceptable
+199|no|derived form
+200|fix|example|Die Überwindung ihrer Angst vor Prüfungen dauerte lange.||Überwindung|target example used the sibling sense
+200|fix|translation_es|superación||||esfuerzo is effort
+200|fix|translation_fr|dépassement||||effort is effort
+201|no|participle acceptable
+202|fix|example_en|The driver accidentally ran over a cat on the road.||ran over|example hit a traffic cone
+159|no|validator rejects the Turkish partner form; minor

@@ -1,0 +1,393 @@
+0|no|derived form in example; app highlights it; POS out of scope
+1|no|derived form in example
+2|fix|translation_tr|eşlik etmek||||refakat etmek is escorting a person, not playing music along
+3|no|descriptive counterpart, taste
+4|no|uyarlanabilir acceptable
+5|no|hinzugeben is a valid form
+6|fix|translation_tr|önceden||||peşin means paid in advance, not notice given beforehand
+7|no|derived form
+8|no|false alarm: Turkish example is Turkish
+9|fix|definition_de|Person, deren Abhängigkeit von Bier, Wein oder Schnaps den Alltag bestimmt|||German definition limited to spirits
+10|fix|definition_es|que sufre una reacción del sistema inmunitario ante una sustancia concreta|||definition described something that causes the reaction
+10|fix|definition_fr|qui réagit de façon anormale au contact d’une substance particulière|||definition described something that causes the reaction
+11|fix|translation_tr|badem ağacı||||badem is the nut, not the tree
+12|no|participle use acceptable
+13|fix|definition_de|verbindet Wörter, Satzteile oder Aussagen miteinander, um etwas hinzuzufügen|||definition contained the answer und
+13|fix|definition_es|une palabras o ideas, sumando información|||definition contained the answer y
+14|no|noun used as modifier is a valid Turkish counterpart
+15|no|taste
+16|fix|example_fr|Réponds-moi quand je te pose une question, s’il te plaît.||Réponds|example reversed who asks the question
+17|no|false alarm: Turkish example is Turkish
+18|no|derived form
+19|no|definition still covers the sense
+20|no|alternatives acceptable
+21|fix|definition_fr|indique un endroit précis ou un lieu tout proche|||definition contained the answer à
+22|fix|definition_es|indica la persona o cosa hacia la que se dirige una acción o un sentimiento|||definition contained the answer a
+23|no|false alarm: sportives is the adjective
+24|fix|definition_de|an oder über der höchsten Stelle von etwas|||definition contained the answer auf
+25|fix|translation_de|anziehen||||anlocken means lure, not physical attraction
+26|no|derived form
+27|no|derived form
+28|no|derived form
+29|no|taste
+30|no|derived form
+31|no|false alarm: Turkish example is Turkish
+32|fix|translation_de|Bettseite||||Bett is the bed itself, not the bedside
+32|fix|example_de|Auf seiner Bettseite stand ein Glas Wasser.||Bettseite|example used Bett, the furniture
+32|fix|definition_de|Bereich direkt neben der Liegestatt eines Menschen, besonders bei Krankheit|||definition rewritten with the corrected counterpart
+33|no|ternera is common for beef in Spain
+34|no|gehören acceptable
+35|no|derived form
+36|no|taste
+37|fix|example_de|Beim Schach spielt einer mit weißen, der andere mit schwarzen Figuren.||schwarzen|example falsely said every player uses black pieces
+37|fix|example_es|En ajedrez, uno juega con blancas y el otro con negras.||negras|example falsely said every player uses black pieces
+37|fix|example_fr|Aux échecs, un joueur a les blancs, l’autre les noirs.||noirs|example falsely said every player uses black pieces
+38|no|minor broadening
+39|no|derived form
+40|fix|translation_fr|poseur de bombe||||bombardier is the aircraft or its crew
+41|no|descriptive alternative, taste
+42|no|taste
+43|fix|example_de|Bitte beschreib das Problem kurz, bevor wir darüber sprechen.||kurz|example read as shortly before the meeting
+44|fix|example_fr|Après le pont, la route s’élargit et on roule mieux.||s’élargit|example said traffic slows after widening
+45|no|derived form
+46|no|descriptive counterpart, taste
+47|fix|definition_de|schmaler Durchgang im Körper, zum Beispiel im Ohr|||definitions said fluids flow through it; ear canal does not fit
+47|fix|definition_tr|vücuttaki dar geçit, örneğin kulağın içindeki|||definitions said fluids flow through it
+47|fix|definition_es|paso estrecho del cuerpo, como el del oído|||definitions said fluids flow through it
+47|fix|definition_fr|passage étroit dans le corps, par exemple dans l’oreille|||definitions said fluids flow through it
+48|fix|translation_tr|resim yazısı|açıklama|||altyazı is subtitles
+49|fix|definition_es|dar forma a madera o piedra cortando y quitando partes|||German word davon in Spanish definition
+50|no|minor
+51|fix|definition_fr|surface intérieure d’une pièce située au-dessus de la tête|||Spanish word cabeza in French definition
+52|no|derived form
+53|fix|translation_de|zertifizieren|bescheinigen|||anerkennen means recognize, not issue a certificate
+54|no|false alarm
+55|no|acceptable
+56|no|derived form
+57|fix|translation_es|caja||||caja registradora is the machine
+58|no|compound highlighted
+59|no|acceptable
+60|no|derived form
+61|no|cocoa used in Latin America
+62|no|taste
+63|no|derived form
+64|no|derived form
+65|no|derived form
+66|no|acceptable
+67|no|derived form
+68|fix|translation_tr|kazanma|kazanım|||fetih is military conquest
+69|no|derived form
+70|no|British cooker includes oven
+71|no|compound highlighted
+72|no|regional use
+73|no|acceptable
+74|fix|translation_es|encimera||||mostrador is a shop counter
+75|no|bulmak also means invent
+76|no|false alarm: definition is German
+77|no|derived form
+78|fix|translation_de|sich krümmen|sich biegen|||verlaufen means run along a course, not curve
+79|no|derived form
+80|fix|translation_tr|çelik||||dal is a branch in general
+81|fix|definition_es|descendiente de sexo femenino de una persona|||definition read as the child of a female person
+82|no|derived form
+83|no|derived form
+84|no|iltica etmek is the usual Turkish term
+85|fix|definition_de|Menschen jede Würde absprechen und sie ohne Achtung oder Mitgefühl behandeln|||German definition was ungrammatical and unclear
+86|no|acceptable
+87|no|derived form
+88|no|ayrılmak can mean differ
+89|no|acceptable
+90|no|derived form
+91|no|derived form
+92|no|derived form
+93|fix|example_tr|Tanınmamak için şapka takıp kılık değiştirdi.||kılık değiştirdi|example said not to recognize instead of not to be recognized
+94|no|taste
+95|no|grammatical function word, structural
+96|no|acceptable
+97|no|acceptable
+98|fix|translation_tr|indirmek||||yüklemek means upload or load
+99|no|acceptable
+100|no|derived form
+101|no|derived form
+102|no|derived form
+103|fix|translation_fr|en double|double|||duplicata is a noun
+104|fix|example_de|Die östliche Küste der USA liegt am Atlantik.||östliche|example placed Turkey's east coast on the Black Sea
+105|no|false alarm
+106|no|derived form
+107|fix|definition_es|que el estudiante puede elegir y que no es obligatorio|||German fragment in Spanish definition
+108|no|taste
+109|fix|definition_fr|pays ou armée qui combat contre notre camp pendant une guerre|||definition said it fights its own side
+110|fix|definition_de|etwas, das ein anderer hat, selbst gern besitzen wollen|||definition said others also want it
+111|fix|definition_de|sich als Gruppe von Lebewesen über viele Generationen hinweg verändern|||definition required forming a new species
+111|fix|definition_es|cambiar poco a poco a lo largo de muchas generaciones, como grupo de seres vivos|||definition required forming a new species
+111|fix|definition_fr|changer au fil de nombreuses générations, en tant que groupe d’êtres vivants|||definition required forming a new species
+112|no|acceptable without leaking the answer
+113|no|taste
+114|no|taste
+115|no|acceptable
+116|no|derived form
+117|no|esperar que can mean expect of someone
+118|no|derived form
+119|no|derived form
+120|no|false alarm
+121|fix|definition_tr|gerçekleştirilmesi mümkün ve pratik açıdan işe yarar|||German word praktisch in Turkish definition
+122|fix|definition_es|hombre, o a veces persona, que pertenece a un grupo o es conocido en él|||German fragment in Spanish definition
+123|no|correct German
+124|no|derived form
+125|no|false alarm
+126|fix|definition_de|jemandem zugedacht oder zu einem bestimmten Zweck gedacht|||definition contained the answer für
+126|fix|definition_es|destinado a alguien o pensado con un propósito concreto|||definition contained the answer para
+126|fix|definition_fr|destiné à quelqu’un ou prévu en vue d’un usage particulier|||definition contained the answer pour
+127|fix|translation_fr|bifurquer|se diviser|||bifurquer is not reflexive
+127|fix|example_fr|Le sentier bifurque juste après le vieux pont.||bifurque|bifurquer is not reflexive
+127|fix|definition_fr|se séparer en deux chemins ou parties distinctes|||definition rewritten with the corrected counterpart
+128|fix|example_fr|Certains poissons vivent dans l'eau douce, pas dans la mer.||douce|example said all fish live in fresh water
+129|fix|definition_es|indica el lugar donde algo empieza o quién lo envía o proporciona|||definition contained the answer de
+130|no|participle acceptable
+131|no|derived form
+132|fix|translation_de|Galaxie||||Sternsystem is a star system
+133|fix|example_es|Machaca dos dientes de ajo y añádelos a la salsa.||ajo|German word Mach in Spanish example
+134|fix|translation_de|allgemein|grob|||ungefähr means approximately
+135|no|derived form
+136|no|descriptive counterpart, taste
+137|fix|definition_de|unerlaubter Kontakt des Balls mit dem Arm beim Fußball|||upper body part includes head and chest
+138|no|une somme coquette is correct
+139|no|acceptable
+140|no|auricular is an earphone
+141|no|compound highlighted
+142|no|compound highlighted
+143|fix|definition_es|preparado en casa y no comprado ya hecho|||German word gekauft in Spanish definition
+144|fix|definition_tr|insanı donduran, çok güçlü bir ürküntü ve sarsıntı duygusu|||definition mixed in the horror genre
+145|no|rehin tutmak is the correct idiom
+146|fix|translation_es|cada hora||||horario does not mean every hour
+147|no|derived form
+148|fix|example_de|Einen winzigen Kratzer eine Katastrophe zu nennen, ist eine Übertreibung.||Übertreibung|German example was ungrammatical
+149|fix|definition_es|persona famosa admirada como representante de un grupo o una idea|||German word als in Spanish definition
+150|no|derived form
+151|no|acceptable
+152|fix|definition_es|dentro de un cuarto, una caja o una zona|||definition contained the answer en
+153|no|acceptable
+154|no|derived form
+155|fix|definition_es|sin intención de hacer daño ni saber que algo está mal|||German fragment in Spanish definition
+156|fix|definition_fr|au sein d’un espace entouré de murs ou de côtés, ou vers celui-ci|||definition contained the answer dans
+157|no|evlilik kurumu is correct Turkish
+158|no|acceptable
+159|no|taste
+160|no|acceptable
+161|fix|definition_de|zeigt beim Teilen, wie oft eine Zahl innerhalb einer anderen Platz hat|||definition contained the answer in
+162|no|acceptable
+163|no|derived form
+164|fix|definition_fr|pronom qui reprend une chose déjà mentionnée, comme un objet ou un animal|||definition limited to masculine nouns
+165|no|grammatical function word, structural
+166|fix|translation_tr|hapsetmek||||tutuklamak is to arrest
+167|fix|translation_de|Neid||||Eifersucht is romantic jealousy
+168|fix|example_de|Überspring ruhig ein paar Kapitel und lies gleich das letzte.||Überspring|example said to skip the last chapter instead of jumping to it
+168|fix|example_es|Si te aburres, sáltate capítulos y lee el último.||sáltate|example said to skip the last chapter
+168|fix|example_fr|Si tu t’ennuies, saute des chapitres et lis le dernier.||saute|example said to skip the last chapter
+169|fix|definition_de|Spielkarte, auf der ein Mann mit Krone abgebildet ist|||definition said it is the highest card
+169|fix|definition_tr|iskambilde üzerinde taçlı bir erkek resmi bulunan kart|||definition said it is the highest card
+170|no|compound highlighted
+171|fix|example_tr|Ekip, projeyi bitirmek için gereken becerilerden yoksun olduğunu kabul etti.||yoksun olduğunu|example reversed the meaning
+172|fix|definition_es|llegar al suelo o al agua al final de un vuelo|||definition added reaching shore by boat
+172|fix|definition_fr|toucher le sol ou l’eau à la fin d’un vol|||definition added reaching shore by boat
+173|fix|definition_de|das Aufsetzen eines Flugzeugs auf dem Boden oder dem Wasser|||definition added boats
+173|fix|definition_tr|bir hava aracının yere ya da suya inme eylemi|||definition added boats
+173|fix|definition_es|acción de llegar una aeronave al suelo o al agua|||definition added boats
+173|fix|definition_fr|action par laquelle un avion touche le sol ou l’eau|||definition added boats
+174|fix|definition_tr|bir oyun ya da filmdeki en önemli karakterin rolü|||definition described a person, not the role
+175|fix|translation_tr|en az||||en azından means at least
+176|fix|definition_de|sich von einem Ort oder einer Person entfernen|||definition did not describe leaving
+177|fix|definition_tr|doğru olmadığını bildiği bir şeyi söylemek|||definition described the opposite
+178|no|acceptable
+179|no|derived form
+180|no|target example fits the polyglot sense
+181|no|acceptable form
+182|fix|example_tr|Gezmeye çıkmadan önce bagajımızı otelde bıraktık.||bagajımızı|example left luggage at the hotel before arriving there
+183|no|acceptable
+184|fix|definition_es|casa muy grande e impresionante en la que vive alguien|||German word jemand in Spanish definition
+185|fix|definition_fr|personne ou entreprise qui produit de grandes quantités de biens destinés à la vente|||definition said supplies, not makes
+186|fix|definition_de|Ort, an dem Menschen Lebensmittel und andere Waren kaufen und verkaufen|||definition added the economic-system meaning
+186|fix|definition_tr|insanların yiyecek ve başka şeyler alıp sattığı yer|||definition added the economic-system meaning
+186|fix|definition_es|lugar donde la gente compra y vende alimentos y otras cosas|||definition added the economic-system meaning
+186|fix|definition_fr|lieu où l’on achète et vend de la nourriture et d’autres produits|||definition added the economic-system meaning
+187|fix|definition_es|dar muerte a alguien por sus creencias religiosas o políticas|||definition added torment as a second meaning
+187|fix|definition_fr|faire mourir quelqu’un à cause de ses convictions religieuses ou politiques|||definition added torture as a second meaning
+188|fix|example_de|Im Französischen ist das Wort „livre“ maskulin.||maskulin|example called the German word Buch French
+188|fix|example_es|En francés, la palabra «livre» es masculina.||masculina|example called the Spanish word libro French
+189|fix|translation_fr|partenaire||||congénère means same species
+190|no|acceptable
+191|no|derived form
+192|no|false alarm
+193|no|miniatura used attributively
+194|no|derived form
+195|no|minor broadening
+196|no|ıskalamak the ball fits fail to hit
+197|fix|definition_es|dejar de acudir a una actividad prevista|||definition added missing an opportunity
+198|fix|translation_tr|karıştırmak||||yanlış anlamak and yanlış değerlendirmek are misunderstand and misjudge
+199|fix|definition_es|preparado para practicar, pero que no es real|||German word nicht in Spanish definition
+200|no|structural, target example itself is majority use
+201|no|acceptable
+202|no|taste
+203|no|derived form
+204|no|descriptive counterpart, taste
+205|fix|translation_de|Neugeborenes||||Säugling is any infant
+205|fix|translation_fr|nouveau-né||||nourrisson is any infant
+206|fix|definition_es|algo que se puede oír, sobre todo de un tipo concreto|||German word besonders in Spanish definition
+207|no|minor
+208|no|minor
+209|fix|definition_de|zeigt den Tag, zu dem etwas geschieht|||definition contained the answer an
+209|fix|definition_es|señala qué día ocurre algo|||definition contained the answer el
+209|fix|definition_fr|indique quel jour quelque chose a lieu|||definition contained the answer le
+210|fix|example_es|La ilusión óptica hace que las líneas parezcan moverse.||óptica|German word Linien in Spanish example
+211|no|attributive use acceptable
+212|no|compound highlighted
+213|fix|translation_de|draußen||||hinaus is directional
+214|fix|definition_es|desde un barco hacia el agua|||German word hinaus in Spanish definition
+215|fix|definition_fr|dans l’espace situé juste en haut de quelqu’un ou de quelque chose|||definition contained the answer au-dessus
+216|no|horas extra commonly covers the pay
+217|fix|example_de|In der Hochsaison überarbeitete sich das ganze Team.||überarbeitete|transitive überarbeiten means revise
+218|fix|example_tr|Sıcak tencerenin altına yumuşak bir altlık koydu.||altlık|example described a wooden trivet
+219|fix|definition_es|persona que crea imágenes con pinturas, a menudo con un pincel|||German word oft in Spanish definition
+220|no|false alarm
+221|fix|example_tr|Yırtılan kâğıdı onarmak için yapıştırıcı kullandı.||yapıştırıcı|tornalanan (lathe-turned) made the example nonsensical
+222|no|derived form
+223|fix|definition|to move a bicycle forward by pushing round the parts you rest your feet on|||target text said pedaling while walking beside the bike
+223|fix|example|He pedaled slowly up the steep hill to the village.||pedaled|target text said pedaling while walking beside the bike
+223|fix|definition_de|ein Fahrrad mit den Füßen über die Kurbeln antreiben|||walking-beside error
+223|fix|example_de|Er musste am Hang kräftig in die Pedale treten.||in die Pedale treten|walking-beside error
+223|fix|definition_tr|bisikleti ayaklarıyla dönen kolları iterek ilerletmek|||walking-beside error
+223|fix|example_tr|Dik yokuşta yavaşça pedal çevirdi.||pedal çevirdi|walking-beside error
+224|fix|definition_es|persona que decide qué debe hacerse y cómo se puede lograr|||German word wie in Spanish definition
+225|fix|definition_tr|işçilerin makinelerle ürün ürettiği büyük tesis|||definition added electricity production
+226|no|descriptive counterpart, taste
+227|no|acceptable
+228|fix|translation_fr|fiche électrique|fiche|||prise is the socket
+229|fix|example_tr|Az şey bilmesine rağmen büyük uzmanlık tasladı.||tasladı|example was ungrammatical
+230|fix|translation_es|marihuana|maría; hierba|||porro is a joint
+231|no|derived form
+232|no|descriptive alternative, taste
+233|no|derived form
+234|fix|definition_tr|bir sayının başka bir sayı kadar kez kendisiyle toplanmasıyla bulunan sonuç|||definition did not describe multiplication
+235|no|derived form
+236|no|derived form
+237|no|false alarm
+238|no|derived form
+239|fix|definition_tr|küçük bir kasaba ya da köy dışındaki hayatı az tanımış, deneyimi sınırlı|||definition reversed small town and big city
+240|fix|translation_fr|traction|tirage|||tir means shooting
+241|no|descriptive counterpart, taste
+242|fix|example|The water from this spring is purely natural, with nothing added.||purely|target example used the sibling sense only
+243|no|minor
+244|no|Rate fits frequency in compounds
+245|no|minor
+246|no|minor
+247|fix|example_tr|Bugün geç kalmanın nedenini bana söyle.||nedenini|example used neden as the question word why
+248|fix|translation_fr|combiné||||écouteur is an earpiece
+249|fix|definition_de|beschädigtes oder ungenutztes Land für Landwirtschaft oder Bebauung geeignet machen|||definition added reusing waste
+249|fix|definition_tr|bozulmuş ya da kullanılmayan toprağı tarım veya yapılaşma için uygun hâle getirmek|||definition added reusing waste
+249|fix|definition_es|hacer que un terreno dañado o sin uso vuelva a servir para cultivar o construir|||definition added reusing waste
+249|fix|definition_fr|rendre un terrain abîmé ou inutilisé propre à l’agriculture ou à la construction|||definition added reusing waste
+250|no|derived form
+251|no|derived form
+252|no|derived form
+253|no|minor
+254|no|tekrar etmek acceptable
+255|no|compound highlighted
+256|no|derived form
+257|fix|translation_de|antworten|erwidern|||reagieren means react
+258|no|faute can mean blame
+259|no|formal means reliable in Spanish
+260|no|derived form
+261|no|derived form
+262|fix|example_tr|Dünya, Güneş'in etrafında döner.||döner|example described rotation on its axis
+263|fix|definition_tr|özellikle spor amacıyla yürüyüşten daha hızlı tempoda yapılan etkinlik|||definition said fast walking
+264|no|partition is used for film scores
+265|no|acceptable
+266|no|spor sayfası style use is correct
+267|no|derived form
+268|no|derived form
+269|no|minor
+270|fix|translation_de|aufschlagen||||servieren is serving food
+271|no|minor
+272|no|derived form
+273|fix|example_tr|Evin yan tarafında küçük bir pencere var.||yan|example meant next to the house
+274|fix|definition_de|einzeln veröffentlichter Musiktitel|||definition said it cannot be on an album
+274|fix|definition_tr|tek başına yayımlanan şarkı|||definition said it cannot be on an album
+274|fix|definition_fr|chanson publiée seule, séparément des autres titres|||definition said it cannot be on an album
+275|fix|example_es|Sorbió el té mientras leía las noticias de la mañana.||Sorbió|wrong conjugation sorbeó
+276|fix|translation_es|skateboarding||||monopatín is the board, not the sport
+277|no|derived form
+278|fix|definition_es|cerrar, tirar o dejar algo con mucha fuerza|||French word heurtar in Spanish definition
+279|fix|definition_de|Umhüllung aus schützendem Material für einen flachen oder empfindlichen Gegenstand|||Umgebung means surroundings
+280|no|une part fits
+281|fix|translation_es|escabullirse||||colarse means sneak in
+282|no|false alarm: only an alternative appears
+283|no|compound highlighted
+284|fix|definition_de|Eigenschaft, stark zu sein und nicht leicht beschädigt oder zerbrochen zu werden|||definition was ambiguous, read as fragile
+285|no|false alarm
+286|fix|definition_es|ir de un lado al otro de algo|||definition added covering a period
+286|fix|definition_fr|aller d’un bord à l’autre de quelque chose|||definition added covering a period
+287|no|acceptable
+288|no|hecelemek is used for spelling
+289|fix|definition_de|das Sich-Ausdehnen von etwas auf ein größeres Gebiet oder auf mehr Menschen|||definition described extent, not spreading
+289|fix|definition_tr|bir şeyin daha geniş bir alana ya da daha çok kişiye ulaşması|||definition described extent, not spreading
+289|fix|definition_es|avance de algo hacia una zona más amplia o hacia más personas|||definition described extent, not spreading
+289|fix|definition_fr|fait qu’une chose atteigne une zone plus large ou plus de personnes|||definition described extent, not spreading
+290|no|Gruppe is the military term, taste
+291|fix|definition_es|objeto que sostiene otra cosa en una posición fija|||German fragment in Spanish definition
+292|fix|definition_es|alimento o producto que se consume o utiliza habitualmente y sirve como base importante|||German fragment in Spanish definition
+293|no|derived form
+294|fix|definition_tr|kaynağını bir şeyden almak ya da onun sonucu olarak ortaya çıkmak|||definition reversed cause and result
+295|fix|definition_es|productos guardados y disponibles para vender o utilizar|||German word verfügbar in Spanish definition
+296|fix|example_de|Bei „Kamera“ liegt die Betonung auf der ersten Silbe.||Betonung|Rekord is stressed on the second syllable
+296|fix|example_tr|Kitap kelimesinde vurgu son hecededir.||vurgu|kayıt is not stressed on the first syllable
+297|fix|definition_fr|fil assez solide servant à attacher ou maintenir des objets|||definition said both thick and thin
+298|no|estúpido is used this way
+299|fix|translation_fr|ressac||||brisant is a reef or breaker rock
+300|no|minor
+301|fix|definition_tr|başka giysilerin üzerine giyilen bol ve sıcak üst giysi|||definition reversed the layering
+302|fix|example_fr|Le mot « ananas » a trois syllabes.||syllabes|banane has two syllables in speech
+303|no|acceptable
+304|no|attributive use acceptable
+305|fix|example|After her cold, she lost her sense of taste for a week.||taste|target example used the verb
+306|no|derived form
+307|no|Taxe is a valid word for taxi
+308|fix|definition_de|in einer Reihenfolge direkt nach der neunten Stelle stehend|||definition said ninth
+309|fix|definition_de|jemandem für etwas seine Erkenntlichkeit zeigen|||definition described joy, not gratitude
+310|no|agradecido fits relief here
+311|no|derived form
+312|fix|definition_de|bereits genannte oder weiter entfernte Personen oder Dinge|||definition contained the answer die
+313|no|derived form
+314|no|acceptable
+315|no|derived form
+316|fix|definition_es|señala que dos números se multiplican|||definition contained the answer por
+317|no|grammatical function word, structural
+318|fix|example_tr|Hortum gece boyunca birkaç evin çatısını uçurdu.||Hortum|example said roofs of roofs
+319|no|derived form
+320|no|taste
+321|fix|definition_de|motorloses Fahrzeug, das von einem Auto oder Lastwagen gezogen wird und Dinge transportiert|||definition read as the trailer pulling the car
+322|no|derived form
+323|fix|translation_fr|désagréable|violent; menaçant|||laid is unattractive
+324|no|derived form
+325|no|derived form
+326|no|derived form
+327|no|derived form
+328|no|derived form
+329|fix|definition_de|unmittelbar im Anschluss an ein Ereignis oder eine Handlung|||definition contained the answer nach
+330|fix|translation_fr|maximum|tout son possible|||possible alone does not mean utmost
+331|no|descriptive counterpart, taste
+332|fix|definition_fr|en utilisant une méthode précise ou à travers une personne|||definition contained the answer par
+333|no|derived form
+334|fix|definition_de|Teil eines Zuges, der Güter befördert|||definition added passengers
+334|fix|definition_tr|trende yük taşımak için kullanılan bölüm|||definition added passengers
+334|fix|definition_es|parte de un tren que sirve para transportar mercancías|||definition added passengers
+334|fix|definition_fr|élément d'un train destiné au transport de marchandises|||definition added passengers
+335|no|derived form
+336|fix|definition_es|estructura con ruedas que sostiene al bebé mientras aprende a caminar|||German fragment in Spanish definition
+337|no|derived form
+338|no|derived form
+339|fix|definition_de|etwas, das man vorher gesagt oder angeboten hat, nicht länger gelten lassen|||Angebotendes is not a word
+340|no|derived form
+341|fix|definition_es|fibra suave de oveja que se usa para hacer ropa de abrigo|||German fragment in Spanish definition
+342|fix|definition_de|die Person oder Personen, die direkt angesprochen werden|||definition limited to one person
+342|fix|definition_es|persona o personas a las que se habla directamente|||definition limited to informal address
+342|fix|definition_fr|personne ou personnes à qui l’on s’adresse directement|||definition limited to informal address

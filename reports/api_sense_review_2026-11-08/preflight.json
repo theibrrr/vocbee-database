@@ -1,0 +1,3998 @@
+[
+  {
+    "target": "en",
+    "key": "accompany:play_music_while",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "advance:done_provided_before",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "alcoholic:person_dependent_alcohol",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "allergic:allergic_to_substance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "almond:tree",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "and:joining_words",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "answer:reply_to",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "at:location_point",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "at:identify_person_thing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "atop:on_top_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "attract:pull_toward_else",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "bedside:bedside_area",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "black:black_color",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "bomber:person_plants_sets",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "briefly:in_few_words",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "broaden:make_wider",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "canal:body_duct",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "caption:text_under_picture",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "carve:cut_shape",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "ceiling:top_of_room",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "certify:give_qualification",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "checkout:payment_counter",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "conquest:winning_over",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "counter:flat_work_surface",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "curve:bend_form_smoothly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "cutting:piece_plant_grow",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "daughter:female_child",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "dehumanize:deprive_human_qualities",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "disguise:change_appearance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "download:transfer_file",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "duplicate:exactly_same_another",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "east:eastern",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "elective:optional_course",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "enemy:opposing_force",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "envy:want_what_others_have",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "evolve:biological_change",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "feasible:possible_to_do",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "fellow:man_or_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "for:intended_for",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "fork:divide_two_branches",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "fresh:low_salt",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "from:origin_source",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "galaxy:star_system",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "garlic:bulb_plant",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "general:not_specific",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "handball:handball_violation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "homemade:made_at_home",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "horror:fear_genre",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "hourly:every_hour",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "hyperbole:exaggerated_statement",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "icon:famous_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "in:inside_place",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "innocently:without_guilt",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "inside:within_enclosed_space",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "into:division",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "it:referring_to_thing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "jail:put_prison",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "jealousy:envious_feeling",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "jump:omit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "king:playing_card",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "lack:not_have",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "land:come_down",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "landing:aircraft_landing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "lead:main_role",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "least:smallest_degree",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "leave:go_away",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "lie:say_untruth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "luggage:travel_bags",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "mansion:large_house",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "manufacturer:company_that_makes",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "market:marketplace",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "martyr:suffer_for_cause",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "masculine:belonging_grammatical_gender",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "mate:animal_s_sexual",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "miss:fail_to_attend",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "mistake:wrongly_identify_judge",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "mock:not_real",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "newborn:baby_first_weeks",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "noise:general_sound",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "on:specific_day",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "optical:relating_to_vision",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "out:outside",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "overboard:off_ship",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "overhead:above_head",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "overwork:work_too_much",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "pad:soft_cushion",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "painter:artist",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "paste:adhesive_mixture",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "pedal:move_bicycle_pushing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "planner:person_who_plans",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "plant:factory",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "plug:electrical_connector",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "posture:present_attitude",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "pot:marijuana_referred_informally",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "product:multiplication_result",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "provincial:unsophisticated",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "pull:act_drawing_toward",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "purely:completely_entirely",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "reason:cause_or_explanation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "receiver:part_telephone_held",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "reclaim:make_land_usable",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "respond:reply",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "revolve:move_in_circle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "run:act_period_running",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "serve:start_play",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "side:lateral_part",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "single:music_release",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "sip:drink_small_amount",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "skateboarding:riding_board",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "slam:forceful_action",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "sleeve:protective_cover",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "slip:move_quietly_unnoticed",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "solidity:structural_firmness",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "span:extend_across",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "spread:range_extent",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "stand:support_holder_object",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "staple:basic_food",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "stem:come_from",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "stock:supply_available",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "stress:extra_force_given",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "string:cord",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "surf:breaking_waves",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "sweatshirt:casual_top",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "syllable:syllable_unit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "taste:ability_notice_flavors",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "tenth:ordinal_number",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "thank:express_gratitude",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "those:the_ones",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "times:multiplied_by",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "tornado:violent_storm",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "trailer:towed_vehicle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "ugly:unpleasant_threatening_violent",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "upon:immediately_after",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "utmost:best_effort",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "via:by_means_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "wagon:railway_car",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "walker:baby_frame",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "withdraw:take_back",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "wool:animal_fibre",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "you:person_addressed",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Andenken:souvenir_keepsake",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Apostel:religious_apostle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Arbeitsstelle:job_position",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Audio:sound_reproduction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Ausweis:identity_document",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Bank:bench_seat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Briefkasten:mailbox_letterbox",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Favorit:preferred_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Geldschein:banknote",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Gurke:pickled_gherkin",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Hauch:slight_breath",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Heiterkeit:amusement_mirth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Hockey:sport_hockey",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Inhalt:content_of_container",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Konzentration:amount_substance_present",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Lagerfeuer:campfire",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Mus:fruit_puree",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Nazi:nazi_party_member",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Obhut:care_and_protection",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Oper:opera_art_form",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Ordner:event_steward",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Paprika:bell_pepper",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Partner:romantic_partner",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Primat:primate_animal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Routine:skill_confidence_gained",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Russe:russian_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Schachspiel:chess_game",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Schinken:ham_meat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Skorpion:zodiac_sign",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Spion:peephole_door_seeing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Staudamm:dam_barrier",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Studentin:female_student",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Tageszeit:time_of_day",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Theater:art_activity_performing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Vokal:vowel_sound",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Wall:rampart_embankment",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "abschließen:lock_up",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "ansetzen:schedule_set",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "attackieren:attack_assault",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "aufs:contraction_auf_das",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "aus:out_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "aus:from_origin",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "ausscheiden:rule_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "begehren:desire_want",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "bei:at_with",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "beißen:sting_insect",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "bewusst:deliberate_intentional",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "durch:through_movement",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "durchs:through",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "entspringen:originate_from",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "ergehen:be_issued_officially",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "fallenlassen:give_up_idea_or_plan",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "fehlen:missed_wishes_you",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "freigeben:release_make_available",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "fürs:for",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "gebrochen:broken_damaged",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "gehen:doing_feeling_well",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "gleich:immediately_soon",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "glücken:succeed",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "grau:dull_gloomy",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "hinstellen:stand_up_position",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "hören:listen_music_speech",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "innen:inside_interior",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "irgendwas:something_unspecified",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "israelisch:of_israel",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "je:ever_at_any_time",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "karg:barren_land",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "klammern:use_clips",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "kriegen:receive_get",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "mit:together_with",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "mitbekommen:receive_get",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "nach:towards_after",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "oder:alternative_or",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "pro:per_each",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "schweben:float_hover",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "versammeln:gather_people",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "verstehen:understand",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "von:from_origin",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "wild:untamed_or_uncontrolled",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "würdig:deserving_worthy",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zu:towards_direction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zum:for_purpose",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "zwangsläufig:inevitable",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Überwindung:act_overcoming_obstacle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "überfahren:run_over_hit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "acele:quickly_hurriedly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "acente:insurance_agent",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "adaptasyon:adaptation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "adet:number_count",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "aferin:praise_reward",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "akustik:acoustics",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "alay:military_procession",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "alışmak:get_used_to",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "arasından:from_between",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "artık:leftover",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "atomik:relating_to_atoms",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ağa:title_master",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "aşağı yukarı:up_and_down",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bacı:older_sister",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bahşetmek:grant_bestow",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bağlı olmak:be_dependent_on",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "başlık:headwear_covering",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bilek:wrist",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bir:indefinite_article_a",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "boğaz:throat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bu akşam:this_evening",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "burkmak:twist_wrench",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "buçuk:half_past",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bölmek:divide_one_number",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "büro:office_workplace",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "bütçe:budget",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "cemaat:community_group",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dalga:wave_oscillation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dağıtmak:mess_up_scatter",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "demirlemek:moor_anchor",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dikim:act_sewing_making",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "diyet:weight_loss_diet",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dizi:tv_series",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dul:divorced_not_remarried",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "döküntü:debris_remnants",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dün:the_past",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "düzelmek:be_repaired",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "dışarı:the_outside_exterior",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ekspres:fast_expedited_deliveries",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "en son:most_recently_or_last",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "etrafında:about_concerning",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "fauna:animal_life",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "görece:relative_rather_than",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "gösterim:showing_or_demonstrating",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "götürmek:endure",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "göz:small_opening_hole",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "gülle:shot_put",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "gündem:current_affairs",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "hanım:respectful_name_title",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "harbi:genuine_real",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "hazin:sad_mournful",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "hazır:ready_made_produced",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "her halükarda:in_any_case",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "hukuk:field_of_law",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ihraç:export_goods",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ihtiyaç duymak:need_require",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ipotek:mortgage_loan",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "isabet:well_done",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ithalat:imports",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "itiraz:legal_appeal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "için:for_purpose_or_benefit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kale:goal_sports",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kapitalist:based_supporting_capitalism",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "katır:mule_animal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kaynamak:boil_liquid",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kaş:eyebrow",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kendim:myself",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kendisi:himself_herself",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kitaplık:library_collection",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kopmak:be_cut_off",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "koğuş:shared_sleeping_room",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "krem:cream_substance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "köy:village",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kürsü:professorial_chair",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "kısır:bulgur_salad",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "lazanya:pasta_dish",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "manav:greengrocer_shop",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "martı:seagull",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "materyal:physical_substance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "maun:mahogany_wood",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "motosiklet:motorcycle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "namlu:gun_barrel",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "onun:of_that_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "opak:not_transparent",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "oğlak:young_goat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "patinaj:skidding",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "pazar:market_particular_goods",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "paça:soup_trotters",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "penaltı:sports_penalty",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "pirana:piranha_fish",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "piyano:piano_instrument",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "piyasa:market_economy",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "plan:drawing_showing_layout",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "resmiyet:formality_officialdom",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "rivayet:narration_account",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "roket:rocket_vehicle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "saat:clock_watch",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sac:metal_griddle_cooking",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "saf:row_line_people",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sigara içmek:smoke_cigarettes",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sonuna kadar:until_the_end",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "soykırım:genocide",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "soğuk:low_temperature",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "soğumak:become_cold",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sürmek:drive_vehicle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sık:dense",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "sıla:longing_for_home",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "takiben:following_after",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tango:dance_tango",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tasarruf:economy_thrift",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "televizyon:broadcasting_medium",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tereddüt:hesitation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tokalaşma:handshake",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tokalaşmak:shake_hands",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tunç:bronze_metal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tütün:dried_leaves_tobacco",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "tıraş olmak:get_haircut",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "ulema:islamic_religious_scholars",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "verici:donor_giver",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yamyam:cannibal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yenilemek:refresh_update",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yetmişinci:ordinal_seventieth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yoz:uncultured_crude",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yüklemek:install_software_device",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "yün:wool_material",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "zabıta:municipal_police",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "zıt:opposite_word",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "çikolata:chocolate_food",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "çilingir:locksmith",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "çizmek:cross_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "öldüresiye:to_death",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "üstünde:on_top_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "üstünlük:advantage",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "şah:chess_king",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "şanslı:lucky_fortunate",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "tr",
+    "key": "şart:necessary_obligation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "abrir:turn_on_device",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "acción:deed_act",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "acordar:remember_pronominally_acordarse",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "acreedor:creditor_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "aferrar:cling_to",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "agonía:final_moment",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "aire:wind_breeze",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "ajustado:tight_fitting",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "alquilar:rent_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "amenazar:be_imminent",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "antepasado:preceding_immediately_past",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "apagado:switched_off",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "aparición:ghost_spectre",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "aplazar:fail_exam",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "apoderado:power_of_attorney",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "ascendencia:ancestry_lineage",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "ascender:get_promoted",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "austeridad:severity_strictness",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "autoría:responsibility_for_act",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "belga:belgian_nationality",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "campo:countryside_field",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "cepa:vine_stock",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "checo:language_spoken_czechia",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "circunferencia:circle_circumference",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "clan:family_group",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "clase:lesson_class",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "comida:lunch_main_meal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "comparecer:appear_before_authority",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "concha:seashell",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "confianza:trust_faith",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "confundido:mistaken",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "conocer:find_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "contado:few_in_number",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "convocatoria:exam_session",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "cortado:cut_severed",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "cumplido:fulfilled_complete",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "defensa:protection_act",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "depender:be_dependent_on",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "derecho:law",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "descarga:digital_download",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "desenvolver:develop_advance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "diócesis:church_district",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "do:musical_note",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "don:title_of_respect",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "elevado:high_level",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "emanar:originate_from",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "encender:ignite_light",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "enchufe:electrical_plug",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "endurecer:make_hard",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "engañoso:deceptive_misleading",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "ese:that_demonstrative",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "ese:letter_s_name",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "estallido:explosion_blast",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "extracto:summary_excerpt",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "fallar:miss_target",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "figurar:stand_out",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "finés:finnish_language",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "frase:sentence_group_of_words",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "fuerza:physical_strength",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "gas:substance_neither_solid",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "global:worldwide",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "gorro:shower_cap",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "gravedad:physical_gravity",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "guiar:guide_direct",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "hemisferio:hemisphere",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "hongo:fungus_such_mold",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "hostia:slap_blow_vulgar",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "huérfano:parentless_child",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "húngaro:person_hungary",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "imprevisto:unexpected",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "inexistente:not_existing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "informativo:informative",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "inmobiliaria:real_estate_agency",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "insostenible:untenable",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "integrante:group_member",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "larva:insect_larva",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "mafia:closed_group",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "mal:badly_wrongly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "materializar:take_shape",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "medianoche:midnight_time",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "memoria:computer_storage",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "nervioso:relating_nerves_nervous",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "noveno:ordinal_ninth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "noventa:number_ninety",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "o:or_alternative",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "para:destination_for",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "para:purpose_to",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "pasaje:travel_ticket_or_fare",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "pasto:grass_lawn",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "pegajoso:sticky_adhesive",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "perturbador:disturbing_worrying",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "pieza:single_item_piece",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "piloto:experimental_test_idea",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "planta:bottom_surface_foot",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "policíaco:police_related",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "por:cause_or_purpose",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "porche:porch_entrance",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "portero:doorman_concierge",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "preciso:necessary_needed",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "proceder:be_appropriate",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "prohibir:forbid_ban",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "promotor:promoting_causing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "propaganda:political_propaganda",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "propietario:owning",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "provecho:benefit_advantage",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "pórtico:entrance_portico",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "reafirmar:confirm_reaffirm",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "relativo:not_absolute",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "remontar:date_back_earlier",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "rey:most_important_chess",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "rosado:pink_colour",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "salmo:psalm_biblical",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "saludable:healthful_good_for_health",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sanar:heal_cure",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sevillano:from_seville",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "siesta:afternoon_nap",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "snowboard:winter_sport_sliding",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "su:possessive_determiner",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sucesivamente:one_after_another",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sudeste:compass_direction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sueco:swedish_nationality",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "suero:medical_serum",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "sur:south_direction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "tocino:layer_pork_fat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "todo:everything",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "tras:behind_after",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "triple:threefold",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "trópico:either_two_lines",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "turco:turkish_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "u:and_conjunction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "variar:vary_or_change",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "vigilancia:surveillance_watching",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "vocal:vowel_sound",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "vuelta:walk_stroll",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "yema:egg_yolk",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "admirer:admire_respect",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "aiguille:thin_hollow_instrument",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "angle:corner_where_two",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "antiquité:ancient_times",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "ardoise:blackboard",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "assurer:insure_coverage",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "attirer:draw_attention",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "bilan:total_number_people",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "bord:edge_border",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "bouc:male_goat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "caisse:checkout_till",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "canapé:canape_snack",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "cascade:dangerous_physical_feat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chance:luck_fortune",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "changement:replacement_substitution",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chasser:hunt_animals",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chavirer:capsize_boat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chevet:bedside",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chez:at_someones_home",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "chéri:person_one_loves",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "cinquantaine:age_fifties",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "claque:slap_hit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "classement:ranking_order",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "clip:short_video",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "comestible:edible_food",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "commander:lead_charge_group",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "commerçant:having_many_shops",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "confesser:tell_priest",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "confier:entrust_care",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "conservateur:museum_curator",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "constant:steady_unchanging",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "contraire:opposite",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "contre:exchange_rate",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "couverture:coverage_protection",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "couvrir:report_event_media",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "crayon:writing_tool",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "crevé:punctured_flat",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "dans:inside_place",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "demi:glass_draft_beer",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "diviser:split_into_parts",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "débiter:sell_goods",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "décoration:ornamentation",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "découvert:uncovered_open",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "défendre:forbid_prohibit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "développer:develop_photographic_film",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "elle:she_pronoun",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "endommagé:damaged",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "et:and_conjunction",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "expert:highly_skilled_knowledgeable",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "extrémité:body_extremity",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "favori:favorite",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "fidélité:reproduction_accuracy",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "fixe:fixed_immobile",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "floral:relating_to_flowers",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "forfait:default_loss",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "fort:having_high_level",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "franchement:frankly_candidly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "frère:religious_brother",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "fugitif:person_has_escaped",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "féconder:fertilize_egg",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "féminin:grammar_feminine",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "glaive:sword_weapon",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "grâce:pardon_cancels_reduces",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "guitariste:guitar_player",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "habile:clever_cunning",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "heurter:offend_shock",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "homme:human_being",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "il:impersonal_subject_pronoun",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "impressionner:frighten_intimidate",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "indicatif:telephone_dialing_code",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "joueur:player_person",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "lot:batch_group",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "marché:market_place",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "masse:amount_matter_object",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "monde:people_crowd",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "montant:amount_sum",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "moutarde:condiment_mustard",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "mémoire:memoir_written",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "neutre:showing_no_particular",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "nouvellement:recently_newly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "organisation:organization",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "ou:or_alternative",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "par:through_or_via",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "par:per_unit",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "parcours:route_journey",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "parution:publication_release",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "persan:relating_persia_language",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pic:woodpecker_bird",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "piquer:prick_inject",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "piquer:cause_sharp_burning",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pitié:mercy_leniency",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "planète:celestial_planet",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pondre:lay_eggs",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "poule:hen",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pour:destination_for",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pour:favor_supporting",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "prince:royal_son",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "procéder:come_from_origin",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "profiter:enjoy",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "présidence:chairing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "puis:then_next",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "pédale:bike_pedal",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "quatre-vingt-dix:number_ninety",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "quinze:number_fifteen",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "raisonner:argue_persuade",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "rapporteur:person_child_tells",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "reconstruction:recreating_past",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "recruter:enlist_new_members",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "refermer:close_again",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "refroidir:become_colder_less",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "regorger:overflow_with",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "restituer:give_back",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "retraite:retirement",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "robe:gown_robe",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "rompre:break_physical",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "roulant:rolling_on_wheels",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "royaume:realm_domain",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "régression:going_backwards",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "résolution:firm_decision_commitment",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "salut:greeting_hi",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "savant:person_extensive_knowledge",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "seconde:french_lyc_e_first_year",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sein:body_part_breast",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "selle:horse_saddle",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "si:conditional_if",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sixième:ordinal_sixth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "skate:sport_activity_riding",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "skateboard:sport_activity_riding",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sombre:dark_dim",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sonore:relating_sound_transmitted",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "suffisamment:enough_sufficiently",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sur:on_top_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "suspendre:temporarily_stop",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "suspicion:suspicion_of_wrongdoing",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "séminaire:religious_school",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "sérieux:important_worrying_requiring",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tango:dance_tango",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tant:so_much",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tarir:deplete",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "taxer:impose_tax",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tombeau:tomb_grave",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "totalité:whole_entirety",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tracer:track_follow",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "tranchant:cutting_edge_blade",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "trente:number_thirty",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "unanimité:unanimity",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "venimeux:venomous_or_poisonous",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "via:by_way_of",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "vingtaine:about_twenty",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "vivre:be_alive",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "volonté:wish_desire",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "vétéran:person_long_experience",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "à:location_or_destination",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "âge:historical_period",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "échapper:escape_s_notice",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "éclater:break_out_start",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "époux:married_couple",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "érudit:learned_scholarly",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "étape:stage_of_journey",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "Beilage:food_side_dish",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "de",
+    "key": "gebären:give_birth",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "agreement:state_having_same",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "favorite:preferred",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "garage:repair_shop",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "en",
+    "key": "jealous:envious",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "hindú:india_related",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "paraguayo:from_paraguay",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "es",
+    "key": "árabe:relating_arab_peoples",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "indirect:not_direct_route",
+    "status": "ready",
+    "problems": []
+  },
+  {
+    "target": "fr",
+    "key": "paresseux:sloth_animal",
+    "status": "ready",
+    "problems": []
+  }
+]

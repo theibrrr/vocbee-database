@@ -1,0 +1,121 @@
+[
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "walker:baby_frame",
+  "native": "es",
+  "text": "estructura con ruedas que sostiene al bebé, wenn es laufen lernt"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "elective:optional_course",
+  "native": "es",
+  "text": "que el estudiante puede elegir y que nicht verpflichtend ist"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "fellow:man_or_person",
+  "native": "es",
+  "text": "hombre, o a veces persona, que pertenece a un grupo o dort bekannt ist"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "innocently:without_guilt",
+  "native": "es",
+  "text": "sin intención de hacer daño ni saber que etwas falsch ist"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "mock:not_real",
+  "native": "es",
+  "text": "preparado para practicar, pero nicht real"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "wool:animal_fibre",
+  "native": "es",
+  "text": "fibra suave de oveja que für warme Kleidung verwendet wird"
+ },
+ {
+  "table": "definitions",
+  "target": "tr",
+  "key": "dalga:wave_oscillation",
+  "native": "es",
+  "text": "vibración que se desplaza y energía durch materia o espacio transporta"
+ },
+ {
+  "table": "definitions",
+  "target": "tr",
+  "key": "döküntü:debris_remnants",
+  "native": "es",
+  "text": "fragmentos dispersos que nach einem Ereignis zurückbleiben"
+ },
+ {
+  "table": "definitions",
+  "target": "tr",
+  "key": "etrafında:about_concerning",
+  "native": "es",
+  "text": "indica el tema del que se habla o das wird"
+ },
+ {
+  "table": "definitions",
+  "target": "tr",
+  "key": "oğlak:young_goat",
+  "native": "es",
+  "text": "cría de un animal de granja con cuernos que auch se cría por su leche"
+ },
+ {
+  "table": "examples",
+  "target": "es",
+  "key": "austeridad:severity_strictness",
+  "native": "tr",
+  "text": "Onun sadeliği und disiplini herkesi etkiledi."
+ },
+ {
+  "table": "definitions",
+  "target": "es",
+  "key": "pegajoso:sticky_adhesive",
+  "native": "tr",
+  "text": "dokununca yüzeyden ayrılmayan ya da mit einer Substanz bedeckt olan"
+ },
+ {
+  "table": "examples",
+  "target": "fr",
+  "key": "comestible:edible_food",
+  "native": "es",
+  "text": "Estas bayas silvestres son comestibles und dulces."
+ },
+ {
+  "table": "definitions",
+  "target": "fr",
+  "key": "découvert:uncovered_open",
+  "native": "tr",
+  "text": "üzerinde örtü bulunmayan und dış etkilere doğrudan maruz kalan"
+ },
+ {
+  "table": "definitions",
+  "target": "fr",
+  "key": "franchement:frankly_candidly",
+  "native": "tr",
+  "text": "dürüstçe ve ohne Gedanken zurückzuhalten sprechen"
+ },
+ {
+  "table": "definitions",
+  "target": "fr",
+  "key": "puis:then_next",
+  "native": "tr",
+  "text": "önceki olayın ardından gelen zamanda oder sırada"
+ },
+ {
+  "table": "definitions",
+  "target": "en",
+  "key": "stand:support_holder_object",
+  "native": "es",
+  "text": "objeto que sostiene otra cosa en einer festen Position"
+ }
+]

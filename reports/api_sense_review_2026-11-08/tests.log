@@ -1,0 +1,1004 @@
+......Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA7BA60>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:98: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA7BA60>
+  def __init__(self, value, plain, start_mark, end_mark, style=None):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+  upcoming de: verisi var, gerçek dil olarak kaldı
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [de] kelime 3, anlam 3, örnek 3, çeviri 6, ipucu 12 (ele veren 1); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 2, anlam 2, örnek 2, çeviri 2, ipucu 6 (ele veren 0); dışarıda: pasif kelime 1, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] ana dilde tanım+örnek: en yazılan 0, eksik 3, eskimiş 0, işaretli 0; tr yazılan 0, eksik 3, eskimiş 0, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 0, eksik 2, eskimiş 0, işaretli 0
+  çift en→de: {'A1': 3}
+  çift tr→de: {'A1': 3}
+  çift en→tr: {'A1': 2}
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 20
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:98: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8A6B0>
+  def __init__(self, value, plain, start_mark, end_mark, style=None):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\scanner.py:286: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B5B0>
+  for level in list(self.possible_simple_keys):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+....................C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\wabeely\lang.py:59: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA7BE20>
+  return "".join(self.lower_map.get(ch, ch.lower()) for ch in text)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......................C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\scanner.py:286: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA7BE20>
+  for level in list(self.possible_simple_keys):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.......................C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA7BE20>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x0000027860183D30>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x0000027860183E20>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.................................................
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+  upcoming de: verisi var, gerçek dil olarak kaldı
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [de] kelime 3, anlam 3, örnek 3, çeviri 6, ipucu 12 (ele veren 1); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 2, anlam 2, örnek 2, çeviri 2, ipucu 6 (ele veren 0); dışarıda: pasif kelime 1, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] ana dilde tanım+örnek: en yazılan 0, eksik 3, eskimiş 0, işaretli 0; tr yazılan 0, eksik 3, eskimiş 0, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 0, eksik 2, eskimiş 0, işaretli 0
+  çift en→de: {'A1': 3}
+  çift tr→de: {'A1': 3}
+  çift en→tr: {'A1': 2}
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 20
+[de] bulmaca üretimi: A1 (ana diller en, tr) — API yok
+  A1: 0 bulmaca, hedef kelime kapsamı %0.0 (0/3), ödünç {} (sınır 0), kalite ort. 0.0
+  [de] 0 bulmaca → data\puzzles\de.json
+[tr] bulmaca üretimi: A1 (ana diller en) — API yok
+  A1: 0 bulmaca, hedef kelime kapsamı %0.0 (0/1), ödünç {} (sınır 0), kalite ort. 0.0
+  [tr] 0 bulmaca → data\puzzles\tr.json
+content.db [de]: 0 bulmaca, atlanan 0
+content.db [tr]: 0 bulmaca, atlanan 0
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8A7A0>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BF10>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:98: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8AB60>
+  def __init__(self, value, plain, start_mark, end_mark, style=None):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BC40>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:98: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B790>
+  def __init__(self, value, plain, start_mark, end_mark, style=None):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+  upcoming de: verisi var, gerçek dil olarak kaldı
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [de] kelime 3, anlam 3, örnek 3, çeviri 6, ipucu 12 (ele veren 1); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 2, anlam 2, örnek 2, çeviri 2, ipucu 6 (ele veren 0); dışarıda: pasif kelime 1, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] ana dilde tanım+örnek: en yazılan 0, eksik 3, eskimiş 0, işaretli 0; tr yazılan 0, eksik 3, eskimiş 0, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 0, eksik 2, eskimiş 0, işaretli 0
+  çift en→de: {'A1': 3}
+  çift tr→de: {'A1': 3}
+  çift en→tr: {'A1': 2}
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 20
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:98: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B1F0>
+  def __init__(self, value, plain, start_mark, end_mark, style=None):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BE20>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B010>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+.
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+  upcoming de: verisi var, gerçek dil olarak kaldı
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [de] kelime 3, anlam 3, örnek 3, çeviri 6, ipucu 14 (ele veren 1); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 2, anlam 2, örnek 2, çeviri 2, ipucu 6 (ele veren 0); dışarıda: pasif kelime 1, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] ana dilde tanım+örnek: en yazılan 0, eksik 3, eskimiş 0, işaretli 0; tr yazılan 1, eksik 2, eskimiş 0, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 0, eksik 2, eskimiş 0, işaretli 0
+  çift en→de: {'A1': 3}
+  çift tr→de: {'A1': 3}
+  çift en→tr: {'A1': 2}
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 20
+  upcoming de: verisi var, gerçek dil olarak kaldı
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [de] kelime 3, anlam 3, örnek 3, çeviri 6, ipucu 12 (ele veren 1); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 2, anlam 2, örnek 2, çeviri 2, ipucu 6 (ele veren 0); dışarıda: pasif kelime 1, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] ana dilde tanım+örnek: en yazılan 0, eksik 3, eskimiş 0, işaretli 0; tr yazılan 0, eksik 2, eskimiş 1, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 0, eksik 2, eskimiş 0, işaretli 0
+  çift en→de: {'A1': 3}
+  çift tr→de: {'A1': 3}
+  çift en→tr: {'A1': 2}
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 0
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate                7     704      30    0.0016
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate                7     614      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$39.25)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0048
+  deepseek: $0.0036
+  openai: $0.0011
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+........
+Bitti. Çağrı: 30 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0093
+  deepseek: $0.0071
+  openai: $0.0022
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 7 kelime (7 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 7 kelime, 2 paralel
+  senses: 7/7
+
+Aşama 3 (content): 5 kelimenin anlamları
+  content: 5/5
+
+Bitti. Çağrı: 58 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0110
+  arbiter: $0.0000
+  deepseek: $0.0084
+  openai: $0.0025
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 7 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 0 kelime, 2 paralel
+
+Aşama 3 (content): 0 kelimenin anlamları
+
+Bitti. Çağrı: 0 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0000
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+1 kayıt yazıldı: review\review_20261109_074855.csv
+`decision` sütununu doldurup `python -m wabeely review --import <dosya>` ile geri alın.
+Uygulanan: 1, boş bırakılan: 0
+Seçim: 7 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 0 kelime, 2 paralel
+
+Aşama 3 (content): 1 kelimenin anlamları
+  content: 1/1
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BD30>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8A3E0>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B2E0>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\tokens.py:3: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B970>
+  def __init__(self, start_mark, end_mark):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 4 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0006
+  deepseek: $0.0004
+  openai: $0.0001
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+content.db yazıldı: dist\content.db
+  kelime 6, anlam 7, kavram 7, örnek 7, çeviri 8, ipucu 21 (ele veren: 2)
+  dışarıda kalan anlam: içerik bitmemiş/incelemede 0, eksik metin 0, content_skip (a/an/the) 0, seviye dışı 0
+  bütünlük: integrity=ok, foreign_key_check=0 sorun
+  yeni ID: 27 (kayıt: data\id_registry.tsv)
+  özet: dist\content_summary.txt
+  Not: bulmaca yok (önce `python -m wabeely puzzles`). curricula tabloları boş.
+content.db yazıldı: dist\content.db
+  kelime 6, anlam 7, kavram 7, örnek 7, çeviri 8, ipucu 21 (ele veren: 2)
+  dışarıda kalan anlam: içerik bitmemiş/incelemede 0, eksik metin 0, content_skip (a/an/the) 0, seviye dışı 0
+  bütünlük: integrity=ok, foreign_key_check=0 sorun
+  yeni ID: 0 (kayıt: data\id_registry.tsv)
+  özet: dist\content_summary.txt
+  Not: bulmaca yok (önce `python -m wabeely puzzles`). curricula tabloları boş.
+content.db yazıldı: dist\content.db
+  kelime 6, anlam 6, kavram 6, örnek 6, çeviri 6, ipucu 18 (ele veren: 2)
+  dışarıda kalan anlam: içerik bitmemiş/incelemede 0, eksik metin 0, content_skip (a/an/the) 0, seviye dışı 1
+  bütünlük: integrity=ok, foreign_key_check=0 sorun
+  yeni ID: 0 (kayıt: data\id_registry.tsv)
+  özet: dist\content_summary.txt
+  Not: bulmaca yok (önce `python -m wabeely puzzles`). curricula tabloları boş.
+Seçim: 7 kelime (7 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 7 kelime, 2 paralel
+  senses: 7/7
+
+Aşama 3 (content): 5 kelimenin anlamları
+  content: 5/5
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BD30>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 58 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0110
+  arbiter: $0.0000
+  deepseek: $0.0084
+  openai: $0.0025
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+content.db yazıldı: dist\content.db
+  kelime 4, anlam 5, kavram 5, örnek 5, çeviri 6, ipucu 15 (ele veren: 1)
+  dışarıda kalan anlam: içerik bitmemiş/incelemede 0, eksik metin 0, content_skip (a/an/the) 0, seviye dışı 0
+  bütünlük: integrity=ok, foreign_key_check=0 sorun
+  yeni ID: 19 (kayıt: data\id_registry.tsv)
+  özet: dist\content_summary.txt
+  Not: bulmaca yok (önce `python -m wabeely puzzles`). curricula tabloları boş.
+Seçim: 7 kelime (7 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 7 kelime, 2 paralel
+  senses: 7/7
+
+Aşama 3 (content): 5 kelimenin anlamları
+  content: 5/5
+
+Bitti. Çağrı: 58 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0110
+  arbiter: $0.0000
+  deepseek: $0.0084
+  openai: $0.0025
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 7 kelime (7 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 7 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     600     710    0.0002
+  arbiter   gpt-6-luna       senses_arbiter           2     351     690    0.0007
+  arbiter   gpt-6-luna       translate_arbiter        2     480     660    0.0008
+  deepseek  deepseek-flash   content_audit            8     823     110    0.0031
+  deepseek  deepseek-flash   content_generate         9     798      70    0.0028
+  deepseek  deepseek-flash   senses_propose           7    1103     120    0.0033
+  deepseek  deepseek-flash   senses_vote              7    1057     260    0.0044
+  deepseek  deepseek-flash   translate               15     757      30    0.0041
+  deepseek  deepseek-flash   translate_check          5     559      40    0.0012
+  openai    gpt-6-luna       content_audit            8     601     170    0.0012
+  openai    gpt-6-luna       content_generate         9     702     130    0.0012
+  openai    gpt-6-luna       senses_merge             3     367     220    0.0004
+  openai    gpt-6-luna       senses_propose           7     888     180    0.0013
+  openai    gpt-6-luna       senses_vote              7     892     320    0.0017
+  openai    gpt-6-luna       translate               15     667      90    0.0017
+  openai    gpt-6-luna       translate_check          5     467     100    0.0005
+  TOPLAM: ~110 çağrı, ~$0.03   (10.000 kelime için ~$40.61)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 7 kelime, 2 paralel
+  senses: 7/7
+
+Aşama 3 (content): 5 kelimenin anlamları
+  content: 5/5
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B790>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8BE20>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 0 (önbellekten: 58, hata: 0), bu çalıştırmanın maliyeti: $0.0000
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        3     512     660    0.0013
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               26     739      30    0.0068
+  deepseek  deepseek-flash   translate_check          9     573      40    0.0020
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               26     649      90    0.0029
+  openai    gpt-6-luna       translate_check          9     481     100    0.0009
+  TOPLAM: ~103 çağrı, ~$0.02   (10.000 kelime için ~$75.04)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\scanner.py:286: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8AB60>
+  for level in list(self.possible_simple_keys):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 42 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0125
+  deepseek: $0.0095
+  openai: $0.0029
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        1     512     660    0.0003
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate                7     739      30    0.0017
+  deepseek  deepseek-flash   translate_check          2     573      40    0.0005
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate                7     649      90    0.0007
+  openai    gpt-6-luna       translate_check          2     481     100    0.0002
+  TOPLAM: ~47 çağrı, ~$0.01   (10.000 kelime için ~$40.16)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+
+Bitti. Çağrı: 24 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0077
+  deepseek: $0.0059
+  openai: $0.0018
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (0 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        2     512     660    0.0007
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               13     739      30    0.0034
+  deepseek  deepseek-flash   translate_check          5     573      40    0.0010
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               13     649      90    0.0015
+  openai    gpt-6-luna       translate_check          5     481     100    0.0005
+  TOPLAM: ~66 çağrı, ~$0.02   (10.000 kelime için ~$51.79)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+Aşama 3b: 3 kelimede ~3 eksik çeviri (anlam × ana dil) → ~$0.00
+
+Aşama 2 (senses): 0 kelime, 1 paralel
+
+Aşama 3 (content): 0 kelimenin anlamları
+
+Aşama 3b (eksik ana dil çevirileri: en, tr): 3 kelime
+  translations: 3/3
+.C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\scanner.py:286: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8A6B0>
+  for level in list(self.possible_simple_keys):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\scanner.py:286: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8B2E0>
+  for level in list(self.possible_simple_keys):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+
+Bitti. Çağrı: 6 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0016
+  deepseek: $0.0012
+  openai: $0.0004
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        3     512     660    0.0013
+  deepseek  deepseek-flash   content_audit            3     944     110    0.0015
+  deepseek  deepseek-flash   content_generate         4     779      70    0.0012
+  deepseek  deepseek-flash   senses_propose           3    1019     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     946     260    0.0018
+  deepseek  deepseek-flash   translate               26     739      30    0.0068
+  deepseek  deepseek-flash   translate_check          9     573      40    0.0020
+  openai    gpt-6-luna       content_audit            3     711     170    0.0005
+  openai    gpt-6-luna       content_generate         4     666     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     803     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     781     320    0.0007
+  openai    gpt-6-luna       translate               26     649      90    0.0029
+  openai    gpt-6-luna       translate_check          9     481     100    0.0009
+  TOPLAM: ~103 çağrı, ~$0.02   (10.000 kelime için ~$75.04)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+.
+Bitti. Çağrı: 42 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0125
+  deepseek: $0.0095
+  openai: $0.0029
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)
+Seçim: 3 kelime (3 tanesi aşama 2'yi bekliyor).
+Tahmini maliyet — 3 kelime (fiyatlar config.yaml'dan, DeepSeek için yoğun saat tarifesi):
+  rol       model            prompt               çağrı  in tok out tok       USD
+  arbiter   gpt-6-luna       content_arbiter          0     615     710    0.0001
+  arbiter   gpt-6-luna       senses_arbiter           1     351     690    0.0003
+  arbiter   gpt-6-luna       translate_arbiter        3     512     660    0.0013
+  deepseek  deepseek-flash   content_audit            3     910     110    0.0014
+  deepseek  deepseek-flash   content_generate         4     744      70    0.0011
+  deepseek  deepseek-flash   senses_propose           3     984     120    0.0013
+  deepseek  deepseek-flash   senses_vote              3     912     260    0.0018
+  deepseek  deepseek-flash   translate               26     704      30    0.0065
+  deepseek  deepseek-flash   translate_check          9     573      40    0.0020
+  openai    gpt-6-luna       content_audit            3     676     170    0.0005
+  openai    gpt-6-luna       content_generate         4     631     130    0.0005
+  openai    gpt-6-luna       senses_merge             1     367     220    0.0002
+  openai    gpt-6-luna       senses_propose           3     768     180    0.0005
+  openai    gpt-6-luna       senses_vote              3     747     320    0.0007
+  openai    gpt-6-luna       translate               26     614      90    0.0028
+  openai    gpt-6-luna       translate_check          9     481     100    0.0009
+  TOPLAM: ~103 çağrı, ~$0.02   (10.000 kelime için ~$73.20)
+  Not: gerçek maliyet cevap uzunluğuna, reasoning token'larına ve anlaşmazlık oranına göre değişir;
+  bütçe sınırı run.max_cost_usd = 40.0
+
+Aşama 2 (senses): 3 kelime, 1 paralel
+  senses: 3/3
+
+Aşama 3 (content): 3 kelimenin anlamları
+  content: 3/3
+..C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x000002786EA8AB60>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-database\.venv\Lib\site-packages\yaml\error.py:6: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x0000027874F98C70>
+  def __init__(self, name, index, line, column, buffer, pointer):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......................................................................
+----------------------------------------------------------------------
+Ran 212 tests in 34.409s
+
+OK
+
+Bitti. Çağrı: 42 (önbellekten: 0, hata: 0), bu çalıştırmanın maliyeti: $0.0072
+  deepseek: $0.0055
+  openai: $0.0017
+Sonraki adım: python -m wabeely report   (sonra: python -m wabeely export)

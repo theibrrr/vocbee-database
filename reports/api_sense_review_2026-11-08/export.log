@@ -1,0 +1,37 @@
+content.db yazıldı: dist\content.db (sürüm 2.3.0-dev)
+  [en] kelime 8167, anlam 14649, örnek 14649, çeviri 103522, ipucu 205086 (ele veren 12312); dışarıda: pasif kelime 55, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [tr] kelime 9142, anlam 12745, örnek 12745, çeviri 86535, ipucu 178430 (ele veren 6056); dışarıda: pasif kelime 4, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [de] kelime 8926, anlam 12202, örnek 12202, çeviri 80620, ipucu 170828 (ele veren 6159); dışarıda: pasif kelime 3, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [es] kelime 8834, anlam 13979, örnek 13979, çeviri 92253, ipucu 195706 (ele veren 12749); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [fr] kelime 8471, anlam 13208, örnek 13208, çeviri 88883, ipucu 184912 (ele veren 13240); dışarıda: pasif kelime 0, içerik bitmemiş 0, eksik metin 0, ana dil yok 0, seviye dışı 0; vurgu yok 0, boşluklu cümle yok 0
+  [en] ana dilde tanım+örnek: tr yazılan 14649, eksik 0, eskimiş 0, işaretli 0; de yazılan 14649, eksik 0, eskimiş 0, işaretli 0; es yazılan 14649, eksik 0, eskimiş 0, işaretli 0; fr yazılan 14649, eksik 0, eskimiş 0, işaretli 0
+  [tr] ana dilde tanım+örnek: en yazılan 12745, eksik 0, eskimiş 0, işaretli 0; de yazılan 12745, eksik 0, eskimiş 0, işaretli 0; es yazılan 12745, eksik 0, eskimiş 0, işaretli 0; fr yazılan 12745, eksik 0, eskimiş 0, işaretli 0
+  [de] ana dilde tanım+örnek: en yazılan 12202, eksik 0, eskimiş 0, işaretli 0; tr yazılan 12202, eksik 0, eskimiş 0, işaretli 0; es yazılan 12202, eksik 0, eskimiş 0, işaretli 0; fr yazılan 12202, eksik 0, eskimiş 0, işaretli 0
+  [es] ana dilde tanım+örnek: en yazılan 13979, eksik 0, eskimiş 0, işaretli 0; tr yazılan 13979, eksik 0, eskimiş 0, işaretli 0; de yazılan 13979, eksik 0, eskimiş 0, işaretli 0; fr yazılan 13979, eksik 0, eskimiş 0, işaretli 0
+  [fr] ana dilde tanım+örnek: en yazılan 13208, eksik 0, eskimiş 0, işaretli 0; tr yazılan 13208, eksik 0, eskimiş 0, işaretli 0; de yazılan 13208, eksik 0, eskimiş 0, işaretli 0; es yazılan 13208, eksik 0, eskimiş 0, işaretli 0
+  çift tr→en: {'A1': 1143, 'A2': 2304, 'B1': 4366, 'B2': 5341, 'C1': 1495}
+  çift de→en: {'A1': 1143, 'A2': 2304, 'B1': 4366, 'B2': 5341, 'C1': 1495}
+  çift es→en: {'A1': 1143, 'A2': 2304, 'B1': 4366, 'B2': 5341, 'C1': 1495}
+  çift fr→en: {'A1': 1143, 'A2': 2304, 'B1': 4366, 'B2': 5341, 'C1': 1495}
+  çift en→tr: {'A1': 1309, 'A2': 3125, 'B1': 3856, 'B2': 3472, 'C1': 983}
+  çift de→tr: {'A1': 1309, 'A2': 3125, 'B1': 3856, 'B2': 3472, 'C1': 983}
+  çift es→tr: {'A1': 1309, 'A2': 3125, 'B1': 3856, 'B2': 3472, 'C1': 983}
+  çift fr→tr: {'A1': 1309, 'A2': 3125, 'B1': 3856, 'B2': 3472, 'C1': 983}
+  çift en→de: {'A1': 957, 'A2': 2345, 'B1': 4080, 'B2': 3877, 'C1': 943}
+  çift tr→de: {'A1': 957, 'A2': 2345, 'B1': 4080, 'B2': 3877, 'C1': 943}
+  çift es→de: {'A1': 957, 'A2': 2345, 'B1': 4080, 'B2': 3877, 'C1': 943}
+  çift fr→de: {'A1': 957, 'A2': 2345, 'B1': 4080, 'B2': 3877, 'C1': 943}
+  çift en→es: {'A1': 951, 'A2': 2623, 'B1': 4253, 'B2': 5019, 'C1': 1133}
+  çift tr→es: {'A1': 951, 'A2': 2623, 'B1': 4253, 'B2': 5019, 'C1': 1133}
+  çift de→es: {'A1': 951, 'A2': 2623, 'B1': 4253, 'B2': 5019, 'C1': 1133}
+  çift fr→es: {'A1': 951, 'A2': 2623, 'B1': 4253, 'B2': 5019, 'C1': 1133}
+  çift en→fr: {'A1': 923, 'A2': 2449, 'B1': 4080, 'B2': 4571, 'C1': 1185}
+  çift tr→fr: {'A1': 923, 'A2': 2449, 'B1': 4080, 'B2': 4571, 'C1': 1185}
+  çift de→fr: {'A1': 923, 'A2': 2449, 'B1': 4080, 'B2': 4571, 'C1': 1185}
+  çift es→fr: {'A1': 923, 'A2': 2449, 'B1': 4080, 'B2': 4571, 'C1': 1185}
+  bulmaca [en]: 4162 (data/puzzles/en.json), atlanan 0
+  bulmaca [tr]: 3987 (data/puzzles/tr.json), atlanan 0
+  bulmaca [de]: 2882 (data/puzzles/de.json), atlanan 0
+  bulmaca [es]: 3841 (data/puzzles/es.json), atlanan 0
+  bulmaca [fr]: 3779 (data/puzzles/fr.json), atlanan 0
+  bütünlük: integrity=ok, foreign_key_check=0; yeni ID: 0

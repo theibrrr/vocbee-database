@@ -1,0 +1,341 @@
+0|fix|definition_en|to make water or gas flow by using its tap or valve|||definition added starting a device
+0|fix|definition_de|durch Betätigen eines Reglers Wasser oder Gas fließen lassen|||definition added starting a device
+1|fix|definition_fr|chose que fait une personne|||French definition was malformed
+2|no|false alarm
+3|fix|example_tr|Bazen uyanınca rüyalarımı hatırlıyorum.||hatırlıyorum|example used hatırlatmak (remind)
+4|fix|definition_tr|borç veren ve geri ödeme bekleyen kişi veya kurum|||definition described the borrower
+5|fix|definition_de|mit aller Kraft an etwas hängen bleiben oder eine Idee nicht aufgeben|||binden means tie oneself
+6|no|false alarm
+7|fix|example_en|The family stayed with him through his death throes.||death throes|example was figurative about an empire
+8|fix|translation_de|Wind|Brise|||Luft is air, not breeze
+9|fix|example_fr|Ce pantalon est si serré que je peux à peine m’asseoir.||serré|example used the verb serrer
+10|no|derived form
+11|fix|definition_tr|kendi evini ya da eşyasını para karşılığında başkasının kullanmasına izin vermek|||definition said someone else's property
+12|fix|example_fr|Une forte tempête menace d’éclater ce soir.||menace|example meant endangering the coast
+13|fix|translation_tr|evvelsi||||önceki does not mean before last
+13|fix|definition_en|relating to the period that came just ahead of the previous one|||definition counted one period too many
+13|fix|definition_tr|geçen dönemden bir önceki döneme ait|||definition counted one period too many
+13|fix|example_tr|Evvelsi yaz ailece Meksika'ya gittik.||Evvelsi|rewritten for the corrected counterpart
+14|no|false alarm
+15|fix|example_de|Der Fernseher ist ausgeschaltet, weil niemand zusieht.||ausgeschaltet|example contradicted itself
+16|fix|example_de|Nachts soll ein weißes Gespenst durch den Flur gehen.||Gespenst|example used an unlisted word
+17|fix|definition_en|to give someone a result showing they did not pass a class or exam|||definition described the student failing
+17|fix|example_en|The teacher failed him in math last term.||failed|example described the student failing
+18|fix|translation_fr|mandaté|habilité|||mandataire is the person
+19|no|minor
+20|fix|translation_de|Abstammung|Herkunft|||Vorfahren are the ancestors themselves
+21|fix|translation_fr|promouvoir||||être promu is the passive
+21|fix|definition_fr|faire passer quelqu’un à un poste plus élevé dans son travail|||rewritten for the corrected counterpart
+21|fix|example_fr|Après cinq ans, l’entreprise a décidé de la promouvoir directrice.||promouvoir|rewritten for the corrected counterpart
+22|no|abwesend fits absent-minded
+23|fix|example_tr|Onun sadeliği ve disiplini herkesi etkiledi.||sadeliği|German word und in Turkish example
+24|no|adverbial use acceptable
+25|fix|translation_en|responsibility|authorship|||perpetration is committing the act
+26|no|acceptable
+27|no|minor
+28|fix|definition_tr|Fransa ile Hollanda arasındaki Avrupa ülkesiyle ya da halkıyla ilgili|||definition did not identify the country
+28|fix|definition_fr|qui concerne le pays situé entre la France et les Pays-Bas, ou ses habitants|||definition did not identify the country
+29|no|pays de Rangoun is idiomatic
+30|no|derived form
+31|no|attributive use acceptable
+32|no|pays de Rio is idiomatic
+33|no|roh fits raw
+34|no|false alarm
+35|no|minor
+36|fix|translation_de|Land||||Feld is a field
+36|fix|translation_fr|campagne||||champ is a field
+37|no|minor
+38|no|minor
+39|fix|translation_en|vine stock||||vine is the whole plant
+39|fix|translation_de|Rebstock|Weinstock|||Rebe is the whole plant
+40|no|minor
+41|fix|definition_en|a Slavic language spoken mainly in Central Europe|||definition called Czech an East Asian language
+41|fix|definition_de|eine slawische Sprache, die vor allem in Mitteleuropa gesprochen wird|||definition called Czech an East Asian language
+42|fix|translation_de|Kreis|Kreislinie|||Umfang is the measured perimeter
+43|no|minor
+44|fix|translation_fr|clan||||famille is a family
+45|fix|translation_de|Unterricht|Stunde|||Klasse is a group of pupils
+45|fix|translation_tr|ders||||sınıf is a group of pupils
+46|no|derived form
+47|no|acceptable
+48|no|noun modifier acceptable in Turkish
+49|no|descriptive counterpart, taste
+50|fix|definition|almuerzo principal que se toma alrededor del mediodía|||target definition described a main dish
+51|no|noun acceptable
+52|fix|example_tr|Tanık gelecek pazartesi mahkemeye çıkacak.||mahkemeye çıkacak|German word Der in Turkish example
+53|no|Ergänzung is a grammar term for object
+54|fix|definition_en|the hard outer covering of some sea animals|||definition added eggs
+54|fix|definition_de|harte äußere Hülle mancher Meerestiere|||definition added eggs
+54|fix|definition_tr|bazı deniz hayvanlarını dıştan koruyan sert yapı|||definition added eggs
+54|fix|definition_fr|enveloppe dure qui protège certains animaux marins|||definition added eggs
+55|fix|example|Tengo plena confianza en mi vecina y le dejo mis llaves.||confianza|target example meant confidence of winning
+56|fix|example_en|I was mistaken and greeted a stranger I thought was my neighbor.||mistaken|example described being misidentified
+57|fix|translation_fr|apprendre|savoir|||connaître means know
+58|fix|example_fr|Nos jours de repos sont comptés ce mois-ci.||comptés|example used the verb compter
+59|no|acceptable
+60|no|false alarm
+61|fix|definition_en|a scheduled opportunity to take an exam|||definition added competitions
+61|fix|definition_de|festgelegter Zeitpunkt für eine Klausur|||definition added competitions
+62|fix|example_en|The bread was already cut into thin slices.||cut|example used the active verb
+63|no|derived form
+64|no|false alarm
+65|no|descriptive counterpart, taste
+66|no|attributive use acceptable
+67|no|derived form
+68|no|compound highlighted
+69|fix|example_en|With the work completed, the team went home early.||completed|example used the active verb
+70|no|derived form
+72|no|cannot name Denmark without the answer
+73|fix|example_de|Die Verteidigung unserer Rechte ist sehr wichtig.||Verteidigung|example meant the defense lawyers
+74|no|minor
+75|no|descriptive counterpart, taste
+76|fix|example_tr|Yolculuğun fiyatı tarihe bağlı olarak değişiyor.||bağlı olarak|example used the relying-on sense
+77|no|derived form
+78|fix|example|El derecho protege a todos los ciudadanos por igual.||derecho|target example used the field of study
+78|fix|translation_de|Recht||||Jura is the field of study
+78|fix|definition_de|Gesamtheit der Regeln, die das Zusammenleben in einer Gesellschaft ordnen|||rewritten for the system of rules
+78|fix|example_de|Das Recht schützt alle Bürger gleich.||Recht|rewritten for the system of rules
+79|no|minor
+80|no|false alarm
+81|fix|definition_en|the transfer of a file or data from the internet to a device|||definition described the file, not the transfer
+82|fix|definition|ir mejorando hasta alcanzar un nivel más avanzado|||target definition was causative, example intransitive
+83|no|acceptable
+84|no|minor
+85|no|minor
+86|no|derived form
+87|no|minor
+88|fix|example_tr|Piskopos bu hafta piskoposluk bölgesindeki köyleri ziyaret etti.||piskoposluk bölgesindeki|example lacked the counterpart
+89|fix|definition_de|der Ton vor D in der Tonleiter|||definition described a movable solfège syllable
+90|fix|definition_de|eine höfliche Anrede vor dem Namen eines Mannes|||Herr goes before the surname
+90|fix|definition_fr|titre de politesse placé devant le nom d'un homme|||monsieur goes before the surname
+91|fix|definition_tr|çok yukarıda bulunan ya da miktarı veya derecesi fazla olan|||definition said far away
+92|no|minor
+93|fix|definition_tr|kaynağını ya da nedenini bir şeyden almak|||definition reversed cause and result
+94|no|minor
+95|fix|translation_en|to light|to ignite|||to turn on is for devices
+95|fix|translation_de|anzünden||||einschalten is for devices
+96|fix|translation_fr|fiche||||prise is the socket
+97|fix|translation_de|härten||||fest werden is intransitive
+98|fix|definition_de|einen falschen Eindruck vermittelnd|||malformed word vermend
+99|no|false alarm
+100|fix|translation_de|jener|der|||dieser means this
+101|fix|definition_tr|alfabenin yirmi ikinci harfinin adı|||S is the 22nd Turkish letter
+102|no|minor
+103|fix|translation_de|Explosion||||Ausbruch is an outbreak
+104|no|acceptable
+105|no|expert at is acceptable
+106|fix|translation_tr|alıntı||||özet is a summary
+107|no|minor
+108|no|acceptable
+109|fix|example_tr|Okçu son atışında hedefi tamamen ıskaladı.||ıskaladı|example said he missed the arrow
+110|no|minor
+111|no|Laterne is common for street lamps
+112|fix|translation_fr|s’imposer|se distinguer; compter|||figurer means appear in a list
+113|fix|definition_tr|başkenti Helsinki olan ülkede başlıca konuşulan dil|||definition said the country is mainly Helsinki
+114|no|acceptable
+115|fix|translation_en|sentence||||phrase is not a complete sentence
+115|fix|definition_en|a group of words that expresses a complete thought|||definition added partial thoughts
+115|fix|definition_de|Wortgruppe, die einen vollständigen Gedanken ausdrückt|||definition added partial thoughts
+115|fix|definition_tr|tam bir düşünceyi anlatan kelime grubu|||definition added partial thoughts
+115|fix|definition_fr|groupe de mots qui exprime une idée complète|||definition added partial thoughts
+115|fix|example_en|Write a sentence with the verb in the past tense.||sentence|rewritten for the corrected counterpart
+116|fix|definition_en|the physical ability to lift weight and make an effort|||definition added mental strength
+116|fix|definition_de|körperliche Fähigkeit, Anstrengungen zu leisten oder auszuhalten|||definition added mental strength
+117|no|derived form
+118|no|minor
+119|fix|example|El agua se convierte en gas al hervir.||gas|examples said water vapour becomes gas
+119|fix|definition_en|a substance with no fixed shape or volume, such as air|||rewritten with the corrected example
+119|fix|example_en|Water turns into gas when it boils.||gas|examples said water vapour becomes gas
+119|fix|definition_de|Stoff ohne feste Form und ohne festes Volumen, zum Beispiel Luft|||rewritten with the corrected example
+119|fix|example_de|Wasser wird beim Kochen zu Gas.||Gas|examples said water vapour becomes gas
+119|fix|definition_tr|hava gibi belli bir şekli ve hacmi olmayan madde|||rewritten with the corrected example
+119|fix|example_tr|Su kaynayınca gaz hâline gelir.||gaz|examples said water vapour becomes gas
+119|fix|definition_fr|substance sans forme ni volume fixes, par exemple l’air|||rewritten with the corrected example
+119|fix|example_fr|L’eau devient un gaz quand elle bout.||gaz|examples said water vapour becomes gas
+120|fix|example_en|Climate change is a global problem.||global|example used the noun globe
+121|fix|translation_en|shower cap||||bathing cap is a swimming cap
+121|fix|translation_de|Duschhaube||||Badekappe is a swimming cap
+121|fix|translation_fr|bonnet de douche||||bonnet de bain is a swimming cap
+122|no|false alarm
+123|no|derived form
+124|fix|definition_fr|force qui attire les objets les uns vers les autres|||German words zu den in French definition
+125|fix|example_fr|La guide a guidé le groupe à travers le musée.||guidé|example used an unlisted verb
+126|no|minor
+127|no|acceptable
+128|no|minor
+129|fix|example_en|Summer begins in December in the Southern Hemisphere.||Hemisphere|example said winter begins in December there
+130|fix|translation_en|fungus||||fungal infection is a disease
+131|no|acceptable
+132|fix|translation_en|slap|smack|||punch is a fist blow
+133|fix|definition_tr|anne ya da babasını veya ikisini birden ölüm nedeniyle kaybetmiş çocuk|||definition required both parents
+134|fix|definition_tr|başkenti Budapeşte olan Avrupa ülkesinden gelen kişi|||German word stammende in Turkish definition
+135|no|derived form
+136|fix|example_fr|Un changement d’horaire imprévu a surpris tout le monde.||imprévu|adjective in the wrong position
+137|no|acceptable
+138|no|minor
+139|fix|example_tr|Rapor, verilerde var olmayan bir sorundan söz ediyor.||var olmayan|example meant absent from a list
+140|no|nominalized form acceptable
+141|fix|definition_de|nützliche Fakten vermittelnd, die ein Thema verständlicher machen|||malformed word vermend
+142|no|minor
+143|no|descriptive counterpart, taste
+144|fix|translation_de|Immobilienbüro|Immobilienagentur; Maklerbüro|||Immobilienmakler is a person
+145|no|derived form
+146|no|false alarm
+147|fix|example_de|Seine Behauptung war völlig unhaltbar.||unhaltbar|double negative reversed the meaning
+148|fix|example_fr|La recherche est une partie intégrante de notre travail.||intégrante|example meant joining the network
+149|no|descriptive counterpart, taste
+150|no|descriptive alternative, taste
+151|fix|definition_fr|stade jeune d'un insecte avant qu'il devienne adulte|||French definition was ungrammatical
+152|no|structural, out of scope this round
+153|fix|translation_tr|klik||||çete is a criminal gang
+154|fix|example_en|I wrote the address wrongly, so the parcel never arrived.||wrongly|example meant sleeping poorly
+155|no|false alarm
+156|no|derived form
+157|no|descriptive counterpart, taste
+158|no|minor
+159|fix|example_de|Im Nebel begann die Figur, Gestalt anzunehmen.||Gestalt anzunehmen|German example had no subject
+160|fix|definition_tr|bir günün sona erip yeni günün başladığı saat|||definition said the night ends
+161|fix|example_tr|Bilgisayarın belleği dolduğu için yeni dosyaları kaydedemedim.||belleği|example said full memory prevented deleting
+162|no|compound highlighted
+163|no|pays d'Oulan-Bator is idiomatic
+164|no|attributive use acceptable
+165|no|noun modifier acceptable
+166|no|descriptive counterpart, taste
+167|no|minor
+168|no|minor
+169|fix|translation_de|nerval||||nervös means anxious
+170|no|minor
+171|fix|definition_de|in einer Reihenfolge direkt nach der achten Stelle stehend|||definition said eighth
+172|fix|example_tr|Bir dik açı tam olarak doksan derecedir.||doksan|example said ninety people live in one flat
+173|fix|definition_en|word used to present another possibility|||definition contained the answer or
+173|fix|definition_de|Wort, das zwei Möglichkeiten als Alternativen verbindet|||definition contained the answer oder
+173|fix|definition_fr|mot qui relie deux possibilités|||definition contained the answer ou
+174|no|attributive use acceptable
+175|no|cannot fix without an alternative counterpart
+176|fix|definition_en|indicates who receives something or what it is meant to serve|||definition contained the answer for
+177|fix|definition_en|shows the aim of an action, placed before a verb|||definition contained the answer to
+178|fix|translation_en|ticket||||fare is the price
+179|no|minor
+180|fix|translation_de|Gras||||Weide is pasture land
+180|fix|translation_tr|ot||||mera is pasture land
+181|no|descriptive counterpart, taste
+182|no|grammatical French
+183|fix|definition_tr|dokununca yüzeye tutunan ya da koyu bir maddeyle kaplı olan|||German fragment in Turkish definition
+184|no|false alarm
+185|no|derived form
+186|fix|example_tr|Bu haber herkes için oldukça rahatsız ediciydi.||rahatsız ediciydi|wrong case in Turkish example
+187|fix|example_fr|Le magasin vend ces verres à la pièce.||pièce|example used pièce as a coin
+188|fix|translation_de|Pilot-||||Pilot alone is the aircraft pilot
+189|fix|translation_fr|plante du pied||||voûte plantaire is the arch
+190|no|adjective counterpart acceptable
+191|no|false alarm
+192|fix|translation_tr|polisle ilgili|polis|||polisiye is the crime genre
+193|no|false alarm
+194|fix|definition_fr|indique la raison d’une action ou d’un fait|||definition added purpose
+195|fix|translation_de|Veranda|Vorbau|||Vordach is a canopy
+196|fix|translation_de|Pförtner|Portier|||Hausmeister is a caretaker
+197|fix|example_en|Identification is necessary to complete the application.||necessary|example used the verb need
+198|no|derived form
+199|fix|example_tr|Bu durumda resmî bir şikâyette bulunmak uygun olur.||uygun olur|example meant complying with rules
+200|no|acceptable
+201|fix|definition_tr|bir şeyin yapılmasına ya da kullanılmasına izin vermemek|||definition meant making something last longer
+202|fix|example_en|Education plays a promoting role in social change.||promoting|example used the verb
+203|fix|translation_de|Propaganda||||Werbung is advertising
+204|fix|definition_fr|qui possède quelque chose, surtout des biens ou des terres|||definition described belonging, not owning
+204|fix|example_fr|La famille est propriétaire de cet appartement depuis des années.||propriétaire|example used propre
+205|fix|example_en|Learning another language can be of great benefit to your career.||benefit|example used the verb
+206|no|provinzial is rare; noun acceptable
+207|no|participle acceptable
+208|no|noun modifier acceptable
+209|no|acceptable
+210|no|derived form
+211|fix|example_de|Wir warteten unter dem Portikus, bis der Regen aufhörte.||Portikus|example said before the rain
+212|no|minor
+213|no|false alarm
+214|no|English has no noun here
+215|fix|definition_fr|déclarer ou confirmer à nouveau quelque chose avec conviction|||definition said something new instead of again
+216|no|tavsiye mektubu fits
+217|no|derived form
+218|no|descriptive counterpart, taste
+219|no|minor
+220|no|minor
+221|no|minor
+222|no|Schutz suchen fits
+223|no|false alarm
+224|fix|definition_tr|her durumda aynı kalmayan ve başka etkenlere bağlı olan|||German word von in Turkish definition
+225|no|participle acceptable
+226|fix|translation_de|zurückgehen||||zurückdatieren means backdate
+227|no|minor
+228|no|derived form
+229|no|minor
+230|no|false alarm
+231|fix|example|Moví mi rey a una casilla segura para escapar del ataque.||rey|a king cannot move two squares to escape
+232|no|descriptive counterpart, taste
+233|no|acceptable
+234|fix|example_de|Das Zimmer hat zarte rosa Wände.||rosa|example used the noun Rosa
+235|no|descriptive counterpart, taste
+236|no|minor
+237|fix|definition_tr|kutsal kitapta yer alan, Tanrı'ya övgü içeren şiir veya ilahi|||Psalms are not in the New Testament
+238|fix|example_en|Fruit is a healthy snack for children.||healthy|example meant being in good health
+239|fix|translation_en|to heal|to recover|||to cure is transitive
+240|fix|definition_tr|Endülüs'ün başkentiyle, halkıyla ya da kültürüyle ilgili|||definition did not identify the city
+241|fix|definition_tr|yemekten sonra, günün ortasında yapılan kısa dinlenme|||definition said early in the day
+242|fix|translation_tr|snowboard||||kar kayağı is skiing
+243|fix|definition_en|used before a noun to show who something belongs to|||definition limited to groups
+244|fix|definition_fr|chaque élément venant juste après le précédent|||à plusieurs reprises means repeatedly
+245|no|structural
+246|fix|definition_de|Himmelsrichtung, die auf einer Karte unten rechts liegt|||definition said between equator and sunrise
+247|fix|definition_tr|Stockholm'ün bulunduğu kuzey Avrupa ülkesine, halkına ya da diline ait|||definition contained the answer İsveç
+248|fix|definition_en|medicinal liquid given through a vein|||definition added disease prevention
+248|fix|definition_de|medizinische Flüssigkeit, die über eine Vene verabreicht wird|||definition added disease prevention
+248|fix|definition_tr|damar yoluyla verilen tıbbi sıvı|||definition added disease prevention
+248|fix|definition_fr|liquide médical administré par une veine|||definition added disease prevention
+248|fix|example_fr|À l’hôpital, on lui a mis un sérum toute la nuit.||sérum|example was an injected antivenom
+249|no|false alarm
+250|no|acceptable
+251|no|minor
+252|fix|definition_en|the direction opposite north|||south is not toward the equator everywhere
+252|fix|definition_de|die Richtung gegenüber dem Norden|||south is not toward the equator everywhere
+252|fix|definition_tr|kuzeyin tam karşısındaki yön|||south is not toward the equator everywhere
+252|fix|definition_fr|direction opposée au nord|||south is not toward the equator everywhere
+253|no|derived form
+254|no|compound highlighted
+255|no|derived form
+256|no|descriptive counterpart, taste
+257|no|lard fumé fits bacon
+258|fix|translation_tr|domuz yağı||||iç yağı is internal fat
+259|fix|definition_en|all things considered together|||definition included people
+259|fix|definition_de|sämtliche Dinge zusammen betrachtet|||definition included people
+259|fix|definition_tr|bir arada düşünülen bütün nesneler ve durumlar|||definition included people
+259|fix|definition_fr|l'ensemble des choses considérées ensemble|||definition included people
+260|no|sel also used for torrents
+261|fix|example_de|Der Hund rennt im Park hinter dem Ball her.||hinter|example used hinterher
+262|fix|example_de|Für das Ticket zahlten wir den dreifachen Preis.||dreifachen|dreifaches Zimmer is not a triple room
+263|fix|example|El trópico de Cáncer atraviesa el norte de México.||trópico|the Tropic of Cancer crosses northern Mexico
+263|fix|definition_en|either imaginary circle marking the north or south edge of the hot regions|||rewritten with the corrected example
+263|fix|example_en|The Tropic of Cancer crosses northern Mexico.||Tropic|the Tropic of Cancer crosses northern Mexico
+263|fix|definition_tr|sıcak kuşağın kuzey veya güney sınırını gösteren hayalî çizgilerden biri|||rewritten with the corrected example
+263|fix|example_tr|Yengeç Dönencesi Meksika'nın kuzeyinden geçer.||Dönencesi|the Tropic of Cancer crosses northern Mexico
+263|fix|definition_fr|cercle imaginaire qui marque la limite nord ou sud de la zone chaude|||rewritten with the corrected example
+263|fix|example_fr|Le tropique du Cancer traverse le nord du Mexique.||tropique|the Tropic of Cancer crosses northern Mexico
+264|fix|definition_tr|başkenti Ankara olan ülkeden gelen kişi|||Istanbul is not the capital
+265|fix|definition_en|a conjunction presenting alternatives|||the o-sound rule applies only to Spanish u
+265|fix|definition_de|Bindewort, das Alternativen verbindet|||the o-sound rule applies only to Spanish u
+265|fix|definition_tr|seçenek bildiren bağlaç|||the o-sound rule applies only to Spanish u
+265|fix|definition_fr|conjonction qui présente un choix|||the o-sound rule applies only to Spanish u
+266|no|minor
+267|no|pays de Montevideo is idiomatic
+268|no|derived form
+269|fix|translation_tr|değişmek||||değiştirmek is transitive
+270|no|predicative use acceptable
+271|no|minor
+272|fix|example_de|Die Polizei hält das Gebäude unter strenger Überwachung.||Überwachung|example used the verb
+273|no|derived form
+274|fix|example_fr|Le mot « café » contient deux voyelles.||voyelles|amie has two vowel sounds
+275|no|compound highlighted
+276|fix|example_en|After lunch we went for a walk in the park.||walk|example used the verb
+277|no|minor
+278|fix|definition_tr|yumurtanın ortasındaki, ak ile çevrili besleyici bölüm|||definition reversed yolk and white
+279|no|minor
+280|no|false alarm
+71|no|apostrophe form blocks the counterpart change; minor
