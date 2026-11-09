@@ -20,7 +20,8 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 
 | Konu | Dosya |
 |---|---|
-| **Yeni oturum: önce bunu oku (durum, plan, yöntem, dersler)** | `docs/handoff_2026-10-31.md` ve `docs/plan_native_final_review_2026-10-31.md` (eski devirler tarihseldir) |
+| **Yeni oturum: önce aşağıdaki "Güncel durum" bölümünü oku** | sonra `docs/findings/2026-11-09_api_sense_review_full.md` ve `docs/decisions.md` 117–119; daha eski durum `docs/handoff_2026-10-31.md` (tarihsel) |
+| Azure harcaması (güncel toplam) | `build/azure_review.db` → `python tools/sql.py build/azure_review.db "select round(sum(cost_usd),4) from calls where ok=1"` (bütçe $200) |
 | Pipeline uçtan uca (komutlar, pilot yöntemi, doğrulama, Claude incelemesi, yeni diller) | `docs/pipeline_guide.md` |
 | **ANA GÖREV: 5 dilli son veritabanı (A1–C1, ticari kaynaklar)** | `docs/task_full_multilang_db.md` (ilerleme: `docs/progress_multilang.md`) |
 | **A1 çok dilli plan (sıradaki iş)** | `docs/plan_a1_multilang.md` |
@@ -36,6 +37,16 @@ Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod
 ## Güncel durum: tam API anlam incelemesi (2026-11-09, karar 119)
 
 Bütün DB (66.783 anlam) Sol medium v5 ∪ Luna high v5 ile flex'te tarandı ($22,11; Azure kayıtlı ≈ $149,2 / $200). 1.360 işaretli anlamı Claude okudu: 655 anlam düzeltildi, 705 değişmedi; karar 116 kalanından 11 anlam eklendi. Toplam 666 anlamda 1.017 alan + 932 native_ok uygulandı, ret 0; export ve doğrulama temiz, ID'ler ve bulmacalar korundu. Bulgu: `docs/findings/2026-11-09_api_sense_review_full.md`; Excel: `reports/api_sense_review_2026-11-08/karar_tablosu_api_inceleme.xlsx` ve `changes.xlsx`. Yedekler `build/*_before_api_sense_review_2026-11-08.*`.
+
+- **Durum (2026-11-09):** Pipeline DB'leri ve `dist/content.db` güncel; 212 test geçti; commit `bd9d3fe` push edildi; `publish_to_app.py` çalıştı (uygulamaya 109,6 MB inceltilmiş kopya). **Uygulama tarafında bekleyen:** `dart run tool/pack_content_db.dart` + uygulama commit'i (kullanıcı yapar).
+- **Azure:** kayıtlı toplam $149,20 / $200 → kalan ≈ $50,80 (2026-11-08: pilot $4,22 + tam koşu $22,11). Kayıt yerel çağrı günlüğüdür; Azure portalındaki fatura küçük farklar gösterebilir.
+- **Nerede ne var:**
+  - Tam koşu paketleri ve model çıktıları: `review_work_packets/full_2026-11-08/<dil>/` (`entries.json`, `index.json`, `results_sol_medium_v5/`, `results_luna_high_v5/`; git'te değil).
+  - Claude kararları: `reports/api_sense_review_2026-11-08/decisions/<dil>.txt` (`N|no|gerekçe` / `N|fix|alan|yeni|alternatifler|form|gerekçe`; N = o dilin işaretli anlam sırası), düzeltmeler `claude_api_review_<dil>.jsonl`, birleşik `claude_api_review_all.jsonl`.
+  - Uygulama kanıtı: aynı klasörde `preflight.json`, `<dil>_apply.jsonl`, `application_audit.json`, `export_verification.json`, `backup_manifest.json`, `tests.log`.
+  - Karar yardımcı betikleri: `reports/api_sense_review_2026-11-08/scripts/` (`flaglist.py` işaretleri listeler, `dec2jsonl.py` kararları jsonl'e çevirir, `make_excel.py` karar tablosunu üretir).
+  - Prompt: `sense_packet_review.v5` (Sol medium + Luna high), araç `tools/review/azure_review.py`, toplayıcı `tools/review/collect_sense_review.py` (`--prepare` kopya DB'de ön kontrol, `--excel` changes.xlsx), doğrulama `tools/review/verify_sense_review.py`.
+- **Sonraki iş:** kullanıcı belirlemedi. Bekleyen bir ücretli koşu ya da açık inceleme yok. Bilinçli olarak bırakılan yapısal konular (do/it/to/il karşılıkları, maître, mariage, ciseau başlığı, örnekte türetilmiş biçimler) bulgu raporunda yazılı.
 
 ## Önceki inceleme (2026-11-08, karar 117)
 
