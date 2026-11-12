@@ -1,0 +1,58 @@
+kind,sense_id,lang,lemma,text_lang,text,category,reason
+sense,8403,en,rape,,,cinsel şiddet,tecavüz (isim)
+sense,64972,en,rape,,,cinsel şiddet,tecavüz etmek
+sense,889,en,sex,,,açık cinsel,cinsel ilişki anlamı (cinsiyet anlamı kalır)
+sense,13279,en,prostitute,,,açık cinsel,fahişe
+sense,12652,en,heroin,,,sert uyuşturucu,eroin
+sense,64594,en,ecstasy,,,sert uyuşturucu,uyuşturucu anlamı (mutluluk anlamı kalır)
+sense,31923,de,Vergewaltigung,,,cinsel şiddet,tecavüz
+sense,66017,de,Missbrauch,,,cinsel şiddet,cinsel istismar anlamı (kötüye kullanma kalır)
+sense,66343,de,missbrauchen,,,cinsel şiddet,cinsel istismar anlamı (kötüye kullanmak kalır)
+sense,31115,de,Sex,,,açık cinsel,cinsel ilişki
+sense,34359,de,erotisch,,,açık cinsel,erotik
+sense,66275,de,erregen,,,açık cinsel,cinsel tahrik anlamı (duygu uyandırma kalır)
+sense,30278,de,Penis,,,açık cinsel,cinsel organ
+sense,30867,de,Scheide,,,açık cinsel,vajina anlamı
+sense,26984,de,Arsch,,,kaba söz,kaba 'göt'
+sense,51472,es,violación,,,cinsel şiddet,tecavüz anlamı (ihlal anlamı kalır)
+sense,67246,es,violar,,,cinsel şiddet,tecavüz etmek anlamı (ihlal etmek kalır)
+sense,50068,es,sexo,,,açık cinsel,cinsel ilişki anlamı (cinsiyet anlamı kalır)
+sense,48369,es,porno,,,açık cinsel,porno
+sense,48370,es,pornografía,,,açık cinsel,pornografi
+sense,48371,es,pornográfico,,,açık cinsel,pornografik
+sense,48761,es,prostitución,,,açık cinsel,fuhuş
+sense,40305,es,burdel,,,açık cinsel,genelev
+sense,43628,es,erótico,,,açık cinsel,erotik
+sense,44021,es,excitar,,,açık cinsel,cinsel tahrik
+sense,43608,es,erección,,,açık cinsel,ereksiyon anlamı (inşa anlamı kalır)
+sense,47946,es,pene,,,açık cinsel,cinsel organ
+sense,51242,es,vagina,,,açık cinsel,cinsel organ
+sense,41095,es,cocaína,,,sert uyuşturucu,kokain
+sense,66850,es,heroína,,,sert uyuşturucu,eroin anlamı (kahraman anlamları kalır)
+sense,40398,es,cagar,,,kaba söz,kaba 'sıçmak'
+sense,42078,es,culo,,,kaba söz,kaba 'göt'
+sense,63482,fr,viol,,,cinsel şiddet,tecavüz
+sense,68110,fr,violer,,,cinsel şiddet,tecavüz etmek anlamı (ihlal etmek kalır)
+sense,62078,fr,sexe,,,açık cinsel,cinsel ilişki anlamı (cinsiyet anlamı kalır)
+sense,62079,fr,sexe,,,açık cinsel,cinsel organ anlamı
+sense,67334,fr,baiser,,,açık cinsel,kaba 'sikişmek' (öpücük anlamı kalır)
+sense,60537,fr,prostitution,,,açık cinsel,fuhuş
+sense,64012,fr,érotique,,,açık cinsel,erotik
+sense,59502,fr,orgasme,,,açık cinsel,orgazm
+sense,68139,fr,érection,,,açık cinsel,ereksiyon anlamı (inşa anlamı kalır)
+sense,62847,fr,testicule,,,açık cinsel,cinsel organ
+sense,53948,fr,cocaïne,,,sert uyuşturucu,kokain
+sense,67636,fr,héroïne,,,sert uyuşturucu,eroin anlamı (kahraman anlamları kalır)
+sense,23868,tr,tecavüz,,,cinsel şiddet,tecavüz anlamı (hak ihlali anlamı kalır)
+sense,22826,tr,seks,,,açık cinsel,seks
+sense,22137,tr,pornografik,,,açık cinsel,pornografik
+sense,17440,tr,fuhuş,,,açık cinsel,fuhuş
+sense,17051,tr,erotik,,,açık cinsel,erotik
+sense,21705,tr,orgazm,,,açık cinsel,orgazm
+sense,20807,tr,mastürbasyon,,,açık cinsel,mastürbasyon
+sense,24603,tr,vajina,,,açık cinsel,cinsel organ
+sense,17050,tr,eroin,,,sert uyuşturucu,eroin
+sense,15471,tr,bok,,,kaba söz,kaba 'bok'; örnekleri shit/Scheiße/mierda/merde
+translation,64762,en,jerk,fr,connard,kaba söz,jerk → connard (kaba küfür)
+translation,64762,en,jerk,fr,salaud,kaba söz,jerk → salaud (kaba küfür)
+example,64762,en,jerk,fr,Ce connard a doublé tout le monde dans la file.,kaba söz,örnekte 'connard'

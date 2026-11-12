@@ -1,0 +1,12 @@
+Uygulamadaki: 2.3.0-dev (2026-11-09T07:47:46Z) {'words': 43540, 'senses': 66783, 'translations': 451813, 'puzzles': 18651}
+Filtre (data/app_blocklist.csv):
+  anlam   54  (de/B1: 2, de/B2: 6, de/C1: 1, en/B1: 1, en/B2: 3, en/C1: 2, es/B1: 1, es/B2: 9, es/C1: 7, fr/B1: 1, fr/B2: 6, fr/C1: 5, tr/B1: 3, tr/B2: 6, tr/C1: 1)
+  bulmaca 1  (fr/B2: 1)
+  kelime  35  (de: 6, en: 3, es: 11, fr: 6, tr: 9; bütün anlamları gitti, bonuslarıyla birlikte)
+  çeviri  2  (en/fr: 2)
+  örnek   1 tek örnek (en/fr: 1) + çıkan anlamların 270 örneği
+  boş kalan çift/seviye: yok
+İnceltildi:   208.7 MB → 102.7 MB (okunmayan tablo/sütun/indeksler; VACUUM)
+Kopyalandı:   2.3.1-dev (2026-11-12T19:26:03Z), kaynak 2.3.0-dev (2026-11-09T07:47:46Z) {'words': 43505, 'senses': 66729, 'translations': 451511, 'puzzles': 18650}
+→ C:\Users\ibrahim\Desktop\projects\msi_git\vocbee\vocbee-app\assets\db\content.db
+Sonra uygulama reposunda: dart run tool/pack_content_db.dart, sonra commit
