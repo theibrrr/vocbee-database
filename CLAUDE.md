@@ -2,7 +2,41 @@
 
 Wabeely, Words of Wonders tarzı, offline ve hesapsız bir kelime bulmacası + dil öğrenme uygulaması. Bu repo uygulamanın içerik veritabanını (`dist/content.db`) üreten Python pipeline'ı. Flutter uygulaması ayrı repoda: `vocbee-app`.
 
-Kullanıcı: İbrahim. **Türkçe konuş**; kısa, somut, sohbet havasında. Kod, tablo ve kolon adları İngilizce.
+Kullanıcı: Ibrahim (noktasız I). **Türkçe konuş**; kısa, somut, sohbet havasında. Kod, tablo ve kolon adları İngilizce. Ortak kurallar ve diğer projeler: üst klasördeki `../CLAUDE.md` (otomatik yüklenir).
+
+## Ibrahim'le çalışma kuralları (Windows'taki Claude hafızasından taşındı, 2026-11-25)
+
+- **Limit:** Ibrahim Claude Pro planında. Ölçüm (2026-10-20): bir dolu 5 saatlik pencere ≈ haftalık limitin %20–25'i (bir hafta ≈ 4–5 dolu pencere); bir pencerede ~48 Opus alt ajanı (300'lük partiler) çalıştı. **Alt ajanları net onayı olmadan başlatma.** Çalışırken her biten parti için kısa durum yaz; "bitince durdur" derse yeni ajan başlatma. Kalite her şeyden önce.
+- **Okumadan önce sayı tablosu:** bir API işaretleme koşusu bitince Claude incelemesine kendiliğinden başlama. Önce dil başına tablo (dil, işaretli anlam, kelime, oran, toplam) + tahmini yük (pencere) göster, onay gelince başla.
+- **İnceleme için Codex yok** (2026-10-26): Ibrahim Codex'e güvenmiyor (öneri oranı %0,6, geçersiz alanlar, karışan kayıtlar). İnceleme işi için Codex talimatı/prompt önerme. Yöntem: Azure Sol (+ gerekirse Luna) işaretler, Claude son kontrolü yapar (karar 82). Codex'in ES klasörleri `build/codex_es_review_archive_2026-10-26/`; DE çeviri incelemesi (karar 77) Codex'le yapılmıştı ve uygulanmış durumda.
+- **Ücretli işler** (Azure, OpenAI, DeepSeek) Ibrahim'in nihai onayıyla; flex tercih edilir, standart yalnız izinle.
+- **Sol'un bilinen hataları** (Claude son kontrolünde düzeltilir):
+  1. "Kadın biçimi ayrı madde olamaz" kuralını aşırı uyguluyor. Kural: en az bir ana dilde ayrı sözcüğü varsa kalır (actress, widow, witch, waitress); taban madde yoksa da kalır.
+  2. Sözcük türü farklı diye örneğe uyan karşılığı siliyor (özellikle DE yön zarfları: herein→entrer, zurück→revenir; gern→aimer bien). Bunlar ikincil karşılık olarak geri konur. "Üç kelime sınırı"nı da yanlış sayıyor.
+  3. Lemma yazımı bozuksa anlamı siliyor (tiresiz FR kelimeleri). Anlam başka maddede yoksa silinmez; lemma ayrıca düzeltilir.
+- **İnceleme uygulama sırası:** `apply_veto.py` → `merge_agent_results` → `collect_review` (yan dil için `<yan> <hedef>`, ör. `en fr`) → yedek al → `apply-fixes` → `export` → `dbdiff` → gerekirse `puzzles --lang X` (`--force` yalnız onayla: bulmaca ID'leri değişir) → testler (`PYTHONIOENCODING=utf-8`) → commit (onayla).
+- **Uygulama tarafında bekleyen veri notları:** `../vocbee-app/docs/content_cleanup_request.md` (küçük kaba ifadeler: DE "Mist", ES "mierda", EN "suck" → "ser una mierda"/"scheiße sein"; yayından sonraki ilk veri güncellemesinde blocklist'e) ve `../vocbee-app/docs/progress.md`'deki "vocbee-database için not" satırları (ör. sense 39155 amerindio TR tanımı "Atlas" büyük harfle).
+
+## Mac'te (2026-11-25'ten itibaren)
+
+- venv: `python3.14 -m venv .venv && source .venv/bin/activate && pip install -r requirements-multilang.txt`. Komutlar hep `.venv` ile (sistem Python'unda zeyrek yok, karar 90). Aşağıdaki Windows komutları (`.venv\Scripts\activate`) Mac'te `source .venv/bin/activate`.
+- `build/` zip'le olduğu gibi geldi (~79 GB). Temizlik Ibrahim isteyince ve aşağıdaki plana göre yapılır (bkz. "build/ temizliği").
+- Kuruldu 2026-11-26: `.venv` Python 3.14.10, testler `PYTHONIOENCODING=utf-8 .venv/bin/python -m unittest discover -s tests` → 215/215 (FakeProvider; çıktıdaki "maliyet" sahte, ağ yok). `tools/publish_to_app.py --help` desteklemiyor (ilk argümanı uygulama yolu sayar).
+- **İndirilmiş kaynak dosyalara satır sonu dönüşümü yapma:** `data/raw/cefrj/cefrj-vocabulary-profile-1.5.csv`'nin `SOURCE.json` sha256'sı özgün CRLF baytlarına ait; Mac'te LF'ye çevrilince `test_real_cefrj_file` kırıldı, CRLF'ye geri çevrildi. Kalıcı çözüm (öneri, onayla): `.gitattributes`'a `data/raw/** -text`.
+
+### build/ temizliği (Ibrahim "temizle" derse; liste 2026-11-25'te Windows'ta çıkarıldı)
+
+**Asla silinmez (canlı):** `pipeline_v2.db`, `pipeline_de.db`, `pipeline_es.db`, `pipeline_fr.db`, `pipeline_tr.db` (LLM yanıtları ve önbellek; kaybolursa işler yeniden ödenir), `azure_review.db` (Azure harcama kaydı), `deepseek_review.db`, `pipeline.db` (eski pilot, kural 3), `codex_es_review_archive_2026-10-26/` (karar gereği arşiv), `logs/`.
+**Kalan son yedek (silinmez):** her DB'nin en yeni kopyası `*_before_api_sense_review_2026-11-08.db` (`pipeline_v2`, `pipeline_de/es/fr/tr`, `content`) ve `id_registry_before_api_sense_review_2026-11-08.tsv`. Veri incelemesi 2026-11-12'de bitti (Ibrahim), bu yedekler son uygulanmış halden hemen öncesi.
+**Silme adayı (~70 GB):**
+- `pipeline_*.backup_before_*_2026-10-*.db` (Ekim yedekleri; DB başına 6–9 adet, her biri 0,7–1,4 GB)
+- `*_before_sense_review_pilot_2026-11-08.db` (api_sense_review yedeğinden bir adım eski)
+- `content_before_*.db` (api_sense_review olanı hariç) ve eski sürüm kopyaları `content_2.0.0-en-tr.db`, `content_2.1.0-dev_*.db`, `content_2.2.0-dev_*.db` (yayımlanmış sürümler ayrıca uygulama git geçmişinde `.gz` olarak var)
+- Klasörler: `backups/` (6,5 GB), `readiness_backup_2026-10-30/` (6,1 GB), `sense_review_preflight/` (6,2 GB), geçici klasörler `tmp_native_apply/`, `tmp_native_b05/`, `test_tmp_b02/`, `sense_pilot_tmp/`, `codex_test_tmp/`, `dryrun/`, `__pycache__/`
+- Küçükler (isteğe bağlı, birkaç MB): `puzzle_repair_*`, `puzzle_bonus_refresh_backup/`, `api_sense_review_prep_*`, `sense_sheet_preview/`, kökteki `*.log`, `finalize_*.py` / `native_*.py` tek seferlik betikler
+**Yöntem:** önce `ls -la` + `du -sh` ile güncel listeyi ve boyutları tablo halinde Ibrahim'e göster → onay → **dosya adlarını tek tek yazarak** sil (değişkenden yol kurma, `rm -rf build/*` gibi geniş kalıp yok) → canlı DB'lerin açıldığını doğrula (`python tools/sql.py build/pipeline_v2.db "select count(*) from sqlite_master"` her biri için) → testler (`python -m unittest discover -s tests`). İstersen önce harici diske arşiv.
+- `reports/api_sense_review_2026-11-08/scripts/*.py` Windows yolları içeriyor; tekrar kullanılacaksa yol düzeltilir.
+- Açık iş: yok (2026-11-09'dan beri bekleyen ücretli koşu ya da inceleme yok). Uygulama tarafı yeni veri isterse `../vocbee-app/docs/tasklist.md` #6.
 
 ## Değişmez kurallar
 
