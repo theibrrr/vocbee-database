@@ -35,6 +35,11 @@ Kullanıcı: Ibrahim (noktasız I). **Türkçe konuş**; kısa, somut, sohbet ha
 - Klasörler: `backups/` (6,5 GB), `readiness_backup_2026-10-30/` (6,1 GB), `sense_review_preflight/` (6,2 GB), geçici klasörler `tmp_native_apply/`, `tmp_native_b05/`, `test_tmp_b02/`, `sense_pilot_tmp/`, `codex_test_tmp/`, `dryrun/`, `__pycache__/`
 - Küçükler (isteğe bağlı, birkaç MB): `puzzle_repair_*`, `puzzle_bonus_refresh_backup/`, `api_sense_review_prep_*`, `sense_sheet_preview/`, kökteki `*.log`, `finalize_*.py` / `native_*.py` tek seferlik betikler
 **Yöntem:** önce `ls -la` + `du -sh` ile güncel listeyi ve boyutları tablo halinde Ibrahim'e göster → onay → **dosya adlarını tek tek yazarak** sil (değişkenden yol kurma, `rm -rf build/*` gibi geniş kalıp yok) → canlı DB'lerin açıldığını doğrula (`python tools/sql.py build/pipeline_v2.db "select count(*) from sqlite_master"` her biri için) → testler (`python -m unittest discover -s tests`). İstersen önce harici diske arşiv.
+**2026-12-06 temizliği (Ibrahim onayladı):** yukarıdaki "Silme adayı" listesi (70 öğe, ~65 GB) + `dist/content_dev.db`, **silindi** (Ibrahim kökteki tek seferlik `cleanup_2026-12-06.command` betiğini çalıştırdı; betik sonra silindi). Klasör 89 GB → 17 GB (`build/` 13 GB). Öncesi ve sonrası: canlı DB'ler (`build/pipeline.db`, `pipeline_{de,es,fr,tr,v2}.db`, `azure_review.db`, `deepseek_review.db`, `dist/content.db`) `quick_check` ok, testler 215/215. Yeni dil (ör. İtalyanca) bu dosyaların hiçbirine ihtiyaç duymaz: canlı `pipeline_*.db` (LLM önbelleği, kavramlar), `data/` (kaynaklar, `id_registry.tsv`), `languages/*.yaml`, kod ve `docs/pipeline_guide.md` §10 yeter.
+**Sonraki temizlik adayları (Ibrahim "şimdilik kalsın", 2026-12-06):**
+- `build/*_before_api_sense_review_2026-11-08.*` (7 dosya, ~6,3 GB): Kasım anlam incelemesinden hemen önceki son yedek. Yalnız o incelemeyi geri almak için gerekir; inceleme bitti ve onaylandı (2026-11-12). Önce harici diske/iCloud'a taşınabilir.
+- Kökteki `review_work_*` ve `native_work/` klasörleri (~1,1 GB, git'te yok): geçmiş inceleme paketleri; sonuçlar DB'ye işlendi, kararlar `reports/` ve `docs/findings/`'te (git).
+- `build/` kökündeki eski loglar ve tek seferlik betikler (`finalize_*.py`, `native_*.py`, `*.log`, ~0,1 GB) ve `puzzle_repair_*` klasörleri.
 - `reports/api_sense_review_2026-11-08/scripts/*.py` Windows yolları içeriyor; tekrar kullanılacaksa yol düzeltilir.
 - Açık iş: yok (2026-11-09'dan beri bekleyen ücretli koşu ya da inceleme yok). Uygulama tarafı yeni veri isterse `../vocbee-app/docs/tasklist.md` #6.
 
@@ -56,7 +61,8 @@ Kullanıcı: Ibrahim (noktasız I). **Türkçe konuş**; kısa, somut, sohbet ha
 |---|---|
 | **Yeni oturum: önce aşağıdaki "Güncel durum" bölümünü oku** | sonra `docs/findings/2026-11-09_api_sense_review_full.md` ve `docs/decisions.md` 117–119; daha eski durum `docs/handoff_2026-10-31.md` (tarihsel) |
 | Azure harcaması (güncel toplam) | `build/azure_review.db` → `python tools/sql.py build/azure_review.db "select round(sum(cost_usd),4) from calls where ok=1"` (bütçe $200) |
-| Pipeline uçtan uca (komutlar, pilot yöntemi, doğrulama, Claude incelemesi, yeni diller) | `docs/pipeline_guide.md` |
+| Pipeline uçtan uca (komutlar, pilot yöntemi, doğrulama, Claude incelemesi) | `docs/pipeline_guide.md` |
+| **Yeni dil ekleme** ("X dilini ekleyelim" → önce bunu oku, sonra plan) | `docs/new_language_guide.md` |
 | **ANA GÖREV: 5 dilli son veritabanı (A1–C1, ticari kaynaklar)** | `docs/task_full_multilang_db.md` (ilerleme: `docs/progress_multilang.md`) |
 | **A1 çok dilli plan (sıradaki iş)** | `docs/plan_a1_multilang.md` |
 | Tüm kararlar ve gerekçeleri | `docs/decisions.md` |

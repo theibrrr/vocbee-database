@@ -426,6 +426,8 @@ Kullanıcı tam veri setinin Claude tarafından baştan sona okunmasını istedi
 
 ## 10. Yeni dil çiftleri için plan (kısa)
 
+> **Güncel ve tam rehber: [`new_language_guide.md`](new_language_guide.md)** (2026-12-06; pipeline + uygulama + mağaza + site, maliyet, Latin dışı alfabeler). Aşağısı Ekim ortasındaki ilk taslaktır, tarihsel.
+
 > Ayrıntılı kaynak araştırması, lisans kararları ve araçlar: `docs/findings/multilang_sources_2026-10-15.md`.
 
 ### Kolay durum: aynı hedef dil (EN), yeni ana dil (ör. DE)
